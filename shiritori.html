@@ -1189,6 +1189,9 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
 .settings-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
 .settings-tabs button{flex:1 1 100px;min-height:44px;padding:10px;border:1px solid #456078;border-radius:10px;background:#101a2b;color:#e6f8ff;cursor:pointer;font:inherit}
 .settings-tabs button.active{border-color:#1affa0;background:#154b3e;color:#fff}
+.link-rule-options{display:grid;gap:10px}
+.link-rule-options label{display:grid;gap:4px}
+.link-rule-options select{min-height:44px;width:100%;padding:6px 8px;border:1px solid #456078;border-radius:8px;background:#101a2b;color:#e6f8ff}
 #pageSettings .set-sec[hidden]{display:none}
 .lv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(110px,100%),1fr))}
 .lv-btn{min-width:0}
@@ -1394,6 +1397,27 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
             ア<div class="im-name">カタカナ</div>
           </button>
         </div>
+      </div>
+    </div>
+
+    <div class="set-sec">
+      <div class="set-hd">つなぎかた（ローカルルール）</div>
+      <div class="set-bd">
+        <div class="link-rule-options">
+          <label>さいごが「ー」のとき
+            <select id="longMarkRule" onchange="setLinkRules()">
+              <option value="vowel">のばした音でつなぐ（スキー → い）</option>
+              <option value="previous">「ー」の前の字でつなぐ（スキー → き）</option>
+            </select>
+          </label>
+          <label>小さい「ゃ・ゅ・ょ」の つなぎかた
+            <select id="yoonRule" onchange="setLinkRules()">
+              <option value="large">大きい字でつなぐ（きんぎょ → よ）</option>
+              <option value="exact">２文字をそろえる（きんぎょ → ぎょうざ）</option>
+            </select>
+          </label>
+        </div>
+        <p class="image-policy-help">ゲームの とちゅうで かえたときは、つぎの ゲームから つかいます。</p>
       </div>
     </div>
 
@@ -1646,7 +1670,7 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
 <script src="shiritori-image-policy.js?v=20261014"></script>
 <script src="shiritori-mrs-details.js?v=fb073b6bfce570b2"></script>
 <script src="shiritori-meaning-sources.js?v=20261126-batch0028"></script>
-<script src="shiritori-vocabulary.js?v=20261109-common-first"></script>
+<script src="shiritori-vocabulary.js?v=20261216-link-rules"></script>
 <script src="shiritori-dictionary.js?v=20261109-sense-kind"></script>
 <script src="shiritori-feedback-config.js?v=20261014"></script>
 <script src="shiritori-feedback.js?v=20261014"></script>
@@ -1767,6 +1791,7 @@ const ST = {
   pendingUnknownLogs: [],
   cpuAllowN: false,      // CPUが「ん」で終わる語を使いうるか
   dziRule: false,        // 「ぢ」→「じ」つなぎルール
+  linkRules:{longMark:'vowel',exactYoon:false},
   showHints: false,      // 右下の「つかえることば」ヒント表示（初回起動時OFF）
   imagePolicy: ShiritoriImagePolicy.normalize(null),
 };
@@ -1832,6 +1857,11 @@ function loadSettings(){
     if(Array.isArray(s.pendingUnknownLogs)) ST.pendingUnknownLogs = s.pendingUnknownLogs;
     if(s.cpuAllowN!=null) ST.cpuAllowN = s.cpuAllowN;
     if(s.dziRule!=null)   ST.dziRule   = s.dziRule;
+    ST.linkRules={
+      longMark:s.linkRules?.longMark==='previous'?'previous':'vowel',
+      exactYoon:s.linkRules?.exactYoon===true,
+    };
+    if(!ST.history.length) activeLinkRules=ST.linkRules;
     if(s.showHints!=null) ST.showHints = s.showHints;
     ST.imagePolicy = ShiritoriImagePolicy.normalize(s.imagePolicy);
   }catch{}
@@ -1861,6 +1891,7 @@ function saveSettings(){
     pendingUnknownLogs: ST.pendingUnknownLogs,
     cpuAllowN: ST.cpuAllowN,
     dziRule:   ST.dziRule,
+    linkRules: ST.linkRules,
     showHints: ST.showHints,
     imagePolicy: ST.imagePolicy,
   }));}catch(e){console.warn('設定を保存できませんでした。',e.name);}
@@ -1871,15 +1902,32 @@ function saveSettings(){
 ═══════════════════════════════════════════════════════════ */
 const VOWEL_MAP={あ:"あ",い:"い",う:"う",え:"え",お:"お",か:"あ",き:"い",く:"う",け:"え",こ:"お",さ:"あ",し:"い",す:"う",せ:"え",そ:"お",た:"あ",ち:"い",つ:"う",て:"え",と:"お",な:"あ",に:"い",ぬ:"う",ね:"え",の:"お",は:"あ",ひ:"い",ふ:"う",へ:"え",ほ:"お",ま:"あ",み:"い",む:"う",め:"え",も:"お",や:"あ",ゆ:"う",よ:"お",ら:"あ",り:"い",る:"う",れ:"え",ろ:"お",わ:"あ",を:"お",ん:"ん",が:"あ",ぎ:"い",ぐ:"う",げ:"え",ご:"お",ざ:"あ",じ:"い",ず:"う",ぜ:"え",ぞ:"お",だ:"あ",ぢ:"い",づ:"う",で:"え",ど:"お",ば:"あ",び:"い",ぶ:"う",べ:"え",ぼ:"お",ぱ:"あ",ぴ:"い",ぷ:"う",ぺ:"え",ぽ:"お"};
 const SMALL={ゃ:"や",ゅ:"ゆ",ょ:"よ",ぁ:"あ",ぃ:"い",ぅ:"う",ぇ:"え",ぉ:"お",ゎ:"わ",っ:"つ"};
+const YOON=/^[きぎしじちぢにひびぴみりくぐてでふゔ][ゃゅょ]$/;
+let activeLinkRules=null;
 function kataToHira(t){let o='';for(const c of String(t||'').trim()){const code=c.charCodeAt(0);o+=(code>=0x30A1&&code<=0x30F6)?String.fromCharCode(code-0x60):c;}return o.replace(/\s+/g,'');}
 function hiraToKata(t){let o='';for(const c of String(t||'')){const code=c.charCodeAt(0);o+=(code>=0x3041&&code<=0x3096)?String.fromCharCode(code+0x60):c;}return o;}
 function norm(t){return kataToHira(t).replace(/[ 　]/g,'').toLowerCase();}
 /** カタカナモード時にひらがな→カタカナに変換して返す（表示専用） */
 function displayStr(t){ return ST.charMode==='katakana' ? hiraToKata(String(t||'')) : String(t||''); }
-function firstChar(r){for(const c of norm(r)){if(/^[、。！？「」（）]$/.test(c))continue;return SMALL[c]||c;}return '';}
+function firstChar(r,exactYoon=activeLinkRules?.exactYoon){
+  const s=norm(r).replace(/^[、。！？「」（）]+/,'');
+  const pair=s.slice(0,2);
+  if(exactYoon&&YOON.test(pair))return pair;
+  return SMALL[s[0]]||s[0]||'';
+}
 // 長音の直前の小文字も普通の文字に直してから母音を求める。接続判定と説明表示で共用。
 function longVowel(c){return VOWEL_MAP[SMALL[c]||c]||'';}
-function lastChar(r){const s=norm(r);if(!s)return '';if(s.endsWith('ー')){const l=s.slice(0,-1).slice(-1);return longVowel(l)||SMALL[l]||l||'';}const l=s.slice(-1);return SMALL[l]||l||'';}
+function lastChar(r){
+  const s=norm(r),ending=s.replace(/ー+$/,'');
+  const last=ending.slice(-1);
+  if(s!==ending&&activeLinkRules?.longMark!=='previous'){
+    const vowel=longVowel(last);
+    if(vowel)return vowel;
+  }
+  const pair=ending.slice(-2);
+  if(activeLinkRules?.exactYoon&&YOON.test(pair))return pair;
+  return SMALL[last]||last;
+}
 function isEndWord(r){return norm(r).endsWith('ん');}
 
 function escH(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
@@ -2011,10 +2059,12 @@ function initBuiltinList(){
 }
 
 
-function poolHead(){return ST.tail || dictionary.heads(ST.level,ST.cpuGenres)[0] || '';}
+// Delivery shards use a single initial kana, even for two-kana connections.
+function poolHead(){return ST.tail[0] || dictionary.heads(ST.level,ST.cpuGenres)[0] || '';}
 function getPool(prepared){
   const head=poolHead();
-  const rows=[...(prepared||dictionary.poolRows(head,ST.level,ST.cpuGenres)),...dictionary.learned.values()].filter(r=>firstChar(r.reading)===head);
+  const rows=[...(prepared||dictionary.poolRows(head,ST.level,ST.cpuGenres)),...dictionary.learned.values()]
+    .filter(r=>ST.tail?firstChar(r.reading)===ST.tail:firstChar(r.reading,false)===head);
   return rows.map(r=>{
     const indices=r.words.map((w,i)=>({i,level:r.meaningLevels?.[i]||r.level||4,genre:r.genres?.[i] || ShiritoriVocabulary.category(w,r.meanings[i],r.imagequeries[i]?.ja)}))
       .filter(x=>x.level<=ST.level&&ST.cpuGenres.includes(x.genre)).map(x=>x.i);
@@ -2873,6 +2923,8 @@ function syncSettingsUI(){
   ShiritoriSpeech.syncOptionsUI();
   WordHandwritingUI.sync();
   initSettingsTabs();syncCpuGenreUI();
+  document.getElementById('longMarkRule').value=ST.linkRules.longMark;
+  document.getElementById('yoonRule').value=ST.linkRules.exactYoon?'exact':'large';
   document.getElementById('togSkipLink').classList.toggle('on',ST.skipLinkAnimation);
   document.getElementById('togSkipLink').setAttribute('aria-pressed',String(ST.skipLinkAnimation));
   syncImagePolicyUI();
@@ -2917,7 +2969,7 @@ function setLevel(lv,btn){
 }
 let settingsTab='words';
 function initSettingsTabs(){
-  const groups=['input','words','input','input','effects','effects','words','words','images','admin','admin','admin','admin'];
+  const groups=['input','words','words','input','input','effects','effects','words','words','images','admin','admin','admin','admin'];
   document.querySelectorAll('#pageSettings .set-wrap > .set-sec').forEach((s,i)=>s.dataset.settingsGroup=groups[i]||'admin');
   setSettingsTab(settingsTab);
 }
@@ -2925,6 +2977,14 @@ function setSettingsTab(name){
   settingsTab=name;
   document.querySelectorAll('[data-settings-tab]').forEach(b=>{b.classList.toggle('active',b.dataset.settingsTab===name);b.setAttribute('aria-pressed',String(b.dataset.settingsTab===name));});
   document.querySelectorAll('[data-settings-group]').forEach(s=>s.hidden=s.dataset.settingsGroup!==name);
+}
+function setLinkRules(){
+  ST.linkRules={
+    longMark:document.getElementById('longMarkRule').value,
+    exactYoon:document.getElementById('yoonRule').value==='exact',
+  };
+  if(!ST.history.length)activeLinkRules=ST.linkRules;
+  saveSettings();
 }
 async function setJapanPlaces(enabled){
   if(ST.packBusy||ST.cpuBusy)return;
@@ -3483,10 +3543,8 @@ async function renderCandidates(){
   try{prepared=await dictionary.prepare(poolHead(),ST.level,[...ST.cpuGenres]);}
   catch{if(revision===candidateRevision)pills.textContent='ことばを よみこめませんでした。もういちど ためしてね。';return;}
   if(revision!==candidateRevision||round!==ST.round)return;
-  const pool=getPool(prepared).filter(r=>
-    !ST.used.has(norm(r.reading))&&
-    (!ST.tail||firstChar(r.reading)===ST.tail)
-  ).sort(ShiritoriVocabulary.compareGeneral).slice(0,12);
+  const pool=getPool(prepared).filter(r=>!ST.used.has(norm(r.reading)))
+    .sort(ShiritoriVocabulary.compareGeneral).slice(0,12);
   const el=document.getElementById('candPills');
   el.innerHTML='';
   if(!pool.length){
@@ -3520,7 +3578,14 @@ function renderLinks(animate=false){
     node.className='link-node'+(item.speaker==='CPU'?' cpu':'');
     node.setAttribute('aria-label',displayStr(item.reading)+'、'+(item.playerName||item.speaker)+'、せつめいをみる');
     if(item.playerColor)node.style.borderColor=item.playerColor;
-    node.innerHTML='<div class="link-who">'+escH(item.playerName || item.speaker)+'</div><div class="link-reading">'+[...displayStr(item.reading)].map((c,j,a)=>'<span class="link-char'+(j===0||j===a.length-1?' edge':'')+'">'+escH(c)+'</span>').join('')+'</div>';
+    const headLength=firstChar(item.reading).length;
+    const tailEnd=activeLinkRules?.longMark==='previous'?item.reading.replace(/ー+$/,'').length:item.reading.length;
+    const tailStart=tailEnd-Math.max(1,item.tailAfter.length);
+    const letters=[...displayStr(item.reading)].map((c,j)=>{
+      const edge=j<headLength||(j>=tailStart&&j<tailEnd);
+      return '<span class="link-char'+(edge?' edge':'')+'">'+escH(c)+'</span>';
+    }).join('');
+    node.innerHTML='<div class="link-who">'+escH(item.playerName || item.speaker)+'</div><div class="link-reading">'+letters+'</div>';
     node.onclick=()=>{showDetail(item.reading,item.row);if(isMobile())switchMobTab('right');};
     track.appendChild(node);nodes.push(node);
   });
@@ -3714,7 +3779,7 @@ async function submitWord(){
   if(/[^ぁ-ゖー]/.test(n)){setStatus('error','ひらがなだけつかえます。','');shakeInput();ST.cpuBusy=false;updateWordBox(ST.currentInput);return;}
   if(ST.used.has(n)){setStatus('error','おなじことばはもうつかえません。','');shakeInput();ST.cpuBusy=false;updateWordBox(ST.currentInput);return;}
   if(!wlRow&&ST.suggestionBypass!==n){
-    const suggestions=ShiritoriVocabulary.suggestions(n,ST.whitelist,{tail:ST.tail,used:ST.used,level:ST.level});
+    const suggestions=ShiritoriVocabulary.suggestions(n,ST.whitelist,{tail:ST.tail,used:ST.used,level:ST.level,head:firstChar});
     if(suggestions.length){
       setStatus('ready','にている ことばが みつかりました。','よみかたを たしかめてね。');
       try{
@@ -3865,13 +3930,13 @@ function dictionaryError(round,retry){
 async function cpuChoose(){
   const round=ST.round,level=ST.level,genres=[...ST.cpuGenres];
   const heads=dictionary.heads(level,genres);
-  const head=ST.tail || heads[Math.floor(Math.random()*heads.length)] || '';
+  const head=ST.tail?poolHead():heads[Math.floor(Math.random()*heads.length)]||'';
   try{
     const rows=await dictionary.prepare(head,level,genres);
     if(round!==ST.round)return undefined;
     if(level!==ST.level||JSON.stringify(genres)!==JSON.stringify(ST.cpuGenres))return cpuChoose();
     // Use this request's rows even if another hints request finishes later.
-    const available=[...rows,...dictionary.learned.values()].filter(r=>firstChar(r.reading)===head).map(r=>{
+    const available=[...rows,...dictionary.learned.values()].filter(r=>firstChar(r.reading,false)===head).map(r=>{
       const indices=r.words.map((w,i)=>({i,level:r.meaningLevels?.[i]||r.level||4,genre:r.genres?.[i]||ShiritoriVocabulary.category(w,r.meanings[i],r.imagequeries[i]?.ja)}))
         .filter(x=>x.level<=level&&genres.includes(x.genre)).map(x=>x.i);
       return indices.length?ShiritoriVocabulary.project(r,indices):null;
@@ -3928,6 +3993,7 @@ function resetGame(announce=true){
   clearWordSuggestions();ST.suggestionBypass=null;
   robotLink.cancel();lastLinkAnimationKey='';
   ST.round++;
+  activeLinkRules=ST.linkRules;
   window.speechSynthesis?.cancel();
   if(finishSpeech)finishSpeech();
   clearInterval(ST.homoTimer);ST.homoTimer=null;

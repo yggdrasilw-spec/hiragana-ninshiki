@@ -59,11 +59,11 @@
     }
     return d[a.length][b.length];
   }
-  function suggestions(input,rows,{tail='',used=new Set(),level=5}={}){
+  function suggestions(input,rows,{tail='',used=new Set(),level=5,head=reading=>reading[0]}={}){
     if(input.length<2||input.length>30)return [];
     const kanaKey=s=>s.normalize('NFD').replace(/[\u3099\u309a]/g,'').replace(/[ぁぃぅぇぉゃゅょっゎ]/g,c=>({'ぁ':'あ','ぃ':'い','ぅ':'う','ぇ':'え','ぉ':'お','ゃ':'や','ゅ':'ゆ','ょ':'よ','っ':'つ','ゎ':'わ'}[c]));
     const rank=reading=>(kanaKey(input)===kanaKey(reading)?0:1)+(input[0]===reading[0]?0:0.5)+(input.length===reading.length?0:0.25);
-    return rows.filter(r=>!used.has(r.reading)&&(!tail||r.reading[0]===tail)&&Math.abs(r.reading.length-input.length)<=1)
+    return rows.filter(r=>!used.has(r.reading)&&(!tail||head(r.reading)===tail)&&Math.abs(r.reading.length-input.length)<=1)
       .map(row=>({row,distance:distance(input,row.reading)})).filter(x=>x.distance===1)
       .sort((a,b)=>rank(a.row.reading)-rank(b.row.reading)||(a.row.level>level)-(b.row.level>level)||a.row.level-b.row.level||a.row.reading.localeCompare(b.row.reading,'ja'))
       .slice(0,3).map(x=>x.row);
