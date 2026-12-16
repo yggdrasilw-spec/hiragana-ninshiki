@@ -41,6 +41,7 @@ const ShiritoriPlayers = (()=>{
   }
   function open(){
     $('playerCount').value=config.count;$('includeCpu').checked=config.cpu;$('playRule').value=config.mode;
+    $('playerVersusRule').textContent=ST.linkRules.allowNLink?'たいせん：「ん」からも つなげるよ。ギブアップで おやすみ。最後の１人が勝ち。':'たいせん：「ん」・ギブアップで おやすみ。最後の１人が勝ち。';
     $('playerNames').replaceChildren();names();$('playerSetup').showModal();
   }
   function apply(){
@@ -48,7 +49,7 @@ const ShiritoriPlayers = (()=>{
     config.names=[...$('playerNames').querySelectorAll('input')].map((e,i)=>e.value.trim()||`プレイヤー${i+1}`);
     if(config.count===1&&!config.cpu)config.mode='coop';
     persist();$('playerSetup').close();showPage('game');resetGame();
-    setStatus('ready',`${current().name}さんから はじめよう。`,config.mode==='coop'?'みんなで 何語 つながるかな？':'「ん」・ギブアップで おやすみ。最後の１人が勝ち。');
+    setStatus('ready',`${current().name}さんから はじめよう。`,config.mode==='coop'?'みんなで 何語 つながるかな？':nLinkHint());
   }
   function reset(){
     $('handoff').close();waiting=false;index=0;result='';

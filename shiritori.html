@@ -1416,7 +1416,14 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
               <option value="exact">２文字をそろえる（きんぎょ → ぎょうざ）</option>
             </select>
           </label>
+          <label>さいごが「ん」のとき
+            <select id="nLinkRule" aria-describedby="nLinkHelp" onchange="setLinkRules()">
+              <option value="end">そこで おしまい</option>
+              <option value="continue">「ん」から つなぐ（みかん → ンジャメナ）</option>
+            </select>
+          </label>
         </div>
+        <p class="image-policy-help" id="nLinkHelp">CPUやヒントに「ンジャメナ」を出すには、むずかしさを「すべて」にして、ジャンルの「地名・国」をえらんでね。</p>
         <p class="image-policy-help">ゲームの とちゅうで かえたときは、つぎの ゲームから つかいます。</p>
       </div>
     </div>
@@ -1537,7 +1544,7 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
         <div class="toggle-row">
           <div>
             <span class="toggle-lbl">CPUが「ん」でおわることばをつかう</span>
-            <div class="set-label" style="font-size:11px;margin-top:3px;line-height:1.5">ONにすると、CPUはたくさんことばをつかうほど うっかり「ん」でおわることばを えらびやすくなります。</div>
+            <div class="set-label" style="font-size:11px;margin-top:3px;line-height:1.5">「ん」で おしまいに するルールで、CPUが うっかり「ん」でおわることばを えらぶことがあります。</div>
           </div>
           <button class="toggle" id="togCpuN" onclick="toggleCpuN()"></button>
         </div>
@@ -1655,7 +1662,7 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
 <label>人間の人数 <select id="playerCount"><option value="1">1人</option><option value="2">2人</option><option value="3">3人</option><option value="4">4人</option><option value="5">5人</option><option value="6">6人</option></select></label>
 <label>CPUも さんかする <input id="includeCpu" type="checkbox" checked></label>
 <label>あそびかた <select id="playRule"><option value="versus">たいせん</option><option value="coop">みんなで つなぐ</option></select></label>
-<p>たいせん：「ん」・ギブアップで おやすみ。最後の１人が勝ち。<br>みんなで つなぐ：ミスは直せるよ。パスしてもOK。<br>人間１人・CPUなしでは「みんなで つなぐ」になります。</p>
+<p><span id="playerVersusRule">たいせん：「ん」・ギブアップで おやすみ。最後の１人が勝ち。</span><br>みんなで つなぐ：ミスは直せるよ。パスしてもOK。<br>人間１人・CPUなしでは「みんなで つなぐ」になります。</p>
 <div id="playerNames"></div><p>はじめると、今のゲームのきろくはリセットされます。</p>
 <div class="dialog-actions"><button type="submit" class="primary">このメンバーで はじめる</button><button type="button" id="cancelPlayers">もどる</button></div>
 </form></dialog>
@@ -1664,7 +1671,7 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
 <button id="takeTurn" class="primary" type="button">うけとったら はじめる</button>
 <div class="dialog-actions"><button id="restartPlayers" type="button">さいしょから</button></div></dialog>
 <script src="shiritori-speech.js?v=20261029voice-options"></script>
-<script src="shiritori-players.js?v=20261028delivery"></script>
+<script src="shiritori-players.js?v=20261217-n-link"></script>
 <script src="shiritori-keyboard-guide.js?v=20261019cpu-backspace"></script>
 <script src="shiritori-assets.js?v=20261018"></script>
 <script src="shiritori-image-policy.js?v=20261014"></script>
@@ -1791,7 +1798,7 @@ const ST = {
   pendingUnknownLogs: [],
   cpuAllowN: false,      // CPUが「ん」で終わる語を使いうるか
   dziRule: false,        // 「ぢ」→「じ」つなぎルール
-  linkRules:{longMark:'vowel',exactYoon:false},
+  linkRules:{longMark:'vowel',exactYoon:false,allowNLink:false},
   showHints: false,      // 右下の「つかえることば」ヒント表示（初回起動時OFF）
   imagePolicy: ShiritoriImagePolicy.normalize(null),
 };
@@ -1860,6 +1867,7 @@ function loadSettings(){
     ST.linkRules={
       longMark:s.linkRules?.longMark==='previous'?'previous':'vowel',
       exactYoon:s.linkRules?.exactYoon===true,
+      allowNLink:s.linkRules?.allowNLink===true,
     };
     if(!ST.history.length) activeLinkRules=ST.linkRules;
     if(s.showHints!=null) ST.showHints = s.showHints;
@@ -1928,7 +1936,10 @@ function lastChar(r){
   if(activeLinkRules?.exactYoon&&YOON.test(pair))return pair;
   return SMALL[last]||last;
 }
-function isEndWord(r){return norm(r).endsWith('ん');}
+function isEndWord(r){return !activeLinkRules?.allowNLink&&norm(r).endsWith('ん');}
+function nLinkHint(){
+  return isEndWord('ん')?'「ん」でおわるとゲームしゅうりょうです。':'「ん」でおわったら、「ん」から つなごう。';
+}
 
 function escH(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 
@@ -2925,6 +2936,7 @@ function syncSettingsUI(){
   initSettingsTabs();syncCpuGenreUI();
   document.getElementById('longMarkRule').value=ST.linkRules.longMark;
   document.getElementById('yoonRule').value=ST.linkRules.exactYoon?'exact':'large';
+  document.getElementById('nLinkRule').value=ST.linkRules.allowNLink?'continue':'end';
   document.getElementById('togSkipLink').classList.toggle('on',ST.skipLinkAnimation);
   document.getElementById('togSkipLink').setAttribute('aria-pressed',String(ST.skipLinkAnimation));
   syncImagePolicyUI();
@@ -2942,8 +2954,7 @@ function syncSettingsUI(){
   document.getElementById('togVoice').classList.toggle('on',ST.voice);
   syncAudioVolumeUI();
   // cpu-n toggle
-  const togCpuN = document.getElementById('togCpuN');
-  if(togCpuN) togCpuN.classList.toggle('on', ST.cpuAllowN);
+  syncCpuNUI();
   // dzi rule toggle
   const togDzi = document.getElementById('togDziRule');
   if(togDzi) togDzi.classList.toggle('on', ST.dziRule);
@@ -2982,8 +2993,14 @@ function setLinkRules(){
   ST.linkRules={
     longMark:document.getElementById('longMarkRule').value,
     exactYoon:document.getElementById('yoonRule').value==='exact',
+    allowNLink:document.getElementById('nLinkRule').value==='continue',
   };
-  if(!ST.history.length)activeLinkRules=ST.linkRules;
+  if(!ST.history.length){
+    activeLinkRules=ST.linkRules;
+    if(!ST.cpuBusy&&!ST.gameOver)document.getElementById('scSub').textContent=nLinkHint();
+    updateWordBox(ST.currentInput);
+  }
+  syncCpuNUI();
   saveSettings();
 }
 async function setJapanPlaces(enabled){
@@ -3060,10 +3077,15 @@ function toggleVolumeFromTitle(ev){
   ev.stopPropagation();
   toggleVoice();
 }
+function syncCpuNUI(){
+  const button=document.getElementById('togCpuN');
+  button.disabled=ST.linkRules.allowNLink;
+  button.classList.toggle('on', ST.cpuAllowN&&!button.disabled);
+}
 function toggleCpuN(){
   ST.cpuAllowN = !ST.cpuAllowN;
   saveSettings();
-  document.getElementById('togCpuN').classList.toggle('on', ST.cpuAllowN);
+  syncCpuNUI();
 }
 function toggleDziRule(){
   ST.dziRule = !ST.dziRule;
@@ -4019,7 +4041,7 @@ function resetGame(announce=true){
   document.getElementById('detImgBox').innerHTML='<div class="img-ph">🖼️</div>';
   document.getElementById('detContent').innerHTML='<div class="det-empty">ことばをかくと、ここにせつめいがでます！</div>';
   ShiritoriKeyboardGuide.clear();ShiritoriPlayers.reset();
-  if(announce)setStatus('ready','さいしょのことばをかいてみよう！',ShiritoriPlayers.enabled()?'上の順番で ことばを つなげよう。':'「ん」でおわるとゲームしゅうりょうです。');
+  if(announce)setStatus('ready','さいしょのことばをかいてみよう！',ShiritoriPlayers.enabled()?'上の順番で ことばを つなげよう。':nLinkHint());
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -4262,6 +4284,7 @@ async function launchGame(choosePlayers=false){
 ═══════════════════════════════════════════════════════════ */
 async function boot(){
   loadSettings();
+  document.getElementById('scSub').textContent=nLinkHint();
   ShiritoriKeyboardGuide.init();ShiritoriPlayers.init();
   WordHandwritingUI.sync();
   LABELS = ST.charMode === 'katakana' ? LABELS_KATAKANA : LABELS_HIRAGANA;
