@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "passed": true,
+  "method": "magenta-grid-full-color-v7",
+  "sourceSha256": "a18464fe3a8661d89aaec294804153b451432b91c2b302766f83f7b28c6bd7ff",
+  "sourceSize": [
+    1254,
+    1254
+  ],
+  "columns": 4,
+  "rows": 4,
+  "columnBands": [
+    [
+      0,
+      5
+    ],
+    [
+      312,
+      318
+    ],
+    [
+      623,
+      631
+    ],
+    [
+      935,
+      944
+    ],
+    [
+      1247,
+      1254
+    ]
+  ],
+  "rowBands": [
+    [
+      0,
+      10
+    ],
+    [
+      310,
+      317
+    ],
+    [
+      623,
+      630
+    ],
+    [
+      935,
+      943
+    ],
+    [
+      1247,
+      1254
+    ]
+  ],
+  "tiles": [
+    {
+      "tileIndex": 1,
+      "cropBox": [
+        5,
+        10,
+        312,
+        310
+      ],
+      "edgeInkFraction": 0.9962449451184286,
+      "contentFraction": 0.98085776330076,
+      "file": "general1217b-word-124208.png",
+      "sha256": "97a15232608c35a85b777f0929832364d3151537eebeb51cd0f83aa05d5fa3ba"
+    },
+    {
+      "tileIndex": 2,
+      "cropBox": [
+        318,
+        10,
+        623,
+        310
+      ],
+      "edgeInkFraction": 0.8818550724637682,
+      "contentFraction": 0.9467540983606557,
+      "file": "general1217b-evidence-45-02.png",
+      "sha256": "20216f69e1834eeab841279fcbe9d176680944b17cfe1586c0e181f46ec23d9e"
+    },
+    {
+      "tileIndex": 3,
+      "cropBox": [
+        631,
+        10,
+        935,
+        310
+      ],
+      "edgeInkFraction": 0.8627177700348432,
+      "contentFraction": 0.7498026315789473,
+      "file": "general1217b-evidence-45-03.png",
+      "sha256": "1f1b0cb21dc731d896ab78625909265eb5fb38e6174af4af2a1bf7720c349089"
+    },
+    {
+      "tileIndex": 4,
+      "cropBox": [
+        944,
+        10,
+        1247,
+        310
+      ],
+      "edgeInkFraction": 0.9827225130890053,
+      "contentFraction": 0.9806930693069307,
+      "file": "general1217b-evidence-45-04.png",
+      "sha256": "e71b7ebccb338e2b808ac7a63ad11bc71a6d36f62ab79942173e145b66ffc5a7"
+    },
+    {
+      "tileIndex": 5,
+      "cropBox": [
+        5,
+        317,
+        312,
+        623
+      ],
+      "edgeInkFraction": 0.96357918810749,
+      "contentFraction": 0.9348001958655341,
+      "file": "general1217b-evidence-45-05.png",
+      "sha256": "6076115acd7a26e98bac68648924770c83a1807d1460bdad3dd18deea0236e49"
+    },
+    {
+      "tileIndex": 6,
+      "cropBox": [
+        318,
+        317,
+        623,
+        623
+      ],
+      "edgeInkFraction": 0.9065978198508319,
+      "contentFraction": 0.9664309439622844,
+      "file": "general1217b-evidence-45-06.png",
+      "sha256": "698872b199b989df5cd98bef537a1ebcbcb70b38a8209891d887ab324bce84a8"
+    },
+    {
+      "tileIndex": 7,
+      "cropBox": [
+        631,
+        317,
+        935,
+        623
+      ],
+      "edgeInkFraction": 0.8900574712643678,
+      "contentFraction": 0.9436274509803921,
+      "file": "general1217b-evidence-45-07.png",
+      "sha256": "ec3197ddcb815318fbdff071d87015b3f601f614ff51ceb7480b42a212eae101"
+    },
+    {
+      "tileIndex": 8,
+      "cropBox": [
+        944,
+        317,
+        1247,
+        623
+      ],
+      "edgeInkFraction": 0.9981577432354635,
+      "contentFraction": 0.9886214111607239,
+      "file": "general1217b-evidence-45-08.png",
+      "sha256": "2bec71424c4fa6711b82908cdd565e7f9267d19080ba72c089d673def8542e76"
+    },
+    {
+      "tileIndex": 9,
+      "cropBox": [
+        5,
+        630,
+        312,
+        935
+      ],
+      "edgeInkFraction": 0.9929553264604811,
+      "contentFraction": 0.9664014524483366,
+      "file": "general1217b-evidence-45-09.png",
+      "sha256": "57c90f4a03320698a100fbbb7da4e3957184383df73d0e1b0e860e2fc500aca5"
+    },
+    {
+      "tileIndex": 10,
+      "cropBox": [
+        318,
+        630,
+        623,
+        935
+      ],
+      "edgeInkFraction": 0.9598275862068966,
+      "contentFraction": 0.9542166084385918,
+      "file": "general1217b-evidence-45-10.png",
+      "sha256": "fa76d45e412782e851ebc057f7ec0d585ff022225bb0af6f8f28b142269fabb9"
+    },
+    {
+      "tileIndex": 11,
+      "cropBox": [
+        631,
+        630,
+        935,
+        935
+      ],
+      "edgeInkFraction": 0.844041450777202,
+      "contentFraction": 0.9064495254529767,
+      "file": "general1217b-evidence-45-11.png",
+      "sha256": "01627b8e126c2f199cf88e37c3025d38f43c05c1f0ddb70048dbb178264b0de8"
+    },
+    {
+      "tileIndex": 12,
+      "cropBox": [
+        944,
+        630,
+        1247,
+        935
+      ],
+      "edgeInkFraction": 0.9562283737024222,
+      "contentFraction": 0.9745928691229778,
+      "file": "general1217b-evidence-45-12.png",
+      "sha256": "a0f33eb833025890ea651444ba8b3e5ac42838c0496bda363a53426089b239f8"
+    },
+    {
+      "tileIndex": 13,
+      "cropBox": [
+        5,
+        943,
+        312,
+        1247
+      ],
+      "edgeInkFraction": 0.9934595524956971,
+      "contentFraction": 0.9919423967083834,
+      "file": "general1217b-evidence-45-13.png",
+      "sha256": "923b70c4d87a4e29f117f04fdeb378f1f89b6ae9d282c02d3ba098e090ddd1cc"
+    },
+    {
+      "tileIndex": 14,
+      "cropBox": [
+        318,
+        943,
+        623,
+        1247
+      ],
+      "edgeInkFraction": 0.9907887161773172,
+      "contentFraction": 0.9857959447799828,
+      "file": "general1217b-evidence-45-14.png",
+      "sha256": "07257953e39d7b5c4bb47a71ecb162498d9296555a6c57ba6ef0179fef5177f9"
+    },
+    {
+      "tileIndex": 15,
+      "cropBox": [
+        631,
+        943,
+        935,
+        1247
+      ],
+      "edgeInkFraction": 0.9969434832756632,
+      "contentFraction": 0.9905752250692521,
+      "file": "general1217b-evidence-45-15.png",
+      "sha256": "058d4000cdd7280fbe59d14258595a84507e043142c830f2c8a5be8d73515b4c"
+    },
+    {
+      "tileIndex": 16,
+      "cropBox": [
+        944,
+        943,
+        1247,
+        1247
+      ],
+      "edgeInkFraction": 0.8880415944540728,
+      "contentFraction": 0.8607456140350878,
+      "file": "general1217b-evidence-45-16.png",
+      "sha256": "6aa098d882b8baf5c47010a49336a1832f24403ef3ac4be8fe048fca671a9361"
+    }
+  ]
+}
