@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "passed": true,
+  "method": "magenta-grid-full-color-v7",
+  "sourceSha256": "b32abcad7e3b51f1ac056404df8899011642266ddaf02d16f21244973b0827b4",
+  "sourceSize": [
+    1254,
+    1254
+  ],
+  "columns": 4,
+  "rows": 4,
+  "columnBands": [
+    [
+      0,
+      6
+    ],
+    [
+      309,
+      318
+    ],
+    [
+      621,
+      630
+    ],
+    [
+      936,
+      942
+    ],
+    [
+      1246,
+      1254
+    ]
+  ],
+  "rowBands": [
+    [
+      0,
+      5
+    ],
+    [
+      311,
+      318
+    ],
+    [
+      620,
+      632
+    ],
+    [
+      936,
+      942
+    ],
+    [
+      1246,
+      1254
+    ]
+  ],
+  "tiles": [
+    {
+      "tileIndex": 1,
+      "cropBox": [
+        6,
+        5,
+        309,
+        311
+      ],
+      "edgeInkFraction": 0.009959700633275764,
+      "contentFraction": 0.2489268534696607,
+      "file": "local-only-1218i-20-1.png",
+      "sha256": "efcaa5e0fc37b16ccb6c25a72e66d55bfa19955f86ddea615a01cca67795a556"
+    },
+    {
+      "tileIndex": 2,
+      "cropBox": [
+        318,
+        5,
+        621,
+        311
+      ],
+      "edgeInkFraction": 0.4301669545192861,
+      "contentFraction": 0.6968549796156086,
+      "file": "general1218i-word-71202.png",
+      "sha256": "f39be21aa56998873bcd5650ab980e3935acb2cfd21e35c97a09668a38fca426"
+    },
+    {
+      "tileIndex": 3,
+      "cropBox": [
+        630,
+        5,
+        936,
+        311
+      ],
+      "edgeInkFraction": 0.07130584192439862,
+      "contentFraction": 0.5761459267802982,
+      "file": "general1218i-word-85621.png",
+      "sha256": "8e3241be416890218d826c7b4bccb993a06ccde3867c521488d76e4a722b3273"
+    },
+    {
+      "tileIndex": 4,
+      "cropBox": [
+        942,
+        5,
+        1246,
+        311
+      ],
+      "edgeInkFraction": 0.28120689655172415,
+      "contentFraction": 0.46153680770553834,
+      "file": "general1218i-word-91249.png",
+      "sha256": "6823579503b5d6eb0d3de9835ee0533777ce6756c26809de842184fb7317458c"
+    },
+    {
+      "tileIndex": 5,
+      "cropBox": [
+        6,
+        318,
+        309,
+        620
+      ],
+      "edgeInkFraction": 0.7868985507246377,
+      "contentFraction": 0.95939064105086,
+      "file": "general1218i-word-119738.png",
+      "sha256": "1bc30b3de0857e2604a210c2f61dc9ab1ddfe910134b9b26d572f645e6f926c9"
+    },
+    {
+      "tileIndex": 6,
+      "cropBox": [
+        318,
+        318,
+        621,
+        620
+      ],
+      "edgeInkFraction": 0.38214492753623186,
+      "contentFraction": 0.5645859287915547,
+      "file": "general1218i-word-120357.png",
+      "sha256": "04414d0663aa4735c58d3bc0c9c5cd69cf0d11b1b1cce732590cc7aebfa32383"
+    },
+    {
+      "tileIndex": 7,
+      "cropBox": [
+        630,
+        318,
+        936,
+        620
+      ],
+      "edgeInkFraction": 0.3004613610149942,
+      "contentFraction": 0.4321408475089815,
+      "file": "general1218i-word-120515.png",
+      "sha256": "20c3b685342610031f867a018d0fd3b12904e6e7db24f1dfdebf408eda38d96f"
+    },
+    {
+      "tileIndex": 8,
+      "cropBox": [
+        942,
+        318,
+        1246,
+        620
+      ],
+      "edgeInkFraction": 0.28449074074074077,
+      "contentFraction": 0.41107528755663997,
+      "file": "general1218i-word-120763.png",
+      "sha256": "c33c580cf813b837e043155f28e188438de985b9528b34bd9210842b79295333"
+    },
+    {
+      "tileIndex": 9,
+      "cropBox": [
+        6,
+        632,
+        309,
+        936
+      ],
+      "edgeInkFraction": 0.25291738879260545,
+      "contentFraction": 0.5741705749522321,
+      "file": "general1218i-word-120960.png",
+      "sha256": "b25c411d2c9c0fb8361ad70a7eebaca58f63b61f71d7310b19a4c9be2ca6e7a4"
+    },
+    {
+      "tileIndex": 10,
+      "cropBox": [
+        318,
+        632,
+        621,
+        936
+      ],
+      "edgeInkFraction": 0.3200462160600809,
+      "contentFraction": 0.5241988014590933,
+      "file": "general1218i-word-121042.png",
+      "sha256": "c73e89129e553d12d2e68b9288fc06b9bd308a5acc091861219256c240928376"
+    },
+    {
+      "tileIndex": 11,
+      "cropBox": [
+        630,
+        632,
+        936,
+        936
+      ],
+      "edgeInkFraction": 0.4242528735632184,
+      "contentFraction": 0.7357778637770898,
+      "file": "local-only-1218i-20-11.png",
+      "sha256": "51746a71d8692cc387ca24dee3121ec0f7237ff59978d3cc09ddb4a868c7c56c"
+    },
+    {
+      "tileIndex": 12,
+      "cropBox": [
+        942,
+        632,
+        1246,
+        936
+      ],
+      "edgeInkFraction": 0.182641291810842,
+      "contentFraction": 0.5429362880886427,
+      "file": "general1218i-word-122307.png",
+      "sha256": "37de1572a8d48cd9fce5c0af61d47f34aa9ef8d3e7076870d35ad3030b932475"
+    },
+    {
+      "tileIndex": 13,
+      "cropBox": [
+        6,
+        942,
+        309,
+        1246
+      ],
+      "edgeInkFraction": 0.740265742345465,
+      "contentFraction": 0.9489860170227549,
+      "file": "general1218i-word-23397.png",
+      "sha256": "4edc770682d842207090b1289c6040c45636311465713bb0e8dc7ba6ef481885"
+    },
+    {
+      "tileIndex": 14,
+      "cropBox": [
+        318,
+        942,
+        621,
+        1246
+      ],
+      "edgeInkFraction": 0.7303292894280763,
+      "contentFraction": 0.9313227375369116,
+      "file": "general1218i-word-26110.png",
+      "sha256": "212b72c34846649a33e162ea316452b251d746af39334b55aedd61756603737d"
+    },
+    {
+      "tileIndex": 15,
+      "cropBox": [
+        630,
+        942,
+        936,
+        1246
+      ],
+      "edgeInkFraction": 0.017816091954022988,
+      "contentFraction": 0.23570261437908496,
+      "file": "local-only-1218i-20-15.png",
+      "sha256": "39129720b0a8568bdf8f0b9604b5cdd8b50fe1718e3973a3c0b4d66e9512d91d"
+    },
+    {
+      "tileIndex": 16,
+      "cropBox": [
+        942,
+        942,
+        1246,
+        1246
+      ],
+      "edgeInkFraction": 0.0,
+      "contentFraction": 0.29914733379501385,
+      "file": "local-only-1218i-20-16.png",
+      "sha256": "98a74700adae8e5d04984c1ee343db2c1de0aee1e77a82093a291cc173ad35ed"
+    }
+  ]
+}
