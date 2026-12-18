@@ -1,6 +1,7 @@
 """Apply the second user review; preserve a reversible, hashed history and current row IDs."""
 import csv,hashlib,json,sys
 from pathlib import Path
+from shiritori_history import write_history
 from shiritori_manifest import read_manifest, write_manifest
 from PIL import Image,ImageOps
 ROOT=Path(__file__).resolve().parent.parent
@@ -93,7 +94,7 @@ ledger={'date':plan['date'],'sourceRows':len(before),'currentRows':len(current),
 def line(r):return ','.join(r[k] for k in heads)
 history.append({'type':'vocabulary-corrections','batch':'data/corrections/round2/plan.json','beforeSha256':before_hash,'afterSha256':after_hash,
  'sourceRows':len(before),'currentOriginalIds':origins,'changes':[{'originalId':c['originalId'],'before':line(c['before']),**({'after':line(c['after'])} if c['after'] else {})} for c in changes]})
-write(historypath,history);write(DIR/'ledger.json',ledger);write_manifest(ROOT/'assets/shiritori/manifest.json', manifest);write(ROOT/'data/image-coverage/review-2026-10-10.json',newcoverage)
+write_history(historypath, history);write(DIR/'ledger.json',ledger);write_manifest(ROOT/'assets/shiritori/manifest.json', manifest);write(ROOT/'data/image-coverage/review-2026-10-10.json',newcoverage)
 # This selection plan explicitly uses live IDs; historical batches and reviews remain historical.
 p=ROOT/'data/image-coverage/additional-plan-2026-10-11.json';additional=read(p)
 for group in additional['batches']:

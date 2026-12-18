@@ -1,6 +1,7 @@
 """Record the pre-publication correction of a confused regional food name."""
 import csv,hashlib,io,json
 from pathlib import Path
+from shiritori_history import write_history
 from shiritori_manifest import read_manifest, write_manifest
 ROOT=Path(__file__).resolve().parents[1];NAME='2026-10-15-expansion512d'
 OUT=ROOT/'data/image-coverage'/NAME;DATA=ROOT/'data/dictionary-imports'
@@ -19,7 +20,7 @@ history=read(DATA/'history.json');assert history[-1]['afterSha256']==sha(before)
 reason='新潟の「イタリアン」（焼きそばにソースをかける料理）との混同を除去。名古屋の提供店の説明と照合。生成画像はケチャップ系スパゲッティの提供例として確認。'
 change=dict(originalId=id,before=old,after=lines[id],reason=reason,sources=[url,'https://www.kagome.co.jp/products/recipe/Z6507/'])
 history.append(dict(type='vocabulary-corrections',batch=f'data/corrections/{NAME}.json',beforeSha256=sha(before),afterSha256=sha(after),sourceRows=len(lines)-1,currentOriginalIds=list(range(1,len(lines))),changes=[change]))
-(ROOT/'whitelist.csv').write_bytes(after.encode('utf-8'));save(DATA/'history.json',history)
+(ROOT/'whitelist.csv').write_bytes(after.encode('utf-8'));write_history(DATA/'history.json', history)
 save(ROOT/'data/corrections'/f'{NAME}.json',dict(date='2026-10-16',changes=[change]))
 for path,key in [(OUT/'plan.json','items'),(DATA/(NAME+'.review.json'),None),(ROOT/'data/image-coverage/review-2026-10-10.json',None)]:
  data=read(path);items=data[key] if key else data

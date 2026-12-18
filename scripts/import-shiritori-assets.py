@@ -13,6 +13,7 @@ import re
 import hashlib
 import importlib.util
 from pathlib import Path
+from shiritori_history import write_history
 from shiritori_manifest import read_manifest, write_manifest
 
 from PIL import Image
@@ -169,5 +170,5 @@ if pending:
                               if before != after],
         })
         history_path.parent.mkdir(parents=True, exist_ok=True)
-        history_path.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        write_history(history_path, history)
 print(f"Imported {len(pending)} assets; total {len(manifest['assets'])}")

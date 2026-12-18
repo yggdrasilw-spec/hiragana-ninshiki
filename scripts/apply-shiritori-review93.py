@@ -2,6 +2,7 @@
 import csv, hashlib, json, shutil, sys
 from collections import defaultdict
 from pathlib import Path
+from shiritori_history import write_history
 from shiritori_manifest import read_manifest, write_manifest
 from PIL import Image, ImageOps
 ROOT=Path(__file__).resolve().parent.parent
@@ -129,5 +130,5 @@ historypath=ROOT/'data/dictionary-imports/history.json';history=read(historypath
 assert history[-1]['afterSha256']==plan['beforeSha256']
 history.append(dict(type='reviewed-corrections',ledger=str(ledgerpath.relative_to(ROOT)),beforeSha256=ledger['beforeSha256'],afterSha256=ledger['afterSha256'],
     sourceRows=len(before),currentRows=len(current),currentBeforeIds=origins,changes=changes))
-write(ledgerpath,ledger);write(historypath,history);write_manifest(ROOT/'assets/shiritori/manifest.json', manifest);write(ROOT/'data/image-coverage/review-2026-10-10.json',newcoverage)
+write(ledgerpath,ledger);write_history(historypath, history);write_manifest(ROOT/'assets/shiritori/manifest.json', manifest);write(ROOT/'data/image-coverage/review-2026-10-10.json',newcoverage)
 print(json.dumps(dict(rows=len(current),orders=len(plan['requests']),modifiedRows=len(changes),images=len(changedimages),deleted=len(removed)),ensure_ascii=False))

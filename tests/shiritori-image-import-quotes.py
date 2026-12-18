@@ -7,7 +7,7 @@ with tempfile.TemporaryDirectory(prefix='shiritori-image-quotes-') as tmp:
  r=Path(tmp)
  for folder in ['scripts','assets/shiritori/sheets','data/corrections','data/dictionary-imports']:(r/folder).mkdir(parents=True,exist_ok=True)
  for p in (ROOT/'scripts').glob('crop-shiritori-grid*.py'):shutil.copy2(p,r/'scripts'/p.name)
- for name in ('import-shiritori-assets.py','shiritori_manifest.py'):shutil.copy2(ROOT/'scripts'/name,r/'scripts'/name)
+ for name in ('import-shiritori-assets.py','shiritori_manifest.py','shiritori_history.py'):shutil.copy2(ROOT/'scripts'/name,r/'scripts'/name)
  original='reading,word,meaning,imagequery,level,imagequery_en,image_asset,image_mode,image_credit\nえどうぃ,エドウィ,王/"端麗王"。959年没。,エドウィ,3,,,,\nすーぷ,スープ,野菜などを煮た汁の料理。,スープ,1,,,,\n'
  (r/'whitelist.csv').write_text(original,encoding='utf-8',newline='\n')
  (r/'assets/shiritori/manifest.json').write_text('{"assets":[]}',encoding='utf-8')
@@ -31,6 +31,8 @@ with tempfile.TemporaryDirectory(prefix='shiritori-image-quotes-') as tmp:
  actual=(r/'whitelist.csv').read_text(encoding='utf-8');assert actual.splitlines()[1]==original.splitlines()[1]
  assert actual.splitlines()[2].rsplit(',',3)[0]==original.splitlines()[2].rsplit(',',3)[0]
  history=json.loads((r/'data/dictionary-imports/history.json').read_text(encoding='utf-8'))
+ assert len(history)==1
+ assert (r/'data/dictionary-imports/history.json').read_bytes()==(json.dumps(history,ensure_ascii=False,separators=(',',':'))+'\n').encode('utf-8')
  assert [x['id'] for x in history[-1]['modifiedLines']]==[2]
  assert history[-1]['beforeSha256']==hashlib.sha256(original.encode()).hexdigest()
 print('PASS: embedded quotes and all non-image fields survive image import unchanged')

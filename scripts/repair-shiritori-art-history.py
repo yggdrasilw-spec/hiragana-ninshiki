@@ -1,6 +1,7 @@
 """Correct this intake with an append-only history entry and prepare missed works."""
 import json,csv,re,hashlib,collections,subprocess,sys
 from pathlib import Path
+from shiritori_history import write_history
 from datetime import datetime,timezone
 ROOT=Path(__file__).resolve().parents[1];SRC=ROOT/'data/dictionary-imports/art-history-sources';BASE=ROOT/'data/dictionary-imports/2026-10-28-art-history';SUP=ROOT/'data/dictionary-imports/2026-10-28-art-history-supplement'
 read=lambda p:json.loads(p.read_text(encoding='utf8'))
@@ -35,7 +36,7 @@ if changes:
  after=('\n'.join(lines)+'\n').encode('utf8')
  assert after.split(b'\n')[:read(BASE.with_suffix('.summary.json'))['baselineRows']+1]==raw.split(b'\n')[:read(BASE.with_suffix('.summary.json'))['baselineRows']+1]
  save(BASE.with_suffix('.corrections.json'),changes)
- history.append(dict(type='reviewed-corrections',batch='data/dictionary-imports/2026-10-28-art-history.corrections.json',sourceRows=len(rows),currentRows=len(rows),currentBeforeIds=list(range(1,len(rows)+1)),beforeSha256=sha(raw),afterSha256=sha(after),changes=changes));save(ROOT/'data/dictionary-imports/history.json',history);(ROOT/'whitelist.csv').write_bytes(after)
+ history.append(dict(type='reviewed-corrections',batch='data/dictionary-imports/2026-10-28-art-history.corrections.json',sourceRows=len(rows),currentRows=len(rows),currentBeforeIds=list(range(1,len(rows)+1)),beforeSha256=sha(raw),afterSha256=sha(after),changes=changes));write_history(ROOT/'data/dictionary-imports/history.json', history);(ROOT/'whitelist.csv').write_bytes(after)
  coverage=read(ROOT/'data/image-coverage/review-2026-10-10.json');updates=read(ROOT/'data/image-coverage/review-updates.json');grades=read(ROOT/'data/shiritori-grade-decisions.json')
  for c in changes:
   i=c['beforeId']-1;r=c['after'];coverage[i].update(reading=r['reading'],word=r['word'],meaning=r['meaning']);updates['entries'][i]['text']=[r['reading'],r['word'],r['meaning']]

@@ -76,7 +76,7 @@ if (added) {
     history.push({batch:path.relative(path.resolve(__dirname,'..'),path.resolve(batchPath)),
       beforeSha256:hash(before),afterSha256:hash(text),addedLines:rows.slice(original.length-1)});
     fs.mkdirSync(path.dirname(historyPath),{recursive:true});
-    fs.writeFileSync(historyPath,JSON.stringify(history,null,2)+'\n');
+    fs.writeFileSync(historyPath,JSON.stringify(history)+'\n');
   }
   fs.writeFileSync(target,text,'utf8');
 }

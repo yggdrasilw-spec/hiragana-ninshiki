@@ -2,6 +2,7 @@
 import csv, hashlib, io, json, subprocess
 from collections import defaultdict
 from pathlib import Path
+from shiritori_history import write_history
 from shiritori_manifest import write_manifest
 ROOT=Path(__file__).resolve().parent.parent
 DIR=ROOT/'data/corrections/review93-2026-10-11'
@@ -92,7 +93,7 @@ ledger={**old,'baselineCommit':theirs,'initialBaselineCommit':'b7986ad','beforeS
 history=data(theirs,'data/dictionary-imports/history.json');assert history[-1]['afterSha256']==digest(before_blob)
 history.append(dict(type='reviewed-corrections',ledger='data/corrections/review93-2026-10-11/ledger.json',beforeSha256=ledger['beforeSha256'],afterSha256=ledger['afterSha256'],sourceRows=len(before),currentRows=len(rows),currentBeforeIds=ledger['currentBeforeIds'],changes=changes))
 write(DIR/'standalone-ledger.json',old);write(DIR/'ledger.json',ledger);write_manifest(ROOT/'assets/shiritori/manifest.json', manifest)
-write(ROOT/'data/image-coverage/review-2026-10-10.json',coverage);write(ROOT/'data/dictionary-imports/history.json',history)
+write(ROOT/'data/image-coverage/review-2026-10-10.json',coverage);write_history(ROOT/'data/dictionary-imports/history.json', history)
 (ROOT/'whitelist.csv').write_bytes(after_blob)
 # Keep both supported history record formats and both obsolete-vocabulary checks.
 s=git('show',ours+':scripts/shiritori-correction-ledger.cjs').decode()

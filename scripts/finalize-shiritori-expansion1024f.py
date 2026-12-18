@@ -2,6 +2,7 @@
 import argparse,csv,hashlib,importlib.util,io,json,subprocess,sys
 from collections import Counter
 from pathlib import Path
+from shiritori_history import write_history
 from shiritori_manifest import read_manifest, write_manifest
 ROOT=Path(__file__).resolve().parents[1];NAME='2026-10-16-expansion1024f';OUT=ROOT/'data/image-coverage'/NAME;DATA=ROOT/'data/dictionary-imports'
 HEADER='reading,word,meaning,imagequery,level,imagequery_en,image_asset,image_mode,image_credit'.split(',')
@@ -80,7 +81,7 @@ buffer=io.StringIO();w=csv.DictWriter(buffer,fieldnames=HEADER,lineterminator='\
 history=read(DATA/'history.json');assert history[-1]['afterSha256']==sha(text)
 if after!=text:
  history.append(dict(type='image-assets',batches=[str(image_csv.relative_to(ROOT))],beforeSha256=sha(text),afterSha256=sha(after),modifiedLines=[dict(id=i,before=a,after=b) for i,(a,b) in enumerate(zip(text.splitlines()[1:],after.splitlines()[1:]),1) if a!=b],note='別名の画像割り当てと、既存チロルチョコの外部画像検索抑止。'))
- (ROOT/'whitelist.csv').write_text(after,encoding='utf-8',newline='\n');save(DATA/'history.json',history)
+ (ROOT/'whitelist.csv').write_text(after,encoding='utf-8',newline='\n');write_history(DATA/'history.json', history)
 write_manifest(ROOT/'assets/shiritori/manifest.json', manifest)
 coverage=read(ROOT/'data/image-coverage/review-2026-10-10.json');byid={r['id']:r for r in coverage}
 for x in items:

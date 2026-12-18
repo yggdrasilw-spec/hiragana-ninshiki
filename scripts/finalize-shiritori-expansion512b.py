@@ -1,6 +1,7 @@
 """Extract measured grids; validate all 512 words before importing the full batch."""
 import argparse,csv,hashlib,importlib.util,json,shutil,subprocess,sys
 from pathlib import Path
+from shiritori_history import write_history
 from shiritori_manifest import read_manifest, write_manifest
 ROOT=Path(__file__).resolve().parent.parent
 NAME='2026-10-14-expansion512b'
@@ -100,7 +101,7 @@ assert history[-1]['afterSha256']==sha(before)
 changes=[dict(id=i,before=b,after=a) for i,(b,a) in enumerate(zip(before.splitlines()[1:],after.splitlines()[1:]),1) if b!=a]
 assert all(c['id']>plan['baselineRows'] and c['before'].split(',')[:6]==c['after'].split(',')[:6] for c in changes)
 history.append(dict(type='image-assets',batches=[str(imagebatch.relative_to(ROOT)),str((OUT/'plan.json').relative_to(ROOT))],beforeSha256=sha(before),afterSha256=sha(after),modifiedLines=changes))
-save(history_path,history);write_manifest(manifest_path, manifest)
+write_history(history_path, history);write_manifest(manifest_path, manifest)
 coverage_path=ROOT/'data/image-coverage/review-2026-10-10.json'
 coverage=json.loads(coverage_path.read_text(encoding='utf-8'));assert len(coverage)==plan['baselineRows']
 for x in items:

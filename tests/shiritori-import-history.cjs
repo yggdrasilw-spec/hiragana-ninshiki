@@ -6,6 +6,10 @@ try{
   }
   const current=fs.readFileSync(path.join(root,'whitelist.csv'),'utf8');
   const history=JSON.parse(fs.readFileSync(path.join(root,'data/dictionary-imports/history.json'),'utf8'));
+  const assertCompact=(dir,records)=>assert.ok(
+    fs.readFileSync(path.join(dir,'data/dictionary-imports/history.json')).equals(
+      Buffer.from(JSON.stringify(records)+'\n','utf8')),'Compact UTF-8 history with one LF');
+  assertCompact(root,history);
   const first=history[0];
   const baseline=require('../scripts/shiritori-correction-ledger.cjs').undoImports(current,history);
   const target=path.join(temp,'whitelist.csv');fs.writeFileSync(target,baseline);
@@ -20,6 +24,9 @@ try{
   const imported=run('--append');assert.equal(imported.status,0,imported.stderr);
   assert.equal(JSON.parse(imported.stdout).added,24);
   assert.ok(fs.readFileSync(target,'utf8').startsWith(baseline),'Existing row IDs and order unchanged');
+  const appended=JSON.parse(fs.readFileSync(path.join(temp,'data/dictionary-imports/history.json'),'utf8'));
+  assert.equal(appended.length,1);
+  assertCompact(temp,appended);
   const restored=require(path.join(temp,'scripts/shiritori-correction-ledger.cjs')).historicalRows();
   assert.equal(restored.length,6191,'Restores the original pre-correction dictionary through both histories');
   assert.equal(JSON.parse(run('--append').stdout).added,0,'Repeated import is idempotent');

@@ -1,6 +1,7 @@
 """Apply one fixed researched batch, retaining existing IDs, assets and grades."""
 import argparse, csv, hashlib, io, json
 from pathlib import Path
+from shiritori_history import write_history
 from datetime import datetime, timezone
 from shiritori_manifest import read_manifest, write_manifest
 
@@ -12,16 +13,6 @@ REVIEW=Path(args.review).as_posix()
 def dump(path,value):
     (ROOT/path).write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 def digest(data):return hashlib.sha256(data).hexdigest()
-def append_history(original,records):
-    newline='\r\n' if b'\r\n' in original else '\n'
-    pieces=[]
-    for record in records:
-        item=dict(record);ids=item.pop('currentOriginalIds',None)
-        text=json.dumps(item,ensure_ascii=False,indent=2)
-        if ids is not None:text=text[:-2]+',\n  "currentOriginalIds": '+json.dumps(ids,separators=(',',':'))+'\n}'
-        pieces.append('\n'.join('  '+line for line in text.splitlines()).replace('\n',newline))
-    prefix=original.rstrip()[:-1].rstrip()
-    return prefix+(','+newline+(','+newline).join(pieces)+newline+']'+newline).encode()
 batch=json.loads((ROOT/REVIEW).read_text(encoding='utf-8'))
 checked_at=batch['checkedAt']
 first_batch=REVIEW.endswith('-batch0001.json')
@@ -41,8 +32,8 @@ assert image_links_removed<={r['id'] for r in batch['changes']}
 grade=json.loads((ROOT/'data/shiritori-grade-decisions.json').read_text(encoding='utf-8'))
 assert grade['sourceSha256']==digest(source) and grade['reviewedRows']==len(rows)
 old_count=len(rows)
-history_bytes=(ROOT/'data/dictionary-imports/history.json').read_bytes()
-history=json.loads(history_bytes)
+history_path=ROOT/'data/dictionary-imports/history.json'
+history=json.loads(history_path.read_bytes())
 assert history[-1]['afterSha256']==digest(source)
 serialize=lambda row:','.join(row.get(h,'') for h in headers)
 changes=[]; remap={}
@@ -119,7 +110,7 @@ for i,r in enumerate(rows[old_count:],old_count+1):
 catalog['csvSha256']=digest(final_text.encode())
 catalog['revision']=digest(json.dumps({k:v for k,v in catalog.items() if k!='revision'},ensure_ascii=False,sort_keys=True).encode())
 (ROOT/'whitelist.csv').write_bytes(final_text.encode())
-(ROOT/'data/dictionary-imports/history.json').write_bytes(append_history(history_bytes,history[-2:]))
+write_history(history_path, history)
 dump('data/shiritori-grade-decisions.json',grade)
 (ROOT/'data/image-coverage/review-updates.json').write_text(json.dumps(catalog,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
 summary=dict(beforeSha256=digest(source),afterSha256=digest(final_text.encode()),sourceRows=old_count,currentRows=len(rows),corrected=len(changes),added=len(addition_csv),existingGradesPreserved=True,imageBinariesChanged=False,imageLinksRemoved=sorted(image_links_removed),previousPriorityCatalogSha256=previous_catalog_sha,priorityCatalogReconciledByExactPrefix=True)

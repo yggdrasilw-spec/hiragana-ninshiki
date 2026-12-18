@@ -7,6 +7,7 @@ import hashlib
 import json
 import shutil
 from pathlib import Path
+from shiritori_history import write_history
 from shiritori_manifest import read_manifest, write_manifest
 from PIL import Image, ImageOps
 
@@ -127,7 +128,7 @@ history_path = ROOT / 'data/dictionary-imports/history.json'
 history = read(history_path)
 assert history[-1]['afterSha256'] == record['beforeSha256']
 history.append(record)
-write(history_path, history)
+write_history(history_path, history)
 write(ledger_path, {**record, 'imageEdits': image_edits, 'removedManifestAssets': sorted(set(assets)-set(uses))})
 write_manifest(manifest_path, manifest)
 write(coverage_path, new_coverage)

@@ -1,6 +1,7 @@
 """Apply the reviewed 2026-10-25 image replacements; default is validation only."""
 import argparse,csv,hashlib,importlib.util,io,json,shutil
 from pathlib import Path
+from shiritori_history import write_history
 from shiritori_manifest import read_manifest, write_manifest
 ROOT=Path(__file__).resolve().parents[1]
 BASE=ROOT/'data/image-coverage/2026-10-25-clipping4'
@@ -51,6 +52,6 @@ def main():
    else:shutil.copyfile(production,backup)
   for e in edits:
    production=ROOT/'assets/shiritori'/e['afterFile'];shutil.copyfile(BASE/'tiles'/e['validatedTile'],production);assert sha(production.read_bytes())==e['afterSha256']
-  csvpath.write_bytes(after);write_manifest(mp, manifest);history.append(record);dump(historypath,history);dump(coveragepath,coverage);dump(ledger,{**summary,'manifestAfterSha256':sha(mp.read_bytes())})
+  csvpath.write_bytes(after);write_manifest(mp, manifest);history.append(record);write_history(historypath, history);dump(coveragepath,coverage);dump(ledger,{**summary,'manifestAfterSha256':sha(mp.read_bytes())})
  print(json.dumps({k:v for k,v in summary.items() if k!='edits'},ensure_ascii=False))
 if __name__=='__main__':main()
