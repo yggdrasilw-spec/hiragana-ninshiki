@@ -62,10 +62,8 @@ for (const group of editorial) {
   const original = structuredClone(raw);
   const chosen = group.members.find(member => member.id === group.representativeId);
   const alternatives = group.members.filter(member => member !== chosen);
-  const primaryAsset = group.displayOnly
-    ? group.members.filter(member => member.asset).sort((a,b)=>a.id-b.id)[0]
-    : chosen;
-  const viewAsset = group.displayOnly ? primaryAsset?.asset ?? null : chosen.asset;
+  const primaryAsset = group.members.filter(member => member.asset).sort((a,b)=>a.id-b.id)[0];
+  const viewAsset = primaryAsset?.asset ?? null;
   const view = vocab.collapseVariants(raw);
   const i = view.words.findIndex((word,i)=>word===chosen.word && view.meanings[i]===chosen.meaning);
   assert.equal(view.meanings[i], chosen.meaning);
@@ -84,7 +82,7 @@ for (const group of editorial) {
     assert.deepEqual(alone.words, [member.word]);
     assert.deepEqual(alone.meaningLevels, [member.level]);
     assert.deepEqual(alone.genres, [member.genre]);
-    const expected = primaryAsset?.asset && group.displayOnly
+    const expected = primaryAsset?.asset
       ? {...raw.imagequeries[index],asset:primaryAsset.asset,mode:'asset',credit:'AI生成イラスト'}
       : raw.imagequeries[index];
     assert.deepEqual(alone.imagequeries, [expected]);
@@ -97,13 +95,41 @@ for (const group of editorial) {
   }
   assert.deepEqual(raw, original);
   const exactMember = raw.words.findIndex((word,i)=>word===chosen.word && raw.meanings[i]===chosen.meaning);
-  for (const stale of group.displayOnly ? ['meaning','grade','source'] : ['meaning','image','grade']) {
+  for (const stale of group.displayOnly ? ['meaning','grade','source'] : ['meaning','grade']) {
     const changed = structuredClone(raw);
     if (stale === 'meaning') changed.meanings[exactMember] += '改稿';
-    if (stale === 'image') changed.imagequeries[exactMember].asset = 'assets/shiritori/stale.png';
     if (stale === 'grade') changed.meaningLevels[exactMember] += 1;
     if (stale === 'source') changed.imagequeries[exactMember].source.jmdictIds = ['0000000'];
     assert.ok(!vocab.variantDecisions(changed).some(x => x.reason === 'editorial-spelling' && x.indices.includes(exactMember)), stale);
+  }
+}
+
+// Adding or removing pictures must never split a source-confirmed spelling group.
+const emptyBox = editorial.find(group => group.reading === 'あきばこ');
+const emptyBoxRaw = editorialRows.get('あきばこ');
+for (const pictureIds of [[], [96918], [92347], [92347, 96918]]) {
+  const raw = structuredClone(emptyBoxRaw);
+  const memberIndex = new Map(emptyBox.members.map(member => [
+    member.id,raw.words.findIndex((word,i)=>word===member.word && raw.meanings[i]===member.meaning),
+  ]));
+  for (const [id,index] of memberIndex) {
+    const assigned = pictureIds.includes(id);
+    raw.imagequeries[index] = {...raw.imagequeries[index],asset:assigned ? 'assets/shiritori/fixture-'+id+'.png' : null,
+      mode:assigned?'asset':'none',credit:assigned?'AI生成イラスト':null};
+  }
+  for (const current of [raw,vocab.project(raw,raw.words.map((_,i)=>i).reverse())]) {
+    const original = structuredClone(current);
+    const view = vocab.collapseVariants(current);
+    const definition = emptyBox.members[0].meaning;
+    assert.equal(view.meanings.filter(m=>m===definition).length,1);
+    const i = view.meanings.indexOf(definition);
+    const expectedAsset = pictureIds.length ? 'assets/shiritori/fixture-'+Math.min(...pictureIds)+'.png' : null;
+    assert.equal(view.imagequeries[i].asset,expectedAsset);
+    assert.deepEqual(view.meaningLevels.slice(i,i+1),[emptyBox.members.find(m=>m.word===view.words[i]).level]);
+    assert.deepEqual(view.genres.slice(i,i+1),[emptyBox.members.find(m=>m.word===view.words[i]).genre]);
+    assert.deepEqual(view.meanings.filter(m=>m!==definition),current.meanings.filter(m=>m!==definition));
+    assert.deepEqual(view.comparisonImages?.[i]||[],[]);
+    assert.deepEqual(current,original);
   }
 }
 const riverRaw = editorialRows.get('かわ');
@@ -148,8 +174,7 @@ for (const [reading, memberCount, assetCount, pictured] of [
   assert.equal(decision.comparisonIndices.length, pictured);
 }
 
-// The published CSV has no same-spelling pairs with identical explanations.
-// Exercise that approved shape without relaxing the automatic rules.
+// Identical semantic keys cannot identify distinct source rows by their pictures.
 const vm = require('node:vm');
 const source = fs.readFileSync(path.join(__dirname, '../shiritori-vocabulary.js'), 'utf8');
 const toyReview = structuredClone(editorial.find(g => g.reading === 'すべりだい'));
@@ -161,9 +186,8 @@ toyReview.members[1].word = toyReview.members[0].word;
 const context = vm.createContext({ShiritoriReviewedSpellingGroups:[toyReview]});
 vm.runInContext(source, context);
 const duplicate = context.ShiritoriVocabulary.collapseVariants(slideRaw);
-assert.deepEqual(Array.from(duplicate.words), ['すべり台', '滑り台']);
-assert.equal(duplicate.spellings[0].length, 0);
-assert.equal(duplicate.comparisonImages[0].length, 2);
+assert.deepEqual(Array.from(duplicate.words), ['すべり台', 'すべり台', '滑り台']);
+assert.equal(duplicate.comparisonImages, undefined);
 assert.equal(vocab.collapseVariants(slideRaw).words.length, 3);
 
 const tops = vocab.collapseVariants(editorialRows.get('こま'));

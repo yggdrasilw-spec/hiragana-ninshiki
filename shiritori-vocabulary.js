@@ -44,29 +44,43 @@
     groupsByReading.get(key).push(group);
   }
 
+  function reviewedPictures(row, members, indexById, comparisonIds) {
+    let displayPictureIndex;
+    let firstAssetId = Infinity;
+    for (const [id, index] of indexById) {
+      const image = row.imagequeries[index];
+      if (id < firstAssetId && image?.mode === 'asset' && image.asset) {
+        firstAssetId = id;
+        displayPictureIndex = index;
+      }
+    }
+    const matchesApprovedImage = id => {
+      const approved = members.find(member => member.id === id)?.asset;
+      return Boolean(approved && row.imagequeries[indexById.get(id)]?.asset === approved);
+    };
+    const comparisonIndices = comparisonIds.length === 2 && comparisonIds.every(matchesApprovedImage)
+      ? comparisonIds.map(id => indexById.get(id)) : [];
+    return {displayPictureIndex, comparisonIndices};
+  }
+
   function editorialDecisions(row) {
     return (groupsByReading.get(variantReading(row.reading)) || []).flatMap(group => {
       const indices = [];
       const indexById = new Map();
       const displayOnly = group.displayOnly === true;
-      const reviewedPair = displayOnly ? [] : group.comparisonIds;
+      const explicitMetadata = group.comparisonIds !== undefined;
+      const comparisonIds = displayOnly ? [] : group.comparisonIds ?? group.members.map(member => member.id);
       let representative;
       for (const member of group.members) {
         const matches = row.words.flatMap((word, i) => {
-          if (word !== member.word || row.meanings[i] !== member.meaning) return [];
-          if (!reviewedPair) return [i];
-          if (row.meaningLevels?.[i] !== member.level || row.genres?.[i] !== member.genre) return [];
-          if (displayOnly) return [i];
-          const image = row.imagequeries?.[i];
-          return image?.asset === member.asset && image?.mode === member.imageMode ? [i] : [];
+          return word === member.word && row.meanings[i] === member.meaning
+            && row.meaningLevels?.[i] === member.level && row.genres?.[i] === (member.genre ?? group.genre)
+            ? [i] : [];
         });
         if (matches.length !== 1) return [];
         const [i] = matches;
         const image = row.imagequeries?.[i];
-        if (indices.includes(i) || row.meaningLevels?.[i] !== member.level
-            || row.genres?.[i] !== (member.genre ?? group.genre) || namedAt(row, i)) return [];
-        if (!displayOnly && (image?.asset !== member.asset || image?.mode !== (reviewedPair ? member.imageMode : 'asset')
-            || image?.credit !== (member.asset ? imageCredit : null))) return [];
+        if (indices.includes(i) || namedAt(row, i)) return [];
         const source = image?.source;
         if (displayOnly) {
           const entryIds = source?.jmdictIds || (source?.jmdictId ? [source.jmdictId] : []);
@@ -74,26 +88,15 @@
               || source.verification !== member.sourceVerification) return [];
         }
         const sourceStatus = source?.reviewStatus ?? null;
-        if (reviewedPair ? sourceStatus !== member.sourceStatus : sourceStatus?.endsWith('provisional')) return [];
+        if (explicitMetadata ? sourceStatus !== member.sourceStatus : sourceStatus?.endsWith('provisional')) return [];
         indices.push(i);
         indexById.set(member.id, i);
         if (member.id === group.representativeId) representative = i;
       }
       if (representative === undefined || indices.length < 2) return [];
       indices.sort((a, b) => a - b);
-      const decision = {indices, representative: displayOnly ? indices[0] : representative, reason: 'editorial-spelling'};
-      if (reviewedPair) decision.comparisonIndices = reviewedPair.map(id => indexById.get(id));
-      if (displayOnly) {
-        let firstAssetId = Infinity;
-        for (const [id, index] of indexById) {
-          const image = row.imagequeries[index];
-          if (id < firstAssetId && image?.mode === 'asset' && image.asset) {
-            firstAssetId = id;
-            decision.displayPictureIndex = index;
-          }
-        }
-      }
-      return [decision];
+      return [{indices, representative: displayOnly ? indices[0] : representative, reason: 'editorial-spelling',
+        ...reviewedPictures(row, group.members, indexById, comparisonIds)}];
     });
   }
 
@@ -111,8 +114,8 @@
       const queries = indices.map(i => row.imagequeries?.[i] || {});
       const levels = indices.map(i => row.meaningLevels?.[i]);
       const genres = indices.map(i => row.genres?.[i]);
-      const representative = reviewedRepresentative(row, meaning, indices);
-      if (representative !== undefined) return [{indices, representative, reason: 'reviewed-spelling'}];
+      const review = knownSpellingDecision(row, meaning, indices);
+      if (review) return [review];
 
       const reading = variantReading(row.reading);
       const kanaWords = words.filter(word => variantReading(word) === reading);
@@ -145,14 +148,16 @@
   // goes through the conservative default rules again.
   const reviewedSpellings = new Map([
     ['あじさい', {words: ['紫陽花', 'アジサイ'], meaning: '青やむらさき、ピンクの花がさく木。',
+      ids: [49, 96935],
       genre: 'plant', firstAsset: 'assets/shiritori/common-word-49.png',
       secondAsset: 'assets/shiritori/general1219v-word-96935.png', sourceId: '1311730'}],
     ['あき', {words: ['秋', 'あき'], meaning: 'なつがおわってすずしくなるきせつ',
+      ids: [19, 92521],
       genre: 'nature', firstAsset: 'assets/shiritori/wave2-a-word-19.png',
       secondAsset: null, sourceId: '1332650'}],
   ]);
 
-  function reviewedRepresentative(row, meaning, indices) {
+  function knownSpellingDecision(row, meaning, indices) {
     const review = reviewedSpellings.get(row.reading);
     if (!review || indices.length !== 2 || meaning !== review.meaning) return;
     const first = indices.find(i => row.words[i] === review.words[0]);
@@ -161,12 +166,17 @@
     const a = row.imagequeries?.[first], b = row.imagequeries?.[second];
     if (row.meaningLevels?.[first] === 1 && row.meaningLevels?.[second] === 4
         && row.genres?.[first] === review.genre && row.genres?.[second] === review.genre
-        && a?.asset === review.firstAsset && b?.asset === review.secondAsset
-        && a.credit === imageCredit && b.credit === (review.secondAsset ? imageCredit : null)
-        && a.mode === 'asset' && b.mode === (review.secondAsset ? 'asset' : 'none') && !a.source
+        && !namedAt(row, first) && !namedAt(row, second)
+        && !a?.source
         && b.source?.url === 'https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=' + review.sourceId
         && b.source?.verification === 'same-single-dictionary-noun-sense'
-        && b.source?.jmdictIds?.length === 1 && b.source.jmdictIds[0] === review.sourceId) return first;
+        && b.source?.jmdictIds?.length === 1 && b.source.jmdictIds[0] === review.sourceId) {
+      const [firstId,secondId] = review.ids;
+      const members = [{id:firstId,asset:review.firstAsset},{id:secondId,asset:review.secondAsset}];
+      const indexById = new Map([[firstId,first],[secondId,second]]);
+      return {indices, representative:first, reason:'reviewed-spelling',
+        ...reviewedPictures(row, members, indexById, review.secondAsset ? review.ids : [])};
+    }
   }
 
   function collapseVariants(row, eligible) {
@@ -192,8 +202,9 @@
       }
       if (group.reason === 'editorial-spelling' || group.reason === 'reviewed-spelling') {
         const comparison = group.comparisonIndices ?? group.indices;
-        const pictures = comparison.includes(chosen)
-          ? [chosen, ...comparison.filter(i => i !== chosen)].map(i => row.imagequeries[i])
+        const primary = group.displayPictureIndex ?? chosen;
+        const pictures = comparison.includes(chosen) && comparison.includes(primary)
+          ? [primary, ...comparison.filter(i => i !== primary)].map(i => row.imagequeries[i])
           : [];
         if (pictures.length === 2 && pictures.every(q => q?.mode === 'asset' && q.asset && q.credit === imageCredit)
             && pictures[0].asset !== pictures[1].asset) picturesByIndex.set(chosen, pictures);
