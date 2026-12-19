@@ -92467,6 +92467,3489 @@ const reviewedSpellingGroups =
     "comparisonIds": [],
     "displayOnly": true,
     "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はんぎり",
+    "representativeId": 91044,
+    "members": [
+      {
+        "id": 91044,
+        "word": "飯切り",
+        "meaning": "すし飯を作る際などに使う、口の広い浅い木桶。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-91044.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97574,
+        "word": "はんぎり",
+        "meaning": "すし飯を作る際などに使う、口の広い浅い木桶。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219u-word-97574.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97575,
+        "word": "半切",
+        "meaning": "すし飯を作る際などに使う、口の広い浅い木桶。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-97575.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97576,
+        "word": "半切り",
+        "meaning": "すし飯を作る際などに使う、口の広い浅い木桶。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97577,
+        "word": "飯切",
+        "meaning": "すし飯を作る際などに使う、口の広い浅い木桶。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218c-word-97577.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "なべつかみ",
+    "representativeId": 91046,
+    "members": [
+      {
+        "id": 91046,
+        "word": "鍋つかみ",
+        "meaning": "熱い鍋や天板を持つとき、手を守るために使う道具。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91046.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98067,
+        "word": "なべつかみ",
+        "meaning": "熱い鍋や天板を持つとき、手を守るために使う道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-98067.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98068,
+        "word": "鍋掴み",
+        "meaning": "熱い鍋や天板を持つとき、手を守るために使う道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219u-word-98068.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98069,
+        "word": "鍋摑み",
+        "meaning": "熱い鍋や天板を持つとき、手を守るために使う道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-98069.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しらあえ",
+    "representativeId": 91639,
+    "members": [
+      {
+        "id": 91639,
+        "word": "白あえ",
+        "meaning": "すりつぶした豆腐にごまなどを加え、野菜などをあえた料理。",
+        "level": 3,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-91639.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97340,
+        "word": "しらあえ",
+        "meaning": "すりつぶした豆腐にごまなどを加え、野菜などをあえた料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-97340.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97341,
+        "word": "白和え",
+        "meaning": "すりつぶした豆腐にごまなどを加え、野菜などをあえた料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219v-word-97341.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97342,
+        "word": "白韲え",
+        "meaning": "すりつぶした豆腐にごまなどを加え、野菜などをあえた料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218b-word-97342.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "じう",
+    "representativeId": 90941,
+    "members": [
+      {
+        "id": 90941,
+        "word": "慈雨",
+        "meaning": "日照りなどで困っているときに降り、草木や作物を潤す雨。",
+        "level": 3,
+        "genre": "nature",
+        "asset": "assets/shiritori/general1219t-word-90941.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96546,
+        "word": "じう",
+        "meaning": "日照りなどで困っているときに降り、草木や作物を潤す雨。",
+        "level": 4,
+        "genre": "nature",
+        "asset": "assets/shiritori/general1219u-word-96546.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96547,
+        "word": "滋雨",
+        "meaning": "日照りなどで困っているときに降り、草木や作物を潤す雨。",
+        "level": 4,
+        "genre": "nature",
+        "asset": "assets/shiritori/general1218c-word-96547.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "どら",
+    "representativeId": 90983,
+    "members": [
+      {
+        "id": 90983,
+        "word": "銅鑼",
+        "meaning": "金属の円盤をばちで打って鳴らす打楽器。",
+        "level": 3,
+        "genre": "arts",
+        "asset": "assets/shiritori/general1218d-word-90983.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96558,
+        "word": "どら",
+        "meaning": "金属の円盤をばちで打って鳴らす打楽器。",
+        "level": 4,
+        "genre": "arts",
+        "asset": "assets/shiritori/general1219u-word-96558.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96559,
+        "word": "ドラ",
+        "meaning": "金属の円盤をばちで打って鳴らす打楽器。",
+        "level": 4,
+        "genre": "arts",
+        "asset": "assets/shiritori/general1219v-word-96559.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96560,
+        "word": "銅羅",
+        "meaning": "金属の円盤をばちで打って鳴らす打楽器。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "せいろむし",
+    "representativeId": 90992,
+    "members": [
+      {
+        "id": 90992,
+        "word": "蒸籠蒸し",
+        "meaning": "せいろに食材を入れ、蒸気を通して加熱する料理法やその料理。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-90992.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98017,
+        "word": "せいろむし",
+        "meaning": "せいろに食材を入れ、蒸気を通して加熱する料理法やその料理。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-98017.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98018,
+        "word": "せいろ蒸し",
+        "meaning": "せいろに食材を入れ、蒸気を通して加熱する料理法やその料理。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219u-word-98018.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぬきがた",
+    "representativeId": 91058,
+    "members": [
+      {
+        "id": 91058,
+        "word": "抜き型",
+        "meaning": "生地や野菜などを、決まった形に切り抜く道具。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91058.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97512,
+        "word": "ぬきがた",
+        "meaning": "生地や野菜などを、決まった形に切り抜く道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-97512.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97513,
+        "word": "抜型",
+        "meaning": "生地や野菜などを、決まった形に切り抜く道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219u-word-97513.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "あえもの",
+    "representativeId": 91641,
+    "members": [
+      {
+        "id": 91641,
+        "word": "あえ物",
+        "meaning": "食材を調味料や衣となる材料で、混ぜ合わせた料理。",
+        "level": 3,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-91641.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96905,
+        "word": "あえもの",
+        "meaning": "食材を調味料や衣となる材料で、混ぜ合わせた料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219v-word-96905.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96906,
+        "word": "和え物",
+        "meaning": "食材を調味料や衣となる材料で、混ぜ合わせた料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96907,
+        "word": "和物",
+        "meaning": "食材を調味料や衣となる材料で、混ぜ合わせた料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96908,
+        "word": "韲え物",
+        "meaning": "食材を調味料や衣となる材料で、混ぜ合わせた料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96909,
+        "word": "韲物",
+        "meaning": "食材を調味料や衣となる材料で、混ぜ合わせた料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218b-word-96909.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しょくいん",
+    "representativeId": 67005,
+    "members": [
+      {
+        "id": 67005,
+        "word": "職員",
+        "meaning": "会社や 役所、学校などの 組織で 働く人。",
+        "level": 3,
+        "genre": "school",
+        "asset": "assets/shiritori/general01-word-67005.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95810,
+        "word": "しょくいん",
+        "meaning": "会社や 役所、学校などの 組織で 働く人。",
+        "level": 4,
+        "genre": "school",
+        "asset": "assets/shiritori/general1219t-word-95810.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぴらぴら",
+    "representativeId": 88807,
+    "members": [
+      {
+        "id": 88807,
+        "word": "ぴらぴら",
+        "meaning": "薄い布や紙などが軽く揺れ動く様子。",
+        "level": 3,
+        "genre": "onomatopoeia",
+        "asset": "assets/shiritori/general1218e-word-88807.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97605,
+        "word": "ピラピラ",
+        "meaning": "薄い布や紙などが軽く揺れ動く様子。",
+        "level": 4,
+        "genre": "onomatopoeia",
+        "asset": "assets/shiritori/general1219t-word-97605.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ちょうりきぐ",
+    "representativeId": 90993,
+    "members": [
+      {
+        "id": 90993,
+        "word": "調理器具",
+        "meaning": "食材を切る・混ぜる・加熱するなど、料理をするための道具。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-90993.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98422,
+        "word": "ちょうりきぐ",
+        "meaning": "食材を切る・混ぜる・加熱するなど、料理をするための道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-98422.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "さんとくぼうちょう",
+    "representativeId": 90994,
+    "members": [
+      {
+        "id": 90994,
+        "word": "三徳包丁",
+        "meaning": "肉・魚・野菜など、いろいろな食材を切るための万能な包丁。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-90994.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98858,
+        "word": "さんとくぼうちょう",
+        "meaning": "肉・魚・野菜など、いろいろな食材を切るための万能な包丁。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-98858.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "なきりぼうちょう",
+    "representativeId": 91001,
+    "members": [
+      {
+        "id": 91001,
+        "word": "菜切り包丁",
+        "meaning": "野菜を刻むための、幅広く四角い形の刃を持つ包丁。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91001.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98795,
+        "word": "なきりぼうちょう",
+        "meaning": "野菜を刻むための、幅広く四角い形の刃を持つ包丁。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-98795.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぎゅうとう",
+    "representativeId": 91002,
+    "members": [
+      {
+        "id": 91002,
+        "word": "牛刀",
+        "meaning": "肉を切るために発達し、野菜などにも広く使う先のとがった包丁。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91002.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97909,
+        "word": "ぎゅうとう",
+        "meaning": "肉を切るために発達し、野菜などにも広く使う先のとがった包丁。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-97909.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "たまじゃくし",
+    "representativeId": 91016,
+    "members": [
+      {
+        "id": 91016,
+        "word": "玉杓子",
+        "meaning": "汁などをすくう、丸いくぼみを持つ柄つきの道具。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91016.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98404,
+        "word": "たまじゃくし",
+        "meaning": "汁などをすくう、丸いくぼみを持つ柄つきの道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-98404.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "あみじゃくし",
+    "representativeId": 91017,
+    "members": [
+      {
+        "id": 91017,
+        "word": "網杓子",
+        "meaning": "網の部分で、揚げ物やゆでた食材などをすくい上げる道具。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91017.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98229,
+        "word": "あみじゃくし",
+        "meaning": "網の部分で、揚げ物やゆでた食材などをすくい上げる道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-98229.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98230,
+        "word": "網じゃくし",
+        "meaning": "網の部分で、揚げ物やゆでた食材などをすくい上げる道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "あなじゃくし",
+    "representativeId": 91018,
+    "members": [
+      {
+        "id": 91018,
+        "word": "穴杓子",
+        "meaning": "小さな穴のある、汁を切りながら食材をすくう道具。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91018.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98224,
+        "word": "あなじゃくし",
+        "meaning": "小さな穴のある、汁を切りながら食材をすくう道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-98224.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98225,
+        "word": "穴じゃくし",
+        "meaning": "小さな穴のある、汁を切りながら食材をすくう道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しゃくし",
+    "representativeId": 91019,
+    "members": [
+      {
+        "id": 91019,
+        "word": "杓子",
+        "meaning": "食べ物や汁をすくったり、盛りつけたりするための道具。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91019.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97339,
+        "word": "しゃくし",
+        "meaning": "食べ物や汁をすくったり、盛りつけたりするための道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-97339.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふらいがえし",
+    "representativeId": 91021,
+    "members": [
+      {
+        "id": 91021,
+        "word": "フライ返し",
+        "meaning": "焼いている食べ物を、すくって裏返すための平たい道具。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91021.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98472,
+        "word": "フライがえし",
+        "meaning": "焼いている食べ物を、すくって裏返すための平たい道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-98472.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きべら",
+    "representativeId": 91022,
+    "members": [
+      {
+        "id": 91022,
+        "word": "木べら",
+        "meaning": "食材を混ぜたり炒めたりする、木製の平たい調理道具。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91022.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96700,
+        "word": "きべら",
+        "meaning": "食材を混ぜたり炒めたりする、木製の平たい調理道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-96700.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96701,
+        "word": "木ベラ",
+        "meaning": "食材を混ぜたり炒めたりする、木製の平たい調理道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96702,
+        "word": "木箆",
+        "meaning": "食材を混ぜたり炒めたりする、木製の平たい調理道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "あわたてき",
+    "representativeId": 91025,
+    "members": [
+      {
+        "id": 91025,
+        "word": "泡立て器",
+        "meaning": "卵やクリームなどを混ぜ、空気を含ませて泡立てる道具。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91025.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97793,
+        "word": "あわたてき",
+        "meaning": "卵やクリームなどを混ぜ、空気を含ませて泡立てる道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-97793.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "うらごしき",
+    "representativeId": 91029,
+    "members": [
+      {
+        "id": 91029,
+        "word": "裏ごし器",
+        "meaning": "網などに食材を押しつけ、なめらかにするための道具。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91029.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97832,
+        "word": "うらごしき",
+        "meaning": "網などに食材を押しつけ、なめらかにするための道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-97832.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97833,
+        "word": "裏漉し器",
+        "meaning": "網などに食材を押しつけ、なめらかにするための道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ちゃこし",
+    "representativeId": 91032,
+    "members": [
+      {
+        "id": 91032,
+        "word": "茶こし",
+        "meaning": "注ぐお茶から茶葉を取り除くための、細かな網などの道具。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91032.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97399,
+        "word": "ちゃこし",
+        "meaning": "注ぐお茶から茶葉を取り除くための、細かな網などの道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-97399.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97400,
+        "word": "茶漉し",
+        "meaning": "注ぐお茶から茶葉を取り除くための、細かな網などの道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "あぶらこし",
+    "representativeId": 91036,
+    "members": [
+      {
+        "id": 91036,
+        "word": "油こし",
+        "meaning": "使った揚げ油などから、細かな揚げかすを取り除く道具。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91036.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97781,
+        "word": "あぶらこし",
+        "meaning": "使った揚げ油などから、細かな揚げかすを取り除く道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-97781.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97782,
+        "word": "油漉し",
+        "meaning": "使った揚げ油などから、細かな揚げかすを取り除く道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こなふるい",
+    "representativeId": 91037,
+    "members": [
+      {
+        "id": 91037,
+        "word": "粉ふるい",
+        "meaning": "小麦粉などの塊をほぐし、細かく落とす網の道具。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91037.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97949,
+        "word": "こなふるい",
+        "meaning": "小麦粉などの塊をほぐし、細かく落とす網の道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-97949.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "おとしぶた",
+    "representativeId": 91045,
+    "members": [
+      {
+        "id": 91045,
+        "word": "落とし蓋",
+        "meaning": "煮物の材料の上に直接のせ、煮汁を回すためなどに使う小さな蓋。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91045.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97852,
+        "word": "おとしぶた",
+        "meaning": "煮物の材料の上に直接のせ、煮汁を回すためなどに使う小さな蓋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-97852.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97853,
+        "word": "落し蓋",
+        "meaning": "煮物の材料の上に直接のせ、煮汁を回すためなどに使う小さな蓋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97854,
+        "word": "落としぶた",
+        "meaning": "煮物の材料の上に直接のせ、煮汁を回すためなどに使う小さな蓋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "なべしき",
+    "representativeId": 91047,
+    "members": [
+      {
+        "id": 91047,
+        "word": "鍋敷き",
+        "meaning": "熱い鍋などの下に敷き、机などを熱から守る道具。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91047.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97487,
+        "word": "なべしき",
+        "meaning": "熱い鍋などの下に敷き、机などを熱から守る道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-97487.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "たまごやきき",
+    "representativeId": 91048,
+    "members": [
+      {
+        "id": 91048,
+        "word": "卵焼き器",
+        "meaning": "卵焼きを作るための、四角い形などをした浅い鍋。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91048.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98401,
+        "word": "たまごやきき",
+        "meaning": "卵焼きを作るための、四角い形などをした浅い鍋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-98401.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98402,
+        "word": "たまご焼き器",
+        "meaning": "卵焼きを作るための、四角い形などをした浅い鍋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98403,
+        "word": "玉子焼き器",
+        "meaning": "卵焼きを作るための、四角い形などをした浅い鍋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かたてなべ",
+    "representativeId": 91049,
+    "members": [
+      {
+        "id": 91049,
+        "word": "片手鍋",
+        "meaning": "片側に一つの長い持ち手がついた鍋。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91049.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97870,
+        "word": "かたてなべ",
+        "meaning": "片側に一つの長い持ち手がついた鍋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-97870.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "たじんなべ",
+    "representativeId": 91055,
+    "members": [
+      {
+        "id": 91055,
+        "word": "タジン鍋",
+        "meaning": "円すい状の蓋を持つ、北アフリカで使われる蒸し煮用の鍋。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91055.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98025,
+        "word": "タジンなべ",
+        "meaning": "円すい状の蓋を持つ、北アフリカで使われる蒸し煮用の鍋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-98025.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "にくたたき",
+    "representativeId": 91061,
+    "members": [
+      {
+        "id": 91061,
+        "word": "肉たたき",
+        "meaning": "肉をたたいて筋をほぐしたり、厚さをそろえたりする道具。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91061.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98077,
+        "word": "にくたたき",
+        "meaning": "肉をたたいて筋をほぐしたり、厚さをそろえたりする道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-98077.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98078,
+        "word": "肉叩き",
+        "meaning": "肉をたたいて筋をほぐしたり、厚さをそろえたりする道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふきもどし",
+    "representativeId": 91323,
+    "members": [
+      {
+        "id": 91323,
+        "word": "吹き戻し",
+        "meaning": "息を吹くと、丸まった紙の筒が伸びる玩具。",
+        "level": 3,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1217-word-91323.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98134,
+        "word": "ふきもどし",
+        "meaning": "息を吹くと、丸まった紙の筒が伸びる玩具。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219v-word-98134.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ささぶね",
+    "representativeId": 91337,
+    "members": [
+      {
+        "id": 91337,
+        "word": "笹舟",
+        "meaning": "笹の葉を折り、水に浮かべて遊ぶ小さな舟。",
+        "level": 3,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1217-word-91337.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97300,
+        "word": "ささぶね",
+        "meaning": "笹の葉を折り、水に浮かべて遊ぶ小さな舟。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219v-word-97300.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97301,
+        "word": "ささ舟",
+        "meaning": "笹の葉を折り、水に浮かべて遊ぶ小さな舟。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "えすごろく",
+    "representativeId": 91350,
+    "members": [
+      {
+        "id": 91350,
+        "word": "絵双六",
+        "meaning": "絵の描かれた盤で、さいころに従って駒を進める遊び。",
+        "level": 3,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1217-word-91350.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97837,
+        "word": "えすごろく",
+        "meaning": "絵の描かれた盤で、さいころに従って駒を進める遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219v-word-97837.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97838,
+        "word": "絵すごろく",
+        "meaning": "絵の描かれた盤で、さいころに従って駒を進める遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひややっこ",
+    "representativeId": 91645,
+    "members": [
+      {
+        "id": 91645,
+        "word": "冷や奴",
+        "meaning": "冷たい豆腐に、薬味やしょうゆなどを添える料理。",
+        "level": 3,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218d-word-91645.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98125,
+        "word": "ひややっこ",
+        "meaning": "冷たい豆腐に、薬味やしょうゆなどを添える料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219v-word-98125.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98126,
+        "word": "冷やっこ",
+        "meaning": "冷たい豆腐に、薬味やしょうゆなどを添える料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98127,
+        "word": "冷ややっこ",
+        "meaning": "冷たい豆腐に、薬味やしょうゆなどを添える料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98128,
+        "word": "冷奴",
+        "meaning": "冷たい豆腐に、薬味やしょうゆなどを添える料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きおけ",
+    "representativeId": 91651,
+    "members": [
+      {
+        "id": 91651,
+        "word": "木桶",
+        "meaning": "木の板などを組み合わせて作った、深さのある容器。",
+        "level": 3,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-91651.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96695,
+        "word": "きおけ",
+        "meaning": "木の板などを組み合わせて作った、深さのある容器。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218c-word-96695.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こめみそ",
+    "representativeId": 92379,
+    "members": [
+      {
+        "id": 92379,
+        "word": "米味噌",
+        "meaning": "大豆に米こうじなどを加えて作る味噌。",
+        "level": 3,
+        "genre": "food",
+        "asset": "assets/shiritori/general1217-word-92379.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97270,
+        "word": "こめみそ",
+        "meaning": "大豆に米こうじなどを加えて作る味噌。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219v-word-97270.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97271,
+        "word": "米みそ",
+        "meaning": "大豆に米こうじなどを加えて作る味噌。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "せいふ",
+    "representativeId": 66913,
+    "members": [
+      {
+        "id": 66913,
+        "word": "政府",
+        "meaning": "国の 政治を 進めるための 組織。",
+        "level": 3,
+        "genre": "society",
+        "asset": "assets/shiritori/general01-word-66913.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 93350,
+        "word": "せいふ",
+        "meaning": "国の 政治を 進めるための 組織。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "つうじょう",
+    "representativeId": 66918,
+    "members": [
+      {
+        "id": 66918,
+        "word": "通常",
+        "meaning": "特別なことが ないときの、ふつうの 状態。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/general01-word-66918.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95928,
+        "word": "つうじょう",
+        "meaning": "特別なことが ないときの、ふつうの 状態。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "じゅうぎょういん",
+    "representativeId": 66924,
+    "members": [
+      {
+        "id": 66924,
+        "word": "従業員",
+        "meaning": "会社や 店などに 雇われて、仕事をする人。",
+        "level": 3,
+        "genre": "society",
+        "asset": "assets/shiritori/general01-word-66924.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96465,
+        "word": "じゅうぎょういん",
+        "meaning": "会社や 店などに 雇われて、仕事をする人。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "じょうき",
+    "representativeId": 66929,
+    "members": [
+      {
+        "id": 66929,
+        "word": "上記",
+        "meaning": "文章の 中で、それより 前に 書いてあること。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/general01-word-66929.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 94741,
+        "word": "じょうき",
+        "meaning": "文章の 中で、それより 前に 書いてあること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "じょうきょう",
+    "representativeId": 66934,
+    "members": [
+      {
+        "id": 66934,
+        "word": "状況",
+        "meaning": "その場の できごとや、まわりの ようす。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/general01-word-66934.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96278,
+        "word": "じょうきょう",
+        "meaning": "その場の できごとや、まわりの ようす。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96279,
+        "word": "情況",
+        "meaning": "その場の できごとや、まわりの ようす。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "せいさく",
+    "representativeId": 66946,
+    "members": [
+      {
+        "id": 66946,
+        "word": "政策",
+        "meaning": "国や 地方公共団体などが、目標を 実現するための 方針や 取り組み。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/general01-word-66946.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 94775,
+        "word": "せいさく",
+        "meaning": "国や 地方公共団体などが、目標を 実現するための 方針や 取り組み。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ていぎ",
+    "representativeId": 66955,
+    "members": [
+      {
+        "id": 66955,
+        "word": "定義",
+        "meaning": "ことばや 記号の 意味を、はっきり 決めて 説明すること。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/general01-word-66955.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 93444,
+        "word": "ていぎ",
+        "meaning": "ことばや 記号の 意味を、はっきり 決めて 説明すること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しそう",
+    "representativeId": 66960,
+    "members": [
+      {
+        "id": 66960,
+        "word": "思想",
+        "meaning": "人や 社会、世界についての、まとまった 考え。",
+        "level": 3,
+        "genre": "society",
+        "asset": "assets/shiritori/general01-word-66960.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 93280,
+        "word": "しそう",
+        "meaning": "人や 社会、世界についての、まとまった 考え。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "じゅうようせい",
+    "representativeId": 66969,
+    "members": [
+      {
+        "id": 66969,
+        "word": "重要性",
+        "meaning": "どれほど 大切であるかという こと。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/general01-word-66969.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96409,
+        "word": "じゅうようせい",
+        "meaning": "どれほど 大切であるかという こと。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぶもん",
+    "representativeId": 66970,
+    "members": [
+      {
+        "id": 66970,
+        "word": "部門",
+        "meaning": "大きな 組織や 仕事を、役割によって 分けた 部分。",
+        "level": 3,
+        "genre": "society",
+        "asset": "assets/shiritori/general01-word-66970.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 93628,
+        "word": "ぶもん",
+        "meaning": "大きな 組織や 仕事を、役割によって 分けた 部分。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "とうろく",
+    "representativeId": 66976,
+    "members": [
+      {
+        "id": 66976,
+        "word": "登録",
+        "meaning": "名前などの 情報を、名簿や 仕組みに 書き入れて 記録すること。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/general01-word-66976.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95035,
+        "word": "とうろく",
+        "meaning": "名前などの 情報を、名簿や 仕組みに 書き入れて 記録すること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95036,
+        "word": "登錄",
+        "meaning": "名前などの 情報を、名簿や 仕組みに 書き入れて 記録すること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しゅうにゅう",
+    "representativeId": 66983,
+    "members": [
+      {
+        "id": 66983,
+        "word": "収入",
+        "meaning": "仕事の 給料など、入ってくる お金。",
+        "level": 3,
+        "genre": "society",
+        "asset": "assets/shiritori/general01-word-66983.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96270,
+        "word": "しゅうにゅう",
+        "meaning": "仕事の 給料など、入ってくる お金。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "せんもんか",
+    "representativeId": 67006,
+    "members": [
+      {
+        "id": 67006,
+        "word": "専門家",
+        "meaning": "ある 分野について、くわしい 知識や 技術を 持つ人。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general01-word-67006.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95846,
+        "word": "せんもんか",
+        "meaning": "ある 分野について、くわしい 知識や 技術を 持つ人。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がちんがちん",
+    "representativeId": 87775,
+    "members": [
+      {
+        "id": 87775,
+        "word": "がちんがちん",
+        "meaning": "硬いものを打ったり刻んだりする音。",
+        "level": 3,
+        "genre": "onomatopoeia",
+        "asset": "assets/shiritori/automation20261103-word-87775.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98298,
+        "word": "ガチンガチン",
+        "meaning": "硬いものを打ったり刻んだりする音。",
+        "level": 4,
+        "genre": "onomatopoeia",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かたかた",
+    "representativeId": 88130,
+    "members": [
+      {
+        "id": 88130,
+        "word": "かたかた",
+        "meaning": "軽く硬いものが続けて触れ合う音。",
+        "level": 3,
+        "genre": "onomatopoeia",
+        "asset": "assets/shiritori/automation20261103-r2-word-88130.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97114,
+        "word": "カタカタ",
+        "meaning": "軽く硬いものが続けて触れ合う音。",
+        "level": 4,
+        "genre": "onomatopoeia",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ごつごつ",
+    "representativeId": 88138,
+    "members": [
+      {
+        "id": 88138,
+        "word": "ごつごつ",
+        "meaning": "表面に硬く大きな出っ張りがある様子。",
+        "level": 3,
+        "genre": "onomatopoeia",
+        "asset": "assets/shiritori/automation20261103-r2-word-88138.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97282,
+        "word": "ゴツゴツ",
+        "meaning": "表面に硬く大きな出っ張りがある様子。",
+        "level": 4,
+        "genre": "onomatopoeia",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "くにゃくにゃ",
+    "representativeId": 88437,
+    "members": [
+      {
+        "id": 88437,
+        "word": "くにゃくにゃ",
+        "meaning": "柔らかく簡単に曲がる様子。",
+        "level": 3,
+        "genre": "onomatopoeia",
+        "asset": "assets/shiritori/general1218f-word-88437.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98311,
+        "word": "クニャクニャ",
+        "meaning": "柔らかく簡単に曲がる様子。",
+        "level": 4,
+        "genre": "onomatopoeia",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぐちょぐちょ",
+    "representativeId": 88518,
+    "members": [
+      {
+        "id": 88518,
+        "word": "ぐちょぐちょ",
+        "meaning": "水分を多く含んでひどくぬれた様子。",
+        "level": 3,
+        "genre": "onomatopoeia",
+        "asset": "assets/shiritori/general1218e-word-88518.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98314,
+        "word": "グチョグチョ",
+        "meaning": "水分を多く含んでひどくぬれた様子。",
+        "level": 4,
+        "genre": "onomatopoeia",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ちゃぷちゃぷ",
+    "representativeId": 88570,
+    "members": [
+      {
+        "id": 88570,
+        "word": "ちゃぷちゃぷ",
+        "meaning": "水が小さく続けて揺れたりはねたりする音。",
+        "level": 3,
+        "genre": "onomatopoeia",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 98420,
+        "word": "チャプチャプ",
+        "meaning": "水が小さく続けて揺れたりはねたりする音。",
+        "level": 4,
+        "genre": "onomatopoeia",
+        "asset": "assets/shiritori/general1218c-word-98420.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ばたんきゅー",
+    "representativeId": 88813,
+    "members": [
+      {
+        "id": 88813,
+        "word": "ばたんきゅー",
+        "meaning": "疲れて倒れるようにすぐ眠る様子。",
+        "level": 3,
+        "genre": "onomatopoeia",
+        "asset": "assets/shiritori/general1218f-word-88813.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98454,
+        "word": "バタンキュー",
+        "meaning": "疲れて倒れるようにすぐ眠る様子。",
+        "level": 4,
+        "genre": "onomatopoeia",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がびがび",
+    "representativeId": 88826,
+    "members": [
+      {
+        "id": 88826,
+        "word": "がびがび",
+        "meaning": "粘りのあるものが乾いて固まる様子。",
+        "level": 3,
+        "genre": "onomatopoeia",
+        "asset": "assets/shiritori/general1218f-word-88826.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97149,
+        "word": "ガビガビ",
+        "meaning": "粘りのあるものが乾いて固まる様子。",
+        "level": 4,
+        "genre": "onomatopoeia",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ごくっ",
+    "representativeId": 88854,
+    "members": [
+      {
+        "id": 88854,
+        "word": "ごくっ",
+        "meaning": "唾や飲み物などを一度飲み込む音。",
+        "level": 3,
+        "genre": "onomatopoeia",
+        "asset": "assets/shiritori/general1218e-word-88854.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96768,
+        "word": "ゴクッ",
+        "meaning": "唾や飲み物などを一度飲み込む音。",
+        "level": 4,
+        "genre": "onomatopoeia",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しゅわしゅわ",
+    "representativeId": 88864,
+    "members": [
+      {
+        "id": 88864,
+        "word": "しゅわしゅわ",
+        "meaning": "炭酸飲料などの細かい泡が続けてはじける様子。",
+        "level": 3,
+        "genre": "onomatopoeia",
+        "asset": "assets/shiritori/general1218g-word-88864.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98346,
+        "word": "シュワシュワ",
+        "meaning": "炭酸飲料などの細かい泡が続けてはじける様子。",
+        "level": 4,
+        "genre": "onomatopoeia",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぴっかりん",
+    "representativeId": 89016,
+    "members": [
+      {
+        "id": 89016,
+        "word": "ぴっかりん",
+        "meaning": "皿の食べ物を残さず全部食べる様子を表す言葉。",
+        "level": 3,
+        "genre": "onomatopoeia",
+        "asset": "assets/shiritori/general1218e-word-89016.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98129,
+        "word": "ピッカリン",
+        "meaning": "皿の食べ物を残さず全部食べる様子を表す言葉。",
+        "level": 4,
+        "genre": "onomatopoeia",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こつん",
+    "representativeId": 89081,
+    "members": [
+      {
+        "id": 89081,
+        "word": "こつん",
+        "meaning": "硬いものが軽く一度当たる音。",
+        "level": 3,
+        "genre": "onomatopoeia",
+        "asset": "assets/shiritori/general1218g-word-89081.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96745,
+        "word": "コツン",
+        "meaning": "硬いものが軽く一度当たる音。",
+        "level": 4,
+        "genre": "onomatopoeia",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "じょきじょき",
+    "representativeId": 89082,
+    "members": [
+      {
+        "id": 89082,
+        "word": "じょきじょき",
+        "meaning": "はさみで大きく続けて切る音。",
+        "level": 3,
+        "genre": "onomatopoeia",
+        "asset": "assets/shiritori/general1218g-word-89082.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98367,
+        "word": "ジョキジョキ",
+        "meaning": "はさみで大きく続けて切る音。",
+        "level": 4,
+        "genre": "onomatopoeia",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "くりょ",
+    "representativeId": 90954,
+    "members": [
+      {
+        "id": 90954,
+        "word": "苦慮",
+        "meaning": "問題をどう解決するか、苦しみながら考えること。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218m-word-90954.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 93102,
+        "word": "くりょ",
+        "meaning": "問題をどう解決するか、苦しみながら考えること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しこ",
+    "representativeId": 90959,
+    "members": [
+      {
+        "id": 90959,
+        "word": "四股",
+        "meaning": "相撲で、片足を高く上げてから強く踏み下ろす動作。",
+        "level": 3,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 96545,
+        "word": "しこ",
+        "meaning": "相撲で、片足を高く上げてから強く踏み下ろす動作。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1218c-word-96545.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "いきょ",
+    "representativeId": 90960,
+    "members": [
+      {
+        "id": 90960,
+        "word": "依拠",
+        "meaning": "考えや行動の根拠として、あるものによりどころを置くこと。",
+        "level": 3,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 96614,
+        "word": "いきょ",
+        "meaning": "考えや行動の根拠として、あるものによりどころを置くこと。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218c-word-96614.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "せじょう",
+    "representativeId": 90961,
+    "members": [
+      {
+        "id": 90961,
+        "word": "施錠",
+        "meaning": "扉などに鍵をかけること。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218k-word-90961.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97365,
+        "word": "せじょう",
+        "meaning": "扉などに鍵をかけること。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "でばぼうちょう",
+    "representativeId": 90996,
+    "members": [
+      {
+        "id": 90996,
+        "word": "出刃包丁",
+        "meaning": "主に魚をさばくために使う、刃が厚く重みのある包丁。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-90996.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98674,
+        "word": "でばぼうちょう",
+        "meaning": "主に魚をさばくために使う、刃が厚く重みのある包丁。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98675,
+        "word": "出刃庖丁",
+        "meaning": "主に魚をさばくために使う、刃が厚く重みのある包丁。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "でば",
+    "representativeId": 90997,
+    "members": [
+      {
+        "id": 90997,
+        "word": "出刃",
+        "meaning": "魚をさばくときなどに使う、刃が厚い包丁の呼び名。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-90997.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96557,
+        "word": "でば",
+        "meaning": "魚をさばくときなどに使う、刃が厚い包丁の呼び名。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "うすばぼうちょう",
+    "representativeId": 91000,
+    "members": [
+      {
+        "id": 91000,
+        "word": "薄刃包丁",
+        "meaning": "主に野菜を切ったり、皮を薄くむいたりするための包丁。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91000.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98739,
+        "word": "うすばぼうちょう",
+        "meaning": "主に野菜を切ったり、皮を薄くむいたりするための包丁。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "おろしき",
+    "representativeId": 91009,
+    "members": [
+      {
+        "id": 91009,
+        "word": "おろし器",
+        "meaning": "食材をすりおろすための道具。金属製や陶器製などがある。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91009.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97082,
+        "word": "おろしき",
+        "meaning": "食材をすりおろすための道具。金属製や陶器製などがある。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97083,
+        "word": "卸し器",
+        "meaning": "食材をすりおろすための道具。金属製や陶器製などがある。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97084,
+        "word": "卸器",
+        "meaning": "食材をすりおろすための道具。金属製や陶器製などがある。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "のしぼう",
+    "representativeId": 91040,
+    "members": [
+      {
+        "id": 91040,
+        "word": "のし棒",
+        "meaning": "生地の上で転がし、平らに薄く伸ばすための棒。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91040.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97534,
+        "word": "のしぼう",
+        "meaning": "生地の上で転がし、平らに薄く伸ばすための棒。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97535,
+        "word": "伸し棒",
+        "meaning": "生地の上で転がし、平らに薄く伸ばすための棒。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ずんどうなべ",
+    "representativeId": 91052,
+    "members": [
+      {
+        "id": 91052,
+        "word": "寸胴鍋",
+        "meaning": "胴の太さがほぼ一定で深さがある、スープなどを煮る鍋。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91052.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98375,
+        "word": "ずんどうなべ",
+        "meaning": "胴の太さがほぼ一定で深さがある、スープなどを煮る鍋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "あげなべ",
+    "representativeId": 91053,
+    "members": [
+      {
+        "id": 91053,
+        "word": "揚げ鍋",
+        "meaning": "油を入れて、食材を揚げるための鍋。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91053.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96925,
+        "word": "あげなべ",
+        "meaning": "油を入れて、食材を揚げるための鍋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96926,
+        "word": "揚鍋",
+        "meaning": "油を入れて、食材を揚げるための鍋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "てつなべ",
+    "representativeId": 91054,
+    "members": [
+      {
+        "id": 91054,
+        "word": "鉄鍋",
+        "meaning": "鉄で作られた鍋。煮物や焼き物などに使う。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91054.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97429,
+        "word": "てつなべ",
+        "meaning": "鉄で作られた鍋。煮物や焼き物などに使う。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97430,
+        "word": "鉄なべ",
+        "meaning": "鉄で作られた鍋。煮物や焼き物などに使う。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しぼりぶくろ",
+    "representativeId": 91056,
+    "members": [
+      {
+        "id": 91056,
+        "word": "絞り袋",
+        "meaning": "クリームや生地を入れ、先から絞り出すための袋。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91056.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98342,
+        "word": "しぼりぶくろ",
+        "meaning": "クリームや生地を入れ、先から絞り出すための袋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しょうぎのこま",
+    "representativeId": 91297,
+    "members": [
+      {
+        "id": 91297,
+        "word": "将棋の駒",
+        "meaning": "将棋盤の上で動かす駒。玉将・飛車・角行などがある。",
+        "level": 3,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 98632,
+        "word": "しょうぎのこま",
+        "meaning": "将棋盤の上で動かす駒。玉将・飛車・角行などがある。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1218c-word-98632.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "なりけい",
+    "representativeId": 91309,
+    "members": [
+      {
+        "id": 91309,
+        "word": "成桂",
+        "meaning": "将棋で桂馬が成った駒。金将と同じ動きになる。",
+        "level": 3,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 97494,
+        "word": "なりけい",
+        "meaning": "将棋で桂馬が成った駒。金将と同じ動きになる。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1218c-word-97494.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "なりきょう",
+    "representativeId": 91310,
+    "members": [
+      {
+        "id": 91310,
+        "word": "成香",
+        "meaning": "将棋で香車が成った駒。金将と同じ動きになる。",
+        "level": 3,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 98076,
+        "word": "なりきょう",
+        "meaning": "将棋で香車が成った駒。金将と同じ動きになる。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1218c-word-98076.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "にふ",
+    "representativeId": 91316,
+    "members": [
+      {
+        "id": 91316,
+        "word": "二歩",
+        "meaning": "将棋で、同じ縦の筋に自分の成っていない歩を二枚置く反則。",
+        "level": 3,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 96568,
+        "word": "にふ",
+        "meaning": "将棋で、同じ縦の筋に自分の成っていない歩を二枚置く反則。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1218c-word-96568.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "だるまおとし",
+    "representativeId": 91321,
+    "members": [
+      {
+        "id": 91321,
+        "word": "だるま落とし",
+        "meaning": "上のだるまを落とさないよう、下の積み木を横からたたき抜く玩具。",
+        "level": 3,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1217-word-91321.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98411,
+        "word": "だるまおとし",
+        "meaning": "上のだるまを落とさないよう、下の積み木を横からたたき抜く玩具。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98412,
+        "word": "だるま落し",
+        "meaning": "上のだるまを落とさないよう、下の積み木を横からたたき抜く玩具。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98413,
+        "word": "ダルマ落し",
+        "meaning": "上のだるまを落とさないよう、下の積み木を横からたたき抜く玩具。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98414,
+        "word": "ダルマ落とし",
+        "meaning": "上のだるまを落とさないよう、下の積み木を横からたたき抜く玩具。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98415,
+        "word": "達磨落し",
+        "meaning": "上のだるまを落とさないよう、下の積み木を横からたたき抜く玩具。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98416,
+        "word": "達磨落とし",
+        "meaning": "上のだるまを落とさないよう、下の積み木を横からたたき抜く玩具。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はご",
+    "representativeId": 91322,
+    "members": [
+      {
+        "id": 91322,
+        "word": "羽子",
+        "meaning": "羽根つきに使う、羽をつけた小さな玉。",
+        "level": 3,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1218i-word-91322.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96574,
+        "word": "はご",
+        "meaning": "羽根つきに使う、羽をつけた小さな玉。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "たけでっぽう",
+    "representativeId": 91325,
+    "members": [
+      {
+        "id": 91325,
+        "word": "竹鉄砲",
+        "meaning": "竹筒に紙玉などを詰め、棒で空気を押して飛ばす玩具。",
+        "level": 3,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1217-word-91325.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98394,
+        "word": "たけでっぽう",
+        "meaning": "竹筒に紙玉などを詰め、棒で空気を押して飛ばす玩具。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98395,
+        "word": "竹でっぽう",
+        "meaning": "竹筒に紙玉などを詰め、棒で空気を押して飛ばす玩具。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "でんでんだいこ",
+    "representativeId": 91329,
+    "members": [
+      {
+        "id": 91329,
+        "word": "でんでん太鼓",
+        "meaning": "柄を回すと、ひもの先の玉が太鼓を打って鳴る玩具。",
+        "level": 3,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1217-word-91329.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98679,
+        "word": "でんでんだいこ",
+        "meaning": "柄を回すと、ひもの先の玉が太鼓を打って鳴る玩具。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ちえのわ",
+    "representativeId": 91332,
+    "members": [
+      {
+        "id": 91332,
+        "word": "知恵の輪",
+        "meaning": "絡み合った金属の輪などを、工夫して外すパズル。",
+        "level": 3,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1217-word-91332.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97396,
+        "word": "ちえのわ",
+        "meaning": "絡み合った金属の輪などを、工夫して外すパズル。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しょくがん",
+    "representativeId": 91343,
+    "members": [
+      {
+        "id": 91343,
+        "word": "食玩",
+        "meaning": "菓子などの食品と組み合わせて販売される、小さな玩具。",
+        "level": 3,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1217-word-91343.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97994,
+        "word": "しょくがん",
+        "meaning": "菓子などの食品と組み合わせて販売される、小さな玩具。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きょうどがんぐ",
+    "representativeId": 91344,
+    "members": [
+      {
+        "id": 91344,
+        "word": "郷土玩具",
+        "meaning": "各地の風土や習慣と結びついて、作り伝えられてきた玩具。",
+        "level": 3,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1217-word-91344.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98602,
+        "word": "きょうどがんぐ",
+        "meaning": "各地の風土や習慣と結びついて、作り伝えられてきた玩具。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "あかべこ",
+    "representativeId": 91345,
+    "members": [
+      {
+        "id": 91345,
+        "word": "赤べこ",
+        "meaning": "福島県会津地方に伝わる、首が揺れる赤い牛の張り子玩具。",
+        "level": 3,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1217-word-91345.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96913,
+        "word": "あかべこ",
+        "meaning": "福島県会津地方に伝わる、首が揺れる赤い牛の張り子玩具。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こんぶだし",
+    "representativeId": 91632,
+    "members": [
+      {
+        "id": 91632,
+        "word": "昆布だし",
+        "meaning": "昆布を水につけたり温めたりして、うま味を取り出しただし。",
+        "level": 3,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 97953,
+        "word": "こんぶだし",
+        "meaning": "昆布を水につけたり温めたりして、うま味を取り出しただし。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97954,
+        "word": "昆布ダシ",
+        "meaning": "昆布を水につけたり温めたりして、うま味を取り出しただし。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97955,
+        "word": "昆布出し",
+        "meaning": "昆布を水につけたり温めたりして、うま味を取り出しただし。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97956,
+        "word": "昆布出汁",
+        "meaning": "昆布を水につけたり温めたりして、うま味を取り出しただし。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218c-word-97956.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "からしすみそ",
+    "representativeId": 91638,
+    "members": [
+      {
+        "id": 91638,
+        "word": "からし酢味噌",
+        "meaning": "みそと酢などに、からしを加えた調味料。",
+        "level": 3,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218o-word-91638.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98290,
+        "word": "からしすみそ",
+        "meaning": "みそと酢などに、からしを加えた調味料。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98291,
+        "word": "からし酢みそ",
+        "meaning": "みそと酢などに、からしを加えた調味料。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98292,
+        "word": "芥子酢味噌",
+        "meaning": "みそと酢などに、からしを加えた調味料。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98293,
+        "word": "辛子酢みそ",
+        "meaning": "みそと酢などに、からしを加えた調味料。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98294,
+        "word": "辛子酢味噌",
+        "meaning": "みそと酢などに、からしを加えた調味料。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "のらねこ",
+    "representativeId": 91649,
+    "members": [
+      {
+        "id": 91649,
+        "word": "野良猫",
+        "meaning": "特定の飼い主のもとで飼われず、屋外で暮らす猫。",
+        "level": 3,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 97539,
+        "word": "のらねこ",
+        "meaning": "特定の飼い主のもとで飼われず、屋外で暮らす猫。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97540,
+        "word": "のら猫",
+        "meaning": "特定の飼い主のもとで飼われず、屋外で暮らす猫。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97541,
+        "word": "ノラネコ",
+        "meaning": "特定の飼い主のもとで飼われず、屋外で暮らす猫。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97542,
+        "word": "ノラ猫",
+        "meaning": "特定の飼い主のもとで飼われず、屋外で暮らす猫。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97543,
+        "word": "野良ネコ",
+        "meaning": "特定の飼い主のもとで飼われず、屋外で暮らす猫。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218c-word-97543.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "おおうけ",
+    "representativeId": 91654,
+    "members": [
+      {
+        "id": 91654,
+        "word": "大受け",
+        "meaning": "話や芸などが、とても好評で大きな反応を得ること。",
+        "level": 3,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218m-word-91654.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97032,
+        "word": "おおうけ",
+        "meaning": "話や芸などが、とても好評で大きな反応を得ること。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97033,
+        "word": "大うけ",
+        "meaning": "話や芸などが、とても好評で大きな反応を得ること。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97034,
+        "word": "大ウケ",
+        "meaning": "話や芸などが、とても好評で大きな反応を得ること。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "うけねらい",
+    "representativeId": 91655,
+    "members": [
+      {
+        "id": 91655,
+        "word": "受け狙い",
+        "meaning": "人に笑ってもらったり、よい反応を得たりすることを狙うこと。",
+        "level": 3,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 97823,
+        "word": "うけねらい",
+        "meaning": "人に笑ってもらったり、よい反応を得たりすることを狙うこと。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97824,
+        "word": "ウケ狙い",
+        "meaning": "人に笑ってもらったり、よい反応を得たりすることを狙うこと。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97825,
+        "word": "受けねらい",
+        "meaning": "人に笑ってもらったり、よい反応を得たりすることを狙うこと。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97826,
+        "word": "受狙い",
+        "meaning": "人に笑ってもらったり、よい反応を得たりすることを狙うこと。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218c-word-97826.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "さんだんおち",
+    "representativeId": 91660,
+    "members": [
+      {
+        "id": 91660,
+        "word": "三段落ち",
+        "meaning": "三つの流れのうち、最後で予想を変えるなどして笑いを作る構成。",
+        "level": 3,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 98332,
+        "word": "さんだんおち",
+        "meaning": "三つの流れのうち、最後で予想を変えるなどして笑いを作る構成。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98333,
+        "word": "さんだんオチ",
+        "meaning": "三つの流れのうち、最後で予想を変えるなどして笑いを作る構成。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98334,
+        "word": "三段オチ",
+        "meaning": "三つの流れのうち、最後で予想を変えるなどして笑いを作る構成。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218c-word-98334.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かみだな",
+    "representativeId": 92357,
+    "members": [
+      {
+        "id": 92357,
+        "word": "神棚",
+        "meaning": "家などの中で、神様のお札などを納めてまつる棚。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-92357.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97129,
+        "word": "かみだな",
+        "meaning": "家などの中で、神様のお札などを納めてまつる棚。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きょうぎかるた",
+    "representativeId": 92418,
+    "members": [
+      {
+        "id": 92418,
+        "word": "競技かるた",
+        "meaning": "百人一首の札を使い、決められたルールで札を取る競技。",
+        "level": 3,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1217-word-92418.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98600,
+        "word": "きょうぎかるた",
+        "meaning": "百人一首の札を使い、決められたルールで札を取る競技。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98601,
+        "word": "競技カルタ",
+        "meaning": "百人一首の札を使い、決められたルールで札を取る競技。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こおに",
+    "representativeId": 2173,
+    "members": [
+      {
+        "id": 2173,
+        "word": "小鬼",
+        "meaning": "伝説や物語に登場する、小さな鬼。",
+        "level": 2,
+        "genre": "fiction",
+        "asset": null,
+        "imageMode": "fallback",
+        "sourceStatus": null
+      },
+      {
+        "id": 102685,
+        "word": "こおに",
+        "meaning": "伝説や物語に登場する、小さな鬼。",
+        "level": 4,
+        "genre": "fiction",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
   }
 ];
 if (typeof module !== 'undefined') module.exports = reviewedSpellingGroups;
