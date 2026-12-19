@@ -34,6 +34,37 @@
   }
   const variantReading = value => value.normalize('NFKC').replace(/\s/g, '').replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 96));
   const imageCredit = 'AI生成イラスト';
+  const reviewedGroups = typeof module !== 'undefined'
+    ? require('./shiritori-reviewed-spellings.js')
+    : root.ShiritoriReviewedSpellingGroups || [];
+  const groupsByReading = new Map();
+  for (const group of reviewedGroups) {
+    const key = variantReading(group.reading);
+    if (!groupsByReading.has(key)) groupsByReading.set(key, []);
+    groupsByReading.get(key).push(group);
+  }
+
+  function editorialDecisions(row) {
+    return (groupsByReading.get(variantReading(row.reading)) || []).flatMap(group => {
+      const indices = [];
+      let representative;
+      for (const member of group.members) {
+        const matches = row.words.flatMap((word, i) =>
+          word === member.word && row.meanings[i] === member.meaning ? [i] : []);
+        if (matches.length !== 1) return [];
+        const [i] = matches;
+        const image = row.imagequeries?.[i];
+        if (indices.includes(i) || row.meaningLevels?.[i] !== member.level
+            || row.genres?.[i] !== (member.genre ?? group.genre) || namedAt(row, i)
+            || image?.asset !== member.asset || image.mode !== 'asset'
+            || image.credit !== imageCredit || image.source?.reviewStatus?.endsWith('provisional')) return [];
+        indices.push(i);
+        if (member.id === group.representativeId) representative = i;
+      }
+      if (representative === undefined || indices.length < 2) return [];
+      return [{indices: indices.sort((a, b) => a - b), representative, reason: 'editorial-spelling'}];
+    });
+  }
 
   function variantDecisions(row) {
     if (!row?.words || row._indexOnly || row.words.length < 2) return [];
@@ -43,7 +74,7 @@
       if (!groups.has(key)) groups.set(key, []);
       groups.get(key).push(i);
     });
-    return [...groups].flatMap(([meaning, indices]) => {
+    const exact = [...groups].flatMap(([meaning, indices]) => {
       if (indices.length < 2) return [];
       const words = indices.map(i => row.words[i]);
       const queries = indices.map(i => row.imagequeries?.[i] || {});
@@ -74,6 +105,9 @@
       const preferred = assets.length ? indices.find(i => row.imagequeries[i].asset) : indices[0];
       return [{indices, ...(reason ? {reason} : {representative: preferred})}];
     });
+    const grouped = new Set(exact.flatMap(g => g.representative === undefined ? [] : g.indices));
+    const reviews = editorialDecisions(row).filter(g => g.indices.every(i => !grouped.has(i)));
+    return [...exact, ...reviews];
   }
 
   // Display-only reviews. Match both original records so edited metadata
@@ -104,15 +138,25 @@
         && b.source?.jmdictIds?.length === 1 && b.source.jmdictIds[0] === review.sourceId) return first;
   }
 
-  function collapseVariants(row) {
+  function collapseVariants(row, eligible) {
     const groups = variantDecisions(row).filter(g => g.representative !== undefined);
-    if (!groups.length) return row;
-    const spellingByIndex = new Map(groups.map(g => [g.representative, g.indices.filter(i => i !== g.representative).map(i => row.words[i])]));
-    const first = new Map(groups.map(g => [g.indices[0], g.representative]));
-    const members = new Set(groups.flatMap(g => g.indices));
-    const chosen = row.words.flatMap((_, i) => first.has(i) ? [first.get(i)] : members.has(i) ? [] : [i]);
+    if (!groups.length && !eligible) return row;
+    const allowed = new Set(eligible || row.words.map((_, i) => i));
+    const choices = new Map();
+    const members = new Set();
+    const spellingByIndex = new Map();
+    for (const group of groups) {
+      const visible = group.indices.filter(i => allowed.has(i));
+      if (!visible.length) continue;
+      const chosen = allowed.has(group.representative) ? group.representative : visible[0];
+      choices.set(visible[0], chosen);
+      visible.forEach(i => members.add(i));
+      spellingByIndex.set(chosen, group.indices
+        .filter(i => i !== chosen && row.words[i] !== row.words[chosen]).map(i => row.words[i]));
+    }
+    const chosen = [...allowed].flatMap(i => choices.has(i) ? [choices.get(i)] : members.has(i) ? [] : [i]);
     const view = project(row, chosen);
-    view.spellings = chosen.map(i => spellingByIndex.get(i) || row.spellings?.[i] || []);
+    if (groups.length) view.spellings = chosen.map(i => spellingByIndex.get(i) || row.spellings?.[i] || []);
     return view;
   }
 

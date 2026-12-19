@@ -58,4 +58,23 @@ with tempfile.TemporaryDirectory(prefix="shiritori-imagedup-") as temp:
     rows[4]["image_asset"] = "assets/shiritori/another.png"
     assert policy.decisions([4])[0]["action"] == "hold"
     assert rows[1]["image_asset"] == ""
-print("PASS: existing image reference, single stable-ID reservation, homonyms and hold reasons")
+    # Existing images with different descriptions can belong to an explicit group.
+    rows[1].update(meaning="胸の上で貝を食べることもある海の動物。", image_asset="assets/shiritori/alternate.png")
+    members = [dict(id=i, word=r['word'], meaning=r['meaning'], asset=r['image_asset'],
+                    level=3, sha256=sha) for i, r in enumerate(rows[:2], 1)]
+    review = [dict(reading="らっこ", genre="animal", representativeId=1, members=members)]
+    (root / 'shiritori-reviewed-spellings.js').write_text(
+        'const reviewedSpellingGroups =\n' + json.dumps(review) + ';\n', encoding='utf8')
+    old_asset = {k: v for k, v in asset.items() if k not in ('cropValidation', 'sha256')}
+    editorial = ImagePlan(root, rows, {"assets": [old_asset]})
+    editorial.metadata = {identity(r): (3, "animal", None, False) for r in rows}
+    approved = editorial.decisions([1, 2, 3])
+    assert all(result['reason'] == 'reviewed-spelling' and result['representativeId'] == 1
+               and result['groupIds'] == [1, 2] for result in approved[:2])
+    assert approved[2]['action'] == 'generate'
+    editorial.inventory[image]['sha256'] = "b" * 64
+    assert editorial.decisions([1, 2])[1]['reason'] == 'stale-editorial-spelling'
+    editorial.inventory[image]['sha256'] = sha
+    rows[1]['image_asset'] = ''
+    assert editorial.decisions([2])[0]['reason'] == 'stale-editorial-spelling'
+print("PASS: existing image reference, editorial groups, stable-ID reservation and conflict reasons")

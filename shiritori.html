@@ -1677,7 +1677,8 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
 <script src="shiritori-image-policy.js?v=20261014"></script>
 <script src="shiritori-mrs-details.js?v=fb073b6bfce570b2"></script>
 <script src="shiritori-meaning-sources.js?v=20261218-batch0037"></script>
-<script src="shiritori-vocabulary.js?v=20261219-spelling-variants"></script>
+<script src="shiritori-reviewed-spellings.js?v=20261219"></script>
+<script src="shiritori-vocabulary.js?v=20261219-editorial-spellings"></script>
 <script src="shiritori-dictionary.js?v=20261109-sense-kind"></script>
 <script src="shiritori-feedback-config.js?v=20261014"></script>
 <script src="shiritori-feedback.js?v=20261014"></script>
@@ -2076,21 +2077,22 @@ function getPool(prepared){
   const head=poolHead();
   const rows=[...(prepared||dictionary.poolRows(head,ST.level,ST.cpuGenres)),...dictionary.learned.values()]
     .filter(r=>ST.tail?firstChar(r.reading)===ST.tail:firstChar(r.reading,false)===head);
-  return rows.map(raw=>{
-    const r=ShiritoriVocabulary.collapseVariants(raw);
-    const indices=r.words.map((w,i)=>({i,level:r.meaningLevels?.[i]||r.level||4,genre:r.genres?.[i] || ShiritoriVocabulary.category(w,r.meanings[i],r.imagequeries[i]?.ja)}))
-      .filter(x=>x.level<=ST.level&&ST.cpuGenres.includes(x.genre)).map(x=>x.i);
-    return indices.length?ShiritoriVocabulary.project(r,indices):null;
-  }).filter(Boolean);
+  return rows.map(row=>poolEntry(row,ST.level,ST.cpuGenres)).filter(Boolean);
+}
+function poolEntry(row,level,genres){
+  const indices=row.words.flatMap((word,i)=>{
+    const grade=row.meaningLevels?.[i]||row.level||4;
+    const genre=row.genres?.[i]||ShiritoriVocabulary.category(word,row.meanings[i],row.imagequeries[i]?.ja);
+    return grade<=level&&genres.includes(genre)?[i]:[];
+  });
+  return indices.length?ShiritoriVocabulary.preferGeneral(ShiritoriVocabulary.collapseVariants(row,indices)):null;
 }
 // Keep each homophone's word, explanation and image together at its own level.
 // Explicit player entries above the selected level still receive an explanation.
 function rowForLevel(row){
-  row=ShiritoriVocabulary.preferGeneral(ShiritoriVocabulary.collapseVariants(row));
-  if(!row?.meaningLevels)return row;
-  const indices=row.meaningLevels.map((level,i)=>level<=ST.level?i:-1).filter(i=>i>=0);
-  if(!indices.length)return row;
-  return ShiritoriVocabulary.project(row,indices);
+  if(!row)return row;
+  const indices=row.meaningLevels?.flatMap((level,i)=>level<=ST.level?[i]:[]);
+  return ShiritoriVocabulary.preferGeneral(ShiritoriVocabulary.collapseVariants(row,indices?.length?indices:undefined));
 }
 function lookupRow(word){
   const n = norm(word);
@@ -3479,7 +3481,8 @@ async function showDetail(word, row, isNew=false){
   // ★ テキスト部分を先に描画してから画像を非同期で取得する
   ST.homoIdx=0;
   const placeholderImgs = iqs.map(()=>null);
-  detailView={token,words,meanings,imgs:placeholderImgs,isNew,reading:row.reading,spellings:row.spellings,sources:iqs.map(q=>q?.source||null)};
+  detailView={token,words,meanings,imgs:placeholderImgs,isNew,reading:row.reading,spellings:row.spellings,
+    sources:iqs.map(q=>q?.source||null),categories:iqs.map(q=>q?.category||'other')};
   renderDetailSlide(words, meanings, placeholderImgs, 0, isNew, row.reading);
 
   // 画像を非同期で取得して後から埋める（url/credit のペアの配列）
@@ -3549,7 +3552,7 @@ function renderDetailSlide(words,meanings,imgs,idx,isNew,readingText){
   document.getElementById('detRead').addEventListener('click',()=>{if(!ST.voice){document.getElementById('detRead').textContent='上の「おと」をオンにしてね';return;}readCurrentMeaning();});
   document.getElementById('detReadDetails')?.addEventListener('click',()=>{if(!ST.voice){document.getElementById('detReadDetails').textContent='上の「おと」をオンにしてね';return;}readCurrentMeaning(true);});
   document.getElementById('detStop').addEventListener('click',()=>{window.speechSynthesis?.cancel();if(finishSpeech)finishSpeech();});
-  document.getElementById('detReport').addEventListener('click',()=>ShiritoriFeedback.open({reading,word:w,meaning:m,imageUrl:detailView?.imgs[idx]?.url||'',imageCredit:detailView?.imgs[idx]?.credit?.text||'',category:lookupRow(reading)?.imagequeries[idx]?.category||'other'}));
+  document.getElementById('detReport').addEventListener('click',()=>ShiritoriFeedback.open({reading,word:w,meaning:m,imageUrl:detailView?.imgs[idx]?.url||'',imageCredit:detailView?.imgs[idx]?.credit?.text||'',category:detailView?.categories?.[idx]||'other'}));
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -3961,11 +3964,9 @@ async function cpuChoose(){
     if(round!==ST.round)return undefined;
     if(level!==ST.level||JSON.stringify(genres)!==JSON.stringify(ST.cpuGenres))return cpuChoose();
     // Use this request's rows even if another hints request finishes later.
-    const available=[...rows,...dictionary.learned.values()].filter(r=>firstChar(r.reading,false)===head).map(r=>{
-      const indices=r.words.map((w,i)=>({i,level:r.meaningLevels?.[i]||r.level||4,genre:r.genres?.[i]||ShiritoriVocabulary.category(w,r.meanings[i],r.imagequeries[i]?.ja)}))
-        .filter(x=>x.level<=level&&genres.includes(x.genre)).map(x=>x.i);
-      return indices.length?ShiritoriVocabulary.project(r,indices):null;
-    }).filter(Boolean);
+    const available=[...rows,...dictionary.learned.values()]
+      .filter(row=>firstChar(row.reading,false)===head)
+      .map(row=>poolEntry(row,level,genres)).filter(Boolean);
     return chooseCpuFromPool(available);
   }catch{dictionaryError(round,()=>ShiritoriPlayers.enabled()||ST.tail?cpuTurn():startCpuOpeningRound());return undefined;}
 }

@@ -154,6 +154,67 @@ async function check(page, origin, mobile) {
   await page.locator('#detPrev').click();
   assert.match(await page.locator('.det-summary').innerText(), /音楽作品/);
 
+  const editorial = require('../shiritori-reviewed-spellings.js');
+  for (const group of editorial) {
+    const selected = group.members.find(member => member.id === group.representativeId);
+    const others = group.members.filter(member => member !== selected);
+    const actual = await details(group.reading);
+    const i = actual.findIndex(entry => entry.word === selected.word && entry.meaning === selected.meaning);
+    assert.ok(i >= 0, group.reading);
+    assert.equal(actual[i].asset, selected.asset);
+    assert.deepEqual(actual[i].aliases, others.map(member => member.word));
+    for (let j = 0; j < i; j++) await page.locator('#detNext').click();
+    await page.locator('.det-spellings').waitFor();
+    await page.waitForFunction(asset => {
+      const img = document.querySelector('#detImgBox .img-main');
+      return img?.src.endsWith(asset) && img.complete && img.naturalWidth === 256;
+    }, selected.asset);
+    await page.locator('#detReport').click();
+    assert.equal(await page.locator('#reportWord').inputValue(), selected.word);
+    await page.locator('#reportClose').click();
+  }
+  const toy = await details('こま');
+  assert.ok(toy.some(entry => entry.word === '駒' && entry.meaning.includes('盤')));
+  assert.ok(toy.some(entry => entry.word === 'コマ' && entry.meaning.includes('彗星')));
+
+  const frogConditions = await page.evaluate(async () => {
+    resetGame();
+    ST.voice = false;
+    ST.tail = 'か';
+    ST.cpuGenres = ['animal'];
+    ST.cpuAllowN = false;
+    ST.showHints = true;
+    const prepared = await dictionary.prepare('か', 4, ['animal']);
+    prepared.forEach(row => { if (row.reading !== 'かえる') ST.used.add(norm(row.reading)); });
+    const results = [];
+    for (const level of [4, 1]) {
+      ST.level = level;
+      await renderCandidates();
+      const hints = [...document.querySelectorAll('#candPills .c-pill')].map(pill => pill.textContent);
+      const cpu = await cpuChoose();
+      results.push({level,hints,word:cpu?.words[0] ?? null,genre:cpu?.genres[0] ?? null,
+                    asset:cpu?.imagequeries[0].asset ?? null});
+      if (cpu) {
+        await showDetail(cpu.reading, cpu);
+        let report;
+        const open = ShiritoriFeedback.open;
+        try {
+          ShiritoriFeedback.open = detail => { report = detail; };
+          document.getElementById('detReport').click();
+        } finally {
+          ShiritoriFeedback.open = open;
+        }
+        results.at(-1).report = [report?.word, report?.meaning, report?.category];
+      }
+    }
+    return results;
+  });
+  const frog = editorial.find(group => group.reading === 'かえる').members.find(member => member.word === '蛙');
+  assert.deepEqual(frogConditions, [
+    {level:4,hints:['蛙'],word:'蛙',genre:'animal',asset:frog.asset,report:['蛙',frog.meaning,'animal']},
+    {level:1,hints:[],word:null,genre:null,asset:null},
+  ]);
+
   // The raw image catalog must still reach the original alternate image by ID.
   await page.goto(origin + '/shiritori-image-review.html');
   await page.locator('#message').filter({hasText: '準備できました'}).waitFor();
@@ -168,6 +229,16 @@ async function check(page, origin, mobile) {
   }
   assert.ok(found);
   assert.match(await page.locator('#picture').getAttribute('src'), /general1219v-word-96935\.png/);
+  await page.locator('#picture').evaluate(img => img.decode());
+  await page.locator('#search').fill('水溜まり みずたまり');
+  found = false;
+  for (let i = 0; i < 20; i++) {
+    if ((await page.locator('#asset').textContent()).includes('単語ID 81807 ／')) { found = true; break; }
+    if (await page.locator('#next').isDisabled()) break;
+    await page.locator('#next').click();
+  }
+  assert.ok(found);
+  assert.match(await page.locator('#picture').getAttribute('src'), /general1218h-word-81807\.png/);
   await page.locator('#picture').evaluate(img => img.decode());
   assert.deepEqual(errors, []);
 }

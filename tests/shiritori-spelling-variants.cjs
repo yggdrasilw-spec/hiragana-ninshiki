@@ -2,7 +2,9 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const vocab = require('../shiritori-vocabulary.js');
-const base = path.join(__dirname, '../data/shiritori-delivery');
+const base = path.join(process.env.SHIRITORI_DATA_ROOT || path.join(__dirname, '..'), 'data/shiritori-delivery');
+const editorial = require('../shiritori-reviewed-spellings.js');
+const editorialRows = new Map();
 const read = file => JSON.parse(fs.readFileSync(path.join(base, file), 'utf8'));
 const index = read('index.json');
 const counts = {};
@@ -16,6 +18,7 @@ for (const chunk of index.chunks) {
       const label = decision.reason || 'compatible';
       counts[label] = (counts[label] || 0) + 1;
     }
+    if (editorial.some(group => group.reading === row.reading)) editorialRows.set(row.reading, row);
     if (row.reading === 'あじさい') hydrangea = row;
     if (row.reading === 'はし') bridge = row;
     if (['あき','あいす','あめ'].includes(row.reading)) examples.set(row.reading, row);
@@ -46,6 +49,55 @@ const rain = vocab.collapseVariants(examples.get('あめ'));
 assert.deepEqual(rain.words, ['雨', '飴', '雨']);
 assert.deepEqual(rain.genres, ['nature', 'food', 'entertainment']);
 assert.equal(read('japan-places/index.json').coreSha256, index.sourceSha256);
+
+assert.equal(counts.compatible + counts['reviewed-spelling'], 183);
+assert.equal(counts['editorial-spelling'], editorial.length);
+for (const group of editorial) {
+  const raw = editorialRows.get(group.reading);
+  const original = structuredClone(raw);
+  const chosen = group.members.find(member => member.id === group.representativeId);
+  const alternatives = group.members.filter(member => member !== chosen);
+  const view = vocab.collapseVariants(raw);
+  const i = view.words.indexOf(chosen.word);
+  assert.equal(view.meanings[i], chosen.meaning);
+  assert.equal(view.imagequeries[i].asset, chosen.asset);
+  assert.deepEqual(view.spellings[i], alternatives.map(member => member.word));
+  for (const member of group.members) {
+    const index = raw.meanings.findIndex((meaning, j) => meaning === member.meaning && raw.words[j] === member.word);
+    assert.equal(raw.imagequeries[index].asset, member.asset);
+    const alone = vocab.collapseVariants(raw, [index]);
+    assert.deepEqual(alone.words, [member.word]);
+    assert.deepEqual(alone.meaningLevels, [member.level]);
+    assert.deepEqual(alone.genres, [member.genre]);
+    assert.deepEqual(alone.imagequeries, [raw.imagequeries[index]]);
+  }
+  for (const member of alternatives) {
+    assert.ok(!view.meanings.includes(member.meaning) || raw.meanings.filter(m => m === member.meaning).length > 1);
+  }
+  assert.deepEqual(raw, original);
+  const exactMember = raw.meanings.indexOf(chosen.meaning);
+  for (const stale of ['meaning', 'image', 'grade']) {
+    const changed = structuredClone(raw);
+    if (stale === 'meaning') changed.meanings[exactMember] += '改稿';
+    if (stale === 'image') changed.imagequeries[exactMember].asset = 'assets/shiritori/stale.png';
+    if (stale === 'grade') changed.meaningLevels[exactMember] = 4;
+    assert.ok(!vocab.variantDecisions(changed).some(x => x.reason === 'editorial-spelling'), stale);
+  }
+}
+const tops = vocab.collapseVariants(editorialRows.get('こま'));
+assert.ok(tops.words.includes('駒') && tops.meanings.some(m => m.includes('彗星')));
+const giraffes = vocab.collapseVariants(editorialRows.get('きりん'));
+assert.ok(giraffes.meanings.some(m => m.includes('中国の伝説')));
+const frogs = editorialRows.get('かえる');
+const animalFrog = frogs.words.indexOf('蛙');
+assert.deepEqual([frogs.meaningLevels[animalFrog], frogs.genres[animalFrog]], [4, 'animal']);
+assert.ok(vocab.collapseVariants(frogs).words.includes('帰る'));
+const cicadas = vocab.collapseVariants(editorialRows.get('せみ'));
+assert.ok(cicadas.meanings.some(m => m.includes('滑車')));
+const elephants = vocab.collapseVariants(editorialRows.get('ぞう'));
+assert.ok(['像', '増', '蔵'].every(word => elephants.words.includes(word)));
+
+
 
 
 const normal = {

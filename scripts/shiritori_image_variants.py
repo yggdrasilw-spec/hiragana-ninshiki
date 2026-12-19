@@ -34,6 +34,26 @@ def load_json(path):
     return json.loads(path.read_bytes())
 
 
+def load_editorial_groups(root):
+    path = root / 'shiritori-reviewed-spellings.js'
+    if not path.is_file():
+        return {}
+    _, separator, body = path.read_text(encoding='utf8').partition('const reviewedSpellingGroups =\n')
+    if not separator:
+        raise ValueError('Invalid reviewed spelling ledger')
+    groups = json.loads(body[:body.index(';\n')])
+    by_id = {}
+    for group in groups:
+        members = group['members']
+        ids = {member['id'] for member in members}
+        names = {member['word'] for member in members}
+        if (len(ids) != len(members) or len(names) != len(members) or len(ids) < 2
+                or group['representativeId'] not in ids or ids.intersection(by_id)):
+            raise ValueError('Overlapping or invalid reviewed spelling group')
+        by_id.update((i, group) for i in ids)
+    return by_id
+
+
 class ImagePlan:
     """Use stable 1-based dictionary row numbers. Never update dictionary or assets."""
 
@@ -44,6 +64,7 @@ class ImagePlan:
         self.inventory = None
         self.asset_index = None
         self.metadata = {}
+        self.editorial_groups = load_editorial_groups(root)
         self.groups = defaultdict(list)
         self.delivered = set()
         for row_id, row in enumerate(rows, 1):
@@ -81,7 +102,24 @@ class ImagePlan:
         self.delivered.update(needed)
 
     def matching_ids(self, row_id):
+        group = self.editorial_groups.get(row_id)
+        if group:
+            return [member['id'] for member in group['members']]
         return self.groups[sense_key(self.row(row_id))]
+
+    def editorial_match(self, group):
+        for member in group['members']:
+            row = self.row(member['id'])
+            if (reading_key(group['reading']) != reading_key(row['reading'])
+                    or (member['word'], member['meaning'], member['asset']) !=
+                    (row['word'], row['meaning'], row['image_asset'])):
+                return False
+            meta = self.metadata.get(identity(row))
+            if (not meta or meta[:2] != (member['level'], member.get('genre', group.get('genre')))
+                    or meta[3] is True or (meta[2] or {}).get('reviewStatus', '').endswith('provisional')):
+                return False
+        return self.reviewed_asset(group['representativeId'], group)
+
 
     def group_reason(self, ids):
         rows = [self.row(i) for i in ids]
@@ -113,7 +151,7 @@ class ImagePlan:
             return "explicit-image-policy"
         return None
 
-    def reviewed_asset(self, row_id):
+    def reviewed_asset(self, row_id, editorial_group=None):
         if self.asset_index is None:
             if self.manifest is None:
                 self.manifest = read_manifest(self.root / ASSET_PREFIX / "manifest.json")
@@ -125,11 +163,20 @@ class ImagePlan:
         asset = self.asset_index.get(key, {})
         record = self.inventory.get(key, {})
         sha = asset.get("sha256") or ""
+        has_crop_proof = bool(asset.get("cropValidation"))
+        if editorial_group is not None:
+            member = next(item for item in editorial_group['members'] if item['id'] == row_id)
+            # The older source sheets have manifest aliases and inventory hashes
+            # from before the per-crop proof was introduced.
+            if key != member['asset'] or (sha and sha != member['sha256']):
+                return False
+            sha = member['sha256']
+            has_crop_proof = True
         return (
             row["image_mode"] == "asset"
             and row["image_credit"] == asset.get("credit") == GENERATED_CREDIT
             and asset.get("status") == "reviewed" and bool(asset.get("review"))
-            and bool(asset.get("sourceSheet")) and bool(asset.get("cropValidation"))
+            and bool(asset.get("sourceSheet")) and has_crop_proof
             and bool(re.fullmatch(r"[0-9a-f]{64}", sha))
             and record.get("bucket") == "shiritori-images" and record.get("sha256") == sha
             and identity(row) == (asset.get("reading"), asset.get("word"), asset.get("meaning"))
@@ -148,6 +195,12 @@ class ImagePlan:
     def decision(self, row_id, ids, reservations):
         row = self.row(row_id)
         base = {"id": row_id, "groupIds": ids}
+        reviewed = self.editorial_groups.get(row_id)
+        if reviewed:
+            if not self.editorial_match(reviewed):
+                return {**base, "action": "hold", "reason": "stale-editorial-spelling"}
+            return {**base, "action": "existing", "reason": "reviewed-spelling",
+                    "representativeId": reviewed['representativeId']}
         if row["image_asset"]:
             return {**base, "action": "existing", "reason": "already-assigned"}
         if sense_key(row) in reservations:
@@ -214,6 +267,7 @@ def main():
     scoped = bool(args.ids or args.plan)
     if not scoped:
         ids = [i for group in policy.groups.values() if len(group) > 1 for i in group]
+        ids.extend(policy.editorial_groups)
     previous = {key for p in args.reserved for key in reservation_keys(p, policy)}
     decisions = policy.decisions(ids, previous)
     report = {
