@@ -267462,6 +267462,16 @@ const reviewedSpellingGroups =
         "asset": "assets/shiritori/general1219t-word-98889.png",
         "imageMode": "asset",
         "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98890,
+        "word": "藁稭長者",
+        "meaning": "一本のわらから物を交換し続けて、暮らしが豊かになる日本の昔話。",
+        "level": 4,
+        "genre": "fiction",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
       }
     ],
     "comparisonIds": [],
@@ -297959,6 +297969,16 @@ const reviewedSpellingGroups =
         "asset": null,
         "imageMode": "none",
         "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 93772,
+        "word": "足頸",
+        "meaning": "あしのさきと、すねをつないでいるところ。ここをまげると、あしのさきがうごく。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
       }
     ],
     "comparisonIds": [],
@@ -298098,6 +298118,16 @@ const reviewedSpellingGroups =
       {
         "id": 95435,
         "word": "いちぎょう",
+        "meaning": "文章などの横または縦に並んだ一つの列。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95436,
+        "word": "１行",
         "meaning": "文章などの横または縦に並んだ一つの列。",
         "level": 4,
         "genre": "other",
@@ -299600,6 +299630,16 @@ const reviewedSpellingGroups =
         "level": 1,
         "genre": "other",
         "asset": "assets/shiritori/expansion1024g-word-11846.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 67943,
+        "word": "暮し",
+        "meaning": "生活の特有の状態。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/model512-luna-s03-a01-word-67943.png",
         "imageMode": "asset",
         "sourceStatus": null
       },
@@ -302941,6 +302981,16 @@ const reviewedSpellingGroups =
       {
         "id": 94706,
         "word": "しんせつ",
+        "meaning": "あいてのことをかんがえ、こまっているひとに、やさしくするようす。たとえば、おとしたものをいっしょにひろう。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 94707,
+        "word": "深切",
         "meaning": "あいてのことをかんがえ、こまっているひとに、やさしくするようす。たとえば、おとしたものをいっしょにひろう。",
         "level": 4,
         "genre": "other",
@@ -329687,6 +329737,16 @@ const reviewedSpellingGroups =
         "sourceStatus": null
       },
       {
+        "id": 78523,
+        "word": "鼻唄",
+        "meaning": "口を閉じて歌う行為。",
+        "level": 4,
+        "genre": "arts",
+        "asset": "assets/shiritori/general1111-word-78523.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
         "id": 97560,
         "word": "はなうた",
         "meaning": "口を閉じたり小さな声で歌ったりすること。",
@@ -335176,6 +335236,16 @@ const reviewedSpellingGroups =
         "asset": "assets/shiritori/general1218d-word-95265.png",
         "imageMode": "asset",
         "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95266,
+        "word": "繃帯",
+        "meaning": "けがをした部分などに巻く細長い布。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-95266.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
       }
     ],
     "comparisonIds": [],
@@ -335611,6 +335681,16 @@ const reviewedSpellingGroups =
         "asset": null,
         "imageMode": "none",
         "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95288,
+        "word": "みそ汁",
+        "meaning": "だしに味噌を溶かして作る汁物。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-95288.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
       }
     ],
     "comparisonIds": [],
@@ -335638,6 +335718,16 @@ const reviewedSpellingGroups =
         "level": 4,
         "genre": "other",
         "asset": "assets/shiritori/general1218c-word-93660.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 93661,
+        "word": "湊",
+        "meaning": "船が停泊し、人や荷物を乗せたり降ろしたりする場所。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-93661.png",
         "imageMode": "asset",
         "sourceStatus": "source-checked-provisional"
       }
@@ -335719,6 +335809,16 @@ const reviewedSpellingGroups =
         "sourceStatus": null
       },
       {
+        "id": 79127,
+        "word": "耳朶",
+        "meaning": "人間の外耳の肉の垂れ下がった部分。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
         "id": 97670,
         "word": "みみたぶ",
         "meaning": "耳の下にある柔らかい部分。",
@@ -335783,6 +335883,16 @@ const reviewedSpellingGroups =
         "level": 4,
         "genre": "food",
         "asset": "assets/shiritori/general1219u-word-95295.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95296,
+        "word": "蒸パン",
+        "meaning": "生地を蒸してふくらませた食べ物。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218b-word-95296.png",
         "imageMode": "asset",
         "sourceStatus": "source-checked-provisional"
       }
@@ -358695,6 +358805,16 @@ const reviewedSpellingGroups =
         "asset": null,
         "imageMode": "none",
         "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97700,
+        "word": "餅搗き",
+        "meaning": "蒸したもち米を臼と杵でついて餅にすること。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218b-word-97700.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
       }
     ],
     "comparisonIds": [],
@@ -359043,6 +359163,16 @@ const reviewedSpellingGroups =
         "asset": "assets/shiritori/general1218j-word-95355.png",
         "imageMode": "asset",
         "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95356,
+        "word": "欲ばり",
+        "meaning": "必要以上に多く欲しがること。また、その人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
       }
     ],
     "comparisonIds": [],
@@ -359304,6 +359434,16 @@ const reviewedSpellingGroups =
         "asset": "assets/shiritori/general1219v-word-97764.png",
         "imageMode": "asset",
         "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97765,
+        "word": "綿あめ",
+        "meaning": "綿あめは、砂糖を細い糸のようにして集めたお菓子。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218b-word-97765.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
       }
     ],
     "comparisonIds": [],
@@ -359443,6 +359583,16 @@ const reviewedSpellingGroups =
       {
         "id": 102716,
         "word": "うばぐるま",
+        "meaning": "古い時代や用法の言葉。あかちゃんをのせておすくるま。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 102717,
+        "word": "うば車",
         "meaning": "古い時代や用法の言葉。あかちゃんをのせておすくるま。",
         "level": 4,
         "genre": "daily",
@@ -379799,6 +379949,16 @@ const reviewedSpellingGroups =
         "sourceStatus": null
       },
       {
+        "id": 95399,
+        "word": "蠟燭",
+        "meaning": "芯に火をつけて明かりをともす道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-95399.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
         "id": 97762,
         "word": "ロウソク",
         "meaning": "芯に火をつけて明かりをともす道具。",
@@ -379826,6 +379986,16 @@ const reviewedSpellingGroups =
         "asset": "assets/shiritori/expansion1024h-word-12979.png",
         "imageMode": "asset",
         "sourceStatus": null
+      },
+      {
+        "id": 93980,
+        "word": "おおみず",
+        "meaning": "水があふれるほど増えること。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218d-word-93980.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
       },
       {
         "id": 104119,
@@ -394466,6 +394636,16 @@ const reviewedSpellingGroups =
         "asset": "assets/shiritori/general1111b-word-69987.png",
         "imageMode": "asset",
         "sourceStatus": null
+      },
+      {
+        "id": 94134,
+        "word": "かみがた",
+        "meaning": "髪の形や整え方。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218c-word-94134.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
       }
     ],
     "comparisonIds": [],
@@ -395330,6 +395510,16 @@ const reviewedSpellingGroups =
       {
         "id": 98803,
         "word": "はだかの王さま",
+        "meaning": "見えない布を信じた王様に、子どもが本当のことを言うアンデルセン童話。",
+        "level": 4,
+        "genre": "fiction",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98804,
+        "word": "はだかの王様",
         "meaning": "見えない布を信じた王様に、子どもが本当のことを言うアンデルセン童話。",
         "level": 4,
         "genre": "fiction",
@@ -408745,6 +408935,16 @@ const reviewedSpellingGroups =
         "asset": "assets/shiritori/general1219v-word-96126.png",
         "imageMode": "asset",
         "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96127,
+        "word": "あそび相手",
+        "meaning": "いっしょに遊ぶ人。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1218c-word-96127.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
       }
     ],
     "comparisonIds": [],
@@ -408831,6 +409031,16 @@ const reviewedSpellingGroups =
         "genre": "other",
         "asset": "assets/shiritori/general1218d-word-95518.png",
         "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95519,
+        "word": "贈主",
+        "meaning": "贈り物を送った人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
         "sourceStatus": "source-checked-provisional"
       }
     ],
@@ -408976,6 +409186,16 @@ const reviewedSpellingGroups =
         "genre": "other",
         "asset": "assets/shiritori/general1218p-word-96178.png",
         "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96179,
+        "word": "表通",
+        "meaning": "町の主な大きい通り。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
         "sourceStatus": "source-checked-provisional"
       }
     ],
@@ -427674,6 +427894,16 @@ const reviewedSpellingGroups =
         "asset": "assets/shiritori/general1219s-word-98699.png",
         "imageMode": "asset",
         "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98700,
+        "word": "雛人形",
+        "meaning": "ひな祭りに飾る人形。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
       }
     ],
     "comparisonIds": [],
@@ -429289,6 +429519,16 @@ const reviewedSpellingGroups =
         "asset": null,
         "imageMode": "none",
         "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 94689,
+        "word": "知合い",
+        "meaning": "互いに知っている人。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218b-word-94689.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
       }
     ],
     "comparisonIds": [],
@@ -429491,6 +429731,16 @@ const reviewedSpellingGroups =
         "genre": "other",
         "asset": null,
         "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 93526,
+        "word": "睡気",
+        "meaning": "眠気は、眠くなる感じ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218c-word-93526.png",
+        "imageMode": "asset",
         "sourceStatus": "source-checked-provisional"
       }
     ],
