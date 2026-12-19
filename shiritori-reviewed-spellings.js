@@ -429771,6 +429771,16 @@ const reviewedSpellingGroups =
         "asset": "assets/shiritori/general1218p-word-69084.png",
         "imageMode": "asset",
         "sourceStatus": null
+      },
+      {
+        "id": 93048,
+        "word": "きしべ",
+        "meaning": "川や海や湖の岸の近く。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
       }
     ],
     "comparisonIds": [],
