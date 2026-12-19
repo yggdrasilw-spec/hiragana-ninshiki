@@ -37,8 +37,17 @@ assert.equal(hydrangea.imagequeries[1].asset, 'assets/shiritori/general1219v-wor
 assert.equal(JSON.stringify(hydrangea), untouched);
 assert.deepEqual(vocab.project(result, [0]).spellings, [['アジサイ']]);
 assert.strictEqual(vocab.collapseVariants(result), result);
-assert.strictEqual(vocab.collapseVariants(bridge), bridge);
-assert.ok(bridge.words.includes('橋') && bridge.words.includes('箸'));
+const bridgeView = vocab.collapseVariants(bridge);
+assert.deepEqual(bridgeView.words, ['箸', '橋', '端', '階']);
+assert.deepEqual(bridgeView.spellings, [[], ['はし'], [], []]);
+for (const [i, word] of bridgeView.words.entries()) {
+  const source = bridge.words.indexOf(word);
+  assert.equal(bridgeView.meanings[i], bridge.meanings[source]);
+  assert.equal(bridgeView.meaningLevels[i], bridge.meaningLevels[source]);
+  assert.equal(bridgeView.genres[i], bridge.genres[source]);
+  assert.deepEqual(bridgeView.imagequeries[i], bridge.imagequeries[source]);
+}
+assert.deepEqual(vocab.collapseVariants(bridge, [0, 1]).words, ['箸', '橋']);
 const autumn = vocab.collapseVariants(examples.get('あき'));
 const season = autumn.words.indexOf('秋');
 assert.deepEqual(autumn.spellings[season], ['あき']);
