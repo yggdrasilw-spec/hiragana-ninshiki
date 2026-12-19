@@ -447154,6 +447154,209 @@ const reviewedSpellingGroups =
     "comparisonIds": [],
     "displayOnly": true,
     "reviewBasis": "same-reading-reviewed-paraphrase"
+  },
+  {
+    "reading": "みとおし",
+    "representativeId": 70998,
+    "members": [
+      {
+        "id": 70998,
+        "word": "見とおし",
+        "meaning": "将来の成功の可能性。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 71000,
+        "word": "見通",
+        "meaning": "将来の成功の可能性。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "おじいさま",
+    "representativeId": 79804,
+    "members": [
+      {
+        "id": 79804,
+        "word": "お祖父様",
+        "meaning": "父あるいは母の父親。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 79806,
+        "word": "御祖父様",
+        "meaning": "父あるいは母の父親。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "おばあさま",
+    "representativeId": 79824,
+    "members": [
+      {
+        "id": 79824,
+        "word": "お祖母さま",
+        "meaning": "父あるいは母の母親。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 79825,
+        "word": "お祖母様",
+        "meaning": "父あるいは母の母親。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ほねぐみ",
+    "representativeId": 78958,
+    "members": [
+      {
+        "id": 78958,
+        "word": "骨組",
+        "meaning": "基礎となる構造。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 78959,
+        "word": "骨組み",
+        "meaning": "基礎となる構造。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "みちづれ",
+    "representativeId": 79111,
+    "members": [
+      {
+        "id": 79111,
+        "word": "道づれ",
+        "meaning": "一緒に旅をする人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 79112,
+        "word": "道連れ",
+        "meaning": "一緒に旅をする人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "おばあさま",
+    "representativeId": 79822,
+    "members": [
+      {
+        "id": 79822,
+        "word": "お婆さま",
+        "meaning": "歳を取った女性。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 79823,
+        "word": "お婆様",
+        "meaning": "歳を取った女性。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "くりかえし",
+    "representativeId": 71303,
+    "members": [
+      {
+        "id": 71303,
+        "word": "繰りかえし",
+        "meaning": "繰り返す行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 71304,
+        "word": "繰返し",
+        "meaning": "繰り返す行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
   }
 ];
 if (typeof module !== 'undefined') module.exports = reviewedSpellingGroups;
