@@ -154582,6 +154582,5106 @@ const reviewedSpellingGroups =
     "comparisonIds": [],
     "displayOnly": true,
     "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "びん",
+    "representativeId": 92722,
+    "members": [
+      {
+        "id": 92722,
+        "word": "びん",
+        "meaning": "液体や食べ物などを入れる、口の狭い容器。ガラス製のものが多い。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-92722.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92723,
+        "word": "壜",
+        "meaning": "液体や食べ物などを入れる、口の狭い容器。ガラス製のものが多い。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-92723.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92724,
+        "word": "罎",
+        "meaning": "液体や食べ物などを入れる、口の狭い容器。ガラス製のものが多い。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219v-word-92724.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96577,
+        "word": "ビン",
+        "meaning": "液体や食べ物などを入れる、口の狭い容器。ガラス製のものが多い。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218c-word-96577.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひなぎく",
+    "representativeId": 78658,
+    "members": [
+      {
+        "id": 78658,
+        "word": "雛菊",
+        "meaning": "よく発達した舌状花が通常一重の輪に配列された頭花を持つ、数多い各種のキク科の植物の総称。",
+        "level": 4,
+        "genre": "plant",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 105651,
+        "word": "ひなぎく",
+        "meaning": "よく発達した舌状花が通常一重の輪に配列された頭花を持つ、数多い各種のキク科の植物の総称。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1219t-word-105651.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105652,
+        "word": "ひな菊",
+        "meaning": "よく発達した舌状花が通常一重の輪に配列された頭花を持つ、数多い各種のキク科の植物の総称。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1219u-word-105652.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105653,
+        "word": "ヒナギク",
+        "meaning": "よく発達した舌状花が通常一重の輪に配列された頭花を持つ、数多い各種のキク科の植物の総称。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1219v-word-105653.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひくいどり",
+    "representativeId": 81422,
+    "members": [
+      {
+        "id": 81422,
+        "word": "食火鶏",
+        "meaning": "角状のトサカを持つオーストラリアとニューギニア産大型の黒い飛べない鳥。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general02-word-81422.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108056,
+        "word": "ひくいどり",
+        "meaning": "角状のトサカを持つオーストラリアとニューギニア産大型の黒い飛べない鳥。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1219u-word-108056.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 108057,
+        "word": "火食い鳥",
+        "meaning": "角状のトサカを持つオーストラリアとニューギニア産大型の黒い飛べない鳥。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1219v-word-108057.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 108058,
+        "word": "火食鳥",
+        "meaning": "角状のトサカを持つオーストラリアとニューギニア産大型の黒い飛べない鳥。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふなだいく",
+    "representativeId": 81564,
+    "members": [
+      {
+        "id": 81564,
+        "word": "船大工",
+        "meaning": "木造船の建造や進水を手伝う大工。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107-word-81564.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108182,
+        "word": "ふなだいく",
+        "meaning": "木造船の建造や進水を手伝う大工。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-108182.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 108183,
+        "word": "舟大工",
+        "meaning": "木造船の建造や進水を手伝う大工。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-108183.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はなびら",
+    "representativeId": 95117,
+    "members": [
+      {
+        "id": 95117,
+        "word": "はなびら",
+        "meaning": "花を形作る一枚一枚の薄い部分。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-95117.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95118,
+        "word": "瓣",
+        "meaning": "花を形作る一枚一枚の薄い部分。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-95118.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95119,
+        "word": "花片",
+        "meaning": "花を形作る一枚一枚の薄い部分。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218c-word-95119.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ばれいしょ",
+    "representativeId": 108035,
+    "members": [
+      {
+        "id": 108035,
+        "word": "ばれいしょ",
+        "meaning": "地下にできる茎を食用にする植物。カレーや肉じゃがなどに使う。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-108035.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 108036,
+        "word": "バレイショ",
+        "meaning": "地下にできる茎を食用にする植物。カレーや肉じゃがなどに使う。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219v-word-108036.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 108037,
+        "word": "馬鈴藷",
+        "meaning": "地下にできる茎を食用にする植物。カレーや肉じゃがなどに使う。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218b-word-108037.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふうせんかずら",
+    "representativeId": 117661,
+    "members": [
+      {
+        "id": 117661,
+        "word": "風船葛",
+        "meaning": "風船のような大きな種子の鞘が観賞用になる、木質の多年生よじ登り植物; 熱帯インド、アフリカ、アメリカ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218p-word-117661.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119135,
+        "word": "ふうせんかずら",
+        "meaning": "風船のような大きな種子の鞘が観賞用になる、木質の多年生よじ登り植物; 熱帯インド、アフリカ、アメリカ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-119135.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119136,
+        "word": "フウセンカズラ",
+        "meaning": "風船のような大きな種子の鞘が観賞用になる、木質の多年生よじ登り植物; 熱帯インド、アフリカ、アメリカ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-119136.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はなぞの",
+    "representativeId": 70770,
+    "members": [
+      {
+        "id": 70770,
+        "word": "花園",
+        "meaning": "顕花植物を特色にしている庭。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1106b-word-70770.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 102011,
+        "word": "はなぞの",
+        "meaning": "顕花植物を特色にしている庭。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1219t-word-102011.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はむし",
+    "representativeId": 75484,
+    "members": [
+      {
+        "id": 75484,
+        "word": "葉虫",
+        "meaning": "植物葉を食べる明るく着色されたかぶと虫; 幼虫は根や茎に寄生する。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1106b-word-75484.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 103595,
+        "word": "はむし",
+        "meaning": "植物葉を食べる明るく着色されたかぶと虫; 幼虫は根や茎に寄生する。",
+        "level": 4,
+        "genre": "plant",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 103596,
+        "word": "ハムシ",
+        "meaning": "植物葉を食べる明るく着色されたかぶと虫; 幼虫は根や茎に寄生する。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1219u-word-103596.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 103597,
+        "word": "金花虫",
+        "meaning": "植物葉を食べる明るく着色されたかぶと虫; 幼虫は根や茎に寄生する。",
+        "level": 4,
+        "genre": "plant",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひゆか",
+    "representativeId": 75549,
+    "members": [
+      {
+        "id": 75549,
+        "word": "ヒユ科",
+        "meaning": "全世界に分布する草本と低木の科。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107b-word-75549.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 103635,
+        "word": "ヒユか",
+        "meaning": "全世界に分布する草本と低木の科。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-103635.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひるがおか",
+    "representativeId": 81471,
+    "members": [
+      {
+        "id": 81471,
+        "word": "ヒルガオ科",
+        "meaning": "アサガオ; サンシキヒルガオ; サツマイモ; トランペット型の花とよじ登りまたは巻きつきの習性を持つ植物。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general02-word-81471.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108099,
+        "word": "ヒルガオか",
+        "meaning": "アサガオ; サンシキヒルガオ; サツマイモ; トランペット型の花とよじ登りまたは巻きつきの習性を持つ植物。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1219t-word-108099.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふっきそう",
+    "representativeId": 81559,
+    "members": [
+      {
+        "id": 81559,
+        "word": "富貴草",
+        "meaning": "白い花の頂生穂状花序を持つ、成長の遅い日本の常緑亜低木; 地被植物として栽培されている。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1111-word-81559.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108172,
+        "word": "ふっきそう",
+        "meaning": "白い花の頂生穂状花序を持つ、成長の遅い日本の常緑亜低木; 地被植物として栽培されている。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1219v-word-108172.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 108173,
+        "word": "フッキソウ",
+        "meaning": "白い花の頂生穂状花序を持つ、成長の遅い日本の常緑亜低木; 地被植物として栽培されている。",
+        "level": 4,
+        "genre": "plant",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぱらごむのき",
+    "representativeId": 83745,
+    "members": [
+      {
+        "id": 83745,
+        "word": "パラゴムの木",
+        "meaning": "アマゾンとオリノコ川の落葉樹で、革のような葉を持ち、香りの良い黄白色の花をつける; それは商業ゴムの主要な源である乳濁液を産出する。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 110688,
+        "word": "パラゴムのき",
+        "meaning": "アマゾンとオリノコ川の落葉樹で、革のような葉を持ち、香りの良い黄白色の花をつける; それは商業ゴムの主要な源である乳濁液を産出する。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-110688.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 110689,
+        "word": "パラゴムノキ",
+        "meaning": "アマゾンとオリノコ川の落葉樹で、革のような葉を持ち、香りの良い黄白色の花をつける; それは商業ゴムの主要な源である乳濁液を産出する。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-110689.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "びっくりばこ",
+    "representativeId": 83792,
+    "members": [
+      {
+        "id": 83792,
+        "word": "びっくり箱",
+        "meaning": "ふたを開けると箱からおもちゃのピエロが飛び出す遊び道具。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 110736,
+        "word": "びっくりばこ",
+        "meaning": "ふたを開けると箱からおもちゃのピエロが飛び出す遊び道具。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219u-word-110736.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 110737,
+        "word": "ビックリ箱",
+        "meaning": "ふたを開けると箱からおもちゃのピエロが飛び出す遊び道具。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1218b-word-110737.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふらいすばん",
+    "representativeId": 83857,
+    "members": [
+      {
+        "id": 83857,
+        "word": "フライス盤",
+        "meaning": "往復台に固定された金属がそれを形作る回転するカッターに対して供給される機械。",
+        "level": 4,
+        "genre": "technology",
+        "asset": "assets/shiritori/general02-word-83857.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 110808,
+        "word": "フライスばん",
+        "meaning": "往復台に固定された金属がそれを形作る回転するカッターに対して供給される機械。",
+        "level": 4,
+        "genre": "technology",
+        "asset": "assets/shiritori/general1219u-word-110808.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひゃくにちそう",
+    "representativeId": 85368,
+    "members": [
+      {
+        "id": 85368,
+        "word": "百日草",
+        "meaning": "様々で明るい色の頭状花序のために栽培される、ヒャクニチソウ属の各種の植物の総称。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1218p-word-85368.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 112854,
+        "word": "ひゃくにちそう",
+        "meaning": "様々で明るい色の頭状花序のために栽培される、ヒャクニチソウ属の各種の植物の総称。",
+        "level": 4,
+        "genre": "plant",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 112855,
+        "word": "ヒャクニチソウ",
+        "meaning": "様々で明るい色の頭状花序のために栽培される、ヒャクニチソウ属の各種の植物の総称。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1219u-word-112855.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひゃくじゅうのおう",
+    "representativeId": 86965,
+    "members": [
+      {
+        "id": 86965,
+        "word": "百獣の王",
+        "meaning": "雄には毛深い鬣のある黄褐色の毛並みを有するアフリカとインドの大きな群生している捕食性の猫科の動物。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1219t-word-86965.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 115398,
+        "word": "ひゃくじゅうのおう",
+        "meaning": "雄には毛深い鬣のある黄褐色の毛並みを有するアフリカとインドの大きな群生している捕食性の猫科の動物。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1219u-word-115398.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふゆぎ",
+    "representativeId": 92446,
+    "members": [
+      {
+        "id": 92446,
+        "word": "ふゆぎ",
+        "meaning": "寒い冬に着る、暖かい服。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219u-word-92446.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92447,
+        "word": "冬着",
+        "meaning": "寒い冬に着る、暖かい服。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-92447.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふた",
+    "representativeId": 92727,
+    "members": [
+      {
+        "id": 92727,
+        "word": "ふた",
+        "meaning": "容器の口をおおい、中身が出ないようにするもの。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-92727.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96578,
+        "word": "フタ",
+        "meaning": "容器の口をおおい、中身が出ないようにするもの。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218c-word-96578.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "びょうぶ",
+    "representativeId": 95188,
+    "members": [
+      {
+        "id": 95188,
+        "word": "びょうぶ",
+        "meaning": "折りたたんで立てる部屋の仕切りや飾り。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218h-word-95188.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95189,
+        "word": "屛風",
+        "meaning": "折りたたんで立てる部屋の仕切りや飾り。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219u-word-95189.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はるまき",
+    "representativeId": 97572,
+    "members": [
+      {
+        "id": 97572,
+        "word": "はるまき",
+        "meaning": "具を薄い皮で包み、揚げたり焼いたりした料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219v-word-97572.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97573,
+        "word": "春巻",
+        "meaning": "具を薄い皮で包み、揚げたり焼いたりした料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218b-word-97573.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はつでんしせつ",
+    "representativeId": 99380,
+    "members": [
+      {
+        "id": 99380,
+        "word": "発電施設",
+        "meaning": "発電を行うための建物や設備。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-99380.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99935,
+        "word": "はつでんしせつ",
+        "meaning": "発電を行うための建物や設備。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218c-word-99935.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふうきぐさ",
+    "representativeId": 100918,
+    "members": [
+      {
+        "id": 100918,
+        "word": "ふうきぐさ",
+        "meaning": "白い花の頂生穂状花序を持つ、成長の遅い日本の常緑亜低木; 地被植物として栽培されている。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1219t-word-100918.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 100919,
+        "word": "富貴草",
+        "meaning": "白い花の頂生穂状花序を持つ、成長の遅い日本の常緑亜低木; 地被植物として栽培されている。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1219u-word-100919.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "びじょざくら",
+    "representativeId": 117434,
+    "members": [
+      {
+        "id": 117434,
+        "word": "美女桜",
+        "meaning": "様々な色彩の花の派手な穂状花序のために栽培されるバーベナ属のたくさんの熱帯または亜熱帯のアメリカ植物のどれか。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-117434.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118983,
+        "word": "びじょざくら",
+        "meaning": "様々な色彩の花の派手な穂状花序のために栽培されるバーベナ属のたくさんの熱帯または亜熱帯のアメリカ植物のどれか。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-118983.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "あかまた",
+    "representativeId": 12806,
+    "members": [
+      {
+        "id": 12806,
+        "word": "アカマタ",
+        "meaning": "赤茶色の地に黒っぽい帯があるヘビの仲間の爬虫類。沖縄諸島や奄美諸島などにすむ。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/biology20261017-word-12806.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 103901,
+        "word": "あかまた",
+        "meaning": "赤茶色の地に黒っぽい帯があるヘビの仲間の爬虫類。沖縄諸島や奄美諸島などにすむ。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふさい",
+    "representativeId": 67047,
+    "members": [
+      {
+        "id": 67047,
+        "word": "夫妻",
+        "meaning": "互いに結婚している2人。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general01-word-67047.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 101644,
+        "word": "ふさい",
+        "meaning": "互いに結婚している2人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はんざい",
+    "representativeId": 67105,
+    "members": [
+      {
+        "id": 67105,
+        "word": "犯罪",
+        "meaning": "法律で罰せられる行為; 通常悪い行為と見なされる。",
+        "level": 4,
+        "genre": "society",
+        "asset": "assets/shiritori/general01-word-67105.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 102015,
+        "word": "はんざい",
+        "meaning": "法律で罰せられる行為; 通常悪い行為と見なされる。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はんけつ",
+    "representativeId": 67312,
+    "members": [
+      {
+        "id": 67312,
+        "word": "判決",
+        "meaning": "法定に提出された事柄について司法権の法廷による決定。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general01-word-67312.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 102013,
+        "word": "はんけつ",
+        "meaning": "法定に提出された事柄について司法権の法廷による決定。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はんらん",
+    "representativeId": 67313,
+    "members": [
+      {
+        "id": 67313,
+        "word": "反乱",
+        "meaning": "権威への組織化された抵抗; 1つの派閥が別の派閥から支配権をもぎ取ろうとする闘争。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general01-word-67313.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 102018,
+        "word": "はんらん",
+        "meaning": "権威への組織化された抵抗; 1つの派閥が別の派閥から支配権をもぎ取ろうとする闘争。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 102019,
+        "word": "叛乱",
+        "meaning": "権威への組織化された抵抗; 1つの派閥が別の派閥から支配権をもぎ取ろうとする闘争。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふくざつさ",
+    "representativeId": 67346,
+    "members": [
+      {
+        "id": 67346,
+        "word": "複雑さ",
+        "meaning": "込み入って複合的な性質。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general01-word-67346.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 102346,
+        "word": "ふくざつさ",
+        "meaning": "込み入って複合的な性質。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はまき",
+    "representativeId": 67622,
+    "members": [
+      {
+        "id": 67622,
+        "word": "葉巻",
+        "meaning": "喫煙のための1本のタバコ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/model512-luna-s07-a01-word-67622.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 68047,
+        "word": "葉巻き",
+        "meaning": "喫煙のための1本のタバコ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101627,
+        "word": "はまき",
+        "meaning": "喫煙のための1本のタバコ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "へんこう",
+    "representativeId": 67724,
+    "members": [
+      {
+        "id": 67724,
+        "word": "変更",
+        "meaning": "何かが1つの状態または段階からもう一つに通過するときに、起こる出来事。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/model512-terra-s11-a01-word-67724.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 102051,
+        "word": "變更",
+        "meaning": "何かが1つの状態または段階からもう一つに通過するときに、起こる出来事。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はなしことば",
+    "representativeId": 67834,
+    "members": [
+      {
+        "id": 67834,
+        "word": "話し言葉",
+        "meaning": "口から発する言葉によるコミュニケーション。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/model512-luna-s01-a02-word-67834.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 72018,
+        "word": "話しことば",
+        "meaning": "口から発する言葉によるコミュニケーション。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 102517,
+        "word": "はなしことば",
+        "meaning": "口から発する言葉によるコミュニケーション。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 102518,
+        "word": "話言葉",
+        "meaning": "口から発する言葉によるコミュニケーション。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はなわ",
+    "representativeId": 69494,
+    "members": [
+      {
+        "id": 69494,
+        "word": "花環",
+        "meaning": "装飾目的のための葉あるいは花のある円形の帯からなるフラワーアレンジメント。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107b-word-69494.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 69495,
+        "word": "花輪",
+        "meaning": "装飾目的のための葉あるいは花のある円形の帯からなるフラワーアレンジメント。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひふく",
+    "representativeId": 69545,
+    "members": [
+      {
+        "id": 69545,
+        "word": "被服",
+        "meaning": "人の体に着られるようにデザインされた覆い。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1111b-word-69545.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 101635,
+        "word": "ひふく",
+        "meaning": "人の体に着られるようにデザインされた覆い。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふみん",
+    "representativeId": 69589,
+    "members": [
+      {
+        "id": 69589,
+        "word": "不眠",
+        "meaning": "眠れない（あるいは、眠ろうとしない）一時的な状況。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218i-word-69589.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 101646,
+        "word": "ふみん",
+        "meaning": "眠れない（あるいは、眠ろうとしない）一時的な状況。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぶりき",
+    "representativeId": 69598,
+    "members": [
+      {
+        "id": 69598,
+        "word": "鉄葉",
+        "meaning": "錆を防ぐためにスズめっきされた鉄あるいは鋼鉄の薄い板; 特に缶、ポットとブリキ缶に使用される。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107b-word-69598.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 101650,
+        "word": "錻",
+        "meaning": "錆を防ぐためにスズめっきされた鉄あるいは鋼鉄の薄い板; 特に缶、ポットとブリキ缶に使用される。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 101651,
+        "word": "錻力",
+        "meaning": "錆を防ぐためにスズめっきされた鉄あるいは鋼鉄の薄い板; 特に缶、ポットとブリキ缶に使用される。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はっかん",
+    "representativeId": 70758,
+    "members": [
+      {
+        "id": 70758,
+        "word": "発汗",
+        "meaning": "塩分のある液体を分泌する皮膚の汗の分泌腺の過程。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218e-word-70758.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 102006,
+        "word": "はっかん",
+        "meaning": "塩分のある液体を分泌する皮膚の汗の分泌腺の過程。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はんしゅ",
+    "representativeId": 70782,
+    "members": [
+      {
+        "id": 70782,
+        "word": "藩主",
+        "meaning": "旧体制における地位のある人。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218j-word-70782.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 102016,
+        "word": "はんしゅ",
+        "meaning": "旧体制における地位のある人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はんせん",
+    "representativeId": 70783,
+    "members": [
+      {
+        "id": 70783,
+        "word": "帆船",
+        "meaning": "小型帆船; 通常単一のマストで。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1106b-word-70783.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 102017,
+        "word": "はんせん",
+        "meaning": "小型帆船; 通常単一のマストで。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ばいてん",
+    "representativeId": 70795,
+    "members": [
+      {
+        "id": 70795,
+        "word": "売店",
+        "meaning": "品物が販売のために展示される場所。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218g-word-70795.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 102020,
+        "word": "ばいてん",
+        "meaning": "品物が販売のために展示される場所。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひじゅん",
+    "representativeId": 70814,
+    "members": [
+      {
+        "id": 70814,
+        "word": "批准",
+        "meaning": "正式に批准するか、または確認することによって有効にすること。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219s-word-70814.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 102027,
+        "word": "ひじゅん",
+        "meaning": "正式に批准するか、または確認することによって有効にすること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふどうさんや",
+    "representativeId": 72047,
+    "members": [
+      {
+        "id": 72047,
+        "word": "不動産屋",
+        "meaning": "土地の売買のための業者として仕事をする認可を受けている人。",
+        "level": 4,
+        "genre": "society",
+        "asset": "assets/shiritori/general1218k-word-72047.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 102528,
+        "word": "ふどうさんや",
+        "meaning": "土地の売買のための業者として仕事をする認可を受けている人。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぶっかしすう",
+    "representativeId": 72050,
+    "members": [
+      {
+        "id": 72050,
+        "word": "物価指数",
+        "meaning": "長期にわたり個々の商品（またはマーケットバスケット）の価格の相対的な変化の跡をたどる指数。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107-word-72050.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 102530,
+        "word": "ぶっかしすう",
+        "meaning": "長期にわたり個々の商品（またはマーケットバスケット）の価格の相対的な変化の跡をたどる指数。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "へんかきゅう",
+    "representativeId": 72057,
+    "members": [
+      {
+        "id": 72057,
+        "word": "変化球",
+        "meaning": "打者に近づくにつれ球筋が曲がるように回転をかけて投げられる野球のボール。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1107b-word-72057.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 102535,
+        "word": "へんかきゅう",
+        "meaning": "打者に近づくにつれ球筋が曲がるように回転をかけて投げられる野球のボール。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひょうはくざい",
+    "representativeId": 72193,
+    "members": [
+      {
+        "id": 72193,
+        "word": "漂白剤",
+        "meaning": "物を白くしたり無色にしたりする薬品。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 102616,
+        "word": "ひょうはくざい",
+        "meaning": "物を白くしたり無色にしたりする薬品。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218h-word-102616.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふとう",
+    "representativeId": 72492,
+    "members": [
+      {
+        "id": 72492,
+        "word": "埠頭",
+        "meaning": "海岸から水のある方へ突き出て作られた、柱で支えられた台; 船をつけて荷を積み降ろしするための埠頭。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1106b-word-72492.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 103665,
+        "word": "ふとう",
+        "meaning": "海岸から水のある方へ突き出て作られた、柱で支えられた台; 船をつけて荷を積み降ろしするための埠頭。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 103666,
+        "word": "ふ頭",
+        "meaning": "海岸から水のある方へ突き出て作られた、柱で支えられた台; 船をつけて荷を積み降ろしするための埠頭。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 103667,
+        "word": "阜頭",
+        "meaning": "海岸から水のある方へ突き出て作られた、柱で支えられた台; 船をつけて荷を積み降ろしするための埠頭。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひあかり",
+    "representativeId": 72662,
+    "members": [
+      {
+        "id": 72662,
+        "word": "火明かり",
+        "meaning": "（特に暖炉の）火の明かり。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218p-word-72662.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 78622,
+        "word": "火明り",
+        "meaning": "（特に暖炉の）火の明かり。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 105627,
+        "word": "ひあかり",
+        "meaning": "（特に暖炉の）火の明かり。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふなのり",
+    "representativeId": 72666,
+    "members": [
+      {
+        "id": 72666,
+        "word": "船乗り",
+        "meaning": "船乗りとして従事する人。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1106b-word-72666.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105748,
+        "word": "ふなのり",
+        "meaning": "船乗りとして従事する人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105749,
+        "word": "船のり",
+        "meaning": "船乗りとして従事する人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ばいしんいん",
+    "representativeId": 72772,
+    "members": [
+      {
+        "id": 72772,
+        "word": "陪審員",
+        "meaning": "陪審をつとめる（または陪審に呼ばれるのを待っている）人。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218k-word-72772.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 110663,
+        "word": "ばいしんいん",
+        "meaning": "陪審をつとめる（または陪審に呼ばれるのを待っている）人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ばんきん",
+    "representativeId": 73049,
+    "members": [
+      {
+        "id": 73049,
+        "word": "板金",
+        "meaning": "1枚の薄い板に作られた金属。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general02-word-73049.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105619,
+        "word": "ばんきん",
+        "meaning": "1枚の薄い板に作られた金属。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105620,
+        "word": "鈑金",
+        "meaning": "1枚の薄い板に作られた金属。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぱんきじ",
+    "representativeId": 73053,
+    "members": [
+      {
+        "id": 73053,
+        "word": "パン生地",
+        "meaning": "パンのためのさまざまな生地。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1107-word-73053.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105623,
+        "word": "パンきじ",
+        "meaning": "パンのためのさまざまな生地。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひどけい",
+    "representativeId": 73055,
+    "members": [
+      {
+        "id": 73055,
+        "word": "日時計",
+        "meaning": "指針が調整された目盛盤に落とす影によって日中時間を示す時計。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107b-word-73055.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105650,
+        "word": "ひどけい",
+        "meaning": "指針が調整された目盛盤に落とす影によって日中時間を示す時計。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふさんか",
+    "representativeId": 73058,
+    "members": [
+      {
+        "id": 73058,
+        "word": "不参加",
+        "meaning": "集団の活動から身を引いていること。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218l-word-73058.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105741,
+        "word": "ふさんか",
+        "meaning": "集団の活動から身を引いていること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぶんぴつか",
+    "representativeId": 73223,
+    "members": [
+      {
+        "id": 73223,
+        "word": "文筆家",
+        "meaning": "職業的（報酬のため）に（本、物語、記事、または、そのようなものを）書く。",
+        "level": 4,
+        "genre": "fiction",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 108223,
+        "word": "ぶんぴつか",
+        "meaning": "職業的（報酬のため）に（本、物語、記事、または、そのようなものを）書く。",
+        "level": 4,
+        "genre": "fiction",
+        "asset": "assets/shiritori/general1218h-word-108223.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ばすかいしゃ",
+    "representativeId": 73368,
+    "members": [
+      {
+        "id": 73368,
+        "word": "バス会社",
+        "meaning": "地方交通を供給する公益事業体。",
+        "level": 4,
+        "genre": "society",
+        "asset": "assets/shiritori/general1111-word-73368.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 110667,
+        "word": "バスかいしゃ",
+        "meaning": "地方交通を供給する公益事業体。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "びじゅつひん",
+    "representativeId": 73372,
+    "members": [
+      {
+        "id": 73372,
+        "word": "美術品",
+        "meaning": "傑作美術のひとつの作品である芸術（特に、芸術的価値のある絵画、彫刻）。",
+        "level": 4,
+        "genre": "arts",
+        "asset": "assets/shiritori/general1111-word-73372.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 110732,
+        "word": "びじゅつひん",
+        "meaning": "傑作美術のひとつの作品である芸術（特に、芸術的価値のある絵画、彫刻）。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふうぼうがらす",
+    "representativeId": 73523,
+    "members": [
+      {
+        "id": 73523,
+        "word": "風防ガラス",
+        "meaning": "乗り物に乗っている人を守る（ガラスのような）透明な仕切り。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general02-word-73523.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 112889,
+        "word": "ふうぼうガラス",
+        "meaning": "乗り物に乗っている人を守る（ガラスのような）透明な仕切り。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 112890,
+        "word": "風防硝子",
+        "meaning": "乗り物に乗っている人を守る（ガラスのような）透明な仕切り。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はんしゃぼうえんきょう",
+    "representativeId": 73678,
+    "members": [
+      {
+        "id": 73678,
+        "word": "反射望遠鏡",
+        "meaning": "接眼レンズで増幅する画像を作る大きな凹面鏡で成る光学望遠鏡。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107b-word-73678.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 116278,
+        "word": "はんしゃぼうえんきょう",
+        "meaning": "接眼レンズで増幅する画像を作る大きな凹面鏡で成る光学望遠鏡。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "びく",
+    "representativeId": 74066,
+    "members": [
+      {
+        "id": 74066,
+        "word": "魚籠",
+        "meaning": "魚を保持するために釣り人によって使われた小枝のかご。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1111-word-74066.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 102842,
+        "word": "びく",
+        "meaning": "魚を保持するために釣り人によって使われた小枝のかご。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 102843,
+        "word": "魚籃",
+        "meaning": "魚を保持するために釣り人によって使われた小枝のかご。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はばき",
+    "representativeId": 75483,
+    "members": [
+      {
+        "id": 75483,
+        "word": "幅木",
+        "meaning": "壁と床との接合面を隠す繰形。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1111b-word-75483.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 103592,
+        "word": "はばき",
+        "meaning": "壁と床との接合面を隠す繰形。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 103593,
+        "word": "巾木",
+        "meaning": "壁と床との接合面を隠す繰形。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひのみ",
+    "representativeId": 75544,
+    "members": [
+      {
+        "id": 75544,
+        "word": "火の見",
+        "meaning": "火事に対する見張りを立てた見張り塔。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general02-word-75544.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 103630,
+        "word": "ひのみ",
+        "meaning": "火事に対する見張りを立てた見張り塔。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふかき",
+    "representativeId": 75587,
+    "members": [
+      {
+        "id": 75587,
+        "word": "孵化器",
+        "meaning": "サーモスタットを用いて一定温度を保つよう考案された箱から成る装置; ひよこ、または未熟児のために使用される。",
+        "level": 4,
+        "genre": "technology",
+        "asset": "assets/shiritori/general1107-word-75587.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 103651,
+        "word": "ふかき",
+        "meaning": "サーモスタットを用いて一定温度を保つよう考案された箱から成る装置; ひよこ、または未熟児のために使用される。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふくざ",
+    "representativeId": 75590,
+    "members": [
+      {
+        "id": 75590,
+        "word": "複座",
+        "meaning": "フロントシートと後部の折りたたみ席のある屋根のない自動車。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general02-word-75590.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 103654,
+        "word": "ふくざ",
+        "meaning": "フロントシートと後部の折りたたみ席のある屋根のない自動車。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 103655,
+        "word": "複坐",
+        "meaning": "フロントシートと後部の折りたたみ席のある屋根のない自動車。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぶとう",
+    "representativeId": 75635,
+    "members": [
+      {
+        "id": 75635,
+        "word": "舞蹈",
+        "meaning": "音楽に合わせて一連のリズミカルなステップ（と動き）をとること。",
+        "level": 4,
+        "genre": "arts",
+        "asset": "assets/shiritori/general1218i-word-75635.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 103681,
+        "word": "ぶとう",
+        "meaning": "音楽に合わせて一連のリズミカルなステップ（と動き）をとること。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はなごけ",
+    "representativeId": 78526,
+    "members": [
+      {
+        "id": 78526,
+        "word": "花苔",
+        "meaning": "トナカイとカリブーの主要な食物を構成していて、時々人間によって食べられている北極と少し北の温暖な地方の直生の灰色がかった枝分かれしている苔。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1111-word-78526.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105577,
+        "word": "はなごけ",
+        "meaning": "トナカイとカリブーの主要な食物を構成していて、時々人間によって食べられている北極と少し北の温暖な地方の直生の灰色がかった枝分かれしている苔。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はなふき",
+    "representativeId": 78530,
+    "members": [
+      {
+        "id": 78530,
+        "word": "鼻拭き",
+        "meaning": "目や鼻をぬぐったり服装のアクセサリーとして用いられる四角い布。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general02-word-78530.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105581,
+        "word": "はなふき",
+        "meaning": "目や鼻をぬぐったり服装のアクセサリーとして用いられる四角い布。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はらたけ",
+    "representativeId": 78538,
+    "members": [
+      {
+        "id": 78538,
+        "word": "原茸",
+        "meaning": "湿った開けた土壌で自然に見つけられる一般的な食用キノコ; 商業用に栽培されるキノコ。",
+        "level": 4,
+        "genre": "nature",
+        "asset": "assets/shiritori/general1107-word-78538.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105586,
+        "word": "はらたけ",
+        "meaning": "湿った開けた土壌で自然に見つけられる一般的な食用キノコ; 商業用に栽培されるキノコ。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105587,
+        "word": "ハラタケ",
+        "meaning": "湿った開けた土壌で自然に見つけられる一般的な食用キノコ; 商業用に栽培されるキノコ。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はんえり",
+    "representativeId": 78553,
+    "members": [
+      {
+        "id": 78553,
+        "word": "半衿",
+        "meaning": "首の周囲に付ける衣装品。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1107-word-78553.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105590,
+        "word": "はんえり",
+        "meaning": "首の周囲に付ける衣装品。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はんえん",
+    "representativeId": 78554,
+    "members": [
+      {
+        "id": 78554,
+        "word": "半円",
+        "meaning": "半分の円の形をした平面図形。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1111b-word-78554.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105591,
+        "word": "はんえん",
+        "meaning": "半分の円の形をした平面図形。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ばすだい",
+    "representativeId": 78582,
+    "members": [
+      {
+        "id": 78582,
+        "word": "バス代",
+        "meaning": "バスや路面電車の利用に対する料金。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107-word-78582.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105610,
+        "word": "バスだい",
+        "meaning": "バスや路面電車の利用に対する料金。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぱんのき",
+    "representativeId": 78619,
+    "members": [
+      {
+        "id": 78619,
+        "word": "パンの木",
+        "meaning": "太平洋の島に自生し、パンのような味わいのする食用の実をつける。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1107-word-78619.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105624,
+        "word": "パンのき",
+        "meaning": "太平洋の島に自生し、パンのような味わいのする食用の実をつける。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105625,
+        "word": "パンノキ",
+        "meaning": "太平洋の島に自生し、パンのような味わいのする食用の実をつける。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひなげし",
+    "representativeId": 78659,
+    "members": [
+      {
+        "id": 78659,
+        "word": "雛罌粟",
+        "meaning": "ヨーロッパ産の一年生のケシで穀物畑によく見られ、しばしば栽培もされている。",
+        "level": 4,
+        "genre": "place",
+        "asset": "assets/shiritori/general1107b-word-78659.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105654,
+        "word": "ひなげし",
+        "meaning": "ヨーロッパ産の一年生のケシで穀物畑によく見られ、しばしば栽培もされている。",
+        "level": 4,
+        "genre": "place",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105655,
+        "word": "ヒナゲシ",
+        "meaning": "ヨーロッパ産の一年生のケシで穀物畑によく見られ、しばしば栽培もされている。",
+        "level": 4,
+        "genre": "place",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105656,
+        "word": "雛芥子",
+        "meaning": "ヨーロッパ産の一年生のケシで穀物畑によく見られ、しばしば栽培もされている。",
+        "level": 4,
+        "genre": "place",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひびやき",
+    "representativeId": 78663,
+    "members": [
+      {
+        "id": 78663,
+        "word": "罅焼き",
+        "meaning": "表面にひびわれの網目模様のついた光沢のある陶磁器。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1111-word-78663.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105666,
+        "word": "ひびやき",
+        "meaning": "表面にひびわれの網目模様のついた光沢のある陶磁器。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105667,
+        "word": "ひび焼き",
+        "meaning": "表面にひびわれの網目模様のついた光沢のある陶磁器。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひましゆ",
+    "representativeId": 78666,
+    "members": [
+      {
+        "id": 78666,
+        "word": "ひまし油",
+        "meaning": "トウゴマの種子から抽出された下剤; 薬として以外にも塗料や上薬の成分として用いられる。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107b-word-78666.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105669,
+        "word": "ひましゆ",
+        "meaning": "トウゴマの種子から抽出された下剤; 薬として以外にも塗料や上薬の成分として用いられる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105670,
+        "word": "ヒマシゆ",
+        "meaning": "トウゴマの種子から抽出された下剤; 薬として以外にも塗料や上薬の成分として用いられる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105671,
+        "word": "ヒマシ油",
+        "meaning": "トウゴマの種子から抽出された下剤; 薬として以外にも塗料や上薬の成分として用いられる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105672,
+        "word": "蓖麻子油",
+        "meaning": "トウゴマの種子から抽出された下剤; 薬として以外にも塗料や上薬の成分として用いられる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひめばち",
+    "representativeId": 78669,
+    "members": [
+      {
+        "id": 78669,
+        "word": "姫蜂",
+        "meaning": "幼虫はイモムシや他の昆虫の幼虫に寄生する、ジガバチに似た膜翅目の昆虫。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general02-word-78669.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105673,
+        "word": "ひめばち",
+        "meaning": "幼虫はイモムシや他の昆虫の幼虫に寄生する、ジガバチに似た膜翅目の昆虫。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105674,
+        "word": "ヒメバチ",
+        "meaning": "幼虫はイモムシや他の昆虫の幼虫に寄生する、ジガバチに似た膜翅目の昆虫。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひらおり",
+    "representativeId": 78674,
+    "members": [
+      {
+        "id": 78674,
+        "word": "平織",
+        "meaning": "チェック模様を作るために、横糸とそり糸が交互に絡み会う基礎的な織り方。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1111b-word-78674.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105678,
+        "word": "ひらおり",
+        "meaning": "チェック模様を作るために、横糸とそり糸が交互に絡み会う基礎的な織り方。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105679,
+        "word": "平織り",
+        "meaning": "チェック模様を作るために、横糸とそり糸が交互に絡み会う基礎的な織り方。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひらたけ",
+    "representativeId": 78676,
+    "members": [
+      {
+        "id": 78676,
+        "word": "平茸",
+        "meaning": "柔らかい灰色の傘を持ち、朽ちた木に棚状にかたまって生える、食用のハラタケ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107-word-78676.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105680,
+        "word": "ひらたけ",
+        "meaning": "柔らかい灰色の傘を持ち、朽ちた木に棚状にかたまって生える、食用のハラタケ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105681,
+        "word": "ひら茸",
+        "meaning": "柔らかい灰色の傘を持ち、朽ちた木に棚状にかたまって生える、食用のハラタケ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふうきん",
+    "representativeId": 78726,
+    "members": [
+      {
+        "id": 78726,
+        "word": "風琴",
+        "meaning": "ふいごで空気をリードに送る、自由簧の楽器。",
+        "level": 4,
+        "genre": "arts",
+        "asset": "assets/shiritori/general02-word-78726.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105707,
+        "word": "ふうきん",
+        "meaning": "ふいごで空気をリードに送る、自由簧の楽器。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふうどう",
+    "representativeId": 78735,
+    "members": [
+      {
+        "id": 78735,
+        "word": "風洞",
+        "meaning": "飛行機の部品をテストするため既知の強さで風が吹く、トンネルに似た構造物。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107-word-78735.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105714,
+        "word": "ふうどう",
+        "meaning": "飛行機の部品をテストするため既知の強さで風が吹く、トンネルに似た構造物。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふうろう",
+    "representativeId": 78738,
+    "members": [
+      {
+        "id": 78738,
+        "word": "封蝋",
+        "meaning": "暖たかくなると可塑性になる樹脂で合成された締結部分; 文書、小包、手紙を密閉するのに用いられる。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1111b-word-78738.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105718,
+        "word": "ふうろう",
+        "meaning": "暖たかくなると可塑性になる樹脂で合成された締結部分; 文書、小包、手紙を密閉するのに用いられる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105719,
+        "word": "封ろう",
+        "meaning": "暖たかくなると可塑性になる樹脂で合成された締結部分; 文書、小包、手紙を密閉するのに用いられる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105720,
+        "word": "封蠟",
+        "meaning": "暖たかくなると可塑性になる樹脂で合成された締結部分; 文書、小包、手紙を密閉するのに用いられる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふくびき",
+    "representativeId": 78764,
+    "members": [
+      {
+        "id": 78764,
+        "word": "福引き",
+        "meaning": "券を太鼓の形をした回転箱から引き出す富くじ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107-word-78764.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105735,
+        "word": "ふくびき",
+        "meaning": "券を太鼓の形をした回転箱から引き出す富くじ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105736,
+        "word": "福引",
+        "meaning": "券を太鼓の形をした回転箱から引き出す富くじ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふしよう",
+    "representativeId": 78775,
+    "members": [
+      {
+        "id": 78775,
+        "word": "不使用",
+        "meaning": "ものが使われず、無視されていること。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218l-word-78775.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105742,
+        "word": "ふしよう",
+        "meaning": "ものが使われず、無視されていること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふみいし",
+    "representativeId": 78789,
+    "members": [
+      {
+        "id": 78789,
+        "word": "踏み石",
+        "meaning": "湿地や浅瀬を渡るために置かれた石。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general02-word-78789.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 78790,
+        "word": "踏石",
+        "meaning": "湿地や浅瀬を渡るために置かれた石。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふようど",
+    "representativeId": 78796,
+    "members": [
+      {
+        "id": 78796,
+        "word": "腐葉土",
+        "meaning": "腐った葉を主成分とする土。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107b-word-78796.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105750,
+        "word": "ふようど",
+        "meaning": "腐った葉を主成分とする土。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ばくがとう",
+    "representativeId": 81380,
+    "members": [
+      {
+        "id": 81380,
+        "word": "麦芽糖",
+        "meaning": "澱粉の消化の過程で生成される、白色の結晶糖。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1111-word-81380.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108028,
+        "word": "ばくがとう",
+        "meaning": "澱粉の消化の過程で生成される、白色の結晶糖。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひかきぼう",
+    "representativeId": 81414,
+    "members": [
+      {
+        "id": 81414,
+        "word": "火かき棒",
+        "meaning": "取っ手のついた金属棒からなる炉辺道具; 火をかきまわすのに使われる。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1111-word-81414.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108051,
+        "word": "ひかきぼう",
+        "meaning": "取っ手のついた金属棒からなる炉辺道具; 火をかきまわすのに使われる。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 108052,
+        "word": "火掻き棒",
+        "meaning": "取っ手のついた金属棒からなる炉辺道具; 火をかきまわすのに使われる。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひこうてい",
+    "representativeId": 81425,
+    "members": [
+      {
+        "id": 81425,
+        "word": "飛行艇",
+        "meaning": "フロートよりもむしろその機体で水に浮く大きな水上飛行機。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 108059,
+        "word": "ひこうてい",
+        "meaning": "フロートよりもむしろその機体で水に浮く大きな水上飛行機。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218h-word-108059.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひとぎらい",
+    "representativeId": 81433,
+    "members": [
+      {
+        "id": 81433,
+        "word": "人嫌い",
+        "meaning": "一般大衆のことが嫌いな人。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219s-word-81433.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108068,
+        "word": "ひとぎらい",
+        "meaning": "一般大衆のことが嫌いな人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひなんしゃ",
+    "representativeId": 81445,
+    "members": [
+      {
+        "id": 81445,
+        "word": "避難者",
+        "meaning": "危険な場所から避難してきた人。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218h-word-81445.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108070,
+        "word": "ひなんしゃ",
+        "meaning": "危険な場所から避難してきた人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひょうけつ",
+    "representativeId": 81451,
+    "members": [
+      {
+        "id": 81451,
+        "word": "氷結",
+        "meaning": "何かを液体から固体に変化させるために熱を取り除くこと。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1111-word-81451.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108083,
+        "word": "ひょうけつ",
+        "meaning": "何かを液体から固体に変化させるために熱を取り除くこと。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひょうのう",
+    "representativeId": 81464,
+    "members": [
+      {
+        "id": 81464,
+        "word": "氷嚢",
+        "meaning": "氷で満たした耐水性バッグ：体（特に頭）に当てて腫れを冷やし減小させる。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107-word-81464.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108090,
+        "word": "ひょうのう",
+        "meaning": "氷で満たした耐水性バッグ：体（特に頭）に当てて腫れを冷やし減小させる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 108091,
+        "word": "氷のう",
+        "meaning": "氷で満たした耐水性バッグ：体（特に頭）に当てて腫れを冷やし減小させる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "びじょうか",
+    "representativeId": 81483,
+    "members": [
+      {
+        "id": 81483,
+        "word": "尾状花",
+        "meaning": "円筒状の大釘に似た花序。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107b-word-81483.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108109,
+        "word": "びじょうか",
+        "meaning": "円筒状の大釘に似た花序。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぴあのせん",
+    "representativeId": 81506,
+    "members": [
+      {
+        "id": 81506,
+        "word": "ピアノ線",
+        "meaning": "高い引張り強度の細い鋼鉄線。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107b-word-81506.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108123,
+        "word": "ピアノせん",
+        "meaning": "高い引張り強度の細い鋼鉄線。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふくようき",
+    "representativeId": 81535,
+    "members": [
+      {
+        "id": 81535,
+        "word": "複葉機",
+        "meaning": "旧式の飛行機; 2枚羽根で一方が他方の上にある。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1111-word-81535.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108143,
+        "word": "ふくようき",
+        "meaning": "旧式の飛行機; 2枚羽根で一方が他方の上にある。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふちかざり",
+    "representativeId": 81556,
+    "members": [
+      {
+        "id": 81556,
+        "word": "縁飾り",
+        "meaning": "（衣類または敷物のふさ飾りのように）ある物の仕上げとして、縁に配置された物から成る縁取り。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1111b-word-81556.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108167,
+        "word": "ふちかざり",
+        "meaning": "（衣類または敷物のふさ飾りのように）ある物の仕上げとして、縁に配置された物から成る縁取り。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふとうえき",
+    "representativeId": 81561,
+    "members": [
+      {
+        "id": 81561,
+        "word": "不凍液",
+        "meaning": "冷却装置で氷点を下げるために水に加える液体。",
+        "level": 4,
+        "genre": "technology",
+        "asset": "assets/shiritori/general1107-word-81561.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108175,
+        "word": "ふとうえき",
+        "meaning": "冷却装置で氷点を下げるために水に加える液体。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぶんりゅう",
+    "representativeId": 81613,
+    "members": [
+      {
+        "id": 81613,
+        "word": "分流",
+        "meaning": "主流から流れて、再結合しない川の支流。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1111-word-81613.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108225,
+        "word": "ぶんりゅう",
+        "meaning": "主流から流れて、再結合しない川の支流。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "へいめんず",
+    "representativeId": 81635,
+    "members": [
+      {
+        "id": 81635,
+        "word": "平面図",
+        "meaning": "建物の地表面のための間取り図。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 108233,
+        "word": "へいめんず",
+        "meaning": "建物の地表面のための間取り図。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218d-word-108233.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "へいろほう",
+    "representativeId": 81636,
+    "members": [
+      {
+        "id": 81636,
+        "word": "平炉法",
+        "meaning": "平炉を使って鋼鉄を作る工法。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107b-word-81636.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108234,
+        "word": "へいろほう",
+        "meaning": "平炉を使って鋼鉄を作る工法。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "へびつかい",
+    "representativeId": 81642,
+    "members": [
+      {
+        "id": 81642,
+        "word": "蛇使い",
+        "meaning": "音楽や身振りを用いて蛇を操る芸人。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 108237,
+        "word": "へびつかい",
+        "meaning": "音楽や身振りを用いて蛇を操る芸人。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 108238,
+        "word": "蛇遣い",
+        "meaning": "音楽や身振りを用いて蛇を操る芸人。",
+        "level": 4,
+        "genre": "arts",
+        "asset": "assets/shiritori/general1218b-word-108238.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "へびとんぼ",
+    "representativeId": 81643,
+    "members": [
+      {
+        "id": 81643,
+        "word": "蛇蜻蛉",
+        "meaning": "雄には長くほっそりした大顎がある大型軟体昆虫; 水生の幼虫で、しばしば釣りの餌に使われる。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1111-word-81643.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108239,
+        "word": "へびとんぼ",
+        "meaning": "雄には長くほっそりした大顎がある大型軟体昆虫; 水生の幼虫で、しばしば釣りの餌に使われる。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 108240,
+        "word": "ヘビトンボ",
+        "meaning": "雄には長くほっそりした大顎がある大型軟体昆虫; 水生の幼虫で、しばしば釣りの餌に使われる。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "へんかんき",
+    "representativeId": 81646,
+    "members": [
+      {
+        "id": 81646,
+        "word": "変換器",
+        "meaning": "ある物質、形態または状態を他のものへ変化させる装置。",
+        "level": 4,
+        "genre": "technology",
+        "asset": "assets/shiritori/general02-word-81646.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108245,
+        "word": "へんかんき",
+        "meaning": "ある物質、形態または状態を他のものへ変化させる装置。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 108246,
+        "word": "変換機",
+        "meaning": "ある物質、形態または状態を他のものへ変化させる装置。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はっしゃだい",
+    "representativeId": 83681,
+    "members": [
+      {
+        "id": 83681,
+        "word": "発射台",
+        "meaning": "ロケットまたは宇宙船が発射される台。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 110615,
+        "word": "はっしゃだい",
+        "meaning": "ロケットまたは宇宙船が発射される台。",
+        "level": 4,
+        "genre": "nature",
+        "asset": "assets/shiritori/general1218h-word-110615.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はつかねずみ",
+    "representativeId": 83687,
+    "members": [
+      {
+        "id": 83687,
+        "word": "二十日鼠",
+        "meaning": "旧世界産の灰褐色のネズミで今や世界中で家の害虫。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218i-word-83687.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 110621,
+        "word": "はつかねずみ",
+        "meaning": "旧世界産の灰褐色のネズミで今や世界中で家の害虫。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 110622,
+        "word": "ハツカネズミ",
+        "meaning": "旧世界産の灰褐色のネズミで今や世界中で家の害虫。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はつめいしゃ",
+    "representativeId": 83688,
+    "members": [
+      {
+        "id": 83688,
+        "word": "発明者",
+        "meaning": "最初に何かを考えつく人、または、最初に何かを作る人。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218h-word-83688.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 110625,
+        "word": "はつめいしゃ",
+        "meaning": "最初に何かを考えつく人、または、最初に何かを作る人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はりせんぼん",
+    "representativeId": 83693,
+    "members": [
+      {
+        "id": 83693,
+        "word": "針千本",
+        "meaning": "身体が膨張する場合、背骨は直立になる; 温水の中で世界的な。",
+        "level": 4,
+        "genre": "body",
+        "asset": "assets/shiritori/general1111-word-83693.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 110631,
+        "word": "はりせんぼん",
+        "meaning": "身体が膨張する場合、背骨は直立になる; 温水の中で世界的な。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 110632,
+        "word": "はり千本",
+        "meaning": "身体が膨張する場合、背骨は直立になる; 温水の中で世界的な。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はんたいしゃ",
+    "representativeId": 83702,
+    "members": [
+      {
+        "id": 83702,
+        "word": "反対者",
+        "meaning": "ある確立した方針に対し反対する人。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218j-word-83702.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 110646,
+        "word": "はんたいしゃ",
+        "meaning": "ある確立した方針に対し反対する人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はんらんげん",
+    "representativeId": 83708,
+    "members": [
+      {
+        "id": 83708,
+        "word": "氾濫原",
+        "meaning": "川の沈殿物で主に作られており、氾濫を受けやすい川に隣接した低い平野。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1111-word-83708.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 110655,
+        "word": "はんらんげん",
+        "meaning": "川の沈殿物で主に作られており、氾濫を受けやすい川に隣接した低い平野。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ばんそうしゃ",
+    "representativeId": 83734,
+    "members": [
+      {
+        "id": 83734,
+        "word": "伴奏者",
+        "meaning": "楽器（通常ピアノ）で伴奏をする人。",
+        "level": 4,
+        "genre": "arts",
+        "asset": "assets/shiritori/general1218e-word-83734.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 110682,
+        "word": "ばんそうしゃ",
+        "meaning": "楽器（通常ピアノ）で伴奏をする人。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひこうきよい",
+    "representativeId": 83759,
+    "members": [
+      {
+        "id": 83759,
+        "word": "飛行機酔い",
+        "meaning": "飛行機移動が原因で生じる（特に乱気流時の）乗り物酔い。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 110697,
+        "word": "ひこうきよい",
+        "meaning": "飛行機移動が原因で生じる（特に乱気流時の）乗り物酔い。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218d-word-110697.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひじゅうけい",
+    "representativeId": 83764,
+    "members": [
+      {
+        "id": 83764,
+        "word": "比重計",
+        "meaning": "液体または個体の比重を測定するための計測器。",
+        "level": 4,
+        "genre": "body",
+        "asset": "assets/shiritori/general1218o-word-83764.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 110704,
+        "word": "ひじゅうけい",
+        "meaning": "液体または個体の比重を測定するための計測器。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひめはなばち",
+    "representativeId": 83771,
+    "members": [
+      {
+        "id": 83771,
+        "word": "姫花蜂",
+        "meaning": "ヒメハナバチ属の種のハチ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1111-word-83771.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 110719,
+        "word": "ひめはなばち",
+        "meaning": "ヒメハナバチ属の種のハチ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 110720,
+        "word": "ヒメハナバチ",
+        "meaning": "ヒメハナバチ属の種のハチ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひらはぐるま",
+    "representativeId": 83784,
+    "members": [
+      {
+        "id": 83784,
+        "word": "平歯車",
+        "meaning": "同一平面でかみ合う歯車。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218f-word-83784.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 110728,
+        "word": "ひらはぐるま",
+        "meaning": "同一平面でかみ合う歯車。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふらんすぎく",
+    "representativeId": 83859,
+    "members": [
+      {
+        "id": 83859,
+        "word": "フランス菊",
+        "meaning": "白い花をつける背の高い葉の生い茂るユーラシアの多年草; 広く帰化している; しばしばキク属に分類される。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218p-word-83859.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 110810,
+        "word": "フランスぎく",
+        "meaning": "白い花をつける背の高い葉の生い茂るユーラシアの多年草; 広く帰化している; しばしばキク属に分類される。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 110811,
+        "word": "フランスギク",
+        "meaning": "白い花をつける背の高い葉の生い茂るユーラシアの多年草; 広く帰化している; しばしばキク属に分類される。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふりこどけい",
+    "representativeId": 83861,
+    "members": [
+      {
+        "id": 83861,
+        "word": "振り子時計",
+        "meaning": "振り子によって調整されている時計。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218o-word-83861.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 83862,
+        "word": "振子時計",
+        "meaning": "振り子によって調整されている時計。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 110812,
+        "word": "ふりこどけい",
+        "meaning": "振り子によって調整されている時計。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぶんすいかい",
+    "representativeId": 83891,
+    "members": [
+      {
+        "id": 83891,
+        "word": "分水界",
+        "meaning": "隣接する2つの河川系を分ける陸の尾根。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 110841,
+        "word": "ぶんすいかい",
+        "meaning": "隣接する2つの河川系を分ける陸の尾根。",
+        "level": 4,
+        "genre": "nature",
+        "asset": "assets/shiritori/general1218h-word-110841.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はんちんぐぼう",
+    "representativeId": 85313,
+    "members": [
+      {
+        "id": 85313,
+        "word": "ハンチング帽",
+        "meaning": "平らなウールの帽子で堅いまびさしがある。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 112796,
+        "word": "ハンチングぼう",
+        "meaning": "平らなウールの帽子で堅いまびさしがある。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 112797,
+        "word": "ハンティング帽",
+        "meaning": "平らなウールの帽子で堅いまびさしがある。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218b-word-112797.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひめうみすずめ",
+    "representativeId": 85366,
+    "members": [
+      {
+        "id": 85366,
+        "word": "姫海雀",
+        "meaning": "北極地域に多くいる短いくちばしを持つ小型ウミスズメ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 112850,
+        "word": "ひめうみすずめ",
+        "meaning": "北極地域に多くいる短いくちばしを持つ小型ウミスズメ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218h-word-112850.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 112851,
+        "word": "ヒメウミスズメ",
+        "meaning": "北極地域に多くいる短いくちばしを持つ小型ウミスズメ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひょうげんがた",
+    "representativeId": 85377,
+    "members": [
+      {
+        "id": 85377,
+        "word": "表現型",
+        "meaning": "有機体がその遺伝子型と環境のインタラクションの結果として見えるもの。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218j-word-85377.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 112861,
+        "word": "ひょうげんがた",
+        "meaning": "有機体がその遺伝子型と環境のインタラクションの結果として見えるもの。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひらけずりばん",
+    "representativeId": 85378,
+    "members": [
+      {
+        "id": 85378,
+        "word": "平削り盤",
+        "meaning": "木を滑らかにしたり形成するための動力機械。",
+        "level": 4,
+        "genre": "technology",
+        "asset": "assets/shiritori/general1218e-word-85378.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 112869,
+        "word": "ひらけずりばん",
+        "meaning": "木を滑らかにしたり形成するための動力機械。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 112870,
+        "word": "平削盤",
+        "meaning": "木を滑らかにしたり形成するための動力機械。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぶたいかんとく",
+    "representativeId": 85448,
+    "members": [
+      {
+        "id": 85448,
+        "word": "舞台監督",
+        "meaning": "ショーの制作で、俳優を監督し演技を指導する人。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1111b-word-85448.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 112919,
+        "word": "ぶたいかんとく",
+        "meaning": "ショーの制作で、俳優を監督し演技を指導する人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふくそうじゅうし",
+    "representativeId": 86415,
+    "members": [
+      {
+        "id": 86415,
+        "word": "副操縦士",
+        "meaning": "飛行機の補助のパイロット。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218o-word-86415.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 114427,
+        "word": "ふくそうじゅうし",
+        "meaning": "飛行機の補助のパイロット。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "へんけいどうぶつ",
+    "representativeId": 86456,
+    "members": [
+      {
+        "id": 86456,
+        "word": "扁形動物",
+        "meaning": "平らな体を持つ寄生または自由生活性の虫。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1218j-word-86456.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 114486,
+        "word": "へんけいどうぶつ",
+        "meaning": "平らな体を持つ寄生または自由生活性の虫。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はーどるきょうそう",
+    "representativeId": 86955,
+    "members": [
+      {
+        "id": 86955,
+        "word": "ハードル競走",
+        "meaning": "競技者は一連のハードルをうまく乗り越えなくてはならない徒競走。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1218p-word-86955.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 115382,
+        "word": "ハードルきょうそう",
+        "meaning": "競技者は一連のハードルをうまく乗り越えなくてはならない徒競走。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "へいきんたいようじ",
+    "representativeId": 86994,
+    "members": [
+      {
+        "id": 86994,
+        "word": "平均太陽時",
+        "meaning": "平均太陽の運動に基づく時間（天の赤道に沿って一様に動いている想像上の太陽）。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1218n-word-86994.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 115444,
+        "word": "へいきんたいようじ",
+        "meaning": "平均太陽の運動に基づく時間（天の赤道に沿って一様に動いている想像上の太陽）。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふほうしんにゅうしゃ",
+    "representativeId": 87253,
+    "members": [
+      {
+        "id": 87253,
+        "word": "不法侵入者",
+        "meaning": "許可なく他人のプライバシーや所有地に押し入る人。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218k-word-87253.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 116006,
+        "word": "ふほうしんにゅうしゃ",
+        "meaning": "許可なく他人のプライバシーや所有地に押し入る人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "あさだ",
+    "representativeId": 89962,
+    "members": [
+      {
+        "id": 89962,
+        "word": "アサダ",
+        "meaning": "山地に生える、カバノキ科の落葉樹。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/common20261109-word-89962.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 102913,
+        "word": "あさだ",
+        "meaning": "山地に生える、カバノキ科の落葉樹。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひらのみ",
+    "representativeId": 91107,
+    "members": [
+      {
+        "id": 91107,
+        "word": "平鑿",
+        "meaning": "平らな刃先を持ち、木などを彫ったり削ったりする鑿。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-91107.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 105682,
+        "word": "ひらのみ",
+        "meaning": "平らな刃先を持ち、木などを彫ったり削ったりする鑿。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はんだごて",
+    "representativeId": 91121,
+    "members": [
+      {
+        "id": 91121,
+        "word": "半田ごて",
+        "meaning": "はんだを熱して溶かし、金属や電子部品をつなぐ道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218d-word-91121.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 108020,
+        "word": "はんだゴテ",
+        "meaning": "はんだを熱して溶かし、金属や電子部品をつなぐ道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 108021,
+        "word": "ハンダごて",
+        "meaning": "はんだを熱して溶かし、金属や電子部品をつなぐ道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 108022,
+        "word": "ハンダ鏝",
+        "meaning": "はんだを熱して溶かし、金属や電子部品をつなぐ道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 108023,
+        "word": "半田ゴテ",
+        "meaning": "はんだを熱して溶かし、金属や電子部品をつなぐ道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 108024,
+        "word": "半田鏝",
+        "meaning": "はんだを熱して溶かし、金属や電子部品をつなぐ道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "びにがさ",
+    "representativeId": 92464,
+    "members": [
+      {
+        "id": 92464,
+        "word": "ビニがさ",
+        "meaning": "ビニールのシートを張って作る傘。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-92464.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92465,
+        "word": "ビニ傘",
+        "meaning": "ビニールのシートを張って作る傘。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "へんじ",
+    "representativeId": 93634,
+    "members": [
+      {
+        "id": 93634,
+        "word": "へんじ",
+        "meaning": "呼びかけや質問に答えること。また、その答え。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219s-word-93634.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 93635,
+        "word": "返辞",
+        "meaning": "呼びかけや質問に答えること。また、その答え。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ばけもの",
+    "representativeId": 95130,
+    "members": [
+      {
+        "id": 95130,
+        "word": "ばけもの",
+        "meaning": "物語などに出てくる、人間ではない不思議なもの。また、非常に大きな力を持つ人や物にもいう。",
+        "level": 4,
+        "genre": "fiction",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95131,
+        "word": "化けもの",
+        "meaning": "物語などに出てくる、人間ではない不思議なもの。また、非常に大きな力を持つ人や物にもいう。",
+        "level": 4,
+        "genre": "fiction",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95132,
+        "word": "化けもん",
+        "meaning": "物語などに出てくる、人間ではない不思議なもの。また、非常に大きな力を持つ人や物にもいう。",
+        "level": 4,
+        "genre": "fiction",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95133,
+        "word": "化物",
+        "meaning": "物語などに出てくる、人間ではない不思議なもの。また、非常に大きな力を持つ人や物にもいう。",
+        "level": 4,
+        "genre": "fiction",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97581,
+        "word": "バケモノ",
+        "meaning": "物語などに出てくる、人間ではない不思議なもの。また、非常に大きな力を持つ人や物にもいう。",
+        "level": 4,
+        "genre": "fiction",
+        "asset": "assets/shiritori/general1218c-word-97581.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふれあい",
+    "representativeId": 95233,
+    "members": [
+      {
+        "id": 95233,
+        "word": "ふれあい",
+        "meaning": "人や動物などと接して気持ちを通わせること。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1218h-word-95233.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95234,
+        "word": "ふれ合い",
+        "meaning": "人や動物などと接して気持ちを通わせること。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95235,
+        "word": "触合い",
+        "meaning": "人や動物などと接して気持ちを通わせること。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひとりごと",
+    "representativeId": 96018,
+    "members": [
+      {
+        "id": 96018,
+        "word": "ひとりごと",
+        "meaning": "相手がいないのに自分で口にする言葉。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218p-word-96018.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96019,
+        "word": "ひとり言",
+        "meaning": "相手がいないのに自分で口にする言葉。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96020,
+        "word": "一人ごと",
+        "meaning": "相手がいないのに自分で口にする言葉。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96021,
+        "word": "一人言",
+        "meaning": "相手がいないのに自分で口にする言葉。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96022,
+        "word": "独りごと",
+        "meaning": "相手がいないのに自分で口にする言葉。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "もみがら",
+    "representativeId": 97708,
+    "members": [
+      {
+        "id": 97708,
+        "word": "もみがら",
+        "meaning": "籾の粒を包んでいる外側の殻。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97709,
+        "word": "モミガラ",
+        "meaning": "籾の粒を包んでいる外側の殻。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218c-word-97709.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "らっかせい",
+    "representativeId": 98202,
+    "members": [
+      {
+        "id": 98202,
+        "word": "らっかせい",
+        "meaning": "地中に実ができる豆の仲間。ピーナッツともいう。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-98202.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98203,
+        "word": "ラッカセイ",
+        "meaning": "地中に実ができる豆の仲間。ピーナッツともいう。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "めがねけーす",
+    "representativeId": 98517,
+    "members": [
+      {
+        "id": 98517,
+        "word": "めがねケース",
+        "meaning": "眼鏡を入れて保管する入れ物。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218d-word-98517.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98518,
+        "word": "メガネケース",
+        "meaning": "眼鏡を入れて保管する入れ物。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "びでおや",
+    "representativeId": 98972,
+    "members": [
+      {
+        "id": 98972,
+        "word": "ビデオ屋",
+        "meaning": "ビデオを扱う店や、その店の人。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218d-word-98972.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99548,
+        "word": "ビデオや",
+        "meaning": "ビデオを扱う店や、その店の人。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はんぷけん",
+    "representativeId": 99085,
+    "members": [
+      {
+        "id": 99085,
+        "word": "頒布権",
+        "meaning": "頒布をすることが認められる権利。",
+        "level": 4,
+        "genre": "society",
+        "asset": "assets/shiritori/general1219r-word-99085.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99650,
+        "word": "はんぷけん",
+        "meaning": "頒布をすることが認められる権利。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はつねつしゃ",
+    "representativeId": 99235,
+    "members": [
+      {
+        "id": 99235,
+        "word": "発熱者",
+        "meaning": "発熱をする人や、発熱をした人。",
+        "level": 4,
+        "genre": "society",
+        "asset": "assets/shiritori/general1218h-word-99235.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99794,
+        "word": "はつねつしゃ",
+        "meaning": "発熱をする人や、発熱をした人。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぶんぼうぐや",
+    "representativeId": 99244,
+    "members": [
+      {
+        "id": 99244,
+        "word": "文房具屋",
+        "meaning": "文房具を扱う店や、その店の人。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218d-word-99244.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99801,
+        "word": "ぶんぼうぐや",
+        "meaning": "文房具を扱う店や、その店の人。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふくごうしせつ",
+    "representativeId": 99385,
+    "members": [
+      {
+        "id": 99385,
+        "word": "複合施設",
+        "meaning": "同じ場所などに、複数の用途の施設が集まったもの。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218h-word-99385.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99940,
+        "word": "ふくごうしせつ",
+        "meaning": "同じ場所などに、複数の用途の施設が集まったもの。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はんぷくれんしゅう",
+    "representativeId": 99470,
+    "members": [
+      {
+        "id": 99470,
+        "word": "反復練習",
+        "meaning": "同じ動作や学習などを繰り返して、身に付けるための練習。",
+        "level": 4,
+        "genre": "school",
+        "asset": "assets/shiritori/general1218f-word-99470.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 100025,
+        "word": "はんぷくれんしゅう",
+        "meaning": "同じ動作や学習などを繰り返して、身に付けるための練習。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぶたまん",
+    "representativeId": 102711,
+    "members": [
+      {
+        "id": 102711,
+        "word": "ぶたまん",
+        "meaning": "方言として使う言葉。豚肉などの具を小麦粉の生地で包んで蒸した食品。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218p-word-102711.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 102712,
+        "word": "豚饅",
+        "meaning": "方言として使う言葉。豚肉などの具を小麦粉の生地で包んで蒸した食品。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ばらまど",
+    "representativeId": 105614,
+    "members": [
+      {
+        "id": 105614,
+        "word": "ばらまど",
+        "meaning": "普通一般に、そして特にゴシック建築において、ステンドグラスで作られた円形の窓で、一般的にマリオンとトレサリーが中央から放射状に伸びている。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218p-word-105614.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105615,
+        "word": "ばら窓",
+        "meaning": "普通一般に、そして特にゴシック建築において、ステンドグラスで作られた円形の窓で、一般的にマリオンとトレサリーが中央から放射状に伸びている。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 105616,
+        "word": "薔薇窓",
+        "meaning": "普通一般に、そして特にゴシック建築において、ステンドグラスで作られた円形の窓で、一般的にマリオンとトレサリーが中央から放射状に伸びている。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひかえかべ",
+    "representativeId": 108048,
+    "members": [
+      {
+        "id": 108048,
+        "word": "ひかえかべ",
+        "meaning": "控え壁またはバットレス は、建築構造の一つであり、建物本体を構成する主壁に対して直角方向に突き出した補助的な壁を作ることで、適切な支柱を持たない屋根の重量によって主壁に生じる横荷重を受け止めて、主壁を支持・補強する役割を果たす。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218p-word-108048.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 108049,
+        "word": "控壁",
+        "meaning": "控え壁またはバットレス は、建築構造の一つであり、建物本体を構成する主壁に対して直角方向に突き出した補助的な壁を作ることで、適切な支柱を持たない屋根の重量によって主壁に生じる横荷重を受け止めて、主壁を支持・補強する役割を果たす。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ひきのばしき",
+    "representativeId": 117429,
+    "members": [
+      {
+        "id": 117429,
+        "word": "引き伸ばし機",
+        "meaning": "写真を引き伸ばすのに使う光学投影器から成る写真機材。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1217-word-117429.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118971,
+        "word": "ひきのばしき",
+        "meaning": "写真を引き伸ばすのに使う光学投影器から成る写真機材。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118972,
+        "word": "引きのばし機",
+        "meaning": "写真を引き伸ばすのに使う光学投影器から成る写真機材。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118973,
+        "word": "引き伸し機",
+        "meaning": "写真を引き伸ばすのに使う光学投影器から成る写真機材。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118974,
+        "word": "引き延ばし機",
+        "meaning": "写真を引き伸ばすのに使う光学投影器から成る写真機材。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118975,
+        "word": "引伸し機",
+        "meaning": "写真を引き伸ばすのに使う光学投影器から成る写真機材。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118976,
+        "word": "引伸ばし機",
+        "meaning": "写真を引き伸ばすのに使う光学投影器から成る写真機材。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118977,
+        "word": "引伸機",
+        "meaning": "写真を引き伸ばすのに使う光学投影器から成る写真機材。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "びしょういん",
+    "representativeId": 117433,
+    "members": [
+      {
+        "id": 117433,
+        "word": "美粧院",
+        "meaning": "古い時代や用法の言葉。理容師や美容師が働く店。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218d-word-117433.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118982,
+        "word": "びしょういん",
+        "meaning": "古い時代や用法の言葉。理容師や美容師が働く店。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ふせいこうごう",
+    "representativeId": 117666,
+    "members": [
+      {
+        "id": 117666,
+        "word": "不正咬合",
+        "meaning": "上下の歯が正常にかみ合わないこと。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218l-word-117666.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119138,
+        "word": "ふせいこうごう",
+        "meaning": "上下の歯が正常にかみ合わないこと。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
   }
 ];
 if (typeof module !== 'undefined') module.exports = reviewedSpellingGroups;
