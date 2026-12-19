@@ -167,9 +167,11 @@ for (const pictureIds of [[], [Math.max(...reviewedMulti.members.filter(m=>m.ass
 
 const riverRaw = editorialRows.get('かわ');
 const river = vocab.collapseVariants(riverRaw);
-assert.deepEqual(river.words, ['川', '皮', '革', 'かわ']);
+assert.deepEqual(river.words, ['川', '皮', '革']);
 assert.deepEqual(river.spellings[0], ['河']);
-assert.deepEqual(river.meaningLevels, [1, 1, 3, 4]);
+assert.deepEqual(river.meaningLevels, [1, 1, 3]);
+assert.deepEqual(river.spellings[2], ['かわ']);
+assert.ok(riverRaw.words.includes('かわ'));
 
 const soySauceRaw = editorialRows.get('しょうゆ');
 const soySauce = vocab.collapseVariants(soySauceRaw);
