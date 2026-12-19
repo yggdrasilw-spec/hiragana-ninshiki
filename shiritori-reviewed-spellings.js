@@ -1352,6 +1352,834 @@ const reviewedSpellingGroups =
       "url": "https://kotobank.jp/word/%E5%BE%85%E5%90%88%E3%81%9B-634566"
     },
     "note": "前もって時間や場所を決めて人と会うこと。時計の近くで会う二人の既存画像を代表と代替に使う。ゴヤの絵画は別義。"
+  },
+  {
+    "reading": "ごみおきば",
+    "representativeId": 97963,
+    "members": [
+      {
+        "id": 92312,
+        "word": "ごみ置き場",
+        "meaning": "収集してもらうごみなどを、まとめて置く場所。",
+        "level": 1,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 97961,
+        "word": "ゴミおきば",
+        "meaning": "収集してもらうごみなどを、まとめて置く場所。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97962,
+        "word": "ゴミ置き場",
+        "meaning": "収集してもらうごみなどを、まとめて置く場所。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97963,
+        "word": "ゴミ置場",
+        "meaning": "収集してもらうごみなどを、まとめて置く場所。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218c-word-97963.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "6aa84a0020540cffab5e905321a13a23954ae1a1c2b9eeec745ac39bd57362f4"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "LIFULL 不動産用語集 ゴミ置き場",
+      "url": "https://www.homes.co.jp/words/k5/525000036/"
+    },
+    "note": "収集に出す袋をまとめて置く場所。仮名と送り仮名の別表記。既存画像は袋が集まった囲いを描く。"
+  },
+  {
+    "reading": "ごみだし",
+    "representativeId": 97283,
+    "members": [
+      {
+        "id": 92306,
+        "word": "ごみ出し",
+        "meaning": "集めたごみを、決められた収集場所などへ出すこと。",
+        "level": 1,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 97283,
+        "word": "ごみだし",
+        "meaning": "集めたごみを、決められた収集場所などへ出すこと。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218h-word-97283.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "e25673ee8d01eeee9fea53038dd983417542e74353ebdd080022660951711fa7"
+      },
+      {
+        "id": 97284,
+        "word": "ゴミ出し",
+        "meaning": "集めたごみを、決められた収集場所などへ出すこと。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "三原市 廃棄物集積所へのごみの出し方",
+      "url": "https://www.city.mihara.hiroshima.jp/soshiki/23/haikibutusyusekisyohenogominodasikata.html"
+    },
+    "note": "ごみを収集場所へ出す行為。既存画像は袋を収集場所に運んだ人を描き、場所そのものの語義と区別できる。"
+  },
+  {
+    "reading": "ごみひろい",
+    "representativeId": 97966,
+    "members": [
+      {
+        "id": 92313,
+        "word": "ごみ拾い",
+        "meaning": "落ちているごみを拾い集めること。",
+        "level": 1,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 97964,
+        "word": "ごみひろい",
+        "meaning": "落ちているごみを拾い集めること。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97965,
+        "word": "ゴミ拾い",
+        "meaning": "落ちているごみを拾い集めること。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97966,
+        "word": "塵拾い",
+        "meaning": "落ちているごみを拾い集めること。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218b-word-97966.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "413a7ad2fba22b434a264b7e3d1965fb716d0911e521fa1dcac400db693d7f5c"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "JapanDict ごみ拾い・JMdict 2850627",
+      "url": "https://www.japandict.com/%E3%81%94%E3%81%BF%E6%8B%BE%E3%81%84"
+    },
+    "note": "落ちたごみを拾って集める行為。既存画像に地面のごみを拾う手と袋がある。"
+  },
+  {
+    "reading": "しきぶとん",
+    "representativeId": 13291,
+    "members": [
+      {
+        "id": 13291,
+        "word": "敷き布団",
+        "meaning": "ねる ときに、体の 下に しく ふとん。",
+        "level": 1,
+        "asset": "assets/shiritori/expansion1024h-word-13291.png",
+        "genre": "body",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "e10323af009cb583ba54168af592b78a354de5285dc2b387030180dbecaa9049"
+      },
+      {
+        "id": 92291,
+        "word": "敷布団",
+        "meaning": "寝るときに体の下に敷く布団。",
+        "level": 1,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 95774,
+        "word": "しきぶとん",
+        "meaning": "寝るときに体の下に敷く布団。",
+        "level": 4,
+        "asset": null,
+        "genre": "body",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95775,
+        "word": "敷きぶとん",
+        "meaning": "寝るときに体の下に敷く布団。",
+        "level": 4,
+        "asset": null,
+        "genre": "body",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95776,
+        "word": "敷き蒲団",
+        "meaning": "寝るときに体の下に敷く布団。",
+        "level": 4,
+        "asset": null,
+        "genre": "body",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95777,
+        "word": "敷ぶとん",
+        "meaning": "寝るときに体の下に敷く布団。",
+        "level": 4,
+        "asset": null,
+        "genre": "body",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95778,
+        "word": "敷蒲団",
+        "meaning": "寝るときに体の下に敷く布団。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218c-word-95778.png",
+        "genre": "body",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "5baea699c439f4bc15749860438643f01202c583a23b4a75d914440c2f21f0bd"
+      }
+    ],
+    "comparisonIds": [
+      13291,
+      95778
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「敷布団」",
+      "url": "https://kotobank.jp/word/%E6%95%B7%E5%B8%83%E5%9B%A3-3227989"
+    },
+    "note": "寝る人の下に敷く布団。布団と蒲団、送り仮名の別表記。説明違いの敷き布団も同義。既存画像の寝具と、畳に広げた敷き布団を照合。"
+  },
+  {
+    "reading": "しゃない",
+    "representativeId": 100369,
+    "members": [
+      {
+        "id": 100111,
+        "word": "車内",
+        "meaning": "自動車や電車などの中。",
+        "level": 1,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 100369,
+        "word": "しゃない",
+        "meaning": "自動車や電車などの中。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218c-word-100369.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "90b9c4eb8ef62a190cde410332adfe5226f5e883b94de7aee2420844171bbfb4"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "精選版 日本国語大辞典「車内」",
+      "url": "https://kotobank.jp/word/%E8%BB%8A%E5%86%85-525518"
+    },
+    "note": "車両の内部。既存画像は乗客がいる電車内。会社の内部を表す社内を除いた。"
+  },
+  {
+    "reading": "ぬれぞうきん",
+    "representativeId": 98441,
+    "members": [
+      {
+        "id": 92321,
+        "word": "濡れ雑巾",
+        "meaning": "水などでぬらした雑巾。",
+        "level": 1,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 98441,
+        "word": "ぬれぞうきん",
+        "meaning": "水などでぬらした雑巾。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218c-word-98441.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "43e513a733b92ba941bb95afca291bac1403c765d7a3f3ce2f0c0d4805390431"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "JapanDict 濡れ雑巾・JMdict 2397110",
+      "url": "https://www.japandict.com/%E6%BF%A1%E3%82%8C%E9%9B%91%E5%B7%BE"
+    },
+    "note": "水分を含む雑巾。既存画像には濡れた布としみ出した水がある。"
+  },
+  {
+    "reading": "みずびたし",
+    "representativeId": 100458,
+    "members": [
+      {
+        "id": 100210,
+        "word": "水びたし",
+        "meaning": "辺りが水でいっぱいになったり、物がすっかり水にぬれたりすること。",
+        "level": 1,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 100457,
+        "word": "みずびたし",
+        "meaning": "辺りが水でいっぱいになったり、物がすっかり水にぬれたりすること。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 100458,
+        "word": "水浸し",
+        "meaning": "辺りが水でいっぱいになったり、物がすっかり水にぬれたりすること。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218c-word-100458.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "bbba62c1ba353e3cc648e7848558a4a0707666f1e500dfe5ea410e69a991c0da"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「水浸し」",
+      "url": "https://kotobank.jp/word/%E6%B0%B4%E6%B5%B8%E3%81%97-638097"
+    },
+    "note": "水に覆われる状態。既存画像は室内の床を水が覆っている。"
+  },
+  {
+    "reading": "みみもと",
+    "representativeId": 100419,
+    "members": [
+      {
+        "id": 100166,
+        "word": "耳元",
+        "meaning": "耳のすぐ近く。",
+        "level": 1,
+        "asset": null,
+        "genre": "body",
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 100419,
+        "word": "みみもと",
+        "meaning": "耳のすぐ近く。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218h-word-100419.png",
+        "genre": "body",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "570407e461c3318d0849eab0139aae02ef24adea008197f9d82aee73c6a86591"
+      },
+      {
+        "id": 100420,
+        "word": "耳もと",
+        "meaning": "耳のすぐ近く。",
+        "level": 4,
+        "asset": null,
+        "genre": "body",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 100421,
+        "word": "耳許",
+        "meaning": "耳のすぐ近く。",
+        "level": 4,
+        "asset": null,
+        "genre": "body",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「耳元／耳許」",
+      "url": "https://kotobank.jp/word/%E8%80%B3%E5%85%83-639733"
+    },
+    "note": "耳のすぐそば。既存画像では口を耳の近くへ寄せた位置が示される。"
+  },
+  {
+    "reading": "よぞら",
+    "representativeId": 100341,
+    "members": [
+      {
+        "id": 100082,
+        "word": "夜空",
+        "meaning": "夜に見上げる空。",
+        "level": 1,
+        "asset": null,
+        "genre": "nature",
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 100341,
+        "word": "よぞら",
+        "meaning": "夜に見上げる空。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218c-word-100341.png",
+        "genre": "nature",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "76a0131d39ecd729388d097c6d3baacb15e8f88b12d3d662e755c036b3cbd9f2"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "JapanDict 夜空・JMdict 1536670",
+      "url": "https://www.japandict.com/%E5%A4%9C%E7%A9%BA"
+    },
+    "note": "夜の空。既存画像は空を大きく描き、星と月が見える。"
+  },
+  {
+    "reading": "けいらん",
+    "representativeId": 100358,
+    "members": [
+      {
+        "id": 100102,
+        "word": "鶏卵",
+        "meaning": "ニワトリの卵。",
+        "level": 2,
+        "asset": null,
+        "genre": "food",
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 100358,
+        "word": "けいらん",
+        "meaning": "ニワトリの卵。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218h-word-100358.png",
+        "genre": "food",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "18a5a30c87eae92f266a922ac75c6e044208d19fe63418180cf314e78a3750dd"
+      },
+      {
+        "id": 100359,
+        "word": "鷄卵",
+        "meaning": "ニワトリの卵。",
+        "level": 4,
+        "asset": null,
+        "genre": "food",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「鶏卵」",
+      "url": "https://kotobank.jp/word/%E9%B6%8F%E5%8D%B5-59194"
+    },
+    "note": "ニワトリの卵。鶏と鷄、かな表記の違い。既存画像は巣の卵とニワトリを描く。"
+  },
+  {
+    "reading": "すいしん",
+    "representativeId": 100377,
+    "members": [
+      {
+        "id": 100119,
+        "word": "水深",
+        "meaning": "水面から、水の底までの深さ。",
+        "level": 2,
+        "asset": null,
+        "genre": "nature",
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 100377,
+        "word": "すいしん",
+        "meaning": "水面から、水の底までの深さ。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218c-word-100377.png",
+        "genre": "nature",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "6ee2dc464ed0c05e44cb89ba94173c3cb4edcb82feff8b82dd1fb88bc3d558bc"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「水深」",
+      "url": "https://kotobank.jp/word/%E6%B0%B4%E6%B7%B1-539842"
+    },
+    "note": "水面から底までの深さ。既存図は水面・底と、その間の鉛直方向を示す。推進などの同音語は別。"
+  },
+  {
+    "reading": "そばゆ",
+    "representativeId": 96798,
+    "members": [
+      {
+        "id": 92369,
+        "word": "そば湯",
+        "meaning": "そばをゆでたあとの湯。",
+        "level": 2,
+        "asset": null,
+        "genre": "food",
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 96797,
+        "word": "そばゆ",
+        "meaning": "そばをゆでたあとの湯。",
+        "level": 4,
+        "asset": null,
+        "genre": "food",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96798,
+        "word": "蕎麦湯",
+        "meaning": "そばをゆでたあとの湯。",
+        "level": 4,
+        "asset": "assets/shiritori/general1217-word-96798.png",
+        "genre": "food",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "15367e5626be5bcbaf84234a56fb4a62bab95bc36a27ed5be2a597f678d79299"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「蕎麦湯」",
+      "url": "https://kotobank.jp/word/%E8%95%8E%E9%BA%A6%E6%B9%AF-555088"
+    },
+    "note": "そばをゆでたあとの湯。既存画像はそばと、湯桶から注がれる白く濁った湯。"
+  },
+  {
+    "reading": "あきふく",
+    "representativeId": 92284,
+    "members": [
+      {
+        "id": 92284,
+        "word": "秋服",
+        "meaning": "秋の気候に合わせて着る服。",
+        "level": 1,
+        "asset": "assets/shiritori/general1219t-word-92284.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "801d7f8aa1bdee8a52b1211bc34ed9ea1a7963257d79e85638e2b2da9830d70f"
+      },
+      {
+        "id": 96924,
+        "word": "あきふく",
+        "meaning": "秋の気候に合わせて着る服。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218c-word-96924.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "cadd270df3256bed071a21c1505ee79197404dfba4fb9bfdab921638988661ad"
+      }
+    ],
+    "comparisonIds": [
+      92284,
+      96924
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "EDRDG JMdict 項目 2851695",
+      "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2851695"
+    },
+    "note": "秋に着る服。両画像の衣服は秋の気候に合い、紅葉で季節が分かる。"
+  },
+  {
+    "reading": "ひとまえ",
+    "representativeId": 13732,
+    "members": [
+      {
+        "id": 13732,
+        "word": "人前",
+        "meaning": "ほかの 人が みている ところ。",
+        "level": 1,
+        "asset": "assets/shiritori/expansion1024h-word-13732.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "da7d6efadb4beaed3dc7e98aa9a54180ed0fb2490eff6ece3dc002e2d7607753"
+      },
+      {
+        "id": 95175,
+        "word": "ひとまえ",
+        "meaning": "ほかの人が見ているところ。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218d-word-95175.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "64bbef452a69a793bfe3211cd02520b7ffd389ee001aedb03bdfbc94882fb42b"
+      },
+      {
+        "id": 95176,
+        "word": "人まえ",
+        "meaning": "ほかの人が見ているところ。",
+        "level": 4,
+        "asset": null,
+        "genre": "other",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      13732,
+      95175
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「人前 第一義」",
+      "url": "https://kotobank.jp/word/%E4%BA%BA%E5%89%8D-611659"
+    },
+    "note": "他の人が見ている前。会場で人が見ている絵を確認。体裁の第二義から区別した。"
+  },
+  {
+    "reading": "てざわり",
+    "representativeId": 97428,
+    "members": [
+      {
+        "id": 73025,
+        "word": "手触り",
+        "meaning": "手で さわったときに 感じる、物の 表面の ようす。",
+        "level": 2,
+        "asset": null,
+        "genre": "other",
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 97427,
+        "word": "てざわり",
+        "meaning": "手で さわったときに 感じる、物の 表面の ようす。",
+        "level": 4,
+        "asset": null,
+        "genre": "other",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97428,
+        "word": "手ざわり",
+        "meaning": "手で さわったときに 感じる、物の 表面の ようす。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218c-word-97428.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "4b485d2d2a770aaeb29357e61483df714e6fc3b310f8e12651636c14c20641a1"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「手触り」",
+      "url": "https://kotobank.jp/word/%E6%89%8B%E8%A7%A6%E3%82%8A-575721"
+    },
+    "note": "手を触れたときの感触。既存画像は手を毛足のある布に置いている。"
+  },
+  {
+    "reading": "といき",
+    "representativeId": 96824,
+    "members": [
+      {
+        "id": 75318,
+        "word": "吐息",
+        "meaning": "口から はき出す 息。",
+        "level": 2,
+        "asset": null,
+        "genre": "other",
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 96824,
+        "word": "といき",
+        "meaning": "口から はき出す 息。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218h-word-96824.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "d33c8b0d06ed40ab7c0feab746a03002eb7def5af0a94cc9e3dabe5c04e53948"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「吐息」",
+      "url": "https://kotobank.jp/word/%E5%90%90%E6%81%AF-579257"
+    },
+    "note": "口から出す息。既存画像は口から息を出す様子を描く。ため息を想起させるが、資料の広い語義に合う。"
+  },
+  {
+    "reading": "ねいき",
+    "representativeId": 93510,
+    "members": [
+      {
+        "id": 87513,
+        "word": "寝息",
+        "meaning": "ねむっているときの 息や、その 音。",
+        "level": 2,
+        "asset": null,
+        "genre": "other",
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 93510,
+        "word": "ねいき",
+        "meaning": "ねむっているときの 息や、その 音。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218h-word-93510.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "474a19b037a79b7551d35efb03f33d3550f3176534a29a8e9242deae19f881aa"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「寝息」",
+      "url": "https://kotobank.jp/word/%E5%AF%9D%E6%81%AF-594494"
+    },
+    "note": "寝ているときの呼吸やその音。既存画像は眠る子の呼吸を線で示している。"
+  },
+  {
+    "reading": "ひのめ",
+    "representativeId": 100333,
+    "members": [
+      {
+        "id": 100064,
+        "word": "日の目",
+        "meaning": "太陽の光。「日の目を見る」は、世の中に知られることなどをいう。",
+        "level": 2,
+        "asset": null,
+        "genre": "nature",
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 100333,
+        "word": "ひのめ",
+        "meaning": "太陽の光。「日の目を見る」は、世の中に知られることなどをいう。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218c-word-100333.png",
+        "genre": "nature",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "a2dc56806e8802cef34c348af17436f1cb02a14a8f665721f931cb1a782212db"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「日の目」",
+      "url": "https://kotobank.jp/word/%E6%97%A5%E3%81%AE%E7%9B%AE-612096"
+    },
+    "note": "元行の見出しの意は日光。既存画像は差し込む太陽光。慣用句は説明に付いた用例のまま保持。"
+  },
+  {
+    "reading": "しき",
+    "representativeId": 2746,
+    "members": [
+      {
+        "id": 2746,
+        "word": "四季",
+        "meaning": "一年を春・夏・秋・冬に分けた四つの季節。",
+        "level": 2,
+        "asset": "assets/shiritori/wave7r3-word-2746.png",
+        "genre": "nature",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "9987f38e6f6481767b992f37b1f624d8f83173ba67e759b267c93e20c205bf57"
+      },
+      {
+        "id": 92651,
+        "word": "しき",
+        "meaning": "一年を春・夏・秋・冬に分けた四つの季節。",
+        "level": 4,
+        "asset": null,
+        "genre": "nature",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「四季」",
+      "url": "https://kotobank.jp/word/%E5%9B%9B%E5%AD%A3-72528"
+    },
+    "note": "春夏秋冬の四つの季節。既存図は四季の風景を描き分けている。式と区別した。"
   }
 ];
 if (typeof module !== 'undefined') module.exports = reviewedSpellingGroups;
