@@ -434038,6 +434038,5562 @@ const reviewedSpellingGroups =
     "comparisonIds": [],
     "displayOnly": true,
     "reviewBasis": "same-reading-reviewed-paraphrase"
+  },
+  {
+    "reading": "かいぼうがくしゃ",
+    "representativeId": 85874,
+    "members": [
+      {
+        "id": 85874,
+        "word": "解剖学者",
+        "meaning": "解剖学の専門家。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113435,
+        "word": "かいぼうがくしゃ",
+        "meaning": "解剖学の専門家。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かいむらさきいろ",
+    "representativeId": 23384,
+    "members": [
+      {
+        "id": 23384,
+        "word": "貝紫色",
+        "meaning": "澄んだ赤みの紫。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113436,
+        "word": "かいむらさきいろ",
+        "meaning": "澄んだ赤みの紫。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かえらぬひと",
+    "representativeId": 82433,
+    "members": [
+      {
+        "id": 82433,
+        "word": "帰らぬ人",
+        "meaning": "もう生きていない人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 108987,
+        "word": "かえらぬひと",
+        "meaning": "もう生きていない人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かかりあい",
+    "representativeId": 79884,
+    "members": [
+      {
+        "id": 79884,
+        "word": "かかり合い",
+        "meaning": "関係があること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 79885,
+        "word": "係り合い",
+        "meaning": "関係があること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かかんぐん",
+    "representativeId": 117048,
+    "members": [
+      {
+        "id": 117048,
+        "word": "可換群",
+        "meaning": "交換法則を満たす群。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118697,
+        "word": "かかんぐん",
+        "meaning": "交換法則を満たす群。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かがみ",
+    "representativeId": 74427,
+    "members": [
+      {
+        "id": 74427,
+        "word": "鑑",
+        "meaning": "見習うべきもの。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103024,
+        "word": "かがみ",
+        "meaning": "見習うべきもの。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 103025,
+        "word": "鑒",
+        "meaning": "見習うべきもの。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かけい",
+    "representativeId": 74434,
+    "members": [
+      {
+        "id": 74434,
+        "word": "火刑",
+        "meaning": "火による処刑。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103032,
+        "word": "かけい",
+        "meaning": "火による処刑。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かこうぎょう",
+    "representativeId": 99131,
+    "members": [
+      {
+        "id": 99131,
+        "word": "加工業",
+        "meaning": "加工を行う仕事や産業。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99689,
+        "word": "かこうぎょう",
+        "meaning": "加工を行う仕事や産業。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かせいがく",
+    "representativeId": 73121,
+    "members": [
+      {
+        "id": 73121,
+        "word": "家政学",
+        "meaning": "家政の理論と実際。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106603,
+        "word": "かせいがく",
+        "meaning": "家政の理論と実際。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かそくじかん",
+    "representativeId": 99132,
+    "members": [
+      {
+        "id": 99132,
+        "word": "加速時間",
+        "meaning": "加速を行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99690,
+        "word": "かそくじかん",
+        "meaning": "加速を行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かたまひ",
+    "representativeId": 116855,
+    "members": [
+      {
+        "id": 116855,
+        "word": "片麻痺",
+        "meaning": "体の一方の麻痺。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118519,
+        "word": "かたまひ",
+        "meaning": "体の一方の麻痺。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118520,
+        "word": "片マヒ",
+        "meaning": "体の一方の麻痺。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かちろん",
+    "representativeId": 76579,
+    "members": [
+      {
+        "id": 76579,
+        "word": "価値論",
+        "meaning": "価値と価値判断の研究。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104217,
+        "word": "かちろん",
+        "meaning": "価値と価値判断の研究。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かていさいえん",
+    "representativeId": 73429,
+    "members": [
+      {
+        "id": 73429,
+        "word": "家庭菜園",
+        "meaning": "野菜を育てる小さい庭。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111542,
+        "word": "かていさいえん",
+        "meaning": "野菜を育てる小さい庭。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かどうじかん",
+    "representativeId": 99133,
+    "members": [
+      {
+        "id": 99133,
+        "word": "稼働時間",
+        "meaning": "稼働を行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99691,
+        "word": "かどうじかん",
+        "meaning": "稼働を行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かなものだな",
+    "representativeId": 99135,
+    "members": [
+      {
+        "id": 99135,
+        "word": "金物店",
+        "meaning": "金物などを扱う店。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99692,
+        "word": "かなものだな",
+        "meaning": "金物などを扱う店。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かほご",
+    "representativeId": 72879,
+    "members": [
+      {
+        "id": 72879,
+        "word": "過保護",
+        "meaning": "保護をしすぎること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103065,
+        "word": "かほご",
+        "meaning": "保護をしすぎること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんきょうほるもん",
+    "representativeId": 35170,
+    "members": [
+      {
+        "id": 35170,
+        "word": "環境ホルモン",
+        "meaning": "内分泌攪乱物質の通称。",
+        "level": 5,
+        "genre": "biology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 114791,
+        "word": "かんきょうホルモン",
+        "meaning": "内分泌攪乱物質の通称。",
+        "level": 4,
+        "genre": "biology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんじょうちがい",
+    "representativeId": 85902,
+    "members": [
+      {
+        "id": 85902,
+        "word": "勘定違い",
+        "meaning": "計算時での誤り。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113490,
+        "word": "かんじょうちがい",
+        "meaning": "計算時での誤り。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんちけいかく",
+    "representativeId": 99299,
+    "members": [
+      {
+        "id": 99299,
+        "word": "換地計画",
+        "meaning": "換地を行うための計画。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99854,
+        "word": "かんちけいかく",
+        "meaning": "換地を行うための計画。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんぷ",
+    "representativeId": 69064,
+    "members": [
+      {
+        "id": 69064,
+        "word": "還付",
+        "meaning": "何かを再び戻すこと。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101475,
+        "word": "かんぷ",
+        "meaning": "何かを再び戻すこと。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんべん",
+    "representativeId": 70014,
+    "members": [
+      {
+        "id": 70014,
+        "word": "勘弁",
+        "meaning": "過ちや罪を許す行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101743,
+        "word": "かんべん",
+        "meaning": "過ちや罪を許す行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんりさぎょう",
+    "representativeId": 99300,
+    "members": [
+      {
+        "id": 99300,
+        "word": "管理作業",
+        "meaning": "管理を行う作業。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99855,
+        "word": "かんりさぎょう",
+        "meaning": "管理を行う作業。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんわほう",
+    "representativeId": 98993,
+    "members": [
+      {
+        "id": 98993,
+        "word": "緩和法",
+        "meaning": "緩和を行う方法。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99570,
+        "word": "かんわほう",
+        "meaning": "緩和を行う方法。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいこうこうしょう",
+    "representativeId": 86664,
+    "members": [
+      {
+        "id": 86664,
+        "word": "外交交渉",
+        "meaning": "国家間の交渉。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 114812,
+        "word": "がいこうこうしょう",
+        "meaning": "国家間の交渉。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいこうだん",
+    "representativeId": 82523,
+    "members": [
+      {
+        "id": 82523,
+        "word": "外交団",
+        "meaning": "外交官たちの集団。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109145,
+        "word": "がいこうだん",
+        "meaning": "外交官たちの集団。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいしょう",
+    "representativeId": 71253,
+    "members": [
+      {
+        "id": 71253,
+        "word": "外相",
+        "meaning": "外交のための政府高官。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 102169,
+        "word": "がいしょう",
+        "meaning": "外交のための政府高官。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいそうほう",
+    "representativeId": 99141,
+    "members": [
+      {
+        "id": 99141,
+        "word": "外挿法",
+        "meaning": "外挿を行う方法。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99700,
+        "word": "がいそうほう",
+        "meaning": "外挿を行う方法。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がくしょく",
+    "representativeId": 79995,
+    "members": [
+      {
+        "id": 79995,
+        "word": "学殖",
+        "meaning": "深い学術的な知識。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106713,
+        "word": "がくしょく",
+        "meaning": "深い学術的な知識。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がっかい",
+    "representativeId": 70026,
+    "members": [
+      {
+        "id": 70026,
+        "word": "学界",
+        "meaning": "学術関連の世界。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101745,
+        "word": "がっかい",
+        "meaning": "学術関連の世界。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がんきゅうとっしゅつ",
+    "representativeId": 118025,
+    "members": [
+      {
+        "id": 118025,
+        "word": "眼球突出",
+        "meaning": "眼窩からの眼球の突出。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119367,
+        "word": "がんきゅうとっしゅつ",
+        "meaning": "眼窩からの眼球の突出。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きかんしえん",
+    "representativeId": 117284,
+    "members": [
+      {
+        "id": 117284,
+        "word": "気管支炎",
+        "meaning": "気管支の内膜の炎症。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118863,
+        "word": "きかんしえん",
+        "meaning": "気管支の内膜の炎症。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きこつ",
+    "representativeId": 74543,
+    "members": [
+      {
+        "id": 74543,
+        "word": "気骨",
+        "meaning": "不屈の精神と決断力。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103103,
+        "word": "きこつ",
+        "meaning": "不屈の精神と決断力。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きしゅう",
+    "representativeId": 68143,
+    "members": [
+      {
+        "id": 68143,
+        "word": "奇襲",
+        "meaning": "予告なしに襲うこと。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101750,
+        "word": "きしゅう",
+        "meaning": "予告なしに襲うこと。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きすうほう",
+    "representativeId": 80027,
+    "members": [
+      {
+        "id": 80027,
+        "word": "記数法",
+        "meaning": "数を表現した表記法。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106737,
+        "word": "きすうほう",
+        "meaning": "数を表現した表記法。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きちょうこうえん",
+    "representativeId": 85920,
+    "members": [
+      {
+        "id": 85920,
+        "word": "基調講演",
+        "meaning": "基調を示す演説。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113537,
+        "word": "きちょうこうえん",
+        "meaning": "基調を示す演説。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きどせん",
+    "representativeId": 76778,
+    "members": [
+      {
+        "id": 76778,
+        "word": "木戸銭",
+        "meaning": "入場許可の料金。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104370,
+        "word": "きどせん",
+        "meaning": "入場許可の料金。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きふほう",
+    "representativeId": 76783,
+    "members": [
+      {
+        "id": 76783,
+        "word": "記譜法",
+        "meaning": "音楽家が使う表記法。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104381,
+        "word": "きふほう",
+        "meaning": "音楽家が使う表記法。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きまつしけん",
+    "representativeId": 82563,
+    "members": [
+      {
+        "id": 82563,
+        "word": "期末試験",
+        "meaning": "学期末に行われる試験。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109210,
+        "word": "きまつしけん",
+        "meaning": "学期末に行われる試験。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゅうめんきかがく",
+    "representativeId": 117898,
+    "members": [
+      {
+        "id": 117898,
+        "word": "球面幾何学",
+        "meaning": "球面上の形状の幾何学。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119283,
+        "word": "きゅうめんきかがく",
+        "meaning": "球面上の形状の幾何学。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゅうめんさんかくほう",
+    "representativeId": 118087,
+    "members": [
+      {
+        "id": 118087,
+        "word": "球面三角法",
+        "meaning": "球面三角形の三角法。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119407,
+        "word": "きゅうめんさんかくほう",
+        "meaning": "球面三角形の三角法。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きょういくきかん",
+    "representativeId": 73559,
+    "members": [
+      {
+        "id": 73559,
+        "word": "教育機関",
+        "meaning": "教育を専門に行う機関。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113552,
+        "word": "きょういくきかん",
+        "meaning": "教育を専門に行う機関。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きょうかく",
+    "representativeId": 33957,
+    "members": [
+      {
+        "id": 33957,
+        "word": "胸郭",
+        "meaning": "胸部を取り巻く骨格。",
+        "level": 5,
+        "genre": "biology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106789,
+        "word": "きょうかく",
+        "meaning": "胸部を取り巻く骨格。",
+        "level": 4,
+        "genre": "biology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きんせきがく",
+    "representativeId": 82612,
+    "members": [
+      {
+        "id": 82612,
+        "word": "金石学",
+        "meaning": "古代の碑文の研究。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109259,
+        "word": "きんせきがく",
+        "meaning": "古代の碑文の研究。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きんぽうげか",
+    "representativeId": 82616,
+    "members": [
+      {
+        "id": 82616,
+        "word": "キンポウゲ科",
+        "meaning": "キンポウゲの科。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109266,
+        "word": "キンポウゲか",
+        "meaning": "キンポウゲの科。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きんれい",
+    "representativeId": 76855,
+    "members": [
+      {
+        "id": 76855,
+        "word": "禁令",
+        "meaning": "何かを禁止する命令。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104426,
+        "word": "きんれい",
+        "meaning": "何かを禁止する命令。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぎきょうのし",
+    "representativeId": 82621,
+    "members": [
+      {
+        "id": 82621,
+        "word": "義侠の士",
+        "meaning": "大義のために戦う人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109271,
+        "word": "ぎきょうのし",
+        "meaning": "大義のために戦う人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぎょうこてん",
+    "representativeId": 39407,
+    "members": [
+      {
+        "id": 39407,
+        "word": "凝固点",
+        "meaning": "凝固の起こる温度。",
+        "level": 5,
+        "genre": "chemistry",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109276,
+        "word": "ぎょうこてん",
+        "meaning": "凝固の起こる温度。",
+        "level": 4,
+        "genre": "chemistry",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぎょうせいかんちょう",
+    "representativeId": 73665,
+    "members": [
+      {
+        "id": 73665,
+        "word": "行政官庁",
+        "meaning": "政府の運営部門。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 115695,
+        "word": "ぎょうせいかんちょう",
+        "meaning": "政府の運営部門。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぎょぎょうしゃ",
+    "representativeId": 84597,
+    "members": [
+      {
+        "id": 84597,
+        "word": "漁業者",
+        "meaning": "魚を捕まえる職業の人。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111708,
+        "word": "ぎょぎょうしゃ",
+        "meaning": "魚を捕まえる職業の人。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぎんかいしょく",
+    "representativeId": 84598,
+    "members": [
+      {
+        "id": 84598,
+        "word": "銀灰色",
+        "meaning": "灰色の明るい色合い。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111710,
+        "word": "ぎんかいしょく",
+        "meaning": "灰色の明るい色合い。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぎんろう",
+    "representativeId": 76877,
+    "members": [
+      {
+        "id": 76877,
+        "word": "銀鑞",
+        "meaning": "銀を含むはんだ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104441,
+        "word": "ぎんろう",
+        "meaning": "銀を含むはんだ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "くらいれ",
+    "representativeId": 76918,
+    "members": [
+      {
+        "id": 76918,
+        "word": "倉入れ",
+        "meaning": "倉庫に預けること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104483,
+        "word": "くらいれ",
+        "meaning": "倉庫に預けること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 104484,
+        "word": "庫入れ",
+        "meaning": "倉庫に預けること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 104485,
+        "word": "蔵入れ",
+        "meaning": "倉庫に預けること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぐんざん",
+    "representativeId": 76958,
+    "members": [
+      {
+        "id": 76958,
+        "word": "群山",
+        "meaning": "連なった丘や山。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104505,
+        "word": "ぐんざん",
+        "meaning": "連なった丘や山。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぐんぜい",
+    "representativeId": 72980,
+    "members": [
+      {
+        "id": 72980,
+        "word": "軍勢",
+        "meaning": "集合的に兵士。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104508,
+        "word": "ぐんぜい",
+        "meaning": "集合的に兵士。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ぐんろん",
+    "representativeId": 116875,
+    "members": [
+      {
+        "id": 116875,
+        "word": "群論",
+        "meaning": "群を扱う数学の分野。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118535,
+        "word": "ぐんろん",
+        "meaning": "群を扱う数学の分野。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "けいえいがくしゅうし",
+    "representativeId": 87115,
+    "members": [
+      {
+        "id": 87115,
+        "word": "経営学修士",
+        "meaning": "経営学の修士。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 115711,
+        "word": "けいえいがくしゅうし",
+        "meaning": "経営学の修士。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "けいがいわくせい",
+    "representativeId": 36885,
+    "members": [
+      {
+        "id": 36885,
+        "word": "系外惑星",
+        "meaning": "太陽系外にある惑星。",
+        "level": 5,
+        "genre": "earthScience",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113612,
+        "word": "けいがいわくせい",
+        "meaning": "太陽系外にある惑星。",
+        "level": 4,
+        "genre": "earthScience",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "けいく",
+    "representativeId": 72887,
+    "members": [
+      {
+        "id": 72887,
+        "word": "警句",
+        "meaning": "機知に富む表現。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103171,
+        "word": "けいく",
+        "meaning": "機知に富む表現。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "けいさつそうさ",
+    "representativeId": 73442,
+    "members": [
+      {
+        "id": 73442,
+        "word": "警察捜査",
+        "meaning": "犯罪行為の調査。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111763,
+        "word": "けいさつそうさ",
+        "meaning": "犯罪行為の調査。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "けいさんちがい",
+    "representativeId": 73443,
+    "members": [
+      {
+        "id": 73443,
+        "word": "計算違い",
+        "meaning": "計算時での誤り。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111765,
+        "word": "けいさんちがい",
+        "meaning": "計算時での誤り。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "けいざいがくしゃ",
+    "representativeId": 72475,
+    "members": [
+      {
+        "id": 72475,
+        "word": "経済学者",
+        "meaning": "経済学の専門家。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113617,
+        "word": "けいざいがくしゃ",
+        "meaning": "経済学の専門家。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "けいぞくそう",
+    "representativeId": 117295,
+    "members": [
+      {
+        "id": 117295,
+        "word": "継続相",
+        "meaning": "継続を示す動詞の相。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118871,
+        "word": "けいぞくそう",
+        "meaning": "継続を示す動詞の相。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "けしむらさき",
+    "representativeId": 23578,
+    "members": [
+      {
+        "id": 23578,
+        "word": "滅紫",
+        "meaning": "くすんだ紫の一種。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109358,
+        "word": "けしむらさき",
+        "meaning": "くすんだ紫の一種。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "けっかんえん",
+    "representativeId": 117296,
+    "members": [
+      {
+        "id": 117296,
+        "word": "血管炎",
+        "meaning": "血管炎、血管の炎症。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118872,
+        "word": "けっかんえん",
+        "meaning": "血管炎、血管の炎症。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "けつぞくかんけい",
+    "representativeId": 73565,
+    "members": [
+      {
+        "id": 73565,
+        "word": "血族関係",
+        "meaning": "血縁関係にある。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113642,
+        "word": "けつぞくかんけい",
+        "meaning": "血縁関係にある。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "けつまくえん",
+    "representativeId": 117297,
+    "members": [
+      {
+        "id": 117297,
+        "word": "結膜炎",
+        "meaning": "目の結膜の炎症。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118873,
+        "word": "けつまくえん",
+        "meaning": "目の結膜の炎症。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "けんえきじょ",
+    "representativeId": 99151,
+    "members": [
+      {
+        "id": 99151,
+        "word": "検疫所",
+        "meaning": "検疫を行う場所や施設。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99710,
+        "word": "けんえきじょ",
+        "meaning": "検疫を行う場所や施設。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "けんぎゅう",
+    "representativeId": 37813,
+    "members": [
+      {
+        "id": 37813,
+        "word": "牽牛",
+        "meaning": "牽牛星の略称。",
+        "level": 5,
+        "genre": "earthScience",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106938,
+        "word": "けんぎゅう",
+        "meaning": "牽牛星の略称。",
+        "level": 4,
+        "genre": "earthScience",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "けんさほう",
+    "representativeId": 99002,
+    "members": [
+      {
+        "id": 99002,
+        "word": "検査法",
+        "meaning": "検査を行う方法。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99578,
+        "word": "けんさほう",
+        "meaning": "検査を行う方法。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "けんしょうきん",
+    "representativeId": 84650,
+    "members": [
+      {
+        "id": 84650,
+        "word": "懸賞金",
+        "meaning": "賞としての金銭。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111799,
+        "word": "けんしょうきん",
+        "meaning": "賞としての金銭。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "けんせつぎょう",
+    "representativeId": 99314,
+    "members": [
+      {
+        "id": 99314,
+        "word": "建設業",
+        "meaning": "建設を行う仕事や産業。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99869,
+        "word": "けんせつぎょう",
+        "meaning": "建設を行う仕事や産業。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "げきこう",
+    "representativeId": 100663,
+    "members": [
+      {
+        "id": 100663,
+        "word": "げきこう",
+        "meaning": "強い怒りの気持ち。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 100664,
+        "word": "激昂",
+        "meaning": "強い怒りの気持ち。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 100665,
+        "word": "激高",
+        "meaning": "強い怒りの気持ち。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "げきさっか",
+    "representativeId": 80253,
+    "members": [
+      {
+        "id": 80253,
+        "word": "劇作家",
+        "meaning": "戯曲を書く人。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106952,
+        "word": "げきさっか",
+        "meaning": "戯曲を書く人。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "げんかんばん",
+    "representativeId": 82720,
+    "members": [
+      {
+        "id": 82720,
+        "word": "玄関番",
+        "meaning": "建物の入口を見張る人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109396,
+        "word": "げんかんばん",
+        "meaning": "建物の入口を見張る人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "げんきゅう",
+    "representativeId": 68414,
+    "members": [
+      {
+        "id": 68414,
+        "word": "減給",
+        "meaning": "給料を減らす行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 102195,
+        "word": "げんきゅう",
+        "meaning": "給料を減らす行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "げんぽう",
+    "representativeId": 70137,
+    "members": [
+      {
+        "id": 70137,
+        "word": "減俸",
+        "meaning": "給料を減らす行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101785,
+        "word": "げんぽう",
+        "meaning": "給料を減らす行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "げーじりゅうし",
+    "representativeId": 35408,
+    "members": [
+      {
+        "id": 35408,
+        "word": "ゲージ粒子",
+        "meaning": "力を伝える素粒子。",
+        "level": 5,
+        "genre": "physics",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111835,
+        "word": "ゲージりゅうし",
+        "meaning": "力を伝える素粒子。",
+        "level": 4,
+        "genre": "physics",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こうこくぎょう",
+    "representativeId": 99320,
+    "members": [
+      {
+        "id": 99320,
+        "word": "広告業",
+        "meaning": "広告を行う仕事や産業。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99875,
+        "word": "こうこくぎょう",
+        "meaning": "広告を行う仕事や産業。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こうしょく",
+    "representativeId": 71316,
+    "members": [
+      {
+        "id": 71316,
+        "word": "好色",
+        "meaning": "官能的な快楽への欲望。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 102199,
+        "word": "こうしょく",
+        "meaning": "官能的な快楽への欲望。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こうじゅん",
+    "representativeId": 42489,
+    "members": [
+      {
+        "id": 42489,
+        "word": "降順",
+        "meaning": "小さくなる順。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106980,
+        "word": "こうじゅん",
+        "meaning": "小さくなる順。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こうじょうじゅうぎょういん",
+    "representativeId": 87461,
+    "members": [
+      {
+        "id": 87461,
+        "word": "工場従業員",
+        "meaning": "製粉所や工場の労働者。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 116529,
+        "word": "こうじょうじゅうぎょういん",
+        "meaning": "製粉所や工場の労働者。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こうぞくじかん",
+    "representativeId": 99321,
+    "members": [
+      {
+        "id": 99321,
+        "word": "航続時間",
+        "meaning": "航続を行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99876,
+        "word": "こうぞくじかん",
+        "meaning": "航続を行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こうつうけいかく",
+    "representativeId": 99417,
+    "members": [
+      {
+        "id": 99417,
+        "word": "交通計画",
+        "meaning": "交通を行うための計画。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99973,
+        "word": "こうつうけいかく",
+        "meaning": "交通を行うための計画。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こうとうがいなんこつ",
+    "representativeId": 36048,
+    "members": [
+      {
+        "id": 36048,
+        "word": "喉頭蓋軟骨",
+        "meaning": "喉頭蓋に含まれる軟骨。",
+        "level": 5,
+        "genre": "biology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 115734,
+        "word": "こうとうがいなんこつ",
+        "meaning": "喉頭蓋に含まれる軟骨。",
+        "level": 4,
+        "genre": "biology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こうひんしつ",
+    "representativeId": 71897,
+    "members": [
+      {
+        "id": 71897,
+        "word": "高品質",
+        "meaning": "優れているという性質。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 102440,
+        "word": "こうひんしつ",
+        "meaning": "優れているという性質。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こうぶんしでんかいしつ",
+    "representativeId": 87325,
+    "members": [
+      {
+        "id": 87325,
+        "word": "高分子電解質",
+        "meaning": "高分子量の電解質。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 116169,
+        "word": "こうぶんしでんかいしつ",
+        "meaning": "高分子量の電解質。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こうりぶっかしすう",
+    "representativeId": 86726,
+    "members": [
+      {
+        "id": 86726,
+        "word": "小売物価指数",
+        "meaning": "小売物価の変化の指数。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 114931,
+        "word": "こうりぶっかしすう",
+        "meaning": "小売物価の変化の指数。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こきゅうきしっかん",
+    "representativeId": 117915,
+    "members": [
+      {
+        "id": 117915,
+        "word": "呼吸器疾患",
+        "meaning": "呼吸器システムの疾患。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119298,
+        "word": "こきゅうきしっかん",
+        "meaning": "呼吸器システムの疾患。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こきゅうこんなん",
+    "representativeId": 117762,
+    "members": [
+      {
+        "id": 117762,
+        "word": "呼吸困難",
+        "meaning": "呼吸が困難なこと。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119193,
+        "word": "こきゅうこんなん",
+        "meaning": "呼吸が困難なこと。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こくさいれんごうじむきょく",
+    "representativeId": 118160,
+    "members": [
+      {
+        "id": 118160,
+        "word": "国際連合事務局",
+        "meaning": "国際連合の運営部門。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119456,
+        "word": "こくさいれんごうじむきょく",
+        "meaning": "国際連合の運営部門。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こしょくぶつがく",
+    "representativeId": 86006,
+    "members": [
+      {
+        "id": 86006,
+        "word": "古植物学",
+        "meaning": "化石植物の研究。",
+        "level": 4,
+        "genre": "plant",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113721,
+        "word": "こしょくぶつがく",
+        "meaning": "化石植物の研究。",
+        "level": 4,
+        "genre": "plant",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こようきかん",
+    "representativeId": 99159,
+    "members": [
+      {
+        "id": 99159,
+        "word": "雇用期間",
+        "meaning": "雇用を行う期間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99720,
+        "word": "こようきかん",
+        "meaning": "雇用を行う期間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こんごうかやく",
+    "representativeId": 84714,
+    "members": [
+      {
+        "id": 84714,
+        "word": "混合火薬",
+        "meaning": "爆発性の混合物。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111915,
+        "word": "こんごうかやく",
+        "meaning": "爆発性の混合物。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "こんぱいるじかん",
+    "representativeId": 99419,
+    "members": [
+      {
+        "id": 99419,
+        "word": "コンパイル時間",
+        "meaning": "コンパイルを行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99975,
+        "word": "コンパイルじかん",
+        "meaning": "コンパイルを行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ごうほうせい",
+    "representativeId": 82830,
+    "members": [
+      {
+        "id": 82830,
+        "word": "合法性",
+        "meaning": "法に従う性質。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109552,
+        "word": "ごうほうせい",
+        "meaning": "法に従う性質。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ごさん",
+    "representativeId": 69172,
+    "members": [
+      {
+        "id": 69172,
+        "word": "誤算",
+        "meaning": "計算時での誤り。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101505,
+        "word": "ごさん",
+        "meaning": "計算時での誤り。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ごじゅん",
+    "representativeId": 116888,
+    "members": [
+      {
+        "id": 116888,
+        "word": "語順",
+        "meaning": "テキストの語順。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118551,
+        "word": "ごじゅん",
+        "meaning": "テキストの語順。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ごたまぜ",
+    "representativeId": 77186,
+    "members": [
+      {
+        "id": 77186,
+        "word": "ごた混ぜ",
+        "meaning": "物の雑多な取り合わせ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104665,
+        "word": "ごたまぜ",
+        "meaning": "物の雑多な取り合わせ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ごふくだな",
+    "representativeId": 99015,
+    "members": [
+      {
+        "id": 99015,
+        "word": "呉服店",
+        "meaning": "呉服などを扱う店。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99589,
+        "word": "ごふくだな",
+        "meaning": "呉服などを扱う店。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ごほう",
+    "representativeId": 69175,
+    "members": [
+      {
+        "id": 69175,
+        "word": "誤報",
+        "meaning": "正しくない情報。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101506,
+        "word": "ごほう",
+        "meaning": "正しくない情報。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ごまあぶら",
+    "representativeId": 80359,
+    "members": [
+      {
+        "id": 80359,
+        "word": "胡麻油",
+        "meaning": "ゴマの実からとった油。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 107056,
+        "word": "ごまあぶら",
+        "meaning": "ゴマの実からとった油。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 107057,
+        "word": "ごま油",
+        "meaning": "ゴマの実からとった油。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 107058,
+        "word": "ゴマあぶら",
+        "meaning": "ゴマの実からとった油。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 107059,
+        "word": "ゴマ油",
+        "meaning": "ゴマの実からとった油。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ごやく",
+    "representativeId": 74814,
+    "members": [
+      {
+        "id": 74814,
+        "word": "誤訳",
+        "meaning": "間違った翻訳。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103240,
+        "word": "ごやく",
+        "meaning": "間違った翻訳。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ごようろん",
+    "representativeId": 80363,
+    "members": [
+      {
+        "id": 80363,
+        "word": "語用論",
+        "meaning": "言語使用の研究。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 107066,
+        "word": "ごようろん",
+        "meaning": "言語使用の研究。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "さいきかんしえん",
+    "representativeId": 117765,
+    "members": [
+      {
+        "id": 117765,
+        "word": "細気管支炎",
+        "meaning": "細気管支粘膜の炎症。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119195,
+        "word": "さいきかんしえん",
+        "meaning": "細気管支粘膜の炎症。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "さいくつじょう",
+    "representativeId": 99324,
+    "members": [
+      {
+        "id": 99324,
+        "word": "採掘場",
+        "meaning": "採掘を行う場所。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99879,
+        "word": "さいくつじょう",
+        "meaning": "採掘を行う場所。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "さいとつにゅう",
+    "representativeId": 84744,
+    "members": [
+      {
+        "id": 84744,
+        "word": "再突入",
+        "meaning": "再び入る行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111945,
+        "word": "さいとつにゅう",
+        "meaning": "再び入る行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "さいはいち",
+    "representativeId": 80373,
+    "members": [
+      {
+        "id": 80373,
+        "word": "再配置",
+        "meaning": "配置を変えること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 107079,
+        "word": "さいはいち",
+        "meaning": "配置を変えること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "さいはいふ",
+    "representativeId": 117080,
+    "members": [
+      {
+        "id": 117080,
+        "word": "再配布",
+        "meaning": "再び分配すること。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118730,
+        "word": "さいはいふ",
+        "meaning": "再び分配すること。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "さいへんけいかく",
+    "representativeId": 99420,
+    "members": [
+      {
+        "id": 99420,
+        "word": "再編計画",
+        "meaning": "再編を行うための計画。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99976,
+        "word": "さいへんけいかく",
+        "meaning": "再編を行うための計画。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "さいみんざい",
+    "representativeId": 82859,
+    "members": [
+      {
+        "id": 82859,
+        "word": "催眠剤",
+        "meaning": "睡眠を引き起こす薬。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109597,
+        "word": "さいみんざい",
+        "meaning": "睡眠を引き起こす薬。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "さくししゃ",
+    "representativeId": 80387,
+    "members": [
+      {
+        "id": 80387,
+        "word": "作詞者",
+        "meaning": "歌のための詞を書く人。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 107087,
+        "word": "さくししゃ",
+        "meaning": "歌のための詞を書く人。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ささつ",
+    "representativeId": 69183,
+    "members": [
+      {
+        "id": 69183,
+        "word": "査察",
+        "meaning": "正式または公式の調査。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101508,
+        "word": "ささつ",
+        "meaning": "正式または公式の調査。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "さしとめ",
+    "representativeId": 70228,
+    "members": [
+      {
+        "id": 70228,
+        "word": "差し止め",
+        "meaning": "何かを禁止する命令。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101816,
+        "word": "さしとめ",
+        "meaning": "何かを禁止する命令。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 101817,
+        "word": "差止",
+        "meaning": "何かを禁止する命令。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 101818,
+        "word": "差止め",
+        "meaning": "何かを禁止する命令。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "さんじゅつえんざんし",
+    "representativeId": 42451,
+    "members": [
+      {
+        "id": 42451,
+        "word": "算術演算子",
+        "meaning": "数値演算を表す記号。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 115765,
+        "word": "さんじゅつえんざんし",
+        "meaning": "数値演算を表す記号。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "さんじょう",
+    "representativeId": 117085,
+    "members": [
+      {
+        "id": 117085,
+        "word": "三乗",
+        "meaning": "3つの等しい項の積。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118732,
+        "word": "さんじょう",
+        "meaning": "3つの等しい項の積。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "さんび",
+    "representativeId": 69193,
+    "members": [
+      {
+        "id": 69193,
+        "word": "賛美",
+        "meaning": "承認と賞賛の表現。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101510,
+        "word": "さんび",
+        "meaning": "承認と賞賛の表現。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 101511,
+        "word": "讃美",
+        "meaning": "承認と賞賛の表現。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 101512,
+        "word": "讚美",
+        "meaning": "承認と賞賛の表現。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "さんぶんし",
+    "representativeId": 73148,
+    "members": [
+      {
+        "id": 73148,
+        "word": "散文詩",
+        "meaning": "詩に類似している散文。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 107126,
+        "word": "さんぶんし",
+        "meaning": "詩に類似している散文。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "さーちじかん",
+    "representativeId": 99168,
+    "members": [
+      {
+        "id": 99168,
+        "word": "サーチ時間",
+        "meaning": "サーチを行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99727,
+        "word": "サーチじかん",
+        "meaning": "サーチを行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ざいせいねんど",
+    "representativeId": 84772,
+    "members": [
+      {
+        "id": 84772,
+        "word": "財政年度",
+        "meaning": "12カ月の会計年度。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111977,
+        "word": "ざいせいねんど",
+        "meaning": "12カ月の会計年度。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しいん",
+    "representativeId": 69196,
+    "members": [
+      {
+        "id": 69196,
+        "word": "死因",
+        "meaning": "死をもたらす原因。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101515,
+        "word": "しいん",
+        "meaning": "死をもたらす原因。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しかくけい",
+    "representativeId": 80441,
+    "members": [
+      {
+        "id": 80441,
+        "word": "視覚系",
+        "meaning": "視覚の感覚システム。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 107141,
+        "word": "しかくけい",
+        "meaning": "視覚の感覚システム。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しかくけい",
+    "representativeId": 118348,
+    "members": [
+      {
+        "id": 118348,
+        "word": "四角形",
+        "meaning": "4つの辺をもつ多角形。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118733,
+        "word": "４角形",
+        "meaning": "4つの辺をもつ多角形。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しかけひん",
+    "representativeId": 100863,
+    "members": [
+      {
+        "id": 100863,
+        "word": "しかけひん",
+        "meaning": "完成していない製品。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 100864,
+        "word": "仕掛け品",
+        "meaning": "完成していない製品。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 100865,
+        "word": "仕掛品",
+        "meaning": "完成していない製品。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しきかん",
+    "representativeId": 77303,
+    "members": [
+      {
+        "id": 77303,
+        "word": "指揮官",
+        "meaning": "軍隊の指揮官。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104765,
+        "word": "しきかん",
+        "meaning": "軍隊の指揮官。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しきたり",
+    "representativeId": 77306,
+    "members": [
+      {
+        "id": 77306,
+        "word": "為来たり",
+        "meaning": "長年の特定の習慣。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 77307,
+        "word": "為来り",
+        "meaning": "長年の特定の習慣。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104768,
+        "word": "しきたり",
+        "meaning": "長年の特定の習慣。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 104769,
+        "word": "仕来たり",
+        "meaning": "長年の特定の習慣。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 104770,
+        "word": "仕来り",
+        "meaning": "長年の特定の習慣。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しきゅうてきしゅつ",
+    "representativeId": 86763,
+    "members": [
+      {
+        "id": 86763,
+        "word": "子宮摘出",
+        "meaning": "子宮の外科切除。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 114975,
+        "word": "しきゅうてきしゅつ",
+        "meaning": "子宮の外科切除。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しけんきかん",
+    "representativeId": 99170,
+    "members": [
+      {
+        "id": 99170,
+        "word": "試験期間",
+        "meaning": "試験を行う期間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99729,
+        "word": "しけんきかん",
+        "meaning": "試験を行う期間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しさつ",
+    "representativeId": 69207,
+    "members": [
+      {
+        "id": 69207,
+        "word": "視察",
+        "meaning": "正式または公式の調査。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101518,
+        "word": "しさつ",
+        "meaning": "正式または公式の調査。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ししまひ",
+    "representativeId": 116894,
+    "members": [
+      {
+        "id": 116894,
+        "word": "四肢麻痺",
+        "meaning": "両手両脚の麻痺。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118560,
+        "word": "ししまひ",
+        "meaning": "両手両脚の麻痺。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118561,
+        "word": "四肢まひ",
+        "meaning": "両手両脚の麻痺。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しぜんたいすう",
+    "representativeId": 117571,
+    "members": [
+      {
+        "id": 117571,
+        "word": "自然対数",
+        "meaning": "基盤eへの対数。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119068,
+        "word": "しぜんたいすう",
+        "meaning": "基盤eへの対数。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "したがわ",
+    "representativeId": 77326,
+    "members": [
+      {
+        "id": 77326,
+        "word": "下側",
+        "meaning": "あるものの下側の面。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104787,
+        "word": "したがわ",
+        "meaning": "あるものの下側の面。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "したてや",
+    "representativeId": 77330,
+    "members": [
+      {
+        "id": 77330,
+        "word": "仕立屋",
+        "meaning": "服を作ったり直す人。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104789,
+        "word": "したてや",
+        "meaning": "服を作ったり直す人。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 104790,
+        "word": "仕立て屋",
+        "meaning": "服を作ったり直す人。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しちかっけい",
+    "representativeId": 117333,
+    "members": [
+      {
+        "id": 117333,
+        "word": "七角形",
+        "meaning": "7つの辺をもつ多角形。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118905,
+        "word": "しちかっけい",
+        "meaning": "7つの辺をもつ多角形。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118906,
+        "word": "７角形",
+        "meaning": "7つの辺をもつ多角形。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しつりょうすう",
+    "representativeId": 34906,
+    "members": [
+      {
+        "id": 34906,
+        "word": "質量数",
+        "meaning": "原子核にある核子の数。",
+        "level": 5,
+        "genre": "chemistry",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 112018,
+        "word": "しつりょうすう",
+        "meaning": "原子核にある核子の数。",
+        "level": 4,
+        "genre": "chemistry",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "してん",
+    "representativeId": 74917,
+    "members": [
+      {
+        "id": 74917,
+        "word": "支点",
+        "meaning": "レバーが回る支点。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103298,
+        "word": "してん",
+        "meaning": "レバーが回る支点。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しとう",
+    "representativeId": 74919,
+    "members": [
+      {
+        "id": 74919,
+        "word": "指頭",
+        "meaning": "指の末端（先端）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103299,
+        "word": "しとう",
+        "meaning": "指の末端（先端）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しへんけい",
+    "representativeId": 117093,
+    "members": [
+      {
+        "id": 117093,
+        "word": "四辺形",
+        "meaning": "4つの辺をもつ多角形。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118738,
+        "word": "しへんけい",
+        "meaning": "4つの辺をもつ多角形。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しべん",
+    "representativeId": 74929,
+    "members": [
+      {
+        "id": 74929,
+        "word": "支弁",
+        "meaning": "金銭を支払う行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103304,
+        "word": "しべん",
+        "meaning": "金銭を支払う行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しぼうじこ",
+    "representativeId": 80490,
+    "members": [
+      {
+        "id": 80490,
+        "word": "死亡事故",
+        "meaning": "死者の出た事故。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 107206,
+        "word": "しぼうじこ",
+        "meaning": "死者の出た事故。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しゃかいせいさく",
+    "representativeId": 86069,
+    "members": [
+      {
+        "id": 86069,
+        "word": "社会政策",
+        "meaning": "社会的問題を扱う政策。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113832,
+        "word": "しゃかいせいさく",
+        "meaning": "社会的問題を扱う政策。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しゃめい",
+    "representativeId": 70275,
+    "members": [
+      {
+        "id": 70275,
+        "word": "社名",
+        "meaning": "会社が特定される名前。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101829,
+        "word": "しゃめい",
+        "meaning": "会社が特定される名前。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しゅうかくき",
+    "representativeId": 82947,
+    "members": [
+      {
+        "id": 82947,
+        "word": "収穫期",
+        "meaning": "作物の収獲をする季節。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109726,
+        "word": "しゅうかくき",
+        "meaning": "作物の収獲をする季節。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しゅうぎょうじかん",
+    "representativeId": 99463,
+    "members": [
+      {
+        "id": 99463,
+        "word": "就業時間",
+        "meaning": "就業を行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 100018,
+        "word": "しゅうぎょうじかん",
+        "meaning": "就業を行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しゅうせいじかん",
+    "representativeId": 99422,
+    "members": [
+      {
+        "id": 99422,
+        "word": "修正時間",
+        "meaning": "修正を行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99978,
+        "word": "しゅうせいじかん",
+        "meaning": "修正を行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しゅうだんのうじょう",
+    "representativeId": 87159,
+    "members": [
+      {
+        "id": 87159,
+        "word": "集団農場",
+        "meaning": "集団で運営される農場。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 115787,
+        "word": "しゅうだんのうじょう",
+        "meaning": "集団で運営される農場。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しゅうとめ",
+    "representativeId": 71365,
+    "members": [
+      {
+        "id": 71365,
+        "word": "姑",
+        "meaning": "配偶者の母親。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 102214,
+        "word": "しゅうとめ",
+        "meaning": "配偶者の母親。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しゅうろうじかん",
+    "representativeId": 99423,
+    "members": [
+      {
+        "id": 99423,
+        "word": "就労時間",
+        "meaning": "就労を行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99979,
+        "word": "しゅうろうじかん",
+        "meaning": "就労を行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しゅかんしゅぎしゃ",
+    "representativeId": 86778,
+    "members": [
+      {
+        "id": 86778,
+        "word": "主観主義者",
+        "meaning": "主観論を支持する人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 115007,
+        "word": "しゅかんしゅぎしゃ",
+        "meaning": "主観論を支持する人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しゅこんこつ",
+    "representativeId": 35556,
+    "members": [
+      {
+        "id": 35556,
+        "word": "手根骨",
+        "meaning": "手首にある八個の小骨。",
+        "level": 5,
+        "genre": "biology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109740,
+        "word": "しゅこんこつ",
+        "meaning": "手首にある八個の小骨。",
+        "level": 4,
+        "genre": "biology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しゅせんろん",
+    "representativeId": 82970,
+    "members": [
+      {
+        "id": 82970,
+        "word": "主戦論",
+        "meaning": "戦争を擁護する政策。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109746,
+        "word": "しゅせんろん",
+        "meaning": "戦争を擁護する政策。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しゅひ",
+    "representativeId": 34544,
+    "members": [
+      {
+        "id": 34544,
+        "word": "種皮",
+        "meaning": "種子を包んでいる皮。",
+        "level": 5,
+        "genre": "biology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103313,
+        "word": "しゅひ",
+        "meaning": "種子を包んでいる皮。",
+        "level": 4,
+        "genre": "biology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しゅれん",
+    "representativeId": 77413,
+    "members": [
+      {
+        "id": 77413,
+        "word": "手練",
+        "meaning": "手を使うときの巧妙さ。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104853,
+        "word": "しゅれん",
+        "meaning": "手を使うときの巧妙さ。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しょうかんきかん",
+    "representativeId": 99429,
+    "members": [
+      {
+        "id": 99429,
+        "word": "償還期間",
+        "meaning": "償還を行う期間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99985,
+        "word": "しょうかんきかん",
+        "meaning": "償還を行う期間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しょうきゅう",
+    "representativeId": 82994,
+    "members": [
+      {
+        "id": 82994,
+        "word": "小丘",
+        "meaning": "小さな自然の丘。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109774,
+        "word": "しょうきゅう",
+        "meaning": "小さな自然の丘。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しょうきょほう",
+    "representativeId": 99337,
+    "members": [
+      {
+        "id": 99337,
+        "word": "消去法",
+        "meaning": "消去を行う方法。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99893,
+        "word": "しょうきょほう",
+        "meaning": "消去を行う方法。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しょうきん",
+    "representativeId": 68429,
+    "members": [
+      {
+        "id": 68429,
+        "word": "賞金",
+        "meaning": "賞としての金銭。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 102222,
+        "word": "しょうきん",
+        "meaning": "賞としての金銭。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しょうじゅん",
+    "representativeId": 42490,
+    "members": [
+      {
+        "id": 42490,
+        "word": "昇順",
+        "meaning": "大きくなる順。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109780,
+        "word": "しょうじゅん",
+        "meaning": "大きくなる順。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しょうせい",
+    "representativeId": 73161,
+    "members": [
+      {
+        "id": 73161,
+        "word": "笑声",
+        "meaning": "笑っている音。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 107258,
+        "word": "しょうせい",
+        "meaning": "笑っている音。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しょうもう",
+    "representativeId": 71422,
+    "members": [
+      {
+        "id": 71422,
+        "word": "消耗",
+        "meaning": "何かを使い果たす行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 102235,
+        "word": "しょうもう",
+        "meaning": "何かを使い果たす行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しょくじょせい",
+    "representativeId": 34852,
+    "members": [
+      {
+        "id": 34852,
+        "word": "織女星",
+        "meaning": "こと座のベガの漢名。",
+        "level": 5,
+        "genre": "earthScience",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 112113,
+        "word": "しょくじょせい",
+        "meaning": "こと座のベガの漢名。",
+        "level": 4,
+        "genre": "earthScience",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しょけい",
+    "representativeId": 34754,
+    "members": [
+      {
+        "id": 34754,
+        "word": "初経",
+        "meaning": "初めての月経。",
+        "level": 5,
+        "genre": "biology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104861,
+        "word": "しょけい",
+        "meaning": "初めての月経。",
+        "level": 4,
+        "genre": "biology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しょじしゃ",
+    "representativeId": 80599,
+    "members": [
+      {
+        "id": 80599,
+        "word": "所持者",
+        "meaning": "何かを所有している人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 107278,
+        "word": "しょじしゃ",
+        "meaning": "何かを所有している人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しょっきあらいき",
+    "representativeId": 86092,
+    "members": [
+      {
+        "id": 86092,
+        "word": "食器洗い機",
+        "meaning": "食器を洗うための機械。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113881,
+        "word": "しょっきあらいき",
+        "meaning": "食器を洗うための機械。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 113882,
+        "word": "食器洗機",
+        "meaning": "食器を洗うための機械。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しょみんいん",
+    "representativeId": 117347,
+    "members": [
+      {
+        "id": 117347,
+        "word": "庶民院",
+        "meaning": "英国議会の下院。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118913,
+        "word": "しょみんいん",
+        "meaning": "英国議会の下院。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しょゆうぬし",
+    "representativeId": 83021,
+    "members": [
+      {
+        "id": 83021,
+        "word": "所有主",
+        "meaning": "何かを所有している人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109797,
+        "word": "しょゆうぬし",
+        "meaning": "何かを所有している人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しょりじょう",
+    "representativeId": 99179,
+    "members": [
+      {
+        "id": 99179,
+        "word": "処理場",
+        "meaning": "処理を行う場所。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99738,
+        "word": "しょりじょう",
+        "meaning": "処理を行う場所。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しようきかん",
+    "representativeId": 99181,
+    "members": [
+      {
+        "id": 99181,
+        "word": "試用期間",
+        "meaning": "試用を行う期間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99740,
+        "word": "しようきかん",
+        "meaning": "試用を行う期間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しんけいかいぼうがく",
+    "representativeId": 87171,
+    "members": [
+      {
+        "id": 87171,
+        "word": "神経解剖学",
+        "meaning": "神経系の解剖学。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 115811,
+        "word": "しんけいかいぼうがく",
+        "meaning": "神経系の解剖学。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しんごうじょ",
+    "representativeId": 99183,
+    "members": [
+      {
+        "id": 99183,
+        "word": "信号所",
+        "meaning": "信号を行う場所や施設。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99742,
+        "word": "しんごうじょ",
+        "meaning": "信号を行う場所や施設。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しんせい",
+    "representativeId": 68200,
+    "members": [
+      {
+        "id": 68200,
+        "word": "神聖",
+        "meaning": "神聖である性質。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101837,
+        "word": "しんせい",
+        "meaning": "神聖である性質。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しんたくぎょう",
+    "representativeId": 99343,
+    "members": [
+      {
+        "id": 99343,
+        "word": "信託業",
+        "meaning": "信託を行う仕事や産業。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99899,
+        "word": "しんたくぎょう",
+        "meaning": "信託を行う仕事や産業。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しんたくしきん",
+    "representativeId": 84875,
+    "members": [
+      {
+        "id": 84875,
+        "word": "信託資金",
+        "meaning": "信託に入っている資金。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 112142,
+        "word": "しんたくしきん",
+        "meaning": "信託に入っている資金。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しんまく",
+    "representativeId": 35220,
+    "members": [
+      {
+        "id": 35220,
+        "word": "心膜",
+        "meaning": "心臓を包む膜。心嚢。",
+        "level": 5,
+        "genre": "biology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104892,
+        "word": "しんまく",
+        "meaning": "心臓を包む膜。心嚢。",
+        "level": 4,
+        "genre": "biology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "しんよう",
+    "representativeId": 18935,
+    "members": [
+      {
+        "id": 18935,
+        "word": "瀋陽",
+        "meaning": "中国の遼寧省の省都。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104894,
+        "word": "しんよう",
+        "meaning": "中国の遼寧省の省都。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "じぎょうねんど",
+    "representativeId": 84891,
+    "members": [
+      {
+        "id": 84891,
+        "word": "事業年度",
+        "meaning": "12カ月の会計年度。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 112172,
+        "word": "じぎょうねんど",
+        "meaning": "12カ月の会計年度。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "じけいだんいん",
+    "representativeId": 84894,
+    "members": [
+      {
+        "id": 84894,
+        "word": "自警団員",
+        "meaning": "自警団の団員。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 112174,
+        "word": "じけいだんいん",
+        "meaning": "自警団の団員。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "じこひはん",
+    "representativeId": 80650,
+    "members": [
+      {
+        "id": 80650,
+        "word": "自己批判",
+        "meaning": "自分自身の批判。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 107321,
+        "word": "じこひはん",
+        "meaning": "自分自身の批判。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "じこぼうえい",
+    "representativeId": 72754,
+    "members": [
+      {
+        "id": 72754,
+        "word": "自己防衛",
+        "meaning": "自らを守る行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109871,
+        "word": "じこぼうえい",
+        "meaning": "自らを守る行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "じさん",
+    "representativeId": 74997,
+    "members": [
+      {
+        "id": 74997,
+        "word": "自賛",
+        "meaning": "自分をほめあげること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103333,
+        "word": "自讃",
+        "meaning": "自分をほめあげること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "じし",
+    "representativeId": 73906,
+    "members": [
+      {
+        "id": 73906,
+        "word": "示指",
+        "meaning": "親指の隣の指。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 102794,
+        "word": "じし",
+        "meaning": "親指の隣の指。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "じじょう",
+    "representativeId": 118310,
+    "members": [
+      {
+        "id": 118310,
+        "word": "自乗",
+        "meaning": "2つの等しい項の積。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118569,
+        "word": "じじょう",
+        "meaning": "2つの等しい項の積。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118570,
+        "word": "二乗",
+        "meaning": "2つの等しい項の積。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118571,
+        "word": "２乗",
+        "meaning": "2つの等しい項の積。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "じつどうじかん",
+    "representativeId": 99344,
+    "members": [
+      {
+        "id": 99344,
+        "word": "実働時間",
+        "meaning": "実働を行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99900,
+        "word": "じつどうじかん",
+        "meaning": "実働を行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "じむかん",
+    "representativeId": 70339,
+    "members": [
+      {
+        "id": 70339,
+        "word": "事務官",
+        "meaning": "官僚政治の役人。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101846,
+        "word": "じむかん",
+        "meaning": "官僚政治の役人。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "はな",
+    "representativeId": 4449,
+    "members": [
+      {
+        "id": 4449,
+        "word": "鼻",
+        "meaning": "かおの まん中に あり、においを かいだり いきを したり する ところ。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/wave8-word-4449.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92709,
+        "word": "はな",
+        "meaning": "顔の中央にあり、呼吸やにおいを感じるために使う部分。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218n-word-92709.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase"
   }
 ];
 if (typeof module !== 'undefined') module.exports = reviewedSpellingGroups;
