@@ -48,32 +48,51 @@
     return (groupsByReading.get(variantReading(row.reading)) || []).flatMap(group => {
       const indices = [];
       const indexById = new Map();
-      const reviewedPair = group.comparisonIds;
+      const displayOnly = group.displayOnly === true;
+      const reviewedPair = displayOnly ? [] : group.comparisonIds;
       let representative;
       for (const member of group.members) {
         const matches = row.words.flatMap((word, i) => {
           if (word !== member.word || row.meanings[i] !== member.meaning) return [];
           if (!reviewedPair) return [i];
+          if (row.meaningLevels?.[i] !== member.level || row.genres?.[i] !== member.genre) return [];
+          if (displayOnly) return [i];
           const image = row.imagequeries?.[i];
-          return row.meaningLevels?.[i] === member.level && row.genres?.[i] === member.genre
-            && image?.asset === member.asset && image?.mode === member.imageMode ? [i] : [];
+          return image?.asset === member.asset && image?.mode === member.imageMode ? [i] : [];
         });
         if (matches.length !== 1) return [];
         const [i] = matches;
         const image = row.imagequeries?.[i];
         if (indices.includes(i) || row.meaningLevels?.[i] !== member.level
-            || row.genres?.[i] !== (member.genre ?? group.genre) || namedAt(row, i)
-            || image?.asset !== member.asset || image.mode !== (reviewedPair ? member.imageMode : 'asset')
-            || image.credit !== (member.asset ? imageCredit : null)) return [];
-        const sourceStatus = image.source?.reviewStatus ?? null;
+            || row.genres?.[i] !== (member.genre ?? group.genre) || namedAt(row, i)) return [];
+        if (!displayOnly && (image?.asset !== member.asset || image?.mode !== (reviewedPair ? member.imageMode : 'asset')
+            || image?.credit !== (member.asset ? imageCredit : null))) return [];
+        const source = image?.source;
+        if (displayOnly) {
+          const entryIds = source?.jmdictIds || (source?.jmdictId ? [source.jmdictId] : []);
+          if (entryIds.length !== 1 || String(entryIds[0]) !== group.sourceEntryId
+              || source.verification !== member.sourceVerification) return [];
+        }
+        const sourceStatus = source?.reviewStatus ?? null;
         if (reviewedPair ? sourceStatus !== member.sourceStatus : sourceStatus?.endsWith('provisional')) return [];
         indices.push(i);
         indexById.set(member.id, i);
         if (member.id === group.representativeId) representative = i;
       }
       if (representative === undefined || indices.length < 2) return [];
-      const decision = {indices: indices.sort((a, b) => a - b), representative, reason: 'editorial-spelling'};
+      indices.sort((a, b) => a - b);
+      const decision = {indices, representative: displayOnly ? indices[0] : representative, reason: 'editorial-spelling'};
       if (reviewedPair) decision.comparisonIndices = reviewedPair.map(id => indexById.get(id));
+      if (displayOnly) {
+        let firstAssetId = Infinity;
+        for (const [id, index] of indexById) {
+          const image = row.imagequeries[index];
+          if (id < firstAssetId && image?.mode === 'asset' && image.asset) {
+            firstAssetId = id;
+            decision.displayPictureIndex = index;
+          }
+        }
+      }
       return [decision];
     });
   }
@@ -158,6 +177,7 @@
     const members = new Set();
     const spellingByIndex = new Map();
     const picturesByIndex = new Map();
+    const displayImages = new Map();
     for (const group of groups) {
       const visible = group.indices.filter(i => allowed.has(i));
       if (!visible.length) continue;
@@ -166,6 +186,10 @@
       visible.forEach(i => members.add(i));
       spellingByIndex.set(chosen, [...new Set(group.indices
         .map(i => row.words[i]).filter(word => word !== row.words[chosen]))]);
+      if (group.displayPictureIndex !== undefined && group.displayPictureIndex !== chosen) {
+        const {asset, mode, credit} = row.imagequeries[group.displayPictureIndex];
+        displayImages.set(chosen, {...row.imagequeries[chosen], asset, mode, credit});
+      }
       if (group.reason === 'editorial-spelling' || group.reason === 'reviewed-spelling') {
         const comparison = group.comparisonIndices ?? group.indices;
         const pictures = comparison.includes(chosen)
@@ -177,6 +201,7 @@
     }
     const chosen = [...allowed].flatMap(i => choices.has(i) ? [choices.get(i)] : members.has(i) ? [] : [i]);
     const view = project(row, chosen);
+    if (displayImages.size) view.imagequeries = chosen.map(i => displayImages.get(i) || row.imagequeries[i]);
     if (groups.length) view.spellings = chosen.map(i => spellingByIndex.get(i) || row.spellings?.[i] || []);
     if (picturesByIndex.size) view.comparisonImages = chosen.map(i => picturesByIndex.get(i) || row.comparisonImages?.[i] || null);
     return view;

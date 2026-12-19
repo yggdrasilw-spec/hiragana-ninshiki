@@ -77,4 +77,15 @@ with tempfile.TemporaryDirectory(prefix="shiritori-imagedup-") as temp:
     editorial.inventory[image]['sha256'] = sha
     rows[1]['image_asset'] = ''
     assert editorial.decisions([2])[0]['reason'] == 'stale-editorial-spelling'
+    # A display-only group has no authority to allocate images or alter image planning.
+    group = dict(reading="あざらし", displayOnly=True, sourceEntryId="1234567",
+                 representativeId=4, comparisonIds=[], members=[
+                     dict(id=i,word=r["word"],meaning=r["meaning"],asset=r["image_asset"] or None)
+                     for i,r in enumerate(rows[3:5],4)])
+    display_path = root / 'shiritori-reviewed-spellings.js'
+    display_path.write_text('const reviewedSpellingGroups =\n' + json.dumps(review+[group]) + ';\n', encoding='utf8')
+    display = ImagePlan(root, rows, {"assets":[old_asset]})
+    display.metadata = editorial.metadata.copy()
+    assert set(display.editorial_groups) == {1,2}
+    assert display.decisions([4,5]) == editorial.decisions([4,5])
 print("PASS: existing image reference, editorial groups, stable-ID reservation and conflict reasons")

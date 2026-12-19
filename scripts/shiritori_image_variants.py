@@ -43,14 +43,22 @@ def load_editorial_groups(root):
         raise ValueError('Invalid reviewed spelling ledger')
     groups = json.loads(body[:body.index(';\n')])
     by_id = {}
+    declared_ids = set()
     for group in groups:
         members = group['members']
         ids = {member['id'] for member in members}
         names = {member['word'] for member in members}
         representative = group['representativeId']
         if (len(ids) != len(members) or len(ids) < 2 or representative not in ids
-                or ids.intersection(by_id)):
+                or ids.intersection(declared_ids)):
             raise ValueError('Overlapping or invalid reviewed spelling group')
+        declared_ids.update(ids)
+        if group.get('displayOnly') is True:
+            if (group.get('comparisonIds') != [] or len(names) != len(members)
+                    or not re.fullmatch(r'\d{7}', str(group.get('sourceEntryId', '')))):
+                raise ValueError('Invalid display-only spelling group')
+            # Display-only reviews neither allocate nor endorse existing images.
+            continue
         if 'comparisonIds' in group:
             comparison = group['comparisonIds']
             pictured = {member['id']: member['asset'] for member in members if member['asset']}

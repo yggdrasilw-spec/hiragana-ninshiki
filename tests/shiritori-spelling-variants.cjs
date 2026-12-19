@@ -62,10 +62,14 @@ for (const group of editorial) {
   const original = structuredClone(raw);
   const chosen = group.members.find(member => member.id === group.representativeId);
   const alternatives = group.members.filter(member => member !== chosen);
+  const primaryAsset = group.displayOnly
+    ? group.members.filter(member => member.asset).sort((a,b)=>a.id-b.id)[0]
+    : chosen;
+  const viewAsset = group.displayOnly ? primaryAsset?.asset ?? null : chosen.asset;
   const view = vocab.collapseVariants(raw);
-  const i = view.words.indexOf(chosen.word);
+  const i = view.words.findIndex((word,i)=>word===chosen.word && view.meanings[i]===chosen.meaning);
   assert.equal(view.meanings[i], chosen.meaning);
-  assert.equal(view.imagequeries[i].asset, chosen.asset);
+  assert.equal(view.imagequeries[i].asset, viewAsset);
   const pictures = group.comparisonIds?.map(id => group.members.find(member => member.id === id).asset)
     ?? [chosen.asset, ...alternatives.map(member => member.asset)];
   assert.deepEqual(view.comparisonImages?.[i]?.map(image => image.asset) || [], pictures);
@@ -80,7 +84,10 @@ for (const group of editorial) {
     assert.deepEqual(alone.words, [member.word]);
     assert.deepEqual(alone.meaningLevels, [member.level]);
     assert.deepEqual(alone.genres, [member.genre]);
-    assert.deepEqual(alone.imagequeries, [raw.imagequeries[index]]);
+    const expected = primaryAsset?.asset && group.displayOnly
+      ? {...raw.imagequeries[index],asset:primaryAsset.asset,mode:'asset',credit:'AI生成イラスト'}
+      : raw.imagequeries[index];
+    assert.deepEqual(alone.imagequeries, [expected]);
   }
   for (const member of alternatives) {
     assert.ok(!view.meanings.includes(member.meaning) || raw.meanings.filter(m => m === member.meaning).length > 1);
@@ -89,13 +96,14 @@ for (const group of editorial) {
     assert.equal(view.meanings.filter(meaning => meaning === chosen.meaning).length, 1, group.reading);
   }
   assert.deepEqual(raw, original);
-  const exactMember = raw.meanings.indexOf(chosen.meaning);
-  for (const stale of ['meaning', 'image', 'grade']) {
+  const exactMember = raw.words.findIndex((word,i)=>word===chosen.word && raw.meanings[i]===chosen.meaning);
+  for (const stale of group.displayOnly ? ['meaning','grade','source'] : ['meaning','image','grade']) {
     const changed = structuredClone(raw);
     if (stale === 'meaning') changed.meanings[exactMember] += '改稿';
     if (stale === 'image') changed.imagequeries[exactMember].asset = 'assets/shiritori/stale.png';
     if (stale === 'grade') changed.meaningLevels[exactMember] += 1;
-    assert.ok(!vocab.variantDecisions(changed).some(x => x.reason === 'editorial-spelling'), stale);
+    if (stale === 'source') changed.imagequeries[exactMember].source.jmdictIds = ['0000000'];
+    assert.ok(!vocab.variantDecisions(changed).some(x => x.reason === 'editorial-spelling' && x.indices.includes(exactMember)), stale);
   }
 }
 const riverRaw = editorialRows.get('かわ');
