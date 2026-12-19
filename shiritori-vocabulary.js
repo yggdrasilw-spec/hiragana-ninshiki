@@ -186,8 +186,61 @@
     }
   }
 
-  function collapseVariants(row, eligible) {
-    const groups = variantDecisions(row).filter(g => g.representative !== undefined);
+  function reviewedDetailGroup(reading) {
+    if (typeof reading !== 'string') return undefined;
+    const groups = (groupsByReading.get(variantReading(reading)) || [])
+      .filter(group => group.reading === reading && group.reviewedDetailExtension);
+    return groups.length === 1 ? groups[0] : undefined;
+  }
+
+  function matchesReviewedDetailMember(row, member, i) {
+    return row.words[i] === member.word && row.meanings[i] === member.meaning
+      && row.meaningLevels[i] === member.level && row.genres[i] === member.genre && !namedAt(row, i)
+      && JSON.stringify(row.imagequeries[i]) === JSON.stringify(member.image);
+  }
+
+  // Apply one documented extension to an intact editorial group in the detail
+  // panel. The original decisions stay in use for game input and eligibility.
+  function reviewedDetailDecisions(row, active, eligible) {
+    const group = reviewedDetailGroup(row.reading);
+    const extension = group?.reviewedDetailExtension;
+    if (!extension?.basis || !extension.sources?.length) return active;
+    const indexById = new Map();
+    for (const member of extension.members) {
+      const matches = row.words.flatMap((_, i) => matchesReviewedDetailMember(row, member, i) ? [i] : []);
+      if (matches.length !== 1 || indexById.has(member.id)) return active;
+      indexById.set(member.id, matches[0]);
+    }
+    if (indexById.size !== group.members.length + 1 || new Set(indexById.values()).size !== indexById.size) return active;
+
+    const existing = group.members.map(member => indexById.get(member.id));
+    if (existing.includes(undefined)) return active;
+    const added = [...indexById.values()].find(i => !existing.includes(i));
+    const representative = indexById.get(group.representativeId);
+    const original = active.find(decision => decision.reason === 'editorial-spelling'
+      && decision.representative === representative && decision.indices.length === existing.length
+      && decision.indices.every(i => existing.includes(i)));
+    if (!original || active.some(decision => decision.indices.includes(added))
+        || existing.some(i => row.words[i] === row.words[added])
+        || (eligible && (!eligible.includes(added) || !eligible.includes(representative)))) return active;
+
+    const comparisonIndices = [...indexById.values()].filter(i => row.imagequeries[i].asset);
+    if (comparisonIndices.length !== 2 || !comparisonIndices.includes(representative) || !comparisonIndices.includes(added)
+        || !comparisonIndices.every(i => row.imagequeries[i].mode === 'asset' && row.imagequeries[i].credit === imageCredit)
+        || row.imagequeries[representative].asset === row.imagequeries[added].asset) return active;
+    const {displayPictureIndex} = reviewedPictures(row, extension.members, indexById, []);
+    return active.map(decision => decision === original
+      ? {...original, indices: [...original.indices, added], displayPictureIndex, comparisonIndices}
+      : decision);
+  }
+
+  function collapseDetailVariants(row, eligible) {
+    return collapseVariants(row, eligible, true);
+  }
+
+  function collapseVariants(row, eligible, detail = false) {
+    const active = variantDecisions(row).filter(g => g.representative !== undefined);
+    const groups = detail && row?.words && !row._indexOnly ? reviewedDetailDecisions(row, active, eligible) : active;
     if (!groups.length && !eligible) return row;
     const allowed = new Set(eligible || row.words.map((_, i) => i));
     const choices = new Map();
@@ -263,6 +316,6 @@
       .sort((a,b)=>rank(a.row.reading)-rank(b.row.reading)||(a.row.level>level)-(b.row.level>level)||a.row.level-b.row.level||a.row.reading.localeCompare(b.row.reading,'ja'))
       .slice(0,3).map(x=>x.row);
   }
-  root.ShiritoriVocabulary={categories,category,isNamedSense,namedAt,variantDecisions,collapseVariants,preferGeneral,namedOnly,compareGeneral,project:(row,indices)=>preferGeneral(project(row,indices)),distance,suggestions};
+  root.ShiritoriVocabulary={categories,category,isNamedSense,namedAt,variantDecisions,collapseVariants,collapseDetailVariants,hasReviewedDetailExtension:reading=>Boolean(reviewedDetailGroup(reading)),preferGeneral,namedOnly,compareGeneral,project:(row,indices)=>preferGeneral(project(row,indices)),distance,suggestions};
   if(typeof module!=='undefined')module.exports=root.ShiritoriVocabulary;
 })(typeof window==='undefined'?globalThis:window);

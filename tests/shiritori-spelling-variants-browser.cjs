@@ -298,12 +298,27 @@ async function check(page, origin, mobile) {
     assert.equal(actual[i].asset, selected.asset);
     assert.deepEqual(actual[i].aliases,
       [...new Set(others.map(member => member.word).filter(word => word !== selected.word))]);
-    for (let j = 0; j < i; j++) await page.locator('#detNext').click();
-    await page.locator('.det-spellings').waitFor();
-    await page.waitForFunction(asset => {
+    const extension = group.reviewedDetailExtension;
+    if (!extension) for (let j = 0; j < i; j++) await page.locator('#detNext').click();
+    const spellings = page.locator('.det-spellings');
+    await spellings.waitFor();
+    const picture = extension?.members.filter(member => member.image.asset)
+      .sort((a, b) => a.id - b.id)[0]?.image.asset ?? selected.asset;
+    const waitPicture = asset => page.waitForFunction(asset => {
       const img = document.querySelector('#detImgBox .img-main');
       return img?.src.endsWith(asset) && img.complete && img.naturalWidth === 256;
-    }, selected.asset);
+    }, asset);
+    await waitPicture(picture);
+    if (extension) {
+      const added = extension.members.find(member => !group.members.some(original => original.id === member.id));
+      assert.ok((await spellings.innerText()).includes(added.word));
+      const toggle = page.locator('#detImgBox').getByRole('button', {name:'べつの え'});
+      await (mobile ? toggle.tap() : toggle.press('Enter'));
+      await waitPicture(selected.asset);
+      const back = page.locator('#detImgBox').getByRole('button', {name:'もとの え'});
+      await (mobile ? back.tap() : back.press('Enter'));
+      await waitPicture(picture);
+    }
     await page.locator('#detReport').click();
     assert.equal(await page.locator('#reportWord').inputValue(), selected.word);
     await page.locator('#reportClose').click();

@@ -1690,8 +1690,8 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
 <script src="shiritori-image-policy.js?v=20261014"></script>
 <script src="shiritori-mrs-details.js?v=fb073b6bfce570b2"></script>
 <script src="shiritori-meaning-sources.js?v=20261218-batch0037"></script>
-<script src="shiritori-reviewed-spellings.js?v=20261219-same-reading-2"></script>
-<script src="shiritori-vocabulary.js?v=20261219-same-reading-2"></script>
+<script src="shiritori-reviewed-spellings.js?v=20261220-reviewed-detail"></script>
+<script src="shiritori-vocabulary.js?v=20261220-reviewed-detail"></script>
 <script src="shiritori-dictionary.js?v=20261109-sense-kind"></script>
 <script src="shiritori-feedback-config.js?v=20261014"></script>
 <script src="shiritori-feedback.js?v=20261014"></script>
@@ -2102,10 +2102,10 @@ function poolEntry(row,level,genres){
 }
 // Keep each homophone's word, explanation and image together at its own level.
 // Explicit player entries above the selected level still receive an explanation.
-function rowForLevel(row){
+function rowForLevel(row, collapse=ShiritoriVocabulary.collapseVariants){
   if(!row)return row;
   const indices=row.meaningLevels?.flatMap((level,i)=>level<=ST.level?[i]:[]);
-  return ShiritoriVocabulary.preferGeneral(ShiritoriVocabulary.collapseVariants(row,indices?.length?indices:undefined));
+  return ShiritoriVocabulary.preferGeneral(collapse(row,indices?.length?indices:undefined));
 }
 function lookupRow(word){
   const n = norm(word);
@@ -3516,13 +3516,17 @@ function readCurrentMeaning(details=false){
 }
 async function showDetail(word, row, isNew=false){
   const token = ++ST.detailToken;
+  // Gameplay callers may pass a row already projected for the selected level.
+  if(row && ShiritoriVocabulary.hasReviewedDetailExtension(row.reading)){
+    row=dictionary.lookup(row.reading)||row;
+  }
   if(row?._indexOnly){
     document.getElementById('detContent').textContent='ことばの いみを よみこんでいます…';
     try{row=await dictionary.reading(row.reading);}
     catch{if(token===ST.detailToken)document.getElementById('detContent').textContent='ことばの いみを よみこめませんでした。もういちど ためしてね。';return;}
     if(token!==ST.detailToken)return;
   }
-  row=rowForLevel(row);
+  row=rowForLevel(row,ShiritoriVocabulary.collapseDetailVariants);
   detailView=null;
   clearInterval(ST.homoTimer); ST.homoTimer = null;
   if(ST.homoTimeout){ clearTimeout(ST.homoTimeout); ST.homoTimeout = null; }

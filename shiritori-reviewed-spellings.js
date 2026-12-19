@@ -266654,7 +266654,96 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-reviewed-paraphrase"
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "reviewedDetailExtension": {
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「目覚まし時計」",
+          "url": "https://kotobank.jp/word/%E7%9B%AE%E8%A6%9A%E3%81%BE%E3%81%97%E6%99%82%E8%A8%88-643690"
+        },
+        {
+          "title": "小学館 日本大百科全書「目覚し時計」",
+          "url": "https://kotobank.jp/word/%E7%9B%AE%E8%A6%9A%E3%81%97%E6%99%82%E8%A8%88-1600014"
+        },
+        {
+          "title": "JMdict 1604940（JapanDict掲載）",
+          "url": "https://www.japandict.com/%E7%9B%AE%E8%A6%9A%E3%81%97%E6%99%82%E8%A8%88"
+        }
+      ],
+      "basis": "両表記とかな表記はいずれも、設定した時刻に音などを出して人を起こす時計。大辞泉・日本大百科全書の見出しとJMdict同一語義を照合。",
+      "members": [
+        {
+          "id": 6491,
+          "word": "目覚まし時計",
+          "meaning": "きめた じかんに おとなどを だして、ねている ひとを おこす とけい。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "目覚まし時計",
+            "en": null,
+            "asset": "assets/shiritori/wave3-word-6520.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1604940「目覚まし時計」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 92346,
+          "word": "目覚し時計",
+          "meaning": "決めた時刻に音などを出して、目を覚ますための時計。",
+          "level": 1,
+          "genre": "daily",
+          "image": {
+            "ja": "目覚し時計",
+            "en": null,
+            "asset": "assets/shiritori/general1218o-word-92346.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG（読み・見出し）・独自説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1604940",
+              "license": "CC BY-SA 4.0",
+              "verification": "applicable-noun-sense-and-editorial-review",
+              "jmdictIds": [
+                "1604940"
+              ]
+            }
+          }
+        },
+        {
+          "id": 96446,
+          "word": "めざましどけい",
+          "meaning": "きめたじかんになると、おとなどでしらせて、ねているひとをおこすどうぐ。",
+          "level": 4,
+          "genre": "daily",
+          "image": {
+            "ja": "めざましどけい",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1604940",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1604940"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "ほいくし",
