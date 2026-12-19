@@ -984,6 +984,374 @@ const reviewedSpellingGroups =
       "title": "同じ説明の元行と画像台帳を照合して実見"
     },
     "note": "細長い葉を確認。笹の株全体と葉の拡大を選んだ。"
+  },
+  {
+    "reading": "けんだま",
+    "representativeId": 2017,
+    "members": [
+      {
+        "id": 2017,
+        "word": "けん玉",
+        "meaning": "ひもで つながった たまを、ぼうの さらや さきで うける おもちゃ。",
+        "level": 1,
+        "asset": "assets/shiritori/wave7-word-2017.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "0f4d591ac056db7e98fc4a5b0c93a4d02474e42a03c9d1dfacb669ceacf168dc"
+      },
+      {
+        "id": 91326,
+        "word": "剣玉",
+        "meaning": "ひもでつながれた玉を、皿や先端で受ける玩具。一般に「けん玉」とも書く。",
+        "level": 3,
+        "asset": null,
+        "genre": "sport",
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 97228,
+        "word": "けんだま",
+        "meaning": "木の持ち手に皿とけんがつき、ひもで玉がつながった遊び道具。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219t-word-97228.png",
+        "genre": "sport",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "a8adcca7a0abdc8fba54ec134c493430c9a0f139066b1a0dd7e38cdb67346ccb"
+      },
+      {
+        "id": 97229,
+        "word": "拳玉",
+        "meaning": "木の持ち手に皿とけんがつき、ひもで玉がつながった遊び道具。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218b-word-97229.png",
+        "genre": "sport",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "b819c0a44ec2b78f9463d4974c38a6e801189e1414b09dc2b24602591b78d990"
+      }
+    ],
+    "comparisonIds": [
+      2017,
+      97229
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「剣玉」",
+      "url": "https://kotobank.jp/word/%E5%89%A3%E7%8E%89-60851"
+    },
+    "note": "ひもで結んだ玉を皿や先端で受ける玩具。実際に遊ぶ場面の絵を代表、ひもと玉が見やすい玩具単体の絵を代替に選んだ。漫画の拳魂は別。"
+  },
+  {
+    "reading": "かわ",
+    "representativeId": 1232,
+    "members": [
+      {
+        "id": 1232,
+        "word": "川",
+        "meaning": "陸の水が集まり、海や湖へ流れる水の道。",
+        "level": 1,
+        "asset": "assets/shiritori/wave2-b-word-1244.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "42e0776bf72e4164237531c8a9b3f35cc819abdf4779ac1046e874df297951aa"
+      },
+      {
+        "id": 1235,
+        "word": "河",
+        "meaning": "雨などの水が集まり、地面の上を流れていく水の道。「川」と同じ意味。",
+        "level": 3,
+        "asset": "assets/shiritori/wave8-word-1235.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "743b52d28ce87a9bee82592e16d680828df9cea09782d7950f61acee12c290ab"
+      }
+    ],
+    "comparisonIds": [
+      1232,
+      1235
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「川／河」、精選版 日本国語大辞典「川・河」第一義",
+      "url": "https://kotobank.jp/word/%E5%B7%9D-48151"
+    },
+    "note": "陸を流れる自然の水路。河の元行も川と同じ意味と明記する。川の水面を近くで描いた絵を代表、川筋を俯瞰した河の絵を代替に選んだ。皮・革は別義。"
+  },
+  {
+    "reading": "しょうゆ",
+    "representativeId": 2823,
+    "members": [
+      {
+        "id": 2823,
+        "word": "醤油",
+        "meaning": "食べものに 味を つける 茶色い しる。だいずなどから つくる。",
+        "level": 1,
+        "asset": "assets/shiritori/wave2-c-word-2848.png",
+        "genre": "food",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "8ae276c3d29035f77c295328fc9640f19e1a6765cc6c3fc97989c6edffe40fb9"
+      },
+      {
+        "id": 94666,
+        "word": "しょうゆ",
+        "meaning": "大豆や小麦などを発酵させて作る、塩味のある調味料。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218f-word-94666.png",
+        "genre": "food",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "0a92779d5022340123eb010c90c02575cdae9399a7d323ec60c2187dccb2ce9a"
+      },
+      {
+        "id": 94667,
+        "word": "しょう油",
+        "meaning": "大豆や小麦などを発酵させて作る、塩味のある調味料。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219v-word-94667.png",
+        "genre": "food",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "6d352b6924efeb698fc6c5ab7124dd998bf1b7616275022e945d9cb97f649702"
+      },
+      {
+        "id": 94668,
+        "word": "正油",
+        "meaning": "大豆や小麦などを発酵させて作る、塩味のある調味料。",
+        "level": 4,
+        "asset": null,
+        "genre": "food",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 94669,
+        "word": "醬油",
+        "meaning": "大豆や小麦などを発酵させて作る、塩味のある調味料。",
+        "level": 4,
+        "asset": null,
+        "genre": "food",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      2823,
+      94667
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「醤油」本義と補説「正油」",
+      "url": "https://kotobank.jp/word/%E9%86%A4%E6%B2%B9-79930"
+    },
+    "note": "食材の味付けに使う大豆などから作った調味料。同じ語義の一般表記と送り仮名・旧字体・当て字を照合。醤油差しと小皿の絵を代表、原料を添えたしょう油の絵を代替に選んだ。"
+  },
+  {
+    "reading": "こども",
+    "representativeId": 2285,
+    "members": [
+      {
+        "id": 2285,
+        "word": "子ども",
+        "meaning": "まだ おとなに なっていない ひと。",
+        "level": 1,
+        "asset": "assets/shiritori/wave7-word-2285.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "cc6d254c2f6e8e6867c70f82d865f79208676eb1de2971883e7dc3c5169dcf1c"
+      },
+      {
+        "id": 66916,
+        "word": "子供",
+        "meaning": "まだ おとなに なっていない、わかい ひと。",
+        "level": 1,
+        "asset": "assets/shiritori/wave7-word-2285.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "cc6d254c2f6e8e6867c70f82d865f79208676eb1de2971883e7dc3c5169dcf1c"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「子供」第一義、第二義・第三義と区別",
+      "url": "https://kotobank.jp/word/%E5%AD%90%E4%BE%9B-503268"
+    },
+    "note": "第一義の、まだ大人になっていない人だけ。遊ぶ子どもの同一画像を代表表示に使う。成人後も親から見た子という別義や、人・動物の親子関係と年少の人を一文に混ぜた元行は保留。"
+  },
+  {
+    "reading": "いしゃ",
+    "representativeId": 6127,
+    "members": [
+      {
+        "id": 6127,
+        "word": "医者",
+        "meaning": "びょうきや けがを しらべて、なおす てつだいを する ひと。",
+        "level": 1,
+        "asset": "assets/shiritori/wave6-word-265.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "a7c7e4b4caed826f8bb7ac2bbe5b16dedcdae8f76f8311abce6e7df320bc986e"
+      },
+      {
+        "id": 92832,
+        "word": "いしゃ",
+        "meaning": "びょうきやけがをしらべて、なおすしごとをするひと。",
+        "level": 4,
+        "asset": null,
+        "genre": "other",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92833,
+        "word": "醫者",
+        "meaning": "びょうきやけがをしらべて、なおすしごとをするひと。",
+        "level": 4,
+        "asset": null,
+        "genre": "other",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「医者」、精選版 日本国語大辞典「医者」第一義",
+      "url": "https://kotobank.jp/word/%E5%8C%BB%E8%80%85-432250"
+    },
+    "note": "傷病を診て治療することを職業とする人。醫は医の旧字。診察場面の既存画像を代表にする。慰藉は別義。"
+  },
+  {
+    "reading": "ほこり",
+    "representativeId": 5075,
+    "members": [
+      {
+        "id": 5075,
+        "word": "ほこり",
+        "meaning": "空気の 中を ただよったり、物の 上に たまったりする 細かい ごみ。",
+        "level": 1,
+        "asset": "assets/shiritori/wave7r1-word-5075.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "01a0953dc9476800f44892fae828e9348e0825cdaec1549c509d3addee9963ba"
+      },
+      {
+        "id": 66966,
+        "word": "埃",
+        "meaning": "空気中を ただよったり、物の 上に たまったりする、細かい ちり。",
+        "level": 2,
+        "asset": "assets/shiritori/wave7r1-word-5075.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "01a0953dc9476800f44892fae828e9348e0825cdaec1549c509d3addee9963ba"
+      },
+      {
+        "id": 96871,
+        "word": "ホコリ",
+        "meaning": "空気中を ただよったり、物の 上に たまったりする、細かい ちり。",
+        "level": 4,
+        "asset": null,
+        "genre": "other",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「埃」第一義",
+      "url": "https://kotobank.jp/word/%E5%9F%83-420851"
+    },
+    "note": "空中や物の上の細かいちりだけを統合する。床にたまったほこりの既存画像を使う。気持ちを表す誇りと固有名の誇は別。"
+  },
+  {
+    "reading": "まちあわせ",
+    "representativeId": 5220,
+    "members": [
+      {
+        "id": 5220,
+        "word": "待ち合わせ",
+        "meaning": "ときや 場所を きめて、人と 会うこと。",
+        "level": 1,
+        "asset": "assets/shiritori/complete-5318.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "420029076d0bd24ba433ea054ed4f1510ee8605ffd8420d07e5e0c349341d921"
+      },
+      {
+        "id": 96084,
+        "word": "まちあわせ",
+        "meaning": "時間や場所を決めて人と会うこと。",
+        "level": 4,
+        "asset": "assets/shiritori/general1218l-word-96084.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "fa4c178577152547b605e73537aef2ecdf427dd3a1a2ba64073f05bc516790b1"
+      },
+      {
+        "id": 96085,
+        "word": "待ちあわせ",
+        "meaning": "時間や場所を決めて人と会うこと。",
+        "level": 4,
+        "asset": null,
+        "genre": "other",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96086,
+        "word": "待ち合せ",
+        "meaning": "時間や場所を決めて人と会うこと。",
+        "level": 4,
+        "asset": null,
+        "genre": "other",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96087,
+        "word": "待合せ",
+        "meaning": "時間や場所を決めて人と会うこと。",
+        "level": 4,
+        "asset": null,
+        "genre": "other",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96088,
+        "word": "待合わせ",
+        "meaning": "時間や場所を決めて人と会うこと。",
+        "level": 4,
+        "asset": null,
+        "genre": "other",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      5220,
+      96084
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "小学館 デジタル大辞泉「待合せ（待（ち）合（わ）せ）」",
+      "url": "https://kotobank.jp/word/%E5%BE%85%E5%90%88%E3%81%9B-634566"
+    },
+    "note": "前もって時間や場所を決めて人と会うこと。時計の近くで会う二人の既存画像を代表と代替に使う。ゴヤの絵画は別義。"
   }
 ];
 if (typeof module !== 'undefined') module.exports = reviewedSpellingGroups;

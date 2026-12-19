@@ -98,6 +98,30 @@ for (const group of editorial) {
     assert.ok(!vocab.variantDecisions(changed).some(x => x.reason === 'editorial-spelling'), stale);
   }
 }
+const riverRaw = editorialRows.get('かわ');
+const river = vocab.collapseVariants(riverRaw);
+assert.deepEqual(river.words, ['川', '皮', '革', 'かわ']);
+assert.deepEqual(river.spellings[0], ['河']);
+assert.deepEqual(river.meaningLevels, [1, 1, 3, 4]);
+
+const soySauceRaw = editorialRows.get('しょうゆ');
+const soySauce = vocab.collapseVariants(soySauceRaw);
+assert.deepEqual(soySauce.words, ['醤油']);
+assert.deepEqual(soySauce.spellings[0], ['しょうゆ', 'しょう油', '正油', '醬油']);
+assert.equal(soySauceRaw.imagequeries.filter(query => query.asset).length, 3);
+assert.equal(soySauceRaw.imagequeries.filter(query => !query.asset).length, 2);
+assert.equal(soySauce.comparisonImages[0].length, 2);
+
+const children = vocab.collapseVariants(editorialRows.get('こども'));
+assert.equal(children.words.filter(word => word === '子ども').length, 2);
+const young = children.meanings.findIndex(meaning => meaning.includes('なっていない'));
+const family = children.meanings.findIndex(meaning => meaning.includes('おとなに なっても'));
+assert.deepEqual(children.spellings[young], ['子供']);
+assert.deepEqual(children.spellings[family], []);
+for (const word of ['こども', '子共', '小供']) {
+  assert.ok(children.words.includes(word), 'Mixed definition remains independent: ' + word);
+}
+
 const slide = editorialRows.get('すべりだい');
 const slides = vocab.collapseVariants(slide);
 assert.deepEqual(slides.words, ['すべり台', '滑り台']);
