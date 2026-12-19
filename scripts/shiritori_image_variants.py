@@ -54,8 +54,13 @@ def load_editorial_groups(root):
             raise ValueError('Overlapping or invalid reviewed spelling group')
         declared_ids.update(ids)
         if group.get('displayOnly') is True:
+            definition_review = group.get('reviewBasis') == 'same-reading-identical-definition'
+            reading = reading_key(group['reading'])
+            meanings = {unicodedata.normalize('NFC', member['meaning'].strip()) for member in members}
             if (group.get('comparisonIds') != [] or len(names) != len(members)
-                    or not re.fullmatch(r'\d{7}', str(group.get('sourceEntryId', '')))):
+                    or (definition_review and (not re.fullmatch(r'[ぁ-ゖー]+', reading) or len(meanings) != 1 or len(next(iter(meanings), '')) < 12
+                                               or re.search(r'未確定|要確認|不明|特殊な読み|古い時代や用法', next(iter(meanings), ''))))
+                    or (not definition_review and not re.fullmatch(r'\d{7}', str(group.get('sourceEntryId', ''))))):
                 raise ValueError('Invalid display-only spelling group')
             # Display-only reviews neither allocate nor endorse existing images.
             continue
@@ -141,7 +146,11 @@ class ImagePlan:
                     or (member['word'], member['meaning'], member['asset']) !=
                     (row['word'], row['meaning'], row['image_asset'] or None)):
                 return False
-            if 'comparisonIds' in group:
+            if group.get('reviewBasis') == 'same-reading-identical-definition':
+                meta = self.metadata.get(identity(row))
+                if (not meta or meta[:2] != (member['level'], member['genre']) or meta[3] is True):
+                    return False
+            elif 'comparisonIds' in group:
                 signature = (*identity(row), member['asset'], member['imageMode'], member['level'], member['genre'])
                 matches = self.editorial_metadata.get(signature, [])
                 if row['image_mode'] != member['imageMode'] or len(matches) != 1:

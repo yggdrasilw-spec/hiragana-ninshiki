@@ -28956,6 +28956,4216 @@ const reviewedSpellingGroups =
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2776040"
     },
     "note": "項目 2776040 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+  },
+  {
+    "reading": "あいうえお",
+    "representativeId": 11270,
+    "members": [
+      {
+        "id": 11270,
+        "word": "あいうえお",
+        "meaning": "にほんごの、ごじゅうおんのはじめにならぶ、いつつのもじやおと。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/gas-vocabulary-word-11270.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97767,
+        "word": "アイウエオ",
+        "meaning": "にほんごの、ごじゅうおんのはじめにならぶ、いつつのもじやおと。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "あいじょう",
+    "representativeId": 7610,
+    "members": [
+      {
+        "id": 7610,
+        "word": "愛情",
+        "meaning": "ひとや、いきものなどを、たいせつにおもうきもち。",
+        "level": 1,
+        "genre": "animal",
+        "asset": "assets/shiritori/expansion512-oct14-v4-word-7433.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95409,
+        "word": "あいじょう",
+        "meaning": "ひとや、いきものなどを、たいせつにおもうきもち。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "あいず",
+    "representativeId": 6117,
+    "members": [
+      {
+        "id": 6117,
+        "word": "合図",
+        "meaning": "てをふったり、おとをならしたりして、あいてにしらせること。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/wave9-word-6117.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92781,
+        "word": "あいず",
+        "meaning": "てをふったり、おとをならしたりして、あいてにしらせること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92782,
+        "word": "相図",
+        "meaning": "てをふったり、おとをならしたりして、あいてにしらせること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "きんめだい",
+    "representativeId": 1625,
+    "members": [
+      {
+        "id": 1625,
+        "word": "金目鯛",
+        "meaning": "赤い体と金色の大きな目を持つ魚。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/wave9-word-1625.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97903,
+        "word": "きんめだい",
+        "meaning": "赤い体と金色の大きな目を持つ魚。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-97903.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97904,
+        "word": "キンメダイ",
+        "meaning": "赤い体と金色の大きな目を持つ魚。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-97904.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97905,
+        "word": "金眼鯛",
+        "meaning": "赤い体と金色の大きな目を持つ魚。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-97905.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "はとどけい",
+    "representativeId": 4444,
+    "members": [
+      {
+        "id": 4444,
+        "word": "鳩時計",
+        "meaning": "決まった時刻に鳥の人形が出て鳴く時計。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/wave7-word-4444.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98107,
+        "word": "はとどけい",
+        "meaning": "決まった時刻に鳥の人形が出て鳴く時計。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-98107.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98108,
+        "word": "はと時計",
+        "meaning": "決まった時刻に鳥の人形が出て鳴く時計。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-98108.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98109,
+        "word": "ハト時計",
+        "meaning": "決まった時刻に鳥の人形が出て鳴く時計。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-98109.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "ほりごたつ",
+    "representativeId": 5099,
+    "members": [
+      {
+        "id": 5099,
+        "word": "掘りごたつ",
+        "meaning": "床を掘り下げ、足を入れて座るこたつ。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/wave8-word-5099.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98155,
+        "word": "ほりごたつ",
+        "meaning": "床を掘り下げ、足を入れて座るこたつ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-98155.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98156,
+        "word": "掘り火燵",
+        "meaning": "床を掘り下げ、足を入れて座るこたつ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-98156.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98157,
+        "word": "掘り炬燵",
+        "meaning": "床を掘り下げ、足を入れて座るこたつ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-98157.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98158,
+        "word": "掘火燵",
+        "meaning": "床を掘り下げ、足を入れて座るこたつ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98159,
+        "word": "掘炬燵",
+        "meaning": "床を掘り下げ、足を入れて座るこたつ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "もりあわせ",
+    "representativeId": 5579,
+    "members": [
+      {
+        "id": 5579,
+        "word": "盛り合わせ",
+        "meaning": "いくつかの料理や食べ物を一つの器に盛ったもの。",
+        "level": 2,
+        "genre": "food",
+        "asset": "assets/shiritori/complete-5678.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98183,
+        "word": "もりあわせ",
+        "meaning": "いくつかの料理や食べ物を一つの器に盛ったもの。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-98183.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98184,
+        "word": "盛り合せ",
+        "meaning": "いくつかの料理や食べ物を一つの器に盛ったもの。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-98184.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98185,
+        "word": "盛合せ",
+        "meaning": "いくつかの料理や食べ物を一つの器に盛ったもの。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219v-word-98185.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98186,
+        "word": "盛合わせ",
+        "meaning": "いくつかの料理や食べ物を一つの器に盛ったもの。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "ようかん",
+    "representativeId": 5732,
+    "members": [
+      {
+        "id": 5732,
+        "word": "羊羹",
+        "meaning": "あんなどを寒天で固めて作る和菓子。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/wave2-f-word-5761.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97743,
+        "word": "ようかん",
+        "meaning": "あんなどを寒天で固めて作る和菓子。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-97743.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97744,
+        "word": "羊かん",
+        "meaning": "あんなどを寒天で固めて作る和菓子。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-97744.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97745,
+        "word": "羊羮",
+        "meaning": "あんなどを寒天で固めて作る和菓子。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-97745.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "おせちりょうり",
+    "representativeId": 6378,
+    "members": [
+      {
+        "id": 6378,
+        "word": "お節料理",
+        "meaning": "お正月のために用意する料理。黒豆や数の子など、めでたい意味をもつ食べ物を組み合わせる。",
+        "level": 2,
+        "genre": "food",
+        "asset": "assets/shiritori/wave9-word-6378.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96379,
+        "word": "おせちりょうり",
+        "meaning": "お正月のために用意する料理。黒豆や数の子など、めでたい意味をもつ食べ物を組み合わせる。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-96379.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96380,
+        "word": "おせち料理",
+        "meaning": "お正月のために用意する料理。黒豆や数の子など、めでたい意味をもつ食べ物を組み合わせる。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-96380.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96381,
+        "word": "御節料理",
+        "meaning": "お正月のために用意する料理。黒豆や数の子など、めでたい意味をもつ食べ物を組み合わせる。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219v-word-96381.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "あまもり",
+    "representativeId": 11353,
+    "members": [
+      {
+        "id": 11353,
+        "word": "雨漏り",
+        "meaning": "雨水が屋根などを通って家の中に入ること。",
+        "level": 2,
+        "genre": "daily",
+        "asset": "assets/shiritori/expansion1024g-word-11353.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 93789,
+        "word": "あまもり",
+        "meaning": "雨水が屋根などを通って家の中に入ること。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-93789.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 93790,
+        "word": "雨もり",
+        "meaning": "雨水が屋根などを通って家の中に入ること。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219u-word-93790.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 93791,
+        "word": "雨漏",
+        "meaning": "雨水が屋根などを通って家の中に入ること。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-93791.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "かしだし",
+    "representativeId": 11616,
+    "members": [
+      {
+        "id": 11616,
+        "word": "貸出",
+        "meaning": "本や道具などを貸すこと。",
+        "level": 2,
+        "genre": "daily",
+        "asset": "assets/shiritori/expansion1024g-word-11616.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 94107,
+        "word": "かしだし",
+        "meaning": "本や道具などを貸すこと。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-94107.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 94108,
+        "word": "貸し出し",
+        "meaning": "本や道具などを貸すこと。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219u-word-94108.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 94109,
+        "word": "貸出し",
+        "meaning": "本や道具などを貸すこと。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-94109.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "ながいも",
+    "representativeId": 12764,
+    "members": [
+      {
+        "id": 12764,
+        "word": "長芋",
+        "meaning": "細長いいもを持つヤマノイモの仲間の野菜。すりおろすとねばりが出る。",
+        "level": 2,
+        "genre": "food",
+        "asset": "assets/shiritori/biology20261017-word-12764.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97471,
+        "word": "ながいも",
+        "meaning": "細長いいもを持つヤマノイモの仲間の野菜。すりおろすとねばりが出る。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-97471.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97472,
+        "word": "ナガイモ",
+        "meaning": "細長いいもを持つヤマノイモの仲間の野菜。すりおろすとねばりが出る。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-97472.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97473,
+        "word": "長薯",
+        "meaning": "細長いいもを持つヤマノイモの仲間の野菜。すりおろすとねばりが出る。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219v-word-97473.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "かいわれだいこん",
+    "representativeId": 12781,
+    "members": [
+      {
+        "id": 12781,
+        "word": "かいわれ大根",
+        "meaning": "ダイコンの種から出た若い芽を食べる野菜。",
+        "level": 2,
+        "genre": "food",
+        "asset": "assets/shiritori/biology20261017-word-12781.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98744,
+        "word": "かいわれだいこん",
+        "meaning": "ダイコンの種から出た若い芽を食べる野菜。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-98744.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98745,
+        "word": "カイワレ大根",
+        "meaning": "ダイコンの種から出た若い芽を食べる野菜。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-98745.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98746,
+        "word": "穎割れ大根",
+        "meaning": "ダイコンの種から出た若い芽を食べる野菜。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219v-word-98746.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98747,
+        "word": "貝割れ大根",
+        "meaning": "ダイコンの種から出た若い芽を食べる野菜。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "うまとび",
+    "representativeId": 19754,
+    "members": [
+      {
+        "id": 19754,
+        "word": "馬跳び",
+        "meaning": "背中を丸めた人を馬に見立て手をついて跳び越える遊び。",
+        "level": 2,
+        "genre": "sport",
+        "asset": "assets/shiritori/play1024-name-word-17754.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97011,
+        "word": "うまとび",
+        "meaning": "背中を丸めた人を馬に見立て手をついて跳び越える遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219t-word-97011.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97012,
+        "word": "馬とび",
+        "meaning": "背中を丸めた人を馬に見立て手をついて跳び越える遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219u-word-97012.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97013,
+        "word": "馬跳",
+        "meaning": "背中を丸めた人を馬に見立て手をついて跳び越える遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219v-word-97013.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97014,
+        "word": "馬飛",
+        "meaning": "背中を丸めた人を馬に見立て手をついて跳び越える遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97015,
+        "word": "馬飛び",
+        "meaning": "背中を丸めた人を馬に見立て手をついて跳び越える遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "あまやどり",
+    "representativeId": 112,
+    "members": [
+      {
+        "id": 112,
+        "word": "雨宿り",
+        "meaning": "雨にぬれない場所で、雨がやむのを待つこと。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/complete-0113.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95424,
+        "word": "あまやどり",
+        "meaning": "雨にぬれない場所で、雨がやむのを待つこと。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-95424.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95425,
+        "word": "雨やどり",
+        "meaning": "雨にぬれない場所で、雨がやむのを待つこと。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-95425.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "おんがく",
+    "representativeId": 977,
+    "members": [
+      {
+        "id": 977,
+        "word": "音楽",
+        "meaning": "声や楽器で音を組み合わせて作るもの。",
+        "level": 1,
+        "genre": "arts",
+        "asset": "assets/shiritori/wave7-word-977.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 94027,
+        "word": "おんがく",
+        "meaning": "声や楽器で音を組み合わせて作るもの。",
+        "level": 4,
+        "genre": "arts",
+        "asset": "assets/shiritori/general1219t-word-94027.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 94028,
+        "word": "音樂",
+        "meaning": "声や楽器で音を組み合わせて作るもの。",
+        "level": 4,
+        "genre": "arts",
+        "asset": "assets/shiritori/general1219v-word-94028.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "かまぼこ",
+    "representativeId": 1153,
+    "members": [
+      {
+        "id": 1153,
+        "word": "蒲鉾",
+        "meaning": "魚のすり身を蒸して作る食品。",
+        "level": 1,
+        "genre": "food",
+        "asset": "assets/shiritori/wave2-a-word-1161.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97124,
+        "word": "かまぼこ",
+        "meaning": "魚のすり身を蒸して作る食品。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-97124.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97125,
+        "word": "カマボコ",
+        "meaning": "魚のすり身を蒸して作る食品。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-97125.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "くり",
+    "representativeId": 1770,
+    "members": [
+      {
+        "id": 1770,
+        "word": "栗",
+        "meaning": "秋に実る、いがに包まれた木の実。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/wave2-b-word-1786.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92622,
+        "word": "くり",
+        "meaning": "秋に実る、いがに包まれた木の実。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-92622.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96531,
+        "word": "クリ",
+        "meaning": "秋に実る、いがに包まれた木の実。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-96531.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "やきいも",
+    "representativeId": 5601,
+    "members": [
+      {
+        "id": 5601,
+        "word": "焼き芋",
+        "meaning": "さつまいもを焼いた食べ物。",
+        "level": 1,
+        "genre": "food",
+        "asset": "assets/shiritori/wave2-f-word-5630.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95319,
+        "word": "やきいも",
+        "meaning": "さつまいもを焼いた食べ物。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-95319.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95320,
+        "word": "焼きいも",
+        "meaning": "さつまいもを焼いた食べ物。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219v-word-95320.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95321,
+        "word": "焼芋",
+        "meaning": "さつまいもを焼いた食べ物。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95322,
+        "word": "焼藷",
+        "meaning": "さつまいもを焼いた食べ物。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "やね",
+    "representativeId": 5641,
+    "members": [
+      {
+        "id": 5641,
+        "word": "屋根",
+        "meaning": "建物のいちばん上をおおう部分。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/wave4-word-5642.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92761,
+        "word": "やね",
+        "meaning": "建物のいちばん上をおおう部分。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-92761.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92762,
+        "word": "家根",
+        "meaning": "建物のいちばん上をおおう部分。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-92762.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "ゆきだるま",
+    "representativeId": 5696,
+    "members": [
+      {
+        "id": 5696,
+        "word": "雪だるま",
+        "meaning": "雪を丸めたり積んだりして作る人形。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/wave2-f-word-5725.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98195,
+        "word": "ゆきだるま",
+        "meaning": "雪を丸めたり積んだりして作る人形。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-98195.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98196,
+        "word": "ユキダルマ",
+        "meaning": "雪を丸めたり積んだりして作る人形。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-98196.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98197,
+        "word": "雪ダルマ",
+        "meaning": "雪を丸めたり積んだりして作る人形。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98198,
+        "word": "雪達磨",
+        "meaning": "雪を丸めたり積んだりして作る人形。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "かだん",
+    "representativeId": 13057,
+    "members": [
+      {
+        "id": 13057,
+        "word": "花壇",
+        "meaning": "花を育てるために区切った場所。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024h-word-13057.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92981,
+        "word": "かだん",
+        "meaning": "花を育てるために区切った場所。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-92981.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92982,
+        "word": "花だん",
+        "meaning": "花を育てるために区切った場所。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-92982.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "つまようじ",
+    "representativeId": 13578,
+    "members": [
+      {
+        "id": 13578,
+        "word": "爪楊枝",
+        "meaning": "歯の間の物をとったり料理を留めたりする細い棒。",
+        "level": 1,
+        "genre": "food",
+        "asset": "assets/shiritori/expansion1024h-word-13578.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95941,
+        "word": "つまようじ",
+        "meaning": "歯の間の物をとったり料理を留めたりする細い棒。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-95941.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95942,
+        "word": "つま楊枝",
+        "meaning": "歯の間の物をとったり料理を留めたりする細い棒。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-95942.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95943,
+        "word": "妻楊枝",
+        "meaning": "歯の間の物をとったり料理を留めたりする細い棒。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95944,
+        "word": "爪ようじ",
+        "meaning": "歯の間の物をとったり料理を留めたりする細い棒。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "くし",
+    "representativeId": 87606,
+    "members": [
+      {
+        "id": 87606,
+        "word": "櫛",
+        "meaning": "髪の毛をとかし、整えるための、細い歯が並んだ道具。",
+        "level": 1,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-87606.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92614,
+        "word": "くし",
+        "meaning": "髪の毛をとかし、整えるための、細い歯が並んだ道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219u-word-92614.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96528,
+        "word": "クシ",
+        "meaning": "髪の毛をとかし、整えるための、細い歯が並んだ道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218c-word-96528.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "かみふうせん",
+    "representativeId": 89759,
+    "members": [
+      {
+        "id": 89759,
+        "word": "紙風船",
+        "meaning": "うすい紙をはり合わせて作る、空気を入れてふくらませるおもちゃ。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/common20261110-word-89759.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98288,
+        "word": "かみふうせん",
+        "meaning": "うすい紙をはり合わせて作る、空気を入れてふくらませるおもちゃ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-98288.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98289,
+        "word": "紙ふうせん",
+        "meaning": "うすい紙をはり合わせて作る、空気を入れてふくらませるおもちゃ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-98289.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "なべりょうり",
+    "representativeId": 100227,
+    "members": [
+      {
+        "id": 100227,
+        "word": "鍋料理",
+        "meaning": "鍋で具を煮ながら食べる料理。",
+        "level": 1,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-100227.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 100471,
+        "word": "なべりょうり",
+        "meaning": "鍋で具を煮ながら食べる料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219v-word-100471.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 100472,
+        "word": "なべ料理",
+        "meaning": "鍋で具を煮ながら食べる料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218b-word-100472.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "あじ",
+    "representativeId": 47,
+    "members": [
+      {
+        "id": 47,
+        "word": "鯵",
+        "meaning": "海にすむ魚で、食べ物にもなる。",
+        "level": 2,
+        "genre": "food",
+        "asset": "assets/shiritori/wave3-word-47.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92522,
+        "word": "あじ",
+        "meaning": "海にすむ魚で、食べ物にもなる。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-92522.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92523,
+        "word": "鰺",
+        "meaning": "海にすむ魚で、食べ物にもなる。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219v-word-92523.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "いっぽんづり",
+    "representativeId": 388,
+    "members": [
+      {
+        "id": 388,
+        "word": "一本釣り",
+        "meaning": "釣りざお一本で魚を釣ること。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/complete-3732.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98236,
+        "word": "いっぽんづり",
+        "meaning": "釣りざお一本で魚を釣ること。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-98236.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98237,
+        "word": "一本釣",
+        "meaning": "釣りざお一本で魚を釣ること。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-98237.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "いわしぐも",
+    "representativeId": 449,
+    "members": [
+      {
+        "id": 449,
+        "word": "鰯雲",
+        "meaning": "魚の群れのように空に広がる雲。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/wave8-word-449.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97819,
+        "word": "いわしぐも",
+        "meaning": "魚の群れのように空に広がる雲。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-97819.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97820,
+        "word": "いわし雲",
+        "meaning": "魚の群れのように空に広がる雲。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-97820.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "かき",
+    "representativeId": 1022,
+    "members": [
+      {
+        "id": 1022,
+        "word": "牡蠣",
+        "meaning": "海の岩などに付着して育つ、二枚貝。",
+        "level": 2,
+        "genre": "animal",
+        "asset": "assets/shiritori/wave9-word-1022.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92559,
+        "word": "かき",
+        "meaning": "海の岩などに付着して育つ、二枚貝。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1219u-word-92559.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92560,
+        "word": "カキ",
+        "meaning": "海の岩などに付着して育つ、二枚貝。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1219v-word-92560.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92562,
+        "word": "硴",
+        "meaning": "海の岩などに付着して育つ、二枚貝。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92563,
+        "word": "蠣",
+        "meaning": "海の岩などに付着して育つ、二枚貝。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "くら",
+    "representativeId": 1756,
+    "members": [
+      {
+        "id": 1756,
+        "word": "蔵",
+        "meaning": "荷物や米などをしまう、頑丈な建物。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/wave5-word-1756.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92620,
+        "word": "くら",
+        "meaning": "荷物や米などをしまう、頑丈な建物。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-92620.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92621,
+        "word": "倉",
+        "meaning": "荷物や米などをしまう、頑丈な建物。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-92621.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "さぎ",
+    "representativeId": 2489,
+    "members": [
+      {
+        "id": 2489,
+        "word": "鷺",
+        "meaning": "水辺などにすむ首や足の長い鳥。白い種類のほか、灰色などの種類もいる。",
+        "level": 2,
+        "genre": "animal",
+        "asset": "assets/shiritori/wave2-c-word-2510.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96538,
+        "word": "さぎ",
+        "meaning": "水辺などにすむ首や足の長い鳥。白い種類のほか、灰色などの種類もいる。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1219t-word-96538.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96539,
+        "word": "サギ",
+        "meaning": "水辺などにすむ首や足の長い鳥。白い種類のほか、灰色などの種類もいる。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1219u-word-96539.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "さじ",
+    "representativeId": 2544,
+    "members": [
+      {
+        "id": 2544,
+        "word": "匙",
+        "meaning": "食べ物をすくって口に運ぶ道具。スプーン。",
+        "level": 2,
+        "genre": "food",
+        "asset": "assets/shiritori/wave2-c-word-2566.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92643,
+        "word": "さじ",
+        "meaning": "食べ物をすくって口に運ぶ道具。スプーン。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-92643.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92644,
+        "word": "匕",
+        "meaning": "食べ物をすくって口に運ぶ道具。スプーン。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-92644.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "はたおり",
+    "representativeId": 4419,
+    "members": [
+      {
+        "id": 4419,
+        "word": "機織り",
+        "meaning": "縦糸と横糸を組み合わせて布を作ること。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/complete-0996.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97555,
+        "word": "はたおり",
+        "meaning": "縦糸と横糸を組み合わせて布を作ること。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-97555.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97556,
+        "word": "機織",
+        "meaning": "縦糸と横糸を組み合わせて布を作ること。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-97556.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "はもの",
+    "representativeId": 4479,
+    "members": [
+      {
+        "id": 4479,
+        "word": "刃物",
+        "meaning": "刃がついていて、物を切る道具。",
+        "level": 2,
+        "genre": "daily",
+        "asset": "assets/shiritori/wave8-word-4479.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 93545,
+        "word": "はもの",
+        "meaning": "刃がついていて、物を切る道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-93545.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 93546,
+        "word": "刃もの",
+        "meaning": "刃がついていて、物を切る道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219u-word-93546.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "ゆたんぽ",
+    "representativeId": 5707,
+    "members": [
+      {
+        "id": 5707,
+        "word": "湯たんぽ",
+        "meaning": "湯を入れて寝床などを温める容器。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/wave2-f-word-5736.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97739,
+        "word": "ゆたんぽ",
+        "meaning": "湯を入れて寝床などを温める容器。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-97739.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97740,
+        "word": "湯タンポ",
+        "meaning": "湯を入れて寝床などを温める容器。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-97740.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "わらびもち",
+    "representativeId": 6074,
+    "members": [
+      {
+        "id": 6074,
+        "word": "わらび餅",
+        "meaning": "でんぷんなどで作る柔らかく透き通った菓子。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/wave9-word-6074.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98215,
+        "word": "わらびもち",
+        "meaning": "でんぷんなどで作る柔らかく透き通った菓子。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-98215.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98216,
+        "word": "蕨餅",
+        "meaning": "でんぷんなどで作る柔らかく透き通った菓子。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-98216.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "いね",
+    "representativeId": 6161,
+    "members": [
+      {
+        "id": 6161,
+        "word": "稲",
+        "meaning": "田んぼなどで育てる、米がとれる植物。",
+        "level": 2,
+        "genre": "plant",
+        "asset": "assets/shiritori/wave9-word-6161.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92540,
+        "word": "いね",
+        "meaning": "田んぼなどで育てる、米がとれる植物。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1219u-word-92540.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92541,
+        "word": "稻",
+        "meaning": "田んぼなどで育てる、米がとれる植物。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1219v-word-92541.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96499,
+        "word": "イネ",
+        "meaning": "田んぼなどで育てる、米がとれる植物。",
+        "level": 4,
+        "genre": "plant",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "こし",
+    "representativeId": 6338,
+    "members": [
+      {
+        "id": 6338,
+        "word": "古紙",
+        "meaning": "一度使った、新聞や段ボールなどの紙。集めて、新しい紙の材料にすることがある。",
+        "level": 2,
+        "genre": "sport",
+        "asset": "assets/shiritori/wave9-word-6338.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92630,
+        "word": "こし",
+        "meaning": "一度使った、新聞や段ボールなどの紙。集めて、新しい紙の材料にすることがある。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219t-word-92630.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92631,
+        "word": "故紙",
+        "meaning": "一度使った、新聞や段ボールなどの紙。集めて、新しい紙の材料にすることがある。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219u-word-92631.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "かんぶつ",
+    "representativeId": 6376,
+    "members": [
+      {
+        "id": 6376,
+        "word": "乾物",
+        "meaning": "野菜や魚などを乾かして、保存できるようにした食べ物。",
+        "level": 2,
+        "genre": "food",
+        "asset": "assets/shiritori/wave9-word-6376.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 94173,
+        "word": "かんぶつ",
+        "meaning": "野菜や魚などを乾かして、保存できるようにした食べ物。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-94173.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 94174,
+        "word": "干物",
+        "meaning": "野菜や魚などを乾かして、保存できるようにした食べ物。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-94174.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "けいこく",
+    "representativeId": 6418,
+    "members": [
+      {
+        "id": 6418,
+        "word": "渓谷",
+        "meaning": "川の流れなどで削られてできた、山の間の深い谷。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/wave9-word-6418.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 94327,
+        "word": "けいこく",
+        "meaning": "川の流れなどで削られてできた、山の間の深い谷。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-94327.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 94328,
+        "word": "谿谷",
+        "meaning": "川の流れなどで削られてできた、山の間の深い谷。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-94328.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "ばけねこ",
+    "representativeId": 10964,
+    "members": [
+      {
+        "id": 10964,
+        "word": "化け猫",
+        "meaning": "年を取った猫などが不思議な力を持つようになったとされる妖怪。",
+        "level": 2,
+        "genre": "fiction",
+        "asset": "assets/shiritori/expansion1024fv2-word-10964.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97579,
+        "word": "ばけねこ",
+        "meaning": "年を取った猫などが不思議な力を持つようになったとされる妖怪。",
+        "level": 4,
+        "genre": "fiction",
+        "asset": "assets/shiritori/general1219u-word-97579.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97580,
+        "word": "化猫",
+        "meaning": "年を取った猫などが不思議な力を持つようになったとされる妖怪。",
+        "level": 4,
+        "genre": "fiction",
+        "asset": "assets/shiritori/general1219v-word-97580.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "あしなみ",
+    "representativeId": 11320,
+    "members": [
+      {
+        "id": 11320,
+        "word": "足並み",
+        "meaning": "いっしょに歩く人たちの歩く調子。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024g-word-11320.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 93773,
+        "word": "あしなみ",
+        "meaning": "いっしょに歩く人たちの歩く調子。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-93773.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 93774,
+        "word": "足並",
+        "meaning": "いっしょに歩く人たちの歩く調子。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-93774.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "しょさい",
+    "representativeId": 12170,
+    "members": [
+      {
+        "id": 12170,
+        "word": "書斎",
+        "meaning": "本を読んだり物を書いたりする部屋。",
+        "level": 2,
+        "genre": "daily",
+        "asset": "assets/shiritori/expansion1024g-word-12170.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 94674,
+        "word": "しょさい",
+        "meaning": "本を読んだり物を書いたりする部屋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-94674.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 94675,
+        "word": "書斉",
+        "meaning": "本を読んだり物を書いたりする部屋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219u-word-94675.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "しゅんぎく",
+    "representativeId": 12719,
+    "members": [
+      {
+        "id": 12719,
+        "word": "春菊",
+        "meaning": "切れ込みのある香りの強い葉を食べる野菜。",
+        "level": 2,
+        "genre": "food",
+        "asset": "assets/shiritori/biology20261017-word-12719.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97987,
+        "word": "しゅんぎく",
+        "meaning": "切れ込みのある香りの強い葉を食べる野菜。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-97987.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97988,
+        "word": "シュンギク",
+        "meaning": "切れ込みのある香りの強い葉を食べる野菜。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-97988.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "とうみょう",
+    "representativeId": 12780,
+    "members": [
+      {
+        "id": 12780,
+        "word": "豆苗",
+        "meaning": "エンドウの若い葉や茎を食べる野菜。",
+        "level": 2,
+        "genre": "food",
+        "asset": "assets/shiritori/biology20261017-word-12780.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98056,
+        "word": "とうみょう",
+        "meaning": "エンドウの若い葉や茎を食べる野菜。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-98056.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98057,
+        "word": "トウミョウ",
+        "meaning": "エンドウの若い葉や茎を食べる野菜。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-98057.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "さかなつり",
+    "representativeId": 15699,
+    "members": [
+      {
+        "id": 15699,
+        "word": "魚釣り",
+        "meaning": "釣り糸や釣り針などを使って魚を捕ること。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/seven512-word-15699.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97972,
+        "word": "さかなつり",
+        "meaning": "釣り糸や釣り針などを使って魚を捕ること。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-97972.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97973,
+        "word": "魚つり",
+        "meaning": "釣り糸や釣り針などを使って魚を捕ること。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-97973.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "ものほしざお",
+    "representativeId": 16101,
+    "members": [
+      {
+        "id": 16101,
+        "word": "物干し竿",
+        "meaning": "洗濯物を掛けて干すための長い棒。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/seven512-word-16101.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98519,
+        "word": "ものほしざお",
+        "meaning": "洗濯物を掛けて干すための長い棒。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-98519.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98520,
+        "word": "物干竿",
+        "meaning": "洗濯物を掛けて干すための長い棒。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-98520.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "ふであらい",
+    "representativeId": 16152,
+    "members": [
+      {
+        "id": 16152,
+        "word": "筆洗い",
+        "meaning": "絵の具が付いた筆を洗うため、水を入れて使う容器。",
+        "level": 2,
+        "genre": "daily",
+        "asset": "assets/shiritori/seven512-word-16152.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98139,
+        "word": "ふであらい",
+        "meaning": "絵の具が付いた筆を洗うため、水を入れて使う容器。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-98139.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98140,
+        "word": "筆洗",
+        "meaning": "絵の具が付いた筆を洗うため、水を入れて使う容器。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219u-word-98140.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "だんぼーるばこ",
+    "representativeId": 16224,
+    "members": [
+      {
+        "id": 16224,
+        "word": "段ボール箱",
+        "meaning": "波形の紙を挟んだ丈夫な板紙で作った箱。",
+        "level": 2,
+        "genre": "sport",
+        "asset": "assets/shiritori/seven512b-word-16224.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98666,
+        "word": "だんボールばこ",
+        "meaning": "波形の紙を挟んだ丈夫な板紙で作った箱。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219t-word-98666.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98667,
+        "word": "ダンボール箱",
+        "meaning": "波形の紙を挟んだ丈夫な板紙で作った箱。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219u-word-98667.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "たかおに",
+    "representativeId": 19710,
+    "members": [
+      {
+        "id": 19710,
+        "word": "高鬼",
+        "meaning": "地面より高い場所に乗ると鬼につかまらない鬼ごっこ。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/play1024-name-word-17710.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97383,
+        "word": "たかおに",
+        "meaning": "地面より高い場所に乗ると鬼につかまらない鬼ごっこ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-97383.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97384,
+        "word": "たか鬼",
+        "meaning": "地面より高い場所に乗ると鬼につかまらない鬼ごっこ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-97384.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "いしけり",
+    "representativeId": 19786,
+    "members": [
+      {
+        "id": 19786,
+        "word": "石蹴り",
+        "meaning": "地面に描いた区画で石を蹴りながら片足などで進む遊び。",
+        "level": 2,
+        "genre": "sport",
+        "asset": "assets/shiritori/play1024-name-word-17786.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96952,
+        "word": "いしけり",
+        "meaning": "地面に描いた区画で石を蹴りながら片足などで進む遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219t-word-96952.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96953,
+        "word": "石けり",
+        "meaning": "地面に描いた区画で石を蹴りながら片足などで進む遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219u-word-96953.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "かみずもう",
+    "representativeId": 19789,
+    "members": [
+      {
+        "id": 19789,
+        "word": "紙相撲",
+        "meaning": "紙の力士を土俵に置き台をたたいて勝負する遊び。",
+        "level": 2,
+        "genre": "sport",
+        "asset": "assets/shiritori/play1024-name-word-17789.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97882,
+        "word": "かみずもう",
+        "meaning": "紙の力士を土俵に置き台をたたいて勝負する遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219t-word-97882.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97883,
+        "word": "紙ずもう",
+        "meaning": "紙の力士を土俵に置き台をたたいて勝負する遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219u-word-97883.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "あとだしじゃんけん",
+    "representativeId": 19868,
+    "members": [
+      {
+        "id": 19868,
+        "word": "後出しじゃんけん",
+        "meaning": "相手の手を見た後で指定通り勝つ手や負ける手を出す遊び。",
+        "level": 2,
+        "genre": "sport",
+        "asset": "assets/shiritori/play1024-name-word-17868.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98821,
+        "word": "あとだしじゃんけん",
+        "meaning": "相手の手を見た後で指定通り勝つ手や負ける手を出す遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219t-word-98821.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98822,
+        "word": "あとだしジャンケン",
+        "meaning": "相手の手を見た後で指定通り勝つ手や負ける手を出す遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219u-word-98822.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98823,
+        "word": "あと出しじゃんけん",
+        "meaning": "相手の手を見た後で指定通り勝つ手や負ける手を出す遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98824,
+        "word": "あと出しジャンケン",
+        "meaning": "相手の手を見た後で指定通り勝つ手や負ける手を出す遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98825,
+        "word": "後だしじゃんけん",
+        "meaning": "相手の手を見た後で指定通り勝つ手や負ける手を出す遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98826,
+        "word": "後だしジャンケン",
+        "meaning": "相手の手を見た後で指定通り勝つ手や負ける手を出す遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98827,
+        "word": "後出しジャンケン",
+        "meaning": "相手の手を見た後で指定通り勝つ手や負ける手を出す遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "きりかぶ",
+    "representativeId": 76824,
+    "members": [
+      {
+        "id": 76824,
+        "word": "切り株",
+        "meaning": "木を 切ったあとに、地面に のこる 根元の 部分。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/general1111b-word-76824.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 87521,
+        "word": "切株",
+        "meaning": "木を 切ったあとに、地面に のこる 根元の 部分。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-87521.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97155,
+        "word": "きりかぶ",
+        "meaning": "木を 切ったあとに、地面に のこる 根元の 部分。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-97155.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "しちめんちょう",
+    "representativeId": 89931,
+    "members": [
+      {
+        "id": 89931,
+        "word": "七面鳥",
+        "meaning": "北アメリカ原産の大型の鳥。雄は尾羽を扇のように広げる。",
+        "level": 2,
+        "genre": "animal",
+        "asset": "assets/shiritori/common20261109-word-89931.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98624,
+        "word": "しちめんちょう",
+        "meaning": "北アメリカ原産の大型の鳥。雄は尾羽を扇のように広げる。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98625,
+        "word": "シチメンチョウ",
+        "meaning": "北アメリカ原産の大型の鳥。雄は尾羽を扇のように広げる。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1219u-word-98625.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98626,
+        "word": "七面鶏",
+        "meaning": "北アメリカ原産の大型の鳥。雄は尾羽を扇のように広げる。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1219v-word-98626.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "かわべ",
+    "representativeId": 89963,
+    "members": [
+      {
+        "id": 89963,
+        "word": "川辺",
+        "meaning": "川のほとり。川のすぐ近くの場所。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/common20261109-word-89963.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96692,
+        "word": "川べ",
+        "meaning": "川のほとり。川のすぐ近くの場所。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-96692.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96693,
+        "word": "河辺",
+        "meaning": "川のほとり。川のすぐ近くの場所。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-96693.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "おばな",
+    "representativeId": 89971,
+    "members": [
+      {
+        "id": 89971,
+        "word": "尾花",
+        "meaning": "ススキの穂。動物の尾に似た形からいう。",
+        "level": 2,
+        "genre": "animal",
+        "asset": "assets/shiritori/common20261109-word-89971.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96670,
+        "word": "おばな",
+        "meaning": "ススキの穂。動物の尾に似た形からいう。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1219u-word-96670.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96671,
+        "word": "オバナ",
+        "meaning": "ススキの穂。動物の尾に似た形からいう。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1219v-word-96671.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "ちどり",
+    "representativeId": 90012,
+    "members": [
+      {
+        "id": 90012,
+        "word": "千鳥",
+        "meaning": "水辺などを歩く、チドリ科の小さな鳥のなかま。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/common20261109-word-90012.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 93430,
+        "word": "ちどり",
+        "meaning": "水辺などを歩く、チドリ科の小さな鳥のなかま。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-93430.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 93431,
+        "word": "鴴",
+        "meaning": "水辺などを歩く、チドリ科の小さな鳥のなかま。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-93431.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 93432,
+        "word": "鵆",
+        "meaning": "水辺などを歩く、チドリ科の小さな鳥のなかま。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96809,
+        "word": "チドリ",
+        "meaning": "水辺などを歩く、チドリ科の小さな鳥のなかま。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "あかみそ",
+    "representativeId": 92377,
+    "members": [
+      {
+        "id": 92377,
+        "word": "赤味噌",
+        "meaning": "赤褐色など、色の濃い味噌。",
+        "level": 2,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-92377.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96914,
+        "word": "あかみそ",
+        "meaning": "赤褐色など、色の濃い味噌。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-96914.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96915,
+        "word": "赤みそ",
+        "meaning": "赤褐色など、色の濃い味噌。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218c-word-96915.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "すのもの",
+    "representativeId": 100122,
+    "members": [
+      {
+        "id": 100122,
+        "word": "酢の物",
+        "meaning": "野菜や魚介などを、酢を使った調味料であえた料理。",
+        "level": 2,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-100122.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 100379,
+        "word": "すのもの",
+        "meaning": "野菜や魚介などを、酢を使った調味料であえた料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-100379.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 100380,
+        "word": "酢のもの",
+        "meaning": "野菜や魚介などを、酢を使った調味料であえた料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218b-word-100380.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "おてあらい",
+    "representativeId": 862,
+    "members": [
+      {
+        "id": 862,
+        "word": "お手洗い",
+        "meaning": "手を洗ったり、トイレを使ったりする場所。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/wave2-d-word-3845.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95523,
+        "word": "おてあらい",
+        "meaning": "手を洗ったり、トイレを使ったりする場所。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-95523.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95524,
+        "word": "御手洗",
+        "meaning": "手を洗ったり、トイレを使ったりする場所。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "おなか",
+    "representativeId": 890,
+    "members": [
+      {
+        "id": 890,
+        "word": "お腹",
+        "meaning": "胃や腸があり、食べ物を消化する体の部分。",
+        "level": 1,
+        "genre": "food",
+        "asset": "assets/shiritori/wave8-word-890.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92926,
+        "word": "おなか",
+        "meaning": "胃や腸があり、食べ物を消化する体の部分。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-92926.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92927,
+        "word": "お中",
+        "meaning": "胃や腸があり、食べ物を消化する体の部分。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92928,
+        "word": "御中",
+        "meaning": "胃や腸があり、食べ物を消化する体の部分。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92929,
+        "word": "御腹",
+        "meaning": "胃や腸があり、食べ物を消化する体の部分。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "おにごっこ",
+    "representativeId": 898,
+    "members": [
+      {
+        "id": 898,
+        "word": "鬼ごっこ",
+        "meaning": "鬼役がほかの人を追いかけてつかまえる遊び。",
+        "level": 1,
+        "genre": "sport",
+        "asset": "assets/shiritori/wave7r1-word-898.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95537,
+        "word": "おにごっこ",
+        "meaning": "鬼役がほかの人を追いかけてつかまえる遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219v-word-95537.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "かぞく",
+    "representativeId": 1068,
+    "members": [
+      {
+        "id": 1068,
+        "word": "家族",
+        "meaning": "親や子どもなど、近い関係にある人たち。",
+        "level": 1,
+        "genre": "daily",
+        "asset": "assets/shiritori/wave7r1-word-1068.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92976,
+        "word": "かぞく",
+        "meaning": "親や子どもなど、近い関係にある人たち。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-92976.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "かに",
+    "representativeId": 1116,
+    "members": [
+      {
+        "id": 1116,
+        "word": "蟹",
+        "meaning": "はさみのような爪を持つ、甲殻類。",
+        "level": 1,
+        "genre": "animal",
+        "asset": "assets/shiritori/common-word-1124.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92575,
+        "word": "かに",
+        "meaning": "はさみのような爪を持つ、甲殻類。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1219v-word-92575.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92576,
+        "word": "蠏",
+        "meaning": "はさみのような爪を持つ、甲殻類。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96519,
+        "word": "カニ",
+        "meaning": "はさみのような爪を持つ、甲殻類。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "かばん",
+    "representativeId": 1128,
+    "members": [
+      {
+        "id": 1128,
+        "word": "鞄",
+        "meaning": "本やノートなどを入れて持ち運ぶ袋。",
+        "level": 1,
+        "genre": "daily",
+        "asset": "assets/shiritori/wave5-word-1128.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92993,
+        "word": "かばん",
+        "meaning": "本やノートなどを入れて持ち運ぶ袋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-92993.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92994,
+        "word": "革包",
+        "meaning": "本やノートなどを入れて持ち運ぶ袋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96688,
+        "word": "カバン",
+        "meaning": "本やノートなどを入れて持ち運ぶ袋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "かみ",
+    "representativeId": 1155,
+    "members": [
+      {
+        "id": 1155,
+        "word": "紙",
+        "meaning": "植物の繊維などを薄く平らにしたもの。",
+        "level": 1,
+        "genre": "plant",
+        "asset": "assets/shiritori/common-word-1163.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92581,
+        "word": "かみ",
+        "meaning": "植物の繊維などを薄く平らにしたもの。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1219u-word-92581.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "かんきせん",
+    "representativeId": 1265,
+    "members": [
+      {
+        "id": 1265,
+        "word": "換気扇",
+        "meaning": "部屋の空気を入れ替える機械。",
+        "level": 1,
+        "genre": "technology",
+        "asset": "assets/shiritori/wave8-word-1265.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95603,
+        "word": "かんきせん",
+        "meaning": "部屋の空気を入れ替える機械。",
+        "level": 4,
+        "genre": "technology",
+        "asset": "assets/shiritori/general1219v-word-95603.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "がっこう",
+    "representativeId": 1314,
+    "members": [
+      {
+        "id": 1314,
+        "word": "学校",
+        "meaning": "子どもなどが集まり、勉強や運動をするところ。",
+        "level": 1,
+        "genre": "sport",
+        "asset": "assets/shiritori/wave2-b-word-1326.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 94199,
+        "word": "がっこう",
+        "meaning": "子どもなどが集まり、勉強や運動をするところ。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219v-word-94199.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 94200,
+        "word": "學校",
+        "meaning": "子どもなどが集まり、勉強や運動をするところ。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "き",
+    "representativeId": 1357,
+    "members": [
+      {
+        "id": 1357,
+        "word": "黄",
+        "meaning": "レモンの皮やひまわりの花のような、明るい色。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/wave7r1-word-1357.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96490,
+        "word": "き",
+        "meaning": "レモンの皮やひまわりの花のような、明るい色。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-96490.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "きいろ",
+    "representativeId": 1365,
+    "members": [
+      {
+        "id": 1365,
+        "word": "黄色",
+        "meaning": "レモンやひまわりのような明るい色。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/wave7r2-word-1365.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 93031,
+        "word": "きいろ",
+        "meaning": "レモンやひまわりのような明るい色。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-93031.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "きば",
+    "representativeId": 1429,
+    "members": [
+      {
+        "id": 1429,
+        "word": "牙",
+        "meaning": "動物の口にある、長くて鋭い歯。",
+        "level": 1,
+        "genre": "animal",
+        "asset": "assets/shiritori/wave9-word-1429.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96524,
+        "word": "きば",
+        "meaning": "動物の口にある、長くて鋭い歯。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1219v-word-96524.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96525,
+        "word": "キバ",
+        "meaning": "動物の口にある、長くて鋭い歯。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "ぎんいろ",
+    "representativeId": 1662,
+    "members": [
+      {
+        "id": 1662,
+        "word": "銀色",
+        "meaning": "銀のような、明るく光る灰色。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/wave7r2-word-1662.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 94285,
+        "word": "ぎんいろ",
+        "meaning": "銀のような、明るく光る灰色。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-94285.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "くうこう",
+    "representativeId": 1675,
+    "members": [
+      {
+        "id": 1675,
+        "word": "空港",
+        "meaning": "飛行機が離着陸し、人や荷物を乗せ降ろしする場所。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/wave5-word-1675.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 94289,
+        "word": "くうこう",
+        "meaning": "飛行機が離着陸し、人や荷物を乗せ降ろしする場所。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-94289.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "くさき",
+    "representativeId": 1689,
+    "members": [
+      {
+        "id": 1689,
+        "word": "草木",
+        "meaning": "草や木など、地面に生えている植物。",
+        "level": 1,
+        "genre": "plant",
+        "asset": "assets/shiritori/wave6-word-1689.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 93088,
+        "word": "くさき",
+        "meaning": "草や木など、地面に生えている植物。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1219t-word-93088.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "くも",
+    "representativeId": 1748,
+    "members": [
+      {
+        "id": 1748,
+        "word": "雲",
+        "meaning": "空に浮かぶ、水滴や氷の粒の集まり。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/wave2-b-word-1763.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92619,
+        "word": "くも",
+        "meaning": "空に浮かぶ、水滴や氷の粒の集まり。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-92619.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "ぐんて",
+    "representativeId": 1849,
+    "members": [
+      {
+        "id": 1849,
+        "word": "軍手",
+        "meaning": "作業のときに手を保護するための手袋。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/wave2-b-word-1866.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96718,
+        "word": "ぐんて",
+        "meaning": "作業のときに手を保護するための手袋。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-96718.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "けり",
+    "representativeId": 1951,
+    "members": [
+      {
+        "id": 1951,
+        "word": "蹴り",
+        "meaning": "足で相手や物を蹴ること。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/pv-kick.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96533,
+        "word": "けり",
+        "meaning": "足で相手や物を蹴ること。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-96533.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "けんぱ",
+    "representativeId": 1999,
+    "members": [
+      {
+        "id": 1999,
+        "word": "けんぱ",
+        "meaning": "地面に描いた輪を片足や両足で跳び進む遊び。",
+        "level": 1,
+        "genre": "sport",
+        "asset": "assets/shiritori/wave7-word-1999.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96730,
+        "word": "ケンパ",
+        "meaning": "地面に描いた輪を片足や両足で跳び進む遊び。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219t-word-96730.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "ぺんたて",
+    "representativeId": 5045,
+    "members": [
+      {
+        "id": 5045,
+        "word": "ペン立て",
+        "meaning": "ペンなどを立てて入れる容器。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/wave7r1-word-5045.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97632,
+        "word": "ペンたて",
+        "meaning": "ペンなどを立てて入れる容器。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-97632.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "らくがき",
+    "representativeId": 5793,
+    "members": [
+      {
+        "id": 5793,
+        "word": "落書き",
+        "meaning": "紙や壁などに、思いつくままに書いた絵や文字。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/complete-5892.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95370,
+        "word": "らくがき",
+        "meaning": "紙や壁などに、思いつくままに書いた絵や文字。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-95370.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95371,
+        "word": "楽書",
+        "meaning": "紙や壁などに、思いつくままに書いた絵や文字。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95372,
+        "word": "楽書き",
+        "meaning": "紙や壁などに、思いつくままに書いた絵や文字。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95373,
+        "word": "落書",
+        "meaning": "紙や壁などに、思いつくままに書いた絵や文字。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "うらもん",
+    "representativeId": 12955,
+    "members": [
+      {
+        "id": 12955,
+        "word": "裏門",
+        "meaning": "建物や敷地の裏側にある門。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024h-word-12955.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 93915,
+        "word": "うらもん",
+        "meaning": "建物や敷地の裏側にある門。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-93915.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "かいぞく",
+    "representativeId": 13042,
+    "members": [
+      {
+        "id": 13042,
+        "word": "海賊",
+        "meaning": "海の上で船をおそって物をうばう者。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024h-word-13042.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 94051,
+        "word": "かいぞく",
+        "meaning": "海の上で船をおそって物をうばう者。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-94051.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "きゃくせん",
+    "representativeId": 13110,
+    "members": [
+      {
+        "id": 13110,
+        "word": "客船",
+        "meaning": "人を乗せて運ぶための船。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024h-word-13110.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95634,
+        "word": "きゃくせん",
+        "meaning": "人を乗せて運ぶための船。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-95634.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "きゅうでん",
+    "representativeId": 13120,
+    "members": [
+      {
+        "id": 13120,
+        "word": "宮殿",
+        "meaning": "王や女王などが住む大きく立派な建物。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024h-v2-word-13120.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95643,
+        "word": "きゅうでん",
+        "meaning": "王や女王などが住む大きく立派な建物。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-95643.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "ぎゅうどん",
+    "representativeId": 13161,
+    "members": [
+      {
+        "id": 13161,
+        "word": "牛丼",
+        "meaning": "ごはんに煮た牛肉などをのせた料理。",
+        "level": 1,
+        "genre": "food",
+        "asset": "assets/shiritori/expansion1024h-word-13161.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95665,
+        "word": "ぎゅうどん",
+        "meaning": "ごはんに煮た牛肉などをのせた料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-95665.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "さんぞく",
+    "representativeId": 13271,
+    "members": [
+      {
+        "id": 13271,
+        "word": "山賊",
+        "meaning": "山の中などで旅人の物をうばう者。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024h-word-13271.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 94576,
+        "word": "さんぞく",
+        "meaning": "山の中などで旅人の物をうばう者。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-94576.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "そうこ",
+    "representativeId": 13360,
+    "members": [
+      {
+        "id": 13360,
+        "word": "倉庫",
+        "meaning": "品物などをしまっておく建物。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024h-word-13360.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 93368,
+        "word": "そうこ",
+        "meaning": "品物などをしまっておく建物。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219u-word-93368.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "そっきゅう",
+    "representativeId": 13379,
+    "members": [
+      {
+        "id": 13379,
+        "word": "速球",
+        "meaning": "野球などで投げる速いボール。",
+        "level": 1,
+        "genre": "sport",
+        "asset": "assets/shiritori/expansion1024h-word-13379.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95854,
+        "word": "そっきゅう",
+        "meaning": "野球などで投げる速いボール。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219t-word-95854.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "たいいくかん",
+    "representativeId": 13396,
+    "members": [
+      {
+        "id": 13396,
+        "word": "体育館",
+        "meaning": "体育やスポーツなどをする大きな建物。",
+        "level": 1,
+        "genre": "sport",
+        "asset": "assets/shiritori/expansion1024h-word-13396.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96287,
+        "word": "たいいくかん",
+        "meaning": "体育やスポーツなどをする大きな建物。",
+        "level": 4,
+        "genre": "sport",
+        "asset": "assets/shiritori/general1219u-word-96287.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "だがっき",
+    "representativeId": 13471,
+    "members": [
+      {
+        "id": 13471,
+        "word": "打楽器",
+        "meaning": "たたいたり振ったりして鳴らす楽器。",
+        "level": 1,
+        "genre": "arts",
+        "asset": "assets/shiritori/expansion1024h-word-13471.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 94912,
+        "word": "だがっき",
+        "meaning": "たたいたり振ったりして鳴らす楽器。",
+        "level": 4,
+        "genre": "arts",
+        "asset": "assets/shiritori/general1219u-word-94912.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "ちゃーはん",
+    "representativeId": 13523,
+    "members": [
+      {
+        "id": 13523,
+        "word": "炒飯",
+        "meaning": "ごはんを卵や具などと炒めた料理。",
+        "level": 1,
+        "genre": "food",
+        "asset": "assets/shiritori/expansion1024h-word-13523.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95890,
+        "word": "チャーハン",
+        "meaning": "ごはんを卵や具などと炒めた料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-95890.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "ふんすい",
+    "representativeId": 13875,
+    "members": [
+      {
+        "id": 13875,
+        "word": "噴水",
+        "meaning": "水を上に吹き出させる庭や広場の装置。",
+        "level": 1,
+        "genre": "technology",
+        "asset": "assets/shiritori/expansion1024h-word-13875.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 95238,
+        "word": "ふんすい",
+        "meaning": "水を上に吹き出させる庭や広場の装置。",
+        "level": 4,
+        "genre": "technology",
+        "asset": "assets/shiritori/general1219t-word-95238.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "げこう",
+    "representativeId": 87586,
+    "members": [
+      {
+        "id": 87586,
+        "word": "下校",
+        "meaning": "学校での活動が終わり、家へ帰ること。",
+        "level": 1,
+        "genre": "school",
+        "asset": "assets/shiritori/general1219t-word-87586.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 96733,
+        "word": "げこう",
+        "meaning": "学校での活動が終わり、家へ帰ること。",
+        "level": 4,
+        "genre": "school",
+        "asset": "assets/shiritori/general1218c-word-96733.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "よじ",
+    "representativeId": 87738,
+    "members": [
+      {
+        "id": 87738,
+        "word": "4時",
+        "meaning": "時計の短い針が4を指し長い針が十二を指す時刻。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/eiken-20261101-diagram-g5-w-rj-four-o-clock.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92770,
+        "word": "よじ",
+        "meaning": "時計の短い針が4を指し長い針が十二を指す時刻。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219v-word-92770.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92771,
+        "word": "四時",
+        "meaning": "時計の短い針が4を指し長い針が十二を指す時刻。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "しょくぶつずかん",
+    "representativeId": 90220,
+    "members": [
+      {
+        "id": 90220,
+        "word": "植物図鑑",
+        "meaning": "植物の絵や写真、名前や特徴などを載せた本。",
+        "level": 1,
+        "genre": "plant",
+        "asset": "assets/shiritori/common20261109-word-90220.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 98770,
+        "word": "しょくぶつずかん",
+        "meaning": "植物の絵や写真、名前や特徴などを載せた本。",
+        "level": 4,
+        "genre": "plant",
+        "asset": "assets/shiritori/general1219t-word-98770.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "ちゃおず",
+    "representativeId": 90488,
+    "members": [
+      {
+        "id": 90488,
+        "word": "餃子",
+        "meaning": "小麦粉のうすい皮で肉や野菜などの具を包んだ料理。",
+        "level": 1,
+        "genre": "food",
+        "asset": "assets/shiritori/common20261110-word-90488.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 102707,
+        "word": "チャオズ",
+        "meaning": "小麦粉のうすい皮で肉や野菜などの具を包んだ料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-102707.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "うどんや",
+    "representativeId": 92367,
+    "members": [
+      {
+        "id": 92367,
+        "word": "うどん屋",
+        "meaning": "うどんを作って売ったり、食べさせたりする店。",
+        "level": 1,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-92367.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97006,
+        "word": "うどんや",
+        "meaning": "うどんを作って売ったり、食べさせたりする店。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97007,
+        "word": "饂飩屋",
+        "meaning": "うどんを作って売ったり、食べさせたりする店。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218b-word-97007.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "めんつゆ",
+    "representativeId": 92376,
+    "members": [
+      {
+        "id": 92376,
+        "word": "麺つゆ",
+        "meaning": "そばやうどんなどを、つけたり掛けたりして食べるためのつゆ。",
+        "level": 1,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 97689,
+        "word": "めんつゆ",
+        "meaning": "そばやうどんなどを、つけたり掛けたりして食べるためのつゆ。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219v-word-97689.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97690,
+        "word": "麺汁",
+        "meaning": "そばやうどんなどを、つけたり掛けたりして食べるためのつゆ。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218b-word-97690.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "にたまご",
+    "representativeId": 92385,
+    "members": [
+      {
+        "id": 92385,
+        "word": "煮卵",
+        "meaning": "ゆでた卵を、調味した汁で煮るなどして味を付けた料理。",
+        "level": 1,
+        "genre": "food",
+        "asset": "assets/shiritori/general1217-word-92385.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 97501,
+        "word": "にたまご",
+        "meaning": "ゆでた卵を、調味した汁で煮るなどして味を付けた料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219v-word-97501.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97502,
+        "word": "煮たまご",
+        "meaning": "ゆでた卵を、調味した汁で煮るなどして味を付けた料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97503,
+        "word": "煮玉子",
+        "meaning": "ゆでた卵を、調味した汁で煮るなどして味を付けた料理。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "にくまん",
+    "representativeId": 100147,
+    "members": [
+      {
+        "id": 100147,
+        "word": "肉まん",
+        "meaning": "味を付けた肉などを小麦粉の生地で包み、蒸した食べ物。",
+        "level": 1,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219t-word-100147.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 100402,
+        "word": "にくまん",
+        "meaning": "味を付けた肉などを小麦粉の生地で包み、蒸した食べ物。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 100403,
+        "word": "肉饅",
+        "meaning": "味を付けた肉などを小麦粉の生地で包み、蒸した食べ物。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218b-word-100403.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
+  },
+  {
+    "reading": "あまぐ",
+    "representativeId": 103,
+    "members": [
+      {
+        "id": 103,
+        "word": "雨具",
+        "meaning": "雨の日に使うかさやレインコート。",
+        "level": 2,
+        "genre": "daily",
+        "asset": "assets/shiritori/common-word-103.png",
+        "imageMode": "asset",
+        "sourceStatus": null
+      },
+      {
+        "id": 92811,
+        "word": "あまぐ",
+        "meaning": "雨の日に使うかさやレインコート。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-92811.png",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition",
+    "note": "同じ読みと同一の具体的説明を確認。表記差を論理統合し、元のレベル・ジャンル条件と画像参照を維持。出典IDの新規照合なし。"
   }
 ];
 if (typeof module !== 'undefined') module.exports = reviewedSpellingGroups;

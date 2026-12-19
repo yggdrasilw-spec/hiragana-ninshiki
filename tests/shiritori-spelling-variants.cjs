@@ -83,7 +83,8 @@ for (const group of editorial) {
     assert.deepEqual(alone.meaningLevels, [member.level]);
     assert.deepEqual(alone.genres, [member.genre]);
     const expected = primaryAsset?.asset
-      ? {...raw.imagequeries[index],asset:primaryAsset.asset,mode:'asset',credit:'AI生成イラスト'}
+      ? {...raw.imagequeries[index],asset:primaryAsset.asset,mode:'asset',credit:group.members.filter(m=>m.asset)
+          .sort((a,b)=>a.id-b.id)[0].credit ?? raw.imagequeries.find(q=>q.asset===primaryAsset.asset)?.credit}
       : raw.imagequeries[index];
     assert.deepEqual(alone.imagequeries, [expected]);
   }
@@ -95,7 +96,9 @@ for (const group of editorial) {
   }
   assert.deepEqual(raw, original);
   const exactMember = raw.words.findIndex((word,i)=>word===chosen.word && raw.meanings[i]===chosen.meaning);
-  for (const stale of group.displayOnly ? ['meaning','grade','source'] : ['meaning','grade']) {
+  const staleCases = group.reviewBasis === 'same-reading-identical-definition'
+    ? ['meaning','grade'] : group.displayOnly ? ['meaning','grade','source'] : ['meaning','grade'];
+  for (const stale of staleCases) {
     const changed = structuredClone(raw);
     if (stale === 'meaning') changed.meanings[exactMember] += '改稿';
     if (stale === 'grade') changed.meaningLevels[exactMember] += 1;
@@ -132,6 +135,36 @@ for (const pictureIds of [[], [96918], [92347], [92347, 96918]]) {
     assert.deepEqual(current,original);
   }
 }
+// Same-reading, identical-definition reviews stay integrated without images and
+// always display the lowest-ID configured image, regardless of row order.
+const reviewedMulti = editorial.find(group => group.reviewBasis === 'same-reading-identical-definition'
+  && group.members.filter(member => member.asset).length > 1);
+assert.ok(reviewedMulti);
+const reviewedMultiRaw = editorialRows.get(reviewedMulti.reading);
+for (const pictureIds of [[], [Math.max(...reviewedMulti.members.filter(m=>m.asset).map(m=>m.id))],
+  reviewedMulti.members.filter(m=>m.asset).map(m=>m.id)]) {
+  const raw = structuredClone(reviewedMultiRaw);
+  const memberIndices = new Map(reviewedMulti.members.map(member => [member.id,
+    raw.words.findIndex((word,i)=>word===member.word && raw.meanings[i]===member.meaning)]));
+  for (const [id,index] of memberIndices) {
+    const member=reviewedMulti.members.find(m=>m.id===id), assigned=pictureIds.includes(id);
+    raw.imagequeries[index]={...raw.imagequeries[index],asset:assigned?'assets/shiritori/fixture-'+id+'.png':null,
+      mode:assigned?'asset':'none',credit:assigned?'fixture-credit':null};
+  }
+  for (const current of [raw,vocab.project(raw,raw.words.map((_,i)=>i).reverse())]) {
+    const original=structuredClone(current), view=vocab.collapseVariants(current);
+    const target=reviewedMulti.members[0].meaning;
+    assert.equal(view.meanings.filter(m=>m===target).length,1,reviewedMulti.reading);
+    const i=view.meanings.indexOf(target);
+    const expectedId=pictureIds.length?Math.min(...pictureIds):null;
+    assert.equal(view.imagequeries[i].asset,expectedId===null?null:'assets/shiritori/fixture-'+expectedId+'.png');
+    assert.deepEqual(view.comparisonImages?.[i]||[],[]);
+    const chosen=reviewedMulti.members.find(m=>m.word===view.words[i]&&m.meaning===view.meanings[i]);
+    assert.equal(view.meaningLevels[i],chosen.level);assert.equal(view.genres[i],chosen.genre);
+    assert.deepEqual(current,original);
+  }
+}
+
 const riverRaw = editorialRows.get('かわ');
 const river = vocab.collapseVariants(riverRaw);
 assert.deepEqual(river.words, ['川', '皮', '革', 'かわ']);
