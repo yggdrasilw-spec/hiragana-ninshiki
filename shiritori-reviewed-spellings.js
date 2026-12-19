@@ -2180,6 +2180,428 @@ const reviewedSpellingGroups =
       "url": "https://kotobank.jp/word/%E5%9B%9B%E5%AD%A3-72528"
     },
     "note": "春夏秋冬の四つの季節。既存図は四季の風景を描き分けている。式と区別した。"
+  },
+  {
+    "reading": "あきばこ",
+    "representativeId": 92347,
+    "members": [
+      {
+        "id": 92347,
+        "word": "空き箱",
+        "meaning": "中身を取り出して、空になった箱。",
+        "level": 1,
+        "asset": "assets/shiritori/general1217-word-92347.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "5d2d9d2a4ec28836e5bcb6b0a65883c158f540e876ac3562853e2c23a3797cf2"
+      },
+      {
+        "id": 96917,
+        "word": "あきばこ",
+        "meaning": "中身を取り出して、空になった箱。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96918,
+        "word": "空箱",
+        "meaning": "中身を取り出して、空になった箱。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "EDRDG JMdict 単一語義 1676220 / 既存画像の個別確認",
+      "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1676220"
+    },
+    "note": "ふたの開いた空箱で、中身がないことが見える。"
+  },
+  {
+    "reading": "うんどうぐつ",
+    "representativeId": 92278,
+    "members": [
+      {
+        "id": 92278,
+        "word": "運動靴",
+        "meaning": "走ったり運動したりしやすいように作った靴。",
+        "level": 1,
+        "asset": "assets/shiritori/general1217-word-92278.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "f45f24694acf8a62b40811a01370f9a519688113070bd2d1743f109e5ebfda68"
+      },
+      {
+        "id": 98261,
+        "word": "うんどうぐつ",
+        "meaning": "走ったり運動したりしやすいように作った靴。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "EDRDG JMdict 単一語義 1651390 / 既存画像の個別確認",
+      "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1651390"
+    },
+    "note": "靴ひもと運動用の靴底を持つスニーカー。"
+  },
+  {
+    "reading": "おもちゃばこ",
+    "representativeId": 92413,
+    "members": [
+      {
+        "id": 92413,
+        "word": "おもちゃ箱",
+        "meaning": "おもちゃをまとめて入れておく箱。",
+        "level": 1,
+        "asset": "assets/shiritori/general1217-word-92413.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "11d5f43b9f11dbb6b6eb8a2bbf04c1e04e21f95b4ebba7ce5ec272cb848cbf8d"
+      },
+      {
+        "id": 98275,
+        "word": "おもちゃばこ",
+        "meaning": "おもちゃをまとめて入れておく箱。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98276,
+        "word": "オモチャ箱",
+        "meaning": "おもちゃをまとめて入れておく箱。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98277,
+        "word": "玩具箱",
+        "meaning": "おもちゃをまとめて入れておく箱。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "EDRDG JMdict 単一語義 2831506 / 既存画像の個別確認",
+      "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2831506"
+    },
+    "note": "箱に片付けたぬいぐるみ、車、ブロックを確認。"
+  },
+  {
+    "reading": "おりたたみがさ",
+    "representativeId": 92340,
+    "members": [
+      {
+        "id": 92340,
+        "word": "折りたたみ傘",
+        "meaning": "骨や柄を折り畳んで、小さく持ち運べる傘。",
+        "level": 1,
+        "asset": "assets/shiritori/general1217-word-92340.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "a8605ff12fde89d671f130c87bf9edac7a3936a04eab03abcbc324d7503b3b5a"
+      },
+      {
+        "id": 98581,
+        "word": "おりたたみがさ",
+        "meaning": "骨や柄を折り畳んで、小さく持ち運べる傘。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98582,
+        "word": "おりたたみ傘",
+        "meaning": "骨や柄を折り畳んで、小さく持ち運べる傘。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98583,
+        "word": "折たたみ傘",
+        "meaning": "骨や柄を折り畳んで、小さく持ち運べる傘。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98584,
+        "word": "折り畳み傘",
+        "meaning": "骨や柄を折り畳んで、小さく持ち運べる傘。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98585,
+        "word": "折畳み傘",
+        "meaning": "骨や柄を折り畳んで、小さく持ち運べる傘。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 98586,
+        "word": "折畳傘",
+        "meaning": "骨や柄を折り畳んで、小さく持ち運べる傘。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "EDRDG JMdict 単一語義 2714020 / 既存画像の個別確認",
+      "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2714020"
+    },
+    "note": "短く折り畳んだ傘と収納袋を確認。"
+  },
+  {
+    "reading": "かけぶとん",
+    "representativeId": 92290,
+    "members": [
+      {
+        "id": 92290,
+        "word": "掛け布団",
+        "meaning": "寝るときに体の上に掛ける布団。",
+        "level": 1,
+        "asset": "assets/shiritori/general1217-word-92290.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "da748732c2da1bd210d2dcc94292b433032b39ce6b03c0cc7ae1f016defc8ad7"
+      },
+      {
+        "id": 97861,
+        "word": "かけぶとん",
+        "meaning": "寝るときに体の上に掛ける布団。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97862,
+        "word": "かけ布団",
+        "meaning": "寝るときに体の上に掛ける布団。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97863,
+        "word": "掛けぶとん",
+        "meaning": "寝るときに体の上に掛ける布団。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97864,
+        "word": "掛け蒲団",
+        "meaning": "寝るときに体の上に掛ける布団。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97865,
+        "word": "掛布団",
+        "meaning": "寝るときに体の上に掛ける布団。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97866,
+        "word": "掛蒲団",
+        "meaning": "寝るときに体の上に掛ける布団。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "EDRDG JMdict 単一語義 1590140 / 既存画像の個別確認",
+      "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1590140"
+    },
+    "note": "寝ている人の体の上に掛かった布団を確認。"
+  },
+  {
+    "reading": "きばこ",
+    "representativeId": 92356,
+    "members": [
+      {
+        "id": 92356,
+        "word": "木箱",
+        "meaning": "木の板などで作った箱。",
+        "level": 1,
+        "asset": "assets/shiritori/general1217-word-92356.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "f35daf139261eb01c56476653eb1f0cf1f5c6783a7545123436e878359952c42"
+      },
+      {
+        "id": 96699,
+        "word": "きばこ",
+        "meaning": "木の板などで作った箱。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "EDRDG JMdict 単一語義 1534830 / 既存画像の個別確認",
+      "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1534830"
+    },
+    "note": "板を組み上げた木箱で、材質と箱の形が確認できる。"
+  },
+  {
+    "reading": "せんたくはんがー",
+    "representativeId": 92331,
+    "members": [
+      {
+        "id": 92331,
+        "word": "洗濯ハンガー",
+        "meaning": "洗った衣類を掛けて干すためのハンガー。",
+        "level": 1,
+        "asset": "assets/shiritori/general1217-word-92331.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "d0d7115a6d871d2b623576b9f2aead09de542d5587328b5f231416425a565760"
+      },
+      {
+        "id": 98779,
+        "word": "せんたくハンガー",
+        "meaning": "洗った衣類を掛けて干すためのハンガー。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "EDRDG JMdict 単一語義 2854029 / 既存画像の個別確認",
+      "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2854029"
+    },
+    "note": "衣類を干す洗濯用ハンガーと、そこに留めた衣類を確認。"
+  },
+  {
+    "reading": "せんたくもの",
+    "representativeId": 92324,
+    "members": [
+      {
+        "id": 92324,
+        "word": "洗濯物",
+        "meaning": "洗う衣類や、洗って干す衣類など。",
+        "level": 1,
+        "asset": "assets/shiritori/general1217-word-92324.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "8cf29559878f3885d5bb729b0d9246a6bcf589fd483c121cfbaaad8494494b7a"
+      },
+      {
+        "id": 96281,
+        "word": "せんたくもの",
+        "meaning": "洗う衣類や、洗って干す衣類など。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96282,
+        "word": "洗濯もの",
+        "meaning": "洗う衣類や、洗って干す衣類など。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96283,
+        "word": "洗濯もん",
+        "meaning": "洗う衣類や、洗って干す衣類など。",
+        "level": 4,
+        "asset": null,
+        "genre": "daily",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "EDRDG JMdict 単一語義 1391020 / 既存画像の個別確認",
+      "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1391020"
+    },
+    "note": "洗濯かごに集められた複数の衣類を確認。"
   }
 ];
 if (typeof module !== 'undefined') module.exports = reviewedSpellingGroups;
