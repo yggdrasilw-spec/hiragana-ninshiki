@@ -1,0 +1,234 @@
+"""Read-only duplicate-sense planning for shiritori image generation."""
+import argparse
+from collections import Counter, defaultdict
+import csv
+import hashlib
+import json
+from pathlib import Path
+import re
+import unicodedata
+
+from shiritori_manifest import read_manifest
+
+
+ROOT = Path(__file__).resolve().parents[1]
+ASSET_PREFIX = "assets/shiritori/"
+GENERATED_CREDIT = "AI生成イラスト"
+
+
+def reading_key(value):
+    value = unicodedata.normalize("NFKC", value)
+    return "".join(chr(ord(c) - 96) if "ァ" <= c <= "ヶ" else c
+                   for c in value if not c.isspace()).lower()
+
+
+def sense_key(row):
+    return reading_key(row["reading"]), unicodedata.normalize("NFC", row["meaning"].strip())
+
+
+def identity(row):
+    return tuple(row[key] for key in ("reading", "word", "meaning"))
+
+
+def load_json(path):
+    return json.loads(path.read_bytes())
+
+
+class ImagePlan:
+    """Use stable 1-based dictionary row numbers. Never update dictionary or assets."""
+
+    def __init__(self, root, rows, manifest=None):
+        self.root = root
+        self.rows = rows
+        self.manifest = manifest
+        self.inventory = None
+        self.asset_index = None
+        self.metadata = {}
+        self.groups = defaultdict(list)
+        self.delivered = set()
+        for row_id, row in enumerate(rows, 1):
+            self.groups[sense_key(row)].append(row_id)
+
+    def row(self, row_id):
+        if not 1 <= row_id <= len(self.rows):
+            raise ValueError(f"Unknown stable vocabulary ID: {row_id}")
+        return self.rows[row_id - 1]
+
+    def load_delivery(self, ids):
+        needed = {self.row(i)["reading"] for i in ids} - self.delivered
+        if not needed:
+            return
+        base = self.root / "data/shiritori-delivery"
+        index_path = base / "index.json"
+        if not index_path.is_file():
+            return
+        index = load_json(index_path)
+        # A published delivery snapshot is only valid for its source dictionary.
+        csv_bytes = (self.root / "whitelist.csv").read_bytes().replace(b"\r\n", b"\n")
+        if index["sourceSha256"] != hashlib.sha256(csv_bytes).hexdigest():
+            return
+        chunks = {i for reading, _, i in index["readings"] if reading in needed}
+        for i in sorted(chunks):
+            for group in load_json(base / index["chunks"][i]["file"]):
+                reading = group["reading"]
+                if reading not in needed:
+                    continue
+                for j, word in enumerate(group["words"]):
+                    key = (reading, word, group["meanings"][j])
+                    q = group["imagequeries"][j]
+                    named = (group.get("namedSenses") or [None] * len(group["words"]))[j]
+                    self.metadata[key] = (group["meaningLevels"][j], group["genres"][j], q.get("source"), named)
+        self.delivered.update(needed)
+
+    def matching_ids(self, row_id):
+        return self.groups[sense_key(self.row(row_id))]
+
+    def group_reason(self, ids):
+        rows = [self.row(i) for i in ids]
+        reading, meaning = sense_key(rows[0])
+        words = {r["word"] for r in rows}
+        if len(words) < 2 or not re.fullmatch(r"[ぁ-ゖー]+", reading):
+            return "duplicate-or-non-kana-record"
+        if len(meaning) < 12 or re.search(r"未確定|要確認|不明|特殊な読み|古い時代や用法|のことです[。]?$", meaning):
+            return "ambiguous-explanation"
+        metadata = [self.metadata.get(identity(r)) for r in rows]
+        if any(item is None for item in metadata):
+            return "unverified-delivery"
+        if len({r["level"] for r in rows}) != 1 or len({m[0] for m in metadata}) != 1:
+            return "grade-conflict"
+        if len({m[1] for m in metadata}) != 1 or any(m[3] is True for m in metadata):
+            return "category-or-named-sense"
+        if any((m[2] or {}).get("reviewStatus", "").endswith("provisional") for m in metadata):
+            return "provisional-source"
+        if len({json.dumps(m[2], sort_keys=True) for m in metadata}) != 1:
+            return "source-conflict"
+        kana_spellings = {w for w in words if reading_key(w) == reading}
+        source = metadata[0][2] or {}
+        jmdict = source.get("jmdictIds") or []
+        has_stable_source = (bool(re.fullmatch(r"wnja-\d{8}-[nvars]", source.get("synset") or ""))
+                             or (len(jmdict) == 1 and jmdict[0].isdigit()))
+        if not has_stable_source and (not kana_spellings or len(words - kana_spellings) > 1):
+            return "unconfirmed-spelling-equivalence"
+        if any(row["image_mode"] == "none" for row in rows):
+            return "explicit-image-policy"
+        return None
+
+    def reviewed_asset(self, row_id):
+        if self.asset_index is None:
+            if self.manifest is None:
+                self.manifest = read_manifest(self.root / ASSET_PREFIX / "manifest.json")
+            self.asset_index = {ASSET_PREFIX + a["file"]: a for a in self.manifest["assets"]}
+            self.inventory = {r["key"]: r for r in load_json(
+                self.root / "data/image-coverage/r2-assets.json")["entries"]}
+        row = self.row(row_id)
+        key = row["image_asset"]
+        asset = self.asset_index.get(key, {})
+        record = self.inventory.get(key, {})
+        sha = asset.get("sha256") or ""
+        return (
+            row["image_mode"] == "asset"
+            and row["image_credit"] == asset.get("credit") == GENERATED_CREDIT
+            and asset.get("status") == "reviewed" and bool(asset.get("review"))
+            and bool(asset.get("sourceSheet")) and bool(asset.get("cropValidation"))
+            and bool(re.fullmatch(r"[0-9a-f]{64}", sha))
+            and record.get("bucket") == "shiritori-images" and record.get("sha256") == sha
+            and identity(row) == (asset.get("reading"), asset.get("word"), asset.get("meaning"))
+            and any(alias.get("id") == row_id and identity(row) ==
+                    (alias.get("reading"), alias.get("word"), alias.get("meaning"))
+                    for alias in asset.get("aliases", []))
+        )
+
+    def decisions(self, ids, reserved_keys=()):
+        ids = list(dict.fromkeys(ids))
+        reservations = set(reserved_keys)
+        groups = {i: self.matching_ids(i) for i in ids}
+        self.load_delivery(i for group in groups.values() if len(group) > 1 for i in group)
+        return [self.decision(i, groups[i], reservations) for i in ids]
+
+    def decision(self, row_id, ids, reservations):
+        row = self.row(row_id)
+        base = {"id": row_id, "groupIds": ids}
+        if row["image_asset"]:
+            return {**base, "action": "existing", "reason": "already-assigned"}
+        if sense_key(row) in reservations:
+            return {**base, "action": "hold", "reason": "previously-reserved"}
+        assets = {self.row(i)["image_asset"] for i in ids} - {""}
+        credits = {self.row(i)["image_credit"] for i in ids if self.row(i)["image_asset"]}
+        if len(assets) > 1 or len(credits) > 1:
+            return {**base, "action": "hold", "reason": "image-conflict"}
+        if len(ids) > 1:
+            reason = self.group_reason(ids)
+            if reason:
+                return {**base, "action": "hold", "reason": reason}
+        if assets:
+            source_id = next((i for i in ids if self.row(i)["image_asset"] and self.reviewed_asset(i)), None)
+            if source_id is None:
+                return {**base, "action": "hold", "reason": "unverified-image-provenance"}
+            return {**base, "action": "reuse", "sourceId": source_id, "asset": self.row(source_id)["image_asset"]}
+        representative = ids[0]
+        if row_id != representative:
+            return {**base, "action": "hold", "reason": "use-group-representative", "representativeId": representative}
+        return {**base, "action": "generate"}
+
+
+def plan_ids(path, policy):
+    items = load_json(path)
+    if isinstance(items, dict):
+        items = items["items"]
+    ids = []
+    for item in items:
+        row_id = int(item["id"])
+        row = policy.row(row_id)
+        if any(key in item and item[key] != row[key] for key in ("reading", "word", "meaning")):
+            raise ValueError(f"Stale dictionary row in {path}: {row_id}")
+        ids.append(row_id)
+    if len(ids) != len(set(ids)):
+        raise ValueError(f"Duplicate stable ID in {path}")
+    return ids
+
+
+
+def reservation_keys(path, policy):
+    records = load_json(path)
+    if isinstance(records, dict):
+        records = records["items"]
+    for record in records:
+        if record.get("reading") and record.get("meaning"):
+            yield sense_key(record)
+        else:
+            yield sense_key(policy.row(int(record["id"])))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--plan", type=Path, help="Proposed plan JSON or array of stable-ID entry objects")
+    parser.add_argument("--ids", type=int, nargs="+", default=[])
+    parser.add_argument("--reserved", type=Path, action="append", default=[],
+                        help="Prior generation plan or held/reserved array; may be repeated")
+    parser.add_argument("--require-generated", action="store_true",
+                        help="Exit nonzero unless every requested entry may generate")
+    args = parser.parse_args()
+    with (ROOT / "whitelist.csv").open(encoding="utf-8-sig", newline="") as stream:
+        policy = ImagePlan(ROOT, list(csv.DictReader(stream)))
+    ids = args.ids + (plan_ids(args.plan, policy) if args.plan else [])
+    scoped = bool(args.ids or args.plan)
+    if not scoped:
+        ids = [i for group in policy.groups.values() if len(group) > 1 for i in group]
+    previous = {key for p in args.reserved for key in reservation_keys(p, policy)}
+    decisions = policy.decisions(ids, previous)
+    report = {
+        "groups": len({tuple(d["groupIds"]) for d in decisions if len(d["groupIds"]) > 1}),
+        "actions": dict(Counter(d["action"] for d in decisions)),
+        "holdReasons": dict(Counter(d["reason"] for d in decisions if d["action"] == "hold")),
+    }
+    if scoped:
+        report["decisions"] = decisions
+    print(json.dumps(report, ensure_ascii=True, indent=2))
+    if args.require_generated and (not scoped or not decisions or len(decisions) != len(ids)
+                                   or any(d["action"] != "generate" for d in decisions)):
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

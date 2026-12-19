@@ -14,6 +14,7 @@
 
 `assets/shiritori/manifest.json` は画像ファイル名からプロンプトIDを引く索引です。出典・確認結果・コマ番号などは `assets/shiritori/manifest-data/assets-*.json` にあります。プロンプト全文は文面のSHA-256をIDとして `manifest-data/prompts-*.json` に一度だけ保存します。
 
+- 新規画像は送信前に表記違いの重複を確認します。[画像計画と登録の手順](docs/shiritori-image-variant-planning.md) を参照してください。
 - 画像バッチの登録は `python scripts/import-shiritori-assets.py <バッチCSV>` を使います。個別の修正スクリプトでは `scripts/shiritori_manifest.py` の `read_manifest` で旧形式と同じ台帳を読み、`write_manifest` で索引と分割ファイルをまとめて更新します。
 - 更新は同じ作業ツリーで一件ずつ行い、索引と `manifest-data/` の追加・削除を同じコミットに入れます。別の画像バッチと重なった場合は、先に登録された台帳を読み直してから変更を適用します。
 - 旧形式のJSONが必要な場合は `python scripts/shiritori_manifest.py export --output <作業用JSON>` で書き出せます。書き出し先はGitの管理対象から外します。

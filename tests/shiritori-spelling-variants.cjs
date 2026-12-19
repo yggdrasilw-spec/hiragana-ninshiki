@@ -1,0 +1,80 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vocab = require('../shiritori-vocabulary.js');
+const base = path.join(__dirname, '../data/shiritori-delivery');
+const read = file => JSON.parse(fs.readFileSync(path.join(base, file), 'utf8'));
+const index = read('index.json');
+const counts = {};
+let hydrangea;
+let bridge;
+const examples = new Map();
+
+for (const chunk of index.chunks) {
+  for (const row of read(chunk.file)) {
+    for (const decision of vocab.variantDecisions(row)) {
+      const label = decision.reason || 'compatible';
+      counts[label] = (counts[label] || 0) + 1;
+    }
+    if (row.reading === 'あじさい') hydrangea = row;
+    if (row.reading === 'はし') bridge = row;
+    if (['あき','あいす','あめ'].includes(row.reading)) examples.set(row.reading, row);
+  }
+}
+const untouched = JSON.stringify(hydrangea);
+const result = vocab.collapseVariants(hydrangea);
+assert.deepEqual(result.words, ['紫陽花', 'あじさい']);
+assert.deepEqual(result.spellings, [['アジサイ'], []]);
+assert.equal(result.imagequeries[0].asset, 'assets/shiritori/common-word-49.png');
+assert.equal(hydrangea.imagequeries[1].asset, 'assets/shiritori/general1219v-word-96935.png');
+assert.equal(JSON.stringify(hydrangea), untouched);
+assert.deepEqual(vocab.project(result, [0]).spellings, [['アジサイ']]);
+assert.strictEqual(vocab.collapseVariants(result), result);
+assert.strictEqual(vocab.collapseVariants(bridge), bridge);
+assert.ok(bridge.words.includes('橋') && bridge.words.includes('箸'));
+const autumn = vocab.collapseVariants(examples.get('あき'));
+const season = autumn.words.indexOf('秋');
+assert.deepEqual(autumn.spellings[season], ['あき']);
+assert.equal(autumn.meaningLevels[season], 1);
+assert.equal(autumn.imagequeries[season].asset, 'assets/shiritori/wave2-a-word-19.png');
+assert.ok(autumn.words.includes('明き'));
+assert.equal(autumn.meanings.filter(m => m === 'なつがおわってすずしくなるきせつ').length, 1);
+const ice = vocab.collapseVariants(examples.get('あいす'));
+assert.deepEqual(ice.words, ['アイス', 'Ice']);
+assert.deepEqual(ice.genres, ['food', 'fiction']);
+const rain = vocab.collapseVariants(examples.get('あめ'));
+assert.deepEqual(rain.words, ['雨', '飴', '雨']);
+assert.deepEqual(rain.genres, ['nature', 'food', 'entertainment']);
+assert.equal(read('japan-places/index.json').coreSha256, index.sourceSha256);
+
+
+const normal = {
+  reading: 'らっこ',
+  words: ['海獺', 'ラッコ', 'らっこ'],
+  meanings: ['水に浮かんで貝などを食べる海の動物。', '水に浮かんで貝などを食べる海の動物。', '別の説明として残す。'],
+  meaningLevels: [3, 3, 4],
+  genres: ['animal', 'animal', 'other'],
+  imagequeries: [
+    {asset: null, mode: 'fallback'},
+    {asset: 'assets/shiritori/example.png', mode: 'asset', credit: 'AI生成イラスト'},
+    {asset: null, mode: 'fallback'},
+  ],
+};
+assert.deepEqual(vocab.collapseVariants(normal).words, ['ラッコ', 'らっこ']);
+assert.deepEqual(vocab.collapseVariants(normal).spellings, [['海獺'], []]);
+
+for (const [reason, change] of [
+  ['grade-conflict', r => { r.meaningLevels[1] = 2; }],
+  ['image-conflict', r => { r.imagequeries[0].asset = 'assets/shiritori/another.png'; }],
+  ['source-conflict', r => { r.imagequeries[0].source = {url: 'https://example.org/source'}; }],
+  ['provisional-source', r => { r.imagequeries[0].source = {reviewStatus: 'source-checked-provisional'}; }],
+  ['category-or-named-sense', r => { r.genres[1] = 'plant'; }],
+  ['ambiguous-explanation', r => { r.meanings[0] = r.meanings[1] = '動物。'; }],
+  ['duplicate-or-non-kana-record', r => { r.words[0] = r.words[1]; }],
+]) {
+  const fixture = structuredClone(normal);
+  change(fixture);
+  assert.equal(vocab.variantDecisions(fixture)[0].reason, reason);
+  assert.strictEqual(vocab.collapseVariants(fixture), fixture);
+}
+console.log(JSON.stringify({passed: true, groups: counts}));

@@ -1,0 +1,193 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const http = require('node:http');
+const {chromium} = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
+
+const root = path.resolve(process.env.SHIRITORI_ROOT || path.join(__dirname, '..'));
+const production = process.env.SHIRITORI_SITE;
+const worker = 'https://shiritori-images.yggdrasil-learning.workers.dev/';
+const types = {'.html':'text/html; charset=utf-8', '.js':'text/javascript',
+  '.mjs':'text/javascript', '.json':'application/json', '.css':'text/css', '.csv':'text/csv'};
+const server = http.createServer((req, res) => {
+  const file = path.resolve(root, '.' + new URL(req.url, 'http://localhost').pathname);
+  if (!file.startsWith(root + path.sep) || !fs.existsSync(file) || !fs.statSync(file).isFile()) {
+    res.writeHead(404).end();
+    return;
+  }
+  res.setHeader('Content-Type', types[path.extname(file)] || 'application/octet-stream');
+  fs.createReadStream(file).pipe(res);
+});
+
+async function check(page, origin, mobile) {
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.route('**/*', route => {
+    const url = route.request().url();
+    return url.startsWith(origin + '/') || url.startsWith(worker)
+      ? route.continue() : route.fulfill({contentType: 'application/json', body: '{}'});
+  });
+  await page.goto(origin + '/shiritori.html');
+  await page.waitForFunction(() => ST.wlLoaded);
+  if (await page.locator('#noticeStart').isVisible()) await page.locator('#noticeStart').click();
+  await page.evaluate(() => {
+    document.getElementById('titleScreen')?.remove();
+    showPage('game');
+    ST.level = 1;
+    ST.voice = false;
+    ST.skipLinkAnimation = true;
+    switchIn('kbd');
+    // Keep the actual input, linking, state, rendering and report handlers.
+    cpuTurn = async () => { ST.cpuBusy = false; updateWordBox(ST.currentInput); };
+  });
+  if (mobile) await page.locator('#mobTabCenter').click();
+
+  const input = page.locator('#kbdInput');
+  await input.fill('紫陽花');
+  await input.press('Enter');
+  await page.waitForFunction(() => !ST.cpuBusy);
+  assert.equal(await page.evaluate(() => ST.history.length), 0);
+
+  await page.evaluate(() => { ST.tail = 'か'; });
+  await input.fill('アジサイ');
+  await input.press('Enter');
+  await page.waitForFunction(() => !ST.cpuBusy);
+  assert.equal(await page.evaluate(() => ST.history.length), 0);
+
+  await page.evaluate(() => { ST.tail = 'あ'; });
+  await input.fill('アジサイ');
+  await input.press('Enter');
+  await page.waitForFunction(() => ST.used.has('あじさい') && !ST.cpuBusy);
+  assert.equal(await page.evaluate(() => ST.tail), 'い');
+  const record = await page.evaluate(() => ({words: ST.history[0].words, reading: ST.history[0].reading}));
+  assert.deepEqual(record, {words: ['紫陽花'], reading: 'あじさい'});
+
+  if (mobile) await page.locator('#mobTabRight').click();
+  await page.locator('.det-spellings').waitFor();
+  assert.match(await page.locator('.det-spellings').innerText(), /アジサイ/);
+  assert.equal(await page.locator('#detNext').count(), 0);
+  await page.waitForFunction(() => {
+    const img = document.querySelector('#detImgBox .img-main');
+    return img?.src.includes('/common-word-49.png') && img.complete && img.naturalWidth === 256;
+  });
+  await page.locator('#detReport').click();
+  assert.equal(await page.locator('#reportWord').inputValue(), '紫陽花');
+  await page.locator('#reportClose').click();
+
+  if (mobile) await page.locator('#mobTabCenter').click();
+  await input.fill('あじさい');
+  await input.press('Enter');
+  await page.waitForFunction(() => document.getElementById('scMain').textContent.includes('もうつかえません'));
+  assert.deepEqual(await page.evaluate(() => [...ST.used]), ['あじさい']);
+
+  await input.fill('いす');
+  await input.press('Enter');
+  await page.waitForFunction(() => ST.used.has('いす') && !ST.cpuBusy);
+  assert.equal(await page.evaluate(() => ST.tail), 'す');
+
+  await page.evaluate(async () => {
+    const raw = await dictionary.reading('あじさい');
+    window.testSourceHydrangeas = raw.words.slice();
+    showDetail('はし', await dictionary.reading('はし'));
+  });
+  if (mobile) await page.locator('#mobTabRight').click();
+  assert.deepEqual(await page.evaluate(() => window.testSourceHydrangeas), ['紫陽花', 'アジサイ', 'あじさい']);
+  assert.equal(await page.locator('.det-word').innerText(), '箸');
+  await page.locator('#detNext').click();
+  assert.equal(await page.locator('.det-word').innerText(), '橋');
+  assert.deepEqual(errors, []);
+
+  await page.evaluate(() => showPage('settings'));
+  await page.locator('#japanPlacePack').check();
+  await page.waitForFunction(() => ST.japanPlaces && !ST.packBusy);
+  await page.reload();
+  await page.waitForFunction(() => ST.wlLoaded && ST.japanPlaces);
+  if (await page.locator('#noticeStart').isVisible()) await page.locator('#noticeStart').click();
+  await page.evaluate(() => {
+    document.getElementById('titleScreen')?.remove();
+    ST.voice = false;
+    ST.level = 5;
+    showPage('game');
+  });
+  if (mobile) await page.locator('#mobTabRight').click();
+  const version = await page.evaluate(() => [dictionary.core.manifest.sourceSha256, dictionary.extra.manifest.coreSha256]);
+  assert.ok(version[0] && version[0] === version[1]);
+
+  async function details(reading) {
+    return page.evaluate(async r => {
+      const row = rowForLevel(await dictionary.reading(r));
+      await showDetail(r, row);
+      return row.words.map((word, i) => ({
+        word, meaning: row.meanings[i], genre: row.genres[i], level: row.meaningLevels[i],
+        asset: row.imagequeries[i].asset, aliases: row.spellings?.[i] || [],
+      }));
+    }, reading);
+  }
+  const homophones = await details('はし');
+  assert.match(homophones.find(x => x.word === '箸').asset, /wave4-word-4408/);
+  assert.match(homophones.find(x => x.word === '橋').asset, /hashi\.png/);
+  const station = homophones.findIndex(x => x.word === '波子');
+  assert.equal(homophones[station].genre, 'japanPlace');
+  assert.match(homophones[station].meaning, /島根県.*鉄道の駅/);
+  for (let i = 0; i < station; i++) await page.locator('#detNext').click();
+  assert.equal(await page.locator('.det-word').innerText(), '波子');
+
+  const autumn = await details('あき');
+  const season = autumn.filter(x => x.meaning === 'なつがおわってすずしくなるきせつ');
+  assert.deepEqual(season.map(x => [x.word, x.level, x.asset, x.aliases]), [
+    ['秋', 1, 'assets/shiritori/wave2-a-word-19.png', ['あき']],
+  ]);
+  assert.ok(autumn.some(x => x.word === '明き' && x.meaning.includes('スペース')));
+  assert.equal(await page.locator('.det-word').innerText(), '秋');
+  await page.waitForFunction(() => {
+    const img = document.querySelector('#detImgBox .img-main');
+    return img?.src.includes('/wave2-a-word-19.png') && img.complete && img.naturalWidth === 256;
+  });
+
+  const ice = await details('あいす');
+  assert.deepEqual(ice.map(x => [x.word, x.genre]), [['アイス', 'food'], ['Ice', 'fiction']]);
+  await page.locator('#detNext').click();
+  assert.match(await page.locator('.det-summary').innerText(), /漫画作品/);
+  const rain = await details('あめ');
+  assert.deepEqual(rain.map(x => [x.word, x.genre]), [['雨', 'nature'], ['飴', 'food'], ['雨', 'entertainment']]);
+  assert.notEqual(rain[0].asset, rain[1].asset);
+  await page.locator('#detPrev').click();
+  assert.match(await page.locator('.det-summary').innerText(), /音楽作品/);
+
+  // The raw image catalog must still reach the original alternate image by ID.
+  await page.goto(origin + '/shiritori-image-review.html');
+  await page.locator('#message').filter({hasText: '準備できました'}).waitFor();
+  await page.locator('#scope').selectOption('all');
+  await page.locator('#sort').selectOption('dictionary');
+  await page.locator('#search').fill('アジサイ あじさい');
+  let found = false;
+  for (let i = 0; i < 20; i++) {
+    if ((await page.locator('#asset').textContent()).includes('単語ID 96935 ／')) { found = true; break; }
+    if (await page.locator('#next').isDisabled()) break;
+    await page.locator('#next').click();
+  }
+  assert.ok(found);
+  assert.match(await page.locator('#picture').getAttribute('src'), /general1219v-word-96935\.png/);
+  await page.locator('#picture').evaluate(img => img.decode());
+  assert.deepEqual(errors, []);
+}
+
+(async () => {
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  const origin = production || 'http://127.0.0.1:' + server.address().port;
+  const browser = await chromium.launch({headless: true, channel: process.env.QA_BROWSER || 'msedge'});
+  try {
+    for (const width of [1280, 390]) {
+      const page = await browser.newPage({viewport: {width, height: 900}, reducedMotion: 'reduce'});
+      try {
+        await check(page, origin, width < 769);
+        console.log(JSON.stringify({origin, width, pass: true}));
+      } finally {
+        await page.close();
+      }
+    }
+  } finally {
+    await browser.close();
+    server.close();
+  }
+})().catch(error => { console.error(error); server.close(); process.exitCode = 1; });

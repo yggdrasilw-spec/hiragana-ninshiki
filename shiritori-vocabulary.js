@@ -32,12 +32,96 @@
       || /ポケモン|プリキュア|ガンダム|の登場人物|が発表した|が歌う|の楽曲|の曲。|という曲|という作品|という漫画|というアニメ|サンリオのキャラクター|(?:サッカー|バスケットボール)クラブの名前/.test(meaning)
       || /[「『].+[」』].*(?:アニメ|漫画|まんが|小説|映画|作品|主人公|登場)/.test(meaning);
   }
+  const variantReading = value => value.normalize('NFKC').replace(/\s/g, '').replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 96));
+  const imageCredit = 'AI生成イラスト';
+
+  function variantDecisions(row) {
+    if (!row?.words || row._indexOnly || row.words.length < 2) return [];
+    const groups = new Map();
+    row.meanings.forEach((meaning, i) => {
+      const key = meaning.trim().normalize('NFC');
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(i);
+    });
+    return [...groups].flatMap(([meaning, indices]) => {
+      if (indices.length < 2) return [];
+      const words = indices.map(i => row.words[i]);
+      const queries = indices.map(i => row.imagequeries?.[i] || {});
+      const levels = indices.map(i => row.meaningLevels?.[i]);
+      const genres = indices.map(i => row.genres?.[i]);
+      const representative = reviewedRepresentative(row, meaning, indices);
+      if (representative !== undefined) return [{indices, representative, reason: 'reviewed-spelling'}];
+
+      const reading = variantReading(row.reading);
+      const kanaWords = words.filter(word => variantReading(word) === reading);
+      const sources = queries.map(q => q.source || null);
+      const assets = queries.filter(q => q.asset);
+      const hasStableSource = sources.every(s => /^wnja-\d{8}-[nvars]$/.test(s?.synset || '')
+        || (s?.jmdictIds?.length === 1 && /^\d+$/.test(s.jmdictIds[0])));
+      const noImageCount = queries.filter(q => q.mode === 'none').length;
+      const reason =
+        new Set(words).size !== words.length || !/^[ぁ-ゖー]+$/.test(reading) ? 'duplicate-or-non-kana-record'
+        : meaning.length < 12 || /未確定|要確認|不明|特殊な読み|古い時代や用法|のことです[。]?$/.test(meaning) ? 'ambiguous-explanation'
+        : levels.includes(undefined) || new Set(levels).size !== 1 ? 'grade-conflict'
+        : genres.includes(undefined) || new Set(genres).size !== 1 || indices.some(i => namedAt(row, i)) ? 'category-or-named-sense'
+        : new Set(assets.map(q => q.asset)).size > 1 || new Set(assets.map(q => q.credit)).size > 1 ? 'image-conflict'
+        : sources.some(s => s?.reviewStatus?.endsWith('provisional')) ? 'provisional-source'
+        : new Set(sources.map(s => JSON.stringify(s))).size !== 1 ? 'source-conflict'
+        : !hasStableSource && (!kanaWords.length || words.length - kanaWords.length > 1) ? 'unconfirmed-spelling-equivalence'
+        : noImageCount && (noImageCount !== queries.length || assets.length) ? 'explicit-image-policy'
+        : assets.some(q => q.credit !== imageCredit || q.mode !== 'asset') ? 'unverified-image-provenance'
+        : null;
+      const preferred = assets.length ? indices.find(i => row.imagequeries[i].asset) : indices[0];
+      return [{indices, ...(reason ? {reason} : {representative: preferred})}];
+    });
+  }
+
+  // Display-only reviews. Match both original records so edited metadata
+  // goes through the conservative default rules again.
+  const reviewedSpellings = new Map([
+    ['あじさい', {words: ['紫陽花', 'アジサイ'], meaning: '青やむらさき、ピンクの花がさく木。',
+      genre: 'plant', firstAsset: 'assets/shiritori/common-word-49.png',
+      secondAsset: 'assets/shiritori/general1219v-word-96935.png', sourceId: '1311730'}],
+    ['あき', {words: ['秋', 'あき'], meaning: 'なつがおわってすずしくなるきせつ',
+      genre: 'nature', firstAsset: 'assets/shiritori/wave2-a-word-19.png',
+      secondAsset: null, sourceId: '1332650'}],
+  ]);
+
+  function reviewedRepresentative(row, meaning, indices) {
+    const review = reviewedSpellings.get(row.reading);
+    if (!review || indices.length !== 2 || meaning !== review.meaning) return;
+    const first = indices.find(i => row.words[i] === review.words[0]);
+    const second = indices.find(i => row.words[i] === review.words[1]);
+    if (first === undefined || second === undefined) return;
+    const a = row.imagequeries?.[first], b = row.imagequeries?.[second];
+    if (row.meaningLevels?.[first] === 1 && row.meaningLevels?.[second] === 4
+        && row.genres?.[first] === review.genre && row.genres?.[second] === review.genre
+        && a?.asset === review.firstAsset && b?.asset === review.secondAsset
+        && a.credit === imageCredit && b.credit === (review.secondAsset ? imageCredit : null)
+        && a.mode === 'asset' && b.mode === (review.secondAsset ? 'asset' : 'none') && !a.source
+        && b.source?.url === 'https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=' + review.sourceId
+        && b.source?.verification === 'same-single-dictionary-noun-sense'
+        && b.source?.jmdictIds?.length === 1 && b.source.jmdictIds[0] === review.sourceId) return first;
+  }
+
+  function collapseVariants(row) {
+    const groups = variantDecisions(row).filter(g => g.representative !== undefined);
+    if (!groups.length) return row;
+    const spellingByIndex = new Map(groups.map(g => [g.representative, g.indices.filter(i => i !== g.representative).map(i => row.words[i])]));
+    const first = new Map(groups.map(g => [g.indices[0], g.representative]));
+    const members = new Set(groups.flatMap(g => g.indices));
+    const chosen = row.words.flatMap((_, i) => first.has(i) ? [first.get(i)] : members.has(i) ? [] : [i]);
+    const view = project(row, chosen);
+    view.spellings = chosen.map(i => spellingByIndex.get(i) || row.spellings?.[i] || []);
+    return view;
+  }
+
   function preferGeneral(row){
     if(!row?.words||row.words.length<2)return row;
     const indices=row.words.map((_,i)=>i).sort((a,b)=>Number(namedAt(row,a))-Number(namedAt(row,b)));
     if(indices.every((i,j)=>i===j))return row;
     const result={...row};
-    for(const key of ['words','meanings','meaningLevels','imagequeries','genres','namedSenses'])if(Array.isArray(row[key]))result[key]=indices.map(i=>row[key][i]);
+    for(const key of ['words','meanings','meaningLevels','imagequeries','genres','namedSenses','spellings'])if(Array.isArray(row[key]))result[key]=indices.map(i=>row[key][i]);
     return result;
   }
   function namedAt(row,i){return row.namedSenses?.[i]??isNamedSense(row.words[i],row.meanings[i]);}
@@ -46,7 +130,8 @@
   function project(row,indices){
     return {...row,level:Math.min(...indices.map(i=>row.meaningLevels?.[i]||row.level||4)),words:indices.map(i=>row.words[i]),meanings:indices.map(i=>row.meanings[i]),
       meaningLevels:indices.map(i=>row.meaningLevels?.[i]||row.level||4),imagequeries:indices.map(i=>row.imagequeries[i]),
-      ...(row.genres?{genres:indices.map(i=>row.genres[i])}:{}),...(row.namedSenses?{namedSenses:indices.map(i=>row.namedSenses[i])}:{})};
+      ...(row.genres?{genres:indices.map(i=>row.genres[i])}:{}),...(row.namedSenses?{namedSenses:indices.map(i=>row.namedSenses[i])}:{}),
+      ...(row.spellings?{spellings:indices.map(i=>row.spellings[i])}:{})};
   }
   // Optimal string alignment distance: one missing/extra/wrong kana or swapped pair.
   function distance(a,b){
@@ -68,6 +153,6 @@
       .sort((a,b)=>rank(a.row.reading)-rank(b.row.reading)||(a.row.level>level)-(b.row.level>level)||a.row.level-b.row.level||a.row.reading.localeCompare(b.row.reading,'ja'))
       .slice(0,3).map(x=>x.row);
   }
-  root.ShiritoriVocabulary={categories,category,isNamedSense,namedAt,preferGeneral,namedOnly,compareGeneral,project:(row,indices)=>preferGeneral(project(row,indices)),distance,suggestions};
+  root.ShiritoriVocabulary={categories,category,isNamedSense,namedAt,variantDecisions,collapseVariants,preferGeneral,namedOnly,compareGeneral,project:(row,indices)=>preferGeneral(project(row,indices)),distance,suggestions};
   if(typeof module!=='undefined')module.exports=root.ShiritoriVocabulary;
 })(typeof window==='undefined'?globalThis:window);

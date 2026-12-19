@@ -14,6 +14,7 @@ import hashlib
 import importlib.util
 from pathlib import Path
 from shiritori_history import write_history
+from shiritori_image_variants import ImagePlan
 from shiritori_manifest import read_manifest, write_manifest
 
 from PIL import Image
@@ -21,6 +22,7 @@ from PIL import Image
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("batches", nargs="+", type=Path)
+parser.add_argument("--dry-run", action="store_true", help="Validate the batch without writing files")
 args = parser.parse_args()
 root = Path(__file__).resolve().parent.parent
 spec = importlib.util.spec_from_file_location('shiritori_grid', root / 'scripts/crop-shiritori-grid.py')
@@ -132,6 +134,13 @@ for batch_path in args.batches:
                     "sourceReview": f"目視確認済み: {scene}",
                 }],
             }))
+if pending:
+    policy = ImagePlan(root, rows, manifest)
+    decisions = policy.decisions(asset["aliases"][0]["id"] for _, _, asset in pending)
+    blocked = [d for d in decisions if d["action"] != "generate"]
+    if blocked:
+        raise ValueError("Image variant preflight rejected registrations: "
+                         + json.dumps(blocked, ensure_ascii=False))
 for row, asset_path, asset in pending:
     row["image_asset"] = asset_path
     row["image_mode"] = "asset"
@@ -145,6 +154,9 @@ if pending:
         expected_hash = history[-1]["afterSha256"] if history else json.loads(ledger_path.read_text(encoding="utf-8"))["afterSha256"]
         if hashlib.sha256(before_text.encode()).hexdigest() != expected_hash:
             raise ValueError("Dictionary changed outside recorded imports.")
+    if args.dry_run:
+        print(f"Validated {len(pending)} assets (dry run)")
+        raise SystemExit(0)
     # The delivery parser uses the established unquoted nine-column format.
     # Preserve every original vocabulary/search byte, including embedded quotes;
     # only the final three image columns belong to this importer.
@@ -171,4 +183,5 @@ if pending:
         })
         history_path.parent.mkdir(parents=True, exist_ok=True)
         write_history(history_path, history)
-print(f"Imported {len(pending)} assets; total {len(manifest['assets'])}")
+action = "Validated" if args.dry_run else "Imported"
+print(f"{action} {len(pending)} assets; total {len(manifest['assets'])}")
