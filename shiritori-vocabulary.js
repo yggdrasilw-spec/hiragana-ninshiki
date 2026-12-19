@@ -69,6 +69,7 @@
       const indexById = new Map();
       const displayOnly = group.displayOnly === true;
       const definitionReview = group.reviewBasis === 'same-reading-identical-definition';
+      const paraphraseReview = group.reviewBasis === 'same-reading-reviewed-paraphrase';
       const explicitMetadata = group.comparisonIds !== undefined;
       const comparisonIds = displayOnly ? [] : group.comparisonIds ?? group.members.map(member => member.id);
       let representative;
@@ -83,16 +84,16 @@
         const image = row.imagequeries?.[i];
         if (indices.includes(i) || namedAt(row, i)) return [];
         const source = image?.source;
-        if (displayOnly && definitionReview) {
+        if (displayOnly && (definitionReview || paraphraseReview)) {
           if (variantReading(group.reading) !== variantReading(row.reading)
-              || member.meaning.normalize('NFC').trim() !== group.members[0].meaning.normalize('NFC').trim()) return [];
+              || (definitionReview && member.meaning.normalize('NFC').trim() !== group.members[0].meaning.normalize('NFC').trim())) return [];
         } else if (displayOnly) {
           const entryIds = source?.jmdictIds || (source?.jmdictId ? [source.jmdictId] : []);
           if (entryIds.length !== 1 || String(entryIds[0]) !== group.sourceEntryId
               || source.verification !== member.sourceVerification) return [];
         }
         const sourceStatus = source?.reviewStatus ?? null;
-        if (definitionReview) {
+        if (definitionReview || paraphraseReview) {
           if (member.sourceStatus !== undefined && sourceStatus !== member.sourceStatus) return [];
         } else if (explicitMetadata ? sourceStatus !== member.sourceStatus : sourceStatus?.endsWith('provisional')) return [];
         indices.push(i);

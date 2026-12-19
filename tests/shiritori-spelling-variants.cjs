@@ -96,12 +96,17 @@ for (const group of editorial) {
   }
   assert.deepEqual(raw, original);
   const exactMember = raw.words.findIndex((word,i)=>word===chosen.word && raw.meanings[i]===chosen.meaning);
-  const staleCases = group.reviewBasis === 'same-reading-identical-definition'
+  const staleCases = group.reviewBasis === 'same-reading-identical-definition' || group.reviewBasis === 'same-reading-reviewed-paraphrase'
     ? ['meaning','grade'] : group.displayOnly ? ['meaning','grade','source'] : ['meaning','grade'];
   for (const stale of staleCases) {
     const changed = structuredClone(raw);
     if (stale === 'meaning') changed.meanings[exactMember] += '改稿';
     if (stale === 'grade') changed.meaningLevels[exactMember] += 1;
+    if (group.reviewBasis === 'same-reading-reviewed-paraphrase' && stale === 'meaning') {
+      const changedSource = structuredClone(raw);
+      changedSource.imagequeries[exactMember].source = { reviewStatus: 'changed-fixture' };
+      assert.ok(!vocab.variantDecisions(changedSource).some(x => x.reason === 'editorial-spelling' && x.indices.includes(exactMember)), 'source status');
+    }
     if (stale === 'source') changed.imagequeries[exactMember].source.jmdictIds = ['0000000'];
     assert.ok(!vocab.variantDecisions(changed).some(x => x.reason === 'editorial-spelling' && x.indices.includes(exactMember)), stale);
   }
