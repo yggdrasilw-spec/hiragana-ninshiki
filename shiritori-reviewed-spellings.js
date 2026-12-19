@@ -408974,6 +408974,16 @@ const reviewedSpellingGroups =
         "asset": null,
         "imageMode": "none",
         "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92525,
+        "word": "姐",
+        "meaning": "おねえさんのことです",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
       }
     ],
     "comparisonIds": [],
@@ -409123,6 +409133,16 @@ const reviewedSpellingGroups =
       {
         "id": 97080,
         "word": "おむすび",
+        "meaning": "ごはんをむすんだもの。",
+        "level": 4,
+        "genre": "food",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97081,
+        "word": "御結び",
         "meaning": "ごはんをむすんだもの。",
         "level": 4,
         "genre": "food",
@@ -409887,6 +409907,16 @@ const reviewedSpellingGroups =
       {
         "id": 94831,
         "word": "そよかぜ",
+        "meaning": "静かに吹く弱い風。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 94832,
+        "word": "微風",
         "meaning": "静かに吹く弱い風。",
         "level": 4,
         "genre": "other",
