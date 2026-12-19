@@ -297920,6 +297920,16 @@ const reviewedSpellingGroups =
         "asset": null,
         "imageMode": "none",
         "sourceStatus": null
+      },
+      {
+        "id": 87509,
+        "word": "欠伸",
+        "meaning": "ねむいときなどに、口が 大きく あいて、深く 息を すうこと。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218i-word-87509.png",
+        "imageMode": "asset",
+        "sourceStatus": null
       }
     ],
     "comparisonIds": [],
@@ -427625,6 +427635,16 @@ const reviewedSpellingGroups =
         "asset": null,
         "imageMode": "none",
         "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96017,
+        "word": "ひと休み",
+        "meaning": "少しの間休むこと。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
       }
     ],
     "comparisonIds": [],
@@ -427677,6 +427697,16 @@ const reviewedSpellingGroups =
       {
         "id": 96050,
         "word": "ひるさがり",
+        "meaning": "昼を少し過ぎたころ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96051,
+        "word": "昼下り",
         "meaning": "昼を少し過ぎたころ。",
         "level": 4,
         "genre": "other",
@@ -429040,6 +429070,16 @@ const reviewedSpellingGroups =
       {
         "id": 69161,
         "word": "仔猫",
+        "meaning": "イエネコの子。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 69162,
+        "word": "子ネコ",
         "meaning": "イエネコの子。",
         "level": 4,
         "genre": "other",
