@@ -145,6 +145,7 @@
     const choices = new Map();
     const members = new Set();
     const spellingByIndex = new Map();
+    const picturesByIndex = new Map();
     for (const group of groups) {
       const visible = group.indices.filter(i => allowed.has(i));
       if (!visible.length) continue;
@@ -153,10 +154,16 @@
       visible.forEach(i => members.add(i));
       spellingByIndex.set(chosen, group.indices
         .filter(i => i !== chosen && row.words[i] !== row.words[chosen]).map(i => row.words[i]));
+      if (group.reason === 'editorial-spelling' || group.reason === 'reviewed-spelling') {
+        const pictures = [chosen, ...group.indices.filter(i => i !== chosen)].map(i => row.imagequeries[i]);
+        if (pictures.length === 2 && pictures.every(q => q?.mode === 'asset' && q.asset && q.credit === imageCredit)
+            && pictures[0].asset !== pictures[1].asset) picturesByIndex.set(chosen, pictures);
+      }
     }
     const chosen = [...allowed].flatMap(i => choices.has(i) ? [choices.get(i)] : members.has(i) ? [] : [i]);
     const view = project(row, chosen);
     if (groups.length) view.spellings = chosen.map(i => spellingByIndex.get(i) || row.spellings?.[i] || []);
+    if (picturesByIndex.size) view.comparisonImages = chosen.map(i => picturesByIndex.get(i) || row.comparisonImages?.[i] || null);
     return view;
   }
 
@@ -165,7 +172,7 @@
     const indices=row.words.map((_,i)=>i).sort((a,b)=>Number(namedAt(row,a))-Number(namedAt(row,b)));
     if(indices.every((i,j)=>i===j))return row;
     const result={...row};
-    for(const key of ['words','meanings','meaningLevels','imagequeries','genres','namedSenses','spellings'])if(Array.isArray(row[key]))result[key]=indices.map(i=>row[key][i]);
+    for(const key of ['words','meanings','meaningLevels','imagequeries','genres','namedSenses','spellings','comparisonImages'])if(Array.isArray(row[key]))result[key]=indices.map(i=>row[key][i]);
     return result;
   }
   function namedAt(row,i){return row.namedSenses?.[i]??isNamedSense(row.words[i],row.meanings[i]);}
@@ -175,7 +182,8 @@
     return {...row,level:Math.min(...indices.map(i=>row.meaningLevels?.[i]||row.level||4)),words:indices.map(i=>row.words[i]),meanings:indices.map(i=>row.meanings[i]),
       meaningLevels:indices.map(i=>row.meaningLevels?.[i]||row.level||4),imagequeries:indices.map(i=>row.imagequeries[i]),
       ...(row.genres?{genres:indices.map(i=>row.genres[i])}:{}),...(row.namedSenses?{namedSenses:indices.map(i=>row.namedSenses[i])}:{}),
-      ...(row.spellings?{spellings:indices.map(i=>row.spellings[i])}:{})};
+      ...(row.spellings?{spellings:indices.map(i=>row.spellings[i])}:{}),
+      ...(row.comparisonImages?{comparisonImages:indices.map(i=>row.comparisonImages[i])}:{})};
   }
   // Optimal string alignment distance: one missing/extra/wrong kana or swapped pair.
   function distance(a,b){

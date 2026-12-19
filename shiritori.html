@@ -1170,6 +1170,19 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--cyan);outline-o
 @media(max-width:1000px) and (min-width:769px){#pageGame{grid-template-columns:180px minmax(0,1fr) 210px;gap:7px;padding:7px}.k-tile{width:38px;height:42px;font-size:21px}}
 @media(max-width:768px){#pageGame{flex:1;min-height:0}#colCenter{flex:1;min-height:0;overflow-y:auto}#colCenter .panel{min-height:160px}#linkArena{padding:9px 12px;border-radius:15px}#linkTrack{min-height:73px;padding:8px 0}.link-reading{font-size:18px}.link-node{padding:6px 8px}.link-top{height:24px}#linkCount strong{font-size:22px}#linkCue{padding-top:6px}#linkNext{font-size:22px}#mobileSubTabs{flex-shrink:0;padding-bottom:env(safe-area-inset-bottom)}.wa-btn{min-width:44px;min-height:44px}.main-tab,.tb-btn{min-height:34px}}
 @media(max-width:768px){#topbar{gap:5px}#btnCharMode{max-width:104px;overflow:hidden;font-size:10px}#colCenter .panel:has(#modeCanvas:not(.hidden)){min-height:300px!important}#drawCanvas{min-height:110px}#colCenter .panel:has(#modeKbd:not(.hidden)){min-height:205px!important}#modeKbd{overflow-y:auto;flex-shrink:0;min-height:180px}#kbdWrap{min-height:155px;padding:12px 6px}#modeKbd .kbd-hint{flex-shrink:0}#inArea:has(#modeKbd:not(.hidden)){overflow-y:auto}}
+
+.det-picture-toggle{
+  position:absolute;top:5px;right:5px;z-index:2;min-height:44px;
+  padding:0 10px;border:1px solid var(--border);border-radius:8px;
+  background:var(--bg);color:var(--text);font:inherit;font-size:12px;cursor:pointer;
+}
+.det-picture-toggle:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.det-picture-status{
+  position:absolute;bottom:5px;left:5px;z-index:2;padding:4px 6px;
+  border-radius:6px;background:var(--bg);color:var(--text);font-size:11px;
+}
+.det-picture-status:empty{display:none}
+
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.link-spark{display:none}body.panic #panicOverlay{display:none}}
 .det-source a{color:#76d9ff;text-underline-offset:2px}
 .det-source a:focus-visible{outline:2px solid #76d9ff;outline-offset:2px}
@@ -1678,7 +1691,7 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
 <script src="shiritori-mrs-details.js?v=fb073b6bfce570b2"></script>
 <script src="shiritori-meaning-sources.js?v=20261218-batch0037"></script>
 <script src="shiritori-reviewed-spellings.js?v=20261219"></script>
-<script src="shiritori-vocabulary.js?v=20261219-editorial-spellings"></script>
+<script src="shiritori-vocabulary.js?v=20261219-comparison"></script>
 <script src="shiritori-dictionary.js?v=20261109-sense-kind"></script>
 <script src="shiritori-feedback-config.js?v=20261014"></script>
 <script src="shiritori-feedback.js?v=20261014"></script>
@@ -3410,6 +3423,66 @@ function renderImgHtml(url, credit){
    DETAIL PANEL
 ═══════════════════════════════════════════════════════════ */
 let detailView = null;
+async function loadSavedDetailPicture(query){
+  const url=localImageAsset(query?.asset);
+  return url&&await canLoadImage(url)?{url,credit:{text:query.credit}}:null;
+}
+
+function renderDetailImage(view){
+  const box=document.getElementById('detImgBox');
+  const index=ST.homoIdx;
+  const primary=view.imgs[index];
+  const pair=view.comparisonImages?.[index];
+  view.activeImage=primary;
+  box.innerHTML=renderImgHtml(primary?.url,primary?.credit);
+  if(!pair||!primary?.url||primary.url!==localImageAsset(pair[0].asset))return;
+
+  const button=document.createElement('button');
+  button.className='det-picture-toggle';
+  button.type='button';
+  button.textContent='べつの え';
+  const status=document.createElement('div');
+  status.className='det-picture-status';
+  status.setAttribute('role','status');
+  box.append(button,status);
+
+  let alternate=null, showingAlternate=false, busy=false;
+  button.addEventListener('click',async()=>{
+    if(busy)return;
+    busy=true;
+    button.setAttribute('aria-busy','true');
+    status.textContent='';
+    try{
+      if(!showingAlternate&&!alternate)alternate=await loadSavedDetailPicture(pair[1]);
+      if(!button.isConnected||detailView!==view||ST.homoIdx!==index)return;
+      if(!showingAlternate&&!alternate){
+        status.textContent='べつの えを よみこめませんでした。';
+        return;
+      }
+
+      const picture=showingAlternate?primary:alternate;
+      const outgoing=box.querySelector('.img-frame');
+      outgoing.insertAdjacentHTML('beforebegin',renderImgHtml(picture.url,picture.credit));
+      const incoming=outgoing.previousElementSibling;
+      view.activeImage=picture;
+      showingAlternate=!showingAlternate;
+      button.textContent=showingAlternate?'もとの え':'べつの え';
+      outgoing.setAttribute('aria-hidden','true');
+      if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+        const timing={duration:160,easing:'ease-out'};
+        await Promise.allSettled([
+          outgoing.animate([{opacity:1},{opacity:0}],timing).finished,
+          incoming.animate([{opacity:0},{opacity:1}],timing).finished,
+        ]);
+      }
+      outgoing.remove();
+    }finally{
+      busy=false;
+      button.removeAttribute('aria-busy');
+    }
+  });
+}
+
 function splitMeaning(text){
   const value=String(text || '').trim();
   const pairs={'「':'」','『':'』','（':'）','(' : ')','【':'】'};
@@ -3432,7 +3505,7 @@ function changeDetailMeaning(delta){
   if(!view || view.token!==ST.detailToken)return;
   ST.homoIdx=(ST.homoIdx+delta+view.words.length)%view.words.length;
   renderDetailSlide(view.words,view.meanings,view.imgs,ST.homoIdx,view.isNew,view.reading);
-  document.getElementById('detImgBox').innerHTML=renderImgHtml(view.imgs[ST.homoIdx]?.url,view.imgs[ST.homoIdx]?.credit);
+  renderDetailImage(view);
 }
 function readCurrentMeaning(details=false){
   const view=detailView;
@@ -3482,15 +3555,17 @@ async function showDetail(word, row, isNew=false){
   ST.homoIdx=0;
   const placeholderImgs = iqs.map(()=>null);
   detailView={token,words,meanings,imgs:placeholderImgs,isNew,reading:row.reading,spellings:row.spellings,
-    sources:iqs.map(q=>q?.source||null),categories:iqs.map(q=>q?.category||'other')};
+    sources:iqs.map(q=>q?.source||null),categories:iqs.map(q=>q?.category||'other'),comparisonImages:row.comparisonImages};
   renderDetailSlide(words, meanings, placeholderImgs, 0, isNew, row.reading);
 
   // 画像を非同期で取得して後から埋める（url/credit のペアの配列）
-  Promise.all(iqs.map(q=>fetchImg(q).catch(()=>({url:null,credit:null})))).then(imgs=>{
+  Promise.all(iqs.map(async(q,i)=>{
+    const pair=row.comparisonImages?.[i];
+    return (pair&&await loadSavedDetailPicture(pair[0]))||fetchImg(q).catch(()=>({url:null,credit:null}));
+  })).then(imgs=>{
     if(token !== ST.detailToken) return;
     detailView.imgs=imgs;
-    const idx=ST.homoIdx;
-    imgBox.innerHTML = renderImgHtml(imgs[idx]?.url, imgs[idx]?.credit);
+    renderDetailImage(detailView);
   });
 }
 
@@ -3552,7 +3627,7 @@ function renderDetailSlide(words,meanings,imgs,idx,isNew,readingText){
   document.getElementById('detRead').addEventListener('click',()=>{if(!ST.voice){document.getElementById('detRead').textContent='上の「おと」をオンにしてね';return;}readCurrentMeaning();});
   document.getElementById('detReadDetails')?.addEventListener('click',()=>{if(!ST.voice){document.getElementById('detReadDetails').textContent='上の「おと」をオンにしてね';return;}readCurrentMeaning(true);});
   document.getElementById('detStop').addEventListener('click',()=>{window.speechSynthesis?.cancel();if(finishSpeech)finishSpeech();});
-  document.getElementById('detReport').addEventListener('click',()=>ShiritoriFeedback.open({reading,word:w,meaning:m,imageUrl:detailView?.imgs[idx]?.url||'',imageCredit:detailView?.imgs[idx]?.credit?.text||'',category:detailView?.categories?.[idx]||'other'}));
+  document.getElementById('detReport').addEventListener('click',()=>ShiritoriFeedback.open({reading,word:w,meaning:m,imageUrl:detailView?.activeImage?.url||'',imageCredit:detailView?.activeImage?.credit?.text||'',category:detailView?.categories?.[idx]||'other'}));
 }
 
 /* ═══════════════════════════════════════════════════════════

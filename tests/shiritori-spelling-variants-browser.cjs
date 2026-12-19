@@ -19,6 +19,89 @@ const server = http.createServer((req, res) => {
   fs.createReadStream(file).pipe(res);
 });
 
+async function checkComparison(page, origin, mobile) {
+  await page.emulateMedia({reducedMotion: mobile ? 'reduce' : 'no-preference'});
+  const primary = 'wave2-f-word-5354.png';
+  const alternate = 'general1218h-word-81807.png';
+  let requests = 0;
+  await page.route('**/' + alternate, async route => {
+    requests++;
+    if (requests === 1) return route.fulfill({status:503,headers:{'cache-control':'no-store'},body:''});
+    return route.continue();
+  });
+  await page.goto(origin + '/shiritori.html');
+  await page.waitForFunction(() => ST.wlLoaded);
+  if (await page.locator('#noticeStart').isVisible()) await page.locator('#noticeStart').click();
+  await page.evaluate(async () => {
+    document.getElementById('titleScreen')?.remove();
+    showPage('game');
+    ST.voice = false;
+    ST.level = 1;
+    switchIn('kbd');
+    syncInput('みず');
+    window.comparisonAnimations = [];
+    const animate = Element.prototype.animate;
+    Element.prototype.animate = function (frames, timing) {
+      if (this.classList.contains('img-frame')) window.comparisonAnimations.push(timing.duration);
+      return animate.call(this, frames, timing);
+    };
+    await showDetail('みずたまり', await dictionary.reading('みずたまり'));
+  });
+  if (mobile) await page.locator('#mobTabRight').click();
+  const gameState = () => page.evaluate(() => [ST.currentInput, ST.tail, ST.history.length, [...ST.used]]);
+  const before = await gameState();
+  const box = page.locator('#detImgBox');
+  const button = box.getByRole('button', {name:'べつの え'});
+  const activate = button => mobile ? button.tap() : button.press('Enter');
+  const waitPicture = name => page.waitForFunction(file => {
+    const box = document.getElementById('detImgBox');
+    const images = box.querySelectorAll('.img-main');
+    return images.length === 1 && images[0].src.endsWith(file)
+      && images[0].complete && images[0].naturalWidth === 256;
+  }, name);
+  await waitPicture(primary);
+  await button.waitFor();
+  assert.equal(requests, 0, 'Alternate picture is requested only after interaction');
+  const initialBox = await box.boundingBox();
+  await activate(button);
+  await box.getByRole('status').filter({hasText:'べつの えを よみこめませんでした'}).waitFor();
+  await waitPicture(primary);
+  assert.deepEqual(await box.boundingBox(), initialBox);
+  assert.equal(requests, 1);
+
+  await activate(button);
+  await waitPicture(alternate);
+  const back = box.getByRole('button', {name:'もとの え'});
+  await back.waitFor();
+  assert.deepEqual(await box.boundingBox(), initialBox);
+  if (!mobile) assert.equal(await back.evaluate(el => el === document.activeElement), true);
+  const report = await page.evaluate(() => {
+    let report;
+    const original = ShiritoriFeedback.open;
+    try {
+      ShiritoriFeedback.open = input => { report = input; };
+      document.getElementById('detReport').click();
+      return report;
+    } finally {
+      ShiritoriFeedback.open = original;
+    }
+  });
+  assert.equal(report.word, 'みずたまり');
+  assert.ok(report.imageUrl.endsWith(alternate));
+  if (process.env.SHIRITORI_SCREENSHOT_DIR) {
+    await page.screenshot({path:path.join(process.env.SHIRITORI_SCREENSHOT_DIR, 'comparison-'+(mobile?'mobile':'desktop')+'.png')});
+  }
+  await activate(back);
+  await waitPicture(primary);
+  assert.deepEqual(await box.boundingBox(), initialBox);
+  assert.deepEqual(await gameState(), before);
+  assert.deepEqual(await page.evaluate(() => window.comparisonAnimations), mobile ? [] : [160,160,160,160]);
+
+  await page.evaluate(async () => { await showDetail('あき', await dictionary.reading('あき')); });
+  await waitPicture('wave2-a-word-19.png');
+  assert.equal(await box.getByRole('button').count(), 0);
+}
+
 async function check(page, origin, mobile) {
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
@@ -240,6 +323,7 @@ async function check(page, origin, mobile) {
   assert.ok(found);
   assert.match(await page.locator('#picture').getAttribute('src'), /general1218h-word-81807\.png/);
   await page.locator('#picture').evaluate(img => img.decode());
+  await checkComparison(page, origin, mobile);
   assert.deepEqual(errors, []);
 }
 
@@ -249,7 +333,7 @@ async function check(page, origin, mobile) {
   const browser = await chromium.launch({headless: true, channel: process.env.QA_BROWSER || 'msedge'});
   try {
     for (const width of [1280, 390]) {
-      const page = await browser.newPage({viewport: {width, height: 900}, reducedMotion: 'reduce'});
+      const page = await browser.newPage({viewport: {width, height: 900}, hasTouch: width < 769, reducedMotion: 'reduce'});
       try {
         await check(page, origin, width < 769);
         console.log(JSON.stringify({origin, width, pass: true}));

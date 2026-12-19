@@ -29,6 +29,10 @@ const result = vocab.collapseVariants(hydrangea);
 assert.deepEqual(result.words, ['紫陽花', 'あじさい']);
 assert.deepEqual(result.spellings, [['アジサイ'], []]);
 assert.equal(result.imagequeries[0].asset, 'assets/shiritori/common-word-49.png');
+assert.deepEqual(result.comparisonImages[0].map(image => image.asset), [
+  'assets/shiritori/common-word-49.png', 'assets/shiritori/general1219v-word-96935.png',
+]);
+
 assert.equal(hydrangea.imagequeries[1].asset, 'assets/shiritori/general1219v-word-96935.png');
 assert.equal(JSON.stringify(hydrangea), untouched);
 assert.deepEqual(vocab.project(result, [0]).spellings, [['アジサイ']]);
@@ -38,6 +42,7 @@ assert.ok(bridge.words.includes('橋') && bridge.words.includes('箸'));
 const autumn = vocab.collapseVariants(examples.get('あき'));
 const season = autumn.words.indexOf('秋');
 assert.deepEqual(autumn.spellings[season], ['あき']);
+assert.equal(autumn.comparisonImages, undefined);
 assert.equal(autumn.meaningLevels[season], 1);
 assert.equal(autumn.imagequeries[season].asset, 'assets/shiritori/wave2-a-word-19.png');
 assert.ok(autumn.words.includes('明き'));
@@ -61,6 +66,10 @@ for (const group of editorial) {
   const i = view.words.indexOf(chosen.word);
   assert.equal(view.meanings[i], chosen.meaning);
   assert.equal(view.imagequeries[i].asset, chosen.asset);
+  assert.deepEqual(view.comparisonImages[i].map(image => image.asset),
+    [chosen.asset,...alternatives.map(member => member.asset)]);
+  assert.deepEqual(vocab.project(view,[i]).comparisonImages,[view.comparisonImages[i]]);
+
   assert.deepEqual(view.spellings[i], alternatives.map(member => member.word));
   for (const member of group.members) {
     const index = raw.meanings.findIndex((meaning, j) => meaning === member.meaning && raw.words[j] === member.word);
