@@ -186309,6 +186309,7437 @@ const reviewedSpellingGroups =
     "comparisonIds": [],
     "displayOnly": true,
     "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かぶけん",
+    "representativeId": 68132,
+    "members": [
+      {
+        "id": 68132,
+        "word": "株券",
+        "meaning": "会社の株主であること立証する証書。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101732,
+        "word": "かぶけん",
+        "meaning": "会社の株主であること立証する証書。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんえん",
+    "representativeId": 68137,
+    "members": [
+      {
+        "id": 68137,
+        "word": "肝炎",
+        "meaning": "ウィルスもしくは毒素による肝臓の炎症。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101733,
+        "word": "かんえん",
+        "meaning": "ウィルスもしくは毒素による肝臓の炎症。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゅうせいぐん",
+    "representativeId": 68587,
+    "members": [
+      {
+        "id": 68587,
+        "word": "救世軍",
+        "meaning": "福音を伝道し、貧民やホームレスの世話をする慈善宗教団体。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 102560,
+        "word": "きゅうせいぐん",
+        "meaning": "福音を伝道し、貧民やホームレスの世話をする慈善宗教団体。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かとりっくきょうかい",
+    "representativeId": 68616,
+    "members": [
+      {
+        "id": 68616,
+        "word": "カトリック教会",
+        "meaning": "元来のキリスト教会の歴史的継続性を維持してきたと主張する教会の総称。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 102667,
+        "word": "カトリックきょうかい",
+        "meaning": "元来のキリスト教会の歴史的継続性を維持してきたと主張する教会の総称。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かたる",
+    "representativeId": 69045,
+    "members": [
+      {
+        "id": 69045,
+        "word": "加答児",
+        "meaning": "鼻と喉の炎症で、粘液の分泌が増加する。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101471,
+        "word": "カタル",
+        "meaning": "鼻と喉の炎症で、粘液の分泌が増加する。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かやく",
+    "representativeId": 69052,
+    "members": [
+      {
+        "id": 69052,
+        "word": "火薬",
+        "meaning": "銃砲、タイムヒューズ、花火に用いられる硝酸カリウム、炭、硫黄が75：15：10の割合で混ぜ合わされた混合物。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101472,
+        "word": "かやく",
+        "meaning": "銃砲、タイムヒューズ、花火に用いられる硝酸カリウム、炭、硫黄が75：15：10の割合で混ぜ合わされた混合物。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんき",
+    "representativeId": 69060,
+    "members": [
+      {
+        "id": 69060,
+        "word": "乾期",
+        "meaning": "熱帯の気候の2つの季節のうちの1つ。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101474,
+        "word": "乾季",
+        "meaning": "熱帯の気候の2つの季節のうちの1つ。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんげん",
+    "representativeId": 69995,
+    "members": [
+      {
+        "id": 69995,
+        "word": "甘言",
+        "meaning": "説得する意図があるお世辞。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101735,
+        "word": "かんげん",
+        "meaning": "説得する意図があるお世辞。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんたい",
+    "representativeId": 70005,
+    "members": [
+      {
+        "id": 70005,
+        "word": "款待",
+        "meaning": "客または見知らぬ人を歓迎する際の親切。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101740,
+        "word": "かんたい",
+        "meaning": "客または見知らぬ人を歓迎する際の親切。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 101741,
+        "word": "歓待",
+        "meaning": "客または見知らぬ人を歓迎する際の親切。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きしょう",
+    "representativeId": 70035,
+    "members": [
+      {
+        "id": 70035,
+        "word": "記章",
+        "meaning": "公式な地位を示すためにつけるバッジ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 101751,
+        "word": "きしょう",
+        "meaning": "公式な地位を示すためにつけるバッジ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 101752,
+        "word": "徽章",
+        "meaning": "公式な地位を示すためにつけるバッジ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きぎょうか",
+    "representativeId": 71257,
+    "members": [
+      {
+        "id": 71257,
+        "word": "企業家",
+        "meaning": "ビジネス・ベンチャーを組織し、それのために危険な状況を想定する誰か。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 102172,
+        "word": "きぎょうか",
+        "meaning": "ビジネス・ベンチャーを組織し、それのために危険な状況を想定する誰か。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゅうきん",
+    "representativeId": 71262,
+    "members": [
+      {
+        "id": 71262,
+        "word": "球菌",
+        "meaning": "球形のもしくは球形に似たバクテリア。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 102174,
+        "word": "きゅうきん",
+        "meaning": "球形のもしくは球形に似たバクテリア。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゅうせん",
+    "representativeId": 71266,
+    "members": [
+      {
+        "id": 71266,
+        "word": "休戦",
+        "meaning": "敵同士が平和について話し合うため、一時的な和平に合意すること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 102176,
+        "word": "きゅうせん",
+        "meaning": "敵同士が平和について話し合うため、一時的な和平に合意すること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんこうへん",
+    "representativeId": 71867,
+    "members": [
+      {
+        "id": 71867,
+        "word": "肝硬変",
+        "meaning": "肝臓の正常な機能を妨げる慢性病; アルコールの常用が主な原因。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 102422,
+        "word": "かんこうへん",
+        "meaning": "肝臓の正常な機能を妨げる慢性病; アルコールの常用が主な原因。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かしょうひょうか",
+    "representativeId": 72233,
+    "members": [
+      {
+        "id": 72233,
+        "word": "過小評価",
+        "meaning": "何かに割り当てられるあまりに低い価値または価格。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 102628,
+        "word": "かしょうひょうか",
+        "meaning": "何かに割り当てられるあまりに低い価値または価格。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいこうせいさく",
+    "representativeId": 72327,
+    "members": [
+      {
+        "id": 72327,
+        "word": "外交政策",
+        "meaning": "国際関係を支配する政策。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113501,
+        "word": "がいこうせいさく",
+        "meaning": "国際関係を支配する政策。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きほんほう",
+    "representativeId": 72369,
+    "members": [
+      {
+        "id": 72369,
+        "word": "基本法",
+        "meaning": "政府の基礎的政治上の原理を決定する法律。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106773,
+        "word": "きほんほう",
+        "meaning": "政府の基礎的政治上の原理を決定する法律。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かわりもの",
+    "representativeId": 72438,
+    "members": [
+      {
+        "id": 72438,
+        "word": "変わり者",
+        "meaning": "ある性質の（通常、風変わりな）人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106674,
+        "word": "かわりもの",
+        "meaning": "ある性質の（通常、風変わりな）人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 106675,
+        "word": "かわり者",
+        "meaning": "ある性質の（通常、風変わりな）人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 106676,
+        "word": "変りもの",
+        "meaning": "ある性質の（通常、風変わりな）人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 106677,
+        "word": "変り者",
+        "meaning": "ある性質の（通常、風変わりな）人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 106678,
+        "word": "変わりもん",
+        "meaning": "ある性質の（通常、風変わりな）人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんれんせい",
+    "representativeId": 72446,
+    "members": [
+      {
+        "id": 72446,
+        "word": "関連性",
+        "meaning": "当面の問題と何かが関連していること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109140,
+        "word": "かんれんせい",
+        "meaning": "当面の問題と何かが関連していること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんせんどうろ",
+    "representativeId": 72465,
+    "members": [
+      {
+        "id": 72465,
+        "word": "幹線道路",
+        "meaning": "あらゆる形態の自動車輸送における主要な道路。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111577,
+        "word": "かんせんどうろ",
+        "meaning": "あらゆる形態の自動車輸送における主要な道路。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゃっかんせい",
+    "representativeId": 72562,
+    "members": [
+      {
+        "id": 72562,
+        "word": "客観性",
+        "meaning": "識別できる現象に基づき、感情や個人の先入観に影響されない判断。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111638,
+        "word": "きゃっかんせい",
+        "meaning": "識別できる現象に基づき、感情や個人の先入観に影響されない判断。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がすしつ",
+    "representativeId": 72629,
+    "members": [
+      {
+        "id": 72629,
+        "word": "ガス室",
+        "meaning": "処刑の手段で、密閉室で構成され、その中に毒ガスが注入される; 人や動物を殺すのに用いられる。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104324,
+        "word": "ガスしつ",
+        "meaning": "処刑の手段で、密閉室で構成され、その中に毒ガスが注入される; 人や動物を殺すのに用いられる。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きほんげんそく",
+    "representativeId": 72791,
+    "members": [
+      {
+        "id": 72791,
+        "word": "基本原則",
+        "meaning": "他の真実を導き出すことが出来る原則。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111637,
+        "word": "きほんげんそく",
+        "meaning": "他の真実を導き出すことが出来る原則。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がくぶせい",
+    "representativeId": 73125,
+    "members": [
+      {
+        "id": 73125,
+        "word": "学部生",
+        "meaning": "大学のまだ第一学位を受けていない生徒。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106714,
+        "word": "がくぶせい",
+        "meaning": "大学のまだ第一学位を受けていない生徒。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きしゃだん",
+    "representativeId": 73127,
+    "members": [
+      {
+        "id": 73127,
+        "word": "記者団",
+        "meaning": "同じ話題を取り上げる様々な出版社代表のジャーナリストたちのグループ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106734,
+        "word": "きしゃだん",
+        "meaning": "同じ話題を取り上げる様々な出版社代表のジャーナリストたちのグループ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きのうせい",
+    "representativeId": 73131,
+    "members": [
+      {
+        "id": 73131,
+        "word": "機能性",
+        "meaning": "目的を良く果たすことが可能である。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106754,
+        "word": "きのうせい",
+        "meaning": "目的を良く果たすことが可能である。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かわせてがた",
+    "representativeId": 73269,
+    "members": [
+      {
+        "id": 73269,
+        "word": "為替手形",
+        "meaning": "支払いを命じる書類; 人ないしは銀行が別の人へ振り出す。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109097,
+        "word": "かわせてがた",
+        "meaning": "支払いを命じる書類; 人ないしは銀行が別の人へ振り出す。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんかくきかん",
+    "representativeId": 73430,
+    "members": [
+      {
+        "id": 73430,
+        "word": "感覚器官",
+        "meaning": "刺激に反応する神経終末（皮膚、内臓、目、耳、鼻または口の）を持っている器官。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111564,
+        "word": "かんかくきかん",
+        "meaning": "刺激に反応する神経終末（皮膚、内臓、目、耳、鼻または口の）を持っている器官。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいこくかわせ",
+    "representativeId": 73433,
+    "members": [
+      {
+        "id": 73433,
+        "word": "外国為替",
+        "meaning": "1つの通貨が他の通貨と交換される制度; 取引が国際的にできるようにする。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111595,
+        "word": "がいこくかわせ",
+        "meaning": "1つの通貨が他の通貨と交換される制度; 取引が国際的にできるようにする。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かぶしきなかがいにん",
+    "representativeId": 73662,
+    "members": [
+      {
+        "id": 73662,
+        "word": "株式仲買人",
+        "meaning": "株や証券を売買するエージェント。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 115654,
+        "word": "かぶしきなかがいにん",
+        "meaning": "株や証券を売買するエージェント。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんしょうしゅぎしゃ",
+    "representativeId": 73663,
+    "members": [
+      {
+        "id": 73663,
+        "word": "感傷主義者",
+        "meaning": "極端に感傷におぼれる人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 115660,
+        "word": "かんしょうしゅぎしゃ",
+        "meaning": "極端に感傷におぼれる人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんきゃくどういんりょく",
+    "representativeId": 73682,
+    "members": [
+      {
+        "id": 73682,
+        "word": "観客動員力",
+        "meaning": "（顧客や支持者など）人々を引き付ける能力。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 116366,
+        "word": "かんきゃくどういんりょく",
+        "meaning": "（顧客や支持者など）人々を引き付ける能力。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かすう",
+    "representativeId": 74451,
+    "members": [
+      {
+        "id": 74451,
+        "word": "加数",
+        "meaning": "もう一つの数に加えられる数（被加算数）。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103045,
+        "word": "かすう",
+        "meaning": "もう一つの数に加えられる数（被加算数）。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かへん",
+    "representativeId": 74478,
+    "members": [
+      {
+        "id": 74478,
+        "word": "花片",
+        "meaning": "花被の部分で通常鮮やかに彩られている。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103061,
+        "word": "かへん",
+        "meaning": "花被の部分で通常鮮やかに彩られている。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かべん",
+    "representativeId": 74479,
+    "members": [
+      {
+        "id": 74479,
+        "word": "花弁",
+        "meaning": "花被の部分で通常鮮やかに彩られている。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103062,
+        "word": "かべん",
+        "meaning": "花被の部分で通常鮮やかに彩られている。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かほう",
+    "representativeId": 74481,
+    "members": [
+      {
+        "id": 74481,
+        "word": "火砲",
+        "meaning": "大きいが、運搬可能な軍備。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103064,
+        "word": "かほう",
+        "meaning": "大きいが、運搬可能な軍備。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かりて",
+    "representativeId": 74494,
+    "members": [
+      {
+        "id": 74494,
+        "word": "借り手",
+        "meaning": "同じ物あるいは同等品を返すと約束した上で、何かを受け取る人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103073,
+        "word": "かりて",
+        "meaning": "同じ物あるいは同等品を返すと約束した上で、何かを受け取る人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 103074,
+        "word": "借手",
+        "meaning": "同じ物あるいは同等品を返すと約束した上で、何かを受け取る人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きそい",
+    "representativeId": 74559,
+    "members": [
+      {
+        "id": 74559,
+        "word": "競い",
+        "meaning": "利益や賞を目的として競う行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103114,
+        "word": "きそい",
+        "meaning": "利益や賞を目的として競う行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きでん",
+    "representativeId": 74575,
+    "members": [
+      {
+        "id": 74575,
+        "word": "紀伝",
+        "meaning": "ある人間の人生を編成する一連の出来事の説明。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103122,
+        "word": "きでん",
+        "meaning": "ある人間の人生を編成する一連の出来事の説明。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きふう",
+    "representativeId": 74581,
+    "members": [
+      {
+        "id": 74581,
+        "word": "気風",
+        "meaning": "ある民族や時代の特有の精神。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103129,
+        "word": "きふう",
+        "meaning": "ある民族や時代の特有の精神。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きべん",
+    "representativeId": 74586,
+    "members": [
+      {
+        "id": 74586,
+        "word": "奇弁",
+        "meaning": "だれかをだますことを希望して推理における巧みさを表示する故意に無効の議論。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103130,
+        "word": "きべん",
+        "meaning": "だれかをだますことを希望して推理における巧みさを表示する故意に無効の議論。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 103131,
+        "word": "危弁",
+        "meaning": "だれかをだますことを希望して推理における巧みさを表示する故意に無効の議論。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 103132,
+        "word": "詭弁",
+        "meaning": "だれかをだますことを希望して推理における巧みさを表示する故意に無効の議論。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かしこう",
+    "representativeId": 76534,
+    "members": [
+      {
+        "id": 76534,
+        "word": "可視光",
+        "meaning": "視覚の感覚を生じさせる電磁放射。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104203,
+        "word": "かしこう",
+        "meaning": "視覚の感覚を生じさせる電磁放射。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かそざい",
+    "representativeId": 76563,
+    "members": [
+      {
+        "id": 76563,
+        "word": "可塑剤",
+        "meaning": "プラスティックやその他の物質に加えて、曲げやすくするための物質。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104213,
+        "word": "かそざい",
+        "meaning": "プラスティックやその他の物質に加えて、曲げやすくするための物質。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かちんご",
+    "representativeId": 76580,
+    "members": [
+      {
+        "id": 76580,
+        "word": "カチン語",
+        "meaning": "ビルマ最北部と隣接する中国とインドの地方で話されているチベット・ビルマ諸語の言語。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104218,
+        "word": "カチンご",
+        "meaning": "ビルマ最北部と隣接する中国とインドの地方で話されているチベット・ビルマ諸語の言語。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かふきん",
+    "representativeId": 76604,
+    "members": [
+      {
+        "id": 76604,
+        "word": "下付金",
+        "meaning": "公的に有益な会社に政府によって支払われる援助。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104235,
+        "word": "かふきん",
+        "meaning": "公的に有益な会社に政府によって支払われる援助。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "からかい",
+    "representativeId": 76619,
+    "members": [
+      {
+        "id": 76619,
+        "word": "揶揄い",
+        "meaning": "ふざけて、または、悪意をもって（特に嘲笑によって）誰かを悩ます行為; だれかが絶え間なく苛立つようにさせること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104248,
+        "word": "からかい",
+        "meaning": "ふざけて、または、悪意をもって（特に嘲笑によって）誰かを悩ます行為; だれかが絶え間なく苛立つようにさせること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "からむし",
+    "representativeId": 76630,
+    "members": [
+      {
+        "id": 76630,
+        "word": "苧",
+        "meaning": "濃い緑の葉を持つ熱帯アジアの丈の高い多年生草本; 木質の茎からできるアマのような繊維のために栽培される。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104261,
+        "word": "からむし",
+        "meaning": "濃い緑の葉を持つ熱帯アジアの丈の高い多年生草本; 木質の茎からできるアマのような繊維のために栽培される。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 104262,
+        "word": "カラムシ",
+        "meaning": "濃い緑の葉を持つ熱帯アジアの丈の高い多年生草本; 木質の茎からできるアマのような繊維のために栽培される。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 104263,
+        "word": "苧麻",
+        "meaning": "濃い緑の葉を持つ熱帯アジアの丈の高い多年生草本; 木質の茎からできるアマのような繊維のために栽培される。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かりにん",
+    "representativeId": 76639,
+    "members": [
+      {
+        "id": 76639,
+        "word": "借人",
+        "meaning": "同じ物あるいは同等品を返すと約束した上で、何かを受け取る人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104267,
+        "word": "かりにん",
+        "meaning": "同じ物あるいは同等品を返すと約束した上で、何かを受け取る人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かりょう",
+    "representativeId": 76642,
+    "members": [
+      {
+        "id": 76642,
+        "word": "火竜",
+        "meaning": "チュートンの神話の生き物; 通常、火を噴き、爬虫類のような体で、時として翼を持つとされる。",
+        "level": 4,
+        "genre": "fiction",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104270,
+        "word": "かりょう",
+        "meaning": "チュートンの神話の生き物; 通常、火を噴き、爬虫類のような体で、時として翼を持つとされる。",
+        "level": 4,
+        "genre": "fiction",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんかん",
+    "representativeId": 76655,
+    "members": [
+      {
+        "id": 76655,
+        "word": "感官",
+        "meaning": "刺激に反応する神経終末（皮膚、内臓、目、耳、鼻または口の）を持っている器官。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104276,
+        "word": "かんかん",
+        "meaning": "刺激に反応する神経終末（皮膚、内臓、目、耳、鼻または口の）を持っている器官。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんがん",
+    "representativeId": 76657,
+    "members": [
+      {
+        "id": 76657,
+        "word": "宦官",
+        "meaning": "去勢されて生殖能力のない男性。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104277,
+        "word": "かんがん",
+        "meaning": "去勢されて生殖能力のない男性。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんざい",
+    "representativeId": 76665,
+    "members": [
+      {
+        "id": 76665,
+        "word": "寒剤",
+        "meaning": "水の氷点以下の温度を得るために用いられる物質の混合物（通例塩や氷）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104283,
+        "word": "かんざい",
+        "meaning": "水の氷点以下の温度を得るために用いられる物質の混合物（通例塩や氷）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんじん",
+    "representativeId": 76673,
+    "members": [
+      {
+        "id": 76673,
+        "word": "姦人",
+        "meaning": "邪悪であるか凶悪な人; 邪悪な人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104288,
+        "word": "かんじん",
+        "meaning": "邪悪であるか凶悪な人; 邪悪な人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんだん",
+    "representativeId": 76685,
+    "members": [
+      {
+        "id": 76685,
+        "word": "間断",
+        "meaning": "何かが一時的に停止されている休止時間。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104293,
+        "word": "かんだん",
+        "meaning": "何かが一時的に停止されている休止時間。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんちき",
+    "representativeId": 76686,
+    "members": [
+      {
+        "id": 76686,
+        "word": "感知器",
+        "meaning": "信号や刺激（熱や圧力、光、動きなど）を受信する装置で、特有の方法で反応する。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104294,
+        "word": "かんちき",
+        "meaning": "信号や刺激（熱や圧力、光、動きなど）を受信する装置で、特有の方法で反応する。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいこん",
+    "representativeId": 76714,
+    "members": [
+      {
+        "id": 76714,
+        "word": "外婚",
+        "meaning": "習慣あるいは法律の要請で、同じ一族あるいは集団以外の相手と結婚すること。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104310,
+        "word": "がいこん",
+        "meaning": "習慣あるいは法律の要請で、同じ一族あるいは集団以外の相手と結婚すること。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいへん",
+    "representativeId": 76723,
+    "members": [
+      {
+        "id": 76723,
+        "word": "外辺",
+        "meaning": "遠く隔った区域（都市か町の）。",
+        "level": 4,
+        "genre": "place",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104317,
+        "word": "がいへん",
+        "meaning": "遠く隔った区域（都市か町の）。",
+        "level": 4,
+        "genre": "place",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がんぶつ",
+    "representativeId": 76747,
+    "members": [
+      {
+        "id": 76747,
+        "word": "玩物",
+        "meaning": "遊ぶために考案された人工品。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104349,
+        "word": "がんぶつ",
+        "meaning": "遊ぶために考案された人工品。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 104350,
+        "word": "翫物",
+        "meaning": "遊ぶために考案された人工品。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きさんじ",
+    "representativeId": 76767,
+    "members": [
+      {
+        "id": 76767,
+        "word": "気散じ",
+        "meaning": "気晴らしをしたり、楽しんだり、刺激になったりするような活動。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104361,
+        "word": "きさんじ",
+        "meaning": "気晴らしをしたり、楽しんだり、刺激になったりするような活動。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かたきうち",
+    "representativeId": 79923,
+    "members": [
+      {
+        "id": 79923,
+        "word": "敵討ち",
+        "meaning": "被害や犯罪の報いとして取る行動。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106610,
+        "word": "かたきうち",
+        "meaning": "被害や犯罪の報いとして取る行動。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 106611,
+        "word": "かたき討ち",
+        "meaning": "被害や犯罪の報いとして取る行動。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 106612,
+        "word": "仇討ち",
+        "meaning": "被害や犯罪の報いとして取る行動。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 106613,
+        "word": "敵討",
+        "meaning": "被害や犯罪の報いとして取る行動。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かたんせい",
+    "representativeId": 79928,
+    "members": [
+      {
+        "id": 79928,
+        "word": "可鍛性",
+        "meaning": "物理的に可鍛性がある特性; 壊さずに、細工したり、槌で打ったり、形づくったりすることのできる物の特性。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106616,
+        "word": "かたんせい",
+        "meaning": "物理的に可鍛性がある特性; 壊さずに、細工したり、槌で打ったり、形づくったりすることのできる物の特性。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かちょうど",
+    "representativeId": 79930,
+    "members": [
+      {
+        "id": 79930,
+        "word": "可聴度",
+        "meaning": "聞こえること、耳によって知覚される性質、事実、度合い。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106618,
+        "word": "かちょうど",
+        "meaning": "聞こえること、耳によって知覚される性質、事実、度合い。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かっきゅう",
+    "representativeId": 79931,
+    "members": [
+      {
+        "id": 79931,
+        "word": "割球",
+        "meaning": "受精卵の裂け目から生じた細胞。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106619,
+        "word": "かっきゅう",
+        "meaning": "受精卵の裂け目から生じた細胞。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かつじんが",
+    "representativeId": 79934,
+    "members": [
+      {
+        "id": 79934,
+        "word": "活人画",
+        "meaning": "（まるで絵画のように）魅力的に配置された一団の人々。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106620,
+        "word": "かつじんが",
+        "meaning": "（まるで絵画のように）魅力的に配置された一団の人々。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かどわかし",
+    "representativeId": 79938,
+    "members": [
+      {
+        "id": 79938,
+        "word": "勾引",
+        "meaning": "（通常、身代金のために）犠牲者を不法に捕らえ拘禁する人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106624,
+        "word": "かどわかし",
+        "meaning": "（通常、身代金のために）犠牲者を不法に捕らえ拘禁する人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 106625,
+        "word": "勾引し",
+        "meaning": "（通常、身代金のために）犠牲者を不法に捕らえ拘禁する人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かわりよう",
+    "representativeId": 79959,
+    "members": [
+      {
+        "id": 79959,
+        "word": "変わりよう",
+        "meaning": "何かが1つの状態または段階からもう一つに通過するときに、起こる出来事。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 79960,
+        "word": "変わり様",
+        "meaning": "何かが1つの状態または段階からもう一つに通過するときに、起こる出来事。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106679,
+        "word": "かわりよう",
+        "meaning": "何かが1つの状態または段階からもう一つに通過するときに、起こる出来事。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんこうり",
+    "representativeId": 79964,
+    "members": [
+      {
+        "id": 79964,
+        "word": "官公吏",
+        "meaning": "政府を運営するために選出または任命された人々。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106683,
+        "word": "かんこうり",
+        "meaning": "政府を運営するために選出または任命された人々。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんさつい",
+    "representativeId": 79966,
+    "members": [
+      {
+        "id": 79966,
+        "word": "監察医",
+        "meaning": "自然死でない死体を検死する役人。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106684,
+        "word": "かんさつい",
+        "meaning": "自然死でない死体を検死する役人。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんせいゆ",
+    "representativeId": 79971,
+    "members": [
+      {
+        "id": 79971,
+        "word": "乾性油",
+        "meaning": "酸化のため大気に触れると硬化し、しばしば塗料またはワニスの主成分として用いられる油。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106687,
+        "word": "かんせいゆ",
+        "meaning": "酸化のため大気に触れると硬化し、しばしば塗料またはワニスの主成分として用いられる油。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんたんふ",
+    "representativeId": 79973,
+    "members": [
+      {
+        "id": 79973,
+        "word": "感嘆符",
+        "meaning": "感嘆の後に使われる句読点（！）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106689,
+        "word": "かんたんふ",
+        "meaning": "感嘆の後に使われる句読点（！）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 106690,
+        "word": "感歎符",
+        "meaning": "感嘆の後に使われる句読点（！）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんちょう",
+    "representativeId": 79974,
+    "members": [
+      {
+        "id": 79974,
+        "word": "浣腸",
+        "meaning": "刺激して排便を促すための肛門からの液体の注入; 場合によっては診断の目的に用いられる。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106691,
+        "word": "かん腸",
+        "meaning": "刺激して排便を促すための肛門からの液体の注入; 場合によっては診断の目的に用いられる。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 106692,
+        "word": "カンチョウ",
+        "meaning": "刺激して排便を促すための肛門からの液体の注入; 場合によっては診断の目的に用いられる。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 106693,
+        "word": "潅腸",
+        "meaning": "刺激して排便を促すための肛門からの液体の注入; 場合によっては診断の目的に用いられる。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 106694,
+        "word": "灌腸",
+        "meaning": "刺激して排便を促すための肛門からの液体の注入; 場合によっては診断の目的に用いられる。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんとんご",
+    "representativeId": 79978,
+    "members": [
+      {
+        "id": 79978,
+        "word": "広東語",
+        "meaning": "広東および隣接地方、香港さらに広く海外で使われている中国語の方言。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106695,
+        "word": "カントンご",
+        "meaning": "広東および隣接地方、香港さらに広く海外で使われている中国語の方言。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいしゃし",
+    "representativeId": 79988,
+    "members": [
+      {
+        "id": 79988,
+        "word": "外斜視",
+        "meaning": "一方のもしくは両方の眼が外側に向いている斜視。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106707,
+        "word": "がいしゃし",
+        "meaning": "一方のもしくは両方の眼が外側に向いている斜視。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がくしごう",
+    "representativeId": 79993,
+    "members": [
+      {
+        "id": 79993,
+        "word": "学士号",
+        "meaning": "学部の科目を首尾よく収めた人の授与される学位。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106712,
+        "word": "がくしごう",
+        "meaning": "学部の科目を首尾よく収めた人の授与される学位。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がんかがく",
+    "representativeId": 80006,
+    "members": [
+      {
+        "id": 80006,
+        "word": "眼科学",
+        "meaning": "目とその病気に関する医学の分野。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106718,
+        "word": "がんかがく",
+        "meaning": "目とその病気に関する医学の分野。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きこうがく",
+    "representativeId": 80020,
+    "members": [
+      {
+        "id": 80020,
+        "word": "気候学",
+        "meaning": "気候とその現象の気象学。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106732,
+        "word": "きこうがく",
+        "meaning": "気候とその現象の気象学。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きしゃちん",
+    "representativeId": 80022,
+    "members": [
+      {
+        "id": 80022,
+        "word": "汽車賃",
+        "meaning": "列車で旅行のために請求された料金。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106735,
+        "word": "きしゃちん",
+        "meaning": "列車で旅行のために請求された料金。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きじゅつし",
+    "representativeId": 80026,
+    "members": [
+      {
+        "id": 80026,
+        "word": "奇術師",
+        "meaning": "観客を楽しませるために魔法のような奇術を演じる人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106736,
+        "word": "きじゅつし",
+        "meaning": "観客を楽しませるために魔法のような奇術を演じる人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きどうせん",
+    "representativeId": 80031,
+    "members": [
+      {
+        "id": 80031,
+        "word": "軌道船",
+        "meaning": "人工の装置で、地球あるいは月の周りの軌道を周回する。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106751,
+        "word": "きどうせん",
+        "meaning": "人工の装置で、地球あるいは月の周りの軌道を周回する。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きばたらき",
+    "representativeId": 80037,
+    "members": [
+      {
+        "id": 80037,
+        "word": "気働き",
+        "meaning": "相手の気持ちを害することなく、人との関わりを持つ思いやり。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106768,
+        "word": "きばたらき",
+        "meaning": "相手の気持ちを害することなく、人との関わりを持つ思いやり。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゅうあい",
+    "representativeId": 80055,
+    "members": [
+      {
+        "id": 80055,
+        "word": "求愛",
+        "meaning": "男性の女性への求愛; 女性の愛を求める（通常結婚の意図で）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106780,
+        "word": "きゅうあい",
+        "meaning": "男性の女性への求愛; 女性の愛を求める（通常結婚の意図で）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゅうかく",
+    "representativeId": 80058,
+    "members": [
+      {
+        "id": 80058,
+        "word": "嗅覚",
+        "meaning": "私たちがにおいを区別できる能力。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106781,
+        "word": "きゅうかく",
+        "meaning": "私たちがにおいを区別できる能力。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゅうしん",
+    "representativeId": 80063,
+    "members": [
+      {
+        "id": 80063,
+        "word": "丘疹",
+        "meaning": "非化膿性の皮膚の小さな炎症性隆起 （水疱瘡の場合のように）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106782,
+        "word": "きゅうしん",
+        "meaning": "非化膿性の皮膚の小さな炎症性隆起 （水疱瘡の場合のように）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 106783,
+        "word": "丘しん",
+        "meaning": "非化膿性の皮膚の小さな炎症性隆起 （水疱瘡の場合のように）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かしみあやぎ",
+    "representativeId": 82456,
+    "members": [
+      {
+        "id": 82456,
+        "word": "カシミア山羊",
+        "meaning": "カシミヤ・ウールとして非常に珍重されるつややかな下毛を持つヒマラヤヤギ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109027,
+        "word": "カシミアやぎ",
+        "meaning": "カシミヤ・ウールとして非常に珍重されるつややかな下毛を持つヒマラヤヤギ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かせいそーだ",
+    "representativeId": 82459,
+    "members": [
+      {
+        "id": 82459,
+        "word": "苛性ソーダ",
+        "meaning": "強いアルカリ性の腐食薬で、石鹸や紙、アルミニウム、ナトリウム化合物の製造に用いられる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109033,
+        "word": "かせいソーダ",
+        "meaning": "強いアルカリ性の腐食薬で、石鹸や紙、アルミニウム、ナトリウム化合物の製造に用いられる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かたかんせつ",
+    "representativeId": 82460,
+    "members": [
+      {
+        "id": 82460,
+        "word": "肩関節",
+        "meaning": "上腕の頭部と肩甲骨の腔の間の球窩関節。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109035,
+        "word": "かたかんせつ",
+        "meaning": "上腕の頭部と肩甲骨の腔の間の球窩関節。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かとうせいじ",
+    "representativeId": 82474,
+    "members": [
+      {
+        "id": 82474,
+        "word": "寡頭政治",
+        "meaning": "少数の人々によって統治される政治制度。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109052,
+        "word": "かとうせいじ",
+        "meaning": "少数の人々によって統治される政治制度。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かみくずかご",
+    "representativeId": 82483,
+    "members": [
+      {
+        "id": 82483,
+        "word": "紙くずかご",
+        "meaning": "上部が開いた容器; 捨てられた紙と他のゴミのために。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 82484,
+        "word": "紙屑籠",
+        "meaning": "上部が開いた容器; 捨てられた紙と他のゴミのために。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109070,
+        "word": "かみくずかご",
+        "meaning": "上部が開いた容器; 捨てられた紙と他のゴミのために。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 109071,
+        "word": "紙屑かご",
+        "meaning": "上部が開いた容器; 捨てられた紙と他のゴミのために。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かりうけにん",
+    "representativeId": 82490,
+    "members": [
+      {
+        "id": 82490,
+        "word": "借り受け人",
+        "meaning": "同じ物あるいは同等品を返すと約束した上で、何かを受け取る人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109082,
+        "word": "かりうけにん",
+        "meaning": "同じ物あるいは同等品を返すと約束した上で、何かを受け取る人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かりすませい",
+    "representativeId": 82491,
+    "members": [
+      {
+        "id": 82491,
+        "word": "カリスマ性",
+        "meaning": "他の人々に影響を与えることができる個人的な魅力または面白さ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109084,
+        "word": "カリスマせい",
+        "meaning": "他の人々に影響を与えることができる個人的な魅力または面白さ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かるのーせき",
+    "representativeId": 82496,
+    "members": [
+      {
+        "id": 82496,
+        "word": "カルノー石",
+        "meaning": "黄色の放射性の鉱物; ウラニウム、ラジウム、バナジウムの鉱石。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109090,
+        "word": "カルノーせき",
+        "meaning": "黄色の放射性の鉱物; ウラニウム、ラジウム、バナジウムの鉱石。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんかんぼう",
+    "representativeId": 82499,
+    "members": [
+      {
+        "id": 82499,
+        "word": "かんかん帽",
+        "meaning": "平らな冠のわらでできている固い帽子。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109099,
+        "word": "かんかんぼう",
+        "meaning": "平らな冠のわらでできている固い帽子。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 109100,
+        "word": "カンカン帽",
+        "meaning": "平らな冠のわらでできている固い帽子。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんとうげん",
+    "representativeId": 82513,
+    "members": [
+      {
+        "id": 82513,
+        "word": "巻頭言",
+        "meaning": "本の本文の前にある短い導入的なエッセイ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109129,
+        "word": "かんとうげん",
+        "meaning": "本の本文の前にある短い導入的なエッセイ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんれんつう",
+    "representativeId": 82518,
+    "members": [
+      {
+        "id": 82518,
+        "word": "関連痛",
+        "meaning": "痛みが予想される負傷したまたは患部とは異なった身体の場所で感じられる痛み。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109141,
+        "word": "かんれんつう",
+        "meaning": "痛みが予想される負傷したまたは患部とは異なった身体の場所で感じられる痛み。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいこうせい",
+    "representativeId": 82522,
+    "members": [
+      {
+        "id": 82522,
+        "word": "外向性",
+        "meaning": "外向的な性質; 自己の外にあるものへの関心。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109144,
+        "word": "がいこうせい",
+        "meaning": "外向的な性質; 自己の外にあるものへの関心。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいこきゅう",
+    "representativeId": 82524,
+    "members": [
+      {
+        "id": 82524,
+        "word": "外呼吸",
+        "meaning": "吸入と吐き出すからだの行為; 空気から酸素を取り入れ、二酸化炭素を排出するプロセス。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109146,
+        "word": "がいこきゅう",
+        "meaning": "吸入と吐き出すからだの行為; 空気から酸素を取り入れ、二酸化炭素を排出するプロセス。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいてんきん",
+    "representativeId": 82528,
+    "members": [
+      {
+        "id": 82528,
+        "word": "外転筋",
+        "meaning": "中央線から離れて体を引っぱる筋肉。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109151,
+        "word": "がいてんきん",
+        "meaning": "中央線から離れて体を引っぱる筋肉。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がんさいぼう",
+    "representativeId": 82539,
+    "members": [
+      {
+        "id": 82539,
+        "word": "癌細胞",
+        "meaning": "悪性腫瘍の部分である細胞。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109165,
+        "word": "がんさいぼう",
+        "meaning": "悪性腫瘍の部分である細胞。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 109166,
+        "word": "ガン細胞",
+        "meaning": "悪性腫瘍の部分である細胞。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がんせきがく",
+    "representativeId": 82540,
+    "members": [
+      {
+        "id": 82540,
+        "word": "岩石学",
+        "meaning": "岩を研究する地質学の分野：それらの起源、形状、組成および分類。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109168,
+        "word": "がんせきがく",
+        "meaning": "岩を研究する地質学の分野：それらの起源、形状、組成および分類。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がんろうぶつ",
+    "representativeId": 82541,
+    "members": [
+      {
+        "id": 82541,
+        "word": "玩弄物",
+        "meaning": "遊ぶために考案された人工品。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109174,
+        "word": "がんろうぶつ",
+        "meaning": "遊ぶために考案された人工品。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きくいただき",
+    "representativeId": 82544,
+    "members": [
+      {
+        "id": 82544,
+        "word": "菊戴",
+        "meaning": "黒の縁の黄色の樹冠の斑点のあるヨーロッパのキクイタダキ。",
+        "level": 4,
+        "genre": "place",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109178,
+        "word": "きくいただき",
+        "meaning": "黒の縁の黄色の樹冠の斑点のあるヨーロッパのキクイタダキ。",
+        "level": 4,
+        "genre": "place",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きそたいしゃ",
+    "representativeId": 82549,
+    "members": [
+      {
+        "id": 82549,
+        "word": "基礎代謝",
+        "meaning": "休止する状態で個人の身体を維持するのに必要なエネルギーの量。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109189,
+        "word": "きそたいしゃ",
+        "meaning": "休止する状態で個人の身体を維持するのに必要なエネルギーの量。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きっすいせん",
+    "representativeId": 82550,
+    "members": [
+      {
+        "id": 82550,
+        "word": "喫水線",
+        "meaning": "船が安定して浮いているとき水面に対応している線; しばしば船の外ぐぁに塗られる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109191,
+        "word": "きっすいせん",
+        "meaning": "船が安定して浮いているとき水面に対応している線; しばしば船の外ぐぁに塗られる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 109192,
+        "word": "吃水線",
+        "meaning": "船が安定して浮いているとき水面に対応している線; しばしば船の外ぐぁに塗られる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きつえんしつ",
+    "representativeId": 82552,
+    "members": [
+      {
+        "id": 82552,
+        "word": "喫煙室",
+        "meaning": "ホテルやクラブで喫煙者のために別に分けられた部屋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109194,
+        "word": "きつえんしつ",
+        "meaning": "ホテルやクラブで喫煙者のために別に分けられた部屋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きつねざるか",
+    "representativeId": 82555,
+    "members": [
+      {
+        "id": 82555,
+        "word": "キツネザル科",
+        "meaning": "典型的なキツネザル; マダガスカルの。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109195,
+        "word": "キツネザルか",
+        "meaning": "典型的なキツネザル; マダガスカルの。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きばくそうち",
+    "representativeId": 82560,
+    "members": [
+      {
+        "id": 82560,
+        "word": "起爆装置",
+        "meaning": "機械的または電気的爆発装置または小量の爆発物; 爆薬を破裂させる反応を起こすのに使用される。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109205,
+        "word": "きばくそうち",
+        "meaning": "機械的または電気的爆発装置または小量の爆発物; 爆薬を破裂させる反応を起こすのに使用される。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゃんぷむら",
+    "representativeId": 82573,
+    "members": [
+      {
+        "id": 82573,
+        "word": "キャンプ村",
+        "meaning": "休暇を過ごす人々がテント張ることができる場所。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109213,
+        "word": "キャンプむら",
+        "meaning": "休暇を過ごす人々がテント張ることができる場所。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゅうきょう",
+    "representativeId": 82576,
+    "members": [
+      {
+        "id": 82576,
+        "word": "窮境",
+        "meaning": "脱出することが難しく、特に不快で辛い状態。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109214,
+        "word": "きゅうきょう",
+        "meaning": "脱出することが難しく、特に不快で辛い状態。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かしょくのてん",
+    "representativeId": 84496,
+    "members": [
+      {
+        "id": 84496,
+        "word": "華燭の典",
+        "meaning": "結婚の儀式が執り行われる社会的行事。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111526,
+        "word": "かしょくのてん",
+        "meaning": "結婚の儀式が執り行われる社会的行事。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かっこうのまと",
+    "representativeId": 84499,
+    "members": [
+      {
+        "id": 84499,
+        "word": "かっこうの的",
+        "meaning": "敵意を抱いている人または権威による攻撃の目標となる人（特に嘲笑または搾取の犠牲者）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111532,
+        "word": "かっこうのまと",
+        "meaning": "敵意を抱いている人または権威による攻撃の目標となる人（特に嘲笑または搾取の犠牲者）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 111533,
+        "word": "恰好の的",
+        "meaning": "敵意を抱いている人または権威による攻撃の目標となる人（特に嘲笑または搾取の犠牲者）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 111534,
+        "word": "格好の的",
+        "meaning": "敵意を抱いている人または権威による攻撃の目標となる人（特に嘲笑または搾取の犠牲者）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かみまきたばこ",
+    "representativeId": 84505,
+    "members": [
+      {
+        "id": 84505,
+        "word": "紙巻煙草",
+        "meaning": "紙に包んだ細かく挽いたタバコ; 喫煙用。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111549,
+        "word": "かみまきたばこ",
+        "meaning": "紙に包んだ細かく挽いたタバコ; 喫煙用。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 111550,
+        "word": "かみまきタバコ",
+        "meaning": "紙に包んだ細かく挽いたタバコ; 喫煙用。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 111551,
+        "word": "紙巻きたばこ",
+        "meaning": "紙に包んだ細かく挽いたタバコ; 喫煙用。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 111552,
+        "word": "紙巻きタバコ",
+        "meaning": "紙に包んだ細かく挽いたタバコ; 喫煙用。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 111553,
+        "word": "紙巻き煙草",
+        "meaning": "紙に包んだ細かく挽いたタバコ; 喫煙用。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 111554,
+        "word": "紙巻たばこ",
+        "meaning": "紙に包んだ細かく挽いたタバコ; 喫煙用。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 111555,
+        "word": "紙巻タバコ",
+        "meaning": "紙に包んだ細かく挽いたタバコ; 喫煙用。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かりかんじょう",
+    "representativeId": 84509,
+    "members": [
+      {
+        "id": 84509,
+        "word": "仮勘定",
+        "meaning": "分析と永久的な区分がされている間、疑わしい納入と出納または不一致のある口座を一時的に行うのに使用される口座。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111557,
+        "word": "かりかんじょう",
+        "meaning": "分析と永久的な区分がされている間、疑わしい納入と出納または不一致のある口座を一時的に行うのに使用される口座。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かりみょうばん",
+    "representativeId": 84510,
+    "members": [
+      {
+        "id": 84510,
+        "word": "カリ明礬",
+        "meaning": "2倍のアルミニウムの硫酸塩の白色結晶性：カリウム、アルミニウムの2倍の硫酸塩。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111558,
+        "word": "カリみょうばん",
+        "meaning": "2倍のアルミニウムの硫酸塩の白色結晶性：カリウム、アルミニウムの2倍の硫酸塩。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんしょうこく",
+    "representativeId": 84515,
+    "members": [
+      {
+        "id": 84515,
+        "word": "緩衝国",
+        "meaning": "対抗している二大国の間の、中立的な小国。",
+        "level": 4,
+        "genre": "place",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111570,
+        "word": "かんしょうこく",
+        "meaning": "対抗している二大国の間の、中立的な小国。",
+        "level": 4,
+        "genre": "place",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんぜんきたい",
+    "representativeId": 84519,
+    "members": [
+      {
+        "id": 84519,
+        "word": "完全気体",
+        "meaning": "分子間の力が発生せず、分子の体積も無視し得るような仮説上の気体。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111578,
+        "word": "かんぜんきたい",
+        "meaning": "分子間の力が発生せず、分子の体積も無視し得るような仮説上の気体。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんぜんこよう",
+    "representativeId": 84520,
+    "members": [
+      {
+        "id": 84520,
+        "word": "完全雇用",
+        "meaning": "自分の好む種の仕事に現行の賃金率で就労したいと望む者が全員雇用される時の経済状態。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111579,
+        "word": "かんぜんこよう",
+        "meaning": "自分の好む種の仕事に現行の賃金率で就労したいと望む者が全員雇用される時の経済状態。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんぜんしゅぎ",
+    "representativeId": 84521,
+    "members": [
+      {
+        "id": 84521,
+        "word": "完全主義",
+        "meaning": "完璧に達していないものには満足を感じない性質。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111580,
+        "word": "かんぜんしゅぎ",
+        "meaning": "完璧に達していないものには満足を感じない性質。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんてつしょう",
+    "representativeId": 84522,
+    "members": [
+      {
+        "id": 84522,
+        "word": "肝蛭症",
+        "meaning": "肝蛭が侵入すること; 時折肝臓障害が起こる; 肝臓腐敗に関係がある。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111584,
+        "word": "かんてつしょう",
+        "meaning": "肝蛭が侵入すること; 時折肝臓障害が起こる; 肝臓腐敗に関係がある。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんてんばいち",
+    "representativeId": 84523,
+    "members": [
+      {
+        "id": 84523,
+        "word": "寒天培地",
+        "meaning": "ゲル化剤として寒天を使用する培地。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111585,
+        "word": "かんてんばいち",
+        "meaning": "ゲル化剤として寒天を使用する培地。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がくいろんぶん",
+    "representativeId": 84531,
+    "members": [
+      {
+        "id": 84531,
+        "word": "学位論文",
+        "meaning": "研究から生じた新しい観点を前へ進める論文; 通常上級学位のための必要要件。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111598,
+        "word": "がくいろんぶん",
+        "meaning": "研究から生じた新しい観点を前へ進める論文; 通常上級学位のための必要要件。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がくめんかかく",
+    "representativeId": 84534,
+    "members": [
+      {
+        "id": 84534,
+        "word": "額面価格",
+        "meaning": "発行会社が設定した証券価格; 市場価格には関係ない。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111603,
+        "word": "がくめんかかく",
+        "meaning": "発行会社が設定した証券価格; 市場価格には関係ない。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きかいこうがく",
+    "representativeId": 84541,
+    "members": [
+      {
+        "id": 84541,
+        "word": "機械工学",
+        "meaning": "機械の設計、架設、操作を扱う工学の分野。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111618,
+        "word": "きかいこうがく",
+        "meaning": "機械の設計、架設、操作を扱う工学の分野。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きかんせっかい",
+    "representativeId": 84542,
+    "members": [
+      {
+        "id": 84542,
+        "word": "気管切開",
+        "meaning": "空気のための通路を確保するために差し込まれたチューブを用いて開口部を気管に作成する外科手術; 浮腫、癌あるいは他の原因によって咽頭が詰まった場合に行われる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111619,
+        "word": "きかんせっかい",
+        "meaning": "空気のための通路を確保するために差し込まれたチューブを用いて開口部を気管に作成する外科手術; 浮腫、癌あるいは他の原因によって咽頭が詰まった場合に行われる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きぎょうひみつ",
+    "representativeId": 84544,
+    "members": [
+      {
+        "id": 84544,
+        "word": "企業秘密",
+        "meaning": "製造業者に競争相手に勝る利点を与える秘密（方法、装置、または、秘訣）。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111621,
+        "word": "きぎょうひみつ",
+        "meaning": "製造業者に競争相手に勝る利点を与える秘密（方法、装置、または、秘訣）。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きこんだんせい",
+    "representativeId": 84545,
+    "members": [
+      {
+        "id": 84545,
+        "word": "既婚男性",
+        "meaning": "結婚した男性; 結婚によってある女性の配偶者となった人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111624,
+        "word": "きこんだんせい",
+        "meaning": "結婚した男性; 結婚によってある女性の配偶者となった人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きしょうきょく",
+    "representativeId": 84547,
+    "members": [
+      {
+        "id": 84547,
+        "word": "気象局",
+        "meaning": "気象データを収集、解釈し、気象を調査、予想することに責任を負う機関。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111625,
+        "word": "きしょうきょく",
+        "meaning": "気象データを収集、解釈し、気象を調査、予想することに責任を負う機関。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きたいていすう",
+    "representativeId": 84549,
+    "members": [
+      {
+        "id": 84549,
+        "word": "気体定数",
+        "meaning": "気体の方程式における普遍的な定数：圧力かける体積 ＝ Rかける温度; モグラ単位で1、ケルビンあたり8.3143ジュールと等しい。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111630,
+        "word": "きたいていすう",
+        "meaning": "気体の方程式における普遍的な定数：圧力かける体積 ＝ Rかける温度; モグラ単位で1、ケルビンあたり8.3143ジュールと等しい。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゃんぷじょう",
+    "representativeId": 84556,
+    "members": [
+      {
+        "id": 84556,
+        "word": "キャンプ場",
+        "meaning": "休暇を過ごす人々がテント張ることができる場所。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111639,
+        "word": "キャンプじょう",
+        "meaning": "休暇を過ごす人々がテント張ることができる場所。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゅうけいのう",
+    "representativeId": 84557,
+    "members": [
+      {
+        "id": 84557,
+        "word": "球形嚢",
+        "meaning": "小さな嚢またはポーチ（特に膜迷路のより小さな部屋）。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111641,
+        "word": "きゅうけいのう",
+        "meaning": "小さな嚢またはポーチ（特に膜迷路のより小さな部屋）。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゅうすいしゃ",
+    "representativeId": 84560,
+    "members": [
+      {
+        "id": 84560,
+        "word": "給水車",
+        "meaning": "水を運ぶ車（軍の部隊や仕事仲間たちのために、あるいは夏場に道路に散水して埃を押さえるなどの目的で）。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111646,
+        "word": "きゅうすいしゃ",
+        "meaning": "水を運ぶ車（軍の部隊や仕事仲間たちのために、あるいは夏場に道路に散水して埃を押さえるなどの目的で）。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゅうすいせん",
+    "representativeId": 84561,
+    "members": [
+      {
+        "id": 84561,
+        "word": "給水栓",
+        "meaning": "パイプか樽からの引水のための水栓。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 111647,
+        "word": "きゅうすいせん",
+        "meaning": "パイプか樽からの引水のための水栓。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かじょうせいさん",
+    "representativeId": 85890,
+    "members": [
+      {
+        "id": 85890,
+        "word": "過剰生産",
+        "meaning": "多すぎる、あるいは予想より多い生産。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113464,
+        "word": "かじょうせいさん",
+        "meaning": "多すぎる、あるいは予想より多い生産。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かせきねんりょう",
+    "representativeId": 85891,
+    "members": [
+      {
+        "id": 85891,
+        "word": "化石燃料",
+        "meaning": "地球の地殻の中の岩石中に保存されている有機物の残存物から成る燃料で、炭素と水素の含有度が高い。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113465,
+        "word": "かせきねんりょう",
+        "meaning": "地球の地殻の中の岩石中に保存されている有機物の残存物から成る燃料で、炭素と水素の含有度が高い。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かめんぶとうかい",
+    "representativeId": 85895,
+    "members": [
+      {
+        "id": 85895,
+        "word": "仮面舞踏会",
+        "meaning": "客が仮装し、仮面をつける舞踏会。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113477,
+        "word": "かめんぶとうかい",
+        "meaning": "客が仮装し、仮面をつける舞踏会。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんじょうがかり",
+    "representativeId": 85901,
+    "members": [
+      {
+        "id": 85901,
+        "word": "勘定係",
+        "meaning": "企業会計を管理したり検査したりする人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113489,
+        "word": "かんじょうがかり",
+        "meaning": "企業会計を管理したり検査したりする人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんせいゆうどう",
+    "representativeId": 85903,
+    "members": [
+      {
+        "id": 85903,
+        "word": "慣性誘導",
+        "meaning": "慣性に反応する機器によってミサイルをコントロールする方法。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113492,
+        "word": "かんせいゆうどう",
+        "meaning": "慣性に反応する機器によってミサイルをコントロールする方法。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんぼつこっせつ",
+    "representativeId": 85907,
+    "members": [
+      {
+        "id": 85907,
+        "word": "陥没骨折",
+        "meaning": "骨が押し込まれる頭蓋骨折。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113498,
+        "word": "かんぼつこっせつ",
+        "meaning": "骨が押し込まれる頭蓋骨折。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいしゅつぎらい",
+    "representativeId": 85909,
+    "members": [
+      {
+        "id": 85909,
+        "word": "外出嫌い",
+        "meaning": "めったに外に出かけない人; 歩き回ったり旅行したりしない人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113502,
+        "word": "がいしゅつぎらい",
+        "meaning": "めったに外に出かけない人; 歩き回ったり旅行したりしない人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいぶんぴつせん",
+    "representativeId": 85910,
+    "members": [
+      {
+        "id": 85910,
+        "word": "外分泌腺",
+        "meaning": "導管を通して外に分泌する腺。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113509,
+        "word": "がいぶんぴつせん",
+        "meaning": "導管を通して外に分泌する腺。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きしょうえいせい",
+    "representativeId": 85916,
+    "members": [
+      {
+        "id": 85916,
+        "word": "気象衛星",
+        "meaning": "下の地球の頻繁な写真を送信する衛星。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113530,
+        "word": "きしょうえいせい",
+        "meaning": "下の地球の頻繁な写真を送信する衛星。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きせつちょうせい",
+    "representativeId": 85918,
+    "members": [
+      {
+        "id": 85918,
+        "word": "季節調整",
+        "meaning": "1年の季節に応じて予測できる変動を吸収するために行われる、統計上の調整。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113534,
+        "word": "きせつちょうせい",
+        "meaning": "1年の季節に応じて予測できる変動を吸収するために行われる、統計上の調整。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きたないやりかた",
+    "representativeId": 85919,
+    "members": [
+      {
+        "id": 85919,
+        "word": "汚いやり方",
+        "meaning": "不親切であるか攻撃的なトリック。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113536,
+        "word": "きたないやりかた",
+        "meaning": "不親切であるか攻撃的なトリック。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゅうかんちょう",
+    "representativeId": 85925,
+    "members": [
+      {
+        "id": 85925,
+        "word": "九官鳥",
+        "meaning": "話すことをマネするように教えられるつやのある黒いアジアのムクドリ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 113544,
+        "word": "きゅうかんちょう",
+        "meaning": "話すことをマネするように教えられるつやのある黒いアジアのムクドリ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 113545,
+        "word": "キュウカンチョウ",
+        "meaning": "話すことをマネするように教えられるつやのある黒いアジアのムクドリ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かしょぶんしょとく",
+    "representativeId": 86660,
+    "members": [
+      {
+        "id": 86660,
+        "word": "可処分所得",
+        "meaning": "貯蓄または消費に可能な収入（税控除後）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 114779,
+        "word": "かしょぶんしょとく",
+        "meaning": "貯蓄または消費に可能な収入（税控除後）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんむりかいつぶり",
+    "representativeId": 86663,
+    "members": [
+      {
+        "id": 86663,
+        "word": "冠鳰",
+        "meaning": "黒い耳ふさを持つ大型の旧世界産カイツブリ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 114808,
+        "word": "かんむりかいつぶり",
+        "meaning": "黒い耳ふさを持つ大型の旧世界産カイツブリ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きじゅつげんごがく",
+    "representativeId": 86667,
+    "members": [
+      {
+        "id": 86667,
+        "word": "記述言語学",
+        "meaning": "価値判断のない音韻論、形態論および意味論に関連した言語の記述（特定の時間における）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 114819,
+        "word": "きじゅつげんごがく",
+        "meaning": "価値判断のない音韻論、形態論および意味論に関連した言語の記述（特定の時間における）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きのぼりかんがるー",
+    "representativeId": 86669,
+    "members": [
+      {
+        "id": 86669,
+        "word": "木登りカンガルー",
+        "meaning": "前脚と後脚が同じ長さのニューギニア・北オーストラリア産の樹上性ワラビー。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 114825,
+        "word": "きのぼりカンガルー",
+        "meaning": "前脚と後脚が同じ長さのニューギニア・北オーストラリア産の樹上性ワラビー。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 114826,
+        "word": "キノボリカンガルー",
+        "meaning": "前脚と後脚が同じ長さのニューギニア・北オーストラリア産の樹上性ワラビー。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きぼうてきかんそく",
+    "representativeId": 86670,
+    "members": [
+      {
+        "id": 86670,
+        "word": "希望的観測",
+        "meaning": "自分の望むことが真実だという幻想。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 114830,
+        "word": "きぼうてきかんそく",
+        "meaning": "自分の望むことが真実だという幻想。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かぶしきとりひきじょ",
+    "representativeId": 87093,
+    "members": [
+      {
+        "id": 87093,
+        "word": "株式取引所",
+        "meaning": "プロの株式仲買人によって有価証券の取引が行われる取引所。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 115653,
+        "word": "かぶしきとりひきじょ",
+        "meaning": "プロの株式仲買人によって有価証券の取引が行われる取引所。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんきゅうおんどけい",
+    "representativeId": 87094,
+    "members": [
+      {
+        "id": 87094,
+        "word": "乾球温度計",
+        "meaning": "乾球のある通常の温度計; 大気の温度を測定するのに用いる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 115657,
+        "word": "かんきゅうおんどけい",
+        "meaning": "乾球のある通常の温度計; 大気の温度を測定するのに用いる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きたせきどうかいりゅう",
+    "representativeId": 87309,
+    "members": [
+      {
+        "id": 87309,
+        "word": "北赤道海流",
+        "meaning": "赤道のすぐ北の太平洋を西に向かって流れる赤道海流。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 116127,
+        "word": "きたせきどうかいりゅう",
+        "meaning": "赤道のすぐ北の太平洋を西に向かって流れる赤道海流。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かたくそうさくれいじょう",
+    "representativeId": 87414,
+    "members": [
+      {
+        "id": 87414,
+        "word": "家宅捜索令状",
+        "meaning": "法執行官が犯罪を犯した対象または関係者を捜して、裁判所に彼らを出現する許可を与えている令状; この令状には役人が捜す可能性のある場所が書かれている。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 116365,
+        "word": "かたくそうさくれいじょう",
+        "meaning": "法執行官が犯罪を犯した対象または関係者を捜して、裁判所に彼らを出現する許可を与えている令状; この令状には役人が捜す可能性のある場所が書かれている。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいこくじんきょうふしょう",
+    "representativeId": 87459,
+    "members": [
+      {
+        "id": 87459,
+        "word": "外国人恐怖症",
+        "meaning": "外国人や見知らぬ人への恐怖症。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 116514,
+        "word": "がいこくじんきょうふしょう",
+        "meaning": "外国人や見知らぬ人への恐怖症。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がりれいしきぼうえんきょう",
+    "representativeId": 87460,
+    "members": [
+      {
+        "id": 87460,
+        "word": "ガリレイ式望遠鏡",
+        "meaning": "屈折型望遠鏡の一種で、天文学ではもう使われていない。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 116516,
+        "word": "ガリレイしきぼうえんきょう",
+        "meaning": "屈折型望遠鏡の一種で、天文学ではもう使われていない。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かりゅうきゅうげんしょうしょう",
+    "representativeId": 87497,
+    "members": [
+      {
+        "id": 87497,
+        "word": "顆粒球減少症",
+        "meaning": "顆粒性白血球が急激に減少することによって起こる急性の血液疾患（放射線療法や薬剤療法によってしばしば起こる）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 116661,
+        "word": "かりゅうきゅうげんしょうしょう",
+        "meaning": "顆粒性白血球が急激に減少することによって起こる急性の血液疾患（放射線療法や薬剤療法によってしばしば起こる）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かぞくおん",
+    "representativeId": 91213,
+    "members": [
+      {
+        "id": 91213,
+        "word": "下属音",
+        "meaning": "主音から数えて、音階の第四番目に当たる音。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106608,
+        "word": "かぞくおん",
+        "meaning": "主音から数えて、音階の第四番目に当たる音。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がくご",
+    "representativeId": 91253,
+    "members": [
+      {
+        "id": 91253,
+        "word": "楽語",
+        "meaning": "速度や表情など、演奏の仕方を示す音楽の言葉。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103084,
+        "word": "がくご",
+        "meaning": "速度や表情など、演奏の仕方を示す音楽の言葉。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きほんたんい",
+    "representativeId": 91257,
+    "members": [
+      {
+        "id": 91257,
+        "word": "基本単位",
+        "meaning": "単位の体系で、ほかの単位から組み立てずに定める基礎の単位。",
+        "level": 4,
+        "genre": "physics",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109207,
+        "word": "きほんたんい",
+        "meaning": "単位の体系で、ほかの単位から組み立てずに定める基礎の単位。",
+        "level": 4,
+        "genre": "physics",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんめ",
+    "representativeId": 91271,
+    "members": [
+      {
+        "id": 91271,
+        "word": "貫目",
+        "meaning": "質量を表す貫の呼び名。一貫目は3.75キログラム。",
+        "level": 4,
+        "genre": "physics",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103080,
+        "word": "かんめ",
+        "meaning": "質量を表す貫の呼び名。一貫目は3.75キログラム。",
+        "level": 4,
+        "genre": "physics",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きのえ",
+    "representativeId": 91911,
+    "members": [
+      {
+        "id": 91911,
+        "word": "甲",
+        "meaning": "十干の一つ「甲」の読み方。十二支と組み合わせて、年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103124,
+        "word": "きのえ",
+        "meaning": "十干の一つ「甲」の読み方。十二支と組み合わせて、年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きのと",
+    "representativeId": 91912,
+    "members": [
+      {
+        "id": 91912,
+        "word": "乙",
+        "meaning": "十干の一つ「乙」の読み方。十二支と組み合わせて、年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103125,
+        "word": "きのと",
+        "meaning": "十干の一つ「乙」の読み方。十二支と組み合わせて、年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かのえ",
+    "representativeId": 91917,
+    "members": [
+      {
+        "id": 91917,
+        "word": "庚",
+        "meaning": "十干の一つ「庚」の読み方。十二支と組み合わせて、年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103057,
+        "word": "かのえ",
+        "meaning": "十干の一つ「庚」の読み方。十二支と組み合わせて、年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かのと",
+    "representativeId": 91918,
+    "members": [
+      {
+        "id": 91918,
+        "word": "辛",
+        "meaning": "十干の一つ「辛」の読み方。十二支と組み合わせて、年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 103058,
+        "word": "かのと",
+        "meaning": "十干の一つ「辛」の読み方。十二支と組み合わせて、年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きのえね",
+    "representativeId": 91933,
+    "members": [
+      {
+        "id": 91933,
+        "word": "甲子",
+        "meaning": "十干の「甲」と十二支の「子」を組み合わせた、六十干支の1番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104376,
+        "word": "きのえね",
+        "meaning": "十干の「甲」と十二支の「子」を組み合わせた、六十干支の1番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きのとうし",
+    "representativeId": 91934,
+    "members": [
+      {
+        "id": 91934,
+        "word": "乙丑",
+        "meaning": "十干の「乙」と十二支の「丑」を組み合わせた、六十干支の2番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106763,
+        "word": "きのとうし",
+        "meaning": "十干の「乙」と十二支の「丑」を組み合わせた、六十干支の2番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かのえうま",
+    "representativeId": 91939,
+    "members": [
+      {
+        "id": 91939,
+        "word": "庚午",
+        "meaning": "十干の「庚」と十二支の「午」を組み合わせた、六十干支の7番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106635,
+        "word": "かのえうま",
+        "meaning": "十干の「庚」と十二支の「午」を組み合わせた、六十干支の7番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かのとひつじ",
+    "representativeId": 91940,
+    "members": [
+      {
+        "id": 91940,
+        "word": "辛未",
+        "meaning": "十干の「辛」と十二支の「未」を組み合わせた、六十干支の8番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109062,
+        "word": "かのとひつじ",
+        "meaning": "十干の「辛」と十二支の「未」を組み合わせた、六十干支の8番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きのえいぬ",
+    "representativeId": 91943,
+    "members": [
+      {
+        "id": 91943,
+        "word": "甲戌",
+        "meaning": "十干の「甲」と十二支の「戌」を組み合わせた、六十干支の11番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106756,
+        "word": "きのえいぬ",
+        "meaning": "十干の「甲」と十二支の「戌」を組み合わせた、六十干支の11番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きのとい",
+    "representativeId": 91944,
+    "members": [
+      {
+        "id": 91944,
+        "word": "乙亥",
+        "meaning": "十干の「乙」と十二支の「亥」を組み合わせた、六十干支の12番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104377,
+        "word": "きのとい",
+        "meaning": "十干の「乙」と十二支の「亥」を組み合わせた、六十干支の12番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かのえたつ",
+    "representativeId": 91949,
+    "members": [
+      {
+        "id": 91949,
+        "word": "庚辰",
+        "meaning": "十干の「庚」と十二支の「辰」を組み合わせた、六十干支の17番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106636,
+        "word": "かのえたつ",
+        "meaning": "十干の「庚」と十二支の「辰」を組み合わせた、六十干支の17番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かのとみ",
+    "representativeId": 91950,
+    "members": [
+      {
+        "id": 91950,
+        "word": "辛巳",
+        "meaning": "十干の「辛」と十二支の「巳」を組み合わせた、六十干支の18番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104233,
+        "word": "かのとみ",
+        "meaning": "十干の「辛」と十二支の「巳」を組み合わせた、六十干支の18番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きのえさる",
+    "representativeId": 91953,
+    "members": [
+      {
+        "id": 91953,
+        "word": "甲申",
+        "meaning": "十干の「甲」と十二支の「申」を組み合わせた、六十干支の21番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106758,
+        "word": "きのえさる",
+        "meaning": "十干の「甲」と十二支の「申」を組み合わせた、六十干支の21番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きのととり",
+    "representativeId": 91954,
+    "members": [
+      {
+        "id": 91954,
+        "word": "乙酉",
+        "meaning": "十干の「乙」と十二支の「酉」を組み合わせた、六十干支の22番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106764,
+        "word": "きのととり",
+        "meaning": "十干の「乙」と十二支の「酉」を組み合わせた、六十干支の22番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かのえとら",
+    "representativeId": 91959,
+    "members": [
+      {
+        "id": 91959,
+        "word": "庚寅",
+        "meaning": "十干の「庚」と十二支の「寅」を組み合わせた、六十干支の27番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106637,
+        "word": "かのえとら",
+        "meaning": "十干の「庚」と十二支の「寅」を組み合わせた、六十干支の27番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かのとう",
+    "representativeId": 91960,
+    "members": [
+      {
+        "id": 91960,
+        "word": "辛卯",
+        "meaning": "十干の「辛」と十二支の「卯」を組み合わせた、六十干支の28番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104232,
+        "word": "かのとう",
+        "meaning": "十干の「辛」と十二支の「卯」を組み合わせた、六十干支の28番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きのえうま",
+    "representativeId": 91963,
+    "members": [
+      {
+        "id": 91963,
+        "word": "甲午",
+        "meaning": "十干の「甲」と十二支の「午」を組み合わせた、六十干支の31番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106757,
+        "word": "きのえうま",
+        "meaning": "十干の「甲」と十二支の「午」を組み合わせた、六十干支の31番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きのとひつじ",
+    "representativeId": 91964,
+    "members": [
+      {
+        "id": 91964,
+        "word": "乙未",
+        "meaning": "十干の「乙」と十二支の「未」を組み合わせた、六十干支の32番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 109200,
+        "word": "きのとひつじ",
+        "meaning": "十干の「乙」と十二支の「未」を組み合わせた、六十干支の32番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かのえね",
+    "representativeId": 91969,
+    "members": [
+      {
+        "id": 91969,
+        "word": "庚子",
+        "meaning": "十干の「庚」と十二支の「子」を組み合わせた、六十干支の37番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104231,
+        "word": "かのえね",
+        "meaning": "十干の「庚」と十二支の「子」を組み合わせた、六十干支の37番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かのとうし",
+    "representativeId": 91970,
+    "members": [
+      {
+        "id": 91970,
+        "word": "辛丑",
+        "meaning": "十干の「辛」と十二支の「丑」を組み合わせた、六十干支の38番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106638,
+        "word": "かのとうし",
+        "meaning": "十干の「辛」と十二支の「丑」を組み合わせた、六十干支の38番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きのえたつ",
+    "representativeId": 91973,
+    "members": [
+      {
+        "id": 91973,
+        "word": "甲辰",
+        "meaning": "十干の「甲」と十二支の「辰」を組み合わせた、六十干支の41番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106759,
+        "word": "きのえたつ",
+        "meaning": "十干の「甲」と十二支の「辰」を組み合わせた、六十干支の41番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きのとみ",
+    "representativeId": 91974,
+    "members": [
+      {
+        "id": 91974,
+        "word": "乙巳",
+        "meaning": "十干の「乙」と十二支の「巳」を組み合わせた、六十干支の42番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104379,
+        "word": "きのとみ",
+        "meaning": "十干の「乙」と十二支の「巳」を組み合わせた、六十干支の42番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かのえいぬ",
+    "representativeId": 91979,
+    "members": [
+      {
+        "id": 91979,
+        "word": "庚戌",
+        "meaning": "十干の「庚」と十二支の「戌」を組み合わせた、六十干支の47番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106634,
+        "word": "かのえいぬ",
+        "meaning": "十干の「庚」と十二支の「戌」を組み合わせた、六十干支の47番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きのえとら",
+    "representativeId": 91983,
+    "members": [
+      {
+        "id": 91983,
+        "word": "甲寅",
+        "meaning": "十干の「甲」と十二支の「寅」を組み合わせた、六十干支の51番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106760,
+        "word": "きのえとら",
+        "meaning": "十干の「甲」と十二支の「寅」を組み合わせた、六十干支の51番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きのとう",
+    "representativeId": 91984,
+    "members": [
+      {
+        "id": 91984,
+        "word": "乙卯",
+        "meaning": "十干の「乙」と十二支の「卯」を組み合わせた、六十干支の52番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 104378,
+        "word": "きのとう",
+        "meaning": "十干の「乙」と十二支の「卯」を組み合わせた、六十干支の52番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かのととり",
+    "representativeId": 91990,
+    "members": [
+      {
+        "id": 91990,
+        "word": "辛酉",
+        "meaning": "十干の「辛」と十二支の「酉」を組み合わせた、六十干支の58番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": null
+      },
+      {
+        "id": 106639,
+        "word": "かのととり",
+        "meaning": "十干の「辛」と十二支の「酉」を組み合わせた、六十干支の58番目。年や日などを表す。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かび",
+    "representativeId": 92578,
+    "members": [
+      {
+        "id": 92578,
+        "word": "かび",
+        "meaning": "しめったものなどにひろがる、ふわふわしたり、こなのようだったりするきん。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92579,
+        "word": "カビ",
+        "meaning": "しめったものなどにひろがる、ふわふわしたり、こなのようだったりするきん。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きがえ",
+    "representativeId": 93036,
+    "members": [
+      {
+        "id": 93036,
+        "word": "きがえ",
+        "meaning": "きているふくをぬいで、べつのふくをきること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 93037,
+        "word": "着がえ",
+        "meaning": "きているふくをぬいで、べつのふくをきること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 93038,
+        "word": "着換え",
+        "meaning": "きているふくをぬいで、べつのふくをきること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 93039,
+        "word": "着更え",
+        "meaning": "きているふくをぬいで、べつのふくをきること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 93040,
+        "word": "着替",
+        "meaning": "きているふくをぬいで、べつのふくをきること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きずあと",
+    "representativeId": 94222,
+    "members": [
+      {
+        "id": 94222,
+        "word": "きずあと",
+        "meaning": "けがが治ったあとに残る跡。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 94223,
+        "word": "疵痕",
+        "meaning": "けがが治ったあとに残る跡。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きずぐち",
+    "representativeId": 94224,
+    "members": [
+      {
+        "id": 94224,
+        "word": "きずぐち",
+        "meaning": "皮膚などが傷ついたところ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 94225,
+        "word": "疵口",
+        "meaning": "皮膚などが傷ついたところ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かすい",
+    "representativeId": 96683,
+    "members": [
+      {
+        "id": 96683,
+        "word": "かすい",
+        "meaning": "つかれを とるためなどに、短い 時間だけ ねむること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96684,
+        "word": "仮睡",
+        "meaning": "つかれを とるためなどに、短い 時間だけ ねむること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんりひ",
+    "representativeId": 98951,
+    "members": [
+      {
+        "id": 98951,
+        "word": "管理費",
+        "meaning": "管理のために必要になるお金。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99529,
+        "word": "かんりひ",
+        "meaning": "管理のために必要になるお金。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんりけん",
+    "representativeId": 98992,
+    "members": [
+      {
+        "id": 98992,
+        "word": "管理権",
+        "meaning": "管理をすることが認められる権利。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99569,
+        "word": "かんりけん",
+        "meaning": "管理をすることが認められる権利。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんじじてん",
+    "representativeId": 99138,
+    "members": [
+      {
+        "id": 99138,
+        "word": "漢字辞典",
+        "meaning": "漢字について調べるための辞典。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99695,
+        "word": "かんじじてん",
+        "meaning": "漢字について調べるための辞典。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99696,
+        "word": "漢字字典",
+        "meaning": "漢字について調べるための辞典。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きごうりょう",
+    "representativeId": 99143,
+    "members": [
+      {
+        "id": 99143,
+        "word": "揮毫料",
+        "meaning": "揮毫のために支払うお金。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99702,
+        "word": "きごうりょう",
+        "meaning": "揮毫のために支払うお金。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がくしゅうかい",
+    "representativeId": 99301,
+    "members": [
+      {
+        "id": 99301,
+        "word": "学習会",
+        "meaning": "学習のために開く集まり。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99856,
+        "word": "がくしゅうかい",
+        "meaning": "学習のために開く集まり。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きしゅくりょう",
+    "representativeId": 99305,
+    "members": [
+      {
+        "id": 99305,
+        "word": "寄宿料",
+        "meaning": "寄宿のために支払うお金。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99860,
+        "word": "きしゅくりょう",
+        "meaning": "寄宿のために支払うお金。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゃんせるりょう",
+    "representativeId": 99409,
+    "members": [
+      {
+        "id": 99409,
+        "word": "キャンセル料",
+        "meaning": "キャンセルのために支払うお金。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99965,
+        "word": "キャンセルりょう",
+        "meaning": "キャンセルのために支払うお金。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かりな",
+    "representativeId": 100254,
+    "members": [
+      {
+        "id": 100254,
+        "word": "仮名",
+        "meaning": "文章や作品を発表するときに使う、本名とは別の名前。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 100268,
+        "word": "かりな",
+        "meaning": "文章や作品を発表するときに使う、本名とは別の名前。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がごう",
+    "representativeId": 100269,
+    "members": [
+      {
+        "id": 100269,
+        "word": "がごう",
+        "meaning": "文章や作品を発表するときに使う、本名とは別の名前。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 100270,
+        "word": "雅号",
+        "meaning": "文章や作品を発表するときに使う、本名とは別の名前。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かねごえ",
+    "representativeId": 100279,
+    "members": [
+      {
+        "id": 100279,
+        "word": "かねごえ",
+        "meaning": "植物の生長に必要な成分を、化学的な方法などで作った肥料。",
+        "level": 4,
+        "genre": "plant",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 100280,
+        "word": "金肥",
+        "meaning": "植物の生長に必要な成分を、化学的な方法などで作った肥料。",
+        "level": 4,
+        "genre": "plant",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かせいひりょう",
+    "representativeId": 100300,
+    "members": [
+      {
+        "id": 100300,
+        "word": "かせいひりょう",
+        "meaning": "植物の生長に必要な成分を、化学的な方法などで作った肥料。",
+        "level": 4,
+        "genre": "plant",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 100301,
+        "word": "化成肥料",
+        "meaning": "植物の生長に必要な成分を、化学的な方法などで作った肥料。",
+        "level": 4,
+        "genre": "plant",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かとん",
+    "representativeId": 100566,
+    "members": [
+      {
+        "id": 100566,
+        "word": "かとん",
+        "meaning": "美味として日本では極めて珍重されるが、皮膚と器官に毒があるため、非常に危険であるフグ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 100567,
+        "word": "河豚",
+        "meaning": "美味として日本では極めて珍重されるが、皮膚と器官に毒があるため、非常に危険であるフグ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きこく",
+    "representativeId": 103101,
+    "members": [
+      {
+        "id": 103101,
+        "word": "きこく",
+        "meaning": "接ぎ木用の親木や生け垣に利用される、甘い香りの花と装飾的だが食用にならない果実をつける成長の早い、とげだらけの中国産のオレンジの落葉高木。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 103102,
+        "word": "枳殻",
+        "meaning": "接ぎ木用の親木や生け垣に利用される、甘い香りの花と装飾的だが食用にならない果実をつける成長の早い、とげだらけの中国産のオレンジの落葉高木。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かっけ",
+    "representativeId": 116762,
+    "members": [
+      {
+        "id": 116762,
+        "word": "脚気",
+        "meaning": "チアミン（ビタミンB1）欠乏によって引き起こされるビタミン欠乏症。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118414,
+        "word": "かっけ",
+        "meaning": "チアミン（ビタミンB1）欠乏によって引き起こされるビタミン欠乏症。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かわや",
+    "representativeId": 116763,
+    "members": [
+      {
+        "id": 116763,
+        "word": "厠",
+        "meaning": "古い時代や用法の言葉。一つ以上のトイレを備えている部屋または建築。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118415,
+        "word": "かわや",
+        "meaning": "古い時代や用法の言葉。一つ以上のトイレを備えている部屋または建築。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かじのき",
+    "representativeId": 116854,
+    "members": [
+      {
+        "id": 116854,
+        "word": "梶の木",
+        "meaning": "布のような樹皮（タパ）を持つアジアの低木; ヨーロッパおよびアメリカで日除けの木として育てられる; 雄花は垂下した尾状花で、雌花はつぼ形で小さな橙赤色の集合果となる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118513,
+        "word": "かじのき",
+        "meaning": "布のような樹皮（タパ）を持つアジアの低木; ヨーロッパおよびアメリカで日除けの木として育てられる; 雄花は垂下した尾状花で、雌花はつぼ形で小さな橙赤色の集合果となる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118514,
+        "word": "カジノキ",
+        "meaning": "布のような樹皮（タパ）を持つアジアの低木; ヨーロッパおよびアメリカで日除けの木として育てられる; 雄花は垂下した尾状花で、雌花はつぼ形で小さな橙赤色の集合果となる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118515,
+        "word": "楫の木",
+        "meaning": "布のような樹皮（タパ）を持つアジアの低木; ヨーロッパおよびアメリカで日除けの木として育てられる; 雄花は垂下した尾状花で、雌花はつぼ形で小さな橙赤色の集合果となる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118516,
+        "word": "楮の木",
+        "meaning": "布のような樹皮（タパ）を持つアジアの低木; ヨーロッパおよびアメリカで日除けの木として育てられる; 雄花は垂下した尾状花で、雌花はつぼ形で小さな橙赤色の集合果となる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118517,
+        "word": "構の木",
+        "meaning": "布のような樹皮（タパ）を持つアジアの低木; ヨーロッパおよびアメリカで日除けの木として育てられる; 雄花は垂下した尾状花で、雌花はつぼ形で小さな橙赤色の集合果となる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118518,
+        "word": "穀の木",
+        "meaning": "布のような樹皮（タパ）を持つアジアの低木; ヨーロッパおよびアメリカで日除けの木として育てられる; 雄花は垂下した尾状花で、雌花はつぼ形で小さな橙赤色の集合果となる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "からうり",
+    "representativeId": 116858,
+    "members": [
+      {
+        "id": 116858,
+        "word": "空売り",
+        "meaning": "売り手が所有していない証券や商品先物の販売（後に低価格で買い戻したいと考えている）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118521,
+        "word": "からうり",
+        "meaning": "売り手が所有していない証券や商品先物の販売（後に低価格で買い戻したいと考えている）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118522,
+        "word": "カラ売り",
+        "meaning": "売り手が所有していない証券や商品先物の販売（後に低価格で買い戻したいと考えている）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "からせじ",
+    "representativeId": 116859,
+    "members": [
+      {
+        "id": 116859,
+        "word": "空世辞",
+        "meaning": "過度のまたは偽りの賞賛。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118523,
+        "word": "からせじ",
+        "meaning": "過度のまたは偽りの賞賛。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きのうご",
+    "representativeId": 116866,
+    "members": [
+      {
+        "id": 116866,
+        "word": "機能語",
+        "meaning": "屈折しないで、文法的な機能を果たすが、ほとんどはっきりとした意味を持っていない単語。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118528,
+        "word": "きのうご",
+        "meaning": "屈折しないで、文法的な機能を果たすが、ほとんどはっきりとした意味を持っていない単語。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かていほう",
+    "representativeId": 117053,
+    "members": [
+      {
+        "id": 117053,
+        "word": "仮定法",
+        "meaning": "動作または状態を（事実としてではなく）起こり得るあるいは可能性があることとして示す叙法。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118701,
+        "word": "かていほう",
+        "meaning": "動作または状態を（事実としてではなく）起こり得るあるいは可能性があることとして示す叙法。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かぶんすう",
+    "representativeId": 117055,
+    "members": [
+      {
+        "id": 117055,
+        "word": "仮分数",
+        "meaning": "分子が分母より大きい分数。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118702,
+        "word": "かぶんすう",
+        "meaning": "分子が分母より大きい分数。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいきゅう",
+    "representativeId": 117056,
+    "members": [
+      {
+        "id": 117056,
+        "word": "鎧球",
+        "meaning": "ゲームは長方形のフィールドの11人のプレーヤーの2つのチームで長さ100ヤードであるのにプレーした; 両チームはボールを奪って、一連の（走っているかパスしている）選手たちが相手側のゴールラインを越えようとする。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118705,
+        "word": "がいきゅう",
+        "meaning": "ゲームは長方形のフィールドの11人のプレーヤーの2つのチームで長さ100ヤードであるのにプレーした; 両チームはボールを奪って、一連の（走っているかパスしている）選手たちが相手側のゴールラインを越えようとする。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かそうきおく",
+    "representativeId": 117268,
+    "members": [
+      {
+        "id": 117268,
+        "word": "仮想記憶",
+        "meaning": "追加のRAMをシミュレートするためにハードディスクを使うことによって作られるメモリ; 仮想のアドレスが実際のアドレスに割り振られている、コンピュータシステムのユーザーが利用できるアドレス可能な記憶装置のスペース。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118851,
+        "word": "かそうきおく",
+        "meaning": "追加のRAMをシミュレートするためにハードディスクを使うことによって作られるメモリ; 仮想のアドレスが実際のアドレスに割り振られている、コンピュータシステムのユーザーが利用できるアドレス可能な記憶装置のスペース。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かぶかしすう",
+    "representativeId": 117272,
+    "members": [
+      {
+        "id": 117272,
+        "word": "株価指数",
+        "meaning": "多くの代表的な株の株価の統計的な要約に基づいた指数。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118853,
+        "word": "かぶかしすう",
+        "meaning": "多くの代表的な株の株価の統計的な要約に基づいた指数。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんせつえん",
+    "representativeId": 117276,
+    "members": [
+      {
+        "id": 117276,
+        "word": "関節炎",
+        "meaning": "1つあるいは複数の関節の炎症。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118855,
+        "word": "かんせつえん",
+        "meaning": "1つあるいは複数の関節の炎症。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんぜんへき",
+    "representativeId": 117277,
+    "members": [
+      {
+        "id": 117277,
+        "word": "完全癖",
+        "meaning": "完璧に達していないものには満足を感じない性質。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118856,
+        "word": "かんぜんへき",
+        "meaning": "完璧に達していないものには満足を感じない性質。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんぞうえん",
+    "representativeId": 117278,
+    "members": [
+      {
+        "id": 117278,
+        "word": "肝臓炎",
+        "meaning": "ウィルスもしくは毒素による肝臓の炎症。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118857,
+        "word": "かんぞうえん",
+        "meaning": "ウィルスもしくは毒素による肝臓の炎症。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんぞうたけ",
+    "representativeId": 117279,
+    "members": [
+      {
+        "id": 117279,
+        "word": "肝臓茸",
+        "meaning": "肝臓または生肉の色をしたカサの付いた人気のある食用キノコ; アメリカ南東部では豊富にとれる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118858,
+        "word": "かんぞうたけ",
+        "meaning": "肝臓または生肉の色をしたカサの付いた人気のある食用キノコ; アメリカ南東部では豊富にとれる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118859,
+        "word": "カンゾウタケ",
+        "meaning": "肝臓または生肉の色をしたカサの付いた人気のある食用キノコ; アメリカ南東部では豊富にとれる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がうすぶんぷ",
+    "representativeId": 117280,
+    "members": [
+      {
+        "id": 117280,
+        "word": "ガウス分布",
+        "meaning": "有限平均と分散の論理分布。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118860,
+        "word": "ガウスぶんぷ",
+        "meaning": "有限平均と分散の論理分布。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がんぼうほう",
+    "representativeId": 117283,
+    "members": [
+      {
+        "id": 117283,
+        "word": "願望法",
+        "meaning": "願望または希望を表す（ギリシア語やサンスクリット語などの）叙法; 法動詞によって英語で表現される。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118862,
+        "word": "がんぼうほう",
+        "meaning": "願望または希望を表す（ギリシア語やサンスクリット語などの）叙法; 法動詞によって英語で表現される。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんぜんしあい",
+    "representativeId": 117525,
+    "members": [
+      {
+        "id": 117525,
+        "word": "完全試合",
+        "meaning": "ピッチャーが一人の相手選手もベースに着くのを許さないゲーム。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119037,
+        "word": "かんぜんしあい",
+        "meaning": "ピッチャーが一人の相手選手もベースに着くのを許さないゲーム。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんぺきしゅぎ",
+    "representativeId": 117527,
+    "members": [
+      {
+        "id": 117527,
+        "word": "完璧主義",
+        "meaning": "完璧に達していないものには満足を感じない性質。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119039,
+        "word": "かんぺきしゅぎ",
+        "meaning": "完璧に達していないものには満足を感じない性質。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がんけんかすい",
+    "representativeId": 117528,
+    "members": [
+      {
+        "id": 117528,
+        "word": "眼瞼下垂",
+        "meaning": "筋肉麻痺と虚弱によって起こる上眼瞼の下垂。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119040,
+        "word": "がんけんかすい",
+        "meaning": "筋肉麻痺と虚弱によって起こる上眼瞼の下垂。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がんせいひろう",
+    "representativeId": 117530,
+    "members": [
+      {
+        "id": 117530,
+        "word": "眼精疲労",
+        "meaning": "視力異常の人が未矯正のまま、細かい仕事を長時間続けることによって生じる目の疲れ。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119042,
+        "word": "がんせいひろう",
+        "meaning": "視力異常の人が未矯正のまま、細かい仕事を長時間続けることによって生じる目の疲れ。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きおくそうしつ",
+    "representativeId": 117531,
+    "members": [
+      {
+        "id": 117531,
+        "word": "記憶喪失",
+        "meaning": "部分的あるいは全体的に記憶をなくすこと。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119043,
+        "word": "きおくそうしつ",
+        "meaning": "部分的あるいは全体的に記憶をなくすこと。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きかいほんやく",
+    "representativeId": 117532,
+    "members": [
+      {
+        "id": 117532,
+        "word": "機械翻訳",
+        "meaning": "1つの言語から別の言語に翻訳するためのコンピュータの使用。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119044,
+        "word": "きかいほんやく",
+        "meaning": "1つの言語から別の言語に翻訳するためのコンピュータの使用。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かつどうしゃしん",
+    "representativeId": 117742,
+    "members": [
+      {
+        "id": 117742,
+        "word": "活動写真",
+        "meaning": "古い時代や用法の言葉。音によって、または連続して動いているという錯覚をおこす画像の連続によって物語に動きを与える娯楽の形態。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119178,
+        "word": "かつどうしゃしん",
+        "meaning": "古い時代や用法の言葉。音によって、または連続して動いているという錯覚をおこす画像の連続によって物語に動きを与える娯楽の形態。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かぶしきぶんかつ",
+    "representativeId": 117743,
+    "members": [
+      {
+        "id": 117743,
+        "word": "株式分割",
+        "meaning": "株主の持ち株を変更しないで会社の社外株式の数を増加させる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119179,
+        "word": "かぶしきぶんかつ",
+        "meaning": "株主の持ち株を変更しないで会社の社外株式の数を増加させる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんりょうじせい",
+    "representativeId": 117745,
+    "members": [
+      {
+        "id": 117745,
+        "word": "完了時制",
+        "meaning": "動作が完了したことを示すときに使われる動詞の時制（ときに完了相とも見なされる）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119180,
+        "word": "かんりょうじせい",
+        "meaning": "動作が完了したことを示すときに使われる動詞の時制（ときに完了相とも見なされる）。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きかんしぜんそく",
+    "representativeId": 117746,
+    "members": [
+      {
+        "id": 117746,
+        "word": "気管支喘息",
+        "meaning": "ゼーゼーと息をすることが特徴の呼吸器疾患; アレルギー性の場合が多い。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119181,
+        "word": "きかんしぜんそく",
+        "meaning": "ゼーゼーと息をすることが特徴の呼吸器疾患; アレルギー性の場合が多い。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119182,
+        "word": "気管支ぜんそく",
+        "meaning": "ゼーゼーと息をすることが特徴の呼吸器疾患; アレルギー性の場合が多い。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きごうろんりがく",
+    "representativeId": 117747,
+    "members": [
+      {
+        "id": 117747,
+        "word": "記号論理学",
+        "meaning": "一貫性と妥当性の基準を立てるために、表現されたものを内容から引き出す論理体系。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119183,
+        "word": "きごうろんりがく",
+        "meaning": "一貫性と妥当性の基準を立てるために、表現されたものを内容から引き出す論理体系。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんせつもくてきご",
+    "representativeId": 117895,
+    "members": [
+      {
+        "id": 117895,
+        "word": "間接目的語",
+        "meaning": "動詞の動作の受け手、または利益者である目的語。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119281,
+        "word": "かんせつもくてきご",
+        "meaning": "動詞の動作の受け手、または利益者である目的語。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいぶきおくそうち",
+    "representativeId": 117896,
+    "members": [
+      {
+        "id": 117896,
+        "word": "外部記憶装置",
+        "meaning": "コンピュータの主記憶装置ではないデータ記憶装置。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119282,
+        "word": "がいぶきおくそうち",
+        "meaning": "コンピュータの主記憶装置ではないデータ記憶装置。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "きゅうせいじんふぜん",
+    "representativeId": 118026,
+    "members": [
+      {
+        "id": 118026,
+        "word": "急性腎不全",
+        "meaning": "やけどやその他の外傷、急性尿路感染症、尿路閉塞が原因となって生じる腎不全。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119368,
+        "word": "きゅうせいじんふぜん",
+        "meaning": "やけどやその他の外傷、急性尿路感染症、尿路閉塞が原因となって生じる腎不全。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かっしょくさいぼうしゅ",
+    "representativeId": 118085,
+    "members": [
+      {
+        "id": 118085,
+        "word": "褐色細胞腫",
+        "meaning": "副腎の血管腫瘍; 断続的であるか継続された高血圧のエピネフリンがもたらす分泌過多。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119405,
+        "word": "かっしょくさいぼうしゅ",
+        "meaning": "副腎の血管腫瘍; 断続的であるか継続された高血圧のエピネフリンがもたらす分泌過多。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "がいしょうせいてんかん",
+    "representativeId": 118086,
+    "members": [
+      {
+        "id": 118086,
+        "word": "外傷性癲癇",
+        "meaning": "頭部負傷によって引き起こされる痙攣性癲癇。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119406,
+        "word": "がいしょうせいてんかん",
+        "meaning": "頭部負傷によって引き起こされる痙攣性癲癇。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かびんせいちょうしょうこうぐん",
+    "representativeId": 118182,
+    "members": [
+      {
+        "id": 118182,
+        "word": "過敏性腸症候群",
+        "meaning": "腹痛と下痢を繰り返す（便秘と下痢を交互に繰り返すことが多い）; しばしば感情的ストレスが原因となる。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 119475,
+        "word": "かびんせいちょうしょうこうぐん",
+        "meaning": "腹痛と下痢を繰り返す（便秘と下痢を交互に繰り返すことが多い）; しばしば感情的ストレスが原因となる。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんぷ",
+    "representativeId": 118237,
+    "members": [
+      {
+        "id": 118237,
+        "word": "姦夫",
+        "meaning": "不倫または密通を行う人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118416,
+        "word": "かん夫",
+        "meaning": "不倫または密通を行う人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "かんりゅう",
+    "representativeId": 118340,
+    "members": [
+      {
+        "id": 118340,
+        "word": "灌流",
+        "meaning": "（特に血管を通して）器官や組織に液体を注入すること。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118703,
+        "word": "かん流",
+        "meaning": "（特に血管を通して）器官や組織に液体を注入すること。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118704,
+        "word": "潅流",
+        "meaning": "（特に血管を通して）器官や組織に液体を注入すること。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "reviewBasis": "same-reading-identical-definition"
   }
 ];
 if (typeof module !== 'undefined') module.exports = reviewedSpellingGroups;
