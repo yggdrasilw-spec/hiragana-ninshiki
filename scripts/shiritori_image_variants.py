@@ -47,9 +47,24 @@ def load_editorial_groups(root):
         members = group['members']
         ids = {member['id'] for member in members}
         names = {member['word'] for member in members}
-        if (len(ids) != len(members) or len(names) != len(members) or len(ids) < 2
-                or group['representativeId'] not in ids or ids.intersection(by_id)):
+        representative = group['representativeId']
+        if (len(ids) != len(members) or len(ids) < 2 or representative not in ids
+                or ids.intersection(by_id)):
             raise ValueError('Overlapping or invalid reviewed spelling group')
+        if 'comparisonIds' in group:
+            comparison = group['comparisonIds']
+            pictured = {member['id']: member['asset'] for member in members if member['asset']}
+            signatures = {tuple(member[key] for key in ('word', 'meaning', 'level', 'genre', 'asset', 'imageMode'))
+                          for member in members}
+            if (len(signatures) != len(ids) or representative not in pictured
+                    or (comparison and (len(comparison) != 2 or comparison[0] != representative
+                                        or not set(comparison) <= pictured.keys()
+                                        or pictured[comparison[0]] == pictured[comparison[1]]))
+                    or any(member['imageMode'] != ('asset' if member['asset'] else 'none')
+                           or 'sourceStatus' not in member for member in members)):
+                raise ValueError('Invalid explicitly reviewed comparison')
+        elif len(names) != len(members):
+            raise ValueError('Duplicate spelling in legacy review')
         by_id.update((i, group) for i in ids)
     return by_id
 
@@ -64,6 +79,7 @@ class ImagePlan:
         self.inventory = None
         self.asset_index = None
         self.metadata = {}
+        self.editorial_metadata = {}
         self.editorial_groups = load_editorial_groups(root)
         self.groups = defaultdict(list)
         self.delivered = set()
@@ -99,6 +115,8 @@ class ImagePlan:
                     q = group["imagequeries"][j]
                     named = (group.get("namedSenses") or [None] * len(group["words"]))[j]
                     self.metadata[key] = (group["meaningLevels"][j], group["genres"][j], q.get("source"), named)
+                    signature = (*key, q["asset"], q["mode"], group["meaningLevels"][j], group["genres"][j])
+                    self.editorial_metadata.setdefault(signature, []).append((q.get("source"), named))
         self.delivered.update(needed)
 
     def matching_ids(self, row_id):
@@ -109,15 +127,27 @@ class ImagePlan:
 
     def editorial_match(self, group):
         for member in group['members']:
-            row = self.row(member['id'])
+            row_id = member['id']
+            row = self.row(row_id)
             if (reading_key(group['reading']) != reading_key(row['reading'])
                     or (member['word'], member['meaning'], member['asset']) !=
-                    (row['word'], row['meaning'], row['image_asset'])):
+                    (row['word'], row['meaning'], row['image_asset'] or None)):
                 return False
-            meta = self.metadata.get(identity(row))
-            if (not meta or meta[:2] != (member['level'], member.get('genre', group.get('genre')))
-                    or meta[3] is True or (meta[2] or {}).get('reviewStatus', '').endswith('provisional')):
-                return False
+            if 'comparisonIds' in group:
+                signature = (*identity(row), member['asset'], member['imageMode'], member['level'], member['genre'])
+                matches = self.editorial_metadata.get(signature, [])
+                if row['image_mode'] != member['imageMode'] or len(matches) != 1:
+                    return False
+                [(source, named)] = matches
+                if named is True or (source or {}).get('reviewStatus') != member['sourceStatus']:
+                    return False
+                if member['asset'] and not self.reviewed_asset(row_id, group):
+                    return False
+            else:
+                meta = self.metadata.get(identity(row))
+                if (not meta or meta[:2] != (member['level'], member.get('genre', group.get('genre')))
+                        or meta[3] is True or (meta[2] or {}).get('reviewStatus', '').endswith('provisional')):
+                    return False
         return self.reviewed_asset(group['representativeId'], group)
 
 
@@ -172,6 +202,12 @@ class ImagePlan:
                 return False
             sha = member['sha256']
             has_crop_proof = True
+        canonical_identity = (asset.get("reading"), asset.get("word"), asset.get("meaning"))
+        exact_alias = next((alias for alias in asset.get("aliases", [])
+                            if alias.get("id") == row_id and identity(row) ==
+                            (alias.get("reading"), alias.get("word"), alias.get("meaning"))), None)
+        reviewed_alias = (editorial_group is not None and 'comparisonIds' in editorial_group
+                          and exact_alias and exact_alias.get("sourceReview"))
         return (
             row["image_mode"] == "asset"
             and row["image_credit"] == asset.get("credit") == GENERATED_CREDIT
@@ -179,10 +215,8 @@ class ImagePlan:
             and bool(asset.get("sourceSheet")) and has_crop_proof
             and bool(re.fullmatch(r"[0-9a-f]{64}", sha))
             and record.get("bucket") == "shiritori-images" and record.get("sha256") == sha
-            and identity(row) == (asset.get("reading"), asset.get("word"), asset.get("meaning"))
-            and any(alias.get("id") == row_id and identity(row) ==
-                    (alias.get("reading"), alias.get("word"), alias.get("meaning"))
-                    for alias in asset.get("aliases", []))
+            and (identity(row) == canonical_identity or bool(reviewed_alias))
+            and exact_alias is not None
         )
 
     def decisions(self, ids, reserved_keys=()):

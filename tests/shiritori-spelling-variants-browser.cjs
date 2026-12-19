@@ -100,6 +100,57 @@ async function checkComparison(page, origin, mobile) {
   await page.evaluate(async () => { await showDetail('あき', await dictionary.reading('あき')); });
   await waitPicture('wave2-a-word-19.png');
   assert.equal(await box.getByRole('button').count(), 0);
+  await checkSameDescription(page, mobile, waitPicture);
+}
+
+async function checkSameDescription(page, mobile, waitPicture) {
+  const box = page.locator('#detImgBox');
+  const activate = button => mobile ? button.tap() : button.press('Enter');
+  const groups = require('../shiritori-reviewed-spellings.js').filter(g => g.comparisonIds);
+  for (const group of groups) {
+    const initial = group.members.find(m => m.id === group.representativeId);
+    const alternate = group.members.find(m => m.id === group.comparisonIds[1]);
+    const view = await page.evaluate(async ({reading, meaning, level, genre}) => {
+      ST.level = level;
+      const raw = await dictionary.reading(reading);
+      const matching = rowForLevel(raw).meanings.filter(m => m === meaning);
+      const pool = poolEntry(raw, level, [genre]);
+      await showDetail(reading, raw);
+      return {details:matching.length, pool:pool?.meanings.filter(m => m === meaning).length,
+        position:detailView.words.findIndex((_, i) => detailView.meanings[i] === meaning)};
+    }, {...initial, reading:group.reading});
+    assert.equal(view.details, 1, group.reading);
+    assert.equal(view.pool, 1, group.reading);
+    assert.ok(view.position >= 0, group.reading);
+    for (let i = 0; i < view.position; i++) await page.locator('#detNext').click();
+    await waitPicture(initial.asset);
+    if (alternate) {
+      await activate(box.getByRole('button', {name:'べつの え'}));
+      await waitPicture(alternate.asset);
+      await activate(box.getByRole('button', {name:'もとの え'}));
+      await waitPicture(initial.asset);
+    } else {
+      assert.equal(await box.getByRole('button', {name:'べつの え'}).count(), 0);
+    }
+    if (group.reading === 'すべりだい') assert.equal(await page.locator('#detNext').count(), 0);
+  }
+
+  const shipAsset = 'assets/shiritori/general1217b-word-124417.png';
+  const ship = await page.evaluate(async asset => {
+    const reading = 'すべりだい';
+    const raw = await dictionary.reading(reading);
+    const i = raw.imagequeries.findIndex(q => q.asset === asset);
+    const genre = raw.genres[i];
+    const eligible = [1, 3, 4].map(level => poolEntry(raw, level, [genre])?.imagequeries.some(q => q.asset === asset) || false);
+    ST.level = 4;
+    await showDetail(reading, raw);
+    return {eligible, level:raw.meaningLevels[i], count:detailView.words.length};
+  }, shipAsset);
+  assert.deepEqual(ship, {eligible:[false,false,true],level:4,count:2});
+  await page.locator('#detNext').click();
+  await waitPicture(shipAsset);
+  assert.match(await page.locator('.det-summary').innerText(), /船を造った場所/);
+  assert.equal(await box.getByRole('button', {name:'べつの え'}).count(), 0);
 }
 
 async function check(page, origin, mobile) {
@@ -245,7 +296,8 @@ async function check(page, origin, mobile) {
     const i = actual.findIndex(entry => entry.word === selected.word && entry.meaning === selected.meaning);
     assert.ok(i >= 0, group.reading);
     assert.equal(actual[i].asset, selected.asset);
-    assert.deepEqual(actual[i].aliases, others.map(member => member.word));
+    assert.deepEqual(actual[i].aliases,
+      [...new Set(others.map(member => member.word).filter(word => word !== selected.word))]);
     for (let j = 0; j < i; j++) await page.locator('#detNext').click();
     await page.locator('.det-spellings').waitFor();
     await page.waitForFunction(asset => {

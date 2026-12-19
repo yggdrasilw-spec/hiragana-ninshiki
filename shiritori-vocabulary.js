@@ -47,22 +47,34 @@
   function editorialDecisions(row) {
     return (groupsByReading.get(variantReading(row.reading)) || []).flatMap(group => {
       const indices = [];
+      const indexById = new Map();
+      const reviewedPair = group.comparisonIds;
       let representative;
       for (const member of group.members) {
-        const matches = row.words.flatMap((word, i) =>
-          word === member.word && row.meanings[i] === member.meaning ? [i] : []);
+        const matches = row.words.flatMap((word, i) => {
+          if (word !== member.word || row.meanings[i] !== member.meaning) return [];
+          if (!reviewedPair) return [i];
+          const image = row.imagequeries?.[i];
+          return row.meaningLevels?.[i] === member.level && row.genres?.[i] === member.genre
+            && image?.asset === member.asset && image?.mode === member.imageMode ? [i] : [];
+        });
         if (matches.length !== 1) return [];
         const [i] = matches;
         const image = row.imagequeries?.[i];
         if (indices.includes(i) || row.meaningLevels?.[i] !== member.level
             || row.genres?.[i] !== (member.genre ?? group.genre) || namedAt(row, i)
-            || image?.asset !== member.asset || image.mode !== 'asset'
-            || image.credit !== imageCredit || image.source?.reviewStatus?.endsWith('provisional')) return [];
+            || image?.asset !== member.asset || image.mode !== (reviewedPair ? member.imageMode : 'asset')
+            || image.credit !== (member.asset ? imageCredit : null)) return [];
+        const sourceStatus = image.source?.reviewStatus ?? null;
+        if (reviewedPair ? sourceStatus !== member.sourceStatus : sourceStatus?.endsWith('provisional')) return [];
         indices.push(i);
+        indexById.set(member.id, i);
         if (member.id === group.representativeId) representative = i;
       }
       if (representative === undefined || indices.length < 2) return [];
-      return [{indices: indices.sort((a, b) => a - b), representative, reason: 'editorial-spelling'}];
+      const decision = {indices: indices.sort((a, b) => a - b), representative, reason: 'editorial-spelling'};
+      if (reviewedPair) decision.comparisonIndices = reviewedPair.map(id => indexById.get(id));
+      return [decision];
     });
   }
 
@@ -152,10 +164,13 @@
       const chosen = allowed.has(group.representative) ? group.representative : visible[0];
       choices.set(visible[0], chosen);
       visible.forEach(i => members.add(i));
-      spellingByIndex.set(chosen, group.indices
-        .filter(i => i !== chosen && row.words[i] !== row.words[chosen]).map(i => row.words[i]));
+      spellingByIndex.set(chosen, [...new Set(group.indices
+        .map(i => row.words[i]).filter(word => word !== row.words[chosen]))]);
       if (group.reason === 'editorial-spelling' || group.reason === 'reviewed-spelling') {
-        const pictures = [chosen, ...group.indices.filter(i => i !== chosen)].map(i => row.imagequeries[i]);
+        const comparison = group.comparisonIndices ?? group.indices;
+        const pictures = comparison.includes(chosen)
+          ? [chosen, ...comparison.filter(i => i !== chosen)].map(i => row.imagequeries[i])
+          : [];
         if (pictures.length === 2 && pictures.every(q => q?.mode === 'asset' && q.asset && q.credit === imageCredit)
             && pictures[0].asset !== pictures[1].asset) picturesByIndex.set(chosen, pictures);
       }

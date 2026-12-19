@@ -66,13 +66,15 @@ for (const group of editorial) {
   const i = view.words.indexOf(chosen.word);
   assert.equal(view.meanings[i], chosen.meaning);
   assert.equal(view.imagequeries[i].asset, chosen.asset);
-  assert.deepEqual(view.comparisonImages[i].map(image => image.asset),
-    [chosen.asset,...alternatives.map(member => member.asset)]);
-  assert.deepEqual(vocab.project(view,[i]).comparisonImages,[view.comparisonImages[i]]);
+  const pictures = group.comparisonIds?.map(id => group.members.find(member => member.id === id).asset)
+    ?? [chosen.asset, ...alternatives.map(member => member.asset)];
+  assert.deepEqual(view.comparisonImages?.[i]?.map(image => image.asset) || [], pictures);
+  if (pictures.length) assert.deepEqual(vocab.project(view,[i]).comparisonImages,[view.comparisonImages[i]]);
 
-  assert.deepEqual(view.spellings[i], alternatives.map(member => member.word));
+  assert.deepEqual(view.spellings[i], [...new Set(alternatives.map(member => member.word).filter(word => word !== chosen.word))]);
   for (const member of group.members) {
-    const index = raw.meanings.findIndex((meaning, j) => meaning === member.meaning && raw.words[j] === member.word);
+    const index = raw.meanings.findIndex((meaning, j) => meaning === member.meaning && raw.words[j] === member.word
+      && raw.imagequeries[j].asset === member.asset && raw.meaningLevels[j] === member.level);
     assert.equal(raw.imagequeries[index].asset, member.asset);
     const alone = vocab.collapseVariants(raw, [index]);
     assert.deepEqual(alone.words, [member.word]);
@@ -83,16 +85,55 @@ for (const group of editorial) {
   for (const member of alternatives) {
     assert.ok(!view.meanings.includes(member.meaning) || raw.meanings.filter(m => m === member.meaning).length > 1);
   }
+  if (group.comparisonIds) {
+    assert.equal(view.meanings.filter(meaning => meaning === chosen.meaning).length, 1, group.reading);
+  }
   assert.deepEqual(raw, original);
   const exactMember = raw.meanings.indexOf(chosen.meaning);
   for (const stale of ['meaning', 'image', 'grade']) {
     const changed = structuredClone(raw);
     if (stale === 'meaning') changed.meanings[exactMember] += '改稿';
     if (stale === 'image') changed.imagequeries[exactMember].asset = 'assets/shiritori/stale.png';
-    if (stale === 'grade') changed.meaningLevels[exactMember] = 4;
+    if (stale === 'grade') changed.meaningLevels[exactMember] += 1;
     assert.ok(!vocab.variantDecisions(changed).some(x => x.reason === 'editorial-spelling'), stale);
   }
 }
+const slide = editorialRows.get('すべりだい');
+const slides = vocab.collapseVariants(slide);
+assert.deepEqual(slides.words, ['すべり台', '滑り台']);
+assert.deepEqual(slides.meaningLevels, [1, 4]);
+assert.equal(slides.imagequeries[1].asset, 'assets/shiritori/general1217b-word-124417.png');
+assert.equal(slides.comparisonImages[1], null);
+
+for (const [reading, memberCount, assetCount, pictured] of [
+  ['ささ',5,4,2], ['かみひこうき',4,4,2], ['てぶくろ',3,1,0],
+]) {
+  const raw = editorialRows.get(reading);
+  const group = editorial.find(g => g.reading === reading && g.comparisonIds);
+  const decision = vocab.variantDecisions(raw).find(g => g.reason === 'editorial-spelling');
+  assert.equal(decision.indices.length, memberCount);
+  assert.equal(decision.indices.filter(i => raw.imagequeries[i].asset).length, assetCount);
+  assert.equal(decision.comparisonIndices.length, pictured);
+}
+
+// The published CSV has no same-spelling pairs with identical explanations.
+// Exercise that approved shape without relaxing the automatic rules.
+const vm = require('node:vm');
+const source = fs.readFileSync(path.join(__dirname, '../shiritori-vocabulary.js'), 'utf8');
+const toyReview = structuredClone(editorial.find(g => g.reading === 'すべりだい'));
+const slideRaw = structuredClone(slide);
+const originalAlt = slideRaw.words.findIndex((word, i) =>
+  word === toyReview.members[1].word && slideRaw.meanings[i] === toyReview.members[1].meaning);
+slideRaw.words[originalAlt] = toyReview.members[0].word;
+toyReview.members[1].word = toyReview.members[0].word;
+const context = vm.createContext({ShiritoriReviewedSpellingGroups:[toyReview]});
+vm.runInContext(source, context);
+const duplicate = context.ShiritoriVocabulary.collapseVariants(slideRaw);
+assert.deepEqual(Array.from(duplicate.words), ['すべり台', '滑り台']);
+assert.equal(duplicate.spellings[0].length, 0);
+assert.equal(duplicate.comparisonImages[0].length, 2);
+assert.equal(vocab.collapseVariants(slideRaw).words.length, 3);
+
 const tops = vocab.collapseVariants(editorialRows.get('こま'));
 assert.ok(tops.words.includes('駒') && tops.meanings.some(m => m.includes('彗星')));
 const giraffes = vocab.collapseVariants(editorialRows.get('きりん'));

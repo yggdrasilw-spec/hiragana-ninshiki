@@ -210,6 +210,780 @@ const reviewedSpellingGroups =
       "url": "https://kotobank.jp/word/%E8%B1%A1-473318"
     },
     "note": "長い鼻のゾウ科の動物。体と鼻を全体で見られる画像を代表とする。像・増・蔵は別義。"
+  },
+  {
+    "reading": "あらいぐま",
+    "representativeId": 138,
+    "members": [
+      {
+        "id": 138,
+        "word": "洗熊",
+        "meaning": "黒い目のまわりとしま模様のしっぽがある動物。",
+        "level": 1,
+        "asset": "assets/shiritori/common-word-138.png",
+        "genre": "animal",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "387606f1cd9fb8043f4a58ba2518e8402fe92af042e883cb5cdf8e183950345d"
+      },
+      {
+        "id": 97790,
+        "word": "あらいぐま",
+        "meaning": "黒い目のまわりとしま模様のしっぽがある動物。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219v-word-97790.png",
+        "genre": "animal",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "8530ae45ebef57042079e6a1c4900804a6b0fea65ca4cd15dc3554b252d94d58"
+      },
+      {
+        "id": 97791,
+        "word": "アライグマ",
+        "meaning": "黒い目のまわりとしま模様のしっぽがある動物。",
+        "level": 4,
+        "asset": null,
+        "genre": "animal",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 97792,
+        "word": "洗い熊",
+        "meaning": "黒い目のまわりとしま模様のしっぽがある動物。",
+        "level": 4,
+        "asset": null,
+        "genre": "animal",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      138,
+      97790
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "同じ説明の元行と画像台帳を照合して実見"
+    },
+    "note": "目の黒い模様と縞の尾を確認。"
+  },
+  {
+    "reading": "いけ",
+    "representativeId": 241,
+    "members": [
+      {
+        "id": 241,
+        "word": "池",
+        "meaning": "公園などにある、水をたたえた場所。",
+        "level": 1,
+        "asset": "assets/shiritori/wave2-a-word-243.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "65593a9d2a0b6d58a3ea741a824bf7fe8462ddc581bc056640a33fc930516e85"
+      },
+      {
+        "id": 92532,
+        "word": "いけ",
+        "meaning": "公園などにある、水をたたえた場所。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219t-word-92532.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "83dd06ab066f2582d9c54fae79c3b517a0ae97ae3b5309213fc3f33cb574c776"
+      }
+    ],
+    "comparisonIds": [
+      241,
+      92532
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "同じ説明の元行と画像台帳を照合して実見"
+    },
+    "note": "岸のある水面を描く2枚。"
+  },
+  {
+    "reading": "うてん",
+    "representativeId": 12950,
+    "members": [
+      {
+        "id": 12950,
+        "word": "雨天",
+        "meaning": "雨が降っている天気。",
+        "level": 1,
+        "asset": "assets/shiritori/expansion1024h-word-12950.png",
+        "genre": "nature",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "f58e7e284c78f762ed02310e3a91f1aae96c3601a6871ef633462a6153d60f0d"
+      },
+      {
+        "id": 92871,
+        "word": "うてん",
+        "meaning": "雨が降っている天気。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219v-word-92871.png",
+        "genre": "nature",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "082965d9422f5950ac80177f48187ab431d6ea97d988707223d916fc50cb08f8"
+      }
+    ],
+    "comparisonIds": [
+      12950,
+      92871
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "同じ説明の元行と画像台帳を照合して実見"
+    },
+    "note": "雨が降る天気を描く2枚。"
+  },
+  {
+    "reading": "えだ",
+    "representativeId": 655,
+    "members": [
+      {
+        "id": 655,
+        "word": "枝",
+        "meaning": "木の幹からわかれてのびているぶぶん。",
+        "level": 1,
+        "asset": "assets/shiritori/wave2-a-word-658.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "e3bac5ba7124eaa8e4f59fc5da77331f60b53577c69dec1353648d262f1ac298"
+      },
+      {
+        "id": 92549,
+        "word": "えだ",
+        "meaning": "木の幹からわかれてのびているぶぶん。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219u-word-92549.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "a94dfcd17d6f0da52b476a4e0a3dc6da43a9e3fb71f26a78719dd44ceae09af5"
+      }
+    ],
+    "comparisonIds": [
+      655,
+      92549
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "同じ説明の元行と画像台帳を照合して実見"
+    },
+    "note": "枝葉の拡大と、幹からの分岐。"
+  },
+  {
+    "reading": "えび",
+    "representativeId": 672,
+    "members": [
+      {
+        "id": 672,
+        "word": "海老",
+        "meaning": "長いひげと細い足をもつ、海や川の生き物。",
+        "level": 1,
+        "asset": "assets/shiritori/wave2-a-word-675.png",
+        "genre": "animal",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "84c1d79212c997ff08d980b17314a1d82d96b3adc98e17fb66ca8bdfe10232bc"
+      },
+      {
+        "id": 92551,
+        "word": "エビ",
+        "meaning": "長いひげと細い足をもつ、海や川の生き物。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219t-word-92551.png",
+        "genre": "animal",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "2253b3200f34ca3bbfdebf90dc155aea6e98a8f2a013d10dce43496b0103c2c8"
+      },
+      {
+        "id": 92552,
+        "word": "蛯",
+        "meaning": "長いひげと細い足をもつ、海や川の生き物。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219v-word-92552.png",
+        "genre": "animal",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "ccb2ec10f967953e37f013c1b780ccf63cea14737d342f9674576dd4cf109850"
+      },
+      {
+        "id": 92553,
+        "word": "蝦",
+        "meaning": "長いひげと細い足をもつ、海や川の生き物。",
+        "level": 4,
+        "asset": null,
+        "genre": "animal",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92554,
+        "word": "鰕",
+        "meaning": "長いひげと細い足をもつ、海や川の生き物。",
+        "level": 4,
+        "asset": null,
+        "genre": "animal",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      672,
+      92551
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "同じ説明の元行と画像台帳を照合して実見"
+    },
+    "note": "長い触角と細い脚が確認できる。"
+  },
+  {
+    "reading": "おかね",
+    "representativeId": 803,
+    "members": [
+      {
+        "id": 803,
+        "word": "お金",
+        "meaning": "物を買うときなどに使う、硬貨や紙幣。",
+        "level": 1,
+        "asset": "assets/shiritori/wave7-word-803.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "8b3c95bc823d74920cd6b8ada00a3328d6ef15e9bea8034cac43eb02e054196c"
+      },
+      {
+        "id": 92914,
+        "word": "おかね",
+        "meaning": "物を買うときなどに使う、硬貨や紙幣。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219t-word-92914.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "33219382affd665d55d7942f7bf68210b91916c712919e2de0d4b7591a136579"
+      }
+    ],
+    "comparisonIds": [
+      803,
+      92914
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "同じ説明の元行と画像台帳を照合して実見"
+    },
+    "note": "硬貨と紙幣そのものと、買い物の場面。"
+  },
+  {
+    "reading": "おがわ",
+    "representativeId": 808,
+    "members": [
+      {
+        "id": 808,
+        "word": "小川",
+        "meaning": "公園や野原などを流れる、小さな川。",
+        "level": 1,
+        "asset": "assets/shiritori/wave6-word-808.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "2cb78943676b63deb8413928c8b88aaf7b1428b17a97e861cd45ece996c90cee"
+      },
+      {
+        "id": 92915,
+        "word": "おがわ",
+        "meaning": "公園や野原などを流れる、小さな川。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219t-word-92915.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "f1123d5039e8dbfb53785c46534b7e68b002e8e421ccdf7e78c423c5cf83f933"
+      }
+    ],
+    "comparisonIds": [
+      808,
+      92915
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "同じ説明の元行と画像台帳を照合して実見"
+    },
+    "note": "野原を流れる小さな川を描く2枚。"
+  },
+  {
+    "reading": "おさら",
+    "representativeId": 822,
+    "members": [
+      {
+        "id": 822,
+        "word": "お皿",
+        "meaning": "食べ物をのせる器。",
+        "level": 1,
+        "asset": "assets/shiritori/wave2-c-word-2645.png",
+        "genre": "food",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "478616469b4887036659abcd843fce8f74cdcc25ac83213f6c8299e44b2b1a38"
+      },
+      {
+        "id": 96663,
+        "word": "おさら",
+        "meaning": "食べ物をのせる器。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219t-word-96663.png",
+        "genre": "food",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "0ee9eeb098e1fd64d0ba11e5f73c09671356f2e056efb37817fd22e7a52947e8"
+      }
+    ],
+    "comparisonIds": [
+      822,
+      96663
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "同じ説明の元行と画像台帳を照合して実見"
+    },
+    "note": "食べ物を載せる皿を描く2枚。"
+  },
+  {
+    "reading": "おわん",
+    "representativeId": 975,
+    "members": [
+      {
+        "id": 975,
+        "word": "お椀",
+        "meaning": "汁物を入れる、口が広くて深い器。",
+        "level": 1,
+        "asset": "assets/shiritori/wave6-word-975.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "4c6d81a9bbb7b1372fd2c20dd64cbdedbf9ff8e2c4f19eff2beed0521acc0db1"
+      },
+      {
+        "id": 96675,
+        "word": "おわん",
+        "meaning": "汁物を入れる、口が広くて深い器。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219v-word-96675.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "5d0a5f1313925daf35fe375a7fca37916dcf568ed93f6304cd0c46d26150b126"
+      },
+      {
+        "id": 96676,
+        "word": "御椀",
+        "meaning": "汁物を入れる、口が広くて深い器。",
+        "level": 4,
+        "asset": null,
+        "genre": "other",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      975,
+      96675
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "同じ説明の元行と画像台帳を照合して実見"
+    },
+    "note": "汁物を入れた深い器を描く2枚。"
+  },
+  {
+    "reading": "おんどけい",
+    "representativeId": 986,
+    "members": [
+      {
+        "id": 986,
+        "word": "温度計",
+        "meaning": "物の温度をはかる道具。",
+        "level": 1,
+        "asset": "assets/shiritori/wave8-word-986.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "f3fb2852a2d25a5a31e471700b4badcea4264532f616512a59f001b09d6e1837"
+      },
+      {
+        "id": 95546,
+        "word": "おんどけい",
+        "meaning": "物の温度をはかる道具。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219v-word-95546.png",
+        "genre": "daily",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "ba63a2ac8ec9dc4ecdaea086e81a0037c6092a5c7460a243699000a09803c68f"
+      }
+    ],
+    "comparisonIds": [
+      986,
+      95546
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "同じ説明の元行と画像台帳を照合して実見"
+    },
+    "note": "温度を示す液柱と目盛りを描く2枚。"
+  },
+  {
+    "reading": "かきごおり",
+    "representativeId": 1025,
+    "members": [
+      {
+        "id": 1025,
+        "word": "かき氷",
+        "meaning": "細かく削った氷に、シロップなどをかけた食べ物。",
+        "level": 1,
+        "asset": "assets/shiritori/wave2-a-word-1033.png",
+        "genre": "food",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "51402aa14ea0731be2139d0d1748575779d4f8b3228feb983cd7fb1f1c0e1645"
+      },
+      {
+        "id": 95570,
+        "word": "かきごおり",
+        "meaning": "細かく削った氷に、シロップなどをかけた食べ物。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219u-word-95570.png",
+        "genre": "food",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "57defdefa9b17ab21e00b72e374d61f1f6b00334b1cbea3eb2da88c7f501738a"
+      },
+      {
+        "id": 95571,
+        "word": "カキ氷",
+        "meaning": "細かく削った氷に、シロップなどをかけた食べ物。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219v-word-95571.png",
+        "genre": "food",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "32c72c59ef240b5c005f89d313e17a2242b0d8981686f4a2c4806e9f9a18f63e"
+      },
+      {
+        "id": 95572,
+        "word": "掻き氷",
+        "meaning": "細かく削った氷に、シロップなどをかけた食べ物。",
+        "level": 4,
+        "asset": null,
+        "genre": "food",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95573,
+        "word": "欠き氷",
+        "meaning": "細かく削った氷に、シロップなどをかけた食べ物。",
+        "level": 4,
+        "asset": null,
+        "genre": "food",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95574,
+        "word": "欠氷",
+        "meaning": "細かく削った氷に、シロップなどをかけた食べ物。",
+        "level": 4,
+        "asset": null,
+        "genre": "food",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      1025,
+      95570
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "同じ説明の元行と画像台帳を照合して実見"
+    },
+    "note": "削った氷とシロップを描く。"
+  },
+  {
+    "reading": "かご",
+    "representativeId": 1039,
+    "members": [
+      {
+        "id": 1039,
+        "word": "籠",
+        "meaning": "竹やひもなどを編んで作った、物を入れる器。",
+        "level": 1,
+        "asset": "assets/shiritori/wave5-word-1039.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "4b4856b0afcba57985230e341b561d3688034e2bf68873e6c1db2b376f1fb74a"
+      },
+      {
+        "id": 92565,
+        "word": "かご",
+        "meaning": "竹やひもなどを編んで作った、物を入れる器。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219v-word-92565.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "9ae787d0dda17021945a8f017ccfb1850f128b148b0add9a74568cbef4f43728"
+      },
+      {
+        "id": 92566,
+        "word": "カゴ",
+        "meaning": "竹やひもなどを編んで作った、物を入れる器。",
+        "level": 4,
+        "asset": null,
+        "genre": "other",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 92567,
+        "word": "篭",
+        "meaning": "竹やひもなどを編んで作った、物を入れる器。",
+        "level": 4,
+        "asset": null,
+        "genre": "other",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      1039,
+      92565
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "同じ説明の元行と画像台帳を照合して実見"
+    },
+    "note": "編んだ持ち手付きの器を描く2枚。"
+  },
+  {
+    "reading": "かみひこうき",
+    "representativeId": 1162,
+    "members": [
+      {
+        "id": 1162,
+        "word": "紙飛行機",
+        "meaning": "紙を折って作る、飛行機の形をしたおもちゃ。",
+        "level": 1,
+        "asset": "assets/shiritori/kamihikouki.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "35c4f4570f069e20cd3d2f06f4a750bbf000e1a97c69ac56e1f94132195f95e7"
+      },
+      {
+        "id": 98285,
+        "word": "かみひこうき",
+        "meaning": "紙を折って作る、飛行機の形をしたおもちゃ。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219t-word-98285.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "db987007af16b0a06f6c801a1002fb8aa89d0ee9f22172b83b03b6b3c53e16af"
+      },
+      {
+        "id": 98286,
+        "word": "紙ひこうき",
+        "meaning": "紙を折って作る、飛行機の形をしたおもちゃ。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219u-word-98286.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "02d8eb1eaa2355dd5ec7e43df5d62737a717bac04d8c81531b2505ed68732f37"
+      },
+      {
+        "id": 98287,
+        "word": "紙ヒコーキ",
+        "meaning": "紙を折って作る、飛行機の形をしたおもちゃ。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219v-word-98287.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "3a6016a2434182f601ed90b0cba3e55b0a4cd49c37c9718f5e294b33bdfbff45"
+      }
+    ],
+    "comparisonIds": [
+      1162,
+      98285
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "同じ説明の元行と画像台帳を照合して実見"
+    },
+    "note": "紙を折った飛行機。手に持つ場面と機体が単独で見える画像を選んだ。"
+  },
+  {
+    "reading": "すべりだい",
+    "representativeId": 3003,
+    "members": [
+      {
+        "id": 3003,
+        "word": "すべり台",
+        "meaning": "上から ななめの 板を すべりおりて あそぶ もの。",
+        "level": 1,
+        "asset": "assets/shiritori/wave2-c-word-3028.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "dd49ab6bdfc4cb3bef806914f3d7680dfa6874a0c3cd9fc322a3994918087001"
+      },
+      {
+        "id": 3004,
+        "word": "滑り台",
+        "meaning": "上から ななめの 板を すべりおりて あそぶ もの。",
+        "level": 1,
+        "asset": "assets/shiritori/wave7r1-word-3004.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "09c91c8d230adcfbd8b8f6008d73363e5969fae1354ebce65ca1ee07214cfbf2"
+      }
+    ],
+    "comparisonIds": [
+      3003,
+      3004
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "同じ説明の元行と画像台帳を照合して実見"
+    },
+    "note": "斜面を滑って遊ぶ遊具。進水用の別義124417を除外した。"
+  },
+  {
+    "reading": "てぶくろ",
+    "representativeId": 6137,
+    "members": [
+      {
+        "id": 6137,
+        "word": "手袋",
+        "meaning": "てをさむさやけがからまもるために、てにかぶせるもの。",
+        "level": 1,
+        "asset": "assets/shiritori/wave5-word-6137.png",
+        "genre": "other",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "9f98c5a033a38b6a4931b80a7c27fdddd91308367d77a8c1c8f38cf50b4c72d4"
+      },
+      {
+        "id": 95008,
+        "word": "てぶくろ",
+        "meaning": "てをさむさやけがからまもるために、てにかぶせるもの。",
+        "level": 4,
+        "asset": null,
+        "genre": "other",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 95009,
+        "word": "手ぶくろ",
+        "meaning": "てをさむさやけがからまもるために、てにかぶせるもの。",
+        "level": 4,
+        "asset": null,
+        "genre": "other",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "同じ説明の元行と画像台帳を照合して実見"
+    },
+    "note": "手にはめる防寒具。確認画像は1枚。"
+  },
+  {
+    "reading": "ささ",
+    "representativeId": 2521,
+    "members": [
+      {
+        "id": 2521,
+        "word": "笹",
+        "meaning": "竹の仲間の植物。細長い葉をつける。",
+        "level": 2,
+        "asset": "assets/shiritori/wave2-c-word-2543.png",
+        "genre": "plant",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "dfd0af6a2e0fdc653e900c897fcdbcb507532a99ed9dbd079182bba3596cf274"
+      },
+      {
+        "id": 92640,
+        "word": "ささ",
+        "meaning": "竹の仲間の植物。細長い葉をつける。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219t-word-92640.png",
+        "genre": "plant",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "6fb5199fa93721ef6d39600380c32433f4dda4f96c85270b784e0df1dd45bb3d"
+      },
+      {
+        "id": 92641,
+        "word": "小竹",
+        "meaning": "竹の仲間の植物。細長い葉をつける。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219u-word-92641.png",
+        "genre": "plant",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "cb80131230ea0eb6bec4ee3dd53c7a5aaf5492a91ba485db88e333dfbe0f4c44"
+      },
+      {
+        "id": 92642,
+        "word": "篠",
+        "meaning": "竹の仲間の植物。細長い葉をつける。",
+        "level": 4,
+        "asset": "assets/shiritori/general1219v-word-92642.png",
+        "genre": "plant",
+        "imageMode": "asset",
+        "sourceStatus": "source-checked-provisional",
+        "sha256": "ba4078b1550f6480671bf27550fd8e34eb9b936402bb077233fcfd7e8d2ddcb5"
+      },
+      {
+        "id": 96540,
+        "word": "ササ",
+        "meaning": "竹の仲間の植物。細長い葉をつける。",
+        "level": 4,
+        "asset": null,
+        "genre": "plant",
+        "imageMode": "none",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      2521,
+      92640
+    ],
+    "checkedAt": "2026-12-19",
+    "source": {
+      "title": "同じ説明の元行と画像台帳を照合して実見"
+    },
+    "note": "細長い葉を確認。笹の株全体と葉の拡大を選んだ。"
   }
 ];
 if (typeof module !== 'undefined') module.exports = reviewedSpellingGroups;
