@@ -14853,7 +14853,106 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1551450"
     },
-    "note": "項目 1551450 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1551450 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "title": "一次照合",
+          "ledger": "../triage.jsonl",
+          "unitId": "G94869:R13423",
+          "position": 1498,
+          "reason": "立位の読み方と書店での購入前閲読を含む候補で後者の範囲を確認。候補IDも代表より小さい。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "../reading-meaning-second-review-ledger.json",
+          "unitId": "G94869:R13423",
+          "line": 9
+        },
+        {
+          "title": "Kotobank",
+          "url": "https://kotobank.jp/word/立読み-561133"
+        },
+        {
+          "title": "精選版 日本国語大辞典「立読」",
+          "url": "https://kotobank.jp/word/立読-2059794"
+        }
+      ],
+      "basis": "立ったまま本などを読むことが両行に共通する。精選版日本国語大辞典は書店で購入せずに読むことをその代表例として扱い、送り仮名付きの「立ち読み」の用例も載せる。",
+      "members": [
+        {
+          "id": 13423,
+          "word": "立ち読み",
+          "meaning": "立った まま 本などを よむこと。本屋で 買う 前に 中を よむことも いう。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "立ち読み",
+            "en": null,
+            "asset": "assets/shiritori/expansion1024h-word-13423.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict「立ち読み」項目1551450・語義1",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-26"
+            }
+          }
+        },
+        {
+          "id": 94869,
+          "word": "たちよみ",
+          "meaning": "本などを立ったままで読むこと。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "たちよみ",
+            "en": null,
+            "asset": "assets/shiritori/general1218h-word-94869.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1551450",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1551450"
+              ]
+            }
+          }
+        },
+        {
+          "id": 94870,
+          "word": "立読み",
+          "meaning": "本などを立ったままで読むこと。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "立読み",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1551450",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1551450"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "たてがき",
@@ -62963,7 +63062,135 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-identical-definition"
+    "reviewBasis": "same-reading-identical-definition",
+    "reviewedDetailExtension": {
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "title": "一次照合",
+          "ledger": "../triage.jsonl",
+          "unitId": "G5172:R79017",
+          "position": 1026,
+          "reason": "腰で結ぶ防汚具だが既存は布、候補は革・樹脂まで含む。表記の出典語義を確認。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "../reading-meaning-second-review-ledger.json",
+          "unitId": "G5172:R79017",
+          "line": 10
+        },
+        {
+          "title": "デジタル大辞泉「前掛」",
+          "url": "https://kotobank.jp/word/前掛-633208"
+        },
+        {
+          "title": "世界大百科事典「前掛け」",
+          "url": "https://kotobank.jp/word/前掛け-135543"
+        }
+      ],
+      "basis": "衣服の汚れを防ぐために腰を中心に体の前を覆う着用品。デジタル大辞泉は「前掛（け）」を同じ見出しに載せ、布を使った形を説明する。候補の材質例は既存と共通する防汚具の範囲にあり、代表の説明はそのまま扱う。",
+      "members": [
+        {
+          "id": 79017,
+          "word": "前掛",
+          "meaning": "洋服が汚れないように腰の周りで結んで身に着ける、布や革あるいはプラスティック製の覆い。",
+          "level": 4,
+          "genre": "daily",
+          "image": {
+            "ja": "前掛",
+            "en": null,
+            "asset": "assets/shiritori/general1107b-word-79017.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "dataset": "日本語WordNet 2.1 / JMdict",
+              "title": "日本語WordNet 2.1 / JMdict",
+              "url": "https://bond-lab.github.io/wnja/jpn/downloads.html",
+              "license": "JMdict CC BY-SA 4.0 / WordNet License",
+              "licenseUrl": "https://www.edrdg.org/edrdg/licence.html",
+              "wordnetLicense": "data/general10000/wordnet-LICENSE.txt",
+              "synset": "wnja-02730930-n",
+              "jmdictIds": [
+                "1392720"
+              ],
+              "modified": "基本語は独自編集。その他は句点・空白のみ整形。",
+              "retrievedOn": "2026-10-29"
+            }
+          }
+        },
+        {
+          "id": 5172,
+          "word": "前掛け",
+          "meaning": "服が汚れないように体の前に着ける布。",
+          "level": 2,
+          "genre": "body",
+          "image": {
+            "ja": "前掛け",
+            "en": "Apron",
+            "asset": "assets/shiritori/wave4-word-5173.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1392720「前掛け」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 97650,
+          "word": "まえかけ",
+          "meaning": "服が汚れないように体の前に着ける布。",
+          "level": 4,
+          "genre": "body",
+          "image": {
+            "ja": "まえかけ",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1392720",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1392720"
+              ]
+            }
+          }
+        },
+        {
+          "id": 97651,
+          "word": "前かけ",
+          "meaning": "服が汚れないように体の前に着ける布。",
+          "level": 4,
+          "genre": "body",
+          "image": {
+            "ja": "前かけ",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1392720",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1392720"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "まきじゃく",
@@ -71210,7 +71437,110 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-identical-definition"
+    "reviewBasis": "same-reading-identical-definition",
+    "reviewedDetailExtension": {
+      "checkedAt": "2026-12-20",
+      "sources": [
+        {
+          "title": "一次照合",
+          "ledger": "../triage.jsonl",
+          "unitId": "G7592:R102937",
+          "position": 1538,
+          "reason": "野球の定義は同文。方言という注記の根拠と方言同音語との区別を確認。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "../reading-meaning-second-review-ledger.json",
+          "unitId": "G7592:R102937",
+          "line": 1
+        },
+        {
+          "title": "Kotobank",
+          "url": "https://kotobank.jp/word/安打-429410"
+        },
+        {
+          "title": "デジタル大辞泉「安打」",
+          "url": "https://kotobank.jp/word/安打-429410"
+        },
+        {
+          "title": "野球用語小辞典「アンダ（安打）」",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/NDL1080572_%E9%87%8E%E7%90%83%E7%94%A8%E8%AA%9E%E5%B0%8F%E8%BE%9E%E5%85%B8.pdf#page=15"
+        }
+      ],
+      "basis": "両行の中心語義は、野球で守備側の失策なしに打者が進塁できる打球。デジタル大辞泉の「安打」と一致し、野球用語小辞典に「アンダ（安打）」の表記と同じ用法がある。片側の方言注記の出典は未確認で、別表記の根拠に含めない。",
+      "members": [
+        {
+          "id": 102937,
+          "word": "アンダ",
+          "meaning": "方言として使う言葉。野球で、守備の失敗によらず、打った人がアウトにならずに塁へ進める打球。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "アンダ",
+            "en": null,
+            "asset": "assets/shiritori/general1218k-word-102937.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2004210",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "2004210"
+              ]
+            }
+          }
+        },
+        {
+          "id": 7592,
+          "word": "安打",
+          "meaning": "野球で、守備の失敗によらず、打った人がアウトにならずに塁へ進める打球。",
+          "level": 2,
+          "genre": "other",
+          "image": {
+            "ja": "安打",
+            "en": null,
+            "asset": "assets/shiritori/expansion512-oct14-v2-word-7592.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1154060「安打」語義 1",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 92817,
+          "word": "あんだ",
+          "meaning": "野球で、守備の失敗によらず、打った人がアウトにならずに塁へ進める打球。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "あんだ",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1154060",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1154060"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "おうて",
