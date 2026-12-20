@@ -34,7 +34,7 @@ def load_json(path):
     return json.loads(path.read_bytes())
 
 
-def load_editorial_groups(root):
+def load_editorial_groups(root, reserve_display_rows=None):
     path = root / 'shiritori-reviewed-spellings.js'
     if not path.is_file():
         return {}
@@ -54,6 +54,16 @@ def load_editorial_groups(root):
             raise ValueError('Overlapping or invalid reviewed spelling group')
         declared_ids.update(ids)
         if group.get('displayOnly') is True:
+            if reserve_display_rows is not None:
+                for member in members:
+                    row_id = member['id']
+                    if not 1 <= row_id <= len(reserve_display_rows):
+                        raise ValueError('Invalid display-only stable ID')
+                    row = reserve_display_rows[row_id - 1]
+                    if any(row[key] != member[key] for key in ('word', 'meaning')):
+                        raise ValueError('Stale protected display-only member')
+                    by_id[row_id] = group
+                continue
             definition_review = group.get('reviewBasis') == 'same-reading-identical-definition'
             reading = reading_key(group['reading'])
             meanings = {unicodedata.normalize('NFC', member['meaning'].strip()) for member in members}
@@ -85,7 +95,7 @@ def load_editorial_groups(root):
 class ImagePlan:
     """Use stable 1-based dictionary row numbers. Never update dictionary or assets."""
 
-    def __init__(self, root, rows, manifest=None):
+    def __init__(self, root, rows, manifest=None, *, reserve_display_only=False):
         self.root = root
         self.rows = rows
         self.manifest = manifest
@@ -93,7 +103,8 @@ class ImagePlan:
         self.asset_index = None
         self.metadata = {}
         self.editorial_metadata = {}
-        self.editorial_groups = load_editorial_groups(root)
+        self.editorial_groups = (load_editorial_groups(root, rows) if reserve_display_only
+                                 else load_editorial_groups(root))
         self.groups = defaultdict(list)
         self.delivered = set()
         for row_id, row in enumerate(rows, 1):
@@ -248,6 +259,8 @@ class ImagePlan:
         base = {"id": row_id, "groupIds": ids}
         reviewed = self.editorial_groups.get(row_id)
         if reviewed:
+            if reviewed.get('displayOnly') is True:
+                return {**base, "action": "hold", "reason": "protected-display-only-spelling"}
             if not self.editorial_match(reviewed):
                 return {**base, "action": "hold", "reason": "stale-editorial-spelling"}
             return {**base, "action": "existing", "reason": "reviewed-spelling",
