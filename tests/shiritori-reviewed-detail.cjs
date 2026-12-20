@@ -20,7 +20,37 @@ const representative = group.members.find(member => member.id === representative
 const added = extension.members.find(member => member.id === addedId);
 assert.equal(group.reading, reading);
 assert.deepEqual(group.members.map(member => member.id), [92346, 96446]);
-assert.equal(registry.filter(group => group.reviewedDetailExtension).length, 1);
+const extensions = registry.filter(group => group.reviewedDetailExtension);
+assert.equal(new Set(extensions.map(group => group.reading)).size, extensions.length);
+const memberIds = new Set(registry.flatMap(group => group.members.map(member => member.id)));
+const addedIds = new Set();
+for (const entry of extensions) {
+  const {members, sources, basis} = entry.reviewedDetailExtension;
+  const additions = members.filter(member => !entry.members.some(original => original.id === member.id));
+  assert.equal(additions.length, 1, entry.reading);
+  const [addition] = additions;
+  assert(!memberIds.has(addition.id) && !addedIds.has(addition.id), entry.reading);
+  addedIds.add(addition.id);
+  assert(sources.length && basis, entry.reading);
+
+  const data = rowFor(entry.reading);
+  const normal = vocabulary.collapseVariants(data);
+  const detail = vocabulary.collapseDetailVariants(data);
+  const original = members.find(member => member.id === entry.representativeId);
+  const match = view => view.words.findIndex((word, i) => word === original.word && view.meanings[i] === original.meaning);
+  const normalIndex = match(normal);
+  const detailIndex = match(detail);
+  assert(normalIndex >= 0 && detailIndex >= 0, entry.reading);
+  assert(normal.words.includes(addition.word), entry.reading);
+  assert.deepEqual(detail.spellings[detailIndex], [...normal.spellings[normalIndex], addition.word], entry.reading);
+  assert.equal(detail.meaningLevels[detailIndex], original.level, entry.reading);
+  assert.equal(detail.genres[detailIndex], original.genre, entry.reading);
+  assert.deepEqual(detail.imagequeries[detailIndex].source, original.image.source, entry.reading);
+  const orderedImages = members.filter(member => member.image.asset).sort((a,b) => a.id-b.id).map(member => member.image);
+  assert.equal(orderedImages.length, 2, entry.reading);
+  assert.equal(detail.imagequeries[detailIndex].asset, orderedImages[0].asset, entry.reading);
+  assert.deepEqual(detail.comparisonImages[detailIndex], orderedImages, entry.reading);
+}
 assert.equal(registry.some(group => group.members.some(member => member.id === addedId)), false);
 assert.ok(extension.sources.length && extension.basis);
 assert.equal(vocabulary.hasReviewedDetailExtension(reading), true);

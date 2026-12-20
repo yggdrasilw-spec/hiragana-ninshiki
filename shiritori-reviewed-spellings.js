@@ -10331,7 +10331,97 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1587820"
     },
-    "note": "項目 1587820 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1587820 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G92862:R7470",
+          "position": 1461,
+          "reason": "入れ歯は失った歯の代わりに口に入れる人工歯。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G92862:R7470",
+          "line": 42
+        }
+      ],
+      "basis": "歯の代わりに口に入れる人工歯。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 7470,
+          "word": "入れ歯",
+          "meaning": "なくなった 歯の かわりに、口に 入れて つかう、作った 歯。",
+          "level": 1,
+          "genre": "daily",
+          "image": {
+            "ja": "入れ歯",
+            "en": null,
+            "asset": "assets/shiritori/expansion512-oct14-v3-word-7470.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1587820「入れ歯」 語義 1",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 92862,
+          "word": "いれば",
+          "meaning": "なくなった歯の代わりに、口に入れて使う人工の歯。",
+          "level": 4,
+          "genre": "daily",
+          "image": {
+            "ja": "いれば",
+            "en": null,
+            "asset": "assets/shiritori/general1218h-word-92862.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1587820",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1587820"
+              ]
+            }
+          }
+        },
+        {
+          "id": 92863,
+          "word": "入歯",
+          "meaning": "なくなった歯の代わりに、口に入れて使う人工の歯。",
+          "level": 4,
+          "genre": "daily",
+          "image": {
+            "ja": "入歯",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1587820",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1587820"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "いろみ",
@@ -10538,7 +10628,122 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1588500"
     },
-    "note": "項目 1588500 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1588500 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G93916:R11463",
+          "position": 1441,
+          "reason": "売り上げは販売で得た代金の合計。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G93916:R11463",
+          "line": 23
+        }
+      ],
+      "basis": "販売代金の総額。サービスは対象例。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 11463,
+          "word": "売り上げ",
+          "meaning": "品物やサービスを売って得た代金の合計。",
+          "level": 2,
+          "genre": "other",
+          "image": {
+            "ja": "売り上げ",
+            "en": null,
+            "asset": "assets/shiritori/expansion1024g-word-11463.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目1588500「売り上げ」語義1",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 93916,
+          "word": "うりあげ",
+          "meaning": "品物を売って得たお金の合計。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "うりあげ",
+            "en": null,
+            "asset": "assets/shiritori/general1218h-word-93916.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1588500",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1588500"
+              ]
+            }
+          }
+        },
+        {
+          "id": 93917,
+          "word": "売り上",
+          "meaning": "品物を売って得たお金の合計。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "売り上",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1588500",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1588500"
+              ]
+            }
+          }
+        },
+        {
+          "id": 93918,
+          "word": "売上げ",
+          "meaning": "品物を売って得たお金の合計。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "売上げ",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1588500",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1588500"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "うりきれ",
@@ -10660,7 +10865,97 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1953410"
     },
-    "note": "項目 1953410 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1953410 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G92908:R7308",
+          "position": 1463,
+          "reason": "多めは通常より少し量が多いこと。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G92908:R7308",
+          "line": 44
+        }
+      ],
+      "basis": "通常より少し量が多いこと。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 7308,
+          "word": "多め",
+          "meaning": "ふだんより 少し 多い りょう。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "多め",
+            "en": null,
+            "asset": "assets/shiritori/expansion512-oct14-v2-word-7308.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1953410「多め」 語義 1",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 92908,
+          "word": "おおめ",
+          "meaning": "ふつうや、きじゅんより、りょうがすこしおおいようす。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "おおめ",
+            "en": null,
+            "asset": "assets/shiritori/general1218i-word-92908.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1953410",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1953410"
+              ]
+            }
+          }
+        },
+        {
+          "id": 92909,
+          "word": "多目",
+          "meaning": "ふつうや、きじゅんより、りょうがすこしおおいようす。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "多目",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1953410",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1953410"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "おかし",
@@ -10900,7 +11195,97 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1001950"
     },
-    "note": "項目 1001950 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1001950 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G94010:R13011",
+          "position": 1468,
+          "reason": "お参りは神社・寺などに行って祈ること。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G94010:R13011",
+          "line": 48
+        }
+      ],
+      "basis": "社寺などへ祈りに行くこと。墓参は対象例。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 13011,
+          "word": "お参り",
+          "meaning": "神社や お寺や おはかへ 行って おいのりすること。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "お参り",
+            "en": null,
+            "asset": "assets/shiritori/expansion1024h-word-13011.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict「お参り」項目1001950・語義1",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-26"
+            }
+          }
+        },
+        {
+          "id": 94010,
+          "word": "おまいり",
+          "meaning": "神社やお寺に行って祈ること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "おまいり",
+            "en": null,
+            "asset": "assets/shiritori/general1218k-word-94010.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1001950",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1001950"
+              ]
+            }
+          }
+        },
+        {
+          "id": 94011,
+          "word": "御参り",
+          "meaning": "神社やお寺に行って祈ること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "御参り",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1001950",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1001950"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "おまもり",
@@ -11539,7 +11924,122 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1209030"
     },
-    "note": "項目 1209030 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1209030 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G93000:R1131",
+          "position": 1443,
+          "reason": "兜は頭を守る武具。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G93000:R1131",
+          "line": 25
+        }
+      ],
+      "basis": "武士などが被った頭部の防具。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 1131,
+          "word": "兜",
+          "meaning": "昔の武士などが、頭を守るためにかぶったもの。",
+          "level": 2,
+          "genre": "other",
+          "image": {
+            "ja": "兜 歴史",
+            "en": "Helmet",
+            "asset": "assets/shiritori/wave8-word-1131.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict 項目1209030 語義1",
+              "url": "https://www.edrdg.org/pub/Nihongo/00INDEX.html",
+              "checkedAt": "2026-11-18"
+            }
+          }
+        },
+        {
+          "id": 93000,
+          "word": "かぶと",
+          "meaning": "頭を守るためにかぶる、武士のかぶと。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "かぶと",
+            "en": null,
+            "asset": "assets/shiritori/general1218d-word-93000.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1209030",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1209030"
+              ]
+            }
+          }
+        },
+        {
+          "id": 93001,
+          "word": "冑",
+          "meaning": "頭を守るためにかぶる、武士のかぶと。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "冑",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1209030",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1209030"
+              ]
+            }
+          }
+        },
+        {
+          "id": 93002,
+          "word": "甲",
+          "meaning": "頭を守るためにかぶる、武士のかぶと。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "甲",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1209030",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1209030"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "かへい",
@@ -12142,7 +12642,97 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1591720"
     },
-    "note": "項目 1591720 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1591720 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G96219:R6627",
+          "position": 1545,
+          "reason": "候補「協力」の「ほかの ひとと ちからを あわせて、なにかを すること。」と、既存グループの「きょうりょく」の「ひとりではなく、ほかのひとと、ちからをあわせておこなうこと。」は同じ対象・用法を説明している。表記差または説明の詳しさの違いで、別の意味を示す根拠はない。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G96219:R6627",
+          "line": 113
+        }
+      ],
+      "basis": "他者と力を合わせて行うこと。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 6627,
+          "word": "協力",
+          "meaning": "ほかの ひとと ちからを あわせて、なにかを すること。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "協力",
+            "en": null,
+            "asset": "assets/shiritori/expansion512-word-6627.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1591720「協力」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 96219,
+          "word": "きょうりょく",
+          "meaning": "ひとりではなく、ほかのひとと、ちからをあわせておこなうこと。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "きょうりょく",
+            "en": null,
+            "asset": "assets/shiritori/general1218o-word-96219.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1591720",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1591720"
+              ]
+            }
+          }
+        },
+        {
+          "id": 96220,
+          "word": "共力",
+          "meaning": "ひとりではなく、ほかのひとと、ちからをあわせておこなうこと。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "共力",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1591720",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1591720"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "くじびき",
@@ -12179,7 +12769,97 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1570370"
     },
-    "note": "項目 1570370 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1570370 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G94296:R13174",
+          "position": 1474,
+          "reason": "くじ引きはくじで当たりなどを決めること。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G94296:R13174",
+          "line": 54
+        }
+      ],
+      "basis": "くじで当たりや順番を決めること。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 13174,
+          "word": "くじ引き",
+          "meaning": "当たりや じゅんばんなどを、しるしの ついた 紙などを えらんで きめること。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "くじ引き",
+            "en": null,
+            "asset": "assets/shiritori/expansion1024h-word-13174.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict「くじ引き」項目1570370・語義1",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-26"
+            }
+          }
+        },
+        {
+          "id": 94296,
+          "word": "くじびき",
+          "meaning": "くじを引いて当たりなどを決めること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "くじびき",
+            "en": null,
+            "asset": "assets/shiritori/general1218l-word-94296.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1570370",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1570370"
+              ]
+            }
+          }
+        },
+        {
+          "id": 94297,
+          "word": "籤引",
+          "meaning": "くじを引いて当たりなどを決めること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "籤引",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1570370",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1570370"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "くつひも",
@@ -12726,7 +13406,97 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1593360"
     },
-    "note": "項目 1593360 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1593360 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G97253:R2288",
+          "position": 1483,
+          "reason": "粉々は細かくばらばらになった状態。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G97253:R2288",
+          "line": 61
+        }
+      ],
+      "basis": "物が細かな破片に砕けた状態。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 2288,
+          "word": "粉々",
+          "meaning": "とても ちいさく くだけて、ばらばらに なる ようす。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "粉々",
+            "en": "Pieces",
+            "asset": "assets/shiritori/complete-2344.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1593360「粉々」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-21"
+            }
+          }
+        },
+        {
+          "id": 97253,
+          "word": "こなごな",
+          "meaning": "物が細かくばらばらになった状態。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "こなごな",
+            "en": null,
+            "asset": "assets/shiritori/general1218g-word-97253.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1593360",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1593360"
+              ]
+            }
+          }
+        },
+        {
+          "id": 97254,
+          "word": "粉粉",
+          "meaning": "物が細かくばらばらになった状態。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "粉粉",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1593360",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1593360"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "こもり",
@@ -12763,7 +13533,97 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1307940"
     },
-    "note": "項目 1307940 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1307940 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G93187:R7213",
+          "position": 1485,
+          "reason": "子守は小さい子の世話。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G93187:R7213",
+          "line": 63
+        }
+      ],
+      "basis": "小さな子どもの世話。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 7213,
+          "word": "子守",
+          "meaning": "小さな 子どもの せわを する こと。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "子守",
+            "en": null,
+            "asset": "assets/shiritori/expansion512-oct14-word-7213.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1307940「子守」 語義 1",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 93187,
+          "word": "こもり",
+          "meaning": "ちいさなこどものせわをすること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "こもり",
+            "en": null,
+            "asset": "assets/shiritori/general1218l-word-93187.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1307940",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1307940"
+              ]
+            }
+          }
+        },
+        {
+          "id": 93188,
+          "word": "子守り",
+          "meaning": "ちいさなこどものせわをすること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "子守り",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1307940",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1307940"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "こんぶちゃ",
@@ -13155,7 +14015,97 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1310260"
     },
-    "note": "項目 1310260 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1310260 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G93282:R7233",
+          "position": 1493,
+          "reason": "支度はこれからのことに備えて物を整えること。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G93282:R7233",
+          "line": 70
+        }
+      ],
+      "basis": "必要な物をそろえる準備。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 7233,
+          "word": "支度",
+          "meaning": "これから する ことに そなえて、いる ものを そろえる こと。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "支度",
+            "en": null,
+            "asset": "assets/shiritori/expansion512-oct14-word-7233.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1310260「支度」 語義 1",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 93282,
+          "word": "したく",
+          "meaning": "これからすることにそなえて、ものなどをととのえること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "したく",
+            "en": null,
+            "asset": "assets/shiritori/general1218m-word-93282.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1310260",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1310260"
+              ]
+            }
+          }
+        },
+        {
+          "id": 93283,
+          "word": "仕度",
+          "meaning": "これからすることにそなえて、ものなどをととのえること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "仕度",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1310260",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1310260"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "しのぶえ",
@@ -13510,7 +14460,97 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1472800"
     },
-    "note": "項目 1472800 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1472800 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G93354:R3098",
+          "position": 1496,
+          "reason": "背中は首の下から腰までの体の後ろ側。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G93354:R3098",
+          "line": 73
+        }
+      ],
+      "basis": "胴体後側の広い部分。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 3098,
+          "word": "背中",
+          "meaning": "体の後ろ側の、首の下から腰のあたりまでの部分。",
+          "level": 2,
+          "genre": "body",
+          "image": {
+            "ja": "背中",
+            "en": "Back",
+            "asset": "assets/shiritori/wave8-word-3098.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1472800「背中」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-22"
+            }
+          }
+        },
+        {
+          "id": 93354,
+          "word": "せなか",
+          "meaning": "からだの後ろ側にある、お顔や胸の反対側にある広くて平らな部分のこと。",
+          "level": 4,
+          "genre": "body",
+          "image": {
+            "ja": "せなか",
+            "en": null,
+            "asset": "assets/shiritori/general1218h-word-93354.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1472800",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1472800"
+              ]
+            }
+          }
+        },
+        {
+          "id": 93355,
+          "word": "背なか",
+          "meaning": "からだの後ろ側にある、お顔や胸の反対側にある広くて平らな部分のこと。",
+          "level": 4,
+          "genre": "body",
+          "image": {
+            "ja": "背なか",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1472800",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1472800"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "せんせき",
@@ -13680,7 +14720,103 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1422240"
     },
-    "note": "項目 1422240 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1422240 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G98023:R13950",
+          "position": 1497,
+          "reason": "竹とんぼは羽根と棒を回して飛ばすおもちゃ。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G98023:R13950",
+          "line": 74
+        }
+      ],
+      "basis": "羽根を付けた棒を手で回して飛ばす玩具。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 13950,
+          "word": "竹とんぼ",
+          "meaning": "竹などの はねに ぼうを つけた おもちゃ。りょう手で ぼうを くるくる まわして とばすよ。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "竹とんぼ",
+            "en": null,
+            "asset": "assets/shiritori/request25v2-word-13950.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "竹トンボ｜民俗・文化 ｜粟国アーカイブス",
+              "url": "https://www.aguni-archive.jp/search/detail.jsp?id__=1021",
+              "checkedAt": "2026-12-18",
+              "references": [
+                {
+                  "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+                  "title": "EDRDG JMdict 1422240"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": 98023,
+          "word": "たけとんぼ",
+          "meaning": "竹などで作った羽根に棒をつけ、両手でもんで回すと飛ぶおもちゃ。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "たけとんぼ",
+            "en": null,
+            "asset": "assets/shiritori/general1218d-word-98023.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1422240",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1422240"
+              ]
+            }
+          }
+        },
+        {
+          "id": 98024,
+          "word": "竹蜻蛉",
+          "meaning": "竹などで作った羽根に棒をつけ、両手でもんで回すと飛ぶおもちゃ。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "竹蜻蛉",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1422240",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1422240"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "たちよみ",
@@ -14216,7 +15352,122 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1597750"
     },
-    "note": "項目 1597750 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1597750 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G95930:R13570",
+          "position": 1447,
+          "reason": "使い捨ては一度使って捨てるもの。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G95930:R13570",
+          "line": 28
+        }
+      ],
+      "basis": "一度使うと捨てる設計。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 13570,
+          "word": "使い捨て",
+          "meaning": "一ど つかったら すてる ように つくってある こと。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "使い捨て",
+            "en": null,
+            "asset": "assets/shiritori/expansion1024h-word-13570.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 1597750",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-12-18"
+            }
+          }
+        },
+        {
+          "id": 95930,
+          "word": "つかいすて",
+          "meaning": "一度使ったら捨てるように作ってあること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "つかいすて",
+            "en": null,
+            "asset": "assets/shiritori/general1218l-word-95930.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1597750",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1597750"
+              ]
+            }
+          }
+        },
+        {
+          "id": 95931,
+          "word": "使い捨",
+          "meaning": "一度使ったら捨てるように作ってあること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "使い捨",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1597750",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1597750"
+              ]
+            }
+          }
+        },
+        {
+          "id": 95932,
+          "word": "遣い捨て",
+          "meaning": "一度使ったら捨てるように作ってあること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "遣い捨て",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1597750",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1597750"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "つぎつぎ",
@@ -14301,7 +15552,122 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1286000"
     },
-    "note": "項目 1286000 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1286000 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G97409:R3587",
+          "position": 1449,
+          "reason": "告げ口は本人に知らせず他人に伝えること。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G97409:R3587",
+          "line": 30
+        }
+      ],
+      "basis": "本人に知らせず他者にその行為を伝えること。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 3587,
+          "word": "告げ口",
+          "meaning": "ある人が したことを、本人に しらせず 先生などに いうこと。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "告げ口",
+            "en": "Tattling",
+            "asset": "assets/shiritori/complete-3661.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1286000「告げ口」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-22"
+            }
+          }
+        },
+        {
+          "id": 97409,
+          "word": "つげぐち",
+          "meaning": "本人に知らせず その人のしたことを別の人に伝えること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "つげぐち",
+            "en": null,
+            "asset": "assets/shiritori/general1218m-word-97409.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1286000",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1286000"
+              ]
+            }
+          }
+        },
+        {
+          "id": 97410,
+          "word": "つげ口",
+          "meaning": "本人に知らせず その人のしたことを別の人に伝えること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "つげ口",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1286000",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1286000"
+              ]
+            }
+          }
+        },
+        {
+          "id": 97411,
+          "word": "告口",
+          "meaning": "本人に知らせず その人のしたことを別の人に伝えること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "告口",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1286000",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1286000"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "つまさき",
@@ -14637,7 +16003,97 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1327850"
     },
-    "note": "項目 1327850 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1327850 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G95010:R13601",
+          "position": 1505,
+          "reason": "候補「手招き」の「こちらに おいでと、手を うごかして あいずを する こと。」と、既存グループの「てまねき」の「手を動かしてこちらへ来るように合図すること。」は同じ対象・用法を説明している。表記差または説明の詳しさの違いで、別の意味を示す根拠はない。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G95010:R13601",
+          "line": 80
+        }
+      ],
+      "basis": "手の動きでこちらへ来るよう示すこと。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 13601,
+          "word": "手招き",
+          "meaning": "こちらに おいでと、手を うごかして あいずを する こと。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "手招き",
+            "en": null,
+            "asset": "assets/shiritori/expansion1024h-word-13601.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 1327850",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-12-18"
+            }
+          }
+        },
+        {
+          "id": 95010,
+          "word": "てまねき",
+          "meaning": "手を動かしてこちらへ来るように合図すること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "てまねき",
+            "en": null,
+            "asset": "assets/shiritori/general1218e-word-95010.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1327850",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1327850"
+              ]
+            }
+          }
+        },
+        {
+          "id": 95011,
+          "word": "手まねき",
+          "meaning": "手を動かしてこちらへ来るように合図すること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "手まねき",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1327850",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1327850"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "でいりぐち",
@@ -14796,7 +16252,97 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1540170"
     },
-    "note": "項目 1540170 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1540170 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G95040:R3898",
+          "position": 1509,
+          "reason": "候補「友達」の「いっしょに あそんだり 話したり する、なかよしの 人。」と、既存グループの「ともだち」の「一緒に遊んだり、話したりして、親しくしている人。」は同じ対象・用法を説明している。表記差または説明の詳しさの違いで、別の意味を示す根拠はない。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G95040:R3898",
+          "line": 84
+        }
+      ],
+      "basis": "一緒に遊んだり話したりする親しい人。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 3898,
+          "word": "友達",
+          "meaning": "いっしょに あそんだり 話したり する、なかよしの 人。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "友達",
+            "en": "Friend",
+            "asset": "assets/shiritori/wave7r4-word-3898.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1540170「友達」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-22"
+            }
+          }
+        },
+        {
+          "id": 95040,
+          "word": "ともだち",
+          "meaning": "一緒に遊んだり、話したりして、親しくしている人。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "ともだち",
+            "en": null,
+            "asset": "assets/shiritori/general1218k-word-95040.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1540170",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1540170"
+              ]
+            }
+          }
+        },
+        {
+          "id": 95041,
+          "word": "友だち",
+          "meaning": "一緒に遊んだり、話したりして、親しくしている人。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "友だち",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1540170",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1540170"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "どういろ",
@@ -15727,7 +17273,172 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1770210"
     },
-    "note": "項目 1770210 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1770210 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G98115:R11222",
+          "position": 1430,
+          "reason": "歯磨き粉の表記違い。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G98115:R11222",
+          "line": 14
+        }
+      ],
+      "basis": "歯ブラシに付ける歯磨き剤。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 11222,
+          "word": "歯磨き粉",
+          "meaning": "はブラシに つけて、はを みがく ときに つかう もの。",
+          "level": 1,
+          "genre": "daily",
+          "image": {
+            "ja": "歯磨き粉",
+            "en": null,
+            "asset": "assets/shiritori/gas-vocabulary-r2-word-11222.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目1770210「歯磨き粉」語義1",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 98115,
+          "word": "はみがきこ",
+          "meaning": "はぶらしにつけて、はをみがくときにつかうもの。",
+          "level": 4,
+          "genre": "daily",
+          "image": {
+            "ja": "はみがきこ",
+            "en": null,
+            "asset": "assets/shiritori/general1218h-word-98115.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1770210",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1770210"
+              ]
+            }
+          }
+        },
+        {
+          "id": 98116,
+          "word": "はみがき粉",
+          "meaning": "はぶらしにつけて、はをみがくときにつかうもの。",
+          "level": 4,
+          "genre": "daily",
+          "image": {
+            "ja": "はみがき粉",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1770210",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1770210"
+              ]
+            }
+          }
+        },
+        {
+          "id": 98117,
+          "word": "は磨き粉",
+          "meaning": "はぶらしにつけて、はをみがくときにつかうもの。",
+          "level": 4,
+          "genre": "daily",
+          "image": {
+            "ja": "は磨き粉",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1770210",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1770210"
+              ]
+            }
+          }
+        },
+        {
+          "id": 98118,
+          "word": "ハミガキ粉",
+          "meaning": "はぶらしにつけて、はをみがくときにつかうもの。",
+          "level": 4,
+          "genre": "daily",
+          "image": {
+            "ja": "ハミガキ粉",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1770210",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1770210"
+              ]
+            }
+          }
+        },
+        {
+          "id": 98119,
+          "word": "歯みがき粉",
+          "meaning": "はぶらしにつけて、はをみがくときにつかうもの。",
+          "level": 4,
+          "genre": "daily",
+          "image": {
+            "ja": "歯みがき粉",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1770210",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1770210"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "はやくちことば",
@@ -16067,7 +17778,97 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1161000"
     },
-    "note": "項目 1161000 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1161000 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G96333:R13725",
+          "position": 1520,
+          "reason": "候補「一安心」の「しんぱいが ひとまず おさまって、ほっと する こと。」と、既存グループの「ひとあんしん」の「心配していたことが落ち着いてほっとすること。」は同じ対象・用法を説明している。表記差または説明の詳しさの違いで、別の意味を示す根拠はない。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G96333:R13725",
+          "line": 95
+        }
+      ],
+      "basis": "心配がひとまず収まりほっとすること。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 13725,
+          "word": "一安心",
+          "meaning": "しんぱいが ひとまず おさまって、ほっと する こと。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "一安心",
+            "en": null,
+            "asset": "assets/shiritori/expansion1024h-word-13725.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 1161000",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-12-18"
+            }
+          }
+        },
+        {
+          "id": 96333,
+          "word": "ひとあんしん",
+          "meaning": "心配していたことが落ち着いてほっとすること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "ひとあんしん",
+            "en": null,
+            "asset": "assets/shiritori/general1218f-word-96333.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1161000",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1161000"
+              ]
+            }
+          }
+        },
+        {
+          "id": 96334,
+          "word": "ひと安心",
+          "meaning": "心配していたことが落ち着いてほっとすること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "ひと安心",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1161000",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1161000"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "ひとごみ",
@@ -16137,7 +17938,172 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1367680"
     },
-    "note": "項目 1367680 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1367680 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G95168:R13728",
+          "position": 1431,
+          "reason": "人ごみは大勢が混み合う場所で、人混みと同義。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G95168:R13728",
+          "line": 15
+        }
+      ],
+      "basis": "大勢の人で混み合う所。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 13728,
+          "word": "人ごみ",
+          "meaning": "たくさんの 人が あつまって、こみあっている ところ。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "人ごみ",
+            "en": null,
+            "asset": "assets/shiritori/expansion1024h-word-13728.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 1367680",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-12-18"
+            }
+          }
+        },
+        {
+          "id": 95168,
+          "word": "ひとごみ",
+          "meaning": "大勢の人が集まって混み合うところ。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "ひとごみ",
+            "en": null,
+            "asset": "assets/shiritori/general1218p-word-95168.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1367680",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1367680"
+              ]
+            }
+          }
+        },
+        {
+          "id": 95169,
+          "word": "人混",
+          "meaning": "大勢の人が集まって混み合うところ。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "人混",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1367680",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1367680"
+              ]
+            }
+          }
+        },
+        {
+          "id": 95170,
+          "word": "人混み",
+          "meaning": "大勢の人が集まって混み合うところ。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "人混み",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1367680",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1367680"
+              ]
+            }
+          }
+        },
+        {
+          "id": 95171,
+          "word": "人込",
+          "meaning": "大勢の人が集まって混み合うところ。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "人込",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1367680",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1367680"
+              ]
+            }
+          }
+        },
+        {
+          "id": 95172,
+          "word": "人込み",
+          "meaning": "大勢の人が集まって混み合うところ。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "人込み",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1367680",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1367680"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "ひとみしり",
@@ -16185,7 +18151,122 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1367260"
     },
-    "note": "項目 1367260 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1367260 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G96013:R13733",
+          "position": 1457,
+          "reason": "人見知りは初対面の人を恥ずかしがること。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G96013:R13733",
+          "line": 38
+        }
+      ],
+      "basis": "初対面の相手への恥ずかしさやおびえ。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 13733,
+          "word": "人見知り",
+          "meaning": "はじめて あう 人などに、はずかしがったり、こわがったり する こと。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "人見知り",
+            "en": null,
+            "asset": "assets/shiritori/expansion1024h-word-13733.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 1367260",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-12-18"
+            }
+          }
+        },
+        {
+          "id": 96013,
+          "word": "ひとみしり",
+          "meaning": "初めて会う人などに恥ずかしがること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "ひとみしり",
+            "en": null,
+            "asset": "assets/shiritori/general1218l-word-96013.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1367260",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1367260"
+              ]
+            }
+          }
+        },
+        {
+          "id": 96014,
+          "word": "人見しり",
+          "meaning": "初めて会う人などに恥ずかしがること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "人見しり",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1367260",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1367260"
+              ]
+            }
+          }
+        },
+        {
+          "id": 96015,
+          "word": "人見知",
+          "meaning": "初めて会う人などに恥ずかしがること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "人見知",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1367260",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1367260"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "ひなまつり",
@@ -16547,7 +18628,122 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1491820"
     },
-    "note": "項目 1491820 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1491820 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G95200:R13823",
+          "position": 1524,
+          "reason": "候補「不機嫌」の「きげんが わるく、むっと している こと。」と、既存グループの「ふきげん」の「気分がよくなくむっとしていること。」は同じ対象・用法を説明している。表記差または説明の詳しさの違いで、別の意味を示す根拠はない。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G95200:R13823",
+          "line": 99
+        }
+      ],
+      "basis": "機嫌が悪くむっとする状態。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 13823,
+          "word": "不機嫌",
+          "meaning": "きげんが わるく、むっと している こと。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "不機嫌",
+            "en": null,
+            "asset": "assets/shiritori/expansion1024h-word-13823.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 1491820",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-12-18"
+            }
+          }
+        },
+        {
+          "id": 95200,
+          "word": "ふきげん",
+          "meaning": "気分がよくなくむっとしていること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "ふきげん",
+            "en": null,
+            "asset": "assets/shiritori/general1218l-word-95200.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1491820",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1491820"
+              ]
+            }
+          }
+        },
+        {
+          "id": 95201,
+          "word": "不きげん",
+          "meaning": "気分がよくなくむっとしていること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "不きげん",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1491820",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1491820"
+              ]
+            }
+          }
+        },
+        {
+          "id": 95202,
+          "word": "不気嫌",
+          "meaning": "気分がよくなくむっとしていること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "不気嫌",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1491820",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1491820"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "ふくじんづけ",
@@ -17009,7 +19205,97 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1584160"
     },
-    "note": "項目 1584160 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1584160 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G92732:R5068",
+          "position": 1528,
+          "reason": "候補「頬」の「顔の 左右で、目の 下に ある ところ。ほっぺ。」と、既存グループの「ほお」の「顔の左右で、目の下にあたる部分。」は同じ対象・用法を説明している。表記差または説明の詳しさの違いで、別の意味を示す根拠はない。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G92732:R5068",
+          "line": 103
+        }
+      ],
+      "basis": "左右の目の下にある顔の部分。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 5068,
+          "word": "頬",
+          "meaning": "顔の 左右で、目の 下に ある ところ。ほっぺ。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "頬",
+            "en": "Cheek",
+            "asset": "assets/shiritori/wave8-word-5068.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1584160「頬」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 92732,
+          "word": "ほお",
+          "meaning": "顔の左右で、目の下にあたる部分。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "ほお",
+            "en": null,
+            "asset": "assets/shiritori/general1218h-word-92732.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1584160",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1584160"
+              ]
+            }
+          }
+        },
+        {
+          "id": 92733,
+          "word": "頰",
+          "meaning": "顔の左右で、目の下にあたる部分。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "頰",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1584160",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1584160"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "ぼんおどり",
@@ -17253,7 +19539,97 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1611700"
     },
-    "note": "項目 1611700 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1611700 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G93653:R5310",
+          "position": 1530,
+          "reason": "候補「岬」の「陸地が海などに突き出したところ。」と、既存グループの「みさき」の「海や湖に突き出した陸地。」は同じ対象・用法を説明している。表記差または説明の詳しさの違いで、別の意味を示す根拠はない。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G93653:R5310",
+          "line": 105
+        }
+      ],
+      "basis": "海や湖に突出した陸地。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 5310,
+          "word": "岬",
+          "meaning": "陸地が海などに突き出したところ。",
+          "level": 2,
+          "genre": "other",
+          "image": {
+            "ja": "岬",
+            "en": "Cape geography",
+            "asset": "assets/shiritori/wave8-word-5310.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1611700「岬」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 93653,
+          "word": "みさき",
+          "meaning": "海や湖に突き出した陸地。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "みさき",
+            "en": null,
+            "asset": "assets/shiritori/general1218c-word-93653.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1611700",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1611700"
+              ]
+            }
+          }
+        },
+        {
+          "id": 93654,
+          "word": "崎",
+          "meaning": "海や湖に突き出した陸地。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "崎",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1611700",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1611700"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "みずばり",
@@ -17678,7 +20054,122 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1634130"
     },
-    "note": "項目 1634130 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 1634130 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G92767:R7583",
+          "position": 1532,
+          "reason": "候補「良さ」の「ものや ひとについて、いいなと おもう ところ。」と、既存グループの「よさ」の「ものやひとがもつ、すぐれたところ。」は同じ対象・用法を説明している。表記差または説明の詳しさの違いで、別の意味を示す根拠はない。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G92767:R7583",
+          "line": 107
+        }
+      ],
+      "basis": "人や物の好ましい点。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 7583,
+          "word": "良さ",
+          "meaning": "ものや ひとについて、いいなと おもう ところ。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "良さ",
+            "en": null,
+            "asset": "assets/shiritori/expansion512-oct14-v2-word-7583.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1634130「良さ」語義 1",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 92767,
+          "word": "よさ",
+          "meaning": "ものやひとがもつ、すぐれたところ。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "よさ",
+            "en": null,
+            "asset": "assets/shiritori/general1219s-word-92767.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1634130",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1634130"
+              ]
+            }
+          }
+        },
+        {
+          "id": 92768,
+          "word": "善さ",
+          "meaning": "ものやひとがもつ、すぐれたところ。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "善さ",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1634130",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1634130"
+              ]
+            }
+          }
+        },
+        {
+          "id": 92769,
+          "word": "好さ",
+          "meaning": "ものやひとがもつ、すぐれたところ。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "好さ",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1634130",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1634130"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "れいぞうこ",
@@ -17752,7 +20243,97 @@ const reviewedSpellingGroups =
       "title": "EDRDG JMdict 単一語義と表記の適用照合",
       "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2730970"
     },
-    "note": "項目 2730970 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。"
+    "note": "項目 2730970 の語義1。表記を論理統合し、元の出題条件ごとの先頭行を表示。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G98731:R16138",
+          "position": 1534,
+          "reason": "候補「連絡帳」の「学校と家庭などの間で、伝えたいことを書き込む帳面。」と、既存グループの「れんらくちょう」の「学校と家庭などの間で、連絡することを書き込む帳面。」は同じ対象・用法を説明している。表記差または説明の詳しさの違いで、別の意味を示す根拠はない。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G98731:R16138",
+          "line": 109
+        }
+      ],
+      "basis": "学校と家庭の連絡事項を書く帳面。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 16138,
+          "word": "連絡帳",
+          "meaning": "学校と家庭などの間で、伝えたいことを書き込む帳面。",
+          "level": 2,
+          "genre": "school",
+          "image": {
+            "ja": "連絡帳",
+            "en": null,
+            "asset": "assets/shiritori/seven512-word-16138.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 2730970",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-12-18"
+            }
+          }
+        },
+        {
+          "id": 98731,
+          "word": "れんらくちょう",
+          "meaning": "学校と家庭などの間で、連絡することを書き込む帳面。",
+          "level": 4,
+          "genre": "school",
+          "image": {
+            "ja": "れんらくちょう",
+            "en": null,
+            "asset": "assets/shiritori/general1218h-word-98731.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2730970",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "2730970"
+              ]
+            }
+          }
+        },
+        {
+          "id": 98732,
+          "word": "れんらく帳",
+          "meaning": "学校と家庭などの間で、連絡することを書き込む帳面。",
+          "level": 4,
+          "genre": "school",
+          "image": {
+            "ja": "れんらく帳",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2730970",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "2730970"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "わかば",
@@ -43735,7 +46316,101 @@ const reviewedSpellingGroups =
     "comparisonIds": [],
     "displayOnly": true,
     "reviewBasis": "same-reading-identical-definition",
-    "note": "同じ読み、同一の具体的な既存説明。短文・曖昧・多義フラグなし。表記差を統合し、出題条件と全画像参照を保持。出典IDの新規照合なし。"
+    "note": "同じ読み、同一の具体的な既存説明。短文・曖昧・多義フラグなし。表記差を統合し、出題条件と全画像参照を保持。出典IDの新規照合なし。",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G6142:R69675",
+          "position": 1028,
+          "reason": "目の上に生える毛を指し、眉毛と一致。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/addition-candidates.jsonl",
+          "unitId": "G6142:R69675",
+          "line": 2
+        }
+      ],
+      "basis": "左右の目の直上に横に生える毛。髪という訳語の指示対象は位置から眉。",
+      "members": [
+        {
+          "id": 69675,
+          "word": "まゆ毛",
+          "meaning": "それぞれの目より上にある髪のアーチ。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "まゆ毛",
+            "en": null,
+            "asset": "assets/shiritori/general1111b-word-69675.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "dataset": "日本語WordNet 2.1 / JMdict",
+              "title": "日本語WordNet 2.1 / JMdict",
+              "url": "https://bond-lab.github.io/wnja/jpn/downloads.html",
+              "license": "JMdict CC BY-SA 4.0 / WordNet License",
+              "licenseUrl": "https://www.edrdg.org/edrdg/licence.html",
+              "wordnetLicense": "data/general10000/wordnet-LICENSE.txt",
+              "synset": "wnja-05313535-n",
+              "jmdictIds": [
+                "1486330"
+              ],
+              "modified": "基本語は独自編集。その他は句点・空白のみ整形。",
+              "retrievedOn": "2026-10-29"
+            }
+          }
+        },
+        {
+          "id": 6142,
+          "word": "眉毛",
+          "meaning": "めのすぐうえに、よこにならんではえている、け。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "眉毛",
+            "en": null,
+            "asset": "assets/shiritori/wave9-word-6142.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1486330「眉毛」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 93650,
+          "word": "まゆげ",
+          "meaning": "めのすぐうえに、よこにならんではえている、け。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "まゆげ",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1486330",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1486330"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "うらがわ",
@@ -76710,7 +79385,97 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-identical-definition"
+    "reviewBasis": "same-reading-identical-definition",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G12068:R101380",
+          "position": 1551,
+          "reason": "候補「棧橋」の「古い漢字表記。船に乗り降りするため岸から水上に突き出した設備。」と、既存グループの「桟橋」の「船に乗り降りするため岸から水上に突き出した設備。」は同じ対象・用法を説明している。表記差または説明の詳しさの違いで、別の意味を示す根拠はない。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/addition-candidates.jsonl",
+          "unitId": "G12068:R101380",
+          "line": 32
+        }
+      ],
+      "basis": "岸から水上に張り出す乗降設備。棧は旧字。",
+      "members": [
+        {
+          "id": 101380,
+          "word": "棧橋",
+          "meaning": "古い漢字表記。船に乗り降りするため岸から水上に突き出した設備。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "棧橋",
+            "en": null,
+            "asset": "assets/shiritori/general1218d-word-101380.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1303650",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1303650"
+              ]
+            }
+          }
+        },
+        {
+          "id": 12068,
+          "word": "桟橋",
+          "meaning": "船に乗り降りするため岸から水上に突き出した設備。",
+          "level": 2,
+          "genre": "other",
+          "image": {
+            "ja": "桟橋",
+            "en": null,
+            "asset": "assets/shiritori/expansion1024g-word-12068.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目1303650「桟橋」語義1",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-25"
+            }
+          }
+        },
+        {
+          "id": 94578,
+          "word": "さんばし",
+          "meaning": "船に乗り降りするため岸から水上に突き出した設備。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "さんばし",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1303650",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1303650"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "さんるいしゅ",
@@ -85078,7 +87843,100 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-identical-definition"
+    "reviewBasis": "same-reading-identical-definition",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G92380:R91637",
+          "position": 1552,
+          "reason": "候補「酢味噌」の「みそに酢などを合わせた、料理の味つけに使う調味料。」と、既存グループの「酢みそ」の「味噌に酢などを混ぜた調味料。」は同じ対象・用法を説明している。表記差または説明の詳しさの違いで、別の意味を示す根拠はない。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G92380:R91637",
+          "line": 115
+        }
+      ],
+      "basis": "味噌と酢を合わせた調味料。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 91637,
+          "word": "酢味噌",
+          "meaning": "みそに酢などを合わせた、料理の味つけに使う調味料。",
+          "level": 3,
+          "genre": "food",
+          "image": {
+            "ja": "酢味噌",
+            "en": null,
+            "asset": "assets/shiritori/general1218b-word-91637.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "追加語彙の参考資料",
+              "url": "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+              "license": "CC BY-SA 4.0",
+              "jmdictIds": [
+                "1952880"
+              ],
+              "verification": "lexical-form-matched"
+            }
+          }
+        },
+        {
+          "id": 92380,
+          "word": "酢みそ",
+          "meaning": "味噌に酢などを混ぜた調味料。",
+          "level": 2,
+          "genre": "food",
+          "image": {
+            "ja": "酢みそ",
+            "en": null,
+            "asset": "assets/shiritori/general1217-word-92380.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG（読み・見出し）・独自説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1952880",
+              "license": "CC BY-SA 4.0",
+              "verification": "applicable-noun-sense-and-editorial-review",
+              "jmdictIds": [
+                "1952880"
+              ]
+            }
+          }
+        },
+        {
+          "id": 96791,
+          "word": "すみそ",
+          "meaning": "味噌に酢などを混ぜた調味料。",
+          "level": 4,
+          "genre": "food",
+          "image": {
+            "ja": "すみそ",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1952880",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1952880"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "あらじる",
@@ -122480,7 +125338,197 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-identical-definition"
+    "reviewBasis": "same-reading-identical-definition",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G95499:R12984",
+          "position": 1422,
+          "reason": "お買い得は値段などから見て買うと得なこと。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G95499:R12984",
+          "line": 6
+        }
+      ],
+      "basis": "値段などから購入すると得なこと。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 12984,
+          "word": "お買い得",
+          "meaning": "ねだんが やすいなど、買うと とくに なる こと。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "お買い得",
+            "en": null,
+            "asset": "assets/shiritori/expansion1024h-word-12984.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目2617070「お買い得」語義1",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-26"
+            }
+          }
+        },
+        {
+          "id": 95499,
+          "word": "おかいどく",
+          "meaning": "値段などから見て買うと得になること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "おかいどく",
+            "en": null,
+            "asset": "assets/shiritori/general1218h-word-95499.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2617070",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "2617070"
+              ]
+            }
+          }
+        },
+        {
+          "id": 95500,
+          "word": "お買い徳",
+          "meaning": "値段などから見て買うと得になること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "お買い徳",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2617070",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "2617070"
+              ]
+            }
+          }
+        },
+        {
+          "id": 95501,
+          "word": "お買得",
+          "meaning": "値段などから見て買うと得になること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "お買得",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2617070",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "2617070"
+              ]
+            }
+          }
+        },
+        {
+          "id": 95502,
+          "word": "お買徳",
+          "meaning": "値段などから見て買うと得になること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "お買徳",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2617070",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "2617070"
+              ]
+            }
+          }
+        },
+        {
+          "id": 95503,
+          "word": "御買い得",
+          "meaning": "値段などから見て買うと得になること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "御買い得",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2617070",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "2617070"
+              ]
+            }
+          }
+        },
+        {
+          "id": 95504,
+          "word": "御買得",
+          "meaning": "値段などから見て買うと得になること。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "御買得",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2617070",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "2617070"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "あとかたづけ",
@@ -150490,7 +153538,122 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-identical-definition"
+    "reviewBasis": "same-reading-identical-definition",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G92646:R2589",
+          "position": 1445,
+          "reason": "錆は金属表面の腐食生成物。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G92646:R2589",
+          "line": 27
+        }
+      ],
+      "basis": "金属表面にできる腐食生成物。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 2589,
+          "word": "錆",
+          "meaning": "金属が空気や水などと反応し、表面にできるもの。鉄では、赤茶色になることが多い。",
+          "level": 2,
+          "genre": "other",
+          "image": {
+            "ja": "錆",
+            "en": "Rust",
+            "asset": "assets/shiritori/wave8-word-2589.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1593820「錆」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-22"
+            }
+          }
+        },
+        {
+          "id": 92646,
+          "word": "銹",
+          "meaning": "金属の表面にできる腐食の生成物。鉄にできる赤茶色のものがよく知られる。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "銹",
+            "en": null,
+            "asset": "assets/shiritori/general1219v-word-92646.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1593820",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1593820"
+              ]
+            }
+          }
+        },
+        {
+          "id": 92647,
+          "word": "錆び",
+          "meaning": "金属の表面にできる腐食の生成物。鉄にできる赤茶色のものがよく知られる。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "錆び",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1593820",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1593820"
+              ]
+            }
+          }
+        },
+        {
+          "id": 92648,
+          "word": "鏽",
+          "meaning": "金属の表面にできる腐食の生成物。鉄にできる赤茶色のものがよく知られる。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "鏽",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1593820",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1593820"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "さめ",
@@ -150577,7 +153740,97 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-identical-definition"
+    "reviewBasis": "same-reading-identical-definition",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G93196:R6299",
+          "position": 1486,
+          "reason": "昆布は海藻の一種で、だしにも使う。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G93196:R6299",
+          "line": 64
+        }
+      ],
+      "basis": "干してだしにも使う長く平たい海藻。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 6299,
+          "word": "昆布",
+          "meaning": "うみで そだつ、ながくて ひらたい たべられる もの。ほして、だしを とるのに つかう。",
+          "level": 1,
+          "genre": "food",
+          "image": {
+            "ja": "昆布 食材",
+            "en": "Kombu",
+            "asset": "assets/shiritori/wave9-word-6299.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1579150「昆布」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 93196,
+          "word": "こんぶ",
+          "meaning": "うみにはえる、ひらたくてながいもの。ほして、りょうりのだしなどにつかう。",
+          "level": 4,
+          "genre": "food",
+          "image": {
+            "ja": "こんぶ",
+            "en": null,
+            "asset": "assets/shiritori/general1219t-word-93196.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1579150",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1579150"
+              ]
+            }
+          }
+        },
+        {
+          "id": 96765,
+          "word": "コンブ",
+          "meaning": "うみにはえる、ひらたくてながいもの。ほして、りょうりのだしなどにつかう。",
+          "level": 4,
+          "genre": "food",
+          "image": {
+            "ja": "コンブ",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1579150",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1579150"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "さかさ",
@@ -150655,7 +153908,147 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-identical-definition"
+    "reviewBasis": "same-reading-identical-definition",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G93250:R6496",
+          "position": 1435,
+          "reason": "試合は規則に従って勝負すること。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G93250:R6496",
+          "line": 19
+        }
+      ],
+      "basis": "ルールに沿ったスポーツなどの勝負。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 6496,
+          "word": "試合",
+          "meaning": "ルールに したがって、スポーツなどで しょうぶを する こと。",
+          "level": 1,
+          "genre": "sport",
+          "image": {
+            "ja": "スポーツ 試合",
+            "en": "Sports match",
+            "asset": "assets/shiritori/wave9-word-6496.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1312420「試合」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 93250,
+          "word": "しあい",
+          "meaning": "きめられたやくそくにしたがって、すぽーつなどで、しょうぶをすること。",
+          "level": 4,
+          "genre": "sport",
+          "image": {
+            "ja": "しあい",
+            "en": null,
+            "asset": "assets/shiritori/general1218f-word-93250.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1312420",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1312420"
+              ]
+            }
+          }
+        },
+        {
+          "id": 93251,
+          "word": "仕合",
+          "meaning": "きめられたやくそくにしたがって、すぽーつなどで、しょうぶをすること。",
+          "level": 4,
+          "genre": "sport",
+          "image": {
+            "ja": "仕合",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1312420",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1312420"
+              ]
+            }
+          }
+        },
+        {
+          "id": 93252,
+          "word": "仕合い",
+          "meaning": "きめられたやくそくにしたがって、すぽーつなどで、しょうぶをすること。",
+          "level": 4,
+          "genre": "sport",
+          "image": {
+            "ja": "仕合い",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1312420",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1312420"
+              ]
+            }
+          }
+        },
+        {
+          "id": 93253,
+          "word": "試合い",
+          "meaning": "きめられたやくそくにしたがって、すぽーつなどで、しょうぶをすること。",
+          "level": 4,
+          "genre": "sport",
+          "image": {
+            "ja": "試合い",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1312420",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1312420"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "てくび",
@@ -150694,7 +154087,122 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-identical-definition"
+    "reviewBasis": "same-reading-identical-definition",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G93448:R3702",
+          "position": 1450,
+          "reason": "手首は手と腕がつながる部分。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G93448:R3702",
+          "line": 31
+        }
+      ],
+      "basis": "手と腕の接合部。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 3702,
+          "word": "手首",
+          "meaning": "手と うでが つながる ところ。うでどけいを つける ばしょ。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "手首",
+            "en": "Wrist",
+            "asset": "assets/shiritori/wave8-word-3702.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1327770「手首」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-22"
+            }
+          }
+        },
+        {
+          "id": 93448,
+          "word": "てくび",
+          "meaning": "手と、うでがつながっているところ。うで時計をつける場所でもあります。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "てくび",
+            "en": null,
+            "asset": "assets/shiritori/general1218e-word-93448.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1327770",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1327770"
+              ]
+            }
+          }
+        },
+        {
+          "id": 93449,
+          "word": "手頚",
+          "meaning": "手と、うでがつながっているところ。うで時計をつける場所でもあります。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "手頚",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1327770",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1327770"
+              ]
+            }
+          }
+        },
+        {
+          "id": 93450,
+          "word": "手頸",
+          "meaning": "手と、うでがつながっているところ。うで時計をつける場所でもあります。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "手頸",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1327770",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1327770"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "とけい",
@@ -150762,7 +154270,97 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-identical-definition"
+    "reviewBasis": "same-reading-identical-definition",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G94235:R11779",
+          "position": 1472,
+          "reason": "気のせいは実際と違うのにそう感じること。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G94235:R11779",
+          "line": 52
+        }
+      ],
+      "basis": "事実と違うのにそう感じること。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 11779,
+          "word": "気のせい",
+          "meaning": "ほんとうとは ちがうのに、そう かんじること。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "気のせい",
+            "en": null,
+            "asset": "assets/shiritori/expansion1024g-word-11779.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目1221750「気のせい」語義1",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-24"
+            }
+          }
+        },
+        {
+          "id": 94235,
+          "word": "きのせい",
+          "meaning": "実際には違うのにそう感じてしまうこと。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "きのせい",
+            "en": null,
+            "asset": "assets/shiritori/general1218l-word-94235.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1221750",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1221750"
+              ]
+            }
+          }
+        },
+        {
+          "id": 94236,
+          "word": "気の所為",
+          "meaning": "実際には違うのにそう感じてしまうこと。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "気の所為",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1221750",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1221750"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "くちぶえ",
@@ -150820,7 +154418,97 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-identical-definition"
+    "reviewBasis": "same-reading-identical-definition",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G94396:R2040",
+          "position": 1479,
+          "reason": "拳骨は握りこぶし。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G94396:R2040",
+          "line": 58
+        }
+      ],
+      "basis": "指を強く握ったこぶし。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 2040,
+          "word": "拳骨",
+          "meaning": "手の指をにぎって作る、かたいこぶし。",
+          "level": 2,
+          "genre": "body",
+          "image": {
+            "ja": "拳",
+            "en": "Fist",
+            "asset": "assets/shiritori/wave9-word-2040.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1257750「拳骨」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-21"
+            }
+          }
+        },
+        {
+          "id": 94396,
+          "word": "げんこつ",
+          "meaning": "手の指をぎゅっと固く握りしめた、げんこつの形（にぎりこぶし）。",
+          "level": 4,
+          "genre": "body",
+          "image": {
+            "ja": "げんこつ",
+            "en": null,
+            "asset": "assets/shiritori/general1218h-word-94396.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1257750",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1257750"
+              ]
+            }
+          }
+        },
+        {
+          "id": 97234,
+          "word": "ゲンコツ",
+          "meaning": "手の指をぎゅっと固く握りしめた、げんこつの形（にぎりこぶし）。",
+          "level": 4,
+          "genre": "body",
+          "image": {
+            "ja": "ゲンコツ",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1257750",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1257750"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "こうふん",
@@ -151202,7 +154890,97 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-identical-definition"
+    "reviewBasis": "same-reading-identical-definition",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G96423:R13534",
+          "position": 1500,
+          "reason": "中途半端は最後まできちんとできていない状態。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G96423:R13534",
+          "line": 76
+        }
+      ],
+      "basis": "途中で止まり不完全な状態。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 13534,
+          "word": "中途半端",
+          "meaning": "やりかけのままで、きちんと終わっていないこと。",
+          "level": 2,
+          "genre": "other",
+          "image": {
+            "ja": "中途半端",
+            "en": null,
+            "asset": "assets/shiritori/expansion1024h-word-13534.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 1425050",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-12-18"
+            }
+          }
+        },
+        {
+          "id": 96423,
+          "word": "ちゅうとはんぱ",
+          "meaning": "途中で終わりきちんとできていないこと。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "ちゅうとはんぱ",
+            "en": null,
+            "asset": "assets/shiritori/general1218l-word-96423.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1425050",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1425050"
+              ]
+            }
+          }
+        },
+        {
+          "id": 96424,
+          "word": "中途ハンパ",
+          "meaning": "途中で終わりきちんとできていないこと。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "中途ハンパ",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1425050",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1425050"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "こめかみ",
@@ -151261,7 +155039,172 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-identical-definition"
+    "reviewBasis": "same-reading-identical-definition",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G97264:R2317",
+          "position": 1427,
+          "reason": "顳顬はこめかみを指し、既存行と同じ部位。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G97264:R2317",
+          "line": 11
+        }
+      ],
+      "basis": "目の外側と耳の間の頭部。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 2317,
+          "word": "顳顬",
+          "meaning": "目の外がわと耳の間にある、頭の横の部分。",
+          "level": 2,
+          "genre": "other",
+          "image": {
+            "ja": "顔",
+            "en": "Temple",
+            "asset": "assets/shiritori/wave10-word-2317.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1572150「顳顬」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-21"
+            }
+          }
+        },
+        {
+          "id": 97264,
+          "word": "こめかみ",
+          "meaning": "耳の上、目の横にある頭の部分。こめかみ。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "こめかみ",
+            "en": null,
+            "asset": "assets/shiritori/general1218h-word-97264.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1572150",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1572150"
+              ]
+            }
+          }
+        },
+        {
+          "id": 97265,
+          "word": "コメカミ",
+          "meaning": "耳の上、目の横にある頭の部分。こめかみ。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "コメカミ",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1572150",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1572150"
+              ]
+            }
+          }
+        },
+        {
+          "id": 97266,
+          "word": "蟀谷",
+          "meaning": "耳の上、目の横にある頭の部分。こめかみ。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "蟀谷",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1572150",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1572150"
+              ]
+            }
+          }
+        },
+        {
+          "id": 97267,
+          "word": "顳",
+          "meaning": "耳の上、目の横にある頭の部分。こめかみ。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "顳",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1572150",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1572150"
+              ]
+            }
+          }
+        },
+        {
+          "id": 97268,
+          "word": "顳かみ",
+          "meaning": "耳の上、目の横にある頭の部分。こめかみ。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "顳かみ",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1572150",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1572150"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "こんめい",
@@ -159019,7 +162962,97 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-identical-definition"
+    "reviewBasis": "same-reading-identical-definition",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G93634:R4995",
+          "position": 1527,
+          "reason": "候補「返事」の「よばれた ときや、きかれた ときに こたえる こと。また、その こたえ。」と、既存グループの「へんじ」の「呼びかけや質問に答えること。また、その答え。」は同じ対象・用法を説明している。表記差または説明の詳しさの違いで、別の意味を示す根拠はない。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G93634:R4995",
+          "line": 102
+        }
+      ],
+      "basis": "呼びかけや質問への応答、またその答え。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 4995,
+          "word": "返事",
+          "meaning": "よばれた ときや、きかれた ときに こたえる こと。また、その こたえ。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "返事",
+            "en": "Reply",
+            "asset": "assets/shiritori/henji.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1512220「返事」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 93634,
+          "word": "へんじ",
+          "meaning": "呼びかけや質問に答えること。また、その答え。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "へんじ",
+            "en": null,
+            "asset": "assets/shiritori/general1219s-word-93634.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1512220",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1512220"
+              ]
+            }
+          }
+        },
+        {
+          "id": 93635,
+          "word": "返辞",
+          "meaning": "呼びかけや質問に答えること。また、その答え。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "返辞",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1512220",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1512220"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "ばけもの",
@@ -159117,7 +163150,122 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-identical-definition"
+    "reviewBasis": "same-reading-identical-definition",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G95233:R13865",
+          "position": 1458,
+          "reason": "触れ合いは人や動物と接し気持ちを通わせること。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G95233:R13865",
+          "line": 39
+        }
+      ],
+      "basis": "人や動物と接して気持ちを通わせること。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 13865,
+          "word": "触れ合い",
+          "meaning": "人や どうぶつなどと いっしょに すごして、きもちを かよわせる こと。",
+          "level": 1,
+          "genre": "animal",
+          "image": {
+            "ja": "触れ合い",
+            "en": null,
+            "asset": "assets/shiritori/expansion1024h-word-13865.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "animal",
+            "source": {
+              "title": "EDRDG JMdict 1612540",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-12-18"
+            }
+          }
+        },
+        {
+          "id": 95233,
+          "word": "ふれあい",
+          "meaning": "人や動物などと接して気持ちを通わせること。",
+          "level": 4,
+          "genre": "animal",
+          "image": {
+            "ja": "ふれあい",
+            "en": null,
+            "asset": "assets/shiritori/general1218h-word-95233.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "animal",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1612540",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1612540"
+              ]
+            }
+          }
+        },
+        {
+          "id": 95234,
+          "word": "ふれ合い",
+          "meaning": "人や動物などと接して気持ちを通わせること。",
+          "level": 4,
+          "genre": "animal",
+          "image": {
+            "ja": "ふれ合い",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "animal",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1612540",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1612540"
+              ]
+            }
+          }
+        },
+        {
+          "id": 95235,
+          "word": "触合い",
+          "meaning": "人や動物などと接して気持ちを通わせること。",
+          "level": 4,
+          "genre": "animal",
+          "image": {
+            "ja": "触合い",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "animal",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1612540",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1612540"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "ひとりごと",
@@ -159234,7 +163382,97 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-identical-definition"
+    "reviewBasis": "same-reading-identical-definition",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G98202:R5804",
+          "position": 1533,
+          "reason": "候補「落花生」の「土の中にさやができるマメの仲間。その種をピーナッツという。」と、既存グループの「らっかせい」の「地中に実ができる豆の仲間。ピーナッツともいう。」は同じ対象・用法を説明している。表記差または説明の詳しさの違いで、別の意味を示す根拠はない。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/same-sense-held.jsonl",
+          "unitId": "G98202:R5804",
+          "line": 108
+        }
+      ],
+      "basis": "地中にさやを作る豆とその種。候補IDが代表より小さい。",
+      "members": [
+        {
+          "id": 5804,
+          "word": "落花生",
+          "meaning": "土の中にさやができるマメの仲間。その種をピーナッツという。",
+          "level": 2,
+          "genre": "other",
+          "image": {
+            "ja": "落花生",
+            "en": "Peanut",
+            "asset": "assets/shiritori/wave2-f-word-5833.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1775610「落花生」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 98202,
+          "word": "らっかせい",
+          "meaning": "地中に実ができる豆の仲間。ピーナッツともいう。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "らっかせい",
+            "en": null,
+            "asset": "assets/shiritori/general1219t-word-98202.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1775610",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1775610"
+              ]
+            }
+          }
+        },
+        {
+          "id": 98203,
+          "word": "ラッカセイ",
+          "meaning": "地中に実ができる豆の仲間。ピーナッツともいう。",
+          "level": 4,
+          "genre": "other",
+          "image": {
+            "ja": "ラッカセイ",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1775610",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1775610"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "めがねけーす",
@@ -430629,7 +434867,97 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-reviewed-paraphrase"
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G4513:R95127",
+          "position": 1323,
+          "reason": "半そでは袖が短い服で、半袖と同じ。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/addition-candidates.jsonl",
+          "unitId": "G4513:R95127",
+          "line": 19
+        }
+      ],
+      "basis": "肘より短い袖の服。袖の交ぜ書き。",
+      "members": [
+        {
+          "id": 95127,
+          "word": "半そで",
+          "meaning": "袖がひじより短い服。",
+          "level": 4,
+          "genre": "daily",
+          "image": {
+            "ja": "半そで",
+            "en": null,
+            "asset": "assets/shiritori/general1218c-word-95127.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1479620",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1479620"
+              ]
+            }
+          }
+        },
+        {
+          "id": 4513,
+          "word": "半袖",
+          "meaning": "そでが ひじより みじかい ふく。",
+          "level": 1,
+          "genre": "other",
+          "image": {
+            "ja": "半袖",
+            "en": "Short sleeve",
+            "asset": "assets/shiritori/wave4-word-4514.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "title": "EDRDG JMdict 項目 1479620「半袖」",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "checkedAt": "2026-11-23"
+            }
+          }
+        },
+        {
+          "id": 95126,
+          "word": "はんそで",
+          "meaning": "袖がひじより短い服。",
+          "level": 4,
+          "genre": "daily",
+          "image": {
+            "ja": "はんそで",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "title": "JMdict / EDRDG・関連語の説明",
+              "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1479620",
+              "license": "CC BY-SA 4.0",
+              "verification": "same-single-dictionary-noun-sense",
+              "reviewStatus": "source-checked-provisional",
+              "jmdictIds": [
+                "1479620"
+              ]
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "ひづめ",
@@ -430745,7 +435073,114 @@ const reviewedSpellingGroups =
     ],
     "comparisonIds": [],
     "displayOnly": true,
-    "reviewBasis": "same-reading-reviewed-paraphrase"
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "reviewedDetailExtension": {
+      "sources": [
+        {
+          "title": "一次確認台帳",
+          "ledger": "luna-secondary-review-input-28-29.jsonl",
+          "unitId": "G72431:R87511",
+          "position": 1225,
+          "reason": "小波は水面の小さな波で、さざ波と同じ。"
+        },
+        {
+          "title": "二次確認台帳",
+          "ledger": "luna-secondary-285/addition-candidates.jsonl",
+          "unitId": "G72431:R87511",
+          "line": 14
+        }
+      ],
+      "basis": "水面に立つ小さな波。同文の構成行もある。",
+      "members": [
+        {
+          "id": 87511,
+          "word": "小波",
+          "meaning": "水面に できる、小さく おだやかな 波。",
+          "level": 2,
+          "genre": "other",
+          "image": {
+            "ja": "小波",
+            "en": null,
+            "asset": "assets/shiritori/general1218c-word-87511.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "dataset": "日本語WordNet 2.1 / JMdict",
+              "title": "独自編集文。読み：JMdict",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "license": "JMdict CC BY-SA 4.0 / WordNet License",
+              "licenseUrl": "https://www.edrdg.org/edrdg/licence.html",
+              "wordnetLicense": "data/general10000/wordnet-LICENSE.txt",
+              "synset": null,
+              "jmdictIds": [
+                "1295700"
+              ],
+              "modified": "基本語は独自編集。その他は句点・空白のみ整形。",
+              "retrievedOn": "2026-10-29"
+            }
+          }
+        },
+        {
+          "id": 72431,
+          "word": "さざ波",
+          "meaning": "液体の表面の小さな波。",
+          "level": 4,
+          "genre": "body",
+          "image": {
+            "ja": "さざ波",
+            "en": null,
+            "asset": "assets/shiritori/general1111b-word-72431.png",
+            "mode": "asset",
+            "credit": "AI生成イラスト",
+            "category": "other",
+            "source": {
+              "dataset": "日本語WordNet 2.1 / JMdict",
+              "title": "日本語WordNet 2.1 / JMdict",
+              "url": "https://bond-lab.github.io/wnja/jpn/downloads.html",
+              "license": "JMdict CC BY-SA 4.0 / WordNet License",
+              "licenseUrl": "https://www.edrdg.org/edrdg/licence.html",
+              "wordnetLicense": "data/general10000/wordnet-LICENSE.txt",
+              "synset": "wnja-07344663-n",
+              "jmdictIds": [
+                "1295700"
+              ],
+              "modified": "基本語は独自編集。その他は句点・空白のみ整形。",
+              "retrievedOn": "2026-10-29"
+            }
+          }
+        },
+        {
+          "id": 87510,
+          "word": "漣",
+          "meaning": "水面に できる、小さく おだやかな 波。",
+          "level": 2,
+          "genre": "other",
+          "image": {
+            "ja": "漣",
+            "en": null,
+            "asset": null,
+            "mode": "none",
+            "credit": null,
+            "category": "other",
+            "source": {
+              "dataset": "日本語WordNet 2.1 / JMdict",
+              "title": "独自編集文。読み：JMdict",
+              "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+              "license": "JMdict CC BY-SA 4.0 / WordNet License",
+              "licenseUrl": "https://www.edrdg.org/edrdg/licence.html",
+              "wordnetLicense": "data/general10000/wordnet-LICENSE.txt",
+              "synset": null,
+              "jmdictIds": [
+                "1295700"
+              ],
+              "modified": "基本語は独自編集。その他は句点・空白のみ整形。",
+              "retrievedOn": "2026-10-29"
+            }
+          }
+        }
+      ]
+    }
   },
   {
     "reading": "しきり",
