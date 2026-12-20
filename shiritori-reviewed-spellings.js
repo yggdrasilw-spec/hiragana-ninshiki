@@ -453653,6 +453653,3319 @@ const reviewedSpellingGroups =
       "secondaryReason": "国の緊急情報を速やかに住民へ伝えるJアラート。",
       "sources": []
     }
+  },
+  {
+    "reading": "ゆうえんち",
+    "representativeId": 5673,
+    "members": [
+      {
+        "id": 5673,
+        "word": "遊園地",
+        "meaning": "のりものに のったり、ゆうぐで あそんだり できる ところ。",
+        "level": 1,
+        "genre": "daily",
+        "asset": "assets/shiritori/wave7r1-word-5673.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 96103,
+        "word": "ゆうえんち",
+        "meaning": "乗り物や遊具で遊ぶ施設。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219t-word-96103.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      5673,
+      96103
+    ],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:5673,96103",
+      "position": 186,
+      "reason": "乗り物や遊具で遊ぶ施設。ひらがな形と漢字形の説明が指す場所は同じ",
+      "secondaryReason": "乗り物や遊具で遊べる施設という同じ意味。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "れいとうこ",
+    "representativeId": 5953,
+    "members": [
+      {
+        "id": 5953,
+        "word": "冷凍庫",
+        "meaning": "食べものなどを、こおらせて しまって おく ところ。れいぞうこの 中に ある ことも ある。",
+        "level": 1,
+        "genre": "food",
+        "asset": "assets/shiritori/wave3-word-5982.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 96115,
+        "word": "れいとうこ",
+        "meaning": "食べ物などを凍らせて保存する道具。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218c-word-96115.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      5953,
+      96115
+    ],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:5953,96115",
+      "position": 196,
+      "reason": "食品を凍らせて保存する場所や道具。冷蔵庫の一区画は設置形態の例",
+      "secondaryReason": "食品などを凍らせて保存する冷凍庫。独立した機器や冷蔵庫の区画として使用できる。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ろば",
+    "representativeId": 74168,
+    "members": [
+      {
+        "id": 6014,
+        "word": "ロバ",
+        "meaning": "ウマの なかまで、みみが ながい どうぶつ。",
+        "level": 1,
+        "genre": "animal",
+        "asset": "assets/shiritori/wave7r1-word-6014.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 74168,
+        "word": "驢馬",
+        "meaning": "馬よりも小型で耳が長く頑丈で足もとの確かな動物。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general02-word-74168.png",
+        "sourceStatus": null
+      }
+    ],
+    "comparisonIds": [
+      6014,
+      74168
+    ],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:6014,74168",
+      "position": 199,
+      "reason": "耳の長いウマ科のロバ。小型や足もとの確かさは同じ動物の補足",
+      "secondaryReason": "長い耳を持つウマの仲間のロバ。小柄さや足元の確かさは同じ動物の特徴。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "くちべに",
+    "representativeId": 1714,
+    "members": [
+      {
+        "id": 1714,
+        "word": "口紅",
+        "meaning": "唇に色をつける化粧品。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/wave7r2-word-1714.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 94303,
+        "word": "くちべに",
+        "meaning": "唇に色をつける化粧品。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:1714,94303",
+      "position": 380,
+      "reason": "唇を着色する化粧品。両行は道具の用途まで同じ",
+      "secondaryReason": "唇に色を付けるための化粧品という同じ意味。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "しゅくじつ",
+    "representativeId": 13336,
+    "members": [
+      {
+        "id": 13336,
+        "word": "祝日",
+        "meaning": "国が きめた、いわいや きねんの 日。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024h-word-13336.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 95800,
+        "word": "しゅくじつ",
+        "meaning": "国で定めたお祝いなどの休日。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:13336,95800",
+      "position": 473,
+      "reason": "国が祝い・記念のために定める日。休日側も国の指定という特徴を共有",
+      "secondaryReason": "国が祝いなどのために定めた祝日を指す。休日は同じ国民の祝日の扱いを述べる。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "しょうがくせい",
+    "representativeId": 6273,
+    "members": [
+      {
+        "id": 6273,
+        "word": "小学生",
+        "meaning": "しょうがっこうに かよう こども。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/wave9-word-6273.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 96405,
+        "word": "しょうがくせい",
+        "meaning": "がっこうで、いちねんせいからろくねんせいまでの、べんきょうをするこども。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:6273,96405",
+      "position": 479,
+      "reason": "小学校で学ぶ子ども。一年生から六年生は在学段階の補足",
+      "secondaryReason": "両方が小学校で一〜六年生として学ぶ子を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ぜんりょく",
+    "representativeId": 13356,
+    "members": [
+      {
+        "id": 13356,
+        "word": "全力",
+        "meaning": "持っている力のすべて。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024h-v3-word-13356.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 95848,
+        "word": "ぜんりょく",
+        "meaning": "持っている力のすべて。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:13356,95848",
+      "position": 549,
+      "reason": "持っている力のすべて。表記差だけで範囲は共通",
+      "secondaryReason": "持つ力を残さず使う場合の力の総量を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "まいにち",
+    "representativeId": 5170,
+    "members": [
+      {
+        "id": 5170,
+        "word": "毎日",
+        "meaning": "どの 日も。日が かわっても いつも。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/complete-5268.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 95279,
+        "word": "まいにち",
+        "meaning": "一日一日続く日々。また、日ごとに。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:5170,95279",
+      "position": 728,
+      "reason": "日ごとに欠かさずという意味。両説明とも日ごとの繰り返しを含む",
+      "secondaryReason": "日が変わるたびに繰り返すという用法で一致。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "やぎ",
+    "representativeId": 74134,
+    "members": [
+      {
+        "id": 5611,
+        "word": "ヤギ",
+        "meaning": "角やあごひげを持つ動物のなかま。人に飼われるもののほか、山などで野生でくらすものもいる。",
+        "level": 1,
+        "genre": "animal",
+        "asset": "assets/shiritori/wave2-f-word-5640.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 74134,
+        "word": "山羊",
+        "meaning": "羊の近縁だが鬚とまっすぐな角を有する非常に多くの敏捷な各種の反芻動物。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general02-word-74134.png",
+        "sourceStatus": null
+      }
+    ],
+    "comparisonIds": [
+      5611,
+      74134
+    ],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:5611,74134",
+      "position": 181,
+      "reason": "角やあごひげのあるヤギの仲間。企業名のヤギは対象外",
+      "secondaryReason": "両方が角やあごひげを持つヤギの仲間を指す。家畜と野生の別は例示。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "かた",
+    "representativeId": 1069,
+    "members": [
+      {
+        "id": 1069,
+        "word": "肩",
+        "meaning": "首と腕のつけ根の部分。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/wave8-word-1069.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 92572,
+        "word": "かた",
+        "meaning": "首と腕のつけ根の部分。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:1069,92572",
+      "position": 321,
+      "reason": "首と腕の付け根の体の部位。型・方・潟・形の各行を含めない",
+      "secondaryReason": "首の横で腕が胴体につく肩の部分を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "もうしょ",
+    "representativeId": 6448,
+    "members": [
+      {
+        "id": 6448,
+        "word": "猛暑",
+        "meaning": "夏などの、とてもきびしい暑さ。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/wave9-word-6448.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 95300,
+        "word": "もうしょ",
+        "meaning": "夏などに、非常に暑くなること。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218k-word-95300.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      6448,
+      95300
+    ],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:6448,95300",
+      "position": 173,
+      "reason": "夏などの厳しい暑さ。暑くなることは同じ暑さの現れ方",
+      "secondaryReason": "非常に厳しい暑さを指す。かな側はその暑さになる事態として説明する。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "いちどう",
+    "representativeId": 335,
+    "members": [
+      {
+        "id": 335,
+        "word": "一同",
+        "meaning": "その場にいる人みんな。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/kessoku.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 93846,
+        "word": "いちどう",
+        "meaning": "その場にいる人みんな。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:335,93846",
+      "position": 238,
+      "reason": "その場にいる人全員。集合を指す用法は共通",
+      "secondaryReason": "その場にいる全員を指す集合的な用法。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "えいたんご",
+    "representativeId": 11479,
+    "members": [
+      {
+        "id": 11479,
+        "word": "英単語",
+        "meaning": "英語の一つ一つの言葉。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024g-word-11479.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 95475,
+        "word": "えいたんご",
+        "meaning": "英語の一つ一つの言葉。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:11479,95475",
+      "position": 276,
+      "reason": "英語の個々の単語を指す漢字とかな",
+      "secondaryReason": "英語の語を一つずつ数えるときの単位を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "きんにく",
+    "representativeId": 1620,
+    "members": [
+      {
+        "id": 1620,
+        "word": "筋肉",
+        "meaning": "縮んで力を出す体の部分。骨について体を動かす筋肉のほか、心臓などにもある。",
+        "level": 2,
+        "genre": "body",
+        "asset": "assets/shiritori/wave8-word-1620.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 94269,
+        "word": "きんにく",
+        "meaning": "体を動かしたり力を出したりする部分。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:1620,94269",
+      "position": 370,
+      "reason": "力を発生させる体の組織。骨格筋・心臓は同じ範囲の具体例",
+      "secondaryReason": "縮んで力を発生させる体の組織を指す。骨格や心臓は筋肉の場所と働きの具体例。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ちょうじょ",
+    "representativeId": 3508,
+    "members": [
+      {
+        "id": 3508,
+        "word": "長女",
+        "meaning": "ある親の娘のうち、いちばん年上の娘。娘が一人だけの場合にも使う。",
+        "level": 2,
+        "genre": "daily",
+        "asset": "assets/shiritori/wave10-word-3508.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 95909,
+        "word": "ちょうじょ",
+        "meaning": "きょうだいの中で最初に生まれた女の子。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:3508,95909",
+      "position": 601,
+      "reason": "娘のうち最初の人。先に生まれた男児は定義に影響しない",
+      "secondaryReason": "娘のうち最初に生まれた人を指す。先に生まれた兄の有無は問わない。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ちょうなん",
+    "representativeId": 3511,
+    "members": [
+      {
+        "id": 3511,
+        "word": "長男",
+        "meaning": "ある親の息子のうち、いちばん年上の息子。息子が一人だけの場合にも使う。",
+        "level": 2,
+        "genre": "daily",
+        "asset": "assets/shiritori/wave10-word-3511.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 95913,
+        "word": "ちょうなん",
+        "meaning": "きょうだいの中で最初に生まれた男の子。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:3511,95913",
+      "position": 603,
+      "reason": "息子のうち最初の人。先に生まれた女児は定義に影響しない",
+      "secondaryReason": "息子のうち最初に生まれた人を指す。先に生まれた姉の有無は問わない。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ふねんぶつ",
+    "representativeId": 13846,
+    "members": [
+      {
+        "id": 13846,
+        "word": "不燃物",
+        "meaning": "燃えないものや、燃えにくいもの。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024h-word-13846.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 96069,
+        "word": "ふねんぶつ",
+        "meaning": "燃えにくい性質のごみや品物。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:13846,96069",
+      "position": 701,
+      "reason": "燃えないか燃えにくい物。ごみは対象の例として読める",
+      "secondaryReason": "燃えない、あるいは燃えにくい物を指す。ごみはその用例。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "はつこい",
+    "representativeId": 4439,
+    "members": [
+      {
+        "id": 4439,
+        "word": "初恋",
+        "meaning": "人に対して初めて恋をすること。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/complete-4535.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 95114,
+        "word": "はつこい",
+        "meaning": "初めて人を恋しいと思うこと。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218k-word-95114.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      4439,
+      95114
+    ],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:4439,95114",
+      "position": 119,
+      "reason": "他人に初めて抱く恋愛感情。aiko・福山雅治の作品は別に維持",
+      "secondaryReason": "はつこいと読み、初めて他の人に恋愛感情を抱く経験を両方が指す。「恋しい」は見出しの初恋とあわせ、初めて人に恋をする意味で使われている。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "かいいん",
+    "representativeId": 13037,
+    "members": [
+      {
+        "id": 13037,
+        "word": "会員",
+        "meaning": "会などに入っている人。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024h-word-13037.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 94037,
+        "word": "かいいん",
+        "meaning": "会などに入っている人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:13037,94037",
+      "position": 304,
+      "reason": "会や団体に属する人。船に乗務する海員は別",
+      "secondaryReason": "会や団体に所属する人という同じ意味。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "かのう",
+    "representativeId": 1124,
+    "members": [
+      {
+        "id": 1124,
+        "word": "可能",
+        "meaning": "することができること。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/complete-1158.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 92992,
+        "word": "かのう",
+        "meaning": "することができること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:1124,92992",
+      "position": 325,
+      "reason": "実行できること。膿に関わる化膿・化のうの行は対象外",
+      "secondaryReason": "実行できること、またはその状態を表す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "こうてん",
+    "representativeId": 2132,
+    "members": [
+      {
+        "id": 2132,
+        "word": "後転",
+        "meaning": "体を丸めて、後ろ向きに一回転する体操のわざ。",
+        "level": 2,
+        "genre": "sport",
+        "asset": "assets/shiritori/complete-2186.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 97238,
+        "word": "こうてん",
+        "meaning": "マットのうえでうしろにぐるっとまわるわざ。",
+        "level": 4,
+        "genre": "sport",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:2132,97238",
+      "position": 406,
+      "reason": "後ろに一回転する体操技。公転や交点などの別義を含めない",
+      "secondaryReason": "体を後方に一回転させる体操の技。マットは実施場所の例。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "こうろ",
+    "representativeId": 11931,
+    "members": [
+      {
+        "id": 11931,
+        "word": "航路",
+        "meaning": "船や飛行機が通る道筋。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024g-word-11931.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 93147,
+        "word": "こうろ",
+        "meaning": "船や飛行機が通る道筋。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:11931,93147",
+      "position": 408,
+      "reason": "船や航空機の通り道。香炉の説明は別",
+      "secondaryReason": "船や航空機が通る経路という同じ意味。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "しょうすう",
+    "representativeId": 6467,
+    "members": [
+      {
+        "id": 6467,
+        "word": "小数",
+        "meaning": "「0.5」のように、小数点を使って一より小さい端数なども表せる数の書き方。また、その形で表した数。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/wave10-v2-word-6467.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 95806,
+        "word": "しょうすう",
+        "meaning": "整数の右に点をつけ、その下の位まで使って数を表したもの。「0.5」など。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:6467,95806",
+      "position": 482,
+      "reason": "小数点の右に位を設ける数の表し方。少数と区別できる",
+      "secondaryReason": "小数点を使い整数より下の位まで表せる数とその書き表し方。双方が0.5を同じ例として挙げる。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "でんきもうふ",
+    "representativeId": 16114,
+    "members": [
+      {
+        "id": 16114,
+        "word": "電気毛布",
+        "meaning": "電気で温めて使う毛布。",
+        "level": 2,
+        "genre": "technology",
+        "asset": "assets/shiritori/seven512-word-16114.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 98431,
+        "word": "でんきもうふ",
+        "meaning": "電気で温めて使う毛布。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:16114,98431",
+      "position": 619,
+      "reason": "電気で発熱する毛布。暖を取るための同じ道具",
+      "secondaryReason": "電気の熱を使って暖をとる毛布を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "うじがみ",
+    "representativeId": 512,
+    "members": [
+      {
+        "id": 512,
+        "word": "氏神",
+        "meaning": "その土地の神様",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/wave11-safe-word-512.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 93896,
+        "word": "うじがみ",
+        "meaning": "その土地の神様",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:512,93896",
+      "position": 11,
+      "reason": "この読みでは土地を守る神を指す。氏族の祖神を別の用法として読み込まない",
+      "secondaryReason": "うじがみと読み、地域を守る神という氏神の地域的な用法が両説明で一致する。氏族の祖神といった別の用法は今回の説明に現れない。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ふくしょく",
+    "representativeId": 100205,
+    "members": [
+      {
+        "id": 100205,
+        "word": "服飾",
+        "meaning": "服と、身に着ける飾りや小物。また、その装い。",
+        "level": 3,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218d-word-100205.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 100452,
+        "word": "ふくしょく",
+        "meaning": "服と、身に着ける飾りや小物。また、その装い。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219v-word-100452.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      100205,
+      100452
+    ],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:100205,100452",
+      "position": 138,
+      "reason": "衣服と身に着ける飾り、またその装い。対象範囲が共通",
+      "secondaryReason": "ふくしょくと読み、衣服、身に付ける飾りや小物、およびそれらによる装いを両方が同じ範囲で指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "あめりかじん",
+    "representativeId": 87720,
+    "members": [
+      {
+        "id": 87720,
+        "word": "アメリカ人",
+        "meaning": "アメリカ合衆国の人。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/eiken-20261101-diagram-g5-w-american.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 96142,
+        "word": "アメリカじん",
+        "meaning": "アメリカ合衆国の人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:87720,96142",
+      "position": 211,
+      "reason": "アメリカ合衆国の人。「人」をかなにした表記差",
+      "secondaryReason": "アメリカ合衆国の人を表し、接尾の人をかなにした差。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "いっせき",
+    "representativeId": 369,
+    "members": [
+      {
+        "id": 369,
+        "word": "一石",
+        "meaning": "ひとつのいし。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/wave8-word-369.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 93853,
+        "word": "いっせき",
+        "meaning": "ひとつのいし。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:369,93853",
+      "position": 243,
+      "reason": "一つの石を指す場合の「いっせき」。容量を数える行とは結び付けない",
+      "secondaryReason": "一つの石を指す。容量単位などを表す別の読みや語義は比較外。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "えんざん",
+    "representativeId": 716,
+    "members": [
+      {
+        "id": 716,
+        "word": "演算",
+        "meaning": "けいさんをすること。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/complete-0733.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 93951,
+        "word": "えんざん",
+        "meaning": "けいさんをすること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:716,93951",
+      "position": 283,
+      "reason": "数などを計算する行為。同じ読みの漢字とかな",
+      "secondaryReason": "数などに対して計算を行うことを両表記で指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "かつりょく",
+    "representativeId": 1103,
+    "members": [
+      {
+        "id": 1103,
+        "word": "活力",
+        "meaning": "物事を進める力。活気。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/kenkou.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 95584,
+        "word": "かつりょく",
+        "meaning": "物事を進める力。活気。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:1103,95584",
+      "position": 324,
+      "reason": "活動を進める力と活気を指す。範囲は両行で共通",
+      "secondaryReason": "活動や物事を進める力と活気という意味が共通する。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "かはんすう",
+    "representativeId": 11650,
+    "members": [
+      {
+        "id": 11650,
+        "word": "過半数",
+        "meaning": "全体の半分を超える数。",
+        "level": 3,
+        "genre": "body",
+        "asset": "assets/shiritori/expansion1024g-word-11650.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 95590,
+        "word": "かはんすう",
+        "meaning": "全体の半分を超える数。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:11650,95590",
+      "position": 326,
+      "reason": "全体の半分より多い数。半分ちょうどを含まない",
+      "secondaryReason": "総数の半分より多い数。ちょうど半分は含まない。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "かろう",
+    "representativeId": 1230,
+    "members": [
+      {
+        "id": 1230,
+        "word": "過労",
+        "meaning": "働きすぎること。",
+        "level": 3,
+        "genre": "body",
+        "asset": "assets/shiritori/complete-0229.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 93006,
+        "word": "かろう",
+        "meaning": "働きすぎること。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:1230,93006",
+      "position": 333,
+      "reason": "働きすぎることの表記差。疲労はその結果を表す用法",
+      "secondaryReason": "働きすぎやそれによる疲れを指す。両説明は働きすぎの側面を述べる。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "きっぽう",
+    "representativeId": 11772,
+    "members": [
+      {
+        "id": 11772,
+        "word": "吉報",
+        "meaning": "うれしい知らせ。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024g-word-11772.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 94230,
+        "word": "きっぽう",
+        "meaning": "うれしい知らせ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:11772,94230",
+      "position": 352,
+      "reason": "うれしい内容をもたらす知らせ",
+      "secondaryReason": "喜ばしい内容を伝える知らせという同じ意味。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "こだい",
+    "representativeId": 2256,
+    "members": [
+      {
+        "id": 2256,
+        "word": "古代",
+        "meaning": "とても昔の時代。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/wave10-word-2256.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 93171,
+        "word": "こだい",
+        "meaning": "とても昔の時代。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:2256,93171",
+      "position": 417,
+      "reason": "遠い昔を表す一般義。時代の特定年限はどちらにもない",
+      "secondaryReason": "遠い昔の時代を指す。特定の歴史区分の年代は双方に指定されていない。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "さんしゃ",
+    "representativeId": 2667,
+    "members": [
+      {
+        "id": 2667,
+        "word": "三者",
+        "meaning": "三人の人、または三つの組織や立場。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/wave10-word-2667.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 94570,
+        "word": "さんしゃ",
+        "meaning": "三人の人、または三つの組織や立場。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:2667,94570",
+      "position": 443,
+      "reason": "三人または三つの当事者という同じ数え方",
+      "secondaryReason": "三人または三つの関係当事者を指す同じ意味。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "しきべつ",
+    "representativeId": 12100,
+    "members": [
+      {
+        "id": 12100,
+        "word": "識別",
+        "meaning": "違いを見分けること。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024g-word-12100.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 94606,
+        "word": "しきべつ",
+        "meaning": "違いを見分けること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:12100,94606",
+      "position": 455,
+      "reason": "違いを見分ける行為。対象となる物の限定はない",
+      "secondaryReason": "複数の物や状態の違いを見分ける行為を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "しっき",
+    "representativeId": 12122,
+    "members": [
+      {
+        "id": 12122,
+        "word": "漆器",
+        "meaning": "漆を塗って仕上げた器。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024g-word-12122.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 93286,
+        "word": "しっき",
+        "meaning": "漆を塗って仕上げた器。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:12122,93286",
+      "position": 459,
+      "reason": "漆を塗った器。塗料や樹木の名前ではなく器の呼称",
+      "secondaryReason": "漆を塗って仕上げた器という同じ対象。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "どうそう",
+    "representativeId": 100142,
+    "members": [
+      {
+        "id": 100142,
+        "word": "同窓",
+        "meaning": "同じ学校で学んだこと。また、その人たち。",
+        "level": 3,
+        "genre": "school",
+        "asset": "assets/shiritori/general1219r-word-100142.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 100398,
+        "word": "どうそう",
+        "meaning": "同じ学校で学んだこと。また、その人たち。",
+        "level": 4,
+        "genre": "school",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:100142,100398",
+      "position": 633,
+      "reason": "同じ学校で学ぶこととその仲間。両用法を共有",
+      "secondaryReason": "同じ学校で学ぶことや、その仲間を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "かんせんしょう",
+    "representativeId": 87579,
+    "members": [
+      {
+        "id": 87579,
+        "word": "感染症",
+        "meaning": "細菌やウイルスなどが体に入り、増えることで起こる病気。",
+        "level": 3,
+        "genre": "body",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 96388,
+        "word": "かんせんしょう",
+        "meaning": "細菌やウイルスなどが体に入り、増えることで起こる病気。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:87579,96388",
+      "position": 2052,
+      "reason": "病原体への感染で起こる病気。漢字とかなは同じ疾患区分を指す",
+      "secondaryReason": "病原体への感染によって発症する疾患を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "あいでぃー",
+    "representativeId": 90717,
+    "members": [
+      {
+        "id": 90717,
+        "word": "ＩＤ",
+        "meaning": "人や物を見分けるための番号やしるし。また、身分を示すもの。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/common20261110-word-90717.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 97768,
+        "word": "アイディー",
+        "meaning": "人や物を見分けるための番号やしるし。また、身分を示すもの。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:90717,97768",
+      "position": 201,
+      "reason": "識別や身分の証明に用いる記号・番号。ASKAの作品行はそのまま",
+      "secondaryReason": "個人や物の識別番号・しるし、また身分を示すものを指す英字略号とその読み表記。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "いかん",
+    "representativeId": 215,
+    "members": [
+      {
+        "id": 215,
+        "word": "遺憾",
+        "meaning": "残念に思う気持ち。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/regret.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 92822,
+        "word": "いかん",
+        "meaning": "残念に思う気持ち。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:215,92822",
+      "position": 221,
+      "reason": "残念に思う気持ち。医官の職業名とは別",
+      "secondaryReason": "物事を残念に思う気持ちとして一致する。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "いぎ",
+    "representativeId": 231,
+    "members": [
+      {
+        "id": 231,
+        "word": "意義",
+        "meaning": "物事をする意味や価値。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/complete-0236.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 92531,
+        "word": "いぎ",
+        "meaning": "物事をする意味や価値。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:231,92531",
+      "position": 226,
+      "reason": "意味や価値を指す語。異議・威儀は異なる対象",
+      "secondaryReason": "ある行為や物事が持つ意味・価値を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "いちり",
+    "representativeId": 347,
+    "members": [
+      {
+        "id": 347,
+        "word": "一里",
+        "meaning": "昔の距離の単位。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/wave10-word-347.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 96627,
+        "word": "いちり",
+        "meaning": "昔の距離の単位。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:347,96627",
+      "position": 240,
+      "reason": "距離単位の里を一つ分。道理を表す一理とは別",
+      "secondaryReason": "昔の距離の単位である里の一単位をいう。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "いっぴん",
+    "representativeId": 384,
+    "members": [
+      {
+        "id": 384,
+        "word": "逸品",
+        "meaning": "特にすぐれた一つの品。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/complete-0390.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 93856,
+        "word": "いっぴん",
+        "meaning": "特にすぐれた一つの品。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:384,93856",
+      "position": 245,
+      "reason": "特に優れた品。料理の一品とは別",
+      "secondaryReason": "特に優れた品を指し、数量としての一品の意味とは区別できる。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "いりひ",
+    "representativeId": 17540,
+    "members": [
+      {
+        "id": 17540,
+        "word": "入り日",
+        "meaning": "夕方に沈んでいく太陽。また、その光。",
+        "level": 3,
+        "genre": "nature",
+        "asset": "assets/shiritori/wave7r1-word-5682.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 96635,
+        "word": "いりひ",
+        "meaning": "夕方に沈んでいく太陽。また、その光。",
+        "level": 4,
+        "genre": "nature",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:17540,96635",
+      "position": 249,
+      "reason": "夕方に沈む太陽とその光。芸人名の入日は対象外",
+      "secondaryReason": "夕方沈む太陽とその光という二つの用法が共通する。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "うじ",
+    "representativeId": 511,
+    "members": [
+      {
+        "id": 511,
+        "word": "蛆",
+        "meaning": "はえのあかちゃん。",
+        "level": 3,
+        "genre": "animal",
+        "asset": "assets/shiritori/wave10-r2-word-511.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 96503,
+        "word": "うじ",
+        "meaning": "はえのあかちゃん。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 96504,
+        "word": "ウジ",
+        "meaning": "はえのあかちゃん。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:511,96503,96504",
+      "position": 264,
+      "reason": "ハエの幼虫を指す漢字とかな二種。WOOZIの人名行は別",
+      "secondaryReason": "ハエの幼虫を指す同じ語。幼い形態を赤ちゃんと言い換えている。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "きょうはん",
+    "representativeId": 90677,
+    "members": [
+      {
+        "id": 90677,
+        "word": "共犯",
+        "meaning": "二人以上で同じ犯罪を計画したり行ったりすること。また、その仲間。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/common20261110-word-90677.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 95656,
+        "word": "きょうはん",
+        "meaning": "二人以上で同じ犯罪を計画したり行ったりすること。また、その仲間。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:90677,95656",
+      "position": 364,
+      "reason": "複数人で同じ犯罪に関わる行為とその仲間。楽曲「共犯」を除外",
+      "secondaryReason": "複数人が一つの犯罪に関与することとその仲間で一致する。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "さいあい",
+    "representativeId": 90684,
+    "members": [
+      {
+        "id": 90684,
+        "word": "最愛",
+        "meaning": "いちばん深く愛し、大切に思うこと。また、その相手。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/common20261110-word-90684.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 94514,
+        "word": "さいあい",
+        "meaning": "いちばん深く愛し、大切に思うこと。また、その相手。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:90684,94514",
+      "position": 425,
+      "reason": "最も深く愛することとその相手。KOH+の作品は別",
+      "secondaryReason": "最も深く愛することと、その相手を指す用法が共通する。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "せいめい",
+    "representativeId": 90640,
+    "members": [
+      {
+        "id": 90640,
+        "word": "声明",
+        "meaning": "自分や団体の考えを、広く人々に知らせること。また、その内容。",
+        "level": 3,
+        "genre": "body",
+        "asset": "assets/shiritori/common20261110-word-90640.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 94782,
+        "word": "せいめい",
+        "meaning": "自分や団体の考えを、広く人々に知らせること。また、その内容。",
+        "level": 4,
+        "genre": "body",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:90640,94782",
+      "position": 533,
+      "reason": "見解や立場を公に伝えることおよび内容。楽曲や姓名・生命・盛名を含めない",
+      "secondaryReason": "見解や立場を公に知らせる行為とその内容を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ぞうえん",
+    "representativeId": 90655,
+    "members": [
+      {
+        "id": 90655,
+        "word": "増援",
+        "meaning": "あとから人や物を加えて、力を強くすること。また、そのために来る人たち。",
+        "level": 3,
+        "genre": "other",
+        "asset": "assets/shiritori/common20261110-word-90655.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 97378,
+        "word": "ぞうえん",
+        "meaning": "あとから人や物を加えて、力を強くすること。また、そのために来る人たち。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:90655,97378",
+      "position": 558,
+      "reason": "後から援助の人員・物資を加える意味。カード名と造園の意味は別",
+      "secondaryReason": "援助の人員や物資を追加することとその人員を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ひょうけいさん",
+    "representativeId": 100241,
+    "members": [
+      {
+        "id": 100241,
+        "word": "表計算",
+        "meaning": "表のマス目に数や式を入れ、集計や計算などを行うこと。",
+        "level": 3,
+        "genre": "technology",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 100485,
+        "word": "ひょうけいさん",
+        "meaning": "表のマス目に数や式を入れ、集計や計算などを行うこと。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:100241,100485",
+      "position": 83,
+      "reason": "表のマスに数や式を入れて計算・集計する操作",
+      "secondaryReason": "ひょうけいさんと読み、表のセルに数値や式を入れて集計や計算を行うことを双方が示す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "いんじそうち",
+    "representativeId": 17544,
+    "members": [
+      {
+        "id": 17544,
+        "word": "印字装置",
+        "meaning": "コンピューターなどの文字を紙などに印字する装置。プリンターはその一例。",
+        "level": 3,
+        "genre": "technology",
+        "asset": "assets/shiritori/expansion1024h-word-13918.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 98245,
+        "word": "いんじそうち",
+        "meaning": "コンピューターなどの文字を紙などに印字する装置。プリンターはその一例。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:17544,98245",
+      "position": 259,
+      "reason": "文字を紙などへ出す装置。両行がプリンターを同じ例として挙げる",
+      "secondaryReason": "コンピューターなどからの文字を紙などに出力する装置で、プリンターを同じ例に挙げる。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "こくせい",
+    "representativeId": 2201,
+    "members": [
+      {
+        "id": 2201,
+        "word": "国政",
+        "meaning": "国全体に関わる政治。",
+        "level": 3,
+        "genre": "society",
+        "asset": "assets/shiritori/complete-1701.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 94469,
+        "word": "こくせい",
+        "meaning": "国全体に関わる政治。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:2201,94469",
+      "position": 412,
+      "reason": "一国全体に関わる政治。地方行政を対象にした語義ではない",
+      "secondaryReason": "国全体を対象にする政治という同じ語義。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "えいり",
+    "representativeId": 636,
+    "members": [
+      {
+        "id": 636,
+        "word": "営利",
+        "meaning": "お金をもうけること。",
+        "level": 3,
+        "genre": "society",
+        "asset": "assets/shiritori/complete-0648.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 92887,
+        "word": "えいり",
+        "meaning": "お金をもうけること。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:636,92887",
+      "position": 278,
+      "reason": "利益を目的に金銭をもうける行為。鋭利は対象外",
+      "secondaryReason": "利益を求めて金銭をもうけることとして一致する。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "えんこ",
+    "representativeId": 712,
+    "members": [
+      {
+        "id": 712,
+        "word": "円弧",
+        "meaning": "円の一部にあたる曲線。",
+        "level": 3,
+        "genre": "arts",
+        "asset": "assets/shiritori/complete-0728.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 92900,
+        "word": "えんこ",
+        "meaning": "円の一部にあたる曲線。",
+        "level": 4,
+        "genre": "arts",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:712,92900",
+      "position": 282,
+      "reason": "円周の一部分をなす曲線。人のつながりをいう縁故は別",
+      "secondaryReason": "円周を切り取った一部分にあたる曲線を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "しほう",
+    "representativeId": 2780,
+    "members": [
+      {
+        "id": 2780,
+        "word": "司法",
+        "meaning": "法律に基づいて裁判を行うこと。また、国家の司法を担う働き。",
+        "level": 3,
+        "genre": "society",
+        "asset": "assets/shiritori/complete-2500.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 93298,
+        "word": "しほう",
+        "meaning": "法律に基づいて裁判を行うこと。また、国家の司法を担う働き。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:2780,93298",
+      "position": 463,
+      "reason": "法律に従う裁判とその国家機能。生物の刺胞と分離",
+      "secondaryReason": "法に基づく裁判と、その国家の働きを指す用法が同じ。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "えじぷとぶんめい",
+    "representativeId": 18300,
+    "members": [
+      {
+        "id": 18300,
+        "word": "エジプト文明",
+        "meaning": "ナイル川の流域で発達した古代文明。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 113375,
+        "word": "エジプトぶんめい",
+        "meaning": "ナイル川の流域で発達した古代文明。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:18300,113375",
+      "position": 13,
+      "reason": "ナイル流域で発達した古代エジプト文明。文明の部分をかなにした",
+      "secondaryReason": "えじぷとぶんめいと読み、ナイル川流域の古代文明を指す。漢字の「文明」をかなにした表記。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "おすとわるとひょうしょくけい",
+    "representativeId": 23511,
+    "members": [
+      {
+        "id": 23511,
+        "word": "オストワルト表色系",
+        "meaning": "色彩調和を目的に作られた表色系。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 116602,
+        "word": "オストワルトひょうしょくけい",
+        "meaning": "色彩調和を目的に作られた表色系。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:23511,116602",
+      "position": 18,
+      "reason": "オストワルトの同一の表色体系。「表色系」のかな書きが対応",
+      "secondaryReason": "おすとわるとひょうしょくけいと読み、オストワルトの色彩調和を目的とする表色体系を指す。後半のかな化。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "おりーぶいろ",
+    "representativeId": 23517,
+    "members": [
+      {
+        "id": 23517,
+        "word": "オリーブ色",
+        "meaning": "未熟なオリーブの実の色に見られる、暗い緑みの黄色である。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 102412,
+        "word": "オリーブいろ",
+        "meaning": "未熟なオリーブの実の色に見られる、暗い緑みの黄色である。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:23517,102412",
+      "position": 21,
+      "reason": "熟す前のオリーブの実にちなむ暗い黄緑系の色",
+      "secondaryReason": "おりーぶいろと読み、未熟なオリーブをたとえにした暗い黄緑系の同じ色を指す。「色」がかなになっている。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "かほうこんしょく",
+    "representativeId": 41287,
+    "members": [
+      {
+        "id": 41287,
+        "word": "加法混色",
+        "meaning": "光を重ね合わせて色を作る混色。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 113476,
+        "word": "かほうこんしょく",
+        "meaning": "光を重ね合わせて色を作る混色。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:41287,113476",
+      "position": 29,
+      "reason": "光を重ねて色をつくる混色。絵の具などの混色一般とは区別",
+      "secondaryReason": "かほうこんしょくと読み、色光を重ねて別の色を作る光の加法混色を両方が表す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "けんせつきかい",
+    "representativeId": 99313,
+    "members": [
+      {
+        "id": 99313,
+        "word": "建設機械",
+        "meaning": "建設を行うための機械。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-99313.png",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99868,
+        "word": "けんせつきかい",
+        "meaning": "建設を行うための機械。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:99313,99868",
+      "position": 40,
+      "reason": "土木や建設工事に使う機械の総称",
+      "secondaryReason": "けんせつきかいと読み、土木や建築などの施工に用いる機械の総称を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "せいねんき",
+    "representativeId": 40136,
+    "members": [
+      {
+        "id": 40136,
+        "word": "青年期",
+        "meaning": "子どもから大人へ移り自己のあり方を模索する発達の時期。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 107459,
+        "word": "せいねんき",
+        "meaning": "子どもから大人へ移り自己のあり方を模索する発達の時期。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:40136,107459",
+      "position": 57,
+      "reason": "子どもから大人へ移行する発達の時期。同じ段階を指す",
+      "secondaryReason": "せいねんきと読み、子どもから大人へ移る過程で自己のあり方を模索する発達段階をどちらも指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "せんすいき",
+    "representativeId": 99053,
+    "members": [
+      {
+        "id": 99053,
+        "word": "潜水器",
+        "meaning": "潜水に使う器具や装置。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-99053.png",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99623,
+        "word": "せんすいき",
+        "meaning": "潜水に使う器具や装置。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:99053,99623",
+      "position": 60,
+      "reason": "水中に潜る際に用いる器具の総称。漢字形とかな形で範囲を共有",
+      "secondaryReason": "せんすいきと読み、水中に潜るときに使う器具・装置を双方が指す。見出しの漢字とかなの表記差。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "たくじょうち",
+    "representativeId": 25242,
+    "members": [
+      {
+        "id": 25242,
+        "word": "卓状地",
+        "meaning": "古い基盤の上をほぼ水平な地層が覆う安定陸塊の地域。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 110177,
+        "word": "たくじょうち",
+        "meaning": "古い基盤の上をほぼ水平な地層が覆う安定陸塊の地域。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:25242,110177",
+      "position": 63,
+      "reason": "水平に近い地層に覆われる古い基盤という地形の特徴を両側が保持",
+      "secondaryReason": "たくじょうちと読み、両側とも古い基盤岩がほぼ水平な地層に覆われた安定陸塊を指す。地層に覆われる点が両側で一致する。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8D%93%E7%8A%B6%E5%9C%B0-92926"
+      ]
+    }
+  },
+  {
+    "reading": "ちょうえつしゃ",
+    "representativeId": 40771,
+    "members": [
+      {
+        "id": 40771,
+        "word": "超越者",
+        "meaning": "ヤスパースが人間の知識を超える根拠として語ったもの。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 112504,
+        "word": "ちょうえつしゃ",
+        "meaning": "ヤスパースが人間の知識を超える根拠として語ったもの。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:40771,112504",
+      "position": 68,
+      "reason": "ヤスパースの哲学における認識を超える根拠。比較中の概念は同一",
+      "secondaryReason": "ちょうえつしゃと読み、両方の説明がヤスパースの実存哲学に出てくる、人間の認識の限界を超える概念に限定されている。",
+      "sources": [
+        "https://opac.ll.chiba-u.jp/da/curator/900116752/91miyata.pdf#page=8"
+      ]
+    }
+  },
+  {
+    "reading": "とや",
+    "representativeId": 74004,
+    "members": [
+      {
+        "id": 74004,
+        "word": "鳥屋",
+        "meaning": "飼鳥類用の農舎。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1111-word-74004.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 102823,
+        "word": "とや",
+        "meaning": "飼鳥類用の農舎。",
+        "level": 4,
+        "genre": "animal",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:74004,102823",
+      "position": 72,
+      "reason": "「とや」の読みで飼い鳥を入れる小屋。鳥料理店の用法は対象外",
+      "secondaryReason": "鳥屋をとやと読む用法で、両説明とも飼っている鳥を入れる小屋を指す。鳥料理を売る店などの別の用法は含まれない。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "なんばんびょうぶ",
+    "representativeId": 25606,
+    "members": [
+      {
+        "id": 25606,
+        "word": "南蛮屏風",
+        "meaning": "南蛮船や南蛮人などを描いた屏風。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 114301,
+        "word": "なんばんびょうぶ",
+        "meaning": "南蛮船や南蛮人などを描いた屏風。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:25606,114301",
+      "position": 75,
+      "reason": "南蛮船や来訪した南蛮人を描いた屏風",
+      "secondaryReason": "なんばんびょうぶと読み、南蛮船や来航した南蛮人などを題材にした屏風を双方が指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "りょうりや",
+    "representativeId": 71820,
+    "members": [
+      {
+        "id": 71820,
+        "word": "料理屋",
+        "meaning": "食べに人々が行く建物。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1106b-word-71820.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 102398,
+        "word": "りょうりや",
+        "meaning": "食べに人々が行く建物。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1219u-word-102398.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      71820,
+      102398
+    ],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:71820,102398",
+      "position": 194,
+      "reason": "食事をしに行く料理屋の用法。漢字形とその音の形が一致",
+      "secondaryReason": "客が食事をしに行く料理屋を両表記で指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "あんしつ",
+    "representativeId": 76093,
+    "members": [
+      {
+        "id": 76093,
+        "word": "暗室",
+        "meaning": "写真を現像する部屋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general02-word-76093.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 103956,
+        "word": "あんしつ",
+        "meaning": "写真を現像する部屋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:76093,103956",
+      "position": 215,
+      "reason": "写真の現像に使う暗い部屋を指す。暗い部屋一般の用法は今回の範囲外",
+      "secondaryReason": "写真の現像に使う暗い作業室という同じ語義。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "あんないじょう",
+    "representativeId": 84338,
+    "members": [
+      {
+        "id": 84338,
+        "word": "案内嬢",
+        "meaning": "女性の案内係。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 111301,
+        "word": "あんないじょう",
+        "meaning": "女性の案内係。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218h-word-111301.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:84338,111301",
+      "position": 217,
+      "reason": "女性の案内係を指す同じ役割",
+      "secondaryReason": "いずれも人を案内する女性係員を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "いきどおり",
+    "representativeId": 227,
+    "members": [
+      {
+        "id": 227,
+        "word": "憤り",
+        "meaning": "はげしくおこること",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/complete-0217.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 102148,
+        "word": "いきどおり",
+        "meaning": "はげしくおこること",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:227,102148",
+      "position": 224,
+      "reason": "激しい怒りや腹立ちを表す名詞。同じ読みの表記差",
+      "secondaryReason": "激しい怒りや腹立ちを表し、表記差のみ。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "いちぎめじかん",
+    "representativeId": 99278,
+    "members": [
+      {
+        "id": 99278,
+        "word": "位置決め時間",
+        "meaning": "位置決めを行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1219s-word-99278.png",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99836,
+        "word": "いちぎめじかん",
+        "meaning": "位置決めを行う時間。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:99278,99836",
+      "position": 236,
+      "reason": "対象を所定位置へ合わせるのにかかる時間。工程と時間を両方で特定できる",
+      "secondaryReason": "対象を所定の位置に合わせるのに使う時間を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "いちるいしゅ",
+    "representativeId": 117247,
+    "members": [
+      {
+        "id": 117247,
+        "word": "一塁手",
+        "meaning": "一塁を守る人。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218d-word-117247.png",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 118833,
+        "word": "いちるいしゅ",
+        "meaning": "一塁を守る人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:117247,118833",
+      "position": 241,
+      "reason": "野球で一塁の守備を担う選手",
+      "secondaryReason": "野球で一塁を担当する守備選手で共通する。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "いりょうひんてん",
+    "representativeId": 99403,
+    "members": [
+      {
+        "id": 99403,
+        "word": "衣料品店",
+        "meaning": "衣料品などを扱う店。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218d-word-99403.png",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99959,
+        "word": "いりょうひんてん",
+        "meaning": "衣料品などを扱う店。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:99403,99959",
+      "position": 250,
+      "reason": "衣服や衣料品を売る店舗。同じ業種の呼称",
+      "secondaryReason": "衣服などの衣料品を扱う店という同じ対象。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "いんくけし",
+    "representativeId": 79673,
+    "members": [
+      {
+        "id": 79673,
+        "word": "インク消し",
+        "meaning": "インクの跡を消すもの。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218h-word-79673.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 106355,
+        "word": "インクけし",
+        "meaning": "インクの跡を消すもの。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:79673,106355",
+      "position": 254,
+      "reason": "紙などに残ったインク跡を消す製品。「消し」のかな交じり差",
+      "secondaryReason": "紙などに残ったインクを消す製品・道具を両表記で指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "うゆう",
+    "representativeId": 74299,
+    "members": [
+      {
+        "id": 74299,
+        "word": "烏有",
+        "meaning": "存在しないこと。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218k-word-74299.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 102965,
+        "word": "うゆう",
+        "meaning": "存在しないこと。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:74299,102965",
+      "position": 271,
+      "reason": "何も存在しないことをいう漢語。漢字とかなの対応",
+      "secondaryReason": "何も存在しないことという同じ漢語の語義。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "えいごきょうし",
+    "representativeId": 84403,
+    "members": [
+      {
+        "id": 84403,
+        "word": "英語教師",
+        "meaning": "英語を教える人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 111396,
+        "word": "えいごきょうし",
+        "meaning": "英語を教える人。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218d-word-111396.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:84403,111396",
+      "position": 273,
+      "reason": "英語を担当して教える人。同じ教科と仕事を指す",
+      "secondaryReason": "英語を担当して教える人を両方が指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "えいしゃしつ",
+    "representativeId": 99120,
+    "members": [
+      {
+        "id": 99120,
+        "word": "映写室",
+        "meaning": "映写を行うための部屋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-99120.png",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99680,
+        "word": "えいしゃしつ",
+        "meaning": "映写を行うための部屋。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:99120,99680",
+      "position": 274,
+      "reason": "スクリーンへ映写するための部屋。同じ設備用途",
+      "secondaryReason": "映画などをスクリーンへ映写する設備のある部屋を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "かいぎしょ",
+    "representativeId": 98985,
+    "members": [
+      {
+        "id": 98985,
+        "word": "会議所",
+        "meaning": "会議を行う場所や施設。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1217-word-98985.png",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99561,
+        "word": "かいぎしょ",
+        "meaning": "会議を行う場所や施設。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:98985,99561",
+      "position": 306,
+      "reason": "会議に用いる施設。商工会議所などの特定団体の行は対象外",
+      "secondaryReason": "会議を行う場所や施設を両表記で指す。団体名に使う場合の語義は今回の記述にない。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "かめらや",
+    "representativeId": 98949,
+    "members": [
+      {
+        "id": 98949,
+        "word": "カメラ屋",
+        "meaning": "カメラを扱う店や、その店の人。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218d-word-98949.png",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99527,
+        "word": "カメラや",
+        "meaning": "カメラを扱う店や、その店の人。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:98949,99527",
+      "position": 328,
+      "reason": "カメラを商う店またはその店の人。「屋」のかな書きが対応",
+      "secondaryReason": "カメラを扱う店舗やそこで働く人という双方の語義が一致する。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "がくもんじょ",
+    "representativeId": 99142,
+    "members": [
+      {
+        "id": 99142,
+        "word": "学問所",
+        "meaning": "学問を行う場所や施設。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218h-word-99142.png",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99701,
+        "word": "がくもんじょ",
+        "meaning": "学問を行う場所や施設。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:99142,99701",
+      "position": 344,
+      "reason": "学問を行う場の一般義。特定の歴史的な学問所には限定していない",
+      "secondaryReason": "学問を行う場や施設を指す。特定の歴史上の学校に固有の定義は両側にない。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "けしょうしつ",
+    "representativeId": 82686,
+    "members": [
+      {
+        "id": 82686,
+        "word": "化粧室",
+        "meaning": "公共の建物の婦人用トイレ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107b-word-82686.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 109359,
+        "word": "けしょうしつ",
+        "meaning": "公共の建物の婦人用トイレ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:82686,109359",
+      "position": 392,
+      "reason": "公共施設などの女性用トイレを指す収録用法。身支度をする部屋一般とは区別",
+      "secondaryReason": "公共施設の女性用トイレを表す収録語義が共通する。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "こうじょうろうどうしゃ",
+    "representativeId": 73676,
+    "members": [
+      {
+        "id": 73676,
+        "word": "工場労働者",
+        "meaning": "製粉所や工場の労働者。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1107-word-73676.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 116164,
+        "word": "こうじょうろうどうしゃ",
+        "meaning": "製粉所や工場の労働者。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:73676,116164",
+      "position": 405,
+      "reason": "工場で働く人。製粉所は同じ工場の具体例",
+      "secondaryReason": "製造工場や製粉所で働く労働者として共通する。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "しょうさっし",
+    "representativeId": 71924,
+    "members": [
+      {
+        "id": 71924,
+        "word": "小冊子",
+        "meaning": "普通紙表紙の小さな本。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 102455,
+        "word": "しょうさっし",
+        "meaning": "普通紙表紙の小さな本。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1219t-word-102455.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:71924,102455",
+      "position": 480,
+      "reason": "小型で薄い冊子。表紙を普通紙にした特徴は冊子の例",
+      "secondaryReason": "薄く小さい冊子という同じ書物を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "しんかろんしゃ",
+    "representativeId": 84866,
+    "members": [
+      {
+        "id": 84866,
+        "word": "進化論者",
+        "meaning": "生物進化を信じる人。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218j-word-84866.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 112129,
+        "word": "しんかろんしゃ",
+        "meaning": "生物進化を信じる人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:84866,112129",
+      "position": 492,
+      "reason": "生物の進化を認める立場の人。双方が同じ立場を指す",
+      "secondaryReason": "生物の進化を認める立場の人を両表記で指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "せつびこうじ",
+    "representativeId": 99201,
+    "members": [
+      {
+        "id": 99201,
+        "word": "設備工事",
+        "meaning": "設備を行う工事。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99760,
+        "word": "せつびこうじ",
+        "meaning": "設備を行う工事。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218h-word-99760.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:99201,99760",
+      "position": 538,
+      "reason": "設備を設置するなどの工事。漢字とかなの対応",
+      "secondaryReason": "設備の取り付けなどを行う工事を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "たたいた",
+    "representativeId": 42239,
+    "members": [
+      {
+        "id": 42239,
+        "word": "多対多",
+        "meaning": "(1)多くの人どうしが互いに伝え合うこと。",
+        "level": 5,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218l-word-42239.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 105140,
+        "word": "たたいた",
+        "meaning": "(1)多くの人どうしが互いに伝え合うこと。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:42239,105140",
+      "position": 569,
+      "reason": "送信側と受信側の双方に複数人がいる通信の形",
+      "secondaryReason": "送受信の両側に複数人がいる通信形態を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "たんさく",
+    "representativeId": 42493,
+    "members": [
+      {
+        "id": 42493,
+        "word": "探索",
+        "meaning": "表の中から指定したキーと一致する項目を見つけること。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 101914,
+        "word": "たんさく",
+        "meaning": "表の中から指定したキーと一致する項目を見つけること。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218h-word-101914.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:42493,101914",
+      "position": 576,
+      "reason": "情報処理で指定キーに合う項目を見つける操作。探し回る用法とは区別",
+      "secondaryReason": "データから指定のキーに合う要素を探す情報処理の用法。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ちゅうけいじょ",
+    "representativeId": 99363,
+    "members": [
+      {
+        "id": 99363,
+        "word": "中継所",
+        "meaning": "中継を行う場所や施設。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218h-word-99363.png",
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 99919,
+        "word": "ちゅうけいじょ",
+        "meaning": "中継を行う場所や施設。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:99363,99919",
+      "position": 596,
+      "reason": "伝送や配送を受け継ぐ場所・施設を指す",
+      "secondaryReason": "伝送や配送などの中継をする施設を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ちょうたつ",
+    "representativeId": 67172,
+    "members": [
+      {
+        "id": 67172,
+        "word": "調達",
+        "meaning": "何かを手に入れる行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general01-word-67172.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 102301,
+        "word": "ちょうたつ",
+        "meaning": "何かを手に入れる行為。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:67172,102301",
+      "position": 602,
+      "reason": "必要な物や資金を手に入れる行為。同じ取得の語義",
+      "secondaryReason": "必要な物や資金を手に入れることを指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ちょうりつし",
+    "representativeId": 83398,
+    "members": [
+      {
+        "id": 83398,
+        "word": "調律師",
+        "meaning": "ピアノを調律する人。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 110297,
+        "word": "ちょうりつし",
+        "meaning": "ピアノを調律する人。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218d-word-110297.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:83398,110297",
+      "position": 605,
+      "reason": "ピアノなどの調律を職とする人。ピアノは楽器の具体例",
+      "secondaryReason": "ピアノなどの音高を調整する職を指す。",
+      "sources": []
+    }
   }
 ];
 if (typeof module !== 'undefined') module.exports = reviewedSpellingGroups;
