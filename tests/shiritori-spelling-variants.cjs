@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vocab = require('../shiritori-vocabulary.js');
 const base = path.join(process.env.SHIRITORI_DATA_ROOT || path.join(__dirname, '..'), 'data/shiritori-delivery');
-const editorial = require('../shiritori-reviewed-spellings.js');
+const editorial = require('../shiritori-reviewed-spellings.js').filter(group => !group.detailOnly);
 const editorialRows = new Map();
 const read = file => JSON.parse(fs.readFileSync(path.join(base, file), 'utf8'));
 const index = read('index.json');

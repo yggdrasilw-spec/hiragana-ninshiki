@@ -452541,6 +452541,1118 @@ const reviewedSpellingGroups =
     "comparisonIds": [],
     "displayOnly": true,
     "reviewBasis": "same-reading-identical-definition"
+  },
+  {
+    "reading": "ねつりきがくのだいぜろほうそく",
+    "representativeId": 116683,
+    "members": [
+      {
+        "id": 35446,
+        "word": "熱力学の第０法則",
+        "meaning": "二つの物体が同じ温度ならば、それらは熱的に平衡状態にあるという原理。",
+        "level": 5,
+        "genre": "physics",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 116682,
+        "word": "ねつりきがくのだいゼロほうそく",
+        "meaning": "二つの物体が同じ温度ならば、それらは熱的に平衡状態にあるという原理。",
+        "level": 4,
+        "genre": "physics",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      },
+      {
+        "id": 116683,
+        "word": "熱力学の第零法則",
+        "meaning": "二つの物体が同じ温度ならば、それらは熱的に平衡状態にあるという原理。",
+        "level": 4,
+        "genre": "physics",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:35446,116682,116683",
+      "position": 3663,
+      "reason": "数字と仮名の三表記は熱平衡と温度の同じ基本法則を指す。漢数字の第零法則を代表にする",
+      "secondaryReason": "熱平衡と温度に関する第零法則の数字表記差。熱平衡の推移性を説明に補う。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%86%B1%E5%B9%B3%E8%A1%A1-111435"
+      ]
+    }
+  },
+  {
+    "reading": "あるかりきんぞく",
+    "representativeId": 39534,
+    "members": [
+      {
+        "id": 39534,
+        "word": "アルカリ金属",
+        "meaning": "周期表第1族に属する元素のうち、水素を除いたもの。",
+        "level": 5,
+        "genre": "chemistry",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 113277,
+        "word": "アルカリきんぞく",
+        "meaning": "周期表第1族に属する元素のうち、水素を除いたもの。",
+        "level": 4,
+        "genre": "chemistry",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:39534,113277",
+      "position": 2,
+      "reason": "水素を除いた第1族元素の名称。金属をかなに置き換えた表記",
+      "secondaryReason": "両方あるかりきんぞくと読み、水素を除く周期表第1族の元素の集合を指す。「金属」をかなにした表記差。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "あんていどういたい",
+    "representativeId": 33814,
+    "members": [
+      {
+        "id": 33814,
+        "word": "安定同位体",
+        "meaning": "同位体のうち、放射性崩壊を起こさない安定な核種を原子核に持つもの。",
+        "level": 5,
+        "genre": "chemistry",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 114698,
+        "word": "あんていどういたい",
+        "meaning": "同位体のうち、放射性崩壊を起こさない安定な核種を原子核に持つもの。",
+        "level": 4,
+        "genre": "chemistry",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:33814,114698",
+      "position": 3,
+      "reason": "放射性崩壊しない同位体を指す漢字とかな",
+      "secondaryReason": "両方あんていどういたいと読み、放射性崩壊をしない核種を持つ同位体を指す。漢字とかなの表記差。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "あーるじーびー",
+    "representativeId": 41289,
+    "members": [
+      {
+        "id": 41289,
+        "word": "RGB",
+        "meaning": "赤・緑・青の光の三原色で色を表す方式。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 111303,
+        "word": "アールジービー",
+        "meaning": "赤・緑・青の光の三原色で色を表す方式。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:41289,111303",
+      "position": 4,
+      "reason": "赤・緑・青の光による色表現を指す略字と字名",
+      "secondaryReason": "RGBを英字名で読んだアールジービーであり、どちらも赤・緑・青の光を用いる色の表現方式を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "いちじせいさんしゃ",
+    "representativeId": 37140,
+    "members": [
+      {
+        "id": 37140,
+        "word": "一次生産者",
+        "meaning": "太陽の光などを使って有機物を作り出す、食物連鎖の最初の生き物。",
+        "level": 5,
+        "genre": "biology",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 114705,
+        "word": "いちじせいさんしゃ",
+        "meaning": "太陽の光などを使って有機物を作り出す、食物連鎖の最初の生き物。",
+        "level": 4,
+        "genre": "biology",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:37140,114705",
+      "position": 8,
+      "reason": "有機物を作り食物連鎖の最初に位置づく生物。漢字とかなの対応",
+      "secondaryReason": "いちじせいさんしゃと読み、無機物から有機物をつくり食物連鎖の出発点をなす生物を指す。「生産者」のかな化で対象は同じ。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "えんぶんのうどさはつでん",
+    "representativeId": 38976,
+    "members": [
+      {
+        "id": 38976,
+        "word": "塩分濃度差発電",
+        "meaning": "海水と淡水の塩分濃度の差を利用して発電する方法。",
+        "level": 5,
+        "genre": "physics",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 116348,
+        "word": "えんぶんのうどさはつでん",
+        "meaning": "海水と淡水の塩分濃度の差を利用して発電する方法。",
+        "level": 4,
+        "genre": "physics",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:38976,116348",
+      "position": 16,
+      "reason": "海水と淡水の塩分濃度差を使う発電の漢字とかな",
+      "secondaryReason": "えんぶんのうどさはつでんと読み、海水と淡水の塩分濃度の違いを使う発電方式を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "おぶじぇくとしこうぷろぐらみんぐ",
+    "representativeId": 42524,
+    "members": [
+      {
+        "id": 42524,
+        "word": "オブジェクト指向プログラミング",
+        "meaning": "オブジェクト(もの)の集まりとしてプログラムを作ること。",
+        "level": 5,
+        "genre": "technology",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 116694,
+        "word": "オブジェクトしこうプログラミング",
+        "meaning": "オブジェクト(もの)の集まりとしてプログラムを作ること。",
+        "level": 4,
+        "genre": "technology",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:42524,116694",
+      "position": 19,
+      "reason": "オブジェクト単位で構成するプログラミング手法。指向の書き分け",
+      "secondaryReason": "おぶじぇくとしこうぷろぐらみんぐと読み、オブジェクトを単位に構成するプログラミング手法を指す。「指向」の表記差。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "おんびん",
+    "representativeId": 21523,
+    "members": [
+      {
+        "id": 21523,
+        "word": "音便",
+        "meaning": "語の中の音が変わり発音しやすい形になること。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 104149,
+        "word": "おんびん",
+        "meaning": "語の中の音が変わり発音しやすい形になること。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:21523,104149",
+      "position": 22,
+      "reason": "語中の発音を変える音便の漢字とかな",
+      "secondaryReason": "おんびんと読み、語中の音が変化して発音しやすい形になる現象をどちらも指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "かすいぶんかい",
+    "representativeId": 33875,
+    "members": [
+      {
+        "id": 33875,
+        "word": "加水分解",
+        "meaning": "水の作用による分解反応。",
+        "level": 5,
+        "genre": "chemistry",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 111528,
+        "word": "かすいぶんかい",
+        "meaning": "水の作用による分解反応。",
+        "level": 4,
+        "genre": "chemistry",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:33875,111528",
+      "position": 27,
+      "reason": "水の作用による物質の分解。漢字とかなの対応",
+      "secondaryReason": "かすいぶんかいと読み、水が反応に関与して物質が分解する化学反応を双方が指す。漢字とかなの表記差。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "すいおんけい",
+    "representativeId": 16166,
+    "members": [
+      {
+        "id": 16166,
+        "word": "水温計",
+        "meaning": "水の温度をはかる道具。",
+        "level": 2,
+        "genre": "daily",
+        "asset": "assets/shiritori/seven512-word-16166.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 98372,
+        "word": "すいおんけい",
+        "meaning": "水の温度をはかる道具。",
+        "level": 4,
+        "genre": "daily",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:16166,98372",
+      "position": 53,
+      "reason": "水の温度を測る同じ器具。片側だけに画像がある",
+      "secondaryReason": "すいおんけいと読み、水の温度を測定する器具を双方が指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ぜったいあつりょく",
+    "representativeId": 36996,
+    "members": [
+      {
+        "id": 36996,
+        "word": "絶対圧力",
+        "meaning": "真空を基準として測定した気体や液体の圧力。",
+        "level": 5,
+        "genre": "physics",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 115173,
+        "word": "ぜったいあつりょく",
+        "meaning": "真空を基準として測定した気体や液体の圧力。",
+        "level": 4,
+        "genre": "physics",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:36996,115173",
+      "position": 61,
+      "reason": "真空を基準にする圧力。大気圧基準とは別の量",
+      "secondaryReason": "ぜったいあつりょくと読み、真空の圧力を基準値に取る圧力を指す。大気圧を基準にする相対的な圧力の説明は両側にない。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ひこうき",
+    "representativeId": 4659,
+    "members": [
+      {
+        "id": 4659,
+        "word": "飛行機",
+        "meaning": "つばさが あり、そらを とんで 人や ものを はこぶ のりもの。",
+        "level": 1,
+        "genre": "daily",
+        "asset": "assets/shiritori/wave2-e-word-4688.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 95160,
+        "word": "ひこうき",
+        "meaning": "翼で揚力を得て空を飛ぶ乗り物。",
+        "level": 4,
+        "genre": "daily",
+        "asset": "assets/shiritori/general1218c-word-95160.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      4659,
+      95160
+    ],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:4659,95160",
+      "position": 133,
+      "reason": "両説明とも翼で空を飛ぶ航空機。用途と飛行原理の違う説明、画像二つを保持",
+      "secondaryReason": "ひこうきと読み、双方が翼を備えて空を飛ぶ航空機を指す。一方は人や物の輸送という用途、他方は揚力という飛ぶ仕組みを示している。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ひょうたん",
+    "representativeId": 81459,
+    "members": [
+      {
+        "id": 81459,
+        "word": "瓢箪",
+        "meaning": "ひょうたんの乾燥した皮で作った瓶。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1111b-word-81459.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 125361,
+        "word": "ヒョウタン",
+        "meaning": "実の中をくり抜いて乾かした入れ物。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218p-word-125361.png",
+        "sourceStatus": null
+      }
+    ],
+    "comparisonIds": [
+      81459,
+      125361
+    ],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:81459,125361",
+      "position": 135,
+      "reason": "乾いた果実の殻で作る容器の語義。植物の既存行4717は対象外",
+      "secondaryReason": "ひょうたんと読み、両説明が果実をくり抜き、乾燥した殻を使って作る容器を指す。植物そのものの意味は収録説明に現れない。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ぴーまん",
+    "representativeId": 4787,
+    "members": [
+      {
+        "id": 4787,
+        "word": "ピーマン",
+        "meaning": "みどりいろの みを よく たべる やさい。",
+        "level": 1,
+        "genre": "food",
+        "asset": "assets/shiritori/wave2-e-word-4816.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 97606,
+        "word": "ぴーまん",
+        "meaning": "緑色などの実を食べる野菜。",
+        "level": 4,
+        "genre": "food",
+        "asset": "assets/shiritori/general1218c-word-97606.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      4787,
+      97606
+    ],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:4787,97606",
+      "position": 136,
+      "reason": "食用にするピーマンの実を指す。色の例示に範囲の矛盾がない",
+      "secondaryReason": "ぴーまんと読み、果実を食べる同じ野菜を指す。「緑色をよく食べる」は典型例で、緑色以外の果実を明示的に除外していない。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "まんねんひつ",
+    "representativeId": 5290,
+    "members": [
+      {
+        "id": 5290,
+        "word": "万年筆",
+        "meaning": "中にためたインクが先に少しずつ流れて出てくるペン。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/wave8-word-5290.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 96353,
+        "word": "まんねんひつ",
+        "meaning": "軸に入れたインクで書く筆記具。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218h-word-96353.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      5290,
+      96353
+    ],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:5290,96353",
+      "position": 164,
+      "reason": "軸内のインクで書く筆記具。同じ構造を異なる説明で表す",
+      "secondaryReason": "軸内のインクをペン先に供給して書く万年筆。流れ方は仕組みの補足。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "みゃー",
+    "representativeId": 89090,
+    "members": [
+      {
+        "id": 89090,
+        "word": "みゃー",
+        "meaning": "ネコが細く鳴く声。",
+        "level": 3,
+        "genre": "onomatopoeia",
+        "asset": "assets/shiritori/general1218g-word-89090.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 96882,
+        "word": "ミャー",
+        "meaning": "ネコが細く鳴く声。",
+        "level": 4,
+        "genre": "onomatopoeia",
+        "asset": "assets/shiritori/general1219v-word-96882.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      89090,
+      96882
+    ],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:89090,96882",
+      "position": 169,
+      "reason": "猫の細い鳴き声を表す仮名の字種差。小さいIDのひらがなを代表にする",
+      "secondaryReason": "猫が細く鳴く声をかな・片仮名で表す同じ擬声語。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "もつ",
+    "representativeId": 5553,
+    "members": [
+      {
+        "id": 5553,
+        "word": "もつ",
+        "meaning": "食用にする動物の内臓。",
+        "level": 2,
+        "genre": "animal",
+        "asset": "assets/shiritori/wave8-word-5553.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 96586,
+        "word": "モツ",
+        "meaning": "食用にする動物の内臓。",
+        "level": 4,
+        "genre": "animal",
+        "asset": "assets/shiritori/general1219v-word-96586.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      5553,
+      96586
+    ],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:5553,96586",
+      "position": 179,
+      "reason": "動物の内臓を使う食材。芸人を指す既存行32056は対象外",
+      "secondaryReason": "食用の動物の内臓という同じ食材で、表記だけが異なる。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "げんど",
+    "representativeId": 11894,
+    "members": [
+      {
+        "id": 11894,
+        "word": "限度",
+        "meaning": "これ以上はできない、または超えてはいけないという境目。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion1024g-word-11894.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 93130,
+        "word": "げんど",
+        "meaning": "それ以上は進めないとする範囲や境目。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:11894,93130",
+      "position": 400,
+      "reason": "超えられない境目を指す抽象名詞。表現が違っても同じ限度",
+      "secondaryReason": "できることや許されることの上限・境目を指す同じ語義。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ほんき",
+    "representativeId": 7401,
+    "members": [
+      {
+        "id": 7401,
+        "word": "本気",
+        "meaning": "ふざけずに、まじめに する 気もち。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/expansion512-oct14-v2-word-7401.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 93644,
+        "word": "ほんき",
+        "meaning": "ふざけたりせず、しんけんにかんがえているようす。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general1218i-word-93644.png",
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [
+      7401,
+      93644
+    ],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:7401,93644",
+      "position": 158,
+      "reason": "真剣に取り組む心や様子の説明で、使い方の基本は共通",
+      "secondaryReason": "ふざけず真剣に取り組もうとする気持ちを、かな側は様子として説明している。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "おんど",
+    "representativeId": 985,
+    "members": [
+      {
+        "id": 985,
+        "word": "温度",
+        "meaning": "水や空気などが、どれくらいあたたかいか、冷たいかを表すもの。温度計ではかる。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/wave7-word-985.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 92941,
+        "word": "おんど",
+        "meaning": "どれくらいあついかさむいか",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:985,92941",
+      "position": 303,
+      "reason": "物事の熱さ・冷たさの程度。体感的なかな側と測定を添える漢字側の説明を保持",
+      "secondaryReason": "物の温かさや冷たさの程度をいう。かな側は体感的な語で表し、漢字側は温度計による測定も添える。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "こごえ",
+    "representativeId": 6262,
+    "members": [
+      {
+        "id": 6262,
+        "word": "小声",
+        "meaning": "ちいさな こえ。",
+        "level": 1,
+        "genre": "other",
+        "asset": "assets/shiritori/wave9-word-6262.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 93161,
+        "word": "こごえ",
+        "meaning": "そばのひとにだけきこえるような、ちいさなこえ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:6262,93161",
+      "position": 414,
+      "reason": "声の小ささという同じ特徴。聞こえる距離は説明の具体例",
+      "secondaryReason": "音量を抑えた声で一致する。近くの人にしか聞こえないのは小ささの程度を描く例。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "あきかぜ",
+    "representativeId": 6402,
+    "members": [
+      {
+        "id": 6402,
+        "word": "秋風",
+        "meaning": "秋に吹く風。",
+        "level": 2,
+        "genre": "other",
+        "asset": "assets/shiritori/wave9-word-6402.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 93750,
+        "word": "あきかぜ",
+        "meaning": "秋に吹く風。夏よりも、涼しく感じられる。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:6402,93750",
+      "position": 204,
+      "reason": "秋に吹く風という一致。涼しさは片側の補足",
+      "secondaryReason": "両方が秋に吹く風。夏より涼しいのは季節の特徴を補足する。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "かくとくめんえき",
+    "representativeId": 39598,
+    "members": [
+      {
+        "id": 39598,
+        "word": "獲得免疫",
+        "meaning": "外部から侵入した異物を特異的に排除する免疫。",
+        "level": 5,
+        "genre": "biology",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 113455,
+        "word": "かくとくめんえき",
+        "meaning": "外部から侵入した異物を特異的に排除する免疫。",
+        "level": 4,
+        "genre": "biology",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:39598,113455",
+      "position": 1874,
+      "reason": "特異的に異物へ反応する獲得免疫。台帳の免疫記憶の根拠と矛盾しない",
+      "secondaryReason": "抗原に特異的に反応し、免疫記憶を形成しうる適応免疫を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "かんそうぶん",
+    "representativeId": 41884,
+    "members": [
+      {
+        "id": 41884,
+        "word": "感想文",
+        "meaning": "本などを読んで感じたことや思ったことを書いた文書。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 109128,
+        "word": "かんそうぶん",
+        "meaning": "本などを読んで感じたことや思ったことを書いた文書。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:41884,109128",
+      "position": 2056,
+      "reason": "体験や読書で感じたことを書く文という同じ課題形式",
+      "secondaryReason": "読んだり体験したりしたことについて感じた内容を記した文。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "あるごどんこう",
+    "representativeId": 36949,
+    "members": [
+      {
+        "id": 36949,
+        "word": "アルゴドン鉱",
+        "meaning": "銅とヒ素からできた鉱物で、銀白色をしています。",
+        "level": 5,
+        "genre": "earthScience",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 111295,
+        "word": "アルゴドンこう",
+        "meaning": "銅とヒ素からできた鉱物で、銀白色をしています。",
+        "level": 4,
+        "genre": "earthScience",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:36949,111295",
+      "position": 1377,
+      "reason": "同じ銅とヒ素の鉱物を指し、鉱だけを仮名化した形",
+      "secondaryReason": "鉱をかなにした表記で、銅のヒ化鉱物アルゴドン鉱を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "せんしょくぶんたい",
+    "representativeId": 39642,
+    "members": [
+      {
+        "id": 39642,
+        "word": "染色分体",
+        "meaning": "DNA複製後の染色体を構成する二本のそれぞれ。姉妹染色分体は分裂の際に分かれる。",
+        "level": 5,
+        "genre": "biology",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 115166,
+        "word": "せんしょくぶんたい",
+        "meaning": "DNA複製後の染色体を構成する二本のそれぞれ。姉妹染色分体は分裂の際に分かれる。",
+        "level": 4,
+        "genre": "biology",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:39642,115166",
+      "position": 2990,
+      "reason": "DNA複製後の染色体をつくる二本のうち一本を指す同一用語",
+      "secondaryReason": "DNA複製後の染色体を構成する二本のうちの一本。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ぞくせいさよう",
+    "representativeId": 37287,
+    "members": [
+      {
+        "id": 37287,
+        "word": "続成作用",
+        "meaning": "堆積物が固結して堆積岩になるまでの化学的、物理的な変化により安定した状態になる一連の作用。",
+        "level": 5,
+        "genre": "earthScience",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 112400,
+        "word": "ぞくせいさよう",
+        "meaning": "堆積物が固結して堆積岩になるまでの化学的、物理的な変化により安定した状態になる一連の作用。",
+        "level": 4,
+        "genre": "earthScience",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:37287,112400",
+      "position": 3150,
+      "reason": "堆積物から堆積岩になる間の変化を指す同じ地質学用語",
+      "secondaryReason": "堆積物が堆積岩へ変化する際の物理・化学作用。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ひんし",
+    "representativeId": 67276,
+    "members": [
+      {
+        "id": 67276,
+        "word": "品詞",
+        "meaning": "文法的な文脈にその機能を反映させることを目的とする、単語の伝統的な種類のひとつ。",
+        "level": 4,
+        "genre": "other",
+        "asset": "assets/shiritori/general01-word-67276.png",
+        "sourceStatus": null
+      },
+      {
+        "id": 101638,
+        "word": "ひんし",
+        "meaning": "文法的な文脈にその機能を反映させることを目的とする、単語の伝統的な種類のひとつ。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:67276,101638",
+      "position": 680,
+      "reason": "文での働きによる語の分類を指す。片側だけに画像がある",
+      "secondaryReason": "文法上の働きに基づく単語の区分を指す。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "せいじてつがく",
+    "representativeId": 40078,
+    "members": [
+      {
+        "id": 40078,
+        "word": "政治哲学",
+        "meaning": "政治権力や自由や正義などの原理を考える哲学の分野。",
+        "level": 5,
+        "genre": "society",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 112294,
+        "word": "せいじてつがく",
+        "meaning": "政治権力や自由や正義などの原理を考える哲学の分野。",
+        "level": 4,
+        "genre": "society",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:40078,112294",
+      "position": 2870,
+      "reason": "政治権力や自由、正義を扱う同じ哲学分野",
+      "secondaryReason": "政治権力や自由、正義などを扱う哲学分野。",
+      "sources": []
+    }
+  },
+  {
+    "reading": "ぜんこくしゅんじけいほうしすてむ",
+    "representativeId": 42763,
+    "members": [
+      {
+        "id": 42763,
+        "word": "全国瞬時警報システム",
+        "meaning": "Jアラート。ミサイルや地震など時間的余裕のない事態に関する情報を国から住民へ伝えるシステム。",
+        "level": 5,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": null
+      },
+      {
+        "id": 116697,
+        "word": "ぜんこくしゅんじけいほうシステム",
+        "meaning": "Jアラート。ミサイルや地震など時間的余裕のない事態に関する情報を国から住民へ伝えるシステム。",
+        "level": 4,
+        "genre": "other",
+        "asset": null,
+        "sourceStatus": "source-checked-provisional"
+      }
+    ],
+    "comparisonIds": [],
+    "displayOnly": true,
+    "detailOnly": true,
+    "reviewBasis": "same-reading-reviewed-paraphrase",
+    "checkedAt": "2026-12-20",
+    "review": {
+      "unitId": "F:42763,116697",
+      "position": 3037,
+      "reason": "Jアラートとして特定できる同じ国の警報システム。漢字部分をかなにした表記",
+      "secondaryReason": "国の緊急情報を速やかに住民へ伝えるJアラート。",
+      "sources": []
+    }
   }
 ];
 if (typeof module !== 'undefined') module.exports = reviewedSpellingGroups;

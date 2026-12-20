@@ -63,15 +63,16 @@
     return {displayPictureIndex, comparisonIndices};
   }
 
-  function editorialDecisions(row) {
+  function editorialDecisions(row, detailOnly = false) {
     return (groupsByReading.get(variantReading(row.reading)) || []).flatMap(group => {
+      if (Boolean(group.detailOnly) !== detailOnly || (detailOnly && group.reading !== row.reading)) return [];
       const indices = [];
       const indexById = new Map();
       const displayOnly = group.displayOnly === true;
       const definitionReview = group.reviewBasis === 'same-reading-identical-definition';
       const paraphraseReview = group.reviewBasis === 'same-reading-reviewed-paraphrase';
       const explicitMetadata = group.comparisonIds !== undefined;
-      const comparisonIds = displayOnly ? [] : group.comparisonIds ?? group.members.map(member => member.id);
+      const comparisonIds = displayOnly && !detailOnly ? [] : group.comparisonIds ?? group.members.map(member => member.id);
       let representative;
       for (const member of group.members) {
         const matches = row.words.flatMap((word, i) => {
@@ -102,7 +103,8 @@
       }
       if (representative === undefined || indices.length < 2) return [];
       indices.sort((a, b) => a - b);
-      return [{indices, representative: displayOnly ? indices[0] : representative, reason: 'editorial-spelling',
+      return [{indices, representative: displayOnly && !detailOnly ? indices[0] : representative,
+        reason: 'editorial-spelling', ...(detailOnly ? {detailOnly: true} : {}),
         ...reviewedPictures(row, group.members, indexById, comparisonIds)}];
     });
   }
@@ -234,13 +236,28 @@
       : decision);
   }
 
+  function applyDetailOnlyReview(row, active, eligible) {
+    const proposed = editorialDecisions(row, true);
+    if (proposed.length !== 1) return active;
+    const [decision] = proposed;
+    const members = new Set(decision.indices);
+    if (eligible && decision.indices.some(i => !eligible.includes(i))) return active;
+
+    const overlaps = active.filter(group => group.indices.some(i => members.has(i)));
+    if (overlaps.some(group => group.reason === 'editorial-spelling' || group.reason === 'reviewed-spelling'
+        || group.indices.some(i => !members.has(i)))) return active;
+    return [...active.filter(group => !overlaps.includes(group)), decision];
+  }
+
   function collapseDetailVariants(row, eligible) {
     return collapseVariants(row, eligible, true);
   }
 
   function collapseVariants(row, eligible, detail = false) {
     const active = variantDecisions(row).filter(g => g.representative !== undefined);
-    const groups = detail && row?.words && !row._indexOnly ? reviewedDetailDecisions(row, active, eligible) : active;
+    const groups = detail && row?.words && !row._indexOnly
+      ? applyDetailOnlyReview(row, reviewedDetailDecisions(row, active, eligible), eligible)
+      : active;
     if (!groups.length && !eligible) return row;
     const allowed = new Set(eligible || row.words.map((_, i) => i));
     const choices = new Map();
@@ -263,7 +280,7 @@
       if (group.reason === 'editorial-spelling' || group.reason === 'reviewed-spelling') {
         const comparison = group.comparisonIndices ?? group.indices;
         const primary = group.displayPictureIndex ?? chosen;
-        const pictures = comparison.includes(chosen) && comparison.includes(primary)
+        const pictures = (group.detailOnly || comparison.includes(chosen)) && comparison.includes(primary)
           ? [primary, ...comparison.filter(i => i !== primary)].map(i => row.imagequeries[i])
           : [];
         if (pictures.length === 2 && pictures.every(q => q?.mode === 'asset' && q.asset && q.credit === imageCredit)
@@ -316,6 +333,8 @@
       .sort((a,b)=>rank(a.row.reading)-rank(b.row.reading)||(a.row.level>level)-(b.row.level>level)||a.row.level-b.row.level||a.row.reading.localeCompare(b.row.reading,'ja'))
       .slice(0,3).map(x=>x.row);
   }
-  root.ShiritoriVocabulary={categories,category,isNamedSense,namedAt,variantDecisions,collapseVariants,collapseDetailVariants,hasReviewedDetailExtension:reading=>Boolean(reviewedDetailGroup(reading)),preferGeneral,namedOnly,compareGeneral,project:(row,indices)=>preferGeneral(project(row,indices)),distance,suggestions};
+  root.ShiritoriVocabulary={categories,category,isNamedSense,namedAt,variantDecisions,collapseVariants,collapseDetailVariants,hasReviewedDetailExtension:reading=>Boolean(reviewedDetailGroup(reading) ||
+    (typeof reading === 'string' && (groupsByReading.get(variantReading(reading)) || [])
+      .some(group => group.detailOnly && group.reading === reading))),preferGeneral,namedOnly,compareGeneral,project:(row,indices)=>preferGeneral(project(row,indices)),distance,suggestions};
   if(typeof module!=='undefined')module.exports=root.ShiritoriVocabulary;
 })(typeof window==='undefined'?globalThis:window);
