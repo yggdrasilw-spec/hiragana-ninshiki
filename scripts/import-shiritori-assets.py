@@ -154,7 +154,17 @@ for batch_path in args.batches:
                 raise ValueError(f"Invalid generation date: {date}")
             scene = item["scene"]
             credit = item.get('credit') or 'AI生成イラスト'
-            if credit not in ('AI生成イラスト', 'プログラム生成図', '独自文字カード（外部検索なし）'):
+            source_url = item.get('sourceUrl', '')
+            portrait_credit = '国立国会図書館「近代日本人の肖像」（縮小・氏名と出典を付記）'
+            if credit == portrait_credit:
+                pinned = approval.by_file.get(filename) if approval is not None else None
+                cited = pinned[1].get('portraitSource') if pinned else None
+                if (not cited or cited.get('word') != row['word'] or cited.get('id') != row_id
+                        or cited.get('credit') != credit or cited.get('page') != source_url
+                        or cited.get('rights') != 'https://www.ndl.go.jp/portrait/about'
+                        or not re.fullmatch(r'https://www[.]ndl[.]go[.]jp/portrait/datas/[0-9]+', source_url)):
+                    raise ValueError('Portrait attribution differs from the pinned source: ' + filename)
+            elif source_url or credit not in ('AI生成イラスト', 'プログラム生成図', '独自文字カード（外部検索なし）'):
                 raise ValueError('Invalid generation credit: ' + filename)
             tile = int(item["tileIndex"])
             if tile < 1:
@@ -188,6 +198,7 @@ for batch_path in args.batches:
             pending.append((row, asset_path, {
                 "reading": key[0], "word": key[1], "meaning": row["meaning"],
                 "file": filename, "mode": "asset", "credit": credit,
+                **({"sourceUrl": source_url} if source_url else {}),
                 "prompt": item.get("prompt") or f"Children's picture-book contact sheet, tile {tile}: {scene}. Warm watercolor style, no text, no watermark.",
                 "review": review_text, "status": "reviewed",
                 "generatedAt": date, "sourceSheet": sheet, "tileIndex": tile,
@@ -198,7 +209,8 @@ for batch_path in args.batches:
                     "id": row_id,
                     "originalId": original_ids[row_id - 1] if row_id <= len(original_ids) else None,
                     "reading": key[0], "word": key[1], "meaning": row["meaning"],
-                    "reuseReason": "語義に合わせて新規生成した専用画像。",
+                    "reuseReason": ("確認済みの原典肖像を語義に割り当てた専用画像。" if source_url
+                                    else "語義に合わせて新規生成した専用画像。"),
                     "sourceReview": review_text,
                 }],
             }))
