@@ -12,6 +12,7 @@ import json
 import re
 import hashlib
 import importlib.util
+import math
 import os
 from pathlib import Path
 from shiritori_history import write_history
@@ -217,16 +218,53 @@ for batch_path in args.batches:
 if approval is not None and seen_files != set(approval.by_file):
     raise ValueError("Registration must contain exactly the pinned approved tiles")
 if approval is not None and pending:
-    used_meanings = {sense_key(row)[1] for row in rows if row["image_asset"]}
-    for asset in manifest["assets"]:
-        for entry in (asset, *asset.get("aliases", [])):
-            if entry.get("reading") and entry.get("meaning"):
-                used_meanings.add(sense_key(entry)[1])
-    for row, _, _ in pending:
-        meaning = sense_key(row)[1]
-        if meaning in used_meanings:
-            raise ValueError(f"Approved sense duplicates an existing image or another approval: {row['word']}")
-        used_meanings.add(meaning)
+    # Different named cities can share a dictionary gloss such as
+    # "フランスの都市。". Only independently sourced cities may share it.
+    existing = [row for row in rows if row["image_asset"]]
+    existing.extend(entry for asset in manifest["assets"]
+                    for entry in (asset, *asset.get("aliases", []))
+                    if entry.get("reading") and entry.get("meaning"))
+    used_meanings = {}
+    used_names = {entry["word"] for entry in existing if entry.get("word")}
+    used_sources = {asset.get("geographySource", {}).get("sourceId")
+                    for asset in manifest["assets"]}
+    for entry in existing:
+        reading, meaning = sense_key(entry)
+        used_meanings.setdefault(meaning, set()).add(reading)
+    for row, _, asset in pending:
+        reading, meaning = sense_key(row)
+        used_readings = used_meanings.setdefault(meaning, set())
+        item = approval.by_file[asset["file"]][1]
+        place = item.get("geographySource", {})
+        fact = place.get("factEvidence", {})
+        point = place.get("coordinates", {})
+        source_id = place.get("sourceId", "")
+        if used_readings:
+            city_source = ("https://raw.githubusercontent.com/nvkelso/natural-earth-vector/"
+                           "v5.1.2/geojson/ne_10m_populated_places.geojson")
+            latitude, longitude = point.get("latitude"), point.get("longitude")
+            distinct_city = (
+                reading not in used_readings and row["word"] not in used_names
+                and re.fullmatch(r"[^、。]+の都市。", meaning)
+                and place.get("sourceUrl") == place.get("verificationSource") == city_source
+                and re.fullmatch(r"naturalearth:[1-9][0-9]*", source_id)
+                and source_id not in used_sources
+                and fact.get("label") == row["word"] and fact.get("license") == "Public Domain"
+                and fact.get("dictionaryCountry") == meaning.removesuffix("の都市。")
+                and fact.get("countryCode") and isinstance(latitude, (int, float))
+                and isinstance(longitude, (int, float))
+                and math.isfinite(latitude) and math.isfinite(longitude)
+                and -84 <= latitude <= 84 and -180 <= longitude <= 180
+            )
+            if not distinct_city:
+                raise ValueError(f"Approved sense duplicates an existing image or another approval: {row['word']}")
+        if place:
+            if source_id in used_sources:
+                raise ValueError(f"Approved map repeats an existing source entity: {row['word']}")
+            asset["geographySource"] = place
+            used_sources.add(source_id)
+        used_readings.add(reading)
+        used_names.add(row["word"])
 if pending:
     policy = ImagePlan(root, rows, manifest, reserve_display_only=approval is not None)
     decisions = policy.decisions(asset["aliases"][0]["id"] for _, _, asset in pending)
