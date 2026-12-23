@@ -217,17 +217,43 @@ for batch_path in args.batches:
             }))
 if approval is not None and seen_files != set(approval.by_file):
     raise ValueError("Registration must contain exactly the pinned approved tiles")
+def verified_timeline_identity(row, biography):
+    source_id = biography.get("sourceId", "")
+    source_url = "https://www.wikidata.org/wiki/" + source_id
+    evidence = biography.get("factEvidence", {})
+    revision = evidence.get("revision")
+    death = biography.get("death")
+    if (not re.fullmatch(r"Q[1-9][0-9]*", source_id)
+            or biography.get("sourceUrl") != source_url
+            or type(revision) is not int or revision <= 0
+            or biography.get("verificationSource") != f"{source_url}?oldid={revision}"
+            or evidence.get("label") != row["word"]
+            or type(death) is not int or not 100 <= death <= 9999
+            or evidence.get("death", {}).get("year") != death):
+        return False
+    birth = biography.get("birth")
+    if birth is not None:
+        return (evidence.get("verified") is True and type(birth) is int
+                and 100 <= birth < death and evidence.get("birth", {}).get("year") == birth)
+    return (evidence.get("human") is True and evidence.get("deathYearVerified") is True
+            and isinstance(evidence.get("deathSnapshotRecord"), str)
+            and evidence["deathSnapshotRecord"].startswith(f"{death:04d}-")
+            and bool(re.fullmatch(r"[0-9a-f]{64}", evidence.get("dictionarySourceSha256", ""))))
+
+
 if approval is not None and pending:
-    # Different named cities can share a dictionary gloss such as
-    # "フランスの都市。". Only independently sourced cities may share it.
+    # Named places and people can share a gloss while referring to distinct entities.
+    # In that case the approval must identify the depicted entity with source data.
     existing = [row for row in rows if row["image_asset"]]
     existing.extend(entry for asset in manifest["assets"]
                     for entry in (asset, *asset.get("aliases", []))
                     if entry.get("reading") and entry.get("meaning"))
     used_meanings = {}
     used_names = {entry["word"] for entry in existing if entry.get("word")}
-    used_sources = {asset.get("geographySource", {}).get("sourceId")
-                    for asset in manifest["assets"]}
+    used_sources = {source["sourceId"]
+                    for asset in manifest["assets"]
+                    for source in (asset.get("geographySource", {}), asset.get("biographySource", {}))
+                    if source.get("sourceId")}
     for entry in existing:
         reading, meaning = sense_key(entry)
         used_meanings.setdefault(meaning, set()).add(reading)
@@ -236,6 +262,7 @@ if approval is not None and pending:
         used_readings = used_meanings.setdefault(meaning, set())
         item = approval.by_file[asset["file"]][1]
         place = item.get("geographySource", {})
+        biography = item.get("biographySource", {})
         fact = place.get("factEvidence", {})
         point = place.get("coordinates", {})
         source_id = place.get("sourceId", "")
@@ -256,13 +283,24 @@ if approval is not None and pending:
                 and math.isfinite(latitude) and math.isfinite(longitude)
                 and -84 <= latitude <= 84 and -180 <= longitude <= 180
             )
-            if not distinct_city:
+            distinct_person = (
+                reading not in used_readings and row["word"] not in used_names
+                and biography.get("sourceId") not in used_sources
+                and verified_timeline_identity(row, biography)
+            )
+            if not (distinct_city or distinct_person):
                 raise ValueError(f"Approved sense duplicates an existing image or another approval: {row['word']}")
         if place:
             if source_id in used_sources:
                 raise ValueError(f"Approved map repeats an existing source entity: {row['word']}")
             asset["geographySource"] = place
             used_sources.add(source_id)
+        if verified_timeline_identity(row, biography):
+            biography_id = biography["sourceId"]
+            if biography_id in used_sources:
+                raise ValueError(f"Repeated approved biography source: {row['word']}")
+            asset["biographySource"] = biography
+            used_sources.add(biography_id)
         used_readings.add(reading)
         used_names.add(row["word"])
 if pending:
