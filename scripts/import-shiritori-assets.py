@@ -227,11 +227,22 @@ def verified_timeline_identity(row, biography):
             or biography.get("sourceUrl") != source_url
             or type(revision) is not int or revision <= 0
             or biography.get("verificationSource") != f"{source_url}?oldid={revision}"
-            or evidence.get("label") != row["word"]
-            or type(death) is not int or not 100 <= death <= 9999
-            or evidence.get("death", {}).get("year") != death):
+            or evidence.get("label") != row["word"]):
         return False
     birth = biography.get("birth")
+    if death is None:
+        birth_evidence = evidence.get("birth", {})
+        return (
+            evidence.get("human") is True and type(birth) is int
+            and 100 <= birth <= 9999 and birth_evidence.get("year") == birth
+            and birth_evidence.get("precision", 0) >= 9 and bool(birth_evidence.get("sources"))
+            and row["meaning"].endswith(f"{birth}年生まれ。")
+            and re.fullmatch(r"https://ja\.wikipedia\.org/w/index\.php\?oldid=[1-9][0-9]*",
+                             biography.get("corroborationSource", "")) is not None
+            and re.fullmatch(r"[0-9a-f]{64}", evidence.get("dictionarySourceSha256", "")) is not None
+        )
+    if type(death) is not int or not 100 <= death <= 9999 or evidence.get("death", {}).get("year") != death:
+        return False
     if birth is not None:
         return (evidence.get("verified") is True and type(birth) is int
                 and 100 <= birth < death and evidence.get("birth", {}).get("year") == birth)
