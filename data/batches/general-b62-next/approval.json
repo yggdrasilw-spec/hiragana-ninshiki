@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "baseCommit": "119cec39099d8826d6bf9ccd3dc4d7f57eac1e60",
+  "dictionarySha256": "9c2a525c14977e90d4a5a62e19948f00748cbee43cdf4a59a6e94bfd49e37a33",
+  "approvedCount": 12,
+  "sheets": [
+    {
+      "sourceSheet": "sheets/general-b62-sheet-1027.png",
+      "source": "assets/shiritori/sheets/general-b62-sheet-1027.png",
+      "cropValidation": "data/batches/general-b62-next/sheet-1027.json",
+      "originalReport": "data/batches/general-b62-next/sheet-1027-v7.json",
+      "sourceSha256": "ccd884f6a39654500e2dd4f62084ca768e0ccc1dc7d8082d1c7a318e9aad3a2b",
+      "reportSha256": "33a9741682a3e7d4abcfb86ddd40318ff3eb5ce52d8f64638ea6780c6fb80195",
+      "originalReportSha256": "05db5225a68db9e6fdd021ac0e42cdac3ac732f7b016fa82ea798dff810b3502",
+      "localSource": "AppData/Local/OpenAI/shiritori-images/live/batch62-next-20261226/sheet-1027/source.png",
+      "localReport": "sonohoka/output/shiritori-image-api-bulk-20261226/recheck/verified-continuation-plan/import-proof-119cec39099d/sheet-1027.json",
+      "localOriginalReport": "sonohoka/output/shiritori-image-api-bulk-20261226/recheck/verified-continuation-plan/import-proof-119cec39099d/sheet-1027-v7.json",
+      "items": [
+        {
+          "tileIndex": 1,
+          "file": "general-b62-word-86399.png",
+          "cropBox": [
+            7,
+            7,
+            509,
+            509
+          ],
+          "sha256": "78c7db1d0dd3eadc1428c2c80ff72361f83d60b72bb395967a358cca7fb8499b",
+          "kind": "original",
+          "reading": "ふぁいばーぼーど",
+          "word": "ファイバーボード",
+          "meaning": "木片または削り片を樹脂で貼り合わせ堅いシートに圧縮した壁板。",
+          "id": 86399,
+          "decision": "pass",
+          "review": "圧縮した木質の板の表面と繊維の切断面が見える。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-next-20261226/sheet-1027/tiles/general-b62-word-86399.png",
+          "originalTileSha256": "78c7db1d0dd3eadc1428c2c80ff72361f83d60b72bb395967a358cca7fb8499b"
+        },
+        {
+          "tileIndex": 2,
+          "file": "general-b62-word-87244.png",
+          "cropBox": [
+            518,
+            7,
+            1018,
+            509
+          ],
+          "sha256": "528dc0deb40d7ab039181c7cfa37628f13d14d9c8aad1177ef30e7a1dc19cbed",
+          "kind": "original",
+          "reading": "ぴっくあっぷとらっく",
+          "word": "ピックアップトラック",
+          "meaning": "開放式で、サイドと尾板が低くなっている軽トラック。",
+          "id": 87244,
+          "decision": "pass",
+          "review": "低い側板と開いた尾板のある独立した荷台が見える。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-next-20261226/sheet-1027/tiles/general-b62-word-87244.png",
+          "originalTileSha256": "528dc0deb40d7ab039181c7cfa37628f13d14d9c8aad1177ef30e7a1dc19cbed"
+        },
+        {
+          "tileIndex": 3,
+          "file": "general-b62-word-125294.png",
+          "cropBox": [
+            1028,
+            7,
+            1528,
+            509
+          ],
+          "sha256": "66e9ebb36ac9e564bfc0167b0ba9aafe86a82f0dd139d5f940cfbecf1c472666",
+          "kind": "original",
+          "reading": "はり",
+          "word": "針",
+          "meaning": "時計などで、時こくや 数を さす 細い 部品。",
+          "id": 125294,
+          "decision": "pass",
+          "review": "時計の中心から伸びる長針と短針の形と位置が明瞭。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-next-20261226/sheet-1027/tiles/general-b62-word-125294.png",
+          "originalTileSha256": "66e9ebb36ac9e564bfc0167b0ba9aafe86a82f0dd139d5f940cfbecf1c472666"
+        },
+        {
+          "tileIndex": 4,
+          "file": "general-b62-word-71686.png",
+          "cropBox": [
+            1538,
+            7,
+            2041,
+            509
+          ],
+          "sha256": "491f745baa2e3603da281b6cad3329d45632c659812301a8fcbea8ccb6a66055",
+          "kind": "original",
+          "reading": "ふぉあぐら",
+          "word": "フォアグラ",
+          "meaning": "（コニャックに漬けた）ガチョウの肝臓とトリュフで作ったパテ。",
+          "id": 71686,
+          "decision": "pass",
+          "review": "パテの断面とトリュフの小片が見え、想定した料理の姿を示す。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-next-20261226/sheet-1027/tiles/general-b62-word-71686.png",
+          "originalTileSha256": "491f745baa2e3603da281b6cad3329d45632c659812301a8fcbea8ccb6a66055"
+        },
+        {
+          "tileIndex": 5,
+          "file": "general-b62-word-75942.png",
+          "cropBox": [
+            7,
+            516,
+            509,
+            1020
+          ],
+          "sha256": "0bd36759bcabfc9156683ea370c6bc5f3de6a66e7a93b07d91f8d1b357bbe294",
+          "kind": "original",
+          "reading": "りんと",
+          "word": "リント",
+          "meaning": "片面が毛羽立っている、綿またはリネンの布; 傷に包帯するのに用いる。",
+          "id": 75942,
+          "decision": "pass",
+          "review": "布をめくる手と毛羽立った面の拡大があり、包帯用布の特徴を確認できる。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-next-20261226/sheet-1027/tiles/general-b62-word-75942.png",
+          "originalTileSha256": "0bd36759bcabfc9156683ea370c6bc5f3de6a66e7a93b07d91f8d1b357bbe294"
+        },
+        {
+          "tileIndex": 9,
+          "file": "general-b62-word-125886.png",
+          "cropBox": [
+            7,
+            1029,
+            509,
+            1530
+          ],
+          "sha256": "b582fff0af8b1fbbcc0627aa85ec822100fb760c1fd5d6eaf66a0ae3c7f2595a",
+          "kind": "original",
+          "reading": "かっぷ",
+          "word": "カップ",
+          "meaning": "試合などで勝った人に贈られる、杯の形をした賞品。",
+          "id": 125886,
+          "decision": "pass",
+          "review": "両手付きの杯を表彰台に置き、試合の賞品だと分かる。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-next-20261226/sheet-1027/tiles/general-b62-word-125886.png",
+          "originalTileSha256": "b582fff0af8b1fbbcc0627aa85ec822100fb760c1fd5d6eaf66a0ae3c7f2595a"
+        },
+        {
+          "tileIndex": 10,
+          "file": "general-b62-word-34630.png",
+          "cropBox": [
+            518,
+            1029,
+            1018,
+            1530
+          ],
+          "sha256": "8c1d642aa47fbc2919f133829a68b0649e4c479de240980f816fbfc588f4baec",
+          "kind": "original",
+          "reading": "びこつ",
+          "word": "尾骨",
+          "meaning": "尾椎が成長して癒合してできた椎骨で骨盤を形成する。別名、尾骶骨、尾閭骨。",
+          "id": 34630,
+          "decision": "pass",
+          "review": "骨盤と仙骨を横から見せ、その下につながる尾骨を強調している。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-next-20261226/sheet-1027/tiles/general-b62-word-34630.png",
+          "originalTileSha256": "8c1d642aa47fbc2919f133829a68b0649e4c479de240980f816fbfc588f4baec"
+        },
+        {
+          "tileIndex": 11,
+          "file": "general-b62-word-35554.png",
+          "cropBox": [
+            1028,
+            1029,
+            1528,
+            1530
+          ],
+          "sha256": "d5209845af413932ff772d629e363c125528fceeb3f8f1bc2138fb38bf6078e3",
+          "kind": "original",
+          "reading": "しこつ",
+          "word": "趾骨",
+          "meaning": "足趾を形づくる骨。",
+          "id": 35554,
+          "decision": "pass",
+          "review": "中足骨と区別して五本の足指を構成する骨が強調されている。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-next-20261226/sheet-1027/tiles/general-b62-word-35554.png",
+          "originalTileSha256": "d5209845af413932ff772d629e363c125528fceeb3f8f1bc2138fb38bf6078e3"
+        },
+        {
+          "tileIndex": 12,
+          "file": "general-b62-word-127598.png",
+          "cropBox": [
+            1538,
+            1029,
+            2041,
+            1530
+          ],
+          "sha256": "204351df8c108cc858bd3cae1e90eba444621dcd60f8ef9ef116005a3bf6b7cc",
+          "kind": "original",
+          "reading": "つちぐも",
+          "word": "土蜘蛛",
+          "meaning": "土の中に細長い袋のような巣を作ってくらすクモの一種。",
+          "id": 127598,
+          "decision": "pass",
+          "review": "土の断面の袋状の巣と入口のクモを同じ場面で確認できる。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-next-20261226/sheet-1027/tiles/general-b62-word-127598.png",
+          "originalTileSha256": "204351df8c108cc858bd3cae1e90eba444621dcd60f8ef9ef116005a3bf6b7cc"
+        },
+        {
+          "tileIndex": 13,
+          "file": "general-b62-word-127728.png",
+          "cropBox": [
+            7,
+            1539,
+            509,
+            2041
+          ],
+          "sha256": "6de4cc606a4cd9c98a6b45f7195e4f378c9f5ce460855a277d29eb4b87c54fd7",
+          "kind": "original",
+          "reading": "あんかー",
+          "word": "アンカー",
+          "meaning": "設備などが動かないように、基礎や壁に埋め込んで固定する金具。",
+          "id": 127728,
+          "decision": "pass",
+          "review": "設備の脚をコンクリートに固定する金具が断面で見える。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-next-20261226/sheet-1027/tiles/general-b62-word-127728.png",
+          "originalTileSha256": "6de4cc606a4cd9c98a6b45f7195e4f378c9f5ce460855a277d29eb4b87c54fd7"
+        },
+        {
+          "tileIndex": 14,
+          "file": "general-b62-word-127771.png",
+          "cropBox": [
+            518,
+            1539,
+            1018,
+            2041
+          ],
+          "sha256": "f807530f479d7ada900ec28dcd20adf9781bfc4f0f8c40c33f7bccb427a9a938",
+          "kind": "original",
+          "reading": "おりかえし",
+          "word": "折り返し",
+          "meaning": "服のえりやそでなどを折り返した部分。",
+          "id": 127771,
+          "decision": "pass",
+          "review": "シャツの袖を折り返した布の重なりと折り目が明確。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-next-20261226/sheet-1027/tiles/general-b62-word-127771.png",
+          "originalTileSha256": "f807530f479d7ada900ec28dcd20adf9781bfc4f0f8c40c33f7bccb427a9a938"
+        },
+        {
+          "tileIndex": 15,
+          "file": "general-b62-word-128234.png",
+          "cropBox": [
+            1028,
+            1539,
+            1528,
+            2041
+          ],
+          "sha256": "f315406648dd9a9f0af9a4f81e4fa608aeab5aef1ed3311679415c90c92f189e",
+          "kind": "original",
+          "reading": "こーん",
+          "word": "コーン",
+          "meaning": "スピーカーの 中で ふるえて 音を 出す、すりばちの ような 形の ぶぶん。",
+          "id": 128234,
+          "decision": "pass",
+          "review": "スピーカーの枠に囲まれたすり鉢状の振動板が中心に見える。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-next-20261226/sheet-1027/tiles/general-b62-word-128234.png",
+          "originalTileSha256": "f315406648dd9a9f0af9a4f81e4fa608aeab5aef1ed3311679415c90c92f189e"
+        }
+      ]
+    }
+  ]
+}
