@@ -280,14 +280,34 @@ if approval is not None and pending:
         if used_readings:
             city_source = ("https://raw.githubusercontent.com/nvkelso/natural-earth-vector/"
                            "v5.1.2/geojson/ne_10m_populated_places.geojson")
+            natural_earth = (
+                place.get("sourceUrl") == place.get("verificationSource") == city_source
+                and re.fullmatch(r"naturalearth:[1-9][0-9]*", source_id)
+                and fact.get("license") == "Public Domain"
+            )
+            geonames_id = re.fullmatch(r"geonames:([1-9][0-9]*)", source_id)
+            coordinate_record = fact.get("sourceRecord", {})
+            geonames = (
+                geonames_id
+                and place.get("sourceUrl") == place.get("verificationSource")
+                == f"https://www.geonames.org/{geonames_id[1]}"
+                and place.get("sourceSnapshot") in {"cities500.zip", "cities15000.zip"}
+                and fact.get("license") == "CC BY 4.0"
+                and fact.get("licenseUrl") == "https://creativecommons.org/licenses/by/4.0/"
+                and fact.get("author") == "GeoNames"
+                and re.fullmatch(r"[A-Z]{2}", fact.get("countryCode", ""))
+                and re.fullmatch(r"[0-9a-f]{64}", fact.get("citySourceSha256", ""))
+                and re.fullmatch(r"[0-9a-f]{64}", fact.get("countrySourceSha256", ""))
+                and coordinate_record.get("id") == geonames_id[1]
+                and coordinate_record.get("coordinates") == point
+            )
             latitude, longitude = point.get("latitude"), point.get("longitude")
             distinct_city = (
                 reading not in used_readings and row["word"] not in used_names
                 and re.fullmatch(r"[^、。]+の都市。", meaning)
-                and place.get("sourceUrl") == place.get("verificationSource") == city_source
-                and re.fullmatch(r"naturalearth:[1-9][0-9]*", source_id)
+                and (natural_earth or geonames)
                 and source_id not in used_sources
-                and fact.get("label") == row["word"] and fact.get("license") == "Public Domain"
+                and fact.get("label") == row["word"]
                 and fact.get("dictionaryCountry") == meaning.removesuffix("の都市。")
                 and fact.get("countryCode") and isinstance(latitude, (int, float))
                 and isinstance(longitude, (int, float))
