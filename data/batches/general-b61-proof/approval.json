@@ -1,0 +1,602 @@
+{
+  "version": 1,
+  "baseCommit": "f5759daa7629d5323c42e113c5ded7ff48a772cb",
+  "dictionarySha256": "54e6a65274403feb872b515e38c0585accee909b35297c9800beb866398c51d6",
+  "approvedCount": 10,
+  "sheets": [
+    {
+      "sourceSheet": "sheets/general-b61-sheet-1017.png",
+      "source": "assets/shiritori/sheets/general-b61-sheet-1017.png",
+      "cropValidation": "data/batches/general-b61-proof/sheet-1017.json",
+      "originalReport": "data/batches/general-b61-proof/sheet-1017-v7.json",
+      "sourceSha256": "f04f4328962a8703f0996c85e087521490cb37b238c42d01fb22591efc21c2f2",
+      "reportSha256": "7108187020677c651c51cdfd2f48f2eab66218b9a4c95bd23a9576db9ab18667",
+      "originalReportSha256": "ada6418b6c0c78310e57cc021de002dd974856e8bb814ee77825cb70e5063de3",
+      "localSource": "shiritori-general512bf-batch61/sheet-1017/source.png",
+      "localReport": "shiritori-general512bf-batch61/release-proof/sheet-1017.json",
+      "localOriginalReport": "shiritori-general512bf-batch61/sheet-1017/crop.json",
+      "items": [
+        {
+          "tileIndex": 5,
+          "file": "general-b61-word-18919.png",
+          "cropBox": [
+            8,
+            518,
+            510,
+            1020
+          ],
+          "sha256": "04eaebb2d7c75d851f85e3176a0ec5999681af9e0bf0a33e01b031e92c702d5b",
+          "kind": "original",
+          "id": 18919,
+          "reading": "なんきん",
+          "word": "南京",
+          "meaning": "中国の江蘇省の省都。かつて都が置かれた都市。",
+          "decision": "pass",
+          "review": "保存済みの都市名、国、座標と台帳の語義を照合。独自の位置地図の描画を検証。",
+          "localAsset": "shiritori-general512bf-batch61/sheet-1017/tiles/general-b61-word-18919.png",
+          "originalTileSha256": "04eaebb2d7c75d851f85e3176a0ec5999681af9e0bf0a33e01b031e92c702d5b",
+          "geographySource": {
+            "coordinates": {
+              "latitude": 32.06167,
+              "longitude": 118.77778,
+              "precision": 0.01
+            },
+            "factEvidence": {
+              "label": "南京",
+              "checkedFacts": "中国の江蘇省の省都。かつて都が置かれた都市。",
+              "countryCode": "CN",
+              "countryLabel": "中国",
+              "sourceRecord": {
+                "id": "1799962",
+                "name": "Nanjing",
+                "verifiedAlias": "南京",
+                "feature": "PPLA",
+                "coordinates": {
+                  "latitude": 32.06167,
+                  "longitude": 118.77778,
+                  "precision": 0.01
+                }
+              },
+              "citySourceSha256": "3c01dff23e1c27a25f31c4ce42d70b82bfbee810d393a019c135532c6a47b57a",
+              "countrySourceSha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+              "author": "GeoNames",
+              "modifications": "代表座標を独自の教育用地図に作図",
+              "dictionaryCountry": "中国"
+            },
+            "sourceUrl": "https://www.geonames.org/1799962",
+            "sourceId": "geonames:1799962",
+            "sourceSnapshot": "cities500.zip",
+            "verificationSource": "https://www.geonames.org/1799962",
+            "mapSource": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_land.geojson",
+            "mapRights": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "mapSha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+          }
+        },
+        {
+          "tileIndex": 6,
+          "file": "general-b61-word-18920.png",
+          "cropBox": [
+            518,
+            518,
+            1020,
+            1020
+          ],
+          "sha256": "dfc7faaa98f9c6bea398a892a8e2eef7966c33b236eae687156d4b4adef45723",
+          "kind": "original",
+          "id": 18920,
+          "reading": "こうしゅう",
+          "word": "杭州",
+          "meaning": "中国の浙江省の省都。西湖などで知られる。",
+          "decision": "pass",
+          "review": "保存済みの都市名、国、座標と台帳の語義を照合。独自の位置地図の描画を検証。",
+          "localAsset": "shiritori-general512bf-batch61/sheet-1017/tiles/general-b61-word-18920.png",
+          "originalTileSha256": "dfc7faaa98f9c6bea398a892a8e2eef7966c33b236eae687156d4b4adef45723",
+          "geographySource": {
+            "coordinates": {
+              "latitude": 30.29365,
+              "longitude": 120.16142,
+              "precision": 0.01
+            },
+            "factEvidence": {
+              "label": "杭州",
+              "checkedFacts": "中国の浙江省の省都。西湖などで知られる。",
+              "countryCode": "CN",
+              "countryLabel": "中国",
+              "sourceRecord": {
+                "id": "1808926",
+                "name": "Hangzhou",
+                "verifiedAlias": "杭州",
+                "feature": "PPLA",
+                "coordinates": {
+                  "latitude": 30.29365,
+                  "longitude": 120.16142,
+                  "precision": 0.01
+                }
+              },
+              "citySourceSha256": "3c01dff23e1c27a25f31c4ce42d70b82bfbee810d393a019c135532c6a47b57a",
+              "countrySourceSha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+              "author": "GeoNames",
+              "modifications": "代表座標を独自の教育用地図に作図",
+              "dictionaryCountry": "中国"
+            },
+            "sourceUrl": "https://www.geonames.org/1808926",
+            "sourceId": "geonames:1808926",
+            "sourceSnapshot": "cities500.zip",
+            "verificationSource": "https://www.geonames.org/1808926",
+            "mapSource": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_land.geojson",
+            "mapRights": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "mapSha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+          }
+        },
+        {
+          "tileIndex": 7,
+          "file": "general-b61-word-18924.png",
+          "cropBox": [
+            1028,
+            518,
+            1530,
+            1020
+          ],
+          "sha256": "319d7d3fd48e0ba66314a14b4c342f8f514e05ab5e98a0230342d4a69bb68902",
+          "kind": "original",
+          "id": 18924,
+          "reading": "せいと",
+          "word": "成都",
+          "meaning": "中国の四川省の省都。",
+          "decision": "pass",
+          "review": "保存済みの都市名、国、座標と台帳の語義を照合。独自の位置地図の描画を検証。",
+          "localAsset": "shiritori-general512bf-batch61/sheet-1017/tiles/general-b61-word-18924.png",
+          "originalTileSha256": "319d7d3fd48e0ba66314a14b4c342f8f514e05ab5e98a0230342d4a69bb68902",
+          "geographySource": {
+            "coordinates": {
+              "latitude": 30.66667,
+              "longitude": 104.06667,
+              "precision": 0.01
+            },
+            "factEvidence": {
+              "label": "成都",
+              "checkedFacts": "中国の四川省の省都。",
+              "countryCode": "CN",
+              "countryLabel": "中国",
+              "sourceRecord": {
+                "id": "1815286",
+                "name": "Chengdu",
+                "verifiedAlias": "成都",
+                "feature": "PPLA",
+                "coordinates": {
+                  "latitude": 30.66667,
+                  "longitude": 104.06667,
+                  "precision": 0.01
+                }
+              },
+              "citySourceSha256": "3c01dff23e1c27a25f31c4ce42d70b82bfbee810d393a019c135532c6a47b57a",
+              "countrySourceSha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+              "author": "GeoNames",
+              "modifications": "代表座標を独自の教育用地図に作図",
+              "dictionaryCountry": "中国"
+            },
+            "sourceUrl": "https://www.geonames.org/1815286",
+            "sourceId": "geonames:1815286",
+            "sourceSnapshot": "cities500.zip",
+            "verificationSource": "https://www.geonames.org/1815286",
+            "mapSource": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_land.geojson",
+            "mapRights": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "mapSha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+          }
+        },
+        {
+          "tileIndex": 8,
+          "file": "general-b61-word-18930.png",
+          "cropBox": [
+            1538,
+            518,
+            2040,
+            1020
+          ],
+          "sha256": "4d0753aaf284fd8ce196a8f6ae43eb3097d9a10691a8f2270b8991e9fa78ac02",
+          "kind": "original",
+          "id": 18930,
+          "reading": "ちょうさ",
+          "word": "長沙",
+          "meaning": "中国の湖南省の省都。",
+          "decision": "pass",
+          "review": "保存済みの都市名、国、座標と台帳の語義を照合。独自の位置地図の描画を検証。",
+          "localAsset": "shiritori-general512bf-batch61/sheet-1017/tiles/general-b61-word-18930.png",
+          "originalTileSha256": "4d0753aaf284fd8ce196a8f6ae43eb3097d9a10691a8f2270b8991e9fa78ac02",
+          "geographySource": {
+            "coordinates": {
+              "latitude": 28.19874,
+              "longitude": 112.97087,
+              "precision": 0.01
+            },
+            "factEvidence": {
+              "label": "長沙",
+              "checkedFacts": "中国の湖南省の省都。",
+              "countryCode": "CN",
+              "countryLabel": "中国",
+              "sourceRecord": {
+                "id": "1815577",
+                "name": "Changsha",
+                "verifiedAlias": "长沙",
+                "feature": "PPLA",
+                "coordinates": {
+                  "latitude": 28.19874,
+                  "longitude": 112.97087,
+                  "precision": 0.01
+                }
+              },
+              "citySourceSha256": "3c01dff23e1c27a25f31c4ce42d70b82bfbee810d393a019c135532c6a47b57a",
+              "countrySourceSha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+              "author": "GeoNames",
+              "modifications": "代表座標を独自の教育用地図に作図",
+              "dictionaryCountry": "中国"
+            },
+            "sourceUrl": "https://www.geonames.org/1815577",
+            "sourceId": "geonames:1815577",
+            "sourceSnapshot": "cities500.zip",
+            "verificationSource": "https://www.geonames.org/1815577",
+            "mapSource": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_land.geojson",
+            "mapRights": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "mapSha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+          }
+        },
+        {
+          "tileIndex": 9,
+          "file": "general-b61-word-18931.png",
+          "cropBox": [
+            8,
+            1028,
+            510,
+            1530
+          ],
+          "sha256": "f4ff304d5a8cf2bf31746e7a5e05930487451a9b778090282fb847c8cc40a1b6",
+          "kind": "original",
+          "id": 18931,
+          "reading": "あもい",
+          "word": "厦門",
+          "meaning": "中国の福建省の港湾都市。",
+          "decision": "pass",
+          "review": "保存済みの都市名、国、座標と台帳の語義を照合。独自の位置地図の描画を検証。",
+          "localAsset": "shiritori-general512bf-batch61/sheet-1017/tiles/general-b61-word-18931.png",
+          "originalTileSha256": "f4ff304d5a8cf2bf31746e7a5e05930487451a9b778090282fb847c8cc40a1b6",
+          "geographySource": {
+            "coordinates": {
+              "latitude": 24.47979,
+              "longitude": 118.08187,
+              "precision": 0.01
+            },
+            "factEvidence": {
+              "label": "厦門",
+              "checkedFacts": "中国の福建省の港湾都市。",
+              "countryCode": "CN",
+              "countryLabel": "中国",
+              "sourceRecord": {
+                "id": "1790645",
+                "name": "Xiamen",
+                "verifiedAlias": "厦门",
+                "feature": "PPLA2",
+                "coordinates": {
+                  "latitude": 24.47979,
+                  "longitude": 118.08187,
+                  "precision": 0.01
+                }
+              },
+              "citySourceSha256": "3c01dff23e1c27a25f31c4ce42d70b82bfbee810d393a019c135532c6a47b57a",
+              "countrySourceSha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+              "author": "GeoNames",
+              "modifications": "代表座標を独自の教育用地図に作図",
+              "dictionaryCountry": "中国"
+            },
+            "sourceUrl": "https://www.geonames.org/1790645",
+            "sourceId": "geonames:1790645",
+            "sourceSnapshot": "cities500.zip",
+            "verificationSource": "https://www.geonames.org/1790645",
+            "mapSource": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_land.geojson",
+            "mapRights": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "mapSha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+          }
+        },
+        {
+          "tileIndex": 10,
+          "file": "general-b61-word-18932.png",
+          "cropBox": [
+            518,
+            1028,
+            1020,
+            1530
+          ],
+          "sha256": "ba85a272e6906e0f496c7cd0b8d2c9905555c2625bc9d617c486ad005aa2e2a3",
+          "kind": "original",
+          "id": 18932,
+          "reading": "ふくしゅう",
+          "word": "福州",
+          "meaning": "中国の福建省の省都。",
+          "decision": "pass",
+          "review": "保存済みの都市名、国、座標と台帳の語義を照合。独自の位置地図の描画を検証。",
+          "localAsset": "shiritori-general512bf-batch61/sheet-1017/tiles/general-b61-word-18932.png",
+          "originalTileSha256": "ba85a272e6906e0f496c7cd0b8d2c9905555c2625bc9d617c486ad005aa2e2a3",
+          "geographySource": {
+            "coordinates": {
+              "latitude": 26.06139,
+              "longitude": 119.30611,
+              "precision": 0.01
+            },
+            "factEvidence": {
+              "label": "福州",
+              "checkedFacts": "中国の福建省の省都。",
+              "countryCode": "CN",
+              "countryLabel": "中国",
+              "sourceRecord": {
+                "id": "1810821",
+                "name": "Fuzhou",
+                "verifiedAlias": "福州",
+                "feature": "PPLA",
+                "coordinates": {
+                  "latitude": 26.06139,
+                  "longitude": 119.30611,
+                  "precision": 0.01
+                }
+              },
+              "citySourceSha256": "3c01dff23e1c27a25f31c4ce42d70b82bfbee810d393a019c135532c6a47b57a",
+              "countrySourceSha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+              "author": "GeoNames",
+              "modifications": "代表座標を独自の教育用地図に作図",
+              "dictionaryCountry": "中国"
+            },
+            "sourceUrl": "https://www.geonames.org/1810821",
+            "sourceId": "geonames:1810821",
+            "sourceSnapshot": "cities500.zip",
+            "verificationSource": "https://www.geonames.org/1810821",
+            "mapSource": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_land.geojson",
+            "mapRights": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "mapSha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+          }
+        },
+        {
+          "tileIndex": 11,
+          "file": "general-b61-word-18936.png",
+          "cropBox": [
+            1028,
+            1028,
+            1530,
+            1530
+          ],
+          "sha256": "d605b57e4d97b4ebb4228beaee5c449f48befa9ce0cda858742c09323ddc0619",
+          "kind": "original",
+          "id": 18936,
+          "reading": "はるびん",
+          "word": "ハルビン",
+          "meaning": "中国の黒竜江省の省都。",
+          "decision": "pass",
+          "review": "保存済みの都市名、国、座標と台帳の語義を照合。独自の位置地図の描画を検証。",
+          "localAsset": "shiritori-general512bf-batch61/sheet-1017/tiles/general-b61-word-18936.png",
+          "originalTileSha256": "d605b57e4d97b4ebb4228beaee5c449f48befa9ce0cda858742c09323ddc0619",
+          "geographySource": {
+            "coordinates": {
+              "latitude": 45.75,
+              "longitude": 126.65,
+              "precision": 0.01
+            },
+            "factEvidence": {
+              "label": "ハルビン",
+              "checkedFacts": "中国の黒竜江省の省都。",
+              "countryCode": "CN",
+              "countryLabel": "中国",
+              "sourceRecord": {
+                "id": "2037013",
+                "name": "Harbin",
+                "verifiedAlias": "哈尔滨",
+                "feature": "PPLA",
+                "coordinates": {
+                  "latitude": 45.75,
+                  "longitude": 126.65,
+                  "precision": 0.01
+                }
+              },
+              "citySourceSha256": "3c01dff23e1c27a25f31c4ce42d70b82bfbee810d393a019c135532c6a47b57a",
+              "countrySourceSha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+              "author": "GeoNames",
+              "modifications": "代表座標を独自の教育用地図に作図",
+              "dictionaryCountry": "中国"
+            },
+            "sourceUrl": "https://www.geonames.org/2037013",
+            "sourceId": "geonames:2037013",
+            "sourceSnapshot": "cities500.zip",
+            "verificationSource": "https://www.geonames.org/2037013",
+            "mapSource": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_land.geojson",
+            "mapRights": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "mapSha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+          }
+        },
+        {
+          "tileIndex": 12,
+          "file": "general-b61-word-18937.png",
+          "cropBox": [
+            1538,
+            1028,
+            2040,
+            1530
+          ],
+          "sha256": "8e87196676ba9929918f88025874b1c9f9bf45f2d06e0274ff41fff2dfec9f60",
+          "kind": "original",
+          "id": 18937,
+          "reading": "ちょうしゅん",
+          "word": "長春",
+          "meaning": "中国の吉林省の省都。",
+          "decision": "pass",
+          "review": "保存済みの都市名、国、座標と台帳の語義を照合。独自の位置地図の描画を検証。",
+          "localAsset": "shiritori-general512bf-batch61/sheet-1017/tiles/general-b61-word-18937.png",
+          "originalTileSha256": "8e87196676ba9929918f88025874b1c9f9bf45f2d06e0274ff41fff2dfec9f60",
+          "geographySource": {
+            "coordinates": {
+              "latitude": 43.88,
+              "longitude": 125.32278,
+              "precision": 0.01
+            },
+            "factEvidence": {
+              "label": "長春",
+              "checkedFacts": "中国の吉林省の省都。",
+              "countryCode": "CN",
+              "countryLabel": "中国",
+              "sourceRecord": {
+                "id": "2038180",
+                "name": "Changchun",
+                "verifiedAlias": "长春",
+                "feature": "PPLA",
+                "coordinates": {
+                  "latitude": 43.88,
+                  "longitude": 125.32278,
+                  "precision": 0.01
+                }
+              },
+              "citySourceSha256": "3c01dff23e1c27a25f31c4ce42d70b82bfbee810d393a019c135532c6a47b57a",
+              "countrySourceSha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+              "author": "GeoNames",
+              "modifications": "代表座標を独自の教育用地図に作図",
+              "dictionaryCountry": "中国"
+            },
+            "sourceUrl": "https://www.geonames.org/2038180",
+            "sourceId": "geonames:2038180",
+            "sourceSnapshot": "cities500.zip",
+            "verificationSource": "https://www.geonames.org/2038180",
+            "mapSource": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_land.geojson",
+            "mapRights": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "mapSha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+          }
+        },
+        {
+          "tileIndex": 13,
+          "file": "general-b61-word-18938.png",
+          "cropBox": [
+            8,
+            1538,
+            510,
+            2040
+          ],
+          "sha256": "2c6d50217d0b7112b695970b574c949ce386dc054d23caea246daba931c9fb14",
+          "kind": "original",
+          "id": 18938,
+          "reading": "こんめい",
+          "word": "昆明",
+          "meaning": "中国の雲南省の省都。",
+          "decision": "pass",
+          "review": "保存済みの都市名、国、座標と台帳の語義を照合。独自の位置地図の描画を検証。",
+          "localAsset": "shiritori-general512bf-batch61/sheet-1017/tiles/general-b61-word-18938.png",
+          "originalTileSha256": "2c6d50217d0b7112b695970b574c949ce386dc054d23caea246daba931c9fb14",
+          "geographySource": {
+            "coordinates": {
+              "latitude": 25.03889,
+              "longitude": 102.71833,
+              "precision": 0.01
+            },
+            "factEvidence": {
+              "label": "昆明",
+              "checkedFacts": "中国の雲南省の省都。",
+              "countryCode": "CN",
+              "countryLabel": "中国",
+              "sourceRecord": {
+                "id": "1804651",
+                "name": "Kunming",
+                "verifiedAlias": "昆明",
+                "feature": "PPLA",
+                "coordinates": {
+                  "latitude": 25.03889,
+                  "longitude": 102.71833,
+                  "precision": 0.01
+                }
+              },
+              "citySourceSha256": "3c01dff23e1c27a25f31c4ce42d70b82bfbee810d393a019c135532c6a47b57a",
+              "countrySourceSha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+              "author": "GeoNames",
+              "modifications": "代表座標を独自の教育用地図に作図",
+              "dictionaryCountry": "中国"
+            },
+            "sourceUrl": "https://www.geonames.org/1804651",
+            "sourceId": "geonames:1804651",
+            "sourceSnapshot": "cities500.zip",
+            "verificationSource": "https://www.geonames.org/1804651",
+            "mapSource": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_land.geojson",
+            "mapRights": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "mapSha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+          }
+        },
+        {
+          "tileIndex": 14,
+          "file": "general-b61-word-18940.png",
+          "cropBox": [
+            518,
+            1538,
+            1020,
+            2040
+          ],
+          "sha256": "d4552ad12cad8906b71fa6dbbca4de016f708522929be97eeb5bca8d91e39cfd",
+          "kind": "original",
+          "id": 18940,
+          "reading": "らんしゅう",
+          "word": "蘭州",
+          "meaning": "中国の甘粛省の省都。",
+          "decision": "pass",
+          "review": "保存済みの都市名、国、座標と台帳の語義を照合。独自の位置地図の描画を検証。",
+          "localAsset": "shiritori-general512bf-batch61/sheet-1017/tiles/general-b61-word-18940.png",
+          "originalTileSha256": "d4552ad12cad8906b71fa6dbbca4de016f708522929be97eeb5bca8d91e39cfd",
+          "geographySource": {
+            "coordinates": {
+              "latitude": 36.05701,
+              "longitude": 103.83987,
+              "precision": 0.01
+            },
+            "factEvidence": {
+              "label": "蘭州",
+              "checkedFacts": "中国の甘粛省の省都。",
+              "countryCode": "CN",
+              "countryLabel": "中国",
+              "sourceRecord": {
+                "id": "1804430",
+                "name": "Lanzhou",
+                "verifiedAlias": "兰州",
+                "feature": "PPLA",
+                "coordinates": {
+                  "latitude": 36.05701,
+                  "longitude": 103.83987,
+                  "precision": 0.01
+                }
+              },
+              "citySourceSha256": "3c01dff23e1c27a25f31c4ce42d70b82bfbee810d393a019c135532c6a47b57a",
+              "countrySourceSha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+              "author": "GeoNames",
+              "modifications": "代表座標を独自の教育用地図に作図",
+              "dictionaryCountry": "中国"
+            },
+            "sourceUrl": "https://www.geonames.org/1804430",
+            "sourceId": "geonames:1804430",
+            "sourceSnapshot": "cities500.zip",
+            "verificationSource": "https://www.geonames.org/1804430",
+            "mapSource": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_land.geojson",
+            "mapRights": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "mapSha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+          }
+        }
+      ]
+    }
+  ]
+}
