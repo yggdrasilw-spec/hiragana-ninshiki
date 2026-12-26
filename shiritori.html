@@ -1689,9 +1689,9 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
 <script src="shiritori-assets.js?v=20261018"></script>
 <script src="shiritori-image-policy.js?v=20261014"></script>
 <script src="shiritori-mrs-details.js?v=78a1bda08dca457"></script>
-<script src="shiritori-meaning-sources.js?v=20261226-ultraman"></script>
+<script src="shiritori-meaning-sources.js?v=20261226-transformers-marvel"></script>
 <script src="shiritori-reviewed-spellings.js?v=20261226-reviewed-detail-batch3"></script>
-<script src="shiritori-synonyms.js?v=20261226-ultraman"></script>
+<script src="shiritori-synonyms.js?v=20261226-transformers-marvel"></script>
 <script src="shiritori-image-comparisons.js?v=20261226-b62"></script>
 <script src="shiritori-vocabulary.js?v=20261226-b62-comparisons"></script>
 <script src="shiritori-dictionary.js?v=20261109-sense-kind"></script>
@@ -2906,7 +2906,12 @@ function buildKbBtn(){
 ═══════════════════════════════════════════════════════════ */
 function setCurrentInput(val){
   clearWordSuggestions();ST.suggestionBypass=null;
-  ST.currentInput = norm(val);
+  const input = norm(val);
+  // A reviewed spelling may contain a middle dot, a digit or a Latin letter.
+  const spellings = /[^ぁ-ゖー]/.test(input)
+    ? [...new Set(globalThis.ShiritoriSynonyms?.readingsForSpelling(input.normalize('NFKC'), value=>norm(value.normalize('NFKC'))) || [])]
+    : [];
+  ST.currentInput = spellings.length===1 ? spellings[0] : input;
   const kbdInp = document.getElementById('kbdInput');
   if(kbdInp && document.activeElement !== kbdInp){
     kbdInp.value = ST.currentInput;
@@ -3959,7 +3964,7 @@ async function submitWord(selectedSense){
     const senses=ShiritoriVocabulary.preferGeneral(ShiritoriVocabulary.collapseVariants(wlRow));
     const eligible=senses.words.flatMap((word,i)=>unusedSense(senses,i)?[i]:[]);
     const ids=new Set(senses.words.map((_,i)=>synonymAt(senses,i)?.id));
-    if(ids.size>1&&eligible.length>1&&!selectedSense&&!isEndWord(n)){
+    if(ids.size>1&&eligible.length>1&&!selectedSense){
       setStatus('ready','つかう いみを えらんでね。','');
       ST.cpuBusy=false;updateWordBox(ST.currentInput);showSenseChoices(senses,round);return;
     }
