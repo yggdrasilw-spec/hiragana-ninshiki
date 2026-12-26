@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "baseCommit": "f4c530f6fc97455bc68ce9c89375029c2385c13a",
+  "dictionarySha256": "e6d85d00492f1733c84dc9ca5957cb8171d25832d28e23897b7269618c367d16",
+  "approvedCount": 7,
+  "sheets": [
+    {
+      "sourceSheet": "sheets/general-b62-sheet-1021.png",
+      "source": "assets/shiritori/sheets/general-b62-sheet-1021.png",
+      "cropValidation": "data/batches/general-b62-bulk/sheet-1021.json",
+      "originalReport": "data/batches/general-b62-bulk/sheet-1021-v7.json",
+      "sourceSha256": "fc26ff4bade51c49efd1f42431a3d344f146550fef8b4ca96587dd21c34110b3",
+      "reportSha256": "610eded289851d6762ab75b0ece1d7b56222d7216fac6a8d10e02d3ceb096433",
+      "originalReportSha256": "de37974ff79f7dad5d07a6cf424a275daf50f7d6790feac97e915893d0203ff2",
+      "localSource": "AppData/Local/OpenAI/shiritori-images/live/batch62-bulk-20261226/sheet-1021/source.png",
+      "localReport": "sonohoka/output/shiritori-image-api-bulk-20261226/recheck/release/published-proof/sheet-1021.json",
+      "localOriginalReport": "sonohoka/output/shiritori-image-api-bulk-20261226/recheck/release/published-proof/sheet-1021-v7.json",
+      "items": [
+        {
+          "tileIndex": 2,
+          "file": "general-b62-word-34053.png",
+          "cropBox": [
+            517,
+            8,
+            1019,
+            508
+          ],
+          "sha256": "1e94b9127a0bbb7d2e17718d76d1f40789b4191097e290bce4e6417ccb609eac",
+          "kind": "original",
+          "reading": "しそう",
+          "word": "歯槽",
+          "meaning": "上下の顎の骨にある歯根が陥入するあな。",
+          "id": 34053,
+          "decision": "pass",
+          "review": "浮かせた歯根と顎骨の穴、収まった隣の歯が対応する。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-bulk-20261226/sheet-1021/tiles/general-b62-word-34053.png",
+          "originalTileSha256": "1e94b9127a0bbb7d2e17718d76d1f40789b4191097e290bce4e6417ccb609eac"
+        },
+        {
+          "tileIndex": 3,
+          "file": "general-b62-word-34356.png",
+          "cropBox": [
+            1027,
+            8,
+            1531,
+            508
+          ],
+          "sha256": "3e89fe462ad810ac49a7ae7433c89c694637df6489e8784859ceb1f5d1c91677",
+          "kind": "original",
+          "reading": "ふせいごう",
+          "word": "不整合",
+          "meaning": "上下の地層の間に、侵食や堆積の中断による時間の隔たりがある関係。",
+          "id": 34356,
+          "decision": "pass",
+          "review": "傾いた古い層の切断面に水平な新しい層が重なる。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-bulk-20261226/sheet-1021/tiles/general-b62-word-34356.png",
+          "originalTileSha256": "3e89fe462ad810ac49a7ae7433c89c694637df6489e8784859ceb1f5d1c91677"
+        },
+        {
+          "tileIndex": 4,
+          "file": "general-b62-word-34380.png",
+          "cropBox": [
+            1538,
+            8,
+            2040,
+            508
+          ],
+          "sha256": "478ccef37207567739d408cf5e6564f4769a09d583575b81c1f944ae31f38645",
+          "kind": "original",
+          "reading": "へんい",
+          "word": "変異",
+          "meaning": "同種の生物の各個体の間に少しずつ現れる形質の違い。また形質の違いが現れること。",
+          "id": 34380,
+          "decision": "pass",
+          "review": "三枚の葉の共通の葉脈と、大きさや縁の違いが見える。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-bulk-20261226/sheet-1021/tiles/general-b62-word-34380.png",
+          "originalTileSha256": "478ccef37207567739d408cf5e6564f4769a09d583575b81c1f944ae31f38645"
+        },
+        {
+          "tileIndex": 12,
+          "file": "general-b62-word-38340.png",
+          "cropBox": [
+            1538,
+            1027,
+            2040,
+            1528
+          ],
+          "sha256": "f985a65cb5111022c1d4605ee8dcdc5022b6f710e2d0c659af2833de05bd5841",
+          "kind": "original",
+          "reading": "しゅい",
+          "word": "種衣",
+          "meaning": "種子を包む、肉質で色鮮やかな外皮。",
+          "id": 38340,
+          "decision": "pass",
+          "review": "同じ種の外観と断面により、色のついた外側と中の種を区別できる。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-bulk-20261226/sheet-1021/tiles/general-b62-word-38340.png",
+          "originalTileSha256": "f985a65cb5111022c1d4605ee8dcdc5022b6f710e2d0c659af2833de05bd5841"
+        },
+        {
+          "tileIndex": 14,
+          "file": "general-b62-word-38478.png",
+          "cropBox": [
+            517,
+            1538,
+            1019,
+            2039
+          ],
+          "sha256": "a84ebbe50e3a7202bff8eaf0c18119c7d5fe3ab111019fed7ebd8afa995baba6",
+          "kind": "original",
+          "reading": "かくせいしゅうき",
+          "word": "覚醒周期",
+          "meaning": "人間が毎日繰り返す、眠くなって寝て、目覚めるという周期的な生理現象。",
+          "id": 38478,
+          "decision": "pass",
+          "review": "同一人物が夜の眠り、朝の覚醒、昼の活動、夜の眠気の順で描かれる。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-bulk-20261226/sheet-1021/tiles/general-b62-word-38478.png",
+          "originalTileSha256": "a84ebbe50e3a7202bff8eaf0c18119c7d5fe3ab111019fed7ebd8afa995baba6"
+        }
+      ]
+    },
+    {
+      "sourceSheet": "sheets/general-b62-sheet-1022.png",
+      "source": "assets/shiritori/sheets/general-b62-sheet-1022.png",
+      "cropValidation": "data/batches/general-b62-bulk/sheet-1022.json",
+      "originalReport": "data/batches/general-b62-bulk/sheet-1022-v7.json",
+      "sourceSha256": "f0d4025a22e1d91ba20d49a30af66b99ebac1f79874a77a11f91f538bbba4c41",
+      "reportSha256": "da4f57b5c69da74bdb2ee853d9c56b3897da948bba59f51825e3e4c6cba733b4",
+      "originalReportSha256": "a8938d9a1c5808f44ee1debd29b162cf531256957c34b6f42c2bce7857c0b9bd",
+      "localSource": "AppData/Local/OpenAI/shiritori-images/live/batch62-bulk-20261226/sheet-1022/source.png",
+      "localReport": "sonohoka/output/shiritori-image-api-bulk-20261226/recheck/release/published-proof/sheet-1022.json",
+      "localOriginalReport": "sonohoka/output/shiritori-image-api-bulk-20261226/recheck/release/published-proof/sheet-1022-v7.json",
+      "items": [
+        {
+          "tileIndex": 5,
+          "file": "general-b62-word-39823.png",
+          "cropBox": [
+            8,
+            518,
+            510,
+            1018
+          ],
+          "sha256": "84e50b1dce800182bbcd17bdc2f2c02eb9a68de13078d283cc7f1a767dc61b40",
+          "kind": "original",
+          "reading": "ちょうがゆうせい",
+          "word": "頂芽優勢",
+          "meaning": "茎の先端の頂芽が、側芽の成長を抑える現象。",
+          "id": 39823,
+          "decision": "pass",
+          "review": "同じ茎で先端の大きな芽と下部の小さな側芽が比較できる。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-bulk-20261226/sheet-1022/tiles/general-b62-word-39823.png",
+          "originalTileSha256": "84e50b1dce800182bbcd17bdc2f2c02eb9a68de13078d283cc7f1a767dc61b40"
+        }
+      ]
+    },
+    {
+      "sourceSheet": "sheets/general-b62-sheet-1024.png",
+      "source": "assets/shiritori/sheets/general-b62-sheet-1024.png",
+      "cropValidation": "data/batches/general-b62-bulk/sheet-1024.json",
+      "originalReport": "data/batches/general-b62-bulk/sheet-1024-v7.json",
+      "sourceSha256": "2f551ce6b9fb33b8686d9d86883e70efdf4ed93ef4aa112cede89405f6f46fb4",
+      "reportSha256": "042f712dd84c3c014d1790a47308abe93d2e3554403b73bd7c187711bff63017",
+      "originalReportSha256": "03e3d0212bd25f1dc7e71166d4bac0a59661a979d0bfdb8d180a7a242e061e53",
+      "localSource": "AppData/Local/OpenAI/shiritori-images/live/batch62-bulk-20261226/sheet-1024/source.png",
+      "localReport": "sonohoka/output/shiritori-image-api-bulk-20261226/recheck/release/published-proof/sheet-1024.json",
+      "localOriginalReport": "sonohoka/output/shiritori-image-api-bulk-20261226/recheck/release/published-proof/sheet-1024-v7.json",
+      "items": [
+        {
+          "tileIndex": 9,
+          "file": "general-b62-word-125256.png",
+          "cropBox": [
+            7,
+            1026,
+            510,
+            1525
+          ],
+          "sha256": "1e8ab6183ec59c1bed3f4d798188043ea505b1680b2ab9171b74d80b8a8eef95",
+          "kind": "original",
+          "reading": "はさみ",
+          "word": "鋏",
+          "meaning": "紙などに穴を開ける器具。",
+          "id": 125256,
+          "decision": "pass",
+          "review": "穴をあける道具と丸い紙片が一緒に見える。",
+          "localAsset": "AppData/Local/OpenAI/shiritori-images/live/batch62-bulk-20261226/sheet-1024/tiles/general-b62-word-125256.png",
+          "originalTileSha256": "1e8ab6183ec59c1bed3f4d798188043ea505b1680b2ab9171b74d80b8a8eef95"
+        }
+      ]
+    }
+  ]
+}

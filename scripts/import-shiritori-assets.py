@@ -31,11 +31,30 @@ def read_approved_snapshot_tip(path):
         tail = stream.read().rstrip()
     if size <= 4 * 1024 * 1024:
         return json.loads(tail)[-1]["afterSha256"]
-    record = tail.rfind(b',{"type":')
-    if record < 0:
-        raise ValueError("Latest history record is outside the bounded snapshot read")
-    latest, = json.loads(b'[' + tail[record + 1:])
-    return latest["afterSha256"]
+    # Compact records use different first keys. Find the final object from the
+    # array terminator while ignoring braces and brackets inside JSON strings.
+    if not tail.endswith(b"}]"):
+        raise ValueError("Expected existing compact dictionary history")
+    depth = 0
+    in_string = False
+    for position in range(len(tail) - 2, -1, -1):
+        char = tail[position]
+        if char == ord('"'):
+            preceding = position - 1
+            while preceding >= 0 and tail[preceding] == 92:
+                preceding -= 1
+            if (position - preceding) % 2:
+                in_string = not in_string
+        if in_string:
+            continue
+        if char in b"}]":
+            depth += 1
+        elif char in b"{[":
+            depth -= 1
+            if depth == 0 and char == ord("{") and position and tail[position - 1] == ord(","):
+                latest = json.loads(tail[position:-1])
+                return latest["afterSha256"]
+    raise ValueError("Latest history record is outside the bounded snapshot read")
 
 
 
