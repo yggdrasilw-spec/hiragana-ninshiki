@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "passed": true,
+  "method": "magenta-grid-full-color-v7-partial",
+  "stockCropperSha256": "f3657bba702cc65bef84131fbb7c9f0c3045f35e6c9a0d8886e19f0e3180d85c",
+  "sourceSha256": "ed71967bb76da5edac73ef038c916e8633a76816eb95120c6ed01fd122739460",
+  "sourceSize": [
+    1254,
+    1254
+  ],
+  "columns": 4,
+  "rows": 4,
+  "blankTileIndices": [
+    13,
+    14,
+    15,
+    16
+  ],
+  "columnBands": [
+    [
+      0,
+      5
+    ],
+    [
+      311,
+      317
+    ],
+    [
+      623,
+      632
+    ],
+    [
+      936,
+      943
+    ],
+    [
+      1249,
+      1254
+    ]
+  ],
+  "rowBands": [
+    [
+      0,
+      5
+    ],
+    [
+      311,
+      317
+    ],
+    [
+      621,
+      632
+    ],
+    [
+      936,
+      943
+    ],
+    [
+      1248,
+      1254
+    ]
+  ],
+  "blankChecks": [
+    {
+      "tileIndex": 13,
+      "cropBox": [
+        5,
+        943,
+        311,
+        1248
+      ],
+      "edgeInkFraction": 0.0,
+      "contentFraction": 0.0
+    },
+    {
+      "tileIndex": 14,
+      "cropBox": [
+        317,
+        943,
+        623,
+        1248
+      ],
+      "edgeInkFraction": 0.0,
+      "contentFraction": 0.0
+    },
+    {
+      "tileIndex": 15,
+      "cropBox": [
+        632,
+        943,
+        936,
+        1248
+      ],
+      "edgeInkFraction": 0.0,
+      "contentFraction": 0.0
+    },
+    {
+      "tileIndex": 16,
+      "cropBox": [
+        943,
+        943,
+        1249,
+        1248
+      ],
+      "edgeInkFraction": 0.0,
+      "contentFraction": 0.0
+    }
+  ],
+  "tiles": [
+    {
+      "tileIndex": 4,
+      "cropBox": [
+        943,
+        5,
+        1249,
+        311
+      ],
+      "edgeInkFraction": 0.6923253150057274,
+      "contentFraction": 0.9336259558289547,
+      "id": 36851,
+      "meaningId": "df1976aa5a14b4d33265836e2c214b93c97e9292d4ef499fc258a0e6e66ea083",
+      "file": "weekly-20261226-l1-word-36851.png",
+      "sha256": "f18bc3d62dac26fb6c34c156ad08d397faa6fc33f5c15a526ae955db2b2b8b1e"
+    },
+    {
+      "tileIndex": 5,
+      "cropBox": [
+        5,
+        317,
+        311,
+        621
+      ],
+      "edgeInkFraction": 0.1636206896551724,
+      "contentFraction": 0.560124269005848,
+      "id": 38256,
+      "meaningId": "88bce8767421cb201fd90832153c80cd6a5c978cd442fb5e0fa58ad8b4c7940e",
+      "file": "weekly-20261226-l1-word-38256.png",
+      "sha256": "fd43fa6a4ad59d3e31f17e692581d503f48e99eccb6432d78683b3e34ee34bc3"
+    },
+    {
+      "tileIndex": 8,
+      "cropBox": [
+        943,
+        317,
+        1249,
+        621
+      ],
+      "edgeInkFraction": 0.22477011494252874,
+      "contentFraction": 0.5553190574475404,
+      "id": 84419,
+      "meaningId": "539eedc1bec8e31a25ecb9f439afa18e7dd48605a33af18fea05573582d1e015",
+      "file": "weekly-20261226-l1-word-84419.png",
+      "sha256": "b9f5ee29f02e2052bc01f70e3546a525ce963246b66d33ece38f010f03d74d92"
+    },
+    {
+      "tileIndex": 9,
+      "cropBox": [
+        5,
+        632,
+        311,
+        936
+      ],
+      "edgeInkFraction": 0.1028735632183908,
+      "contentFraction": 0.4228263673890609,
+      "id": 91631,
+      "meaningId": "2a525578b547da7a43b9750d3fee6bbf3e3080405b26813f773580d911232fa8",
+      "file": "weekly-20261226-l1-word-91631.png",
+      "sha256": "d96e882a82c9f453926820049b779bc31a60edf8a56a29756fc532f41abbda3f"
+    },
+    {
+      "tileIndex": 10,
+      "cropBox": [
+        317,
+        632,
+        623,
+        936
+      ],
+      "edgeInkFraction": 0.4324137931034483,
+      "contentFraction": 0.6031239250085999,
+      "id": 100152,
+      "meaningId": "5a6032b60ab3a206a638ed142765ffe6a5aba69d235bff19547370c02fca14b2",
+      "file": "weekly-20261226-l1-word-100152.png",
+      "sha256": "1b9a1ddee3635b3e5cc61329df277d0cf521936b5d2d25569f8f0dfcd8888116"
+    },
+    {
+      "tileIndex": 11,
+      "cropBox": [
+        632,
+        632,
+        936,
+        936
+      ],
+      "edgeInkFraction": 0.6606113033448674,
+      "contentFraction": 0.9011643005540166,
+      "id": 124101,
+      "meaningId": "d6efbf908341eebb8fc0e8513015b3727565c538b3d1853b32b9a51bb4678a1d",
+      "file": "weekly-20261226-l1-word-124101.png",
+      "sha256": "45c982527314a29773ad7e3c502a88b025d741880cf1631120916c6959d9be71"
+    },
+    {
+      "tileIndex": 12,
+      "cropBox": [
+        943,
+        632,
+        1249,
+        936
+      ],
+      "edgeInkFraction": 0.03183908045977012,
+      "contentFraction": 0.6222265221878225,
+      "id": 127431,
+      "meaningId": "d4b32809a241a4afd66bb22f491f0034a119e95c9d7c7384001563ccf7140afe",
+      "file": "weekly-20261226-l1-word-127431.png",
+      "sha256": "dfa17b69672477a71215d4436316d2a9b3e193b8977b632028cfe2643d029e1c"
+    }
+  ]
+}

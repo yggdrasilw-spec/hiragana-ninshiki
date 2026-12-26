@@ -354,7 +354,8 @@ if approval is not None and pending:
         used_readings.add(reading)
         used_names.add(row["word"])
 if pending:
-    policy = ImagePlan(root, rows, manifest, reserve_display_only=approval is not None)
+    partial_sheet_batch = all(asset.get("cropMethod") == grid.PARTIAL_METHOD for _, _, asset in pending)
+    policy = ImagePlan(root, rows, manifest, reserve_display_only=approval is not None or partial_sheet_batch)
     decisions = policy.decisions(asset["aliases"][0]["id"] for _, _, asset in pending)
     blocked = [d for d in decisions if d["action"] != "generate"]
     if blocked:

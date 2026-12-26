@@ -23,6 +23,8 @@ legacy = previous.legacy
 
 
 GridError = legacy.GridError
+PARTIAL_METHOD = 'magenta-grid-full-color-v7-partial'
+PARTIAL_BLANK_INDICES = (13, 14, 15, 16)
 
 
 def marker_mask(rgb):
@@ -154,6 +156,11 @@ def connected_divider_geometry(rgb, xs, ys, isolate_junctions=False):
 
 
 def extract(image, columns=4, rows=4, method='magenta-grid-full-color-v7'):
+    partial = method == PARTIAL_METHOD
+    if partial:
+        if (columns, rows) != (4, 4):
+            raise GridError('A partial vocabulary sheet must use four rows and columns')
+        method = 'magenta-grid-full-color-v7'
     if method in ('magenta-grid-lines-only-v3', 'magenta-grid-lines-only-v4'):
         spec = importlib.util.spec_from_file_location('grid_lines_legacy', Path(__file__).with_name('crop-shiritori-grid-lines-legacy.py'))
         saved = importlib.util.module_from_spec(spec)
@@ -205,7 +212,11 @@ def extract(image, columns=4, rows=4, method='magenta-grid-full-color-v7'):
         if method == 'magenta-grid-white-guard-v1' and edge_fraction > 0.005:
             raise GridError(f'Tile {index + 1}: white safety margin failed ({edge_fraction:.4%})')
         content_fraction = float(ink.mean())
-        if content_fraction < 0.01 or (method == 'magenta-grid-white-guard-v1' and content_fraction > 0.70):
+        planned_blank = partial and index + 1 in PARTIAL_BLANK_INDICES
+        if planned_blank and content_fraction >= 0.01:
+            raise GridError(f'Tile {index + 1}: planned blank contains artwork')
+        if (not planned_blank and content_fraction < 0.01
+                or method == 'magenta-grid-white-guard-v1' and content_fraction > 0.70):
             raise GridError(f'Tile {index + 1}: empty or overfilled cell')
         if method == 'magenta-grid-full-color-v7':
             if frame_ink[box[1]:box[3], box[0]:box[2]].any():
@@ -238,7 +249,7 @@ def verify_report(report_path, source_path, output_directory):
     if report.get('method') in ('magenta-grid-white-guard-v1', 'magenta-grid-lines-only-v2'):
         return legacy.verify_report(report_path, source_path, output_directory)
     if (report.get('version') != 1 or report.get('passed') is not True
-            or report.get('method') not in ('magenta-grid-white-guard-v1', 'magenta-grid-full-color-v7')
+            or report.get('method') not in ('magenta-grid-white-guard-v1', 'magenta-grid-full-color-v7', PARTIAL_METHOD)
             or report.get('columns') != 4 or report.get('rows') != 4):
         raise GridError('Unrecognized or failed extraction report')
     if hashlib.sha256(Path(source_path).read_bytes()).hexdigest() != report['sourceSha256']:
@@ -247,8 +258,19 @@ def verify_report(report_path, source_path, output_directory):
         if list(source.size) != report['sourceSize']:
             raise GridError('Source dimensions differ from report')
         prepared, geometry = extract(source, method=report['method'])
-    if any(report.get(k) != v for k, v in geometry.items()) or len(report['tiles']) != 16:
-        raise GridError('Recorded boundaries or tile count differ from measured grid')
+    if any(report.get(k) != v for k, v in geometry.items()):
+        raise GridError('Recorded boundaries differ from measured grid')
+    if report['method'] == PARTIAL_METHOD:
+        if (report.get('blankTileIndices') != list(PARTIAL_BLANK_INDICES)
+                or report.get('blankChecks') != [checks for _, checks in prepared[12:]]):
+            raise GridError('Planned blank tile evidence does not match the source sheet')
+        indices = [entry.get('tileIndex') for entry in report['tiles']]
+        if (not indices or any(type(index) is not int or not 1 <= index <= 12 for index in indices)
+                or indices != sorted(set(indices))):
+            raise GridError('Partial crop indices must be unique, ascending and assigned')
+        prepared = [prepared[index - 1] for index in indices]
+    elif len(report['tiles']) != 16:
+        raise GridError('Recorded tile count differs from measured grid')
     names = set()
     result = {}
     for entry, (image, checks) in zip(report['tiles'], prepared):
