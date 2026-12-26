@@ -6,18 +6,36 @@ function build(root,core){
   const read=f=>fs.readFileSync(path.join(root,f),'utf8');
   const text=read('data/japan-places/entries.jsonl'),metadata=JSON.parse(read('data/japan-places/metadata.json'));
   if(metadata.entriesSha256!==hash(text))throw Error('Geography entry hash mismatch');
-  const entries=text.trim().split('\n').map(JSON.parse),grouped=new Map(),ids=new Set();
+  const legacyEntries=text.trim().split('\n').map(JSON.parse);
+  if(legacyEntries.length!==metadata.entries||new Set(legacyEntries.map(entry=>entry.reading)).size!==metadata.readings)
+    throw Error('Geography count mismatch');
+  const roadText=read('data/japan-places/road-stations.json'),road=JSON.parse(roadText);
+  if(road.schema!==1||road.entries.length+road.coreSupplements.length!==road.registered)
+    throw Error('Road station count mismatch');
+  const coreByReading=new Map(core.rows.map(row=>[row.reading,row]));
+  for(const supplement of road.coreSupplements){
+    const row=coreByReading.get(supplement.reading);
+    if(!row?.words.some((word,i)=>word===supplement.word&&row.meanings[i]===supplement.meaning&&row.imagequeries[i].source?.details))
+      throw Error('Road station supplement is stale: '+supplement.word);
+  }
+  const entries=[...legacyEntries,...road.entries],grouped=new Map(),ids=new Set();
   for(const entry of entries){
     if(ids.has(entry.id)||entry.level!==5||!/^[ぁ-ゖー]{2,}$/.test(entry.reading)||!entry.sources.length)throw Error('Invalid geography entry: '+entry.id);ids.add(entry.id);
     let row=grouped.get(entry.reading);
     if(!row){row={reading:entry.reading,words:[],meanings:[],meaningLevels:[],imagequeries:[],genres:[],level:5};grouped.set(entry.reading,row);}
     const station=entry.kind==='station';
-    const source=station?{title:'station_database / Seo-4d696b75（地名・読みを加工）',url:'https://github.com/Seo-4d696b75/station_database',license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/'}:{title:'日本郵便 郵便番号データ（地名・読みを加工）',url:'https://www.post.japanpost.jp/service/search/zipcode/download/utf-zip.html'};
+    let source=station?{title:'station_database / Seo-4d696b75（地名・読みを加工）',url:'https://github.com/Seo-4d696b75/station_database',license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/'}:{title:'日本郵便 郵便番号データ（地名・読みを加工）',url:'https://www.post.japanpost.jp/service/search/zipcode/download/utf-zip.html'};
+    if(entry.kind==='road-station'){
+      const [record]=entry.sources;
+      if(record.dataset!=='mlit-road-stations'||entry.locations.length!==1||!record.readingEvidence)
+        throw Error('Invalid road station source: '+entry.id);
+      source={...road.source,checkedAt:road.checkedAt,
+        references:[...road.source.references,...record.references]};
+    }
     row.words.push(entry.word);row.meanings.push(entry.meaning);row.meaningLevels.push(5);row.genres.push('japanPlace');
     row.imagequeries.push({ja:entry.word,en:null,asset:null,mode:'none',credit:null,category:'other',source});
   }
-  if(entries.length!==metadata.entries||grouped.size!==metadata.readings)throw Error('Geography count mismatch');
-  const result=compileRows([...grouped.values()],metadata.entriesSha256);
+  const result=compileRows([...grouped.values()],hash(text+'\0'+roadText));
   result.manifest.coreSha256=core.manifest.sourceSha256;
   result.manifest.overlapProfiles=profiles(core.rows.filter(r=>grouped.has(r.reading)));
   result.manifest.name=metadata.name;result.manifest.meanings=entries.length;

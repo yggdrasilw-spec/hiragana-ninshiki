@@ -39,6 +39,10 @@ const server=http.createServer((req,res)=>{
    await page.evaluate(()=>{clearWordSuggestions();ST.level=1;ST.cpuGenres=['animal'];syncInput('しんしらおか');submitWord();});
    await page.waitForFunction(()=>ST.history.length>=2&&!ST.cpuBusy,{},{timeout:30000});
    const game=await page.evaluate(()=>ST.history.map(h=>({reading:h.reading,meaning:h.row.meanings[0],source:h.row.imagequeries[0]?.source?.title})));assert.equal(game[0].reading,'しんしらおか');assert.ok(game[0].source);
+   await page.evaluate(()=>{resetGame();ST.voice=false;ST.skipLinkAnimation=true;ST.level=1;ST.cpuGenres=['animal'];syncInput('みたきどう');submitWord();});
+   await page.waitForFunction(()=>ST.history.length>=2&&!ST.cpuBusy,{},{timeout:30000});
+   assert.equal(await page.evaluate(()=>ST.history[0].reading),'みたきどう');
+   assert.ok(await page.evaluate(()=>ST.history[0].row.words.includes('三滝堂')));
    // CPU can use exclusively the new genre, at its existing level 5.
    const cpu=await page.evaluate(async()=>{resetGame();ST.level=5;ST.cpuGenres=['japanPlace'];ST.tail='ぬ';const r=await cpuChoose();return {reading:r?.reading,genres:r?.genres,source:r?.imagequeries.map(q=>q.source?.url)};});
    assert.ok(cpu.reading?.startsWith('ぬ')&&cpu.genres.every(g=>g==='japanPlace')&&cpu.source.every(Boolean));

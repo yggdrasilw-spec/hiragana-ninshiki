@@ -11,6 +11,7 @@ function build(){
       assert.ok(r.sources.length&&r.sources.every(url=>/^https:\/\//.test(url)));
       const key=[r.reading,r.word,r.meaning].join('\t');
       entries[key]={title:r.sourceTitles[0],url:r.sources[0],checkedAt:r.checkedAt,
+        ...(r.details?{details:r.details}:{}),
         ...(r.sources.length>1?{references:r.sources.slice(1).map((url,i)=>({url,title:r.sourceTitles[i+1]}))}:{})};
     }
     for(const record of batch.exclusions||[]){

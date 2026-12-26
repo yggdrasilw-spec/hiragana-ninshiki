@@ -11,7 +11,8 @@ function build(root){
   if(!parser)throw Error('CSV parser not found');
   vm.runInContext(parser,context);
   const rows=context.parseCSV(csv,true);
-  const attached=rows.reduce((n,r)=>n+r.imagequeries.filter(q=>q.source?.details).length,0);
+  const attached=rows.reduce((count,row)=>count+row.words.filter((word,i)=>
+    context.ShiritoriMrsDetails.get(row.reading,word,row.meanings[i])).length,0);
   if(attached!==context.ShiritoriMrsDetails.entries.length)throw Error('Mrs. GREEN APPLE details are stale: unmatched exact meanings');
   const scienceFile=path.join(root,'data/science/entries.jsonl');
   const science=new Map(fs.existsSync(scienceFile)?fs.readFileSync(scienceFile,'utf8').trim().split('\n').filter(Boolean).map(line=>{const e=JSON.parse(line);return [[e.reading,e.word,e.meaning].join('\t'),e];}):[]);

@@ -1688,8 +1688,8 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
 <script src="shiritori-keyboard-guide.js?v=20261019cpu-backspace"></script>
 <script src="shiritori-assets.js?v=20261018"></script>
 <script src="shiritori-image-policy.js?v=20261014"></script>
-<script src="shiritori-mrs-details.js?v=fb073b6bfce570b2"></script>
-<script src="shiritori-meaning-sources.js?v=20261218-batch0037"></script>
+<script src="shiritori-mrs-details.js?v=a854a1b165f3a15f"></script>
+<script src="shiritori-meaning-sources.js?v=20261226-road-station"></script>
 <script src="shiritori-reviewed-spellings.js?v=20261226-reviewed-detail-batch3"></script>
 <script src="shiritori-vocabulary.js?v=20261220-reviewed-detail-batch1"></script>
 <script src="shiritori-dictionary.js?v=20261109-sense-kind"></script>
@@ -3033,7 +3033,7 @@ function syncCpuGenreUI(){
   const root=document.getElementById('cpuGenreControls');root.replaceChildren();
   const packLabel=document.createElement('label'),pack=document.createElement('input');pack.type='checkbox';pack.id='japanPlacePack';pack.checked=ST.packBusy?ST.packRequested:ST.japanPlaces;pack.disabled=ST.packBusy||ST.cpuBusy;
   pack.onchange=()=>setJapanPlaces(pack.checked);
-  packLabel.append(pack,document.createTextNode('日本の地名・駅名（約9.5万件）も使う'));root.appendChild(packLabel);
+  packLabel.append(pack,document.createTextNode('日本の地名・駅名（道の駅を含む）も使う'));root.appendChild(packLabel);
   const packNote=document.createElement('p');packNote.id='japanPlaceStatus';packNote.setAttribute('aria-live','polite');
   packNote.textContent=ST.packBusy?'地名の辞書を よみこんでいます…':ST.packError||(ST.japanPlaces?'地名の辞書を使用中。子どもはどのレベルでも入力でき、CPUはレベル5で使います。':'使うときだけ追加の辞書を読み込みます。');root.appendChild(packNote);
   const credit=document.createElement('details');credit.innerHTML='<summary>地名・駅名データの出典</summary><p><a href="https://www.post.japanpost.jp/service/search/zipcode/download/utf-zip.html" target="_blank" rel="noopener">日本郵便 郵便番号データ</a>／<a href="https://github.com/Seo-4d696b75/station_database" target="_blank" rel="noopener">station_database（Seo-4d696b75）</a> <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>。2026年9月30日版から地名・読みを抽出し、所在地の説明を作成。</p>';root.appendChild(credit);

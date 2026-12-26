@@ -14,7 +14,7 @@ const Catalog=require('../shiritori-dictionary.js'),vocabulary=require('../shiri
   const index=await dictionary.setJapanPlaces(true);
   const total=new Set([...normal.rows,...pack.rows].map(r=>r.reading));assert.equal(index.length,total.size);
   assert.equal(requests.length,2,'Enabling downloads only the pack index');
-  assert.equal(pack.manifest.meanings,95520);assert.equal(pack.rows.length,85326);
+  assert.equal(pack.manifest.meanings,96753);assert.equal(pack.rows.length,86167);
   const all=vocabulary.categories,genres=Object.keys(all);
   for(let level=1;level<=5;level++)for(const chosen of [genres,...genres.map(g=>[g]),['place','japanPlace'],['animal','japanPlace'],[]]){
     const expected=new Set();
@@ -22,6 +22,29 @@ const Catalog=require('../shiritori-dictionary.js'),vocabulary=require('../shiri
     assert.equal(dictionary.count(level,chosen),expected.size,`${level} ${chosen}`);
   }
   const first=await dictionary.reading('しんしらおか');assert.ok(first.words.includes('新白岡'));assert.ok(first.imagequeries.some(q=>q.source?.license==='CC BY 4.0'));
+  const road=JSON.parse(fs.readFileSync(path.join(root,'data/japan-places/road-stations.json'),'utf8'));
+  assert.equal(road.entries.length,1233);
+  assert.equal(road.coreSupplements.length,1);
+  for(const entry of road.entries){
+    assert.ok(dictionary.lookup(entry.reading),entry.word);
+    const row=await dictionary.reading(entry.reading);
+    const i=row.words.findIndex((word,j)=>word===entry.word&&row.meanings[j]===entry.meaning);
+    assert.ok(i>=0,entry.word);
+    assert.equal(row.genres[i],'japanPlace');
+    assert.equal(row.meaningLevels[i],5);
+    assert.equal(row.imagequeries[i].mode,'none');
+    assert.equal(row.imagequeries[i].source.url,road.source.url);
+  }
+  for(const word of ['なんごう','おおの','さかい','はが','みかわ']){
+    const row=await dictionary.reading(word);
+    const meanings=row.meanings.filter(meaning=>meaning.endsWith('の道の駅。'));
+    assert.equal(new Set(meanings).size,2,word);
+  }
+  const nara=road.coreSupplements[0],naraRow=await dictionary.reading(nara.reading);
+  assert.equal(naraRow.words.filter(word=>word===nara.word).length,1);
+  assert.match(naraRow.imagequeries[naraRow.meanings.indexOf(nara.meaning)].source.details,/道の駅/);
+  const planned=await dictionary.reading('こんだおんせんぬくもりのさと');
+  assert.ok(planned.meanings.some(meaning=>meaning.includes('2027年春に開業予定')));
   const duplicate=normal.rows.find(r=>pack.rows.some(g=>g.reading===r.reading)&&r.words.length>1);
   const merged=await dictionary.reading(duplicate.reading),geo=pack.rows.find(r=>r.reading===duplicate.reading);
   assert.equal(merged.words.length,duplicate.words.length+geo.words.length,'Normal and geography homophones retain separate senses');
@@ -36,5 +59,5 @@ const Catalog=require('../shiritori-dictionary.js'),vocabulary=require('../shiri
   for(const [name,body] of pack.files)assert.equal(fs.readFileSync(path.join(root,'data/shiritori-delivery/japan-places',name),'utf8'),body);
   const snapshot=JSON.parse(fs.readFileSync(path.join(root,'data/japan-places/metadata.json'),'utf8'));
   assert.equal(snapshot.categories.station,8499);assert.equal(snapshot.categories.town,83452);
-  console.log(JSON.stringify({passed:true,normalReadings:normal.rows.length,geographyMeanings:95520,geographyReadings:85326,totalUniqueReadings:total.size,packChunks:pack.manifest.chunks.length,packIndexBytes:Buffer.byteLength(pack.files.get('index.json')),checks:['optional-load','source-attribution','homophones','95k-genre-counts','fuzzy-search','disable','retry']}));
+  console.log(JSON.stringify({passed:true,normalReadings:normal.rows.length,geographyMeanings:pack.manifest.meanings,geographyReadings:pack.rows.length,totalUniqueReadings:total.size,packChunks:pack.manifest.chunks.length,packIndexBytes:Buffer.byteLength(pack.files.get('index.json')),checks:['optional-load','source-attribution','homophones','95k-genre-counts','fuzzy-search','disable','retry']}));
 })().catch(e=>{console.error(e);process.exitCode=1;});
