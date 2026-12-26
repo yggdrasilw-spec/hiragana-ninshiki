@@ -18,7 +18,8 @@ const rows=fs.readFileSync(path.join(root,'whitelist.csv'),'utf8').trim().split(
 context.rows=rows;
 assert.equal(run(`rows.filter(r=>!isEndWord(r.reading)&&(!/^[あ-ゖ]$/.test(lastChar(r.reading))||SMALL[lastChar(r.reading)])).length`),0,'All dictionary tails are ordinary kana');
 // Exercise real delivery shards shared by CPU turns and hints.
-vm.runInContext(html.slice(html.indexOf('function poolHead('),html.indexOf('// Keep each homophone'))+
+vm.runInContext(html.slice(html.indexOf('function dictionaryReading('),html.indexOf('const dictionary ='))+
+  html.slice(html.indexOf('function poolHead('),html.indexOf('// Keep each homophone'))+
   html.slice(html.indexOf('function chooseWeightedWord('),html.indexOf('async function cpuTurn(')),context);
 const Dictionary=require('../shiritori-dictionary.js');
 const vocabulary=require('../shiritori-vocabulary.js');
@@ -28,7 +29,7 @@ context.dictionary=new Dictionary({
   normalize:value=>run(`norm(${JSON.stringify(value)})`),
   fetcher:async file=>({ok:true,json:()=>JSON.parse(fs.readFileSync(path.join(root,'data/shiritori-delivery',file),'utf8'))}),
 });
-context.ST={round:0,level:5,cpuGenres:Object.keys(vocabulary.categories),used:new Set(),tail:'',cpuAllowN:false};
+context.ST={round:0,level:5,cpuGenres:Object.keys(vocabulary.categories),used:new Set(),usedSynonyms:new Set(),tail:'',cpuAllowN:false};
 context.dictionaryError=()=>assert.fail('CPU dictionary lookup failed');
 
 (async()=>{

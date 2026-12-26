@@ -55,7 +55,9 @@ const ShiritoriSpeech = (()=>{
       lexicon=await lexiconTask;
     }
     // Prefer the whole spelling, including its ambiguous readings.
-    if(lexicon[value])return lexicon[value].filter(n=>dictionary.lookup(n));
+    const reviewed=window.ShiritoriSynonyms?.readingsForSpelling(value,kana)||[];
+    const exact=[...new Set([...(lexicon[value]||[]),...reviewed])];
+    if(exact.length)return exact.filter(n=>dictionary.lookup(n));
     // Recognition can mix kanji and kana within a compound. Join partial readings,
     // but accept only complete dictionary words, never a guessed shiritori tail.
     const paths=Array.from({length:value.length+1},()=>new Set());
@@ -107,8 +109,14 @@ const ShiritoriSpeech = (()=>{
     if(!valid(id))return;
     if(choices.length>1){
       // Preserve recognition order when multiple legal readings share the head.
-      const next=choices.find(n=>dictionary.lookup(n)&&!ST.used.has(norm(n))&&(!ST.tail||firstChar(n)===ST.tail));
-      if(next){await acceptReading(next,id,true);return;}
+      const options=choices.filter(n=>dictionary.lookup(n)&&!readingUsed(n)&&(!ST.tail||firstChar(n)===ST.tail));
+      for(const reading of options){
+        let row;
+        try{row=await dictionary.reading(reading);}
+        catch{if(valid(id))await prompt('ことばを よみこめませんでした。もういちど しゃべってね。',id);return;}
+        if(!valid(id))return;
+        if(row&&!readingUsed(reading,row)){await acceptReading(reading,id,true);return;}
+      }
       await prompt(ST.tail?'「'+displayStr(ST.tail)+'」から はじまる、まだ つかっていない ことばを しゃべってね。':'まだ つかっていない ことばを しゃべってね。',id);return;
     }
     if(choices.length!==1){
@@ -134,6 +142,9 @@ const ShiritoriSpeech = (()=>{
     try{await submitWord();}finally{if(submitting===id)submitting=null;}
     if(!valid(id))return;
     if(ST.history.length===before&&!ST.gameOver){
+      if($('wordSuggestions')?.querySelector('button')){
+        running=false;status('つかう いみを えらんでね。');return;
+      }
       await prompt(($('scMain').textContent||'この ことばは つかえません。')+'。もういちど、しゃべってください。',id);
     }else{running=false;tick();}
   }

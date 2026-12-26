@@ -1683,15 +1683,16 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
 <h2 id="handoffTitle"></h2><p id="handoffMessage"></p><p>つぎの人に たんまつを わたしてね。</p>
 <button id="takeTurn" class="primary" type="button">うけとったら はじめる</button>
 <div class="dialog-actions"><button id="restartPlayers" type="button">さいしょから</button></div></dialog>
-<script src="shiritori-speech.js?v=20261029voice-options"></script>
+<script src="shiritori-speech.js?v=20261226-game-hardware"></script>
 <script src="shiritori-players.js?v=20261217-n-link"></script>
-<script src="shiritori-keyboard-guide.js?v=20261019cpu-backspace"></script>
+<script src="shiritori-keyboard-guide.js?v=20261226-game-hardware"></script>
 <script src="shiritori-assets.js?v=20261018"></script>
 <script src="shiritori-image-policy.js?v=20261014"></script>
 <script src="shiritori-mrs-details.js?v=78a1bda08dca457"></script>
-<script src="shiritori-meaning-sources.js?v=20261226-road-station"></script>
+<script src="shiritori-meaning-sources.js?v=20261226-game-hardware"></script>
 <script src="shiritori-reviewed-spellings.js?v=20261226-reviewed-detail-batch3"></script>
-<script src="shiritori-vocabulary.js?v=20261220-reviewed-detail-batch1"></script>
+<script src="shiritori-synonyms.js?v=20261226-game-hardware"></script>
+<script src="shiritori-vocabulary.js?v=20261226-game-hardware"></script>
 <script src="shiritori-dictionary.js?v=20261109-sense-kind"></script>
 <script src="shiritori-feedback-config.js?v=20261014"></script>
 <script src="shiritori-feedback.js?v=20261014"></script>
@@ -1735,7 +1736,7 @@ function parseCSV(csvText, useGradePolicy=false){
     const reading      = parts[0].trim();
     const word         = parts[1].trim();
     const meaning       = parts[2].trim();
-    if(window.ShiritoriMeaningSources?.isExcluded?.(reading,word,meaning)) continue;
+    if(typeof window!=='undefined'&&window.ShiritoriMeaningSources?.isExcluded?.(reading,word,meaning)) continue;
     const imagequery    = (parts[3]||'').trim() || word;
     const level         = useGradePolicy ? (window.ShiritoriGradePolicy?.levels[[reading,word,meaning].join('\t')] || 4) : (parseInt(parts[4]||'1') || 1);
     const imagequeryEn  = (parts[5]||'').trim() || null;
@@ -1762,6 +1763,8 @@ function parseCSV(csvText, useGradePolicy=false){
     if(supplement)grp.imagequeries[grp.imagequeries.length-1].source=supplement;
     const reviewedSource=typeof ShiritoriMeaningSources==='undefined'?null:ShiritoriMeaningSources.get(r.reading,r.word,r.meaning);
     if(reviewedSource)grp.imagequeries[grp.imagequeries.length-1].source={...(supplement||{}),...reviewedSource};
+    const synonym=typeof ShiritoriSynonyms==='undefined'?null:ShiritoriSynonyms.get(r.reading,r.word,r.meaning);
+    if(synonym)grp.imagequeries[grp.imagequeries.length-1].synonym=synonym;
     // levelは最小値（一番やさしい方）を採用
     grp.level = Math.min(grp.level, r.level);
   }
@@ -1776,6 +1779,7 @@ const ST = {
   score: {you:0, cpu:0},
   history: [],
   used: new Set(),
+  usedSynonyms: new Set(),
   tail: '',
   cpuBusy: false,
   demoRunning: false,
@@ -2096,11 +2100,18 @@ function getPool(prepared){
     .filter(r=>ST.tail?firstChar(r.reading)===ST.tail:firstChar(r.reading,false)===head);
   return rows.map(row=>poolEntry(row,ST.level,ST.cpuGenres)).filter(Boolean);
 }
+function synonymAt(row,index=0){return row?.imagequeries?.[index]?.synonym;}
+function unusedSense(row,index){return !ST.usedSynonyms.has(synonymAt(row,index)?.id);}
+function readingUsed(reading,row=dictionary.lookup(reading)){
+  return ST.used.has(dictionaryReading(reading)) ||
+    Boolean(row && !row._indexOnly && row.words.every((_,i)=>!unusedSense(row,i)));
+}
 function poolEntry(row,level,genres){
+  if(readingUsed(row.reading,row))return null;
   const indices=row.words.flatMap((word,i)=>{
     const grade=row.meaningLevels?.[i]||row.level||4;
     const genre=row.genres?.[i]||ShiritoriVocabulary.category(word,row.meanings[i],row.imagequeries[i]?.ja);
-    return grade<=level&&genres.includes(genre)?[i]:[];
+    return unusedSense(row,i)&&grade<=level&&genres.includes(genre)?[i]:[];
   });
   return indices.length?ShiritoriVocabulary.preferGeneral(ShiritoriVocabulary.collapseVariants(row,indices)):null;
 }
@@ -2116,7 +2127,17 @@ function lookupRow(word){
   return rowForLevel(dictionary.lookup(n)) || null;
 }
 function inWhitelist(word){
-  return !!lookupRow(word);
+  const reading=dictionaryReading(word);
+  const row=dictionary.lookup(reading);
+  if(row?._indexOnly&&[...(globalThis.ShiritoriSynonyms?.idsForReading(reading)||[])].some(id=>ST.usedSynonyms.has(id))){
+    // Wait for this reading's actual senses before the keyboard marks it playable.
+    const round=ST.round;
+    dictionary.reading(reading).then(()=>{
+      if(round===ST.round&&dictionaryReading(ST.currentInput)===reading)updateWordBox(ST.currentInput);
+    }).catch(()=>{});
+    return false;
+  }
+  return !!row;
 }
 function setWlStatus(kind, text){
   const el = document.getElementById('wlStatus');
@@ -2311,7 +2332,7 @@ function sleep(ms){
 function getDetailSpeechParts(word, row, speaker, isNew=false){
   row=rowForLevel(row);
   const reading=norm(row?.reading || word || '');
-  const brief=splitMeaning(row?.meanings?.[0]).summary;
+  const brief=splitMeaning(synonymAt(row)?.meaning||row?.meanings?.[0]).summary;
   return [speaker,reading,brief || (isNew?'あたらしいことばです':'')].filter(Boolean);
 }
 function meaningSpeechBudget(text){
@@ -2460,7 +2481,7 @@ function updateWordBox(input){
   if(!draftComposing&&field.value!==displayStr(n))field.value=displayStr(n);
   field.placeholder=ST.tail?`「${displayStr(ST.tail)}」から つなげよう`:'ことばを いれてね';
   document.getElementById('kbdInput').placeholder=field.placeholder;
-  const valid=n&&inWhitelist(n)&&(!ST.tail||firstChar(n)===ST.tail)&&!isEndWord(n)&&!ST.used.has(dictionaryReading(n));
+  const valid=n&&inWhitelist(n)&&(!ST.tail||firstChar(n)===ST.tail)&&!isEndWord(n)&&!readingUsed(n);
   document.getElementById('linkDraft').className=n?(valid?'valid':'typing'):'';
   WordHandwritingUI.updateSubmitState();
   ShiritoriKeyboardGuide.refresh({text:n,valid:!!valid});
@@ -3514,7 +3535,7 @@ function changeDetailMeaning(delta){
 function readCurrentMeaning(details=false){
   const view=detailView;
   if(!view || view.token!==ST.detailToken)return;
-  const parts=detailMeaningParts(view.meanings[ST.homoIdx],view.sources?.[ST.homoIdx]);
+  const parts=detailMeaningParts(view.synonyms?.[ST.homoIdx]?.meaning||view.meanings[ST.homoIdx],view.sources?.[ST.homoIdx]);
   const text=details ? parts.details : `${view.reading}。${parts.summary}`;
   speakAsync(text,meaningSpeechBudget(text));
 }
@@ -3563,7 +3584,7 @@ async function showDetail(word, row, isNew=false){
   ST.homoIdx=0;
   const placeholderImgs = iqs.map(()=>null);
   detailView={token,words,meanings,imgs:placeholderImgs,isNew,reading:row.reading,spellings:row.spellings,
-    sources:iqs.map(q=>q?.source||null),categories:iqs.map(q=>q?.category||'other'),comparisonImages:row.comparisonImages};
+    sources:iqs.map(q=>q?.source||null),synonyms:iqs.map(q=>q?.synonym),categories:iqs.map(q=>q?.category||'other'),comparisonImages:row.comparisonImages};
   renderDetailSlide(words, meanings, placeholderImgs, 0, isNew, row.reading);
 
   // 画像を非同期で取得して後から埋める（url/credit のペアの配列）
@@ -3610,7 +3631,8 @@ function meaningSourceHtml(source){
 function renderDetailSlide(words,meanings,imgs,idx,isNew,readingText){
   const w=words[idx]||'';
   const m=meanings[idx]||'';
-  const explanation=detailMeaningParts(m,detailView?.sources?.[idx]);
+  const synonym=detailView?.synonyms?.[idx];
+  const explanation=detailMeaningParts(synonym?.meaning||m,detailView?.sources?.[idx]);
   const isMulti=words.length>1;
   const spellings=detailView?.spellings?.[idx]||[];
   const reading=norm(readingText || w || words[0]);
@@ -3622,6 +3644,7 @@ function renderDetailSlide(words,meanings,imgs,idx,isNew,readingText){
       return `<div class="${cls}">${escH(displayStr(c))}</div>`;
     }).join('')}</div>
     ${spellings.length?'<div class="det-text det-spellings">べつの 書きかた：'+spellings.map(escH).join('、')+'</div>':''}
+    ${synonym?.forms.length>1?`<div class="det-text det-synonyms">${synonym.forms.map(([name,kana],i)=>`${i===0?'正式名':'別名'}：${escH(name)}（${escH(displayStr(kana))}）`).join('<br>')}</div>`:''}
     <div class="det-text det-summary">${escH(explanation.summary)}</div>
     ${meaningSourceHtml(detailView?.sources?.[idx])}
     ${explanation.details?`<div class="det-text det-details">${escH(explanation.details)}</div>`:''}
@@ -3654,7 +3677,7 @@ async function renderCandidates(){
   try{prepared=await dictionary.prepare(poolHead(),ST.level,[...ST.cpuGenres]);}
   catch{if(revision===candidateRevision)pills.textContent='ことばを よみこめませんでした。もういちど ためしてね。';return;}
   if(revision!==candidateRevision||round!==ST.round)return;
-  const pool=getPool(prepared).filter(r=>!ST.used.has(norm(r.reading)))
+  const pool=getPool(prepared)
     .sort(ShiritoriVocabulary.compareGeneral).slice(0,12);
   const el=document.getElementById('candPills');
   el.innerHTML='';
@@ -3665,7 +3688,7 @@ async function renderCandidates(){
   pool.forEach(r=>{
     const pill=document.createElement('div');
     pill.className='c-pill';
-    pill.textContent=`${displayStr(rowForLevel(r).words[0])}`;
+    pill.textContent=displayStr(r.words[0]);
     pill.addEventListener('click',()=>{syncInput(r.reading);document.getElementById('kbdInput')?.focus();});
     el.appendChild(pill);
   });
@@ -3761,6 +3784,7 @@ function suckIn(word, onDone){
 async function commitWord(speaker, readingInput, row, isNew=false){
   row=rowForLevel(row);
   const n=norm(readingInput);
+  const synonymId=synonymAt(row)?.id;
   const tailB=ST.tail||'—';
   let tailA=lastChar(n);
 
@@ -3778,7 +3802,8 @@ async function commitWord(speaker, readingInput, row, isNew=false){
   ShiritoriPlayers.committed(speaker,entry);
   ST.history.push(entry);
   ShiritoriPlayers.render();
-  ST.used.add(n);
+  ST.used.add(dictionaryReading(n));
+  if(synonymId)ST.usedSynonyms.add(synonymId);
   ST.tail=tailA;
 
   if(speaker!=='CPU'){
@@ -3840,7 +3865,25 @@ function showWordSuggestions(input,rows){
   keep.onclick=()=>{if(ST.cpuBusy)return;ST.suggestionBypass=input;clearWordSuggestions();submitWord();};wrap.appendChild(keep);
   document.getElementById('linkArena').append(wrap);
 }
-async function submitWord(){
+function showSenseChoices(row,round){
+  clearWordSuggestions();
+  const wrap=document.createElement('div');wrap.id='wordSuggestions';
+  const label=document.createElement('p');label.textContent='つかう いみを えらんでね。';wrap.append(label);
+  row.words.forEach((word,i)=>{
+    if(!unusedSense(row,i))return;
+    const button=document.createElement('button');button.type='button';button.className='sm-btn';
+    button.textContent=word+'（'+row.meanings[i]+'）';
+    button.onclick=()=>{
+      if(round===ST.round&&dictionaryReading(ST.currentInput)===row.reading&&wrap.isConnected){
+        submitWord({word,meaning:row.meanings[i]});
+      }
+    };
+    wrap.append(button);
+  });
+  document.getElementById('linkArena').append(wrap);
+  wrap.querySelector('button')?.focus();
+}
+async function submitWord(selectedSense){
   if(!ST.wlLoaded){dictionaryError(ST.round,async()=>{await loadWhitelists();ST.cpuBusy=false;submitWord();});return;}
   if(ST.packBusy||ST.cpuBusy||ST.demoRunning||ST.gameOver||ST.moderationLocked)return;
 
@@ -3860,7 +3903,7 @@ async function submitWord(){
   //  （例:「きゅあほわいと」に「あほ」が含まれてNG判定される等）を避けるため、
   //   ブラックリストチェック自体をスキップする。
   let wlRow;
-  try{wlRow=rowForLevel(await dictionary.reading(n));}
+  try{wlRow=await dictionary.reading(n);}
   catch{dictionaryError(round);return;}
   if(round!==ST.round)return;
 
@@ -3888,15 +3931,18 @@ async function submitWord(){
 
   if(!n){setStatus('error','ことばをにゅうりょくしてください。','');shakeInput();ST.cpuBusy=false;updateWordBox(ST.currentInput);return;}
   if(/[^ぁ-ゖー]/.test(n)){setStatus('error','ひらがなだけつかえます。','');shakeInput();ST.cpuBusy=false;updateWordBox(ST.currentInput);return;}
-  if(ST.used.has(n)){setStatus('error','おなじことばはもうつかえません。','');shakeInput();ST.cpuBusy=false;updateWordBox(ST.currentInput);return;}
+  if(readingUsed(n,wlRow)){setStatus('error','おなじことばはもうつかえません。','');shakeInput();ST.cpuBusy=false;updateWordBox(ST.currentInput);return;}
   if(!wlRow&&ST.suggestionBypass!==n){
     const suggestions=ShiritoriVocabulary.suggestions(n,ST.whitelist,{tail:ST.tail,used:ST.used,level:ST.level,head:firstChar});
     if(suggestions.length){
       setStatus('ready','にている ことばが みつかりました。','よみかたを たしかめてね。');
       try{
-        const complete=await Promise.all(suggestions.map(r=>dictionary.reading(r.reading)));
+        const complete=(await Promise.all(suggestions.map(r=>dictionary.reading(r.reading))))
+          .filter(row=>row&&!readingUsed(row.reading,row));
         if(round!==ST.round)return;
-        ST.cpuBusy=false;updateWordBox(ST.currentInput);showWordSuggestions(n,complete);return;
+        if(complete.length){
+          ST.cpuBusy=false;updateWordBox(ST.currentInput);showWordSuggestions(n,complete);return;
+        }
       }catch{dictionaryError(round);return;}
     }
   }
@@ -3907,7 +3953,21 @@ async function submitWord(){
     setStatus('error',`「${displayStr(ST.tail)}」ではじまることばにしてください。`,'');shakeInput();ST.cpuBusy=false;updateWordBox(ST.currentInput);return;
   }
 
-  const row=wlRow; // 上でホワイトリスト照合済みなのでそのまま再利用
+  let row=rowForLevel(wlRow);
+  if(wlRow?.imagequeries.some(q=>q?.synonym)){
+    const senses=ShiritoriVocabulary.preferGeneral(ShiritoriVocabulary.collapseVariants(wlRow));
+    const eligible=senses.words.flatMap((word,i)=>unusedSense(senses,i)?[i]:[]);
+    const ids=new Set(senses.words.map((_,i)=>synonymAt(senses,i)?.id));
+    if(ids.size>1&&eligible.length>1&&!selectedSense&&!isEndWord(n)){
+      setStatus('ready','つかう いみを えらんでね。','');
+      ST.cpuBusy=false;updateWordBox(ST.currentInput);showSenseChoices(senses,round);return;
+    }
+    const index=selectedSense?eligible.find(i=>senses.words[i]===selectedSense.word&&senses.meanings[i]===selectedSense.meaning):eligible[0];
+    if(index===undefined){
+      ST.cpuBusy=false;updateWordBox(ST.currentInput);return;
+    }
+    row=ShiritoriVocabulary.project(senses,[index]);
+  }
   ST.suggestionBypass=null;clearWordSuggestions();
   if(isEndWord(n)){
     if(ShiritoriPlayers.enabled()){await ShiritoriPlayers.ending();return;}
@@ -3965,7 +4025,7 @@ async function submitWord(){
     saveSettings();
   }
 
-  const finalRow=lookupRow(n);
+  const finalRow=row||lookupRow(n);
 
   const wb=document.getElementById('linkDraft');
   wb.classList.remove('typing','valid','nok');
@@ -3997,20 +4057,28 @@ function shakeInput(){
 function chooseWeightedWord(pool){
   const general=pool.filter(r=>!ShiritoriVocabulary.namedOnly(r));
   if(general.length)pool=general;
-  const weights=pool.map(r=>1 + 3/(r.level || 1) + 3/Math.max(2,norm(r.reading).length));
+  const grouped=new Map();
+  for(const row of pool){
+    const key=synonymAt(row)?.id||row;
+    if(!grouped.has(key))grouped.set(key,[]);
+    grouped.get(key).push(row);
+  }
+  const choices=[...grouped.values()];
+  const weights=choices.map(rows=>Math.max(...rows.map(r=>1+3/(r.level||1)+3/Math.max(2,norm(r.reading).length))));
   let ticket=Math.random()*weights.reduce((a,b)=>a+b,0);
-  for(let i=0;i<pool.length;i++){ticket-=weights[i];if(ticket<0)return pool[i];}
-  return pool[pool.length-1] || null;
+  const index=weights.findIndex(weight=>(ticket-=weight)<0);
+  const readings=choices[index]||choices.at(-1);
+  return readings?.[readings.length===1?0:Math.floor(Math.random()*readings.length)]||null;
 }
 function chooseCpuFromPool(available){
   // 「ん」で終わらない候補と、終わる候補を分ける
   const poolSafe=available.filter(r=>
-    !ST.used.has(norm(r.reading))&&
+    !readingUsed(r.reading,r)&&
     !isEndWord(r.reading)&&
     (!ST.tail||firstChar(r.reading)===ST.tail)
   );
   const poolN=available.filter(r=>
-    !ST.used.has(norm(r.reading))&&
+    !readingUsed(r.reading,r)&&
     isEndWord(r.reading)&&
     (!ST.tail||firstChar(r.reading)===ST.tail)
   );
@@ -4108,7 +4176,7 @@ function resetGame(announce=true){
   clearInterval(ST.homoTimer);ST.homoTimer=null;
   if(ST.homoTimeout){ clearTimeout(ST.homoTimeout); ST.homoTimeout=null; }
   ST.detailToken++;
-  ST.score={you:0,cpu:0};ST.history=[];ST.used=new Set();
+  ST.score={you:0,cpu:0};ST.history=[];ST.used=new Set();ST.usedSynonyms=new Set();
   ST.tail='';ST.cpuBusy=false;ST.demoRunning=false;ST.gameOver=false;
   ST.replayPending=false;ST.replayOverlayOpen=false;
   document.body.classList.remove('panic');

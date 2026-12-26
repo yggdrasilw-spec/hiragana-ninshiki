@@ -6,11 +6,17 @@ const source=fs.readFileSync(path.join(root,'shiritori-speech.js'),'utf8').repla
 function converter(map=realMap,words=known){
   const ctx=vm.createContext({window:{},dictionary:{lookup:n=>words.has(n)},AbortController,setTimeout,clearTimeout,
     fetch:async()=>({ok:true,json:async()=>map})});
+  vm.runInContext(fs.readFileSync(path.join(root,'shiritori-synonyms.js'),'utf8'),ctx);
   vm.runInContext(source+'\nglobalThis.convert=ShiritoriSpeech.readings;',ctx);
   return async text=>Array.from(await ctx.convert(text));
 }
 (async()=>{
   const read=converter();
+  for(const [spelling,reading] of [
+    ['ファミリーコンピュータ','ふぁみりーこんぴゅーた'],['ファミコン','ふぁみこん'],
+    ['PlayStation 5','ぷれいすてーしょんふぁいぶ'],['ＰＳ５','ぴーえすふぁいぶ'],
+    ['Nintendo Switch 2','にんてんどーすいっちつー'],['Switch 2','すいっちつー']
+  ])assert.ok((await read(spelling)).includes(reading),spelling);
   for(const text of ['コクサイ　レンゴウ','国際 連合','国際 れんごう','国際\nれんごう'])assert.deepEqual(await read(text),['こくさいれんごう']);
   assert.deepEqual(await read('日本 こく 憲法'),['にほんこくけんぽう']);
   assert.deepEqual(await read('金'),realMap['金'].filter(n=>known.has(n)));

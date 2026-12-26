@@ -76,7 +76,7 @@ const ShiritoriKeyboardGuide=(()=>{
     // even after the committed draft is cleared. Guide the text the child sees.
     if(ST.inputMode==='kbd'){
       draftText=norm(document.getElementById('kbdInput').value);
-      draftValid=!!(draftText&&inWhitelist(draftText)&&(!ST.tail||firstChar(draftText)===ST.tail)&&!isEndWord(draftText)&&!ST.used.has(draftText));
+      draftValid=!!(draftText&&inWhitelist(draftText)&&(!ST.tail||firstChar(draftText)===ST.tail)&&!isEndWord(draftText)&&!readingUsed(draftText));
     }
     const cue=document.getElementById('typingCue');if(!cue)return;
     keys.forEach(k=>k.g.classList.remove('hint-next','hint-edit'));
@@ -86,8 +86,8 @@ const ShiritoriKeyboardGuide=(()=>{
     else if(ST.cpuBusy||ST.demoRunning||ST.moderationLocked)message='いまは まってね。';
     else if(composing)message='へんかん中だよ。Enterで よみを きめてから つなげよう。';
     else if(draftValid){message=`みどりに ひかる Enterキーを おして「${displayStr(draftText)}」を つなげよう。`;key='Enter';}
-    else if(draftText&&(isEndWord(draftText)||ST.used.has(draftText)||(ST.tail&&firstChar(draftText)!==ST.tail))){
-      const why=isEndWord(draftText)?'「ん」のつぎは つなげられないね。':ST.used.has(draftText)?'もう つかった ことばだよ。':`つぎは「${displayStr(ST.tail)}」からだよ。`;
+    else if(draftText&&(isEndWord(draftText)||readingUsed(draftText)||(ST.tail&&firstChar(draftText)!==ST.tail))){
+      const why=isEndWord(draftText)?'「ん」のつぎは つなげられないね。':readingUsed(draftText)?'もう つかった ことばだよ。':`つぎは「${displayStr(ST.tail)}」からだよ。`;
       message=why+' きいろに ひかる Backspaceキーで １もじずつ けして なおそう。';key='Backspace';
     }else message=ST.tail?`つぎは「${displayStr(ST.tail)}」から。かきなおすときは Backspaceで けせるよ。`:'ことばを いれよう。かきなおすときは Backspaceで けせるよ。';
     const text=document.getElementById('typingCueText');if(text.textContent!==message)text.textContent=message;

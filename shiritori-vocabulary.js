@@ -255,9 +255,21 @@
 
   function collapseVariants(row, eligible, detail = false) {
     const active = variantDecisions(row).filter(g => g.representative !== undefined);
-    const groups = detail && row?.words && !row._indexOnly
+    const reviewed = detail && row?.words && !row._indexOnly
       ? applyDetailOnlyReview(row, reviewedDetailDecisions(row, active, eligible), eligible)
       : active;
+    const bySynonym = new Map();
+    row?.imagequeries?.forEach((query,i)=>{
+      const id=query?.synonym?.id;
+      if(!id)return;
+      if(!bySynonym.has(id))bySynonym.set(id,[]);
+      bySynonym.get(id).push(i);
+    });
+    const synonyms=[...bySynonym.values()].filter(indices=>indices.length>1);
+    const groups=[
+      ...reviewed.filter(group=>!synonyms.some(indices=>indices.some(i=>group.indices.includes(i)))),
+      ...synonyms.map(indices=>({indices,representative:indices[0],reason:'reviewed-synonym'}))
+    ];
     if (!groups.length && !eligible) return row;
     const allowed = new Set(eligible || row.words.map((_, i) => i));
     const choices = new Map();
@@ -303,7 +315,7 @@
     for(const key of ['words','meanings','meaningLevels','imagequeries','genres','namedSenses','spellings','comparisonImages'])if(Array.isArray(row[key]))result[key]=indices.map(i=>row[key][i]);
     return result;
   }
-  function namedAt(row,i){return row.namedSenses?.[i]??isNamedSense(row.words[i],row.meanings[i]);}
+  function namedAt(row,i){return row.namedSenses?.[i]??(Boolean(row.imagequeries?.[i]?.synonym)||isNamedSense(row.words[i],row.meanings[i]));}
   function namedOnly(row){return !!row?.words?.length&&row.words.every((w,i)=>namedAt(row,i));}
   function compareGeneral(a,b){return Number(namedOnly(a))-Number(namedOnly(b));}
   function project(row,indices){

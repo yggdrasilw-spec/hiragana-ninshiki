@@ -5,12 +5,20 @@ function build(root){
   const read=f=>fs.readFileSync(path.join(root,f),'utf8');
   const csv=read('whitelist.csv'),html=read('shiritori.html');
   const context=vm.createContext({});context.window=context;
-  for(const file of ['shiritori-image-policy.js','shiritori-vocabulary.js','shiritori-grade-policy.js','shiritori-mrs-details.js','shiritori-meaning-sources.js'])vm.runInContext(read(file),context);
+  for(const file of ['shiritori-image-policy.js','shiritori-vocabulary.js','shiritori-grade-policy.js','shiritori-mrs-details.js','shiritori-meaning-sources.js','shiritori-synonyms.js'])vm.runInContext(read(file),context);
   if(context.ShiritoriGradePolicy.sourceSha256!==hash(csv))throw Error('Grade policy is stale: rebuild grade bands before delivery');
   const parser=html.match(/function parseCSV\([\s\S]*?return Array.from\(map.values\(\)\);\s*}/)?.[0];
   if(!parser)throw Error('CSV parser not found');
   vm.runInContext(parser,context);
   const rows=context.parseCSV(csv,true);
+  const synonyms=new Set();
+  for(const row of rows)row.imagequeries.forEach((query,i)=>{
+    if(!query.synonym)return;
+    const key=[row.reading,row.words[i],row.meanings[i]].join('\t');
+    if(synonyms.has(key))throw Error('Duplicate dictionary sense in synonyms: '+key);
+    synonyms.add(key);
+  });
+  if(synonyms.size!==context.ShiritoriSynonyms.size)throw Error('Synonyms contain unmatched exact meanings');
   const attached=rows.reduce((count,row)=>count+row.words.filter((word,i)=>
     context.ShiritoriMrsDetails.get(row.reading,word,row.meanings[i])).length,0);
   if(attached!==context.ShiritoriMrsDetails.entries.length)throw Error('Mrs. GREEN APPLE details are stale: unmatched exact meanings');
@@ -94,7 +102,7 @@ function build(root){
     const flags=row.words.map((word,i)=>{
       const meaning=row.meanings[i],key=senseCatalog.key({reading:row.reading,word,meaning});
       if(reviewedGeneral.has(key))return false;
-      return named.has(key)||context.ShiritoriVocabulary.isNamedSense(word,meaning)||null;
+      return named.has(key)||context.ShiritoriVocabulary.namedAt(row,i)||null;
     });
     if(flags.some(flag=>flag!==null))row.namedSenses=flags;
   }
