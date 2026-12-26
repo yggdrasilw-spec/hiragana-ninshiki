@@ -3634,6 +3634,13 @@ function meaningSourceHtml(source){
   const links=[source,...(source.references||[])].filter(s=>/^https:\/\//.test(s.url)).map(s=>`<a href="${escH(s.url)}" target="_blank" rel="noopener">${escH(s.title)}</a>`).join(' / ');
   return `<div class="det-text det-source" style="font-size:12px">出典：${links}${license}</div>`;
 }
+function placeMapLinkHtml(source){
+  if(typeof source?.mapQuery!=='string'||!source.mapQuery)return '';
+  const url=new URL('https://www.google.com/maps/search/');
+  url.searchParams.set('api','1');
+  url.searchParams.set('query',source.mapQuery);
+  return '<div class="det-text"><a href="'+escH(url.href)+'" target="_blank" rel="noopener noreferrer">Googleマップで見る</a></div>';
+}
 function renderDetailSlide(words,meanings,imgs,idx,isNew,readingText){
   const w=words[idx]||'';
   const m=meanings[idx]||'';
@@ -3653,6 +3660,7 @@ function renderDetailSlide(words,meanings,imgs,idx,isNew,readingText){
     ${synonym?.forms.length>1?`<div class="det-text det-synonyms">${synonym.forms.map(([name,kana],i)=>`${i===0?'正式名':'別名'}：${escH(name)}（${escH(displayStr(kana))}）`).join('<br>')}</div>`:''}
     <div class="det-text det-summary">${escH(explanation.summary)}</div>
     ${meaningSourceHtml(detailView?.sources?.[idx])}
+    ${placeMapLinkHtml(detailView?.sources?.[idx])}
     ${explanation.details?`<div class="det-text det-details">${escH(explanation.details)}</div>`:''}
     ${isMulti?`<div class="det-homo" aria-live="polite">いみ ${idx+1} / ${words.length}</div>
       <div class="det-controls"><button type="button" id="detPrev">◀ まえのいみ</button><button type="button" id="detNext">つぎのいみ ▶</button></div>`:''}

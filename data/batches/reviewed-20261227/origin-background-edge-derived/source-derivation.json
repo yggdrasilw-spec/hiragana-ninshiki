@@ -1,0 +1,67 @@
+{
+  "format": "edge-background-derivation-v1",
+  "sourceFile": "sheets/origin-20261226-sheet-01.png",
+  "sourceSha256": "495d91113b477b00574bca4ab6e2500dace10fe3e33c4a9adda0ff3412f9098b",
+  "baseCropReport": "../origin-original-unchanged/crop-validation.json",
+  "baseCropReportSha256": "0aee1cd463a45c88c27f8ad945e7cc7595233eb6ff02a9ed2dab9ae6c00a9843",
+  "derivedFile": "sheets/origin-20261226-sheet-01-edge.png",
+  "derivedSha256": "b652a59c6eb669e729fb46ad6cfe71a552cbc85259eba0a7b979dfa48110b452",
+  "changedNativePixels": 4564,
+  "records": [
+    {
+      "id": 128916,
+      "side": "左",
+      "box": [
+        318,
+        633,
+        622,
+        936
+      ],
+      "beforeTileSha256": "809ac675c48c9f3c01e72b66636dc45b02863c206564d2717587d9627f7adb0a",
+      "changedNativePixels": 499,
+      "columns": [
+        0,
+        251,
+        231,
+        17
+      ]
+    },
+    {
+      "id": 128918,
+      "side": "右",
+      "box": [
+        942,
+        633,
+        1247,
+        936
+      ],
+      "beforeTileSha256": "e42648b6d063c4b8047415ce7786e624e4c8d52bc871ee3fe254e04e42af2ad2",
+      "changedNativePixels": 443,
+      "columns": [
+        283,
+        158,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 128919,
+      "side": "右",
+      "box": [
+        6,
+        942,
+        312,
+        1246
+      ],
+      "beforeTileSha256": "a8bcbff81485574afd0712f0c6da48ea259c8de70354d77b30529d79c9f6aed4",
+      "changedNativePixels": 448,
+      "columns": [
+        0,
+        249,
+        195,
+        4
+      ]
+    }
+  ],
+  "description": "Only near-white divider-tinted paper within four original measured crop-side pixels was restored from untouched near-white paper in the same row. Source dividers, original pixels outside masks and prior accepted cells are identical."
+}
