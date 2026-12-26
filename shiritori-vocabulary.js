@@ -249,8 +249,34 @@
     return [...active.filter(group => !overlaps.includes(group)), decision];
   }
 
+  const sharedPictures = typeof module !== 'undefined'
+    ? require('./shiritori-image-comparisons.js')
+    : root.ShiritoriImageComparisons || [];
+  const sharedPicturesBySense = new Map(sharedPictures.map(entry => [
+    JSON.stringify([entry.reading, entry.word, entry.meaning]), entry
+  ]));
+
   function collapseDetailVariants(row, eligible) {
-    return collapseVariants(row, eligible, true);
+    const view = collapseVariants(row, eligible, true);
+    if (!view?.words || view._indexOnly) return view;
+    const keys = view.words.map((word, i) => JSON.stringify([view.reading, word, view.meanings[i]]));
+    const entries = keys.map((key, i) => {
+      const entry = sharedPicturesBySense.get(key);
+      const current = view.imagequeries[i];
+      return entry && keys.indexOf(key) === keys.lastIndexOf(key)
+        && (!entry.alternate || entry.alternate !== entry.asset)
+        && !view.comparisonImages?.[i] && (current?.asset || null) === entry.expectedAsset && !namedAt(view, i)
+        && (!current?.asset || (current.mode === 'asset' && current.credit === imageCredit)) ? entry : null;
+    });
+    if (!entries.some(Boolean)) return view;
+    const savedImage = asset => ({mode:'asset', asset, credit:imageCredit});
+    return {
+      ...view,
+      imagequeries: view.imagequeries.map((query, i) => entries[i]
+        ? {...query, ...savedImage(entries[i].asset)} : query),
+      comparisonImages: entries.map((entry, i) => view.comparisonImages?.[i]
+        || (entry?.alternate ? [savedImage(entry.asset), savedImage(entry.alternate)] : null)),
+    };
   }
 
   function collapseVariants(row, eligible, detail = false) {
