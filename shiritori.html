@@ -1688,7 +1688,7 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
 <script src="shiritori-keyboard-guide.js?v=20261019cpu-backspace"></script>
 <script src="shiritori-assets.js?v=20261018"></script>
 <script src="shiritori-image-policy.js?v=20261014"></script>
-<script src="shiritori-mrs-details.js?v=a854a1b165f3a15f"></script>
+<script src="shiritori-mrs-details.js?v=78a1bda08dca457"></script>
 <script src="shiritori-meaning-sources.js?v=20261226-road-station"></script>
 <script src="shiritori-reviewed-spellings.js?v=20261226-reviewed-detail-batch3"></script>
 <script src="shiritori-vocabulary.js?v=20261220-reviewed-detail-batch1"></script>
@@ -1706,7 +1706,11 @@ const GAS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbzhozZM7-DWaozn
    DATA FILES
    同一フォルダの CSV / TXT を読み込む
 ═══════════════════════════════════════════════════════════ */
-const dictionary = new ShiritoriDictionary({normalize:norm,head:firstChar});
+function dictionaryReading(value){
+  const reading = norm(value);
+  return reading === 'わたしのおと' ? 'わたしのね' : reading;
+}
+const dictionary = new ShiritoriDictionary({normalize:dictionaryReading,head:firstChar});
 const BLACKLIST_TXT_URL = './blacklist.txt';
 // Dictionary payloads use content-addressed HTTP caching, never localStorage.
 const BLACKLIST_CACHE_KEY = 'shiri-blacklist-txt';
@@ -2456,7 +2460,7 @@ function updateWordBox(input){
   if(!draftComposing&&field.value!==displayStr(n))field.value=displayStr(n);
   field.placeholder=ST.tail?`「${displayStr(ST.tail)}」から つなげよう`:'ことばを いれてね';
   document.getElementById('kbdInput').placeholder=field.placeholder;
-  const valid=n&&inWhitelist(n)&&(!ST.tail||firstChar(n)===ST.tail)&&!isEndWord(n)&&!ST.used.has(n);
+  const valid=n&&inWhitelist(n)&&(!ST.tail||firstChar(n)===ST.tail)&&!isEndWord(n)&&!ST.used.has(dictionaryReading(n));
   document.getElementById('linkDraft').className=n?(valid?'valid':'typing'):'';
   WordHandwritingUI.updateSubmitState();
   ShiritoriKeyboardGuide.refresh({text:n,valid:!!valid});
@@ -3849,7 +3853,7 @@ async function submitWord(){
   const round=ST.round;
   document.getElementById('btnOk').disabled = true;
 
-  const n=norm(ST.currentInput);
+  const n=dictionaryReading(ST.currentInput);
 
   // ★ ホワイトリスト先読み：登録済みの言葉かどうかを先に確認する。
   //   登録済みの言葉であれば、ブラックリストの部分一致による誤検知
