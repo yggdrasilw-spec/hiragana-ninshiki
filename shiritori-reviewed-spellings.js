@@ -336832,7 +336832,7 @@ const reviewedSpellingGroups =
       {
         "id": 38537,
         "word": "ＪＰＣＺ",
-        "meaning": "日本海上で、極気団と温かい気団が衝突してできる雲や降水の帯。",
+        "meaning": "大陸からの寒気の流れが山地で分かれ、日本海で再び合流してできる収束帯。帯状の雲が発達することがある。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -336842,7 +336842,7 @@ const reviewedSpellingGroups =
       {
         "id": 115819,
         "word": "ジェーピーシーゼット",
-        "meaning": "日本海上で、極気団と温かい気団が衝突してできる雲や降水の帯。",
+        "meaning": "大陸からの寒気の流れが山地で分かれ、日本海で再び合流してできる収束帯。帯状の雲が発達することがある。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -353818,7 +353818,7 @@ const reviewedSpellingGroups =
       {
         "id": 37751,
         "word": "発熱反応",
-        "meaning": "化学反応の際に、熱や光を周囲に放出する現象。",
+        "meaning": "周囲に熱を放出する化学反応。",
         "level": 5,
         "genre": "chemistry",
         "asset": null,
@@ -353828,7 +353828,7 @@ const reviewedSpellingGroups =
       {
         "id": 114343,
         "word": "はつねつはんのう",
-        "meaning": "化学反応の際に、熱や光を周囲に放出する現象。",
+        "meaning": "周囲に熱を放出する化学反応。",
         "level": 4,
         "genre": "chemistry",
         "asset": null,
@@ -503151,7 +503151,7 @@ const reviewedSpellingGroups =
       {
         "id": 37305,
         "word": "太陽系小天体",
-        "meaning": "太陽のまわりを公転する、惑星や衛星より小さい天体の総称。",
+        "meaning": "太陽の周りを回る天体のうち、惑星・準惑星・衛星を除いたものの総称。小惑星や彗星などが含まれる。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -503160,7 +503160,7 @@ const reviewedSpellingGroups =
       {
         "id": 116557,
         "word": "たいようけいしょうてんたい",
-        "meaning": "太陽のまわりを公転する、惑星や衛星より小さい天体の総称。",
+        "meaning": "太陽の周りを回る天体のうち、惑星・準惑星・衛星を除いたものの総称。小惑星や彗星などが含まれる。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -504972,7 +504972,7 @@ const reviewedSpellingGroups =
       {
         "id": 37584,
         "word": "単位胞",
-        "meaning": "結晶の構造を表すために、繰り返しの最小単位として定めた立方体。",
+        "meaning": "結晶の構造を繰り返しで表すための基本の区画。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -504981,7 +504981,7 @@ const reviewedSpellingGroups =
       {
         "id": 107606,
         "word": "たんいぼう",
-        "meaning": "結晶の構造を表すために、繰り返しの最小単位として定めた立方体。",
+        "meaning": "結晶の構造を繰り返しで表すための基本の区画。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -514788,7 +514788,7 @@ const reviewedSpellingGroups =
       {
         "id": 38554,
         "word": "波腹",
-        "meaning": "波動が振動するとき、振幅が最も大きくなる点。",
+        "meaning": "定常波で振幅が最も大きい点。",
         "level": 5,
         "genre": "physics",
         "asset": null,
@@ -514797,7 +514797,7 @@ const reviewedSpellingGroups =
       {
         "id": 103594,
         "word": "はふく",
-        "meaning": "波動が振動するとき、振幅が最も大きくなる点。",
+        "meaning": "定常波で振幅が最も大きい点。",
         "level": 4,
         "genre": "physics",
         "asset": null,
