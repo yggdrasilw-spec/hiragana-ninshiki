@@ -36,7 +36,7 @@ function build(){
           license:'Natural Earth（パブリックドメイン）',licenseUrl:map.licenseUrl};
       }else if(r.artwork){
         const art=r.artwork;
-        assert.match(art.asset,/^assets[/]shiritori[/]art-pd-\d+-[a-f0-9]+[.]jpg$/);
+        assert.match(art.asset,/^assets[/]shiritori[/](?:art-pd|history-cc0|history-naj)-\d+-[a-f0-9]+[.]jpg$/);
         assert.ok(art.text&&[art.sourceUrl,art.licenseUrl,art.workUrl].every(url=>/^https:\/\//.test(url)));
         entries[key]={...(entries[key]||source),artwork:art};
       }else entries[key]=source;
