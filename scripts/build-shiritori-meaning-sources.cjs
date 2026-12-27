@@ -24,7 +24,17 @@ function build(){
           r.mapLicenseUrl==='https://creativecommons.org/licenses/by/4.0/'?
           {mapQuery:r.mapQuery,license:r.mapLicense,licenseUrl:r.mapLicenseUrl}:{}),
         ...(r.sources.length>1?{references:r.sources.slice(1).map((url,i)=>({url,title:r.sourceTitles[i+1]}))}:{})};
-      if(r.artwork){
+      if(r.worldMap){
+        const map=r.worldMap;
+        assert.ok(typeof map.query==='string'&&map.query.trim()&&typeof map.caption==='string'&&map.caption.trim());
+        assert.match(map.source,/^https:\/\/github\.com\/nvkelso\/natural-earth-vector\/blob\/[a-f0-9]{40}\/geojson\/ne_[a-z0-9_]+\.geojson$/);
+        assert.equal(map.licenseUrl,'https://www.naturalearthdata.com/about/terms-of-use/');
+        const existing=entries[key]||source;
+        const references=[...(existing.references||[]),{title:source.title,url:source.url},...(source.references||[])];
+        const links=[...new Map(references.filter(link=>link.url!==existing.url).map(link=>[link.url,link])).values()];
+        entries[key]={...existing,...(links.length?{references:links}:{}),mapQuery:map.query,mapCaption:map.caption,
+          license:'Natural Earth（パブリックドメイン）',licenseUrl:map.licenseUrl};
+      }else if(r.artwork){
         const art=r.artwork;
         assert.match(art.asset,/^assets[/]shiritori[/]art-pd-\d+-[a-f0-9]+[.]jpg$/);
         assert.ok(art.text&&[art.sourceUrl,art.licenseUrl,art.workUrl].every(url=>/^https:\/\//.test(url)));

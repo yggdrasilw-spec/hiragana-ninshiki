@@ -1,0 +1,449 @@
+{
+  "additions": [
+    {
+      "reading": "あらはばーど",
+      "word": "アラハバード",
+      "meaning": "インドの都市プラヤーグラージの旧名。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_populated_places_simple.geojson",
+        "https://prayagraj.nic.in/tourist-place/alfred-park-chandra-shekhar-azad-park/"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工",
+        "地名・地物の照合資料"
+      ],
+      "worldMap": {
+        "query": "Prayagraj, Uttar Pradesh, India",
+        "caption": "赤い点は地物の代表位置（概略）",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_populated_places_simple.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "べねるくす",
+      "word": "ベネルクス",
+      "meaning": "ベルギー・オランダ・ルクセンブルクの三国をまとめた呼称。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_admin_0_countries.geojson",
+        "https://www.benelux.int/en/information-for-citizens/benelux-union/about-us/"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工",
+        "地名・地物の照合資料"
+      ],
+      "worldMap": {
+        "query": "Benelux Union, Europe",
+        "caption": "赤い線は地図データの範囲（概略）",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_admin_0_countries.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "こんごがわ",
+      "word": "コンゴ川",
+      "meaning": "中央アフリカを流れ大西洋へ注ぐ川。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_rivers_lake_centerlines.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Congo River",
+        "caption": "赤い線は収録されている主な流路",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_rivers_lake_centerlines.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "ざんべじがわ",
+      "word": "ザンベジ川",
+      "meaning": "アフリカ南部を流れインド洋へ注ぐ川。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_rivers_lake_centerlines.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Zambezi River",
+        "caption": "赤い線は収録されている主な流路",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_rivers_lake_centerlines.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "どなうがわ",
+      "word": "ドナウ川",
+      "meaning": "ヨーロッパ中部から南東部を流れ黒海へ注ぐ川。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_rivers_lake_centerlines.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Danube River",
+        "caption": "赤い線は収録されている主な流路",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_rivers_lake_centerlines.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "いんだすがわ",
+      "word": "インダス川",
+      "meaning": "チベット高原付近に源を発しパキスタンなどを流れる川。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_rivers_lake_centerlines.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Indus River",
+        "caption": "赤い線は収録されている主な流路",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_rivers_lake_centerlines.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "いらわじがわ",
+      "word": "イラワジ川",
+      "meaning": "ミャンマーを南北に流れる川。エーヤワディー川ともいう。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_rivers_lake_centerlines.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Ayeyarwady River, Myanmar",
+        "caption": "赤い線は収録されている主な流路",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_rivers_lake_centerlines.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "まーれーがわ",
+      "word": "マレー川",
+      "meaning": "オーストラリア南東部を流れる川。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_rivers_lake_centerlines.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Murray River, Australia",
+        "caption": "赤い線は収録されている主な流路",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_rivers_lake_centerlines.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "ゔぃくとりあこ",
+      "word": "ヴィクトリア湖",
+      "meaning": "東アフリカのウガンダ・ケニア・タンザニアにまたがる湖。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Lake Victoria, East Africa",
+        "caption": "赤い線は地図データの範囲（概略）",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "たんがにーかこ",
+      "word": "タンガニーカ湖",
+      "meaning": "東アフリカの大地溝帯にある細長く深い湖。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Lake Tanganyika",
+        "caption": "赤い線は地図データの範囲（概略）",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "てぃてぃかかこ",
+      "word": "ティティカカ湖",
+      "meaning": "ペルーとボリビアの国境にある高地の湖。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Lake Titicaca, Peru and Bolivia",
+        "caption": "赤い線は地図データの範囲（概略）",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "すぺりおるこ",
+      "word": "スペリオル湖",
+      "meaning": "北アメリカの五大湖で最も深く、水量も最も多い湖。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Lake Superior",
+        "caption": "赤い線は地図データの範囲（概略）",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "じぶらるたるかいきょう",
+      "word": "ジブラルタル海峡",
+      "meaning": "ヨーロッパとアフリカの間で大西洋と地中海を結ぶ海峡。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_geography_marine_polys.geojson",
+        "https://www.marineregions.org/gazetteer.php?id=3346&p=details"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工",
+        "地名・地物の照合資料"
+      ],
+      "worldMap": {
+        "query": "Strait of Gibraltar",
+        "caption": "赤い点は地物の代表位置（概略）",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_geography_marine_polys.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "うぃにぺぐこ",
+      "word": "ウィニペグ湖",
+      "meaning": "カナダのマニトバ州の湖。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Lake Winnipeg, Manitoba",
+        "caption": "赤い線は地図データの範囲（概略）",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "まらういこ",
+      "word": "マラウイ湖",
+      "meaning": "アフリカ大陸東南部の湖。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Lake Malawi, Africa",
+        "caption": "赤い線は地図データの範囲（概略）",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "ゔぇーねるんこ",
+      "word": "ヴェーネルン湖",
+      "meaning": "スウェーデンで最大、ヨーロッパで3番目に大きい湖。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Vänern, Sweden",
+        "caption": "赤い線は地図データの範囲（概略）",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "にからぐあこ",
+      "word": "ニカラグア湖",
+      "meaning": "中央アメリカ最大の淡水湖であるテクトニック（地溝性）湖。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Lake Nicaragua, Nicaragua",
+        "caption": "赤い線は地図データの範囲（概略）",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "まらかいぼこ",
+      "word": "マラカイボ湖",
+      "meaning": "ベネズエラの塩湖。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_geography_marine_polys.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Lake Maracaibo, Venezuela",
+        "caption": "赤い線は地図データの範囲（概略）",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_geography_marine_polys.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "とんれさっぷ",
+      "word": "トンレサップ",
+      "meaning": "カンボジアの湖。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Tonlé Sap Lake, Cambodia",
+        "caption": "赤い線は地図データの範囲（概略）",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "ねいこ",
+      "word": "ネイ湖",
+      "meaning": "北アイルランドの淡水湖。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Lough Neagh, Northern Ireland",
+        "caption": "赤い線は地図データの範囲（概略）",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "おうるこ",
+      "word": "オウル湖",
+      "meaning": "フィンランド中部の湖。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Oulujärvi, Finland",
+        "caption": "赤い線は地図データの範囲（概略）",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "しーだーこ",
+      "word": "シーダー湖",
+      "meaning": "サスカチュワン川、マニトバ州、カナダの湖。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson",
+        "https://www.gov.mb.ca/nrnd/fish-wildlife/fish/commercial_fishing/pubs/cedar-lake-2025-assessment.pdf#page=6"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工",
+        "地名・地物の照合資料"
+      ],
+      "worldMap": {
+        "query": "Cedar Lake, Manitoba, Canada",
+        "caption": "赤い線は地図データの範囲（概略）",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    },
+    {
+      "reading": "ふぃんらんどわん",
+      "word": "フィンランド湾",
+      "meaning": "バルト海東部にある湾。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_geography_marine_polys.geojson"
+      ],
+      "sourceTitles": [
+        "Natural Earth の地図データを加工"
+      ],
+      "worldMap": {
+        "query": "Gulf of Finland, Baltic Sea",
+        "caption": "赤い線は地図データの範囲（概略）",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_geography_marine_polys.geojson",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      }
+    }
+  ]
+}
