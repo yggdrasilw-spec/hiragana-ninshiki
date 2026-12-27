@@ -44,10 +44,15 @@ function mapImageQuery(entry,source,registration){
   const map=registration.byId.get(entry.id);
   if(!map)return {ja:entry.word,en:null,asset:null,mode:'none',credit:null,category:'other',source};
   const prefix=map.prefecture+map.county;
-  if(entry.kind!=='municipality'||map.kind!==entry.kind||entry.word!==map.word||entry.reading!==map.reading||
-     entry.meaning!==map.meaning||entry.locations.length!==1||entry.locations[0]!==prefix||
-     !entry.sources.every(record=>record.dataset==='japan-post'&&record.code===map.code)||
-     map.mapsQuery!==prefix+entry.word)
+  const isMunicipality=entry.kind==='municipality'&&entry.locations.length===1&&entry.locations[0]===prefix&&
+    entry.sources.every(record=>record.dataset==='japan-post'&&record.code===map.code)&&map.mapsQuery===prefix+entry.word;
+  const isPrefecture=entry.kind==='prefecture'&&entry.locations.length===1&&entry.locations[0]==='日本'&&
+    map.prefecture===entry.word&&map.county===''&&map.codeKind==='JIS X 0401'&&
+    /^(0[1-9]|[1-3]\d|4[0-7])$/.test(map.prefectureCode)&&map.code===map.prefectureCode+'000'&&
+    entry.sources.every(record=>record.dataset==='japan-post'&&/^\d{5}$/.test(record.code)&&record.code.startsWith(map.prefectureCode))&&
+    map.mapsQuery===entry.word;
+  if(map.kind!==entry.kind||entry.word!==map.word||entry.reading!==map.reading||entry.meaning!==map.meaning||
+     (!isMunicipality&&!isPrefecture))
     throw Error('Japan place map differs from the dictionary: '+entry.id);
   registration.byId.delete(entry.id);
   return {ja:entry.word,en:null,asset:map.asset,mode:'asset',credit:map.credit,category:'other',
