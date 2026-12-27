@@ -1,0 +1,139 @@
+{
+  "additions": [
+    {
+      "reading": "きろ",
+      "word": "キロ",
+      "meaning": "単位の前について、1000倍を表す接頭語。記号は小文字のk。たとえば1 kmは1000 m。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://www.bipm.org/en/measurement-units/si-prefixes"
+      ],
+      "sourceTitles": [
+        "BIPM SI Prefixes"
+      ],
+      "details": "100 mが10区間で1 km。キロは千倍を表す。",
+      "imageSourceReview": {
+        "kind": "exact-meaning",
+        "rationale": "100 mが10区間で1 km。キロは千倍を表す。",
+        "senseSha256": "2058be6ec2523066d44cc588d42436f1f87401feee885933f3832195863fc157"
+      }
+    },
+    {
+      "reading": "りぱーぜ",
+      "word": "リパーゼ",
+      "meaning": "脂質の結合を水との反応で切る酵素。消化では、食べ物の脂を分解するものがある。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://iubmb.qmul.ac.uk/enzyme/EC3/1/1/3.html",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4861230/"
+      ],
+      "sourceTitles": [
+        "IUBMB EC 3.1.1.3",
+        "The Biogenesis of Chylomicrons"
+      ],
+      "details": "消化の例。リパーゼが食べ物の脂を分ける。",
+      "imageSourceReview": {
+        "kind": "exact-meaning",
+        "rationale": "消化の例。リパーゼが食べ物の脂を分ける。",
+        "senseSha256": "2a51dd7d61c0c08843bc5371da636f1b349fdff6115c15bf5e58a3e25b89c020"
+      }
+    },
+    {
+      "reading": "とろんびん",
+      "word": "トロンビン",
+      "meaning": "血液中のフィブリノゲンに作用し、凝固を引き起こす酵素。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://iubmb.qmul.ac.uk/enzyme/EC3/4/21/5.html"
+      ],
+      "sourceTitles": [
+        "IUBMB EC 3.4.21.5"
+      ],
+      "details": "血を固める網ができるのを助ける酵素。",
+      "imageSourceReview": {
+        "kind": "exact-meaning",
+        "rationale": "血を固める網ができるのを助ける酵素。",
+        "senseSha256": "499bcc4768076c423d33f230edd1b3cc33a996edb233e641caf91910b96e8c6e"
+      }
+    },
+    {
+      "reading": "ぷらすみん",
+      "word": "プラスミン",
+      "meaning": "血塊のフィブリンを溶かす酵素。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://iubmb.qmul.ac.uk/enzyme/EC3/4/21/7.html"
+      ],
+      "sourceTitles": [
+        "IUBMB EC 3.4.21.7"
+      ],
+      "details": "血のかたまりにある網を切る酵素。",
+      "imageSourceReview": {
+        "kind": "exact-meaning",
+        "rationale": "血のかたまりにある網を切る酵素。",
+        "senseSha256": "d33e8374866d27113c91ef8e5f29a0ab86022943ce409affafeda42553d63535"
+      }
+    },
+    {
+      "reading": "りぞちーむ",
+      "word": "リゾチーム",
+      "meaning": "あるバクテリアの細胞壁を破壊する、唾液、汗、および涙に見られる酵素。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://iubmb.qmul.ac.uk/enzyme/EC3/2/1/17.html"
+      ],
+      "sourceTitles": [
+        "IUBMB EC 3.2.1.17"
+      ],
+      "details": "細菌のかべを作る材料のつながりを切る酵素。",
+      "imageSourceReview": {
+        "kind": "exact-meaning",
+        "rationale": "細菌のかべを作る材料のつながりを切る酵素。",
+        "senseSha256": "cf0e59b4117b2f622c9ec79b893bf73a1a8696bf6ee9f3711227444905cec52b"
+      }
+    },
+    {
+      "reading": "あすきーこーど",
+      "word": "アスキーコード",
+      "meaning": "英数字などを含む7ビットのコード体系。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://www.rfc-editor.org/info/rfc20/"
+      ],
+      "sourceTitles": [
+        "RFC 20 ASCII"
+      ],
+      "details": "英字・数字・記号を、7けたの0と1で表す例。",
+      "imageSourceReview": {
+        "kind": "exact-meaning",
+        "rationale": "英字・数字・記号を、7けたの0と1で表す例。",
+        "senseSha256": "d075169c2631de967a290833b4713bf12f9f894292a4b986cec708171d872118"
+      }
+    },
+    {
+      "reading": "あーるでぃーびー",
+      "word": "RDB",
+      "meaning": "データモデルに関係モデルを採用したデータベース。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://clouddirect.jp.fujitsu.com/cloudnavi/words/rdb.html"
+      ],
+      "sourceTitles": [
+        "富士通 RDB用語解説"
+      ],
+      "details": "商品IDを使って、注文の表と商品の表を結び付ける例。",
+      "imageSourceReview": {
+        "kind": "exact-meaning",
+        "rationale": "商品IDを使って、注文の表と商品の表を結び付ける例。",
+        "senseSha256": "7cba64e27384d5b269926a5004c91312f6880a90f77d45aecfedc0b377c388d5"
+      }
+    }
+  ]
+}

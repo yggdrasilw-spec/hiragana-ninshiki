@@ -517894,6 +517894,36 @@ const reviewedSpellingGroups =
         "F:78248,78249"
       ]
     }
+  },
+  {
+    "reading": "さんぜいっしんのほう",
+    "representativeId": 17712,
+    "members": [
+      {
+        "id": 17712,
+        "word": "三世一身の法",
+        "meaning": "開墾した田の保有を条件によって三世代または本人一代に認めた法。",
+        "level": 5,
+        "genre": "other",
+        "asset": "assets/shiritori/ordinary31-word-25444.png",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "c2c42c84d3162848e80dfb1b44c41925aee61d0208d01183921fcd4f7d09ee5f"
+      },
+      {
+        "id": 25444,
+        "word": "三世一身法",
+        "meaning": "723年に出された開墾奨励法。用水設備を新設すれば三世、既存の設備を使えば本人一代に限り開墾した田の保有を認めた。",
+        "level": 5,
+        "genre": "other",
+        "asset": "assets/shiritori/ordinary31-word-25444.png",
+        "imageMode": "asset",
+        "sourceStatus": null,
+        "sha256": "c2c42c84d3162848e80dfb1b44c41925aee61d0208d01183921fcd4f7d09ee5f"
+      }
+    ],
+    "comparisonIds": [],
+    "reviewBasis": "same-reading-reviewed-paraphrase"
   }
 ];
 if (typeof module !== 'undefined') module.exports = reviewedSpellingGroups;
