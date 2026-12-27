@@ -1689,9 +1689,9 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
 <script src="shiritori-assets.js?v=20261018"></script>
 <script src="shiritori-image-policy.js?v=20261014"></script>
 <script src="shiritori-mrs-details.js?v=78a1bda08dca457"></script>
-<script src="shiritori-meaning-sources.js?v=20261227-science-stars"></script>
-<script src="shiritori-reviewed-spellings.js?v=20261227-science-stars"></script>
-<script src="shiritori-synonyms.js?v=20261227-science-stars"></script>
+<script src="shiritori-meaning-sources.js?v=20261227-formal-sources"></script>
+<script src="shiritori-reviewed-spellings.js?v=20261227-formal-sources"></script>
+<script src="shiritori-synonyms.js?v=20261227-formal-sources"></script>
 <script src="shiritori-image-comparisons.js?v=20261227-landforms-art"></script>
 <script src="shiritori-vocabulary.js?v=20261227-science-stars"></script>
 <script src="shiritori-dictionary.js?v=20261109-sense-kind"></script>
@@ -3347,6 +3347,14 @@ async function fetchCommonsByFulltext(query){
  * 確認できなければその候補は使わず次の候補にフォールバックする。
  */
 async function fetchImg(query, enQueryArg=null){
+  const representative = !query?.asset && query?.representativePicture;
+  if(representative){
+    const url = localImageAsset(representative.asset);
+    if(url && await canLoadImage(url)){
+      return {url,credit:{text:representative.credit,caption:representative.caption,
+        sourceUrl:representative.sourceUrl,licenseUrl:representative.licenseUrl}};
+    }
+  }
   // Per-sense editorial choice: do not load an asset, cache, or search result.
   // Check before normalising mode; a global Wikimedia preference cannot override it.
   if(query && typeof query === 'object' && query.mode === 'none'){
@@ -3453,7 +3461,8 @@ function renderImgHtml(url, credit){
        + `<img class="img-bg" src="${u}" alt="" aria-hidden="true"/>`
        + `<img class="img-main" src="${u}" alt=""/>`
        + creditHtml
-       + `</div>`;
+       + `</div>`
+       + (credit?.caption ? `<p class="det-text representative-image-caption">${escH(credit.caption)}</p>` : '');
 }
 
 /* ═══════════════════════════════════════════════════════════

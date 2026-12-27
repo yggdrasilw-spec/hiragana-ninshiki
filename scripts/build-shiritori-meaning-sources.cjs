@@ -10,7 +10,15 @@ function build(){
       assert.equal(r.sources.length,r.sourceTitles.length);
       assert.ok(r.sources.length&&r.sources.every(url=>/^https:\/\//.test(url)));
       const key=[r.reading,r.word,r.meaning].join('\t');
+      const verification=r.imageSourceReview;
+      if(verification!==undefined){
+        assert.equal(verification.kind,'exact-meaning');
+        assert.ok([r.reading,r.word,r.meaning,verification.rationale].every(v=>typeof v==='string'&&v.trim()));
+        const fingerprint=require('node:crypto').createHash('sha256').update(JSON.stringify([r.reading,r.word,r.meaning])).digest('hex');
+        assert.equal(verification.senseSha256,fingerprint,'Image source review does not match the exact dictionary sense');
+      }
       const source={title:r.sourceTitles[0],url:r.sources[0],checkedAt:r.checkedAt,
+        ...(verification?{reviewStatus:'editorial-source-verified'}:{}),
         ...(r.details?{details:r.details}:{}),
         ...(typeof r.mapQuery==='string'&&r.mapQuery.trim()&&r.mapLicense==='CC BY 4.0'&&
           r.mapLicenseUrl==='https://creativecommons.org/licenses/by/4.0/'?

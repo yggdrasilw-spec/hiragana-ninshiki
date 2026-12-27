@@ -1,0 +1,503 @@
+{
+  "sourceCommit": "97a7ca48d0f2a000130235c66da30516618dcb31",
+  "changes": [
+    {
+      "id": 38225,
+      "reading": "ぴーえいち",
+      "word": "ｐＨ",
+      "meaning": "水溶液の酸性やアルカリ性の程度を表す数値。常温では、中性の純水のpHは約7。",
+      "beforeMeaning": "液体の酸性またはアルカリ性の強さを表す数値。0から14の尺度で、7が中性。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "既存の小IDグループを出典レーンと照合してから異読を連結。ぺーはーは慣用読みで、古語指定の根拠なし。",
+      "sources": [
+        "https://goldbook.iupac.org/terms/view/P04524",
+        "https://www.atago.net/japanese/new/products-ph-principle.php"
+      ],
+      "sourceTitles": [
+        "IUPAC Gold Book「pH」",
+        "アタゴ「pHとは」"
+      ]
+    },
+    {
+      "id": 34127,
+      "reading": "せいどうほうしゃ",
+      "word": "制動放射",
+      "meaning": "電子などの電荷をもつ粒子が減速したり進む向きを変えたりするときに、電磁波を出す現象。",
+      "beforeMeaning": "高速の電子が物質を通るときに発生するX線。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "同じ電磁放射現象。異読を保持し、小IDを代表候補にできる。",
+      "sources": [
+        "https://atomica.jaea.go.jp/dic/detail/dic_detail_441.html",
+        "https://www.jinji.go.jp/content/000007476.pdf#page=92"
+      ],
+      "sourceTitles": [
+        "日本原子力研究開発機構 ATOMICA「制動放射」",
+        "人事院・放射線の専門試験"
+      ]
+    },
+    {
+      "id": 35812,
+      "reading": "せいどうふくしゃ",
+      "word": "制動輻射",
+      "meaning": "電荷をもつ粒子が急に減速したり曲げられたりすると、電磁波が出る現象。",
+      "beforeMeaning": "高速電子が物質を通過する際に発生するX線。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "同じ電磁放射現象。異読を保持し、小IDを代表候補にできる。",
+      "sources": [
+        "https://atomica.jaea.go.jp/dic/detail/dic_detail_441.html",
+        "https://www.jinji.go.jp/content/000007476.pdf#page=92"
+      ],
+      "sourceTitles": [
+        "日本原子力研究開発機構 ATOMICA「制動放射」",
+        "人事院・放射線の専門試験"
+      ]
+    },
+    {
+      "id": 34318,
+      "reading": "はいたりつ",
+      "word": "排他律",
+      "meaning": "同じ種類のフェルミ粒子は、二つ以上が同じ量子状態を同時に占められないという法則。",
+      "beforeMeaning": "同じ状態にある2つ以上の粒子が存在できないという物理学の法則。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "同種フェルミ粒子に関するパウリの原理。異読を保持。",
+      "sources": [
+        "https://www2.yukawa.kyoto-u.ac.jp/~kouichi.hagino/lectures/qm2-15/qm2-15-12.pdf#page=4"
+      ],
+      "sourceTitles": [
+        "京都大学・量子力学講義「パウリの排他律」"
+      ]
+    },
+    {
+      "id": 37467,
+      "reading": "はいたげんり",
+      "word": "排他原理",
+      "meaning": "同じ量子状態に、同じ種類のフェルミ粒子が二つ以上入ることはできないという法則。",
+      "beforeMeaning": "同じ状態にある2つ以上の同種粒子が同時に存在できないという物理学の法則。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "同種フェルミ粒子に関するパウリの原理。異読を保持。",
+      "sources": [
+        "https://www2.yukawa.kyoto-u.ac.jp/~kouichi.hagino/lectures/qm2-15/qm2-15-12.pdf#page=4"
+      ],
+      "sourceTitles": [
+        "京都大学・量子力学講義「パウリの排他律」"
+      ]
+    },
+    {
+      "id": 34676,
+      "reading": "せいかん",
+      "word": "精管",
+      "meaning": "精巣上体から精子を運ぶ管。精嚢から来る管と合流して射精管になる。",
+      "beforeMeaning": "精巣でつくられた精子を輸送するための管で、精巣から尿道に至る。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "同一の管。小IDが既存別表記グループに属するため、旧定義と同グループを同時変更する正規審査が必要。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B2%BE%E7%AE%A1-85622",
+        "https://kotobank.jp/word/%E8%BC%B8%E7%B2%BE%E7%AE%A1-651901"
+      ],
+      "sourceTitles": [
+        "日本大百科全書・精選版日本国語大辞典「精管」",
+        "デジタル大辞泉「輸精管」"
+      ]
+    },
+    {
+      "id": 35125,
+      "reading": "かいにんさん",
+      "word": "海人酸",
+      "meaning": "紅藻のマクリなどに含まれる有機化合物。カイニン酸とも書く。",
+      "beforeMeaning": "海草から取られる化学物質で、医学や生物学の研究に用いられます。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "同一物質の漢字とカナ表記。同読みの審査済み別表記として登録候補。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B5%B7%E4%BA%BA%E9%85%B8-458236"
+      ],
+      "sourceTitles": [
+        "デジタル大辞泉「海人酸」"
+      ]
+    },
+    {
+      "id": 35409,
+      "reading": "ひっぐすりゅうし",
+      "word": "ヒッグス粒子",
+      "meaning": "ヒッグス場の揺らぎとして現れる素粒子。ヒッグス場との相互作用は、一部の素粒子が質量をもつことに関係する。",
+      "beforeMeaning": "物体に質量をもたらす粒子。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "学術名と通称。同じ粒子に限定する根拠あり。",
+      "sources": [
+        "https://www.kek.jp/ja/glossary/%E3%83%92%E3%83%83%E3%82%B0%E3%82%B9%E7%B2%92%E5%AD%90",
+        "https://blogs.nature.com/blog/why-is-the-higgs-boson-called-the-god-particle/"
+      ],
+      "sourceTitles": [
+        "高エネルギー加速器研究機構「ヒッグス粒子」",
+        "Nature「Why is the Higgs Boson Called the God Particle?」"
+      ]
+    },
+    {
+      "id": 36974,
+      "reading": "かみのりゅうし",
+      "word": "神の粒子",
+      "meaning": "ヒッグス粒子の通称。ヒッグス場の揺らぎとして現れる素粒子を指す。",
+      "beforeMeaning": "物理学で、宇宙の万物に質量を与えると考えられている素粒子。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "学術名と通称。同じ粒子に限定する根拠あり。",
+      "sources": [
+        "https://www.kek.jp/ja/glossary/%E3%83%92%E3%83%83%E3%82%B0%E3%82%B9%E7%B2%92%E5%AD%90",
+        "https://blogs.nature.com/blog/why-is-the-higgs-boson-called-the-god-particle/"
+      ],
+      "sourceTitles": [
+        "高エネルギー加速器研究機構「ヒッグス粒子」",
+        "Nature「Why is the Higgs Boson Called the God Particle?」"
+      ]
+    },
+    {
+      "id": 35444,
+      "reading": "ねつりきがくのだいにほうそく",
+      "word": "熱力学の第二法則",
+      "meaning": "一つの熱源から得た熱をすべて仕事に変えることだけを繰り返す熱機関は作れないという熱力学の法則。",
+      "beforeMeaning": "熱をすべて仕事に変えることはできず、必ずむだになる熱が生じるという物理学の法則。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "同じ法則の助詞有無。両方で一つの熱源・繰り返しの条件を明示。",
+      "sources": [
+        "https://www2.ph.sci.toho-u.ac.jp/saito/sp/5-6b.pdf#page=6"
+      ],
+      "sourceTitles": [
+        "東邦大学・熱力学第2法則の講義資料"
+      ]
+    },
+    {
+      "id": 37278,
+      "reading": "ねつりきがくだいにほうそく",
+      "word": "熱力学第二法則",
+      "meaning": "一つの熱源から受け取った熱をすべて仕事に変えるだけのサイクルを繰り返すことはできないという法則。",
+      "beforeMeaning": "熱効率が100%の熱機関を作ることは不可能であるという法則。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "同じ法則の助詞有無。両方で一つの熱源・繰り返しの条件を明示。",
+      "sources": [
+        "https://www2.ph.sci.toho-u.ac.jp/saito/sp/5-6b.pdf#page=6"
+      ],
+      "sourceTitles": [
+        "東邦大学・熱力学第2法則の講義資料"
+      ]
+    },
+    {
+      "id": 35739,
+      "reading": "じゃんくでぃーえぬえー",
+      "word": "ジャンクＤＮＡ",
+      "meaning": "生物にとっての働きがないと考えられたDNA領域に使われてきた呼び名。たんぱく質を作らないDNAにも働きのある部分がある。",
+      "beforeMeaning": "生物の遺伝子の中で、たんぱく質を作る役割を持たない部分のＤＮＡ。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "非コードDNA全体との混同を訂正。『がらくたDNA』の専門資料による見出し・用例が不足するため統合保留。",
+      "sources": [
+        "https://www.genome.gov/genetics-glossary/Non-Coding-DNA",
+        "https://medlineplus.gov/genetics/understanding/basics/noncodingdna/"
+      ],
+      "sourceTitles": [
+        "NHGRI「Non-Coding DNA」",
+        "米国国立医学図書館「What is noncoding DNA?」"
+      ]
+    },
+    {
+      "id": 37635,
+      "reading": "がらくたでぃーえぬえー",
+      "word": "がらくたＤＮＡ",
+      "meaning": "生物にとっての働きがないと考えられたDNA領域を指す呼び方。たんぱく質を作らないDNAの全部を指すわけではない。",
+      "beforeMeaning": "生物の遺伝子のうち、たんぱく質を作る指示に直接関わらない部分のDNA。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "非コードDNA全体との混同を訂正。『がらくたDNA』の専門資料による見出し・用例が不足するため統合保留。",
+      "sources": [
+        "https://www.genome.gov/genetics-glossary/Non-Coding-DNA",
+        "https://medlineplus.gov/genetics/understanding/basics/noncodingdna/"
+      ],
+      "sourceTitles": [
+        "NHGRI「Non-Coding DNA」",
+        "米国国立医学図書館「What is noncoding DNA?」"
+      ]
+    },
+    {
+      "id": 35924,
+      "reading": "さしきかごうぶつ",
+      "word": "鎖式化合物",
+      "meaning": "炭素原子が環をつくらずに鎖状につながった有機化合物。鎖が枝分かれしたものも含む。",
+      "beforeMeaning": "分子内の炭素原子が直線状に結合し、環状構造のない化合物。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "同じ開鎖構造の分類。分岐鎖を含むことを明示し、読みは維持。",
+      "sources": [
+        "https://www.mext.go.jp/a_menu/shotou/kyoukasho/kentei/260508/kyoukasho-190.pdf#page=56"
+      ],
+      "sourceTitles": [
+        "文部科学省・化学教科書検定資料（鎖式・鎖状化合物）"
+      ]
+    },
+    {
+      "id": 37429,
+      "reading": "さじょうかごうぶつ",
+      "word": "鎖状化合物",
+      "meaning": "炭素原子が環をつくらずに鎖をつくる有機化合物。まっすぐな鎖と枝分かれした鎖がある。",
+      "beforeMeaning": "炭素原子が鎖のように一列に結合した化合物。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "同じ開鎖構造の分類。分岐鎖を含むことを明示し、読みは維持。",
+      "sources": [
+        "https://www.mext.go.jp/a_menu/shotou/kyoukasho/kentei/260508/kyoukasho-190.pdf#page=56"
+      ],
+      "sourceTitles": [
+        "文部科学省・化学教科書検定資料（鎖式・鎖状化合物）"
+      ]
+    },
+    {
+      "id": 35993,
+      "reading": "こうまくさいぼう",
+      "word": "厚膜細胞",
+      "meaning": "植物の厚膜組織をつくり、厚い二次細胞壁で植物体を支える細胞。",
+      "beforeMeaning": "植物の茎や葉を支える、厚い細胞壁を持つ細胞。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "辞典が厚壁細胞から厚膜細胞へ参照。双方の対象を植物の支持細胞に限定。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8E%9A%E5%A3%81%E7%B4%B0%E8%83%9E-497376"
+      ],
+      "sourceTitles": [
+        "コトバンク「厚壁細胞」"
+      ]
+    },
+    {
+      "id": 35994,
+      "reading": "こうへきさいぼう",
+      "word": "厚壁細胞",
+      "meaning": "厚い二次細胞壁をもち、植物体を丈夫にする厚膜組織の細胞。",
+      "beforeMeaning": "植物の茎や葉を支える役割をする、壁が厚い細胞。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "辞典が厚壁細胞から厚膜細胞へ参照。双方の対象を植物の支持細胞に限定。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8E%9A%E5%A3%81%E7%B4%B0%E8%83%9E-497376"
+      ],
+      "sourceTitles": [
+        "コトバンク「厚壁細胞」"
+      ]
+    },
+    {
+      "id": 36079,
+      "reading": "えちれんじあみんしさくさん",
+      "word": "エチレンジアミン四酢酸",
+      "meaning": "金属イオンと結びついて安定した錯体をつくる有機化合物。EDTAともいう。",
+      "beforeMeaning": "金属イオンをキレート化し、水に溶けやすくする有機化合物。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "同一物質EDTA。一般的な水溶性の主張を除き、金属イオンとの結合に限定。",
+      "sources": [
+        "https://www.nies.go.jp/kisplus/dtl/chem/YOT00060",
+        "https://kotobank.jp/word/%E3%81%88%E3%81%A1%E3%82%8C%E3%82%93%E3%81%98%E3%81%82%E3%81%BF%E3%82%93%E5%9B%9B%E9%85%A2%E9%85%B8-3145087"
+      ],
+      "sourceTitles": [
+        "国立環境研究所 化学物質データベース「エチレンジアミン四酢酸」",
+        "デジタル大辞泉「エチレンジアミン四酢酸」"
+      ]
+    },
+    {
+      "id": 36849,
+      "reading": "らぐらんじゅてん",
+      "word": "ラグランジュ点",
+      "meaning": "二つの天体と一緒に回る見方をしたとき、質量が無視できる第三の天体が静止できる五つの位置。",
+      "beforeMeaning": "2つの天体の重力が釣り合う宇宙空間の位置。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "同じ五つの位置の転写差。回転座標で第三の天体が静止できる条件を示す。",
+      "sources": [
+        "https://astro-dic.jp/lagrange-point/",
+        "https://www.isas.jaxa.jp/feature/special_issues/slim/slim_01.html"
+      ],
+      "sourceTitles": [
+        "日本天文学会 天文学辞典「ラグランジュ点」",
+        "JAXA宇宙科学研究所「ラグランジェ点」"
+      ]
+    },
+    {
+      "id": 36853,
+      "reading": "らぐらんじぇてん",
+      "word": "ラグランジェ点",
+      "meaning": "円軌道を回る二つの天体に合わせて回る座標で、軽い第三の天体が静止できる五つの点。",
+      "beforeMeaning": "二つの天体の重力がバランスする宇宙空間の位置のこと。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "同じ五つの位置の転写差。回転座標で第三の天体が静止できる条件を示す。",
+      "sources": [
+        "https://astro-dic.jp/lagrange-point/",
+        "https://www.isas.jaxa.jp/feature/special_issues/slim/slim_01.html"
+      ],
+      "sourceTitles": [
+        "日本天文学会 天文学辞典「ラグランジュ点」",
+        "JAXA宇宙科学研究所「ラグランジェ点」"
+      ]
+    },
+    {
+      "id": 37521,
+      "reading": "ねんしゅうしさ",
+      "word": "年周視差",
+      "meaning": "地球が太陽の周りを回るために生じる天体の見かけの位置のずれを表す角度。地球の公転軌道の半径を基準にする。",
+      "beforeMeaning": "ある天体A、地球が太陽を公転する軌道のある地点B、その地点から太陽を挟んで反対側の地点Cを頂点とする三角形ABCの、角Aの大きさ。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "日心視差は年周視差の別名。地球軌道の直径を使う記述と、角度を現象とする記述を訂正。",
+      "sources": [
+        "https://astro-dic.jp/annual-parallax/",
+        "https://kotobank.jp/word/%E6%97%A5%E5%BF%83%E8%A6%96%E5%B7%AE-592297"
+      ],
+      "sourceTitles": [
+        "日本天文学会 天文学辞典「年周視差」",
+        "精選版日本国語大辞典「日心視差」"
+      ]
+    },
+    {
+      "id": 37527,
+      "reading": "にっしんしさ",
+      "word": "日心視差",
+      "meaning": "地球の公転軌道の半径を基準とする天体の視差。年周視差ともいう。",
+      "beforeMeaning": "地球が太陽の周りを公転することによって、恒星の見かけの位置が変わって見える現象。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "日心視差は年周視差の別名。地球軌道の直径を使う記述と、角度を現象とする記述を訂正。",
+      "sources": [
+        "https://astro-dic.jp/annual-parallax/",
+        "https://kotobank.jp/word/%E6%97%A5%E5%BF%83%E8%A6%96%E5%B7%AE-592297"
+      ],
+      "sourceTitles": [
+        "日本天文学会 天文学辞典「年周視差」",
+        "精選版日本国語大辞典「日心視差」"
+      ]
+    },
+    {
+      "id": 37526,
+      "reading": "にっしゅうしさ",
+      "word": "日周視差",
+      "meaning": "地球上の観測地点から見た天体の方向と、地球の中心から見た方向の差を表す角度。地球の自転に伴って変わる。",
+      "beforeMeaning": "地球の自転により、同じ天体が1日の間に見える方向が変わる現象。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "天文学辞典の地心視差と国語辞典の日周視差で、地表と地心の方向差を確認。",
+      "sources": [
+        "https://astro-dic.jp/geocentric-parallax/",
+        "https://kotobank.jp/word/%E6%97%A5%E5%91%A8%E8%A6%96%E5%B7%AE-109847"
+      ],
+      "sourceTitles": [
+        "日本天文学会 天文学辞典「地心視差」",
+        "デジタル大辞泉「日周視差」"
+      ]
+    },
+    {
+      "id": 37528,
+      "reading": "ちしんしさ",
+      "word": "地心視差",
+      "meaning": "ある天体を地表の観測地点から見た方向と、地球の中心から見た方向がなす角度。",
+      "beforeMeaning": "地球の中心から見た天体の位置のずれのこと。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "天文学辞典の地心視差と国語辞典の日周視差で、地表と地心の方向差を確認。",
+      "sources": [
+        "https://astro-dic.jp/geocentric-parallax/",
+        "https://kotobank.jp/word/%E6%97%A5%E5%91%A8%E8%A6%96%E5%B7%AE-109847"
+      ],
+      "sourceTitles": [
+        "日本天文学会 天文学辞典「地心視差」",
+        "デジタル大辞泉「日周視差」"
+      ]
+    },
+    {
+      "id": 37817,
+      "reading": "うちゅうけんえつかんかせつ",
+      "word": "宇宙検閲官仮説",
+      "meaning": "一般相対論における時空の特異点に関する仮説。弱い形では、重力崩壊でできる特異点は遠方から直接観測できないと考える。",
+      "beforeMeaning": "ブラックホールの特異点は外部から観測できないという物理学の仮説。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "遠方からの観測に関する弱い形と、時空の決定性に関する強い形は区別。両見出しの適用範囲を確認するまで登録保留。",
+      "sources": [
+        "https://astro-dic.jp/cosmic-censorship-hypothesis/"
+      ],
+      "sourceTitles": [
+        "日本天文学会 天文学辞典「宇宙検閲官仮説」"
+      ]
+    },
+    {
+      "id": 37818,
+      "reading": "うちゅうけんえつかせつ",
+      "word": "宇宙検閲仮説",
+      "meaning": "一般相対論における時空の特異点に関する仮説。遠くからの観測を扱う弱い形と、時空の決定性に関わる強い形が区別される。",
+      "beforeMeaning": "ブラックホールの特異点は裸では現れず、必ず事象の地平線に隠れているという物理学の仮説。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "遠方からの観測に関する弱い形と、時空の決定性に関する強い形は区別。両見出しの適用範囲を確認するまで登録保留。",
+      "sources": [
+        "https://astro-dic.jp/cosmic-censorship-hypothesis/"
+      ],
+      "sourceTitles": [
+        "日本天文学会 天文学辞典「宇宙検閲官仮説」"
+      ]
+    },
+    {
+      "id": 38698,
+      "reading": "じありんさん",
+      "word": "次亜リン酸",
+      "meaning": "化学式H₃PO₂で表される無機酸。還元剤として使われる。",
+      "beforeMeaning": "リン酸の一種で、強い還元作用を持つ化学物質。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "分子式が同じ。既存小IDグループと関連出典を確認後、残る正規定義と同読み登録を再審査。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%AC%A1%E4%BA%9C%E7%87%90%E9%85%B8-515399"
+      ],
+      "sourceTitles": [
+        "化学辞典 第2版「次亜燐酸」"
+      ]
+    },
+    {
+      "id": 39165,
+      "reading": "かんじょうじょうみゃくどう",
+      "word": "冠状静脈洞",
+      "meaning": "心筋から戻る静脈血を集め、心臓の右心房に流し込む太い静脈。",
+      "beforeMeaning": "心臓の筋肉に栄養を運ぶ血管から集まった血液を集める、心臓の静脈。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "同じ静脈洞。動脈から直接流入するという説明と、静脈の総称という説明を訂正。",
+      "sources": [
+        "https://www.quint-j.co.jp/dictionaries/terminology_basic/30598",
+        "https://www.j-circ.or.jp/yougoshu/english/idx/%E3%81%8B/page%3A18"
+      ],
+      "sourceTitles": [
+        "クインテッセンス出版 歯科用語小辞典「冠状静脈洞」",
+        "日本循環器学会・循環器学用語集"
+      ]
+    },
+    {
+      "id": 39170,
+      "reading": "かんじょうみゃくどう",
+      "word": "冠静脈洞",
+      "meaning": "心臓の筋肉を通った血液が冠静脈を通って集まり、右心房へ流れ込む太い静脈。",
+      "beforeMeaning": "心臓の冠状動脈から集まった血液を受け取り、右心房に流す静脈の総称。",
+      "status": "source-checked",
+      "checkedAt": "2026-12-27",
+      "reason": "同じ静脈洞。動脈から直接流入するという説明と、静脈の総称という説明を訂正。",
+      "sources": [
+        "https://www.quint-j.co.jp/dictionaries/terminology_basic/30598",
+        "https://www.j-circ.or.jp/yougoshu/english/idx/%E3%81%8B/page%3A18"
+      ],
+      "sourceTitles": [
+        "クインテッセンス出版 歯科用語小辞典「冠状静脈洞」",
+        "日本循環器学会・循環器学用語集"
+      ]
+    }
+  ]
+}

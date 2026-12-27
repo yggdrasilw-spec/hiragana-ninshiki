@@ -309871,7 +309871,7 @@ const reviewedSpellingGroups =
       {
         "id": 35587,
         "word": "逆断層",
-        "meaning": "地震などで、上側の地層が下側の地層に押しつけられて割れた断層。",
+        "meaning": "断層面を境に、上側の岩盤（上盤）が下側の岩盤（下盤）に対して相対的に上がった断層。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -309881,7 +309881,7 @@ const reviewedSpellingGroups =
       {
         "id": 111697,
         "word": "ぎゃくだんそう",
-        "meaning": "地震などで、上側の地層が下側の地層に押しつけられて割れた断層。",
+        "meaning": "断層面を境に、上側の岩盤（上盤）が下側の岩盤（下盤）に対して相対的に上がった断層。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -319847,7 +319847,7 @@ const reviewedSpellingGroups =
       {
         "id": 34566,
         "word": "骨格筋",
-        "meaning": "骨格で動かせる部分に付き、骨格を動かせる主に紡錘形の筋肉。",
+        "meaning": "主に骨格に付く筋肉。収縮して体を動かしたり、姿勢を保ったりする。",
         "level": 5,
         "genre": "biology",
         "asset": null,
@@ -319857,7 +319857,7 @@ const reviewedSpellingGroups =
       {
         "id": 109503,
         "word": "こっかくきん",
-        "meaning": "骨格で動かせる部分に付き、骨格を動かせる主に紡錘形の筋肉。",
+        "meaning": "主に骨格に付く筋肉。収縮して体を動かしたり、姿勢を保ったりする。",
         "level": 4,
         "genre": "biology",
         "asset": null,
@@ -374187,7 +374187,7 @@ const reviewedSpellingGroups =
       {
         "id": 34524,
         "word": "毛細血管",
-        "meaning": "動脈から枝分かれし、それぞれの臓器や組織に血液を送る細い血管。",
+        "meaning": "血液と周囲の組織の間で酸素や栄養分などをやりとりする、ごく細い血管。多くは細動脈と細静脈をつなぐ。",
         "level": 5,
         "genre": "biology",
         "asset": null,
@@ -374197,7 +374197,7 @@ const reviewedSpellingGroups =
       {
         "id": 114576,
         "word": "もうさいけっかん",
-        "meaning": "動脈から枝分かれし、それぞれの臓器や組織に血液を送る細い血管。",
+        "meaning": "血液と周囲の組織の間で酸素や栄養分などをやりとりする、ごく細い血管。多くは細動脈と細静脈をつなぐ。",
         "level": 4,
         "genre": "biology",
         "asset": null,
@@ -377609,7 +377609,7 @@ const reviewedSpellingGroups =
       {
         "id": 37249,
         "word": "幼根",
-        "meaning": "種子の胚軸で下端の部分。成長して主根となる。",
+        "meaning": "種子の胚にある、発芽すると最初の根になる部分。",
         "level": 5,
         "genre": "biology",
         "asset": null,
@@ -377619,7 +377619,7 @@ const reviewedSpellingGroups =
       {
         "id": 106059,
         "word": "ようこん",
-        "meaning": "種子の胚軸で下端の部分。成長して主根となる。",
+        "meaning": "種子の胚にある、発芽すると最初の根になる部分。",
         "level": 4,
         "genre": "biology",
         "asset": null,

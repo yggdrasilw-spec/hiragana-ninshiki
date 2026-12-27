@@ -1,7 +1,7 @@
 /* Compile CSV/editorial decisions into a reading index and bounded payloads. */
 const fs=require('node:fs'), path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
 const hash=s=>crypto.createHash('sha256').update(s).digest('hex');
-function build(root){
+function build(root,{representativeLedgerRoot=root}={}){
   const read=f=>fs.readFileSync(path.join(root,f),'utf8');
   const csv=read('whitelist.csv'),html=read('shiritori.html');
   const context=vm.createContext({});context.window=context;
@@ -106,7 +106,8 @@ function build(root){
     });
     if(flags.some(flag=>flag!==null))row.namedSenses=flags;
   }
-  return compileRows(rows,hash(csv));
+  const representativePlans = require('./shiritori-representative-images.cjs').apply(root,csv,rows,representativeLedgerRoot);
+  return { ...compileRows(rows,hash(csv)), representativePlans };
 }
 function profiles(list){
   const counts=new Map();
@@ -140,4 +141,13 @@ function run(root,check=false){
   return result;
 }
 module.exports={build,run,compileRows,profiles};
-if(require.main===module)run(path.resolve(__dirname,'..'),process.argv.includes('--check'));
+if(require.main===module){
+  const root=path.resolve(__dirname,'..');
+  if(process.argv.includes('--representative-preflight')){
+    const option=process.argv.indexOf('--source-root');
+    if(option>=0 && !process.argv[option+1])throw Error('--source-root requires a local checkout path');
+    const sourceRoot=option>=0 ? path.resolve(process.argv[option+1]) : root;
+    const { representativePlans, manifest }=build(sourceRoot,{representativeLedgerRoot:root});
+    console.log(JSON.stringify({dictionarySha256:manifest.sourceSha256,representativePlans},null,2));
+  }else run(root,process.argv.includes('--check'));
+}
