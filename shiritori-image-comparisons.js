@@ -546,7 +546,7 @@
     "reading": "かいものぶくろ",
     "word": "買物袋",
     "meaning": "プラスチックであるか強い紙（しばしばハンドルがある）でできている袋; 買い物の後、商品を輸送するのに用いられる。",
-    "expectedAsset": null,
+    "expectedAsset": "assets/shiritori/science-sheet04-20261227-word-84482.png",
     "asset": "assets/shiritori/general1219t-word-92265.png",
     "alternate": null
   },
@@ -564,7 +564,7 @@
     "reading": "じゅうか",
     "word": "住家",
     "meaning": "人が住む家。",
-    "expectedAsset": null,
+    "expectedAsset": "assets/shiritori/science-sheet04-20261227-word-77544.png",
     "asset": "assets/shiritori/model512-sol-s05-a02-word-67481.png",
     "alternate": null
   }

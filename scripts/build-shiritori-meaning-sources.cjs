@@ -12,6 +12,9 @@ function build(){
       const key=[r.reading,r.word,r.meaning].join('\t');
       const source={title:r.sourceTitles[0],url:r.sources[0],checkedAt:r.checkedAt,
         ...(r.details?{details:r.details}:{}),
+        ...(typeof r.mapQuery==='string'&&r.mapQuery.trim()&&r.mapLicense==='CC BY 4.0'&&
+          r.mapLicenseUrl==='https://creativecommons.org/licenses/by/4.0/'?
+          {mapQuery:r.mapQuery,license:r.mapLicense,licenseUrl:r.mapLicenseUrl}:{}),
         ...(r.sources.length>1?{references:r.sources.slice(1).map((url,i)=>({url,title:r.sourceTitles[i+1]}))}:{})};
       if(r.artwork){
         const art=r.artwork;
