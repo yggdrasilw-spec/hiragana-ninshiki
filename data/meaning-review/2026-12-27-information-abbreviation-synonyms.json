@@ -1,0 +1,65 @@
+{
+  "baseline": "02db21fb3acc9749af29daa1a72b21c0cc4a5abe",
+  "pairs": [
+    {
+      "id": "science:41319",
+      "members": [
+        [
+          "あすきー",
+          "ASCII",
+          "英字や数字や記号などを七ビットで表す文字コード。"
+        ],
+        [
+          "あすきーこーど",
+          "アスキーコード",
+          "英数字などを含む7ビットのコード体系。"
+        ]
+      ],
+      "forms": [
+        [
+          "ASCII",
+          "あすきー"
+        ],
+        [
+          "アスキーコード",
+          "あすきーこーど"
+        ]
+      ],
+      "evidence": [
+        "https://www.rfc-editor.org/info/rfc20/",
+        "https://fa-dic.mitsubishielectric.co.jp/faq/show/15452"
+      ],
+      "reason": "辞書の両語義は米国標準の7ビット文字コードそのものを指す。規格名と、その文字コードを呼ぶ日本語名の対応。"
+    },
+    {
+      "id": "science:41419",
+      "members": [
+        [
+          "りれーしょなるでーたべーす",
+          "リレーショナルデータベース",
+          "表の関係でデータを管理するデータベース。関係データベース。"
+        ],
+        [
+          "あーるでぃーびー",
+          "RDB",
+          "データモデルに関係モデルを採用したデータベース。"
+        ]
+      ],
+      "forms": [
+        [
+          "リレーショナルデータベース",
+          "りれーしょなるでーたべーす"
+        ],
+        [
+          "RDB",
+          "あーるでぃーびー"
+        ]
+      ],
+      "evidence": [
+        "https://clouddirect.jp.fujitsu.com/cloudnavi/words/rdb.html",
+        "https://www.ipa.go.jp/archive/security/jisec/software/certified-cert/c0097_rpt.pdf#page=26"
+      ],
+      "reason": "RDBはRelational Databaseの略。辞書の両語義は関係モデルに基づくデータベースを指す。管理ソフトのRDBMSは別義。"
+    }
+  ]
+}
