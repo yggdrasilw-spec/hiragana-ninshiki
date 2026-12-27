@@ -370388,7 +370388,7 @@ const reviewedSpellingGroups =
       {
         "id": 36714,
         "word": "ポンプ座",
-        "meaning": "南天の星座の一つ。1756年にニコラ・ルイ・ド・ラカーユによって設定。",
+        "meaning": "南の空にある星座。空気ポンプにちなみ、ラカーユの1756年の星図に載っている。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -370398,7 +370398,7 @@ const reviewedSpellingGroups =
       {
         "id": 105865,
         "word": "ポンプざ",
-        "meaning": "南天の星座の一つ。1756年にニコラ・ルイ・ド・ラカーユによって設定。",
+        "meaning": "南の空にある星座。空気ポンプにちなみ、ラカーユの1756年の星図に載っている。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -382771,7 +382771,7 @@ const reviewedSpellingGroups =
       {
         "id": 35396,
         "word": "レチクル座",
-        "meaning": "南天の星座のひとつ。レティクル座ともいう。",
+        "meaning": "南の空にある星座。望遠鏡で星の位置を測るときに使う、細い線の目印にちなむ。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -382781,7 +382781,7 @@ const reviewedSpellingGroups =
       {
         "id": 108614,
         "word": "レチクルざ",
-        "meaning": "南天の星座のひとつ。レティクル座ともいう。",
+        "meaning": "南の空にある星座。望遠鏡で星の位置を測るときに使う、細い線の目印にちなむ。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -417990,7 +417990,7 @@ const reviewedSpellingGroups =
       {
         "id": 34640,
         "word": "いっかくじゅう座",
-        "meaning": "日本では冬に南の空に見える星座の一つ。明るい星はない。",
+        "meaning": "天の赤道をまたぐ星座。ユニコーンにちなみ、目立つ明るい星は少ない。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -418000,7 +418000,7 @@ const reviewedSpellingGroups =
       {
         "id": 113311,
         "word": "いっかくじゅうざ",
-        "meaning": "日本では冬に南の空に見える星座の一つ。明るい星はない。",
+        "meaning": "天の赤道をまたぐ星座。ユニコーンにちなみ、目立つ明るい星は少ない。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -418010,7 +418010,7 @@ const reviewedSpellingGroups =
       {
         "id": 113312,
         "word": "一角獣座",
-        "meaning": "日本では冬に南の空に見える星座の一つ。明るい星はない。",
+        "meaning": "天の赤道をまたぐ星座。ユニコーンにちなみ、目立つ明るい星は少ない。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -418107,7 +418107,7 @@ const reviewedSpellingGroups =
       {
         "id": 34708,
         "word": "いるか座",
-        "meaning": "北天の星座の一つ。構成する主な星にスアロキン、ロタネブ、デネブ・ダルフィムがある。",
+        "meaning": "北の空にある星座。イルカにちなみ、α・β・ε星の登録名はスアロキン、ロタネブ、アルドゥルフィン。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -418117,7 +418117,7 @@ const reviewedSpellingGroups =
       {
         "id": 104008,
         "word": "いるかざ",
-        "meaning": "北天の星座の一つ。構成する主な星にスアロキン、ロタネブ、デネブ・ダルフィムがある。",
+        "meaning": "北の空にある星座。イルカにちなみ、α・β・ε星の登録名はスアロキン、ロタネブ、アルドゥルフィン。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -418127,7 +418127,7 @@ const reviewedSpellingGroups =
       {
         "id": 104009,
         "word": "海豚座",
-        "meaning": "北天の星座の一つ。構成する主な星にスアロキン、ロタネブ、デネブ・ダルフィムがある。",
+        "meaning": "北の空にある星座。イルカにちなみ、α・β・ε星の登録名はスアロキン、ロタネブ、アルドゥルフィン。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -418547,7 +418547,7 @@ const reviewedSpellingGroups =
       {
         "id": 34709,
         "word": "海蛇座",
-        "meaning": "南天の星座のひとつ。構成する主な星としてアルファルドがある。",
+        "meaning": "天の赤道をまたぐ星座。明るい星にアルファルドがある。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -418557,7 +418557,7 @@ const reviewedSpellingGroups =
       {
         "id": 106388,
         "word": "うみへびざ",
-        "meaning": "南天の星座のひとつ。構成する主な星としてアルファルドがある。",
+        "meaning": "天の赤道をまたぐ星座。明るい星にアルファルドがある。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -418567,7 +418567,7 @@ const reviewedSpellingGroups =
       {
         "id": 106389,
         "word": "うみへび座",
-        "meaning": "南天の星座のひとつ。構成する主な星としてアルファルドがある。",
+        "meaning": "天の赤道をまたぐ星座。明るい星にアルファルドがある。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -419729,7 +419729,7 @@ const reviewedSpellingGroups =
       {
         "id": 34631,
         "word": "かじき座",
-        "meaning": "南天の星座の一つ。星座の南部に大マゼラン雲がある。",
+        "meaning": "南の空にある星座。大マゼラン雲はこの星座と、となりのテーブルさん座にまたがる。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -419739,7 +419739,7 @@ const reviewedSpellingGroups =
       {
         "id": 104207,
         "word": "かじきざ",
-        "meaning": "南天の星座の一つ。星座の南部に大マゼラン雲がある。",
+        "meaning": "南の空にある星座。大マゼラン雲はこの星座と、となりのテーブルさん座にまたがる。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -419749,7 +419749,7 @@ const reviewedSpellingGroups =
       {
         "id": 104208,
         "word": "旗魚座",
-        "meaning": "南天の星座の一つ。星座の南部に大マゼラン雲がある。",
+        "meaning": "南の空にある星座。大マゼラン雲はこの星座と、となりのテーブルさん座にまたがる。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -419759,7 +419759,7 @@ const reviewedSpellingGroups =
       {
         "id": 104209,
         "word": "梶木座",
-        "meaning": "南天の星座の一つ。星座の南部に大マゼラン雲がある。",
+        "meaning": "南の空にある星座。大マゼラン雲はこの星座と、となりのテーブルさん座にまたがる。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -420345,7 +420345,7 @@ const reviewedSpellingGroups =
       {
         "id": 35148,
         "word": "かんむり座",
-        "meaning": "北天の星座の一つで、トレミーの48星座の一つでもある。構成する主な星にゲンマ（別名アルフェッカ）がある。",
+        "meaning": "北の空にある星座。トレミーの星表にも載っている。α星の登録名はアルフェッカ。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -420355,7 +420355,7 @@ const reviewedSpellingGroups =
       {
         "id": 106702,
         "word": "かんむりざ",
-        "meaning": "北天の星座の一つで、トレミーの48星座の一つでもある。構成する主な星にゲンマ（別名アルフェッカ）がある。",
+        "meaning": "北の空にある星座。トレミーの星表にも載っている。α星の登録名はアルフェッカ。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -420365,7 +420365,7 @@ const reviewedSpellingGroups =
       {
         "id": 106703,
         "word": "冠座",
-        "meaning": "北天の星座の一つで、トレミーの48星座の一つでもある。構成する主な星にゲンマ（別名アルフェッカ）がある。",
+        "meaning": "北の空にある星座。トレミーの星表にも載っている。α星の登録名はアルフェッカ。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -420862,7 +420862,7 @@ const reviewedSpellingGroups =
       {
         "id": 36121,
         "word": "きょしちょう座",
-        "meaning": "南天の星座の一つ。旧名トウカン座。",
+        "meaning": "南の空にある星座。大きなくちばしを持つ鳥、オオハシにちなむ。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -420872,7 +420872,7 @@ const reviewedSpellingGroups =
       {
         "id": 111675,
         "word": "きょしちょうざ",
-        "meaning": "南天の星座の一つ。旧名トウカン座。",
+        "meaning": "南の空にある星座。大きなくちばしを持つ鳥、オオハシにちなむ。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -420882,7 +420882,7 @@ const reviewedSpellingGroups =
       {
         "id": 111676,
         "word": "巨嘴鳥座",
-        "meaning": "南天の星座の一つ。旧名トウカン座。",
+        "meaning": "南の空にある星座。大きなくちばしを持つ鳥、オオハシにちなむ。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -421233,7 +421233,7 @@ const reviewedSpellingGroups =
       {
         "id": 34520,
         "word": "鯨座",
-        "meaning": "南天の星座の一つ。トレミーの48星座の一つ。",
+        "meaning": "天の赤道をまたぐ星座。トレミーの星表にも載っている。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -421243,7 +421243,7 @@ const reviewedSpellingGroups =
       {
         "id": 104452,
         "word": "くじらざ",
-        "meaning": "南天の星座の一つ。トレミーの48星座の一つ。",
+        "meaning": "天の赤道をまたぐ星座。トレミーの星表にも載っている。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -421253,7 +421253,7 @@ const reviewedSpellingGroups =
       {
         "id": 104453,
         "word": "くじら座",
-        "meaning": "南天の星座の一つ。トレミーの48星座の一つ。",
+        "meaning": "天の赤道をまたぐ星座。トレミーの星表にも載っている。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -422113,7 +422113,7 @@ const reviewedSpellingGroups =
       {
         "id": 36725,
         "word": "けんびきょう座",
-        "meaning": "南天の星座の一つ。顕微鏡にちなみ、1756年にニコラ・ルイ・ド・ラカーユによって設定。",
+        "meaning": "南の空にある星座。ラカーユが考案し、顕微鏡にちなむ。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -422123,7 +422123,7 @@ const reviewedSpellingGroups =
       {
         "id": 111802,
         "word": "けんびきょうざ",
-        "meaning": "南天の星座の一つ。顕微鏡にちなみ、1756年にニコラ・ルイ・ド・ラカーユによって設定。",
+        "meaning": "南の空にある星座。ラカーユが考案し、顕微鏡にちなむ。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -422133,7 +422133,7 @@ const reviewedSpellingGroups =
       {
         "id": 111803,
         "word": "顕微鏡座",
-        "meaning": "南天の星座の一つ。顕微鏡にちなみ、1756年にニコラ・ルイ・ド・ラカーユによって設定。",
+        "meaning": "南の空にある星座。ラカーユが考案し、顕微鏡にちなむ。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -426154,7 +426154,7 @@ const reviewedSpellingGroups =
       {
         "id": 36724,
         "word": "テーブルさん座",
-        "meaning": "南天の星座の一つ。1756年にニコラ・ルイ・ド・ラカーユによって設定。",
+        "meaning": "南の空にある星座。ラカーユが、南アフリカのテーブル山にちなんで名づけた。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -426164,7 +426164,7 @@ const reviewedSpellingGroups =
       {
         "id": 112578,
         "word": "テーブルさんざ",
-        "meaning": "南天の星座の一つ。1756年にニコラ・ルイ・ド・ラカーユによって設定。",
+        "meaning": "南の空にある星座。ラカーユが、南アフリカのテーブル山にちなんで名づけた。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -426174,7 +426174,7 @@ const reviewedSpellingGroups =
       {
         "id": 112579,
         "word": "テーブル山座",
-        "meaning": "南天の星座の一つ。1756年にニコラ・ルイ・ド・ラカーユによって設定。",
+        "meaning": "南の空にある星座。ラカーユが、南アフリカのテーブル山にちなんで名づけた。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -426389,7 +426389,7 @@ const reviewedSpellingGroups =
       {
         "id": 34840,
         "word": "とかげ座",
-        "meaning": "北天の星座の一つ。1690年にヨハネス・ヘヴェリウスによって設定。",
+        "meaning": "北の空にある星座。ヘヴェリウス夫妻の星表に載り、1690年刊行の星図に描かれた。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -426399,7 +426399,7 @@ const reviewedSpellingGroups =
       {
         "id": 105357,
         "word": "とかげざ",
-        "meaning": "北天の星座の一つ。1690年にヨハネス・ヘヴェリウスによって設定。",
+        "meaning": "北の空にある星座。ヘヴェリウス夫妻の星表に載り、1690年刊行の星図に描かれた。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -426409,7 +426409,7 @@ const reviewedSpellingGroups =
       {
         "id": 105358,
         "word": "蜥蜴座",
-        "meaning": "北天の星座の一つ。1690年にヨハネス・ヘヴェリウスによって設定。",
+        "meaning": "北の空にある星座。ヘヴェリウス夫妻の星表に載り、1690年刊行の星図に描かれた。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -426428,7 +426428,7 @@ const reviewedSpellingGroups =
       {
         "id": 34780,
         "word": "時計座",
-        "meaning": "南天の星座のひとつ。旧名、振り子時計座。",
+        "meaning": "南の空にある星座。振り子時計にちなみ、ラカーユが考案した。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -426438,7 +426438,7 @@ const reviewedSpellingGroups =
       {
         "id": 105362,
         "word": "とけいざ",
-        "meaning": "南天の星座のひとつ。旧名、振り子時計座。",
+        "meaning": "南の空にある星座。振り子時計にちなみ、ラカーユが考案した。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -426448,7 +426448,7 @@ const reviewedSpellingGroups =
       {
         "id": 105363,
         "word": "とけい座",
-        "meaning": "南天の星座のひとつ。旧名、振り子時計座。",
+        "meaning": "南の空にある星座。振り子時計にちなみ、ラカーユが考案した。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -426555,7 +426555,7 @@ const reviewedSpellingGroups =
       {
         "id": 36734,
         "word": "とびうお座",
-        "meaning": "南天の星座の一つ。ペーテル・ケイセルとフレデリック・デ・ハウトマンによって発表された。",
+        "meaning": "南の空にある星座。トビウオにちなみ、16世紀末のオランダの天球儀に描かれた。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -426565,7 +426565,7 @@ const reviewedSpellingGroups =
       {
         "id": 107805,
         "word": "とびうおざ",
-        "meaning": "南天の星座の一つ。ペーテル・ケイセルとフレデリック・デ・ハウトマンによって発表された。",
+        "meaning": "南の空にある星座。トビウオにちなみ、16世紀末のオランダの天球儀に描かれた。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -426575,7 +426575,7 @@ const reviewedSpellingGroups =
       {
         "id": 107806,
         "word": "飛魚座",
-        "meaning": "南天の星座の一つ。ペーテル・ケイセルとフレデリック・デ・ハウトマンによって発表された。",
+        "meaning": "南の空にある星座。トビウオにちなみ、16世紀末のオランダの天球儀に描かれた。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -426594,7 +426594,7 @@ const reviewedSpellingGroups =
       {
         "id": 36729,
         "word": "とも座",
-        "meaning": "南天の星座の一つ。構成する主な星にナオス、トゥレイス、アスミディスケがある。",
+        "meaning": "南の空にある星座。かつてのアルゴ船座の船尾にあたる。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -426604,7 +426604,7 @@ const reviewedSpellingGroups =
       {
         "id": 103513,
         "word": "ともざ",
-        "meaning": "南天の星座の一つ。構成する主な星にナオス、トゥレイス、アスミディスケがある。",
+        "meaning": "南の空にある星座。かつてのアルゴ船座の船尾にあたる。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -426614,7 +426614,7 @@ const reviewedSpellingGroups =
       {
         "id": 103514,
         "word": "艫座",
-        "meaning": "南天の星座の一つ。構成する主な星にナオス、トゥレイス、アスミディスケがある。",
+        "meaning": "南の空にある星座。かつてのアルゴ船座の船尾にあたる。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -427668,7 +427668,7 @@ const reviewedSpellingGroups =
       {
         "id": 36726,
         "word": "はえ座",
-        "meaning": "南天の星座の一つ。ペーテル・ケイセルとフレデリック・デ・ハウトマンによって設定。",
+        "meaning": "南の空にある星座。ハエにちなむ。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -427678,7 +427678,7 @@ const reviewedSpellingGroups =
       {
         "id": 103568,
         "word": "はえざ",
-        "meaning": "南天の星座の一つ。ペーテル・ケイセルとフレデリック・デ・ハウトマンによって設定。",
+        "meaning": "南の空にある星座。ハエにちなむ。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -427688,7 +427688,7 @@ const reviewedSpellingGroups =
       {
         "id": 103569,
         "word": "蝿座",
-        "meaning": "南天の星座の一つ。ペーテル・ケイセルとフレデリック・デ・ハウトマンによって設定。",
+        "meaning": "南の空にある星座。ハエにちなむ。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -429515,7 +429515,7 @@ const reviewedSpellingGroups =
       {
         "id": 34499,
         "word": "蛇座",
-        "meaning": "北天の星座のひとつ。トレミーの48星座の一つ。",
+        "meaning": "頭と尾にあたる二つの離れた区画からなる星座。尾の区画は天の赤道をまたぐ。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -429525,7 +429525,7 @@ const reviewedSpellingGroups =
       {
         "id": 103698,
         "word": "へびざ",
-        "meaning": "北天の星座のひとつ。トレミーの48星座の一つ。",
+        "meaning": "頭と尾にあたる二つの離れた区画からなる星座。尾の区画は天の赤道をまたぐ。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -429535,7 +429535,7 @@ const reviewedSpellingGroups =
       {
         "id": 103699,
         "word": "へび座",
-        "meaning": "北天の星座のひとつ。トレミーの48星座の一つ。",
+        "meaning": "頭と尾にあたる二つの離れた区画からなる星座。尾の区画は天の赤道をまたぐ。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -430062,7 +430062,7 @@ const reviewedSpellingGroups =
       {
         "id": 34653,
         "word": "水蛇座",
-        "meaning": "南天の星座のひとつ。旧名、こうみへび座。",
+        "meaning": "天の南極に近い星座。水のヘビにちなむ。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -430072,7 +430072,7 @@ const reviewedSpellingGroups =
       {
         "id": 108375,
         "word": "みずへびざ",
-        "meaning": "南天の星座のひとつ。旧名、こうみへび座。",
+        "meaning": "天の南極に近い星座。水のヘビにちなむ。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -430082,7 +430082,7 @@ const reviewedSpellingGroups =
       {
         "id": 108376,
         "word": "みずへび座",
-        "meaning": "南天の星座のひとつ。旧名、こうみへび座。",
+        "meaning": "天の南極に近い星座。水のヘビにちなむ。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -430257,7 +430257,7 @@ const reviewedSpellingGroups =
       {
         "id": 36718,
         "word": "みなみのかんむり座",
-        "meaning": "南天の星座の一つで、トレミーの48星座の一つでもある。構成する主な星にアルフェッカ・メリディアナがある。",
+        "meaning": "南の空にある星座。トレミーの星表にも載っている。α星の登録名はメリディアナ。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -430267,7 +430267,7 @@ const reviewedSpellingGroups =
       {
         "id": 115493,
         "word": "みなみのかんむりざ",
-        "meaning": "南天の星座の一つで、トレミーの48星座の一つでもある。構成する主な星にアルフェッカ・メリディアナがある。",
+        "meaning": "南の空にある星座。トレミーの星表にも載っている。α星の登録名はメリディアナ。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -430277,7 +430277,7 @@ const reviewedSpellingGroups =
       {
         "id": 115494,
         "word": "南の冠座",
-        "meaning": "南天の星座の一つで、トレミーの48星座の一つでもある。構成する主な星にアルフェッカ・メリディアナがある。",
+        "meaning": "南の空にある星座。トレミーの星表にも載っている。α星の登録名はメリディアナ。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -430287,7 +430287,7 @@ const reviewedSpellingGroups =
       {
         "id": 115495,
         "word": "南冠座",
-        "meaning": "南天の星座の一つで、トレミーの48星座の一つでもある。構成する主な星にアルフェッカ・メリディアナがある。",
+        "meaning": "南の空にある星座。トレミーの星表にも載っている。α星の登録名はメリディアナ。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -431048,7 +431048,7 @@ const reviewedSpellingGroups =
       {
         "id": 34728,
         "word": "らしんばん座",
-        "meaning": "南天の星座の一つ。羅針盤にちなみ、1756年にニコラ・ルイ・ド・ラカーユによって設定。",
+        "meaning": "南の空にある星座。ラカーユが、船で方角を知るための羅針盤にちなんで考案した。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -431058,7 +431058,7 @@ const reviewedSpellingGroups =
       {
         "id": 111126,
         "word": "らしんばんざ",
-        "meaning": "南天の星座の一つ。羅針盤にちなみ、1756年にニコラ・ルイ・ド・ラカーユによって設定。",
+        "meaning": "南の空にある星座。ラカーユが、船で方角を知るための羅針盤にちなんで考案した。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -431068,7 +431068,7 @@ const reviewedSpellingGroups =
       {
         "id": 111127,
         "word": "羅針盤座",
-        "meaning": "南天の星座の一つ。羅針盤にちなみ、1756年にニコラ・ルイ・ド・ラカーユによって設定。",
+        "meaning": "南の空にある星座。ラカーユが、船で方角を知るための羅針盤にちなんで考案した。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -435636,7 +435636,7 @@ const reviewedSpellingGroups =
       {
         "id": 34649,
         "word": "鷲座",
-        "meaning": "北天の星座の一つで、トレミーの48星座の一つでもある。鷲にちなむ。",
+        "meaning": "天の赤道をまたぐ星座。ワシにちなみ、トレミーの星表にも載っている。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -435646,7 +435646,7 @@ const reviewedSpellingGroups =
       {
         "id": 103880,
         "word": "わしざ",
-        "meaning": "北天の星座の一つで、トレミーの48星座の一つでもある。鷲にちなむ。",
+        "meaning": "天の赤道をまたぐ星座。ワシにちなみ、トレミーの星表にも載っている。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -435656,7 +435656,7 @@ const reviewedSpellingGroups =
       {
         "id": 103881,
         "word": "わし座",
-        "meaning": "北天の星座の一つで、トレミーの48星座の一つでもある。鷲にちなむ。",
+        "meaning": "天の赤道をまたぐ星座。ワシにちなみ、トレミーの星表にも載っている。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -471967,7 +471967,7 @@ const reviewedSpellingGroups =
       {
         "id": 36291,
         "word": "インディアン座",
-        "meaning": "南天の星座の一つ。構成する主な星としてペルシアンがある。",
+        "meaning": "天の南極に近い、南の空にある星座。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -471976,7 +471976,7 @@ const reviewedSpellingGroups =
       {
         "id": 111352,
         "word": "インディアンざ",
-        "meaning": "南天の星座の一つ。構成する主な星としてペルシアンがある。",
+        "meaning": "天の南極に近い、南の空にある星座。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -474075,7 +474075,7 @@ const reviewedSpellingGroups =
       {
         "id": 35397,
         "word": "エリダヌス座",
-        "meaning": "南天の星座の一つ。トレミーの48星座の一つ。",
+        "meaning": "天の赤道をまたぎ、大部分がその南にある星座。トレミーの星表にも載っている。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -474084,7 +474084,7 @@ const reviewedSpellingGroups =
       {
         "id": 108879,
         "word": "エリダヌスざ",
-        "meaning": "南天の星座の一つ。トレミーの48星座の一つ。",
+        "meaning": "天の赤道をまたぎ、大部分がその南にある星座。トレミーの星表にも載っている。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,
@@ -512430,7 +512430,7 @@ const reviewedSpellingGroups =
       {
         "id": 34621,
         "word": "彫刻具座",
-        "meaning": "南天に見える星座で、のみの形をしています。",
+        "meaning": "南の空にある星座。彫刻に使う道具の「のみ」にちなむ。",
         "level": 5,
         "genre": "earthScience",
         "asset": null,
@@ -512439,7 +512439,7 @@ const reviewedSpellingGroups =
       {
         "id": 112516,
         "word": "ちょうこくぐざ",
-        "meaning": "南天に見える星座で、のみの形をしています。",
+        "meaning": "南の空にある星座。彫刻に使う道具の「のみ」にちなむ。",
         "level": 4,
         "genre": "earthScience",
         "asset": null,

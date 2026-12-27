@@ -341,7 +341,10 @@
     for(const key of ['words','meanings','meaningLevels','imagequeries','genres','namedSenses','spellings','comparisonImages'])if(Array.isArray(row[key]))result[key]=indices.map(i=>row[key][i]);
     return result;
   }
-  function namedAt(row,i){return row.namedSenses?.[i]??(Boolean(row.imagequeries?.[i]?.synonym)||isNamedSense(row.words[i],row.meanings[i]));}
+  function namedAt(row,i){
+    const synonym = row.imagequeries?.[i]?.synonym;
+    return row.namedSenses?.[i] ?? ((Boolean(synonym) && synonym.named !== false) || isNamedSense(row.words[i],row.meanings[i]));
+  }
   function namedOnly(row){return !!row?.words?.length&&row.words.every((w,i)=>namedAt(row,i));}
   function compareGeneral(a,b){return Number(namedOnly(a))-Number(namedOnly(b));}
   function project(row,indices){
