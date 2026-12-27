@@ -1689,9 +1689,9 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
 <script src="shiritori-assets.js?v=20261018"></script>
 <script src="shiritori-image-policy.js?v=20261014"></script>
 <script src="shiritori-mrs-details.js?v=78a1bda08dca457"></script>
-<script src="shiritori-meaning-sources.js?v=20261227-anpanman-batch2"></script>
+<script src="shiritori-meaning-sources.js?v=20261227-sengoku-art"></script>
 <script src="shiritori-reviewed-spellings.js?v=20261226-reviewed-detail-batch3"></script>
-<script src="shiritori-synonyms.js?v=20261227-anpanman-batch2"></script>
+<script src="shiritori-synonyms.js?v=20261227-sengoku-art"></script>
 <script src="shiritori-image-comparisons.js?v=20261226-b62"></script>
 <script src="shiritori-vocabulary.js?v=20261226-b62-comparisons"></script>
 <script src="shiritori-dictionary.js?v=20261109-sense-kind"></script>
@@ -3364,6 +3364,12 @@ async function fetchImg(query, enQueryArg=null){
     enQuery = enQueryArg;
   }
   if(!jaQuery && !asset) return { url:null, credit:null };
+  const artwork=query?.source?.artwork;
+  if(artwork?.asset===query?.asset&&asset){
+    return await canLoadImage(asset)
+      ? {url:asset,credit:{text:artwork.text,sourceUrl:artwork.sourceUrl,licenseUrl:artwork.licenseUrl}}
+      : {url:null,credit:null};
+  }
 
   // These authored cards deliberately omit portraits, logos and character art.
   // Honor this per-meaning restriction even with Wikimedia selected or a broken asset.
@@ -3641,6 +3647,15 @@ function placeMapLinkHtml(source){
   url.searchParams.set('query',source.mapQuery);
   return '<div class="det-text"><a href="'+escH(url.href)+'" target="_blank" rel="noopener noreferrer">Googleマップで見る</a></div>';
 }
+function artworkDetailsHtml(artwork){
+  if(!artwork?.text)return '';
+  const publicLink=(url,label)=>/^https:\/\//.test(url||'')
+    ? '<a href="'+escH(url)+'" target="_blank" rel="noopener noreferrer">'+escH(label)+'</a>' : '';
+  const links=[publicLink(artwork.workUrl,'作品ページ'),publicLink(artwork.sourceUrl,'画像原典'),
+    publicLink(artwork.licenseUrl,artwork.license||'利用条件')].filter(Boolean).join(' / ');
+  return '<div class="det-text det-source">'+(artwork.caption?'<p>'+escH(artwork.caption)+'</p>':'')+
+    '<p>'+escH(artwork.text)+'</p><p>'+links+'</p></div>';
+}
 function renderDetailSlide(words,meanings,imgs,idx,isNew,readingText){
   const w=words[idx]||'';
   const m=meanings[idx]||'';
@@ -3660,6 +3675,7 @@ function renderDetailSlide(words,meanings,imgs,idx,isNew,readingText){
     ${synonym?.forms.length>1?`<div class="det-text det-synonyms">${synonym.forms.map(([name,kana],i)=>`${i===0?'正式名':'別名'}：${escH(name)}（${escH(displayStr(kana))}）`).join('<br>')}</div>`:''}
     <div class="det-text det-summary">${escH(explanation.summary)}</div>
     ${meaningSourceHtml(detailView?.sources?.[idx])}
+    ${artworkDetailsHtml(detailView?.sources?.[idx]?.artwork)}
     ${placeMapLinkHtml(detailView?.sources?.[idx])}
     ${explanation.details?`<div class="det-text det-details">${escH(explanation.details)}</div>`:''}
     ${isMulti?`<div class="det-homo" aria-live="polite">いみ ${idx+1} / ${words.length}</div>
