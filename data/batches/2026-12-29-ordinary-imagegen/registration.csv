@@ -1,0 +1,1231 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+127990,しきり,仕切り,相撲で立ち合いの前に、土俵の線に合わせて構えること。,next1248-followup-word-127990.png,土俵の二本の白い仕切り線をはさんで、二人の力士がまだ触れ合わずに低く構え、相手を見て開始を待つ。正面斜め上から線と両者が見える。技や衝突の描写は入れない。,sheets/ordinary-imagegen-20261229-04.png,2,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 文字のない絵の順番パズル。紙に二種類の単純な絵が交互に並び、一か所だけ空の枠があり、子どもが合う絵をその枠へ書き入れようとしている。紙の穴や地面を描かない。
+2. 土俵の二本の白い仕切り線をはさんで、二人の力士がまだ触れ合わずに低く構え、相手を見て開始を待つ。正面斜め上から線と両者が見える。技や衝突の描写は入れない。
+3. 特定作品に似ていない簡素なすごろく盤を囲む二人の子ども。一人だけが今サイコロを振って自分の駒を進め、もう一人は手を膝に置いて自分の番を待つ。文字や得点表示なし。
+4. 特定の文化財に似せない小さな仏像の腰から下げた手を大きく描く。手のひらは外に見え、指は力を抜いてすっと下へ伸びている。胴体の一部も入れ、腕の位置が分かるようにする。
+5. 同じ赤茶色の土から作った二つの小皿を作業台に置く。片方は素焼きのざらついた赤茶色、もう片方は錫釉をかけた面が下地を隠す白い艶。足元には赤茶色の素地を少し残す。
+6. 工房の机に、小さな仏像の形が浮き出た薄い銅板を、元の型のそばに少し傾けて立てかける。板の薄い縁と中央の盛り上がりが分かる角度。既存の仏像の図柄は使わない。
+7. 同じ一枚の布をやわらかく折り曲げて、片側の山が金緑色、見る角度の違う反対側が金紫色に見える様子を描く。繊維が連続する一枚布。色を分けて塗った縞模様にはしない。
+8. 工業デザインの机。実物がまだない無地の卓上ランプについて、鉛筆の下描きの横に、仕上がった場合の形・素材・光まで描いた完成予想イラストが置かれている。完成予想の絵を大きく見せる。読める文字なし。
+9. 暗い小部屋で、窓をふさいだ板の小さな穴から光が入る。反対側の淡い壁には、窓の外の明るい木と小屋の光景が上下逆さに映る。人が壁の像を見ている。実在の場所や複雑な光路図は描かない。
+10. 配達に使う無地の小型パネルバンを後ろ斜めから。後ろ扉の片方が開き、窓のない屋根付きの荷物室と段ボール箱が見える。乗客用の後席は描かない。
+11. 地面に置く金属パイプの組み枠に、二台の自転車の前輪を一本ずつ差し込んで立ててある。もう一枠は空いていて枠組みが見える。棚板に物を置く家具や駐車風景が主役にならないようにする。
+12. 無地の透明な容器から、白い半固体のラードをさじですくう手元。横に用途が分かるよう中華鍋で作っている炒め物を小さく添え、固まりの柔らかい質感を手前で見せる。商品包装なし。
+13. 暗室で、浅いトレーにある印画紙に、木とベンチの白黒写真が少しずつ現れ始めている瞬間。紙のまだ薄い箇所と輪郭の出た箇所を見せ、机の向こうに小さな琥珀色の照明を置く。薬品名や作業手順は不要。
+14. 衣料品店のハンガーに、肩ひもが細く袖のない無地のスリップ一枚を吊るす。しなやかな布の膝丈の形を見せ、隣に上から着る厚手のワンピースを控えめに置く。人物や着用場面は描かない。
+15. 特定の国や裁判所を写さない法廷で、証言する人が証人席で片手を上げ、相手に真実を述べると誓う場面。裁判官や傍聴席は控えめに、誓っている人を大きく。国旗や書類の文字なし。
+16. マットの上で同じ体操選手がとる二つの姿を並べる。一方は腕と脚を大きく伸ばし、もう一方は胴にひざを引きつけて腕で抱える。全身が見える横向き。服・背景・表情は共通。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+128283,たーん,ターン,ゲームで 自分が うごいたり 手を 出したり できる ばん。,next1248-followup-word-128283.png,特定作品に似ていない簡素なすごろく盤を囲む二人の子ども。一人だけが今サイコロを振って自分の駒を進め、もう一人は手を膝に置いて自分の番を待つ。文字や得点表示なし。,sheets/ordinary-imagegen-20261229-04.png,3,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 文字のない絵の順番パズル。紙に二種類の単純な絵が交互に並び、一か所だけ空の枠があり、子どもが合う絵をその枠へ書き入れようとしている。紙の穴や地面を描かない。
+2. 土俵の二本の白い仕切り線をはさんで、二人の力士がまだ触れ合わずに低く構え、相手を見て開始を待つ。正面斜め上から線と両者が見える。技や衝突の描写は入れない。
+3. 特定作品に似ていない簡素なすごろく盤を囲む二人の子ども。一人だけが今サイコロを振って自分の駒を進め、もう一人は手を膝に置いて自分の番を待つ。文字や得点表示なし。
+4. 特定の文化財に似せない小さな仏像の腰から下げた手を大きく描く。手のひらは外に見え、指は力を抜いてすっと下へ伸びている。胴体の一部も入れ、腕の位置が分かるようにする。
+5. 同じ赤茶色の土から作った二つの小皿を作業台に置く。片方は素焼きのざらついた赤茶色、もう片方は錫釉をかけた面が下地を隠す白い艶。足元には赤茶色の素地を少し残す。
+6. 工房の机に、小さな仏像の形が浮き出た薄い銅板を、元の型のそばに少し傾けて立てかける。板の薄い縁と中央の盛り上がりが分かる角度。既存の仏像の図柄は使わない。
+7. 同じ一枚の布をやわらかく折り曲げて、片側の山が金緑色、見る角度の違う反対側が金紫色に見える様子を描く。繊維が連続する一枚布。色を分けて塗った縞模様にはしない。
+8. 工業デザインの机。実物がまだない無地の卓上ランプについて、鉛筆の下描きの横に、仕上がった場合の形・素材・光まで描いた完成予想イラストが置かれている。完成予想の絵を大きく見せる。読める文字なし。
+9. 暗い小部屋で、窓をふさいだ板の小さな穴から光が入る。反対側の淡い壁には、窓の外の明るい木と小屋の光景が上下逆さに映る。人が壁の像を見ている。実在の場所や複雑な光路図は描かない。
+10. 配達に使う無地の小型パネルバンを後ろ斜めから。後ろ扉の片方が開き、窓のない屋根付きの荷物室と段ボール箱が見える。乗客用の後席は描かない。
+11. 地面に置く金属パイプの組み枠に、二台の自転車の前輪を一本ずつ差し込んで立ててある。もう一枠は空いていて枠組みが見える。棚板に物を置く家具や駐車風景が主役にならないようにする。
+12. 無地の透明な容器から、白い半固体のラードをさじですくう手元。横に用途が分かるよう中華鍋で作っている炒め物を小さく添え、固まりの柔らかい質感を手前で見せる。商品包装なし。
+13. 暗室で、浅いトレーにある印画紙に、木とベンチの白黒写真が少しずつ現れ始めている瞬間。紙のまだ薄い箇所と輪郭の出た箇所を見せ、机の向こうに小さな琥珀色の照明を置く。薬品名や作業手順は不要。
+14. 衣料品店のハンガーに、肩ひもが細く袖のない無地のスリップ一枚を吊るす。しなやかな布の膝丈の形を見せ、隣に上から着る厚手のワンピースを控えめに置く。人物や着用場面は描かない。
+15. 特定の国や裁判所を写さない法廷で、証言する人が証人席で片手を上げ、相手に真実を述べると誓う場面。裁判官や傍聴席は控えめに、誓っている人を大きく。国旗や書類の文字なし。
+16. マットの上で同じ体操選手がとる二つの姿を並べる。一方は腕と脚を大きく伸ばし、もう一方は胴にひざを引きつけて腕で抱える。全身が見える横向き。服・背景・表情は共通。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+22935,よがんいん,与願印,願いの実現を意味する印相である。,next1248-followup-word-22935.png,特定の文化財に似せない小さな仏像の腰から下げた手を大きく描く。手のひらは外に見え、指は力を抜いてすっと下へ伸びている。胴体の一部も入れ、腕の位置が分かるようにする。,sheets/ordinary-imagegen-20261229-04.png,4,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 文字のない絵の順番パズル。紙に二種類の単純な絵が交互に並び、一か所だけ空の枠があり、子どもが合う絵をその枠へ書き入れようとしている。紙の穴や地面を描かない。
+2. 土俵の二本の白い仕切り線をはさんで、二人の力士がまだ触れ合わずに低く構え、相手を見て開始を待つ。正面斜め上から線と両者が見える。技や衝突の描写は入れない。
+3. 特定作品に似ていない簡素なすごろく盤を囲む二人の子ども。一人だけが今サイコロを振って自分の駒を進め、もう一人は手を膝に置いて自分の番を待つ。文字や得点表示なし。
+4. 特定の文化財に似せない小さな仏像の腰から下げた手を大きく描く。手のひらは外に見え、指は力を抜いてすっと下へ伸びている。胴体の一部も入れ、腕の位置が分かるようにする。
+5. 同じ赤茶色の土から作った二つの小皿を作業台に置く。片方は素焼きのざらついた赤茶色、もう片方は錫釉をかけた面が下地を隠す白い艶。足元には赤茶色の素地を少し残す。
+6. 工房の机に、小さな仏像の形が浮き出た薄い銅板を、元の型のそばに少し傾けて立てかける。板の薄い縁と中央の盛り上がりが分かる角度。既存の仏像の図柄は使わない。
+7. 同じ一枚の布をやわらかく折り曲げて、片側の山が金緑色、見る角度の違う反対側が金紫色に見える様子を描く。繊維が連続する一枚布。色を分けて塗った縞模様にはしない。
+8. 工業デザインの机。実物がまだない無地の卓上ランプについて、鉛筆の下描きの横に、仕上がった場合の形・素材・光まで描いた完成予想イラストが置かれている。完成予想の絵を大きく見せる。読める文字なし。
+9. 暗い小部屋で、窓をふさいだ板の小さな穴から光が入る。反対側の淡い壁には、窓の外の明るい木と小屋の光景が上下逆さに映る。人が壁の像を見ている。実在の場所や複雑な光路図は描かない。
+10. 配達に使う無地の小型パネルバンを後ろ斜めから。後ろ扉の片方が開き、窓のない屋根付きの荷物室と段ボール箱が見える。乗客用の後席は描かない。
+11. 地面に置く金属パイプの組み枠に、二台の自転車の前輪を一本ずつ差し込んで立ててある。もう一枠は空いていて枠組みが見える。棚板に物を置く家具や駐車風景が主役にならないようにする。
+12. 無地の透明な容器から、白い半固体のラードをさじですくう手元。横に用途が分かるよう中華鍋で作っている炒め物を小さく添え、固まりの柔らかい質感を手前で見せる。商品包装なし。
+13. 暗室で、浅いトレーにある印画紙に、木とベンチの白黒写真が少しずつ現れ始めている瞬間。紙のまだ薄い箇所と輪郭の出た箇所を見せ、机の向こうに小さな琥珀色の照明を置く。薬品名や作業手順は不要。
+14. 衣料品店のハンガーに、肩ひもが細く袖のない無地のスリップ一枚を吊るす。しなやかな布の膝丈の形を見せ、隣に上から着る厚手のワンピースを控えめに置く。人物や着用場面は描かない。
+15. 特定の国や裁判所を写さない法廷で、証言する人が証人席で片手を上げ、相手に真実を述べると誓う場面。裁判官や傍聴席は控えめに、誓っている人を大きく。国旗や書類の文字なし。
+16. マットの上で同じ体操選手がとる二つの姿を並べる。一方は腕と脚を大きく伸ばし、もう一方は胴にひざを引きつけて腕で抱える。全身が見える横向き。服・背景・表情は共通。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+23201,すずゆう,錫釉,一般的に赤味や淡黄褐色がかった土器に対し、白味や光沢、不透明さを与えるために使用される釉薬の一種である。,next1248-followup-word-23201.png,同じ赤茶色の土から作った二つの小皿を作業台に置く。片方は素焼きのざらついた赤茶色、もう片方は錫釉をかけた面が下地を隠す白い艶。足元には赤茶色の素地を少し残す。,sheets/ordinary-imagegen-20261229-04.png,5,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 文字のない絵の順番パズル。紙に二種類の単純な絵が交互に並び、一か所だけ空の枠があり、子どもが合う絵をその枠へ書き入れようとしている。紙の穴や地面を描かない。
+2. 土俵の二本の白い仕切り線をはさんで、二人の力士がまだ触れ合わずに低く構え、相手を見て開始を待つ。正面斜め上から線と両者が見える。技や衝突の描写は入れない。
+3. 特定作品に似ていない簡素なすごろく盤を囲む二人の子ども。一人だけが今サイコロを振って自分の駒を進め、もう一人は手を膝に置いて自分の番を待つ。文字や得点表示なし。
+4. 特定の文化財に似せない小さな仏像の腰から下げた手を大きく描く。手のひらは外に見え、指は力を抜いてすっと下へ伸びている。胴体の一部も入れ、腕の位置が分かるようにする。
+5. 同じ赤茶色の土から作った二つの小皿を作業台に置く。片方は素焼きのざらついた赤茶色、もう片方は錫釉をかけた面が下地を隠す白い艶。足元には赤茶色の素地を少し残す。
+6. 工房の机に、小さな仏像の形が浮き出た薄い銅板を、元の型のそばに少し傾けて立てかける。板の薄い縁と中央の盛り上がりが分かる角度。既存の仏像の図柄は使わない。
+7. 同じ一枚の布をやわらかく折り曲げて、片側の山が金緑色、見る角度の違う反対側が金紫色に見える様子を描く。繊維が連続する一枚布。色を分けて塗った縞模様にはしない。
+8. 工業デザインの机。実物がまだない無地の卓上ランプについて、鉛筆の下描きの横に、仕上がった場合の形・素材・光まで描いた完成予想イラストが置かれている。完成予想の絵を大きく見せる。読める文字なし。
+9. 暗い小部屋で、窓をふさいだ板の小さな穴から光が入る。反対側の淡い壁には、窓の外の明るい木と小屋の光景が上下逆さに映る。人が壁の像を見ている。実在の場所や複雑な光路図は描かない。
+10. 配達に使う無地の小型パネルバンを後ろ斜めから。後ろ扉の片方が開き、窓のない屋根付きの荷物室と段ボール箱が見える。乗客用の後席は描かない。
+11. 地面に置く金属パイプの組み枠に、二台の自転車の前輪を一本ずつ差し込んで立ててある。もう一枠は空いていて枠組みが見える。棚板に物を置く家具や駐車風景が主役にならないようにする。
+12. 無地の透明な容器から、白い半固体のラードをさじですくう手元。横に用途が分かるよう中華鍋で作っている炒め物を小さく添え、固まりの柔らかい質感を手前で見せる。商品包装なし。
+13. 暗室で、浅いトレーにある印画紙に、木とベンチの白黒写真が少しずつ現れ始めている瞬間。紙のまだ薄い箇所と輪郭の出た箇所を見せ、机の向こうに小さな琥珀色の照明を置く。薬品名や作業手順は不要。
+14. 衣料品店のハンガーに、肩ひもが細く袖のない無地のスリップ一枚を吊るす。しなやかな布の膝丈の形を見せ、隣に上から着る厚手のワンピースを控えめに置く。人物や着用場面は描かない。
+15. 特定の国や裁判所を写さない法廷で、証言する人が証人席で片手を上げ、相手に真実を述べると誓う場面。裁判官や傍聴席は控えめに、誓っている人を大きく。国旗や書類の文字なし。
+16. マットの上で同じ体操選手がとる二つの姿を並べる。一方は腕と脚を大きく伸ばし、もう一方は胴にひざを引きつけて腕で抱える。全身が見える横向き。服・背景・表情は共通。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+23202,おしだしぶつ,押出仏,薄い銅板を型にのせてたたき、形を浮き出させて、めっきや箔押しで仕上げた仏像。,next1248-followup-word-23202.png,工房の机に、小さな仏像の形が浮き出た薄い銅板を、元の型のそばに少し傾けて立てかける。板の薄い縁と中央の盛り上がりが分かる角度。既存の仏像の図柄は使わない。,sheets/ordinary-imagegen-20261229-04.png,6,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 文字のない絵の順番パズル。紙に二種類の単純な絵が交互に並び、一か所だけ空の枠があり、子どもが合う絵をその枠へ書き入れようとしている。紙の穴や地面を描かない。
+2. 土俵の二本の白い仕切り線をはさんで、二人の力士がまだ触れ合わずに低く構え、相手を見て開始を待つ。正面斜め上から線と両者が見える。技や衝突の描写は入れない。
+3. 特定作品に似ていない簡素なすごろく盤を囲む二人の子ども。一人だけが今サイコロを振って自分の駒を進め、もう一人は手を膝に置いて自分の番を待つ。文字や得点表示なし。
+4. 特定の文化財に似せない小さな仏像の腰から下げた手を大きく描く。手のひらは外に見え、指は力を抜いてすっと下へ伸びている。胴体の一部も入れ、腕の位置が分かるようにする。
+5. 同じ赤茶色の土から作った二つの小皿を作業台に置く。片方は素焼きのざらついた赤茶色、もう片方は錫釉をかけた面が下地を隠す白い艶。足元には赤茶色の素地を少し残す。
+6. 工房の机に、小さな仏像の形が浮き出た薄い銅板を、元の型のそばに少し傾けて立てかける。板の薄い縁と中央の盛り上がりが分かる角度。既存の仏像の図柄は使わない。
+7. 同じ一枚の布をやわらかく折り曲げて、片側の山が金緑色、見る角度の違う反対側が金紫色に見える様子を描く。繊維が連続する一枚布。色を分けて塗った縞模様にはしない。
+8. 工業デザインの机。実物がまだない無地の卓上ランプについて、鉛筆の下描きの横に、仕上がった場合の形・素材・光まで描いた完成予想イラストが置かれている。完成予想の絵を大きく見せる。読める文字なし。
+9. 暗い小部屋で、窓をふさいだ板の小さな穴から光が入る。反対側の淡い壁には、窓の外の明るい木と小屋の光景が上下逆さに映る。人が壁の像を見ている。実在の場所や複雑な光路図は描かない。
+10. 配達に使う無地の小型パネルバンを後ろ斜めから。後ろ扉の片方が開き、窓のない屋根付きの荷物室と段ボール箱が見える。乗客用の後席は描かない。
+11. 地面に置く金属パイプの組み枠に、二台の自転車の前輪を一本ずつ差し込んで立ててある。もう一枠は空いていて枠組みが見える。棚板に物を置く家具や駐車風景が主役にならないようにする。
+12. 無地の透明な容器から、白い半固体のラードをさじですくう手元。横に用途が分かるよう中華鍋で作っている炒め物を小さく添え、固まりの柔らかい質感を手前で見せる。商品包装なし。
+13. 暗室で、浅いトレーにある印画紙に、木とベンチの白黒写真が少しずつ現れ始めている瞬間。紙のまだ薄い箇所と輪郭の出た箇所を見せ、机の向こうに小さな琥珀色の照明を置く。薬品名や作業手順は不要。
+14. 衣料品店のハンガーに、肩ひもが細く袖のない無地のスリップ一枚を吊るす。しなやかな布の膝丈の形を見せ、隣に上から着る厚手のワンピースを控えめに置く。人物や着用場面は描かない。
+15. 特定の国や裁判所を写さない法廷で、証言する人が証人席で片手を上げ、相手に真実を述べると誓う場面。裁判官や傍聴席は控えめに、誓っている人を大きく。国旗や書類の文字なし。
+16. マットの上で同じ体操選手がとる二つの姿を並べる。一方は腕と脚を大きく伸ばし、もう一方は胴にひざを引きつけて腕で抱える。全身が見える横向き。服・背景・表情は共通。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+23378,たまむしいろ,玉虫色,光の干渉によって起こる金緑から金紫の色調変化をする染色や織色をさす。,next1248-followup-word-23378.png,同じ一枚の布をやわらかく折り曲げて、片側の山が金緑色、見る角度の違う反対側が金紫色に見える様子を描く。繊維が連続する一枚布。色を分けて塗った縞模様にはしない。,sheets/ordinary-imagegen-20261229-04.png,7,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 文字のない絵の順番パズル。紙に二種類の単純な絵が交互に並び、一か所だけ空の枠があり、子どもが合う絵をその枠へ書き入れようとしている。紙の穴や地面を描かない。
+2. 土俵の二本の白い仕切り線をはさんで、二人の力士がまだ触れ合わずに低く構え、相手を見て開始を待つ。正面斜め上から線と両者が見える。技や衝突の描写は入れない。
+3. 特定作品に似ていない簡素なすごろく盤を囲む二人の子ども。一人だけが今サイコロを振って自分の駒を進め、もう一人は手を膝に置いて自分の番を待つ。文字や得点表示なし。
+4. 特定の文化財に似せない小さな仏像の腰から下げた手を大きく描く。手のひらは外に見え、指は力を抜いてすっと下へ伸びている。胴体の一部も入れ、腕の位置が分かるようにする。
+5. 同じ赤茶色の土から作った二つの小皿を作業台に置く。片方は素焼きのざらついた赤茶色、もう片方は錫釉をかけた面が下地を隠す白い艶。足元には赤茶色の素地を少し残す。
+6. 工房の机に、小さな仏像の形が浮き出た薄い銅板を、元の型のそばに少し傾けて立てかける。板の薄い縁と中央の盛り上がりが分かる角度。既存の仏像の図柄は使わない。
+7. 同じ一枚の布をやわらかく折り曲げて、片側の山が金緑色、見る角度の違う反対側が金紫色に見える様子を描く。繊維が連続する一枚布。色を分けて塗った縞模様にはしない。
+8. 工業デザインの机。実物がまだない無地の卓上ランプについて、鉛筆の下描きの横に、仕上がった場合の形・素材・光まで描いた完成予想イラストが置かれている。完成予想の絵を大きく見せる。読める文字なし。
+9. 暗い小部屋で、窓をふさいだ板の小さな穴から光が入る。反対側の淡い壁には、窓の外の明るい木と小屋の光景が上下逆さに映る。人が壁の像を見ている。実在の場所や複雑な光路図は描かない。
+10. 配達に使う無地の小型パネルバンを後ろ斜めから。後ろ扉の片方が開き、窓のない屋根付きの荷物室と段ボール箱が見える。乗客用の後席は描かない。
+11. 地面に置く金属パイプの組み枠に、二台の自転車の前輪を一本ずつ差し込んで立ててある。もう一枠は空いていて枠組みが見える。棚板に物を置く家具や駐車風景が主役にならないようにする。
+12. 無地の透明な容器から、白い半固体のラードをさじですくう手元。横に用途が分かるよう中華鍋で作っている炒め物を小さく添え、固まりの柔らかい質感を手前で見せる。商品包装なし。
+13. 暗室で、浅いトレーにある印画紙に、木とベンチの白黒写真が少しずつ現れ始めている瞬間。紙のまだ薄い箇所と輪郭の出た箇所を見せ、机の向こうに小さな琥珀色の照明を置く。薬品名や作業手順は不要。
+14. 衣料品店のハンガーに、肩ひもが細く袖のない無地のスリップ一枚を吊るす。しなやかな布の膝丈の形を見せ、隣に上から着る厚手のワンピースを控えめに置く。人物や着用場面は描かない。
+15. 特定の国や裁判所を写さない法廷で、証言する人が証人席で片手を上げ、相手に真実を述べると誓う場面。裁判官や傍聴席は控えめに、誓っている人を大きく。国旗や書類の文字なし。
+16. マットの上で同じ体操選手がとる二つの姿を並べる。一方は腕と脚を大きく伸ばし、もう一方は胴にひざを引きつけて腕で抱える。全身が見える横向き。服・背景・表情は共通。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+23492,れんだりんぐ,レンダリング,デザイン分野におけるレンダリングとは、工業デザインの分野においては、デザイナーの意図、製品の方向性や完成後の状態を示すため、紙やディスプレー上に描かれたイラストのこと。,next1248-followup-word-23492.png,工業デザインの机。実物がまだない無地の卓上ランプについて、鉛筆の下描きの横に、仕上がった場合の形・素材・光まで描いた完成予想イラストが置かれている。完成予想の絵を大きく見せる。読める文字なし。,sheets/ordinary-imagegen-20261229-04.png,8,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 文字のない絵の順番パズル。紙に二種類の単純な絵が交互に並び、一か所だけ空の枠があり、子どもが合う絵をその枠へ書き入れようとしている。紙の穴や地面を描かない。
+2. 土俵の二本の白い仕切り線をはさんで、二人の力士がまだ触れ合わずに低く構え、相手を見て開始を待つ。正面斜め上から線と両者が見える。技や衝突の描写は入れない。
+3. 特定作品に似ていない簡素なすごろく盤を囲む二人の子ども。一人だけが今サイコロを振って自分の駒を進め、もう一人は手を膝に置いて自分の番を待つ。文字や得点表示なし。
+4. 特定の文化財に似せない小さな仏像の腰から下げた手を大きく描く。手のひらは外に見え、指は力を抜いてすっと下へ伸びている。胴体の一部も入れ、腕の位置が分かるようにする。
+5. 同じ赤茶色の土から作った二つの小皿を作業台に置く。片方は素焼きのざらついた赤茶色、もう片方は錫釉をかけた面が下地を隠す白い艶。足元には赤茶色の素地を少し残す。
+6. 工房の机に、小さな仏像の形が浮き出た薄い銅板を、元の型のそばに少し傾けて立てかける。板の薄い縁と中央の盛り上がりが分かる角度。既存の仏像の図柄は使わない。
+7. 同じ一枚の布をやわらかく折り曲げて、片側の山が金緑色、見る角度の違う反対側が金紫色に見える様子を描く。繊維が連続する一枚布。色を分けて塗った縞模様にはしない。
+8. 工業デザインの机。実物がまだない無地の卓上ランプについて、鉛筆の下描きの横に、仕上がった場合の形・素材・光まで描いた完成予想イラストが置かれている。完成予想の絵を大きく見せる。読める文字なし。
+9. 暗い小部屋で、窓をふさいだ板の小さな穴から光が入る。反対側の淡い壁には、窓の外の明るい木と小屋の光景が上下逆さに映る。人が壁の像を見ている。実在の場所や複雑な光路図は描かない。
+10. 配達に使う無地の小型パネルバンを後ろ斜めから。後ろ扉の片方が開き、窓のない屋根付きの荷物室と段ボール箱が見える。乗客用の後席は描かない。
+11. 地面に置く金属パイプの組み枠に、二台の自転車の前輪を一本ずつ差し込んで立ててある。もう一枠は空いていて枠組みが見える。棚板に物を置く家具や駐車風景が主役にならないようにする。
+12. 無地の透明な容器から、白い半固体のラードをさじですくう手元。横に用途が分かるよう中華鍋で作っている炒め物を小さく添え、固まりの柔らかい質感を手前で見せる。商品包装なし。
+13. 暗室で、浅いトレーにある印画紙に、木とベンチの白黒写真が少しずつ現れ始めている瞬間。紙のまだ薄い箇所と輪郭の出た箇所を見せ、机の向こうに小さな琥珀色の照明を置く。薬品名や作業手順は不要。
+14. 衣料品店のハンガーに、肩ひもが細く袖のない無地のスリップ一枚を吊るす。しなやかな布の膝丈の形を見せ、隣に上から着る厚手のワンピースを控えめに置く。人物や着用場面は描かない。
+15. 特定の国や裁判所を写さない法廷で、証言する人が証人席で片手を上げ、相手に真実を述べると誓う場面。裁判官や傍聴席は控えめに、誓っている人を大きく。国旗や書類の文字なし。
+16. マットの上で同じ体操選手がとる二つの姿を並べる。一方は腕と脚を大きく伸ばし、もう一方は胴にひざを引きつけて腕で抱える。全身が見える横向き。服・背景・表情は共通。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+22894,かめらおぶすくら,カメラ・オブスクラ,写真の原理で像を映し出す装置。素描の補助などに使われた。,next1248-followup-word-22894.png,暗い小部屋で、窓をふさいだ板の小さな穴から光が入る。反対側の淡い壁には、窓の外の明るい木と小屋の光景が上下逆さに映る。人が壁の像を見ている。実在の場所や複雑な光路図は描かない。,sheets/ordinary-imagegen-20261229-04.png,9,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 文字のない絵の順番パズル。紙に二種類の単純な絵が交互に並び、一か所だけ空の枠があり、子どもが合う絵をその枠へ書き入れようとしている。紙の穴や地面を描かない。
+2. 土俵の二本の白い仕切り線をはさんで、二人の力士がまだ触れ合わずに低く構え、相手を見て開始を待つ。正面斜め上から線と両者が見える。技や衝突の描写は入れない。
+3. 特定作品に似ていない簡素なすごろく盤を囲む二人の子ども。一人だけが今サイコロを振って自分の駒を進め、もう一人は手を膝に置いて自分の番を待つ。文字や得点表示なし。
+4. 特定の文化財に似せない小さな仏像の腰から下げた手を大きく描く。手のひらは外に見え、指は力を抜いてすっと下へ伸びている。胴体の一部も入れ、腕の位置が分かるようにする。
+5. 同じ赤茶色の土から作った二つの小皿を作業台に置く。片方は素焼きのざらついた赤茶色、もう片方は錫釉をかけた面が下地を隠す白い艶。足元には赤茶色の素地を少し残す。
+6. 工房の机に、小さな仏像の形が浮き出た薄い銅板を、元の型のそばに少し傾けて立てかける。板の薄い縁と中央の盛り上がりが分かる角度。既存の仏像の図柄は使わない。
+7. 同じ一枚の布をやわらかく折り曲げて、片側の山が金緑色、見る角度の違う反対側が金紫色に見える様子を描く。繊維が連続する一枚布。色を分けて塗った縞模様にはしない。
+8. 工業デザインの机。実物がまだない無地の卓上ランプについて、鉛筆の下描きの横に、仕上がった場合の形・素材・光まで描いた完成予想イラストが置かれている。完成予想の絵を大きく見せる。読める文字なし。
+9. 暗い小部屋で、窓をふさいだ板の小さな穴から光が入る。反対側の淡い壁には、窓の外の明るい木と小屋の光景が上下逆さに映る。人が壁の像を見ている。実在の場所や複雑な光路図は描かない。
+10. 配達に使う無地の小型パネルバンを後ろ斜めから。後ろ扉の片方が開き、窓のない屋根付きの荷物室と段ボール箱が見える。乗客用の後席は描かない。
+11. 地面に置く金属パイプの組み枠に、二台の自転車の前輪を一本ずつ差し込んで立ててある。もう一枠は空いていて枠組みが見える。棚板に物を置く家具や駐車風景が主役にならないようにする。
+12. 無地の透明な容器から、白い半固体のラードをさじですくう手元。横に用途が分かるよう中華鍋で作っている炒め物を小さく添え、固まりの柔らかい質感を手前で見せる。商品包装なし。
+13. 暗室で、浅いトレーにある印画紙に、木とベンチの白黒写真が少しずつ現れ始めている瞬間。紙のまだ薄い箇所と輪郭の出た箇所を見せ、机の向こうに小さな琥珀色の照明を置く。薬品名や作業手順は不要。
+14. 衣料品店のハンガーに、肩ひもが細く袖のない無地のスリップ一枚を吊るす。しなやかな布の膝丈の形を見せ、隣に上から着る厚手のワンピースを控えめに置く。人物や着用場面は描かない。
+15. 特定の国や裁判所を写さない法廷で、証言する人が証人席で片手を上げ、相手に真実を述べると誓う場面。裁判官や傍聴席は控えめに、誓っている人を大きく。国旗や書類の文字なし。
+16. マットの上で同じ体操選手がとる二つの姿を並べる。一方は腕と脚を大きく伸ばし、もう一方は胴にひざを引きつけて腕で抱える。全身が見える横向き。服・背景・表情は共通。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+68855,ばん,バン,閉じた荷台をもつトラック。,next1248-followup-word-68855.png,配達に使う無地の小型パネルバンを後ろ斜めから。後ろ扉の片方が開き、窓のない屋根付きの荷物室と段ボール箱が見える。乗客用の後席は描かない。,sheets/ordinary-imagegen-20261229-04.png,10,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 文字のない絵の順番パズル。紙に二種類の単純な絵が交互に並び、一か所だけ空の枠があり、子どもが合う絵をその枠へ書き入れようとしている。紙の穴や地面を描かない。
+2. 土俵の二本の白い仕切り線をはさんで、二人の力士がまだ触れ合わずに低く構え、相手を見て開始を待つ。正面斜め上から線と両者が見える。技や衝突の描写は入れない。
+3. 特定作品に似ていない簡素なすごろく盤を囲む二人の子ども。一人だけが今サイコロを振って自分の駒を進め、もう一人は手を膝に置いて自分の番を待つ。文字や得点表示なし。
+4. 特定の文化財に似せない小さな仏像の腰から下げた手を大きく描く。手のひらは外に見え、指は力を抜いてすっと下へ伸びている。胴体の一部も入れ、腕の位置が分かるようにする。
+5. 同じ赤茶色の土から作った二つの小皿を作業台に置く。片方は素焼きのざらついた赤茶色、もう片方は錫釉をかけた面が下地を隠す白い艶。足元には赤茶色の素地を少し残す。
+6. 工房の机に、小さな仏像の形が浮き出た薄い銅板を、元の型のそばに少し傾けて立てかける。板の薄い縁と中央の盛り上がりが分かる角度。既存の仏像の図柄は使わない。
+7. 同じ一枚の布をやわらかく折り曲げて、片側の山が金緑色、見る角度の違う反対側が金紫色に見える様子を描く。繊維が連続する一枚布。色を分けて塗った縞模様にはしない。
+8. 工業デザインの机。実物がまだない無地の卓上ランプについて、鉛筆の下描きの横に、仕上がった場合の形・素材・光まで描いた完成予想イラストが置かれている。完成予想の絵を大きく見せる。読める文字なし。
+9. 暗い小部屋で、窓をふさいだ板の小さな穴から光が入る。反対側の淡い壁には、窓の外の明るい木と小屋の光景が上下逆さに映る。人が壁の像を見ている。実在の場所や複雑な光路図は描かない。
+10. 配達に使う無地の小型パネルバンを後ろ斜めから。後ろ扉の片方が開き、窓のない屋根付きの荷物室と段ボール箱が見える。乗客用の後席は描かない。
+11. 地面に置く金属パイプの組み枠に、二台の自転車の前輪を一本ずつ差し込んで立ててある。もう一枠は空いていて枠組みが見える。棚板に物を置く家具や駐車風景が主役にならないようにする。
+12. 無地の透明な容器から、白い半固体のラードをさじですくう手元。横に用途が分かるよう中華鍋で作っている炒め物を小さく添え、固まりの柔らかい質感を手前で見せる。商品包装なし。
+13. 暗室で、浅いトレーにある印画紙に、木とベンチの白黒写真が少しずつ現れ始めている瞬間。紙のまだ薄い箇所と輪郭の出た箇所を見せ、机の向こうに小さな琥珀色の照明を置く。薬品名や作業手順は不要。
+14. 衣料品店のハンガーに、肩ひもが細く袖のない無地のスリップ一枚を吊るす。しなやかな布の膝丈の形を見せ、隣に上から着る厚手のワンピースを控えめに置く。人物や着用場面は描かない。
+15. 特定の国や裁判所を写さない法廷で、証言する人が証人席で片手を上げ、相手に真実を述べると誓う場面。裁判官や傍聴席は控えめに、誓っている人を大きく。国旗や書類の文字なし。
+16. マットの上で同じ体操選手がとる二つの姿を並べる。一方は腕と脚を大きく伸ばし、もう一方は胴にひざを引きつけて腕で抱える。全身が見える横向き。服・背景・表情は共通。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+69774,らっく,ラック,物を置いておく枠組み。,next1248-followup-word-69774.png,地面に置く金属パイプの組み枠に、二台の自転車の前輪を一本ずつ差し込んで立ててある。もう一枠は空いていて枠組みが見える。棚板に物を置く家具や駐車風景が主役にならないようにする。,sheets/ordinary-imagegen-20261229-04.png,11,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 文字のない絵の順番パズル。紙に二種類の単純な絵が交互に並び、一か所だけ空の枠があり、子どもが合う絵をその枠へ書き入れようとしている。紙の穴や地面を描かない。
+2. 土俵の二本の白い仕切り線をはさんで、二人の力士がまだ触れ合わずに低く構え、相手を見て開始を待つ。正面斜め上から線と両者が見える。技や衝突の描写は入れない。
+3. 特定作品に似ていない簡素なすごろく盤を囲む二人の子ども。一人だけが今サイコロを振って自分の駒を進め、もう一人は手を膝に置いて自分の番を待つ。文字や得点表示なし。
+4. 特定の文化財に似せない小さな仏像の腰から下げた手を大きく描く。手のひらは外に見え、指は力を抜いてすっと下へ伸びている。胴体の一部も入れ、腕の位置が分かるようにする。
+5. 同じ赤茶色の土から作った二つの小皿を作業台に置く。片方は素焼きのざらついた赤茶色、もう片方は錫釉をかけた面が下地を隠す白い艶。足元には赤茶色の素地を少し残す。
+6. 工房の机に、小さな仏像の形が浮き出た薄い銅板を、元の型のそばに少し傾けて立てかける。板の薄い縁と中央の盛り上がりが分かる角度。既存の仏像の図柄は使わない。
+7. 同じ一枚の布をやわらかく折り曲げて、片側の山が金緑色、見る角度の違う反対側が金紫色に見える様子を描く。繊維が連続する一枚布。色を分けて塗った縞模様にはしない。
+8. 工業デザインの机。実物がまだない無地の卓上ランプについて、鉛筆の下描きの横に、仕上がった場合の形・素材・光まで描いた完成予想イラストが置かれている。完成予想の絵を大きく見せる。読める文字なし。
+9. 暗い小部屋で、窓をふさいだ板の小さな穴から光が入る。反対側の淡い壁には、窓の外の明るい木と小屋の光景が上下逆さに映る。人が壁の像を見ている。実在の場所や複雑な光路図は描かない。
+10. 配達に使う無地の小型パネルバンを後ろ斜めから。後ろ扉の片方が開き、窓のない屋根付きの荷物室と段ボール箱が見える。乗客用の後席は描かない。
+11. 地面に置く金属パイプの組み枠に、二台の自転車の前輪を一本ずつ差し込んで立ててある。もう一枠は空いていて枠組みが見える。棚板に物を置く家具や駐車風景が主役にならないようにする。
+12. 無地の透明な容器から、白い半固体のラードをさじですくう手元。横に用途が分かるよう中華鍋で作っている炒め物を小さく添え、固まりの柔らかい質感を手前で見せる。商品包装なし。
+13. 暗室で、浅いトレーにある印画紙に、木とベンチの白黒写真が少しずつ現れ始めている瞬間。紙のまだ薄い箇所と輪郭の出た箇所を見せ、机の向こうに小さな琥珀色の照明を置く。薬品名や作業手順は不要。
+14. 衣料品店のハンガーに、肩ひもが細く袖のない無地のスリップ一枚を吊るす。しなやかな布の膝丈の形を見せ、隣に上から着る厚手のワンピースを控えめに置く。人物や着用場面は描かない。
+15. 特定の国や裁判所を写さない法廷で、証言する人が証人席で片手を上げ、相手に真実を述べると誓う場面。裁判官や傍聴席は控えめに、誓っている人を大きく。国旗や書類の文字なし。
+16. マットの上で同じ体操選手がとる二つの姿を並べる。一方は腕と脚を大きく伸ばし、もう一方は胴にひざを引きつけて腕で抱える。全身が見える横向き。服・背景・表情は共通。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+69778,らーど,ラード,豚の脂肪組織溶かして得られた柔らかくて白い半固体の油脂。,next1248-followup-word-69778.png,無地の透明な容器から、白い半固体のラードをさじですくう手元。横に用途が分かるよう中華鍋で作っている炒め物を小さく添え、固まりの柔らかい質感を手前で見せる。商品包装なし。,sheets/ordinary-imagegen-20261229-04.png,12,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 文字のない絵の順番パズル。紙に二種類の単純な絵が交互に並び、一か所だけ空の枠があり、子どもが合う絵をその枠へ書き入れようとしている。紙の穴や地面を描かない。
+2. 土俵の二本の白い仕切り線をはさんで、二人の力士がまだ触れ合わずに低く構え、相手を見て開始を待つ。正面斜め上から線と両者が見える。技や衝突の描写は入れない。
+3. 特定作品に似ていない簡素なすごろく盤を囲む二人の子ども。一人だけが今サイコロを振って自分の駒を進め、もう一人は手を膝に置いて自分の番を待つ。文字や得点表示なし。
+4. 特定の文化財に似せない小さな仏像の腰から下げた手を大きく描く。手のひらは外に見え、指は力を抜いてすっと下へ伸びている。胴体の一部も入れ、腕の位置が分かるようにする。
+5. 同じ赤茶色の土から作った二つの小皿を作業台に置く。片方は素焼きのざらついた赤茶色、もう片方は錫釉をかけた面が下地を隠す白い艶。足元には赤茶色の素地を少し残す。
+6. 工房の机に、小さな仏像の形が浮き出た薄い銅板を、元の型のそばに少し傾けて立てかける。板の薄い縁と中央の盛り上がりが分かる角度。既存の仏像の図柄は使わない。
+7. 同じ一枚の布をやわらかく折り曲げて、片側の山が金緑色、見る角度の違う反対側が金紫色に見える様子を描く。繊維が連続する一枚布。色を分けて塗った縞模様にはしない。
+8. 工業デザインの机。実物がまだない無地の卓上ランプについて、鉛筆の下描きの横に、仕上がった場合の形・素材・光まで描いた完成予想イラストが置かれている。完成予想の絵を大きく見せる。読める文字なし。
+9. 暗い小部屋で、窓をふさいだ板の小さな穴から光が入る。反対側の淡い壁には、窓の外の明るい木と小屋の光景が上下逆さに映る。人が壁の像を見ている。実在の場所や複雑な光路図は描かない。
+10. 配達に使う無地の小型パネルバンを後ろ斜めから。後ろ扉の片方が開き、窓のない屋根付きの荷物室と段ボール箱が見える。乗客用の後席は描かない。
+11. 地面に置く金属パイプの組み枠に、二台の自転車の前輪を一本ずつ差し込んで立ててある。もう一枠は空いていて枠組みが見える。棚板に物を置く家具や駐車風景が主役にならないようにする。
+12. 無地の透明な容器から、白い半固体のラードをさじですくう手元。横に用途が分かるよう中華鍋で作っている炒め物を小さく添え、固まりの柔らかい質感を手前で見せる。商品包装なし。
+13. 暗室で、浅いトレーにある印画紙に、木とベンチの白黒写真が少しずつ現れ始めている瞬間。紙のまだ薄い箇所と輪郭の出た箇所を見せ、机の向こうに小さな琥珀色の照明を置く。薬品名や作業手順は不要。
+14. 衣料品店のハンガーに、肩ひもが細く袖のない無地のスリップ一枚を吊るす。しなやかな布の膝丈の形を見せ、隣に上から着る厚手のワンピースを控えめに置く。人物や着用場面は描かない。
+15. 特定の国や裁判所を写さない法廷で、証言する人が証人席で片手を上げ、相手に真実を述べると誓う場面。裁判官や傍聴席は控えめに、誓っている人を大きく。国旗や書類の文字なし。
+16. マットの上で同じ体操選手がとる二つの姿を並べる。一方は腕と脚を大きく伸ばし、もう一方は胴にひざを引きつけて腕で抱える。全身が見える横向き。服・背景・表情は共通。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+70132,げんぞう,現像,像を見えるものにするための感光性物質の加工処理。,next1248-followup-word-70132.png,暗室で、浅いトレーにある印画紙に、木とベンチの白黒写真が少しずつ現れ始めている瞬間。紙のまだ薄い箇所と輪郭の出た箇所を見せ、机の向こうに小さな琥珀色の照明を置く。薬品名や作業手順は不要。,sheets/ordinary-imagegen-20261229-04.png,13,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 文字のない絵の順番パズル。紙に二種類の単純な絵が交互に並び、一か所だけ空の枠があり、子どもが合う絵をその枠へ書き入れようとしている。紙の穴や地面を描かない。
+2. 土俵の二本の白い仕切り線をはさんで、二人の力士がまだ触れ合わずに低く構え、相手を見て開始を待つ。正面斜め上から線と両者が見える。技や衝突の描写は入れない。
+3. 特定作品に似ていない簡素なすごろく盤を囲む二人の子ども。一人だけが今サイコロを振って自分の駒を進め、もう一人は手を膝に置いて自分の番を待つ。文字や得点表示なし。
+4. 特定の文化財に似せない小さな仏像の腰から下げた手を大きく描く。手のひらは外に見え、指は力を抜いてすっと下へ伸びている。胴体の一部も入れ、腕の位置が分かるようにする。
+5. 同じ赤茶色の土から作った二つの小皿を作業台に置く。片方は素焼きのざらついた赤茶色、もう片方は錫釉をかけた面が下地を隠す白い艶。足元には赤茶色の素地を少し残す。
+6. 工房の机に、小さな仏像の形が浮き出た薄い銅板を、元の型のそばに少し傾けて立てかける。板の薄い縁と中央の盛り上がりが分かる角度。既存の仏像の図柄は使わない。
+7. 同じ一枚の布をやわらかく折り曲げて、片側の山が金緑色、見る角度の違う反対側が金紫色に見える様子を描く。繊維が連続する一枚布。色を分けて塗った縞模様にはしない。
+8. 工業デザインの机。実物がまだない無地の卓上ランプについて、鉛筆の下描きの横に、仕上がった場合の形・素材・光まで描いた完成予想イラストが置かれている。完成予想の絵を大きく見せる。読める文字なし。
+9. 暗い小部屋で、窓をふさいだ板の小さな穴から光が入る。反対側の淡い壁には、窓の外の明るい木と小屋の光景が上下逆さに映る。人が壁の像を見ている。実在の場所や複雑な光路図は描かない。
+10. 配達に使う無地の小型パネルバンを後ろ斜めから。後ろ扉の片方が開き、窓のない屋根付きの荷物室と段ボール箱が見える。乗客用の後席は描かない。
+11. 地面に置く金属パイプの組み枠に、二台の自転車の前輪を一本ずつ差し込んで立ててある。もう一枠は空いていて枠組みが見える。棚板に物を置く家具や駐車風景が主役にならないようにする。
+12. 無地の透明な容器から、白い半固体のラードをさじですくう手元。横に用途が分かるよう中華鍋で作っている炒め物を小さく添え、固まりの柔らかい質感を手前で見せる。商品包装なし。
+13. 暗室で、浅いトレーにある印画紙に、木とベンチの白黒写真が少しずつ現れ始めている瞬間。紙のまだ薄い箇所と輪郭の出た箇所を見せ、机の向こうに小さな琥珀色の照明を置く。薬品名や作業手順は不要。
+14. 衣料品店のハンガーに、肩ひもが細く袖のない無地のスリップ一枚を吊るす。しなやかな布の膝丈の形を見せ、隣に上から着る厚手のワンピースを控えめに置く。人物や着用場面は描かない。
+15. 特定の国や裁判所を写さない法廷で、証言する人が証人席で片手を上げ、相手に真実を述べると誓う場面。裁判官や傍聴席は控えめに、誓っている人を大きく。国旗や書類の文字なし。
+16. マットの上で同じ体操選手がとる二つの姿を並べる。一方は腕と脚を大きく伸ばし、もう一方は胴にひざを引きつけて腕で抱える。全身が見える横向き。服・背景・表情は共通。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+70396,すりっぷ,スリップ,婦人用袖無し下着。,next1248-followup-word-70396.png,衣料品店のハンガーに、肩ひもが細く袖のない無地のスリップ一枚を吊るす。しなやかな布の膝丈の形を見せ、隣に上から着る厚手のワンピースを控えめに置く。人物や着用場面は描かない。,sheets/ordinary-imagegen-20261229-04.png,14,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 文字のない絵の順番パズル。紙に二種類の単純な絵が交互に並び、一か所だけ空の枠があり、子どもが合う絵をその枠へ書き入れようとしている。紙の穴や地面を描かない。
+2. 土俵の二本の白い仕切り線をはさんで、二人の力士がまだ触れ合わずに低く構え、相手を見て開始を待つ。正面斜め上から線と両者が見える。技や衝突の描写は入れない。
+3. 特定作品に似ていない簡素なすごろく盤を囲む二人の子ども。一人だけが今サイコロを振って自分の駒を進め、もう一人は手を膝に置いて自分の番を待つ。文字や得点表示なし。
+4. 特定の文化財に似せない小さな仏像の腰から下げた手を大きく描く。手のひらは外に見え、指は力を抜いてすっと下へ伸びている。胴体の一部も入れ、腕の位置が分かるようにする。
+5. 同じ赤茶色の土から作った二つの小皿を作業台に置く。片方は素焼きのざらついた赤茶色、もう片方は錫釉をかけた面が下地を隠す白い艶。足元には赤茶色の素地を少し残す。
+6. 工房の机に、小さな仏像の形が浮き出た薄い銅板を、元の型のそばに少し傾けて立てかける。板の薄い縁と中央の盛り上がりが分かる角度。既存の仏像の図柄は使わない。
+7. 同じ一枚の布をやわらかく折り曲げて、片側の山が金緑色、見る角度の違う反対側が金紫色に見える様子を描く。繊維が連続する一枚布。色を分けて塗った縞模様にはしない。
+8. 工業デザインの机。実物がまだない無地の卓上ランプについて、鉛筆の下描きの横に、仕上がった場合の形・素材・光まで描いた完成予想イラストが置かれている。完成予想の絵を大きく見せる。読める文字なし。
+9. 暗い小部屋で、窓をふさいだ板の小さな穴から光が入る。反対側の淡い壁には、窓の外の明るい木と小屋の光景が上下逆さに映る。人が壁の像を見ている。実在の場所や複雑な光路図は描かない。
+10. 配達に使う無地の小型パネルバンを後ろ斜めから。後ろ扉の片方が開き、窓のない屋根付きの荷物室と段ボール箱が見える。乗客用の後席は描かない。
+11. 地面に置く金属パイプの組み枠に、二台の自転車の前輪を一本ずつ差し込んで立ててある。もう一枠は空いていて枠組みが見える。棚板に物を置く家具や駐車風景が主役にならないようにする。
+12. 無地の透明な容器から、白い半固体のラードをさじですくう手元。横に用途が分かるよう中華鍋で作っている炒め物を小さく添え、固まりの柔らかい質感を手前で見せる。商品包装なし。
+13. 暗室で、浅いトレーにある印画紙に、木とベンチの白黒写真が少しずつ現れ始めている瞬間。紙のまだ薄い箇所と輪郭の出た箇所を見せ、机の向こうに小さな琥珀色の照明を置く。薬品名や作業手順は不要。
+14. 衣料品店のハンガーに、肩ひもが細く袖のない無地のスリップ一枚を吊るす。しなやかな布の膝丈の形を見せ、隣に上から着る厚手のワンピースを控えめに置く。人物や着用場面は描かない。
+15. 特定の国や裁判所を写さない法廷で、証言する人が証人席で片手を上げ、相手に真実を述べると誓う場面。裁判官や傍聴席は控えめに、誓っている人を大きく。国旗や書類の文字なし。
+16. マットの上で同じ体操選手がとる二つの姿を並べる。一方は腕と脚を大きく伸ばし、もう一方は胴にひざを引きつけて腕で抱える。全身が見える横向き。服・背景・表情は共通。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+70460,せんせい,宣誓,真実を述べる責任（特に法廷で）; 誓約のもとに嘘をつくことは偽証罪の起訴を受けることになる。,next1248-followup-word-70460.png,特定の国や裁判所を写さない法廷で、証言する人が証人席で片手を上げ、相手に真実を述べると誓う場面。裁判官や傍聴席は控えめに、誓っている人を大きく。国旗や書類の文字なし。,sheets/ordinary-imagegen-20261229-04.png,15,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 文字のない絵の順番パズル。紙に二種類の単純な絵が交互に並び、一か所だけ空の枠があり、子どもが合う絵をその枠へ書き入れようとしている。紙の穴や地面を描かない。
+2. 土俵の二本の白い仕切り線をはさんで、二人の力士がまだ触れ合わずに低く構え、相手を見て開始を待つ。正面斜め上から線と両者が見える。技や衝突の描写は入れない。
+3. 特定作品に似ていない簡素なすごろく盤を囲む二人の子ども。一人だけが今サイコロを振って自分の駒を進め、もう一人は手を膝に置いて自分の番を待つ。文字や得点表示なし。
+4. 特定の文化財に似せない小さな仏像の腰から下げた手を大きく描く。手のひらは外に見え、指は力を抜いてすっと下へ伸びている。胴体の一部も入れ、腕の位置が分かるようにする。
+5. 同じ赤茶色の土から作った二つの小皿を作業台に置く。片方は素焼きのざらついた赤茶色、もう片方は錫釉をかけた面が下地を隠す白い艶。足元には赤茶色の素地を少し残す。
+6. 工房の机に、小さな仏像の形が浮き出た薄い銅板を、元の型のそばに少し傾けて立てかける。板の薄い縁と中央の盛り上がりが分かる角度。既存の仏像の図柄は使わない。
+7. 同じ一枚の布をやわらかく折り曲げて、片側の山が金緑色、見る角度の違う反対側が金紫色に見える様子を描く。繊維が連続する一枚布。色を分けて塗った縞模様にはしない。
+8. 工業デザインの机。実物がまだない無地の卓上ランプについて、鉛筆の下描きの横に、仕上がった場合の形・素材・光まで描いた完成予想イラストが置かれている。完成予想の絵を大きく見せる。読める文字なし。
+9. 暗い小部屋で、窓をふさいだ板の小さな穴から光が入る。反対側の淡い壁には、窓の外の明るい木と小屋の光景が上下逆さに映る。人が壁の像を見ている。実在の場所や複雑な光路図は描かない。
+10. 配達に使う無地の小型パネルバンを後ろ斜めから。後ろ扉の片方が開き、窓のない屋根付きの荷物室と段ボール箱が見える。乗客用の後席は描かない。
+11. 地面に置く金属パイプの組み枠に、二台の自転車の前輪を一本ずつ差し込んで立ててある。もう一枠は空いていて枠組みが見える。棚板に物を置く家具や駐車風景が主役にならないようにする。
+12. 無地の透明な容器から、白い半固体のラードをさじですくう手元。横に用途が分かるよう中華鍋で作っている炒め物を小さく添え、固まりの柔らかい質感を手前で見せる。商品包装なし。
+13. 暗室で、浅いトレーにある印画紙に、木とベンチの白黒写真が少しずつ現れ始めている瞬間。紙のまだ薄い箇所と輪郭の出た箇所を見せ、机の向こうに小さな琥珀色の照明を置く。薬品名や作業手順は不要。
+14. 衣料品店のハンガーに、肩ひもが細く袖のない無地のスリップ一枚を吊るす。しなやかな布の膝丈の形を見せ、隣に上から着る厚手のワンピースを控えめに置く。人物や着用場面は描かない。
+15. 特定の国や裁判所を写さない法廷で、証言する人が証人席で片手を上げ、相手に真実を述べると誓う場面。裁判官や傍聴席は控えめに、誓っている人を大きく。国旗や書類の文字なし。
+16. マットの上で同じ体操選手がとる二つの姿を並べる。一方は腕と脚を大きく伸ばし、もう一方は胴にひざを引きつけて腕で抱える。全身が見える横向き。服・背景・表情は共通。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+70515,たいせい,体勢,胴体と四肢の配置。,next1248-followup-word-70515.png,マットの上で同じ体操選手がとる二つの姿を並べる。一方は腕と脚を大きく伸ばし、もう一方は胴にひざを引きつけて腕で抱える。全身が見える横向き。服・背景・表情は共通。,sheets/ordinary-imagegen-20261229-04.png,16,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 文字のない絵の順番パズル。紙に二種類の単純な絵が交互に並び、一か所だけ空の枠があり、子どもが合う絵をその枠へ書き入れようとしている。紙の穴や地面を描かない。
+2. 土俵の二本の白い仕切り線をはさんで、二人の力士がまだ触れ合わずに低く構え、相手を見て開始を待つ。正面斜め上から線と両者が見える。技や衝突の描写は入れない。
+3. 特定作品に似ていない簡素なすごろく盤を囲む二人の子ども。一人だけが今サイコロを振って自分の駒を進め、もう一人は手を膝に置いて自分の番を待つ。文字や得点表示なし。
+4. 特定の文化財に似せない小さな仏像の腰から下げた手を大きく描く。手のひらは外に見え、指は力を抜いてすっと下へ伸びている。胴体の一部も入れ、腕の位置が分かるようにする。
+5. 同じ赤茶色の土から作った二つの小皿を作業台に置く。片方は素焼きのざらついた赤茶色、もう片方は錫釉をかけた面が下地を隠す白い艶。足元には赤茶色の素地を少し残す。
+6. 工房の机に、小さな仏像の形が浮き出た薄い銅板を、元の型のそばに少し傾けて立てかける。板の薄い縁と中央の盛り上がりが分かる角度。既存の仏像の図柄は使わない。
+7. 同じ一枚の布をやわらかく折り曲げて、片側の山が金緑色、見る角度の違う反対側が金紫色に見える様子を描く。繊維が連続する一枚布。色を分けて塗った縞模様にはしない。
+8. 工業デザインの机。実物がまだない無地の卓上ランプについて、鉛筆の下描きの横に、仕上がった場合の形・素材・光まで描いた完成予想イラストが置かれている。完成予想の絵を大きく見せる。読める文字なし。
+9. 暗い小部屋で、窓をふさいだ板の小さな穴から光が入る。反対側の淡い壁には、窓の外の明るい木と小屋の光景が上下逆さに映る。人が壁の像を見ている。実在の場所や複雑な光路図は描かない。
+10. 配達に使う無地の小型パネルバンを後ろ斜めから。後ろ扉の片方が開き、窓のない屋根付きの荷物室と段ボール箱が見える。乗客用の後席は描かない。
+11. 地面に置く金属パイプの組み枠に、二台の自転車の前輪を一本ずつ差し込んで立ててある。もう一枠は空いていて枠組みが見える。棚板に物を置く家具や駐車風景が主役にならないようにする。
+12. 無地の透明な容器から、白い半固体のラードをさじですくう手元。横に用途が分かるよう中華鍋で作っている炒め物を小さく添え、固まりの柔らかい質感を手前で見せる。商品包装なし。
+13. 暗室で、浅いトレーにある印画紙に、木とベンチの白黒写真が少しずつ現れ始めている瞬間。紙のまだ薄い箇所と輪郭の出た箇所を見せ、机の向こうに小さな琥珀色の照明を置く。薬品名や作業手順は不要。
+14. 衣料品店のハンガーに、肩ひもが細く袖のない無地のスリップ一枚を吊るす。しなやかな布の膝丈の形を見せ、隣に上から着る厚手のワンピースを控えめに置く。人物や着用場面は描かない。
+15. 特定の国や裁判所を写さない法廷で、証言する人が証人席で片手を上げ、相手に真実を述べると誓う場面。裁判官や傍聴席は控えめに、誓っている人を大きく。国旗や書類の文字なし。
+16. マットの上で同じ体操選手がとる二つの姿を並べる。一方は腕と脚を大きく伸ばし、もう一方は胴にひざを引きつけて腕で抱える。全身が見える横向き。服・背景・表情は共通。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+84251,ろぼてぃくす,ロボティクス,ロボットの実際的な利用に関する人工知能の分野。,next1248-followup06-word-84251.png,工作室で、小さな教育用ロボットアームが部品を色別の箱に入れる場面。横で制作者がそれを観察して動きを調整している。工業銘柄、画面ラベル、人物の固有デザインなし。,sheets/ordinary-imagegen-20261229-07.png,1,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作室で、小さな教育用ロボットアームが部品を色別の箱に入れる場面。横で制作者がそれを観察して動きを調整している。工業銘柄、画面ラベル、人物の固有デザインなし。
+2. 一冊の観察図鑑を後ろ表紙のすぐ前で開いた場面。最後の数ページは、本文の挿絵とは違い、観察した葉の形を一覧にした補足の表と見分けられる。別冊や商品のおまけは置かない。文字なし。
+3. 売り場で店員が無地のキャンプ用水筒を手に取り、片手でふたが開けられるところをお客へ実演しながら説明している。水筒の機能を具体的に見せ、客はそれを見て購入を考える。商標なし。
+4. 架空のニュース番組のスタジオ。司会者がカメラに向かい、横の中継画面には、今日の町の出来事をその場で取材し住民にマイクを向ける記者が映る。放送局名、読める文字、実際の事件なし。
+5. 手に持てる昔の安価な娯楽雑誌。表紙は独自の冒険イラスト、中の紙は茶色っぽくざらついていて、開いた端が少し毛羽立っている。特定の雑誌名、既存作品、実在の表紙は使わない。
+6. 透明なコップに細いろ紙がつり下がっている。下端が水に触れ、少し上に付けた一つの黒いインクの点から、紙の上を上がる水で複数の異なる色が縦に分かれたところを大きく見せる。試薬名や数値や測定線なし。
+7. 同じ色の果汁と同じ大きさの透明なコップを用意し、片方だけ水を多く加えたことが分かる短い前後の描写。最後には加えた方は中身の色が透け、もう一方は色が濃い。容器と液の層の厚さは同じくらい。
+8. 熱帯のフサナリイチジクの丈夫な太い幹に、丸みのあるイチジク状の実が房で直接つく姿を描く。一つだけ自然な断面を横に添え、花がある空洞は内側で、外に花びらが開いていないようにする。
+9. 木から収穫した梅の実を竹ざるに集め、色づいた黄色の実を主役にする。手前の一個を割って一つの硬い種を見せ、奥に梅干し用の無地の小さな瓶を添える。花や樹木は描かない。
+10. 古い暮らしの資料展示を思わせる台に、開口の広い陶製の火鉢と小型の土製火入れを並べる。共通して内部に灰と小さな赤い炭が収まる。手を触れたり火をおこしたりする場面は描かない。
+11. 割ったばかりの二つの岩石片を接写する。片方は白黒の粒がだいたい同じ大きさで噛み合い、他方は暗い細かな地に白っぽい大きめの結晶が離れて散らばる。石の色全体より粒の並び方を見せる。
+12. 無地の舞台で子どもが太鼓をたたいている真っ最中に、そばのカメラが撮影している。画面の端に置いた小さな中継モニターにも、同じ姿勢と上がったばちが同時に見える。団体名、文字、実在楽曲の要素なし。
+13. 無地の傘立てに、閉じた色違いの傘が何本も密に立ち、細い柄が一斉に上へ伸びている接写。普通の木の林は入れず、細長い物がたくさん並ぶ形を見せる。
+14. 画面に、三角形の面をつなげて出来た独自の低ポリゴンの鳥を表示する。一つの三角の面だけを少し明るくし、横にその一枚の面を大きく抜き出して見せる。実在のアプリ画面、ロゴ、文字なし。
+15. 家の門の向こうから玄関の扉まで、庭の中をつなぐ細い飛び石の道を、少し上から描く。門は手前、玄関は奥、両側には同じ家の低い植え込み。茶室や建物間の公道は置かない。
+16. 架空の人物を描いた中世風の小さな彩色画を正面から。人物の頭のすぐ周りだけを囲む平たい金色の丸い円盤を大きく見せ、胴体や肩の後ろは普通の背景。既存の宗教画や聖人の特徴を写さない。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+84324,あぺんでぃくす,アペンディクス,本の後ろに集められ、付加される補助的なもの。,next1248-followup06-word-84324.png,一冊の観察図鑑を後ろ表紙のすぐ前で開いた場面。最後の数ページは、本文の挿絵とは違い、観察した葉の形を一覧にした補足の表と見分けられる。別冊や商品のおまけは置かない。文字なし。,sheets/ordinary-imagegen-20261229-07.png,2,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作室で、小さな教育用ロボットアームが部品を色別の箱に入れる場面。横で制作者がそれを観察して動きを調整している。工業銘柄、画面ラベル、人物の固有デザインなし。
+2. 一冊の観察図鑑を後ろ表紙のすぐ前で開いた場面。最後の数ページは、本文の挿絵とは違い、観察した葉の形を一覧にした補足の表と見分けられる。別冊や商品のおまけは置かない。文字なし。
+3. 売り場で店員が無地のキャンプ用水筒を手に取り、片手でふたが開けられるところをお客へ実演しながら説明している。水筒の機能を具体的に見せ、客はそれを見て購入を考える。商標なし。
+4. 架空のニュース番組のスタジオ。司会者がカメラに向かい、横の中継画面には、今日の町の出来事をその場で取材し住民にマイクを向ける記者が映る。放送局名、読める文字、実際の事件なし。
+5. 手に持てる昔の安価な娯楽雑誌。表紙は独自の冒険イラスト、中の紙は茶色っぽくざらついていて、開いた端が少し毛羽立っている。特定の雑誌名、既存作品、実在の表紙は使わない。
+6. 透明なコップに細いろ紙がつり下がっている。下端が水に触れ、少し上に付けた一つの黒いインクの点から、紙の上を上がる水で複数の異なる色が縦に分かれたところを大きく見せる。試薬名や数値や測定線なし。
+7. 同じ色の果汁と同じ大きさの透明なコップを用意し、片方だけ水を多く加えたことが分かる短い前後の描写。最後には加えた方は中身の色が透け、もう一方は色が濃い。容器と液の層の厚さは同じくらい。
+8. 熱帯のフサナリイチジクの丈夫な太い幹に、丸みのあるイチジク状の実が房で直接つく姿を描く。一つだけ自然な断面を横に添え、花がある空洞は内側で、外に花びらが開いていないようにする。
+9. 木から収穫した梅の実を竹ざるに集め、色づいた黄色の実を主役にする。手前の一個を割って一つの硬い種を見せ、奥に梅干し用の無地の小さな瓶を添える。花や樹木は描かない。
+10. 古い暮らしの資料展示を思わせる台に、開口の広い陶製の火鉢と小型の土製火入れを並べる。共通して内部に灰と小さな赤い炭が収まる。手を触れたり火をおこしたりする場面は描かない。
+11. 割ったばかりの二つの岩石片を接写する。片方は白黒の粒がだいたい同じ大きさで噛み合い、他方は暗い細かな地に白っぽい大きめの結晶が離れて散らばる。石の色全体より粒の並び方を見せる。
+12. 無地の舞台で子どもが太鼓をたたいている真っ最中に、そばのカメラが撮影している。画面の端に置いた小さな中継モニターにも、同じ姿勢と上がったばちが同時に見える。団体名、文字、実在楽曲の要素なし。
+13. 無地の傘立てに、閉じた色違いの傘が何本も密に立ち、細い柄が一斉に上へ伸びている接写。普通の木の林は入れず、細長い物がたくさん並ぶ形を見せる。
+14. 画面に、三角形の面をつなげて出来た独自の低ポリゴンの鳥を表示する。一つの三角の面だけを少し明るくし、横にその一枚の面を大きく抜き出して見せる。実在のアプリ画面、ロゴ、文字なし。
+15. 家の門の向こうから玄関の扉まで、庭の中をつなぐ細い飛び石の道を、少し上から描く。門は手前、玄関は奥、両側には同じ家の低い植え込み。茶室や建物間の公道は置かない。
+16. 架空の人物を描いた中世風の小さな彩色画を正面から。人物の頭のすぐ周りだけを囲む平たい金色の丸い円盤を大きく見せ、胴体や肩の後ろは普通の背景。既存の宗教画や聖人の特徴を写さない。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+85016,せーるすとーく,セールストーク,議論あるいは実演による販売促進。,next1248-followup06-word-85016.png,売り場で店員が無地のキャンプ用水筒を手に取り、片手でふたが開けられるところをお客へ実演しながら説明している。水筒の機能を具体的に見せ、客はそれを見て購入を考える。商標なし。,sheets/ordinary-imagegen-20261229-07.png,3,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作室で、小さな教育用ロボットアームが部品を色別の箱に入れる場面。横で制作者がそれを観察して動きを調整している。工業銘柄、画面ラベル、人物の固有デザインなし。
+2. 一冊の観察図鑑を後ろ表紙のすぐ前で開いた場面。最後の数ページは、本文の挿絵とは違い、観察した葉の形を一覧にした補足の表と見分けられる。別冊や商品のおまけは置かない。文字なし。
+3. 売り場で店員が無地のキャンプ用水筒を手に取り、片手でふたが開けられるところをお客へ実演しながら説明している。水筒の機能を具体的に見せ、客はそれを見て購入を考える。商標なし。
+4. 架空のニュース番組のスタジオ。司会者がカメラに向かい、横の中継画面には、今日の町の出来事をその場で取材し住民にマイクを向ける記者が映る。放送局名、読める文字、実際の事件なし。
+5. 手に持てる昔の安価な娯楽雑誌。表紙は独自の冒険イラスト、中の紙は茶色っぽくざらついていて、開いた端が少し毛羽立っている。特定の雑誌名、既存作品、実在の表紙は使わない。
+6. 透明なコップに細いろ紙がつり下がっている。下端が水に触れ、少し上に付けた一つの黒いインクの点から、紙の上を上がる水で複数の異なる色が縦に分かれたところを大きく見せる。試薬名や数値や測定線なし。
+7. 同じ色の果汁と同じ大きさの透明なコップを用意し、片方だけ水を多く加えたことが分かる短い前後の描写。最後には加えた方は中身の色が透け、もう一方は色が濃い。容器と液の層の厚さは同じくらい。
+8. 熱帯のフサナリイチジクの丈夫な太い幹に、丸みのあるイチジク状の実が房で直接つく姿を描く。一つだけ自然な断面を横に添え、花がある空洞は内側で、外に花びらが開いていないようにする。
+9. 木から収穫した梅の実を竹ざるに集め、色づいた黄色の実を主役にする。手前の一個を割って一つの硬い種を見せ、奥に梅干し用の無地の小さな瓶を添える。花や樹木は描かない。
+10. 古い暮らしの資料展示を思わせる台に、開口の広い陶製の火鉢と小型の土製火入れを並べる。共通して内部に灰と小さな赤い炭が収まる。手を触れたり火をおこしたりする場面は描かない。
+11. 割ったばかりの二つの岩石片を接写する。片方は白黒の粒がだいたい同じ大きさで噛み合い、他方は暗い細かな地に白っぽい大きめの結晶が離れて散らばる。石の色全体より粒の並び方を見せる。
+12. 無地の舞台で子どもが太鼓をたたいている真っ最中に、そばのカメラが撮影している。画面の端に置いた小さな中継モニターにも、同じ姿勢と上がったばちが同時に見える。団体名、文字、実在楽曲の要素なし。
+13. 無地の傘立てに、閉じた色違いの傘が何本も密に立ち、細い柄が一斉に上へ伸びている接写。普通の木の林は入れず、細長い物がたくさん並ぶ形を見せる。
+14. 画面に、三角形の面をつなげて出来た独自の低ポリゴンの鳥を表示する。一つの三角の面だけを少し明るくし、横にその一枚の面を大きく抜き出して見せる。実在のアプリ画面、ロゴ、文字なし。
+15. 家の門の向こうから玄関の扉まで、庭の中をつなぐ細い飛び石の道を、少し上から描く。門は手前、玄関は奥、両側には同じ家の低い植え込み。茶室や建物間の公道は置かない。
+16. 架空の人物を描いた中世風の小さな彩色画を正面から。人物の頭のすぐ周りだけを囲む平たい金色の丸い円盤を大きく見せ、胴体や肩の後ろは普通の背景。既存の宗教画や聖人の特徴を写さない。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+85270,にゅーすしょう,ニュースショウ,しばしばインタビューや実況放送を用いる、現在の出来事を専門にした番組。,next1248-followup06-word-85270.png,架空のニュース番組のスタジオ。司会者がカメラに向かい、横の中継画面には、今日の町の出来事をその場で取材し住民にマイクを向ける記者が映る。放送局名、読める文字、実際の事件なし。,sheets/ordinary-imagegen-20261229-07.png,4,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作室で、小さな教育用ロボットアームが部品を色別の箱に入れる場面。横で制作者がそれを観察して動きを調整している。工業銘柄、画面ラベル、人物の固有デザインなし。
+2. 一冊の観察図鑑を後ろ表紙のすぐ前で開いた場面。最後の数ページは、本文の挿絵とは違い、観察した葉の形を一覧にした補足の表と見分けられる。別冊や商品のおまけは置かない。文字なし。
+3. 売り場で店員が無地のキャンプ用水筒を手に取り、片手でふたが開けられるところをお客へ実演しながら説明している。水筒の機能を具体的に見せ、客はそれを見て購入を考える。商標なし。
+4. 架空のニュース番組のスタジオ。司会者がカメラに向かい、横の中継画面には、今日の町の出来事をその場で取材し住民にマイクを向ける記者が映る。放送局名、読める文字、実際の事件なし。
+5. 手に持てる昔の安価な娯楽雑誌。表紙は独自の冒険イラスト、中の紙は茶色っぽくざらついていて、開いた端が少し毛羽立っている。特定の雑誌名、既存作品、実在の表紙は使わない。
+6. 透明なコップに細いろ紙がつり下がっている。下端が水に触れ、少し上に付けた一つの黒いインクの点から、紙の上を上がる水で複数の異なる色が縦に分かれたところを大きく見せる。試薬名や数値や測定線なし。
+7. 同じ色の果汁と同じ大きさの透明なコップを用意し、片方だけ水を多く加えたことが分かる短い前後の描写。最後には加えた方は中身の色が透け、もう一方は色が濃い。容器と液の層の厚さは同じくらい。
+8. 熱帯のフサナリイチジクの丈夫な太い幹に、丸みのあるイチジク状の実が房で直接つく姿を描く。一つだけ自然な断面を横に添え、花がある空洞は内側で、外に花びらが開いていないようにする。
+9. 木から収穫した梅の実を竹ざるに集め、色づいた黄色の実を主役にする。手前の一個を割って一つの硬い種を見せ、奥に梅干し用の無地の小さな瓶を添える。花や樹木は描かない。
+10. 古い暮らしの資料展示を思わせる台に、開口の広い陶製の火鉢と小型の土製火入れを並べる。共通して内部に灰と小さな赤い炭が収まる。手を触れたり火をおこしたりする場面は描かない。
+11. 割ったばかりの二つの岩石片を接写する。片方は白黒の粒がだいたい同じ大きさで噛み合い、他方は暗い細かな地に白っぽい大きめの結晶が離れて散らばる。石の色全体より粒の並び方を見せる。
+12. 無地の舞台で子どもが太鼓をたたいている真っ最中に、そばのカメラが撮影している。画面の端に置いた小さな中継モニターにも、同じ姿勢と上がったばちが同時に見える。団体名、文字、実在楽曲の要素なし。
+13. 無地の傘立てに、閉じた色違いの傘が何本も密に立ち、細い柄が一斉に上へ伸びている接写。普通の木の林は入れず、細長い物がたくさん並ぶ形を見せる。
+14. 画面に、三角形の面をつなげて出来た独自の低ポリゴンの鳥を表示する。一つの三角の面だけを少し明るくし、横にその一枚の面を大きく抜き出して見せる。実在のアプリ画面、ロゴ、文字なし。
+15. 家の門の向こうから玄関の扉まで、庭の中をつなぐ細い飛び石の道を、少し上から描く。門は手前、玄関は奥、両側には同じ家の低い植え込み。茶室や建物間の公道は置かない。
+16. 架空の人物を描いた中世風の小さな彩色画を正面から。人物の頭のすぐ周りだけを囲む平たい金色の丸い円盤を大きく見せ、胴体や肩の後ろは普通の背景。既存の宗教画や聖人の特徴を写さない。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+85341,ぱるぷまがじん,パルプマガジン,品質の悪い紙に印刷された安い雑誌。,next1248-followup06-word-85341.png,手に持てる昔の安価な娯楽雑誌。表紙は独自の冒険イラスト、中の紙は茶色っぽくざらついていて、開いた端が少し毛羽立っている。特定の雑誌名、既存作品、実在の表紙は使わない。,sheets/ordinary-imagegen-20261229-07.png,5,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作室で、小さな教育用ロボットアームが部品を色別の箱に入れる場面。横で制作者がそれを観察して動きを調整している。工業銘柄、画面ラベル、人物の固有デザインなし。
+2. 一冊の観察図鑑を後ろ表紙のすぐ前で開いた場面。最後の数ページは、本文の挿絵とは違い、観察した葉の形を一覧にした補足の表と見分けられる。別冊や商品のおまけは置かない。文字なし。
+3. 売り場で店員が無地のキャンプ用水筒を手に取り、片手でふたが開けられるところをお客へ実演しながら説明している。水筒の機能を具体的に見せ、客はそれを見て購入を考える。商標なし。
+4. 架空のニュース番組のスタジオ。司会者がカメラに向かい、横の中継画面には、今日の町の出来事をその場で取材し住民にマイクを向ける記者が映る。放送局名、読める文字、実際の事件なし。
+5. 手に持てる昔の安価な娯楽雑誌。表紙は独自の冒険イラスト、中の紙は茶色っぽくざらついていて、開いた端が少し毛羽立っている。特定の雑誌名、既存作品、実在の表紙は使わない。
+6. 透明なコップに細いろ紙がつり下がっている。下端が水に触れ、少し上に付けた一つの黒いインクの点から、紙の上を上がる水で複数の異なる色が縦に分かれたところを大きく見せる。試薬名や数値や測定線なし。
+7. 同じ色の果汁と同じ大きさの透明なコップを用意し、片方だけ水を多く加えたことが分かる短い前後の描写。最後には加えた方は中身の色が透け、もう一方は色が濃い。容器と液の層の厚さは同じくらい。
+8. 熱帯のフサナリイチジクの丈夫な太い幹に、丸みのあるイチジク状の実が房で直接つく姿を描く。一つだけ自然な断面を横に添え、花がある空洞は内側で、外に花びらが開いていないようにする。
+9. 木から収穫した梅の実を竹ざるに集め、色づいた黄色の実を主役にする。手前の一個を割って一つの硬い種を見せ、奥に梅干し用の無地の小さな瓶を添える。花や樹木は描かない。
+10. 古い暮らしの資料展示を思わせる台に、開口の広い陶製の火鉢と小型の土製火入れを並べる。共通して内部に灰と小さな赤い炭が収まる。手を触れたり火をおこしたりする場面は描かない。
+11. 割ったばかりの二つの岩石片を接写する。片方は白黒の粒がだいたい同じ大きさで噛み合い、他方は暗い細かな地に白っぽい大きめの結晶が離れて散らばる。石の色全体より粒の並び方を見せる。
+12. 無地の舞台で子どもが太鼓をたたいている真っ最中に、そばのカメラが撮影している。画面の端に置いた小さな中継モニターにも、同じ姿勢と上がったばちが同時に見える。団体名、文字、実在楽曲の要素なし。
+13. 無地の傘立てに、閉じた色違いの傘が何本も密に立ち、細い柄が一斉に上へ伸びている接写。普通の木の林は入れず、細長い物がたくさん並ぶ形を見せる。
+14. 画面に、三角形の面をつなげて出来た独自の低ポリゴンの鳥を表示する。一つの三角の面だけを少し明るくし、横にその一枚の面を大きく抜き出して見せる。実在のアプリ画面、ロゴ、文字なし。
+15. 家の門の向こうから玄関の扉まで、庭の中をつなぐ細い飛び石の道を、少し上から描く。門は手前、玄関は奥、両側には同じ家の低い植え込み。茶室や建物間の公道は置かない。
+16. 架空の人物を描いた中世風の小さな彩色画を正面から。人物の頭のすぐ周りだけを囲む平たい金色の丸い円盤を大きく見せ、胴体や肩の後ろは普通の背景。既存の宗教画や聖人の特徴を写さない。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+123746,うすい,薄い,水に混じっているものが少なかったり、霧の粒がまばらだったりするようす。,next1248-followup06-word-123746.png,同じ色の果汁と同じ大きさの透明なコップを用意し、片方だけ水を多く加えたことが分かる短い前後の描写。最後には加えた方は中身の色が透け、もう一方は色が濃い。容器と液の層の厚さは同じくらい。,sheets/ordinary-imagegen-20261229-07.png,7,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作室で、小さな教育用ロボットアームが部品を色別の箱に入れる場面。横で制作者がそれを観察して動きを調整している。工業銘柄、画面ラベル、人物の固有デザインなし。
+2. 一冊の観察図鑑を後ろ表紙のすぐ前で開いた場面。最後の数ページは、本文の挿絵とは違い、観察した葉の形を一覧にした補足の表と見分けられる。別冊や商品のおまけは置かない。文字なし。
+3. 売り場で店員が無地のキャンプ用水筒を手に取り、片手でふたが開けられるところをお客へ実演しながら説明している。水筒の機能を具体的に見せ、客はそれを見て購入を考える。商標なし。
+4. 架空のニュース番組のスタジオ。司会者がカメラに向かい、横の中継画面には、今日の町の出来事をその場で取材し住民にマイクを向ける記者が映る。放送局名、読める文字、実際の事件なし。
+5. 手に持てる昔の安価な娯楽雑誌。表紙は独自の冒険イラスト、中の紙は茶色っぽくざらついていて、開いた端が少し毛羽立っている。特定の雑誌名、既存作品、実在の表紙は使わない。
+6. 透明なコップに細いろ紙がつり下がっている。下端が水に触れ、少し上に付けた一つの黒いインクの点から、紙の上を上がる水で複数の異なる色が縦に分かれたところを大きく見せる。試薬名や数値や測定線なし。
+7. 同じ色の果汁と同じ大きさの透明なコップを用意し、片方だけ水を多く加えたことが分かる短い前後の描写。最後には加えた方は中身の色が透け、もう一方は色が濃い。容器と液の層の厚さは同じくらい。
+8. 熱帯のフサナリイチジクの丈夫な太い幹に、丸みのあるイチジク状の実が房で直接つく姿を描く。一つだけ自然な断面を横に添え、花がある空洞は内側で、外に花びらが開いていないようにする。
+9. 木から収穫した梅の実を竹ざるに集め、色づいた黄色の実を主役にする。手前の一個を割って一つの硬い種を見せ、奥に梅干し用の無地の小さな瓶を添える。花や樹木は描かない。
+10. 古い暮らしの資料展示を思わせる台に、開口の広い陶製の火鉢と小型の土製火入れを並べる。共通して内部に灰と小さな赤い炭が収まる。手を触れたり火をおこしたりする場面は描かない。
+11. 割ったばかりの二つの岩石片を接写する。片方は白黒の粒がだいたい同じ大きさで噛み合い、他方は暗い細かな地に白っぽい大きめの結晶が離れて散らばる。石の色全体より粒の並び方を見せる。
+12. 無地の舞台で子どもが太鼓をたたいている真っ最中に、そばのカメラが撮影している。画面の端に置いた小さな中継モニターにも、同じ姿勢と上がったばちが同時に見える。団体名、文字、実在楽曲の要素なし。
+13. 無地の傘立てに、閉じた色違いの傘が何本も密に立ち、細い柄が一斉に上へ伸びている接写。普通の木の林は入れず、細長い物がたくさん並ぶ形を見せる。
+14. 画面に、三角形の面をつなげて出来た独自の低ポリゴンの鳥を表示する。一つの三角の面だけを少し明るくし、横にその一枚の面を大きく抜き出して見せる。実在のアプリ画面、ロゴ、文字なし。
+15. 家の門の向こうから玄関の扉まで、庭の中をつなぐ細い飛び石の道を、少し上から描く。門は手前、玄関は奥、両側には同じ家の低い植え込み。茶室や建物間の公道は置かない。
+16. 架空の人物を描いた中世風の小さな彩色画を正面から。人物の頭のすぐ周りだけを囲む平たい金色の丸い円盤を大きく見せ、胴体や肩の後ろは普通の背景。既存の宗教画や聖人の特徴を写さない。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+123751,うどんげ,優曇華,イチジクに似た熱帯の木。花はつぼの形をした部分の内側につくので外からは見えない。,next1248-followup06-word-123751.png,熱帯のフサナリイチジクの丈夫な太い幹に、丸みのあるイチジク状の実が房で直接つく姿を描く。一つだけ自然な断面を横に添え、花がある空洞は内側で、外に花びらが開いていないようにする。,sheets/ordinary-imagegen-20261229-07.png,8,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作室で、小さな教育用ロボットアームが部品を色別の箱に入れる場面。横で制作者がそれを観察して動きを調整している。工業銘柄、画面ラベル、人物の固有デザインなし。
+2. 一冊の観察図鑑を後ろ表紙のすぐ前で開いた場面。最後の数ページは、本文の挿絵とは違い、観察した葉の形を一覧にした補足の表と見分けられる。別冊や商品のおまけは置かない。文字なし。
+3. 売り場で店員が無地のキャンプ用水筒を手に取り、片手でふたが開けられるところをお客へ実演しながら説明している。水筒の機能を具体的に見せ、客はそれを見て購入を考える。商標なし。
+4. 架空のニュース番組のスタジオ。司会者がカメラに向かい、横の中継画面には、今日の町の出来事をその場で取材し住民にマイクを向ける記者が映る。放送局名、読める文字、実際の事件なし。
+5. 手に持てる昔の安価な娯楽雑誌。表紙は独自の冒険イラスト、中の紙は茶色っぽくざらついていて、開いた端が少し毛羽立っている。特定の雑誌名、既存作品、実在の表紙は使わない。
+6. 透明なコップに細いろ紙がつり下がっている。下端が水に触れ、少し上に付けた一つの黒いインクの点から、紙の上を上がる水で複数の異なる色が縦に分かれたところを大きく見せる。試薬名や数値や測定線なし。
+7. 同じ色の果汁と同じ大きさの透明なコップを用意し、片方だけ水を多く加えたことが分かる短い前後の描写。最後には加えた方は中身の色が透け、もう一方は色が濃い。容器と液の層の厚さは同じくらい。
+8. 熱帯のフサナリイチジクの丈夫な太い幹に、丸みのあるイチジク状の実が房で直接つく姿を描く。一つだけ自然な断面を横に添え、花がある空洞は内側で、外に花びらが開いていないようにする。
+9. 木から収穫した梅の実を竹ざるに集め、色づいた黄色の実を主役にする。手前の一個を割って一つの硬い種を見せ、奥に梅干し用の無地の小さな瓶を添える。花や樹木は描かない。
+10. 古い暮らしの資料展示を思わせる台に、開口の広い陶製の火鉢と小型の土製火入れを並べる。共通して内部に灰と小さな赤い炭が収まる。手を触れたり火をおこしたりする場面は描かない。
+11. 割ったばかりの二つの岩石片を接写する。片方は白黒の粒がだいたい同じ大きさで噛み合い、他方は暗い細かな地に白っぽい大きめの結晶が離れて散らばる。石の色全体より粒の並び方を見せる。
+12. 無地の舞台で子どもが太鼓をたたいている真っ最中に、そばのカメラが撮影している。画面の端に置いた小さな中継モニターにも、同じ姿勢と上がったばちが同時に見える。団体名、文字、実在楽曲の要素なし。
+13. 無地の傘立てに、閉じた色違いの傘が何本も密に立ち、細い柄が一斉に上へ伸びている接写。普通の木の林は入れず、細長い物がたくさん並ぶ形を見せる。
+14. 画面に、三角形の面をつなげて出来た独自の低ポリゴンの鳥を表示する。一つの三角の面だけを少し明るくし、横にその一枚の面を大きく抜き出して見せる。実在のアプリ画面、ロゴ、文字なし。
+15. 家の門の向こうから玄関の扉まで、庭の中をつなぐ細い飛び石の道を、少し上から描く。門は手前、玄関は奥、両側には同じ家の低い植え込み。茶室や建物間の公道は置かない。
+16. 架空の人物を描いた中世風の小さな彩色画を正面から。人物の頭のすぐ周りだけを囲む平たい金色の丸い円盤を大きく見せ、胴体や肩の後ろは普通の背景。既存の宗教画や聖人の特徴を写さない。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+123783,うめ,梅,梅の 木に なる 実。うめぼしや うめジュースなどに つかう。,next1248-followup06-word-123783.png,木から収穫した梅の実を竹ざるに集め、色づいた黄色の実を主役にする。手前の一個を割って一つの硬い種を見せ、奥に梅干し用の無地の小さな瓶を添える。花や樹木は描かない。,sheets/ordinary-imagegen-20261229-07.png,9,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作室で、小さな教育用ロボットアームが部品を色別の箱に入れる場面。横で制作者がそれを観察して動きを調整している。工業銘柄、画面ラベル、人物の固有デザインなし。
+2. 一冊の観察図鑑を後ろ表紙のすぐ前で開いた場面。最後の数ページは、本文の挿絵とは違い、観察した葉の形を一覧にした補足の表と見分けられる。別冊や商品のおまけは置かない。文字なし。
+3. 売り場で店員が無地のキャンプ用水筒を手に取り、片手でふたが開けられるところをお客へ実演しながら説明している。水筒の機能を具体的に見せ、客はそれを見て購入を考える。商標なし。
+4. 架空のニュース番組のスタジオ。司会者がカメラに向かい、横の中継画面には、今日の町の出来事をその場で取材し住民にマイクを向ける記者が映る。放送局名、読める文字、実際の事件なし。
+5. 手に持てる昔の安価な娯楽雑誌。表紙は独自の冒険イラスト、中の紙は茶色っぽくざらついていて、開いた端が少し毛羽立っている。特定の雑誌名、既存作品、実在の表紙は使わない。
+6. 透明なコップに細いろ紙がつり下がっている。下端が水に触れ、少し上に付けた一つの黒いインクの点から、紙の上を上がる水で複数の異なる色が縦に分かれたところを大きく見せる。試薬名や数値や測定線なし。
+7. 同じ色の果汁と同じ大きさの透明なコップを用意し、片方だけ水を多く加えたことが分かる短い前後の描写。最後には加えた方は中身の色が透け、もう一方は色が濃い。容器と液の層の厚さは同じくらい。
+8. 熱帯のフサナリイチジクの丈夫な太い幹に、丸みのあるイチジク状の実が房で直接つく姿を描く。一つだけ自然な断面を横に添え、花がある空洞は内側で、外に花びらが開いていないようにする。
+9. 木から収穫した梅の実を竹ざるに集め、色づいた黄色の実を主役にする。手前の一個を割って一つの硬い種を見せ、奥に梅干し用の無地の小さな瓶を添える。花や樹木は描かない。
+10. 古い暮らしの資料展示を思わせる台に、開口の広い陶製の火鉢と小型の土製火入れを並べる。共通して内部に灰と小さな赤い炭が収まる。手を触れたり火をおこしたりする場面は描かない。
+11. 割ったばかりの二つの岩石片を接写する。片方は白黒の粒がだいたい同じ大きさで噛み合い、他方は暗い細かな地に白っぽい大きめの結晶が離れて散らばる。石の色全体より粒の並び方を見せる。
+12. 無地の舞台で子どもが太鼓をたたいている真っ最中に、そばのカメラが撮影している。画面の端に置いた小さな中継モニターにも、同じ姿勢と上がったばちが同時に見える。団体名、文字、実在楽曲の要素なし。
+13. 無地の傘立てに、閉じた色違いの傘が何本も密に立ち、細い柄が一斉に上へ伸びている接写。普通の木の林は入れず、細長い物がたくさん並ぶ形を見せる。
+14. 画面に、三角形の面をつなげて出来た独自の低ポリゴンの鳥を表示する。一つの三角の面だけを少し明るくし、横にその一枚の面を大きく抜き出して見せる。実在のアプリ画面、ロゴ、文字なし。
+15. 家の門の向こうから玄関の扉まで、庭の中をつなぐ細い飛び石の道を、少し上から描く。門は手前、玄関は奥、両側には同じ家の低い植え込み。茶室や建物間の公道は置かない。
+16. 架空の人物を描いた中世風の小さな彩色画を正面から。人物の頭のすぐ周りだけを囲む平たい金色の丸い円盤を大きく見せ、胴体や肩の後ろは普通の背景。既存の宗教画や聖人の特徴を写さない。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+123814,かき,火器,火鉢のように、中に炭火などを入れて使う器。,next1248-followup06-word-123814.png,古い暮らしの資料展示を思わせる台に、開口の広い陶製の火鉢と小型の土製火入れを並べる。共通して内部に灰と小さな赤い炭が収まる。手を触れたり火をおこしたりする場面は描かない。,sheets/ordinary-imagegen-20261229-07.png,10,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作室で、小さな教育用ロボットアームが部品を色別の箱に入れる場面。横で制作者がそれを観察して動きを調整している。工業銘柄、画面ラベル、人物の固有デザインなし。
+2. 一冊の観察図鑑を後ろ表紙のすぐ前で開いた場面。最後の数ページは、本文の挿絵とは違い、観察した葉の形を一覧にした補足の表と見分けられる。別冊や商品のおまけは置かない。文字なし。
+3. 売り場で店員が無地のキャンプ用水筒を手に取り、片手でふたが開けられるところをお客へ実演しながら説明している。水筒の機能を具体的に見せ、客はそれを見て購入を考える。商標なし。
+4. 架空のニュース番組のスタジオ。司会者がカメラに向かい、横の中継画面には、今日の町の出来事をその場で取材し住民にマイクを向ける記者が映る。放送局名、読める文字、実際の事件なし。
+5. 手に持てる昔の安価な娯楽雑誌。表紙は独自の冒険イラスト、中の紙は茶色っぽくざらついていて、開いた端が少し毛羽立っている。特定の雑誌名、既存作品、実在の表紙は使わない。
+6. 透明なコップに細いろ紙がつり下がっている。下端が水に触れ、少し上に付けた一つの黒いインクの点から、紙の上を上がる水で複数の異なる色が縦に分かれたところを大きく見せる。試薬名や数値や測定線なし。
+7. 同じ色の果汁と同じ大きさの透明なコップを用意し、片方だけ水を多く加えたことが分かる短い前後の描写。最後には加えた方は中身の色が透け、もう一方は色が濃い。容器と液の層の厚さは同じくらい。
+8. 熱帯のフサナリイチジクの丈夫な太い幹に、丸みのあるイチジク状の実が房で直接つく姿を描く。一つだけ自然な断面を横に添え、花がある空洞は内側で、外に花びらが開いていないようにする。
+9. 木から収穫した梅の実を竹ざるに集め、色づいた黄色の実を主役にする。手前の一個を割って一つの硬い種を見せ、奥に梅干し用の無地の小さな瓶を添える。花や樹木は描かない。
+10. 古い暮らしの資料展示を思わせる台に、開口の広い陶製の火鉢と小型の土製火入れを並べる。共通して内部に灰と小さな赤い炭が収まる。手を触れたり火をおこしたりする場面は描かない。
+11. 割ったばかりの二つの岩石片を接写する。片方は白黒の粒がだいたい同じ大きさで噛み合い、他方は暗い細かな地に白っぽい大きめの結晶が離れて散らばる。石の色全体より粒の並び方を見せる。
+12. 無地の舞台で子どもが太鼓をたたいている真っ最中に、そばのカメラが撮影している。画面の端に置いた小さな中継モニターにも、同じ姿勢と上がったばちが同時に見える。団体名、文字、実在楽曲の要素なし。
+13. 無地の傘立てに、閉じた色違いの傘が何本も密に立ち、細い柄が一斉に上へ伸びている接写。普通の木の林は入れず、細長い物がたくさん並ぶ形を見せる。
+14. 画面に、三角形の面をつなげて出来た独自の低ポリゴンの鳥を表示する。一つの三角の面だけを少し明るくし、横にその一枚の面を大きく抜き出して見せる。実在のアプリ画面、ロゴ、文字なし。
+15. 家の門の向こうから玄関の扉まで、庭の中をつなぐ細い飛び石の道を、少し上から描く。門は手前、玄関は奥、両側には同じ家の低い植え込み。茶室や建物間の公道は置かない。
+16. 架空の人物を描いた中世風の小さな彩色画を正面から。人物の頭のすぐ周りだけを囲む平たい金色の丸い円盤を大きく見せ、胴体や肩の後ろは普通の背景。既存の宗教画や聖人の特徴を写さない。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+124505,そしき,組織,岩石をつくる粒や結晶の大きさや並び方。,next1248-followup06-word-124505.png,割ったばかりの二つの岩石片を接写する。片方は白黒の粒がだいたい同じ大きさで噛み合い、他方は暗い細かな地に白っぽい大きめの結晶が離れて散らばる。石の色全体より粒の並び方を見せる。,sheets/ordinary-imagegen-20261229-07.png,11,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作室で、小さな教育用ロボットアームが部品を色別の箱に入れる場面。横で制作者がそれを観察して動きを調整している。工業銘柄、画面ラベル、人物の固有デザインなし。
+2. 一冊の観察図鑑を後ろ表紙のすぐ前で開いた場面。最後の数ページは、本文の挿絵とは違い、観察した葉の形を一覧にした補足の表と見分けられる。別冊や商品のおまけは置かない。文字なし。
+3. 売り場で店員が無地のキャンプ用水筒を手に取り、片手でふたが開けられるところをお客へ実演しながら説明している。水筒の機能を具体的に見せ、客はそれを見て購入を考える。商標なし。
+4. 架空のニュース番組のスタジオ。司会者がカメラに向かい、横の中継画面には、今日の町の出来事をその場で取材し住民にマイクを向ける記者が映る。放送局名、読める文字、実際の事件なし。
+5. 手に持てる昔の安価な娯楽雑誌。表紙は独自の冒険イラスト、中の紙は茶色っぽくざらついていて、開いた端が少し毛羽立っている。特定の雑誌名、既存作品、実在の表紙は使わない。
+6. 透明なコップに細いろ紙がつり下がっている。下端が水に触れ、少し上に付けた一つの黒いインクの点から、紙の上を上がる水で複数の異なる色が縦に分かれたところを大きく見せる。試薬名や数値や測定線なし。
+7. 同じ色の果汁と同じ大きさの透明なコップを用意し、片方だけ水を多く加えたことが分かる短い前後の描写。最後には加えた方は中身の色が透け、もう一方は色が濃い。容器と液の層の厚さは同じくらい。
+8. 熱帯のフサナリイチジクの丈夫な太い幹に、丸みのあるイチジク状の実が房で直接つく姿を描く。一つだけ自然な断面を横に添え、花がある空洞は内側で、外に花びらが開いていないようにする。
+9. 木から収穫した梅の実を竹ざるに集め、色づいた黄色の実を主役にする。手前の一個を割って一つの硬い種を見せ、奥に梅干し用の無地の小さな瓶を添える。花や樹木は描かない。
+10. 古い暮らしの資料展示を思わせる台に、開口の広い陶製の火鉢と小型の土製火入れを並べる。共通して内部に灰と小さな赤い炭が収まる。手を触れたり火をおこしたりする場面は描かない。
+11. 割ったばかりの二つの岩石片を接写する。片方は白黒の粒がだいたい同じ大きさで噛み合い、他方は暗い細かな地に白っぽい大きめの結晶が離れて散らばる。石の色全体より粒の並び方を見せる。
+12. 無地の舞台で子どもが太鼓をたたいている真っ最中に、そばのカメラが撮影している。画面の端に置いた小さな中継モニターにも、同じ姿勢と上がったばちが同時に見える。団体名、文字、実在楽曲の要素なし。
+13. 無地の傘立てに、閉じた色違いの傘が何本も密に立ち、細い柄が一斉に上へ伸びている接写。普通の木の林は入れず、細長い物がたくさん並ぶ形を見せる。
+14. 画面に、三角形の面をつなげて出来た独自の低ポリゴンの鳥を表示する。一つの三角の面だけを少し明るくし、横にその一枚の面を大きく抜き出して見せる。実在のアプリ画面、ロゴ、文字なし。
+15. 家の門の向こうから玄関の扉まで、庭の中をつなぐ細い飛び石の道を、少し上から描く。門は手前、玄関は奥、両側には同じ家の低い植え込み。茶室や建物間の公道は置かない。
+16. 架空の人物を描いた中世風の小さな彩色画を正面から。人物の頭のすぐ周りだけを囲む平たい金色の丸い円盤を大きく見せ、胴体や肩の後ろは普通の背景。既存の宗教画や聖人の特徴を写さない。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+125050,なま,生,録音や録画を使わず、その場で演奏や放送をすること。,next1248-followup06-word-125050.png,無地の舞台で子どもが太鼓をたたいている真っ最中に、そばのカメラが撮影している。画面の端に置いた小さな中継モニターにも、同じ姿勢と上がったばちが同時に見える。団体名、文字、実在楽曲の要素なし。,sheets/ordinary-imagegen-20261229-07.png,12,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作室で、小さな教育用ロボットアームが部品を色別の箱に入れる場面。横で制作者がそれを観察して動きを調整している。工業銘柄、画面ラベル、人物の固有デザインなし。
+2. 一冊の観察図鑑を後ろ表紙のすぐ前で開いた場面。最後の数ページは、本文の挿絵とは違い、観察した葉の形を一覧にした補足の表と見分けられる。別冊や商品のおまけは置かない。文字なし。
+3. 売り場で店員が無地のキャンプ用水筒を手に取り、片手でふたが開けられるところをお客へ実演しながら説明している。水筒の機能を具体的に見せ、客はそれを見て購入を考える。商標なし。
+4. 架空のニュース番組のスタジオ。司会者がカメラに向かい、横の中継画面には、今日の町の出来事をその場で取材し住民にマイクを向ける記者が映る。放送局名、読める文字、実際の事件なし。
+5. 手に持てる昔の安価な娯楽雑誌。表紙は独自の冒険イラスト、中の紙は茶色っぽくざらついていて、開いた端が少し毛羽立っている。特定の雑誌名、既存作品、実在の表紙は使わない。
+6. 透明なコップに細いろ紙がつり下がっている。下端が水に触れ、少し上に付けた一つの黒いインクの点から、紙の上を上がる水で複数の異なる色が縦に分かれたところを大きく見せる。試薬名や数値や測定線なし。
+7. 同じ色の果汁と同じ大きさの透明なコップを用意し、片方だけ水を多く加えたことが分かる短い前後の描写。最後には加えた方は中身の色が透け、もう一方は色が濃い。容器と液の層の厚さは同じくらい。
+8. 熱帯のフサナリイチジクの丈夫な太い幹に、丸みのあるイチジク状の実が房で直接つく姿を描く。一つだけ自然な断面を横に添え、花がある空洞は内側で、外に花びらが開いていないようにする。
+9. 木から収穫した梅の実を竹ざるに集め、色づいた黄色の実を主役にする。手前の一個を割って一つの硬い種を見せ、奥に梅干し用の無地の小さな瓶を添える。花や樹木は描かない。
+10. 古い暮らしの資料展示を思わせる台に、開口の広い陶製の火鉢と小型の土製火入れを並べる。共通して内部に灰と小さな赤い炭が収まる。手を触れたり火をおこしたりする場面は描かない。
+11. 割ったばかりの二つの岩石片を接写する。片方は白黒の粒がだいたい同じ大きさで噛み合い、他方は暗い細かな地に白っぽい大きめの結晶が離れて散らばる。石の色全体より粒の並び方を見せる。
+12. 無地の舞台で子どもが太鼓をたたいている真っ最中に、そばのカメラが撮影している。画面の端に置いた小さな中継モニターにも、同じ姿勢と上がったばちが同時に見える。団体名、文字、実在楽曲の要素なし。
+13. 無地の傘立てに、閉じた色違いの傘が何本も密に立ち、細い柄が一斉に上へ伸びている接写。普通の木の林は入れず、細長い物がたくさん並ぶ形を見せる。
+14. 画面に、三角形の面をつなげて出来た独自の低ポリゴンの鳥を表示する。一つの三角の面だけを少し明るくし、横にその一枚の面を大きく抜き出して見せる。実在のアプリ画面、ロゴ、文字なし。
+15. 家の門の向こうから玄関の扉まで、庭の中をつなぐ細い飛び石の道を、少し上から描く。門は手前、玄関は奥、両側には同じ家の低い植え込み。茶室や建物間の公道は置かない。
+16. 架空の人物を描いた中世風の小さな彩色画を正面から。人物の頭のすぐ周りだけを囲む平たい金色の丸い円盤を大きく見せ、胴体や肩の後ろは普通の背景。既存の宗教画や聖人の特徴を写さない。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+125283,はやし,林,細長いものが、たくさん立ち並んでいるようす。,next1248-followup06-word-125283.png,無地の傘立てに、閉じた色違いの傘が何本も密に立ち、細い柄が一斉に上へ伸びている接写。普通の木の林は入れず、細長い物がたくさん並ぶ形を見せる。,sheets/ordinary-imagegen-20261229-07.png,13,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作室で、小さな教育用ロボットアームが部品を色別の箱に入れる場面。横で制作者がそれを観察して動きを調整している。工業銘柄、画面ラベル、人物の固有デザインなし。
+2. 一冊の観察図鑑を後ろ表紙のすぐ前で開いた場面。最後の数ページは、本文の挿絵とは違い、観察した葉の形を一覧にした補足の表と見分けられる。別冊や商品のおまけは置かない。文字なし。
+3. 売り場で店員が無地のキャンプ用水筒を手に取り、片手でふたが開けられるところをお客へ実演しながら説明している。水筒の機能を具体的に見せ、客はそれを見て購入を考える。商標なし。
+4. 架空のニュース番組のスタジオ。司会者がカメラに向かい、横の中継画面には、今日の町の出来事をその場で取材し住民にマイクを向ける記者が映る。放送局名、読める文字、実際の事件なし。
+5. 手に持てる昔の安価な娯楽雑誌。表紙は独自の冒険イラスト、中の紙は茶色っぽくざらついていて、開いた端が少し毛羽立っている。特定の雑誌名、既存作品、実在の表紙は使わない。
+6. 透明なコップに細いろ紙がつり下がっている。下端が水に触れ、少し上に付けた一つの黒いインクの点から、紙の上を上がる水で複数の異なる色が縦に分かれたところを大きく見せる。試薬名や数値や測定線なし。
+7. 同じ色の果汁と同じ大きさの透明なコップを用意し、片方だけ水を多く加えたことが分かる短い前後の描写。最後には加えた方は中身の色が透け、もう一方は色が濃い。容器と液の層の厚さは同じくらい。
+8. 熱帯のフサナリイチジクの丈夫な太い幹に、丸みのあるイチジク状の実が房で直接つく姿を描く。一つだけ自然な断面を横に添え、花がある空洞は内側で、外に花びらが開いていないようにする。
+9. 木から収穫した梅の実を竹ざるに集め、色づいた黄色の実を主役にする。手前の一個を割って一つの硬い種を見せ、奥に梅干し用の無地の小さな瓶を添える。花や樹木は描かない。
+10. 古い暮らしの資料展示を思わせる台に、開口の広い陶製の火鉢と小型の土製火入れを並べる。共通して内部に灰と小さな赤い炭が収まる。手を触れたり火をおこしたりする場面は描かない。
+11. 割ったばかりの二つの岩石片を接写する。片方は白黒の粒がだいたい同じ大きさで噛み合い、他方は暗い細かな地に白っぽい大きめの結晶が離れて散らばる。石の色全体より粒の並び方を見せる。
+12. 無地の舞台で子どもが太鼓をたたいている真っ最中に、そばのカメラが撮影している。画面の端に置いた小さな中継モニターにも、同じ姿勢と上がったばちが同時に見える。団体名、文字、実在楽曲の要素なし。
+13. 無地の傘立てに、閉じた色違いの傘が何本も密に立ち、細い柄が一斉に上へ伸びている接写。普通の木の林は入れず、細長い物がたくさん並ぶ形を見せる。
+14. 画面に、三角形の面をつなげて出来た独自の低ポリゴンの鳥を表示する。一つの三角の面だけを少し明るくし、横にその一枚の面を大きく抜き出して見せる。実在のアプリ画面、ロゴ、文字なし。
+15. 家の門の向こうから玄関の扉まで、庭の中をつなぐ細い飛び石の道を、少し上から描く。門は手前、玄関は奥、両側には同じ家の低い植え込み。茶室や建物間の公道は置かない。
+16. 架空の人物を描いた中世風の小さな彩色画を正面から。人物の頭のすぐ周りだけを囲む平たい金色の丸い円盤を大きく見せ、胴体や肩の後ろは普通の背景。既存の宗教画や聖人の特徴を写さない。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+125487,ぽりごん,ポリゴン,多角形。コンピューターで立体を描くときに、その表面を作る小さな面にもいう。,next1248-followup06-word-125487.png,画面に、三角形の面をつなげて出来た独自の低ポリゴンの鳥を表示する。一つの三角の面だけを少し明るくし、横にその一枚の面を大きく抜き出して見せる。実在のアプリ画面、ロゴ、文字なし。,sheets/ordinary-imagegen-20261229-07.png,14,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作室で、小さな教育用ロボットアームが部品を色別の箱に入れる場面。横で制作者がそれを観察して動きを調整している。工業銘柄、画面ラベル、人物の固有デザインなし。
+2. 一冊の観察図鑑を後ろ表紙のすぐ前で開いた場面。最後の数ページは、本文の挿絵とは違い、観察した葉の形を一覧にした補足の表と見分けられる。別冊や商品のおまけは置かない。文字なし。
+3. 売り場で店員が無地のキャンプ用水筒を手に取り、片手でふたが開けられるところをお客へ実演しながら説明している。水筒の機能を具体的に見せ、客はそれを見て購入を考える。商標なし。
+4. 架空のニュース番組のスタジオ。司会者がカメラに向かい、横の中継画面には、今日の町の出来事をその場で取材し住民にマイクを向ける記者が映る。放送局名、読める文字、実際の事件なし。
+5. 手に持てる昔の安価な娯楽雑誌。表紙は独自の冒険イラスト、中の紙は茶色っぽくざらついていて、開いた端が少し毛羽立っている。特定の雑誌名、既存作品、実在の表紙は使わない。
+6. 透明なコップに細いろ紙がつり下がっている。下端が水に触れ、少し上に付けた一つの黒いインクの点から、紙の上を上がる水で複数の異なる色が縦に分かれたところを大きく見せる。試薬名や数値や測定線なし。
+7. 同じ色の果汁と同じ大きさの透明なコップを用意し、片方だけ水を多く加えたことが分かる短い前後の描写。最後には加えた方は中身の色が透け、もう一方は色が濃い。容器と液の層の厚さは同じくらい。
+8. 熱帯のフサナリイチジクの丈夫な太い幹に、丸みのあるイチジク状の実が房で直接つく姿を描く。一つだけ自然な断面を横に添え、花がある空洞は内側で、外に花びらが開いていないようにする。
+9. 木から収穫した梅の実を竹ざるに集め、色づいた黄色の実を主役にする。手前の一個を割って一つの硬い種を見せ、奥に梅干し用の無地の小さな瓶を添える。花や樹木は描かない。
+10. 古い暮らしの資料展示を思わせる台に、開口の広い陶製の火鉢と小型の土製火入れを並べる。共通して内部に灰と小さな赤い炭が収まる。手を触れたり火をおこしたりする場面は描かない。
+11. 割ったばかりの二つの岩石片を接写する。片方は白黒の粒がだいたい同じ大きさで噛み合い、他方は暗い細かな地に白っぽい大きめの結晶が離れて散らばる。石の色全体より粒の並び方を見せる。
+12. 無地の舞台で子どもが太鼓をたたいている真っ最中に、そばのカメラが撮影している。画面の端に置いた小さな中継モニターにも、同じ姿勢と上がったばちが同時に見える。団体名、文字、実在楽曲の要素なし。
+13. 無地の傘立てに、閉じた色違いの傘が何本も密に立ち、細い柄が一斉に上へ伸びている接写。普通の木の林は入れず、細長い物がたくさん並ぶ形を見せる。
+14. 画面に、三角形の面をつなげて出来た独自の低ポリゴンの鳥を表示する。一つの三角の面だけを少し明るくし、横にその一枚の面を大きく抜き出して見せる。実在のアプリ画面、ロゴ、文字なし。
+15. 家の門の向こうから玄関の扉まで、庭の中をつなぐ細い飛び石の道を、少し上から描く。門は手前、玄関は奥、両側には同じ家の低い植え込み。茶室や建物間の公道は置かない。
+16. 架空の人物を描いた中世風の小さな彩色画を正面から。人物の頭のすぐ周りだけを囲む平たい金色の丸い円盤を大きく見せ、胴体や肩の後ろは普通の背景。既存の宗教画や聖人の特徴を写さない。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+125735,ろじ,路地,門から建物の入り口までなどにある小道。,next1248-followup06-word-125735.png,家の門の向こうから玄関の扉まで、庭の中をつなぐ細い飛び石の道を、少し上から描く。門は手前、玄関は奥、両側には同じ家の低い植え込み。茶室や建物間の公道は置かない。,sheets/ordinary-imagegen-20261229-07.png,15,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作室で、小さな教育用ロボットアームが部品を色別の箱に入れる場面。横で制作者がそれを観察して動きを調整している。工業銘柄、画面ラベル、人物の固有デザインなし。
+2. 一冊の観察図鑑を後ろ表紙のすぐ前で開いた場面。最後の数ページは、本文の挿絵とは違い、観察した葉の形を一覧にした補足の表と見分けられる。別冊や商品のおまけは置かない。文字なし。
+3. 売り場で店員が無地のキャンプ用水筒を手に取り、片手でふたが開けられるところをお客へ実演しながら説明している。水筒の機能を具体的に見せ、客はそれを見て購入を考える。商標なし。
+4. 架空のニュース番組のスタジオ。司会者がカメラに向かい、横の中継画面には、今日の町の出来事をその場で取材し住民にマイクを向ける記者が映る。放送局名、読める文字、実際の事件なし。
+5. 手に持てる昔の安価な娯楽雑誌。表紙は独自の冒険イラスト、中の紙は茶色っぽくざらついていて、開いた端が少し毛羽立っている。特定の雑誌名、既存作品、実在の表紙は使わない。
+6. 透明なコップに細いろ紙がつり下がっている。下端が水に触れ、少し上に付けた一つの黒いインクの点から、紙の上を上がる水で複数の異なる色が縦に分かれたところを大きく見せる。試薬名や数値や測定線なし。
+7. 同じ色の果汁と同じ大きさの透明なコップを用意し、片方だけ水を多く加えたことが分かる短い前後の描写。最後には加えた方は中身の色が透け、もう一方は色が濃い。容器と液の層の厚さは同じくらい。
+8. 熱帯のフサナリイチジクの丈夫な太い幹に、丸みのあるイチジク状の実が房で直接つく姿を描く。一つだけ自然な断面を横に添え、花がある空洞は内側で、外に花びらが開いていないようにする。
+9. 木から収穫した梅の実を竹ざるに集め、色づいた黄色の実を主役にする。手前の一個を割って一つの硬い種を見せ、奥に梅干し用の無地の小さな瓶を添える。花や樹木は描かない。
+10. 古い暮らしの資料展示を思わせる台に、開口の広い陶製の火鉢と小型の土製火入れを並べる。共通して内部に灰と小さな赤い炭が収まる。手を触れたり火をおこしたりする場面は描かない。
+11. 割ったばかりの二つの岩石片を接写する。片方は白黒の粒がだいたい同じ大きさで噛み合い、他方は暗い細かな地に白っぽい大きめの結晶が離れて散らばる。石の色全体より粒の並び方を見せる。
+12. 無地の舞台で子どもが太鼓をたたいている真っ最中に、そばのカメラが撮影している。画面の端に置いた小さな中継モニターにも、同じ姿勢と上がったばちが同時に見える。団体名、文字、実在楽曲の要素なし。
+13. 無地の傘立てに、閉じた色違いの傘が何本も密に立ち、細い柄が一斉に上へ伸びている接写。普通の木の林は入れず、細長い物がたくさん並ぶ形を見せる。
+14. 画面に、三角形の面をつなげて出来た独自の低ポリゴンの鳥を表示する。一つの三角の面だけを少し明るくし、横にその一枚の面を大きく抜き出して見せる。実在のアプリ画面、ロゴ、文字なし。
+15. 家の門の向こうから玄関の扉まで、庭の中をつなぐ細い飛び石の道を、少し上から描く。門は手前、玄関は奥、両側には同じ家の低い植え込み。茶室や建物間の公道は置かない。
+16. 架空の人物を描いた中世風の小さな彩色画を正面から。人物の頭のすぐ周りだけを囲む平たい金色の丸い円盤を大きく見せ、胴体や肩の後ろは普通の背景。既存の宗教画や聖人の特徴を写さない。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
+23196,こうりん,光輪,美術で、人物の頭を取り巻く光を輪や円盤などの形で表したもの。,next1248-followup06-word-23196.png,架空の人物を描いた中世風の小さな彩色画を正面から。人物の頭のすぐ周りだけを囲む平たい金色の丸い円盤を大きく見せ、胴体や肩の後ろは普通の背景。既存の宗教画や聖人の特徴を写さない。,sheets/ordinary-imagegen-20261229-07.png,16,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作室で、小さな教育用ロボットアームが部品を色別の箱に入れる場面。横で制作者がそれを観察して動きを調整している。工業銘柄、画面ラベル、人物の固有デザインなし。
+2. 一冊の観察図鑑を後ろ表紙のすぐ前で開いた場面。最後の数ページは、本文の挿絵とは違い、観察した葉の形を一覧にした補足の表と見分けられる。別冊や商品のおまけは置かない。文字なし。
+3. 売り場で店員が無地のキャンプ用水筒を手に取り、片手でふたが開けられるところをお客へ実演しながら説明している。水筒の機能を具体的に見せ、客はそれを見て購入を考える。商標なし。
+4. 架空のニュース番組のスタジオ。司会者がカメラに向かい、横の中継画面には、今日の町の出来事をその場で取材し住民にマイクを向ける記者が映る。放送局名、読める文字、実際の事件なし。
+5. 手に持てる昔の安価な娯楽雑誌。表紙は独自の冒険イラスト、中の紙は茶色っぽくざらついていて、開いた端が少し毛羽立っている。特定の雑誌名、既存作品、実在の表紙は使わない。
+6. 透明なコップに細いろ紙がつり下がっている。下端が水に触れ、少し上に付けた一つの黒いインクの点から、紙の上を上がる水で複数の異なる色が縦に分かれたところを大きく見せる。試薬名や数値や測定線なし。
+7. 同じ色の果汁と同じ大きさの透明なコップを用意し、片方だけ水を多く加えたことが分かる短い前後の描写。最後には加えた方は中身の色が透け、もう一方は色が濃い。容器と液の層の厚さは同じくらい。
+8. 熱帯のフサナリイチジクの丈夫な太い幹に、丸みのあるイチジク状の実が房で直接つく姿を描く。一つだけ自然な断面を横に添え、花がある空洞は内側で、外に花びらが開いていないようにする。
+9. 木から収穫した梅の実を竹ざるに集め、色づいた黄色の実を主役にする。手前の一個を割って一つの硬い種を見せ、奥に梅干し用の無地の小さな瓶を添える。花や樹木は描かない。
+10. 古い暮らしの資料展示を思わせる台に、開口の広い陶製の火鉢と小型の土製火入れを並べる。共通して内部に灰と小さな赤い炭が収まる。手を触れたり火をおこしたりする場面は描かない。
+11. 割ったばかりの二つの岩石片を接写する。片方は白黒の粒がだいたい同じ大きさで噛み合い、他方は暗い細かな地に白っぽい大きめの結晶が離れて散らばる。石の色全体より粒の並び方を見せる。
+12. 無地の舞台で子どもが太鼓をたたいている真っ最中に、そばのカメラが撮影している。画面の端に置いた小さな中継モニターにも、同じ姿勢と上がったばちが同時に見える。団体名、文字、実在楽曲の要素なし。
+13. 無地の傘立てに、閉じた色違いの傘が何本も密に立ち、細い柄が一斉に上へ伸びている接写。普通の木の林は入れず、細長い物がたくさん並ぶ形を見せる。
+14. 画面に、三角形の面をつなげて出来た独自の低ポリゴンの鳥を表示する。一つの三角の面だけを少し明るくし、横にその一枚の面を大きく抜き出して見せる。実在のアプリ画面、ロゴ、文字なし。
+15. 家の門の向こうから玄関の扉まで、庭の中をつなぐ細い飛び石の道を、少し上から描く。門は手前、玄関は奥、両側には同じ家の低い植え込み。茶室や建物間の公道は置かない。
+16. 架空の人物を描いた中世風の小さな彩色画を正面から。人物の頭のすぐ周りだけを囲む平たい金色の丸い円盤を大きく見せ、胴体や肩の後ろは普通の背景。既存の宗教画や聖人の特徴を写さない。
+",data/batches/2026-12-29-ordinary-imagegen/crop-evidence.json,AI生成イラスト
