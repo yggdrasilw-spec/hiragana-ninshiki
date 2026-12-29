@@ -1694,7 +1694,7 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
 <script src="shiritori-synonyms.js?v=20261229-lexical-variants-1"></script>
 <script src="shiritori-image-comparisons.js?v=20261229-lexical-variants-1"></script>
 <script src="shiritori-vocabulary.js?v=20261227-science-stars"></script>
-<script src="shiritori-dictionary.js?v=20261109-sense-kind"></script>
+<script src="shiritori-dictionary.js?v=20261229-recovery"></script>
 <script src="shiritori-feedback-config.js?v=20261014"></script>
 <script src="shiritori-feedback.js?v=20261014"></script>
 <script src="shiritori-robot-link.js?v=20261024volume"></script>
@@ -2067,9 +2067,9 @@ async function loadWhitelists(){
     try{localStorage.removeItem('shiri-whitelist-csv');}catch{}
     ST.wlLoaded = true;
   }else{
-    ST.whitelist = [];
-    ST.wlLoaded = false;
-    console.error('whitelist load failed', wlRes.reason);
+    // Atomic catalog init retains the previously usable snapshot on failure.
+    if(!dictionary.manifest){ST.whitelist=[];ST.wlLoaded=false;}
+    logDictionaryFailure(wlRes.reason);
   }
 
   if(blRes.status === 'fulfilled'){
@@ -3715,7 +3715,14 @@ async function renderCandidates(){
   if(!ST.wlLoaded)return;
   let prepared;
   try{prepared=await dictionary.prepare(poolHead(),ST.level,[...ST.cpuGenres]);}
-  catch{if(revision===candidateRevision)pills.textContent='ことばを よみこめませんでした。もういちど ためしてね。';return;}
+  catch(error){
+    logDictionaryFailure(error);
+    if(revision===candidateRevision){
+      pills.textContent='ことばを よみこめませんでした。';
+      const retry=document.createElement('button');retry.type='button';retry.className='sm-btn';retry.textContent='もういちど よみこむ';
+      retry.onclick=()=>renderCandidates();pills.append(retry);
+    }return;
+  }
   if(revision!==candidateRevision||round!==ST.round)return;
   const pool=getPool(prepared)
     .sort(ShiritoriVocabulary.compareGeneral).slice(0,12);
@@ -3924,8 +3931,10 @@ function showSenseChoices(row,round){
   wrap.querySelector('button')?.focus();
 }
 async function submitWord(selectedSense){
-  if(!ST.wlLoaded){dictionaryError(ST.round,async()=>{await loadWhitelists();ST.cpuBusy=false;submitWord();});return;}
   if(ST.packBusy||ST.cpuBusy||ST.demoRunning||ST.gameOver||ST.moderationLocked)return;
+  if(!ST.wlLoaded){
+    dictionaryError(ST.round,()=>submitWord(selectedSense),{code:'not-ready'},{locked:false});return;
+  }
 
   // ★ ここで即ロック（awaitを挟む前の同期処理）。
   //   AI判定中・確定アニメ中・CPUの番の間、Enter連打やOK連打による
@@ -3944,7 +3953,7 @@ async function submitWord(selectedSense){
   //   ブラックリストチェック自体をスキップする。
   let wlRow;
   try{wlRow=await dictionary.reading(n);}
-  catch{dictionaryError(round);return;}
+  catch(error){dictionaryError(round,()=>submitWord(dictionaryReading(ST.currentInput)===n?selectedSense:undefined),error,{locked:false});return;}
   if(round!==ST.round)return;
 
   if(!wlRow){
@@ -3983,7 +3992,7 @@ async function submitWord(selectedSense){
         if(complete.length){
           ST.cpuBusy=false;updateWordBox(ST.currentInput);showWordSuggestions(n,complete);return;
         }
-      }catch{dictionaryError(round);return;}
+      }catch(error){dictionaryError(round,()=>submitWord(dictionaryReading(ST.currentInput)===n?selectedSense:undefined),error,{locked:false});return;}
     }
   }
   if(ST.tail&&firstChar(n)!==ST.tail){
@@ -4137,20 +4146,45 @@ function chooseCpuFromPool(available){
   if(!poolSafe.length) return null;
   return chooseWeightedWord(poolSafe);
 }
-function dictionaryError(round,retry){
+function logDictionaryFailure(error){
+  const code=error?.code||'unexpected';
+  // Local diagnostics only: no submitted words, history or user identifiers.
+  console.warn('shiritori dictionary',code,error?.status||0,error?.file||'');
+  return code;
+}
+function dictionaryError(round,retry,error,{locked=true}={}){
   if(round!==ST.round)return;
-  ST.cpuBusy=!!retry;updateWordBox(ST.currentInput);
+  const code=logDictionaryFailure(error);
+  ST.cpuBusy=locked;updateWordBox(ST.currentInput);
   setStatus('error','ことばを よみこめませんでした。','通信を たしかめて、もういちど ためしてね。');
   const button=document.createElement('button');button.type='button';button.className='sm-btn';button.textContent='もういちど よみこむ';
-  button.onclick=()=>{if(round!==ST.round)return;button.remove();ST.cpuBusy=false;(retry||submitWord)();};
+  button.dataset.dictionaryError=code;
+  button.onclick=async()=>{
+    if(round!==ST.round||!button.isConnected||(!locked&&ST.cpuBusy)||button.disabled)return;
+    button.disabled=true;ST.cpuBusy=true;updateWordBox(ST.currentInput);
+    setStatus('thinking','ことばを よみこみなおしています…','いまのゲームは そのまま つづけられるよ。');
+    try{
+      // Manual retry must revalidate the index, not only hit the same failed
+      // shard again. Catalog swap is atomic, including the optional pack.
+      const japanPlaces=ST.japanPlaces;
+      const rows=await dictionary.init({japanPlaces});
+      if(round!==ST.round&&japanPlaces!==ST.japanPlaces)return;
+      ST.whitelist=rows;ST.wlLoaded=true;
+      setWlStatus('ok',`✅ ホワイトリスト ${rows.length}語`);
+      if(round!==ST.round)return;
+      ST.cpuBusy=false;updateWordBox(ST.currentInput);
+      await (retry||submitWord)();
+    }catch(nextError){dictionaryError(round,retry,nextError,{locked});}
+  };
   document.getElementById('linkMessage').appendChild(button);
   if(isMobile())switchMobTab('center');
 }
 async function cpuChoose(){
   const round=ST.round,level=ST.level,genres=[...ST.cpuGenres];
-  const heads=dictionary.heads(level,genres);
-  const head=ST.tail?poolHead():heads[Math.floor(Math.random()*heads.length)]||'';
   try{
+    if(!ST.wlLoaded||!dictionary.manifest)throw {code:'not-ready'};
+    const heads=dictionary.heads(level,genres);
+    const head=ST.tail?poolHead():heads[Math.floor(Math.random()*heads.length)]||'';
     const rows=await dictionary.prepare(head,level,genres);
     if(round!==ST.round)return undefined;
     if(level!==ST.level||JSON.stringify(genres)!==JSON.stringify(ST.cpuGenres))return cpuChoose();
@@ -4159,12 +4193,13 @@ async function cpuChoose(){
       .filter(row=>firstChar(row.reading,false)===head)
       .map(row=>poolEntry(row,level,genres)).filter(Boolean);
     return chooseCpuFromPool(available);
-  }catch{dictionaryError(round,()=>ShiritoriPlayers.enabled()||ST.tail?cpuTurn():startCpuOpeningRound());return undefined;}
+  }catch(error){dictionaryError(round,()=>ShiritoriPlayers.enabled()||ST.tail?cpuTurn():startCpuOpeningRound(),error);return undefined;}
 }
 async function cpuTurn(){
   if(ShiritoriPlayers.enabled())return ShiritoriPlayers.cpuTurn();
   const round=ST.round;
   if(!ST.tail){ST.cpuBusy=false;return;}
+  ST.cpuBusy=true;updateWordBox(ST.currentInput);
   setStatus('thinking','CPUがかんがえています…','もうすこしまってください。');
   await new Promise(r=>setTimeout(r,600));
   if(round!==ST.round)return;

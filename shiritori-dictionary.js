@@ -1,30 +1,50 @@
 /* The full dictionary and grade-policy script are build inputs, never startup downloads. */
 (function(root){
+  class DictionaryError extends Error {
+    constructor(code,file='',status=0){super('Dictionary '+code+(status?' HTTP '+status:''));this.name='DictionaryError';this.code=code;this.file=file;this.status=status;}
+  }
   class Dictionary {
     constructor({normalize=s=>s,head=s=>s[0]||'',fetcher=(...args)=>fetch(...args),base='./data/shiritori-delivery/'}={}){
       this.normalize=normalize;this.head=head;this.fetcher=fetcher;this.base=base;
       this.index=new Map();this.loaded=new Map();this.pending=new Map();this.learned=new Map();this.pool=null;
     }
-    async json(file,revalidate=false){
-      const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),10000);
-      try{
-        const response=await this.fetcher(this.base+file,{cache:revalidate?'no-cache':'force-cache',signal:controller.signal});
-        if(!response.ok)throw Error('Dictionary HTTP '+response.status);
-        return await response.json();
-      }finally{clearTimeout(timer);}
+    async json(file,revalidate=false,validate=value=>value){
+      // Content-addressed immutable shards stay cached on ordinary turns. On
+      // transport, HTTP, parse or payload failure retry once without using the
+      // cached response. The index is larger than a shard.
+      let error;
+      for(let attempt=0;attempt<2;attempt++){
+        const controller=new AbortController();
+        const timer=setTimeout(()=>controller.abort(),file==='index.json'?30000:20000);
+        try{
+          const response=await this.fetcher(this.base+file,{cache:attempt?'reload':revalidate?'no-cache':'force-cache',signal:controller.signal});
+          if(!response.ok)throw new DictionaryError('http',file,response.status);
+          let body;try{body=await response.json();}catch(e){if(controller.signal.aborted)throw e;throw new DictionaryError('json',file);}
+          return validate(body);
+        }catch(e){
+          error=e instanceof DictionaryError?e:new DictionaryError(controller.signal.aborted?'timeout':'network',file);
+        }finally{clearTimeout(timer);}
+      }
+      throw error;
     }
     init(){
       if(this.initializing)return this.initializing;
       this.initializing=this.loadIndex().finally(()=>{this.initializing=null;});return this.initializing;
     }
     async loadIndex(){
-      const manifest=await this.json('index.json',true);
-      if(manifest.schema!==1||!Array.isArray(manifest.readings)||!Array.isArray(manifest.chunks))throw Error('Invalid dictionary index');
-      const index=new Map();
-      for(const [reading,level,chunk] of manifest.readings){
-        if(!manifest.chunks[chunk])throw Error('Invalid dictionary chunk reference');
-        index.set(this.normalize(reading),{reading,level,chunk,_indexOnly:true,words:[reading],meanings:[''],meaningLevels:[level],imagequeries:[]});
-      }
+      const {manifest,index}=await this.json('index.json',true,manifest=>{
+        if(manifest?.schema!==1||!Array.isArray(manifest.readings)||!Array.isArray(manifest.chunks)||
+          manifest.chunks.some(c=>!c||typeof c.file!=='string'||!Number.isInteger(c.count)||!Array.isArray(c.profiles)))
+          throw new DictionaryError('index','index.json');
+        const index=new Map();
+        for(const entry of manifest.readings){
+          if(!Array.isArray(entry))throw new DictionaryError('index','index.json');
+          const [reading,level,chunk]=entry;
+          if(typeof reading!=='string'||!manifest.chunks[chunk])throw new DictionaryError('index','index.json');
+          index.set(this.normalize(reading),{reading,level,chunk,_indexOnly:true,words:[reading],meanings:[''],meaningLevels:[level],imagequeries:[]});
+        }
+        return {manifest,index};
+      });
       this.manifest=manifest;this.index=index;this.loaded=new Map();this.pending=new Map();this.pool=null;this.poolSequence=0;
       return [...index.values()];
     }
@@ -42,9 +62,13 @@
     async chunk(id){
       if(this.loaded.has(id)){const rows=this.loaded.get(id);this.loaded.delete(id);this.loaded.set(id,rows);return rows;}
       if(this.pending.has(id))return this.pending.get(id);
-      const descriptor=this.manifest.chunks[id],index=this.index,loaded=this.loaded,pending=this.pending;
-      const promise=this.json(descriptor.file).then(rows=>{
-        if(!Array.isArray(rows)||rows.length!==descriptor.count||rows.some(r=>index.get(this.normalize(r.reading))?.chunk!==id||!Array.isArray(r.genres)))throw Error('Invalid dictionary payload');
+      const descriptor=this.manifest?.chunks[id],index=this.index,loaded=this.loaded,pending=this.pending;
+      if(!descriptor)throw new DictionaryError('index','index.json');
+      const promise=this.json(descriptor.file,false,rows=>{
+        if(!Array.isArray(rows)||rows.length!==descriptor.count||rows.some(r=>!r||index.get(this.normalize(r.reading))?.chunk!==id||!Array.isArray(r.genres)||!Array.isArray(r.words)||!Array.isArray(r.meanings)||!Array.isArray(r.meaningLevels)||!Array.isArray(r.imagequeries)))
+          throw new DictionaryError('payload',descriptor.file);
+        return rows;
+      }).then(rows=>{
         loaded.set(id,rows);while(loaded.size>12)loaded.delete(loaded.keys().next().value);return rows;
       }).finally(()=>pending.delete(id));
       this.pending.set(id,promise);return promise;
@@ -54,6 +78,7 @@
       const rows=await this.chunk(row.chunk);return rows.find(r=>this.normalize(r.reading)===this.normalize(value))||null;
     }
     async prepare(head,level,genres){
+      if(!this.manifest)throw new DictionaryError('not-ready','index.json');
       const key=this.poolKey(head,level,genres);if(this.pool?.key===key)return this.pool.rows;
       const index=this.index,sequence=++this.poolSequence;
       const ids=this.manifest.chunks.flatMap((c,i)=>c.head===head&&this.eligible(c,level,genres)?[i]:[]);
@@ -85,15 +110,33 @@
     }
     init({japanPlaces=false}={}){
       if(this.initializing)return this.initializing;
-      this.initializing=(async()=>{await this.core.init();return this.setJapanPlaces(japanPlaces);})().finally(()=>{this.initializing=null;});
+      // Never modify live core/pack separately: an interrupted deployment can
+      // otherwise leave their revisions mixed. Copy session-learned words at
+      // the instant of the successful swap (not at network start).
+      this.initializing=(async()=>{
+        const core=new Dictionary(this.options);await core.init();
+        let extra=null;
+        if(japanPlaces){
+          extra=await this.loadPlacePack(core);
+        }
+        core.learned=new Map(this.core.learned);
+        this.core=core;this.extra=extra;
+        return this.reindex();
+      })().finally(()=>{this.initializing=null;});
       return this.initializing;
     }
+    async loadPlacePack(core){
+      const pack=new Dictionary({...this.options,base:(this.options.base===undefined?'./data/shiritori-delivery/':this.options.base)+'japan-places/'});
+      await pack.init();
+      if(pack.manifest.coreSha256!==core.manifest.sourceSha256)throw new DictionaryError('revision','japan-places/index.json');
+      return pack;
+    }
     async setJapanPlaces(enabled){
+      if(this.initializing){try{await this.initializing;}catch{/* retain a usable prior snapshot */}}
+      if(!this.core.manifest)return this.init({japanPlaces:enabled});
       if(enabled&&(!this.extra||this.extra.manifest.coreSha256!==this.core.manifest.sourceSha256)){
-        const pack=new Dictionary({...this.options,base:(this.options.base===undefined?'./data/shiritori-delivery/':this.options.base)+'japan-places/'});
-        await pack.init();
-        if(pack.manifest.coreSha256!==this.core.manifest.sourceSha256)throw Error('Geography pack must be rebuilt for this dictionary');
-        this.extra=pack;
+        try{this.extra=await this.loadPlacePack(this.core);}
+        catch(error){if(error.code==='revision')return this.init({japanPlaces:true});throw error;}
       }else if(!enabled)this.extra=null;
       return this.reindex();
     }
@@ -110,7 +153,14 @@
       const rows=new Map(a.map(r=>[r.reading,r]));for(const row of b)rows.set(row.reading,this.merge(rows.get(row.reading),row));return [...rows.values()];
     }
     lookup(value){return this.merge(this.core.lookup(value),this.extra?.lookup(value));}
-    async reading(value){const [a,b]=await Promise.all([this.core.reading(value),this.extra?.reading(value)]);return this.merge(a,b);}
+    async reading(value){
+      const core=this.core,extra=this.extra;
+      try{
+        const [a,b]=await Promise.all([core.reading(value),extra?.reading(value)]);
+        if(core!==this.core||extra!==this.extra)return this.reading(value);
+        return this.merge(a,b);
+      }catch(error){if(core!==this.core||extra!==this.extra)return this.reading(value);throw error;}
+    }
     chunk(id){return this.core.chunk(id);}
     count(level,genres){
       const overlap=level>=5&&genres.includes('japanPlace')&&this.extra
@@ -120,8 +170,12 @@
     heads(level,genres){return [...new Set([...this.core.heads(level,genres),...(this.extra?.heads(level,genres)||[])])];}
     poolRows(head,level,genres){return this.mergeRows(this.core.poolRows(head,level,genres),this.extra?.poolRows(head,level,genres)||[]);}
     async prepare(head,level,genres){
-      const [a,b]=await Promise.all([this.core.prepare(head,level,genres),this.extra?.prepare(head,level,genres)]);
-      return this.mergeRows(a,b||[]);
+      const core=this.core,extra=this.extra;
+      try{
+        const [a,b]=await Promise.all([core.prepare(head,level,genres),extra?.prepare(head,level,genres)]);
+        if(core!==this.core||extra!==this.extra)return this.prepare(head,level,genres);
+        return this.mergeRows(a,b||[]);
+      }catch(error){if(core!==this.core||extra!==this.extra)return this.prepare(head,level,genres);throw error;}
     }
     add(row){this.core.add(row);this.index.set(this.core.normalize(row.reading),row);}
   }

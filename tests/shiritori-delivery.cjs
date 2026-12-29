@@ -29,7 +29,7 @@ const head=s=>small[s[0]]||s[0]||'';
   assert.ok(!a._indexOnly);
   const target=index.find(r=>!dictionary.loaded.has(r.chunk));
   fail=manifest.chunks[target.chunk].file;
-  await assert.rejects(dictionary.reading(target.reading),/offline/);
+  await assert.rejects(dictionary.reading(target.reading),e=>e.code==='network');
   assert.ok(dictionary.lookup(target.reading),'Failure never removes membership');
   fail='';assert.ok(await dictionary.reading(target.reading),'Failed requests are retryable');
   for(let id=0;id<30;id++)await dictionary.chunk(id);
