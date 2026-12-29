@@ -567,6 +567,24 @@
     "expectedAsset": "assets/shiritori/science-sheet04-20261227-word-77544.png",
     "asset": "assets/shiritori/model512-sol-s05-a02-word-67481.png",
     "alternate": null
+  },
+  {
+    "id": 12747,
+    "reading": "ふだんそう",
+    "word": "ふだん草",
+    "meaning": "葉や太い葉柄を食べる野菜。葉柄が赤色や黄色のものもある。",
+    "expectedAsset": "assets/shiritori/biology20261017-word-12747.png",
+    "asset": "assets/shiritori/biology20261017-word-12747.png",
+    "alternate": "assets/shiritori/ordinary1229-03-word-129284.png"
+  },
+  {
+    "id": 129284,
+    "reading": "んすなばー",
+    "word": "ンスナバー",
+    "meaning": "沖縄本島で、葉と、それを支える太い部分を食べる野菜、フダンソウのこと。",
+    "expectedAsset": "assets/shiritori/biology20261017-word-12747.png",
+    "asset": "assets/shiritori/biology20261017-word-12747.png",
+    "alternate": "assets/shiritori/ordinary1229-03-word-129284.png"
   }
 ];
   if (typeof module !== 'undefined') module.exports = imageComparisons;
