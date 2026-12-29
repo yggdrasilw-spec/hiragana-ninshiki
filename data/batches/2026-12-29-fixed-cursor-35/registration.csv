@@ -1,0 +1,616 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+23425,あにめえ,アニメ絵,イラストにおける着色表現方法の一つ。,next1248-ordinary35-word-23425.png,同じ独自の鳥の下絵を二枚並べ、片方は塗る前の輪郭だけ、主役のもう片方はベタ塗りの色面に輪郭のはっきりした影を一段だけ重ねた色付きの絵にする。実在する作品やキャラクターは写さない。,sheets/fixed-cursor-63a7d081-35.png,1,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ独自の鳥の下絵を二枚並べ、片方は塗る前の輪郭だけ、主役のもう片方はベタ塗りの色面に輪郭のはっきりした影を一段だけ重ねた色付きの絵にする。実在する作品やキャラクターは写さない。
+2. 無色透明なガラスのコップと淡い色がついたコップを、同じ白と灰色の背景の前に置く。主役の無色の器では向こうの色が変わらず見え、色付きの器では色が変わって見える。
+3. 生きたゾウの口の横から伸びる象牙の白っぽい色と滑らかな曲線を、野生の場面で優しく見せる。加工品、売買、取り外した牙は入れない。
+4. 架空の小さな公園を上から見た図に、遊歩道と池を淡く描き、中央の特定地点だけを無地の点で示す。実在の地理・地図サービスの記号や文字は描かない。
+5. 無銘の診療室で、座った患者のひじに医療従事者が清潔な冷却材をあて、患者を落ち着かせている。傷、薬の商品名や施術手順の説明は出さない。
+6. 同じ模型用の扇風機を左右に置き、つまみの位置を変えたことで同じ薄い紙の吹き流しが一方で大きく、もう一方で少しだけなびく。文字や実在の製品形状は使わない。
+7. 上から見た八掛ける八のチェス盤の右上を大きく示し、黒キングを右上隅h8、白クイーンを一段下の一つ左g7、白キングをその一段下の一つ左f6に置く。駒はこの三つだけ。黒キングが逃れられない位置関係を厳守し文字は出さない。
+8. 無銘の図書記録箱で、本の絵が描かれた一枚の札に目印の緑の葉が付き、同じ目印を手掛かりに別の棚から該当する本の札を見つける。文字やサービス名は出さない。
+9. 閉じた箱を積んだ無銘の引っ越し車が、荷物の減った古い家から、箱を待つ別の家へ向かう場面。古い家と新しい家の外観を変え、店名や社名を出さない。
+10. 無銘の民間軽飛行機の翼の模型、独自の模式的な輪郭図、小さな胴体の模型を同じ作業台に並べ、設計者が部品の位置を確かめている。機体の固有デザイン、軍用装備、寸法は入れない。
+11. 無地の舞台で一人の歌い手が無銘の木のアコースティックギターを持ち、少人数の聴衆の前で静かに歌う姿を描く。歌詞、譜面、特定歌手の容姿は使わない。
+12. 太く赤茶色のすじのある幹と、非常に高い樹冠を持つ一株のジャイアントセコイアを、近くの小さな人影と他の木と一緒に見せる。実在の木の名札や固有公園は描かない。
+13. 散歩の途中で木陰のベンチに腰掛け、水を飲みながらひと息つく人を描く。疲れて重かった肩が休んで和らぐ様子を自然な表情で見せる。
+14. 摘みたてのイチゴ一個と、形をほぼ保ったまま軽い乾燥状態になった同型の果実一個を左右に並べる。冷凍を表す白い霜を中間の小場面に置き、装置や条件値は描かない。
+15. 浅い岩礁の水中に、青緑色を基調とし顔に朱色の線がある細長い雄のニシキベラを横から描く。背景に岩を入れ、定番の熱帯魚の派手な縞に置き換えない。
+16. 淡水の水槽を模した岩の間を、体高があり背びれが長く一続きの無銘のシクリッドの一種が泳ぐ。サンゴや海水魚は入れず、実在の品種名は書かない。
+",data/batches/2026-12-29-fixed-cursor-35/crop-evidence.json,AI生成イラスト
+23445,むしょく,無色,「色が無い」ことを指す。,next1248-ordinary35-word-23445.png,無色透明なガラスのコップと淡い色がついたコップを、同じ白と灰色の背景の前に置く。主役の無色の器では向こうの色が変わらず見え、色付きの器では色が変わって見える。,sheets/fixed-cursor-63a7d081-35.png,2,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ独自の鳥の下絵を二枚並べ、片方は塗る前の輪郭だけ、主役のもう片方はベタ塗りの色面に輪郭のはっきりした影を一段だけ重ねた色付きの絵にする。実在する作品やキャラクターは写さない。
+2. 無色透明なガラスのコップと淡い色がついたコップを、同じ白と灰色の背景の前に置く。主役の無色の器では向こうの色が変わらず見え、色付きの器では色が変わって見える。
+3. 生きたゾウの口の横から伸びる象牙の白っぽい色と滑らかな曲線を、野生の場面で優しく見せる。加工品、売買、取り外した牙は入れない。
+4. 架空の小さな公園を上から見た図に、遊歩道と池を淡く描き、中央の特定地点だけを無地の点で示す。実在の地理・地図サービスの記号や文字は描かない。
+5. 無銘の診療室で、座った患者のひじに医療従事者が清潔な冷却材をあて、患者を落ち着かせている。傷、薬の商品名や施術手順の説明は出さない。
+6. 同じ模型用の扇風機を左右に置き、つまみの位置を変えたことで同じ薄い紙の吹き流しが一方で大きく、もう一方で少しだけなびく。文字や実在の製品形状は使わない。
+7. 上から見た八掛ける八のチェス盤の右上を大きく示し、黒キングを右上隅h8、白クイーンを一段下の一つ左g7、白キングをその一段下の一つ左f6に置く。駒はこの三つだけ。黒キングが逃れられない位置関係を厳守し文字は出さない。
+8. 無銘の図書記録箱で、本の絵が描かれた一枚の札に目印の緑の葉が付き、同じ目印を手掛かりに別の棚から該当する本の札を見つける。文字やサービス名は出さない。
+9. 閉じた箱を積んだ無銘の引っ越し車が、荷物の減った古い家から、箱を待つ別の家へ向かう場面。古い家と新しい家の外観を変え、店名や社名を出さない。
+10. 無銘の民間軽飛行機の翼の模型、独自の模式的な輪郭図、小さな胴体の模型を同じ作業台に並べ、設計者が部品の位置を確かめている。機体の固有デザイン、軍用装備、寸法は入れない。
+11. 無地の舞台で一人の歌い手が無銘の木のアコースティックギターを持ち、少人数の聴衆の前で静かに歌う姿を描く。歌詞、譜面、特定歌手の容姿は使わない。
+12. 太く赤茶色のすじのある幹と、非常に高い樹冠を持つ一株のジャイアントセコイアを、近くの小さな人影と他の木と一緒に見せる。実在の木の名札や固有公園は描かない。
+13. 散歩の途中で木陰のベンチに腰掛け、水を飲みながらひと息つく人を描く。疲れて重かった肩が休んで和らぐ様子を自然な表情で見せる。
+14. 摘みたてのイチゴ一個と、形をほぼ保ったまま軽い乾燥状態になった同型の果実一個を左右に並べる。冷凍を表す白い霜を中間の小場面に置き、装置や条件値は描かない。
+15. 浅い岩礁の水中に、青緑色を基調とし顔に朱色の線がある細長い雄のニシキベラを横から描く。背景に岩を入れ、定番の熱帯魚の派手な縞に置き換えない。
+16. 淡水の水槽を模した岩の間を、体高があり背びれが長く一続きの無銘のシクリッドの一種が泳ぐ。サンゴや海水魚は入れず、実在の品種名は書かない。
+",data/batches/2026-12-29-fixed-cursor-35/crop-evidence.json,AI生成イラスト
+69331,ぞうげ,象牙,硬くて滑らかな象牙色の物質で、象やセイウチの牙の主成分。,next1248-ordinary35-word-69331.png,生きたゾウの口の横から伸びる象牙の白っぽい色と滑らかな曲線を、野生の場面で優しく見せる。加工品、売買、取り外した牙は入れない。,sheets/fixed-cursor-63a7d081-35.png,3,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ独自の鳥の下絵を二枚並べ、片方は塗る前の輪郭だけ、主役のもう片方はベタ塗りの色面に輪郭のはっきりした影を一段だけ重ねた色付きの絵にする。実在する作品やキャラクターは写さない。
+2. 無色透明なガラスのコップと淡い色がついたコップを、同じ白と灰色の背景の前に置く。主役の無色の器では向こうの色が変わらず見え、色付きの器では色が変わって見える。
+3. 生きたゾウの口の横から伸びる象牙の白っぽい色と滑らかな曲線を、野生の場面で優しく見せる。加工品、売買、取り外した牙は入れない。
+4. 架空の小さな公園を上から見た図に、遊歩道と池を淡く描き、中央の特定地点だけを無地の点で示す。実在の地理・地図サービスの記号や文字は描かない。
+5. 無銘の診療室で、座った患者のひじに医療従事者が清潔な冷却材をあて、患者を落ち着かせている。傷、薬の商品名や施術手順の説明は出さない。
+6. 同じ模型用の扇風機を左右に置き、つまみの位置を変えたことで同じ薄い紙の吹き流しが一方で大きく、もう一方で少しだけなびく。文字や実在の製品形状は使わない。
+7. 上から見た八掛ける八のチェス盤の右上を大きく示し、黒キングを右上隅h8、白クイーンを一段下の一つ左g7、白キングをその一段下の一つ左f6に置く。駒はこの三つだけ。黒キングが逃れられない位置関係を厳守し文字は出さない。
+8. 無銘の図書記録箱で、本の絵が描かれた一枚の札に目印の緑の葉が付き、同じ目印を手掛かりに別の棚から該当する本の札を見つける。文字やサービス名は出さない。
+9. 閉じた箱を積んだ無銘の引っ越し車が、荷物の減った古い家から、箱を待つ別の家へ向かう場面。古い家と新しい家の外観を変え、店名や社名を出さない。
+10. 無銘の民間軽飛行機の翼の模型、独自の模式的な輪郭図、小さな胴体の模型を同じ作業台に並べ、設計者が部品の位置を確かめている。機体の固有デザイン、軍用装備、寸法は入れない。
+11. 無地の舞台で一人の歌い手が無銘の木のアコースティックギターを持ち、少人数の聴衆の前で静かに歌う姿を描く。歌詞、譜面、特定歌手の容姿は使わない。
+12. 太く赤茶色のすじのある幹と、非常に高い樹冠を持つ一株のジャイアントセコイアを、近くの小さな人影と他の木と一緒に見せる。実在の木の名札や固有公園は描かない。
+13. 散歩の途中で木陰のベンチに腰掛け、水を飲みながらひと息つく人を描く。疲れて重かった肩が休んで和らぐ様子を自然な表情で見せる。
+14. 摘みたてのイチゴ一個と、形をほぼ保ったまま軽い乾燥状態になった同型の果実一個を左右に並べる。冷凍を表す白い霜を中間の小場面に置き、装置や条件値は描かない。
+15. 浅い岩礁の水中に、青緑色を基調とし顔に朱色の線がある細長い雄のニシキベラを横から描く。背景に岩を入れ、定番の熱帯魚の派手な縞に置き換えない。
+16. 淡水の水槽を模した岩の間を、体高があり背びれが長く一続きの無銘のシクリッドの一種が泳ぐ。サンゴや海水魚は入れず、実在の品種名は書かない。
+",data/batches/2026-12-29-fixed-cursor-35/crop-evidence.json,AI生成イラスト
+72105,ろけーしょん,ロケーション,空間内での点あるいは範囲。,next1248-ordinary35-word-72105.png,架空の小さな公園を上から見た図に、遊歩道と池を淡く描き、中央の特定地点だけを無地の点で示す。実在の地理・地図サービスの記号や文字は描かない。,sheets/fixed-cursor-63a7d081-35.png,4,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ独自の鳥の下絵を二枚並べ、片方は塗る前の輪郭だけ、主役のもう片方はベタ塗りの色面に輪郭のはっきりした影を一段だけ重ねた色付きの絵にする。実在する作品やキャラクターは写さない。
+2. 無色透明なガラスのコップと淡い色がついたコップを、同じ白と灰色の背景の前に置く。主役の無色の器では向こうの色が変わらず見え、色付きの器では色が変わって見える。
+3. 生きたゾウの口の横から伸びる象牙の白っぽい色と滑らかな曲線を、野生の場面で優しく見せる。加工品、売買、取り外した牙は入れない。
+4. 架空の小さな公園を上から見た図に、遊歩道と池を淡く描き、中央の特定地点だけを無地の点で示す。実在の地理・地図サービスの記号や文字は描かない。
+5. 無銘の診療室で、座った患者のひじに医療従事者が清潔な冷却材をあて、患者を落ち着かせている。傷、薬の商品名や施術手順の説明は出さない。
+6. 同じ模型用の扇風機を左右に置き、つまみの位置を変えたことで同じ薄い紙の吹き流しが一方で大きく、もう一方で少しだけなびく。文字や実在の製品形状は使わない。
+7. 上から見た八掛ける八のチェス盤の右上を大きく示し、黒キングを右上隅h8、白クイーンを一段下の一つ左g7、白キングをその一段下の一つ左f6に置く。駒はこの三つだけ。黒キングが逃れられない位置関係を厳守し文字は出さない。
+8. 無銘の図書記録箱で、本の絵が描かれた一枚の札に目印の緑の葉が付き、同じ目印を手掛かりに別の棚から該当する本の札を見つける。文字やサービス名は出さない。
+9. 閉じた箱を積んだ無銘の引っ越し車が、荷物の減った古い家から、箱を待つ別の家へ向かう場面。古い家と新しい家の外観を変え、店名や社名を出さない。
+10. 無銘の民間軽飛行機の翼の模型、独自の模式的な輪郭図、小さな胴体の模型を同じ作業台に並べ、設計者が部品の位置を確かめている。機体の固有デザイン、軍用装備、寸法は入れない。
+11. 無地の舞台で一人の歌い手が無銘の木のアコースティックギターを持ち、少人数の聴衆の前で静かに歌う姿を描く。歌詞、譜面、特定歌手の容姿は使わない。
+12. 太く赤茶色のすじのある幹と、非常に高い樹冠を持つ一株のジャイアントセコイアを、近くの小さな人影と他の木と一緒に見せる。実在の木の名札や固有公園は描かない。
+13. 散歩の途中で木陰のベンチに腰掛け、水を飲みながらひと息つく人を描く。疲れて重かった肩が休んで和らぐ様子を自然な表情で見せる。
+14. 摘みたてのイチゴ一個と、形をほぼ保ったまま軽い乾燥状態になった同型の果実一個を左右に並べる。冷凍を表す白い霜を中間の小場面に置き、装置や条件値は描かない。
+15. 浅い岩礁の水中に、青緑色を基調とし顔に朱色の線がある細長い雄のニシキベラを横から描く。背景に岩を入れ、定番の熱帯魚の派手な縞に置き換えない。
+16. 淡水の水槽を模した岩の間を、体高があり背びれが長く一続きの無銘のシクリッドの一種が泳ぐ。サンゴや海水魚は入れず、実在の品種名は書かない。
+",data/batches/2026-12-29-fixed-cursor-35/crop-evidence.json,AI生成イラスト
+72186,とりーとめんと,トリートメント,状況を改善するために提供される世話（病気または怪我を楽にすることを目的とする、特に医学技法または医学的応用）。,next1248-ordinary35-word-72186.png,無銘の診療室で、座った患者のひじに医療従事者が清潔な冷却材をあて、患者を落ち着かせている。傷、薬の商品名や施術手順の説明は出さない。,sheets/fixed-cursor-63a7d081-35.png,5,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ独自の鳥の下絵を二枚並べ、片方は塗る前の輪郭だけ、主役のもう片方はベタ塗りの色面に輪郭のはっきりした影を一段だけ重ねた色付きの絵にする。実在する作品やキャラクターは写さない。
+2. 無色透明なガラスのコップと淡い色がついたコップを、同じ白と灰色の背景の前に置く。主役の無色の器では向こうの色が変わらず見え、色付きの器では色が変わって見える。
+3. 生きたゾウの口の横から伸びる象牙の白っぽい色と滑らかな曲線を、野生の場面で優しく見せる。加工品、売買、取り外した牙は入れない。
+4. 架空の小さな公園を上から見た図に、遊歩道と池を淡く描き、中央の特定地点だけを無地の点で示す。実在の地理・地図サービスの記号や文字は描かない。
+5. 無銘の診療室で、座った患者のひじに医療従事者が清潔な冷却材をあて、患者を落ち着かせている。傷、薬の商品名や施術手順の説明は出さない。
+6. 同じ模型用の扇風機を左右に置き、つまみの位置を変えたことで同じ薄い紙の吹き流しが一方で大きく、もう一方で少しだけなびく。文字や実在の製品形状は使わない。
+7. 上から見た八掛ける八のチェス盤の右上を大きく示し、黒キングを右上隅h8、白クイーンを一段下の一つ左g7、白キングをその一段下の一つ左f6に置く。駒はこの三つだけ。黒キングが逃れられない位置関係を厳守し文字は出さない。
+8. 無銘の図書記録箱で、本の絵が描かれた一枚の札に目印の緑の葉が付き、同じ目印を手掛かりに別の棚から該当する本の札を見つける。文字やサービス名は出さない。
+9. 閉じた箱を積んだ無銘の引っ越し車が、荷物の減った古い家から、箱を待つ別の家へ向かう場面。古い家と新しい家の外観を変え、店名や社名を出さない。
+10. 無銘の民間軽飛行機の翼の模型、独自の模式的な輪郭図、小さな胴体の模型を同じ作業台に並べ、設計者が部品の位置を確かめている。機体の固有デザイン、軍用装備、寸法は入れない。
+11. 無地の舞台で一人の歌い手が無銘の木のアコースティックギターを持ち、少人数の聴衆の前で静かに歌う姿を描く。歌詞、譜面、特定歌手の容姿は使わない。
+12. 太く赤茶色のすじのある幹と、非常に高い樹冠を持つ一株のジャイアントセコイアを、近くの小さな人影と他の木と一緒に見せる。実在の木の名札や固有公園は描かない。
+13. 散歩の途中で木陰のベンチに腰掛け、水を飲みながらひと息つく人を描く。疲れて重かった肩が休んで和らぐ様子を自然な表情で見せる。
+14. 摘みたてのイチゴ一個と、形をほぼ保ったまま軽い乾燥状態になった同型の果実一個を左右に並べる。冷凍を表す白い霜を中間の小場面に置き、装置や条件値は描かない。
+15. 浅い岩礁の水中に、青緑色を基調とし顔に朱色の線がある細長い雄のニシキベラを横から描く。背景に岩を入れ、定番の熱帯魚の派手な縞に置き換えない。
+16. 淡水の水槽を模した岩の間を、体高があり背びれが長く一続きの無銘のシクリッドの一種が泳ぐ。サンゴや海水魚は入れず、実在の品種名は書かない。
+",data/batches/2026-12-29-fixed-cursor-35/crop-evidence.json,AI生成イラスト
+73369,ぱらめーたー,パラメーター,システムを定義し、性能を決定する（または制限する）因子。,next1248-ordinary35-word-73369.png,同じ模型用の扇風機を左右に置き、つまみの位置を変えたことで同じ薄い紙の吹き流しが一方で大きく、もう一方で少しだけなびく。文字や実在の製品形状は使わない。,sheets/fixed-cursor-63a7d081-35.png,6,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ独自の鳥の下絵を二枚並べ、片方は塗る前の輪郭だけ、主役のもう片方はベタ塗りの色面に輪郭のはっきりした影を一段だけ重ねた色付きの絵にする。実在する作品やキャラクターは写さない。
+2. 無色透明なガラスのコップと淡い色がついたコップを、同じ白と灰色の背景の前に置く。主役の無色の器では向こうの色が変わらず見え、色付きの器では色が変わって見える。
+3. 生きたゾウの口の横から伸びる象牙の白っぽい色と滑らかな曲線を、野生の場面で優しく見せる。加工品、売買、取り外した牙は入れない。
+4. 架空の小さな公園を上から見た図に、遊歩道と池を淡く描き、中央の特定地点だけを無地の点で示す。実在の地理・地図サービスの記号や文字は描かない。
+5. 無銘の診療室で、座った患者のひじに医療従事者が清潔な冷却材をあて、患者を落ち着かせている。傷、薬の商品名や施術手順の説明は出さない。
+6. 同じ模型用の扇風機を左右に置き、つまみの位置を変えたことで同じ薄い紙の吹き流しが一方で大きく、もう一方で少しだけなびく。文字や実在の製品形状は使わない。
+7. 上から見た八掛ける八のチェス盤の右上を大きく示し、黒キングを右上隅h8、白クイーンを一段下の一つ左g7、白キングをその一段下の一つ左f6に置く。駒はこの三つだけ。黒キングが逃れられない位置関係を厳守し文字は出さない。
+8. 無銘の図書記録箱で、本の絵が描かれた一枚の札に目印の緑の葉が付き、同じ目印を手掛かりに別の棚から該当する本の札を見つける。文字やサービス名は出さない。
+9. 閉じた箱を積んだ無銘の引っ越し車が、荷物の減った古い家から、箱を待つ別の家へ向かう場面。古い家と新しい家の外観を変え、店名や社名を出さない。
+10. 無銘の民間軽飛行機の翼の模型、独自の模式的な輪郭図、小さな胴体の模型を同じ作業台に並べ、設計者が部品の位置を確かめている。機体の固有デザイン、軍用装備、寸法は入れない。
+11. 無地の舞台で一人の歌い手が無銘の木のアコースティックギターを持ち、少人数の聴衆の前で静かに歌う姿を描く。歌詞、譜面、特定歌手の容姿は使わない。
+12. 太く赤茶色のすじのある幹と、非常に高い樹冠を持つ一株のジャイアントセコイアを、近くの小さな人影と他の木と一緒に見せる。実在の木の名札や固有公園は描かない。
+13. 散歩の途中で木陰のベンチに腰掛け、水を飲みながらひと息つく人を描く。疲れて重かった肩が休んで和らぐ様子を自然な表情で見せる。
+14. 摘みたてのイチゴ一個と、形をほぼ保ったまま軽い乾燥状態になった同型の果実一個を左右に並べる。冷凍を表す白い霜を中間の小場面に置き、装置や条件値は描かない。
+15. 浅い岩礁の水中に、青緑色を基調とし顔に朱色の線がある細長い雄のニシキベラを横から描く。背景に岩を入れ、定番の熱帯魚の派手な縞に置き換えない。
+16. 淡水の水槽を模した岩の間を、体高があり背びれが長く一続きの無銘のシクリッドの一種が泳ぐ。サンゴや海水魚は入れず、実在の品種名は書かない。
+",data/batches/2026-12-29-fixed-cursor-35/crop-evidence.json,AI生成イラスト
+85099,ちぇっくめいと,チェックメイト,相手のキングが、逃げられず、また防げないような攻撃となる一手。,next1248-ordinary35-word-85099.png,上から見た八掛ける八のチェス盤の右上を大きく示し、黒キングを右上隅h8、白クイーンを一段下の一つ左g7、白キングをその一段下の一つ左f6に置く。駒はこの三つだけ。黒キングが逃れられない位置関係を厳守し文字は出さない。,sheets/fixed-cursor-63a7d081-35.png,7,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ独自の鳥の下絵を二枚並べ、片方は塗る前の輪郭だけ、主役のもう片方はベタ塗りの色面に輪郭のはっきりした影を一段だけ重ねた色付きの絵にする。実在する作品やキャラクターは写さない。
+2. 無色透明なガラスのコップと淡い色がついたコップを、同じ白と灰色の背景の前に置く。主役の無色の器では向こうの色が変わらず見え、色付きの器では色が変わって見える。
+3. 生きたゾウの口の横から伸びる象牙の白っぽい色と滑らかな曲線を、野生の場面で優しく見せる。加工品、売買、取り外した牙は入れない。
+4. 架空の小さな公園を上から見た図に、遊歩道と池を淡く描き、中央の特定地点だけを無地の点で示す。実在の地理・地図サービスの記号や文字は描かない。
+5. 無銘の診療室で、座った患者のひじに医療従事者が清潔な冷却材をあて、患者を落ち着かせている。傷、薬の商品名や施術手順の説明は出さない。
+6. 同じ模型用の扇風機を左右に置き、つまみの位置を変えたことで同じ薄い紙の吹き流しが一方で大きく、もう一方で少しだけなびく。文字や実在の製品形状は使わない。
+7. 上から見た八掛ける八のチェス盤の右上を大きく示し、黒キングを右上隅h8、白クイーンを一段下の一つ左g7、白キングをその一段下の一つ左f6に置く。駒はこの三つだけ。黒キングが逃れられない位置関係を厳守し文字は出さない。
+8. 無銘の図書記録箱で、本の絵が描かれた一枚の札に目印の緑の葉が付き、同じ目印を手掛かりに別の棚から該当する本の札を見つける。文字やサービス名は出さない。
+9. 閉じた箱を積んだ無銘の引っ越し車が、荷物の減った古い家から、箱を待つ別の家へ向かう場面。古い家と新しい家の外観を変え、店名や社名を出さない。
+10. 無銘の民間軽飛行機の翼の模型、独自の模式的な輪郭図、小さな胴体の模型を同じ作業台に並べ、設計者が部品の位置を確かめている。機体の固有デザイン、軍用装備、寸法は入れない。
+11. 無地の舞台で一人の歌い手が無銘の木のアコースティックギターを持ち、少人数の聴衆の前で静かに歌う姿を描く。歌詞、譜面、特定歌手の容姿は使わない。
+12. 太く赤茶色のすじのある幹と、非常に高い樹冠を持つ一株のジャイアントセコイアを、近くの小さな人影と他の木と一緒に見せる。実在の木の名札や固有公園は描かない。
+13. 散歩の途中で木陰のベンチに腰掛け、水を飲みながらひと息つく人を描く。疲れて重かった肩が休んで和らぐ様子を自然な表情で見せる。
+14. 摘みたてのイチゴ一個と、形をほぼ保ったまま軽い乾燥状態になった同型の果実一個を左右に並べる。冷凍を表す白い霜を中間の小場面に置き、装置や条件値は描かない。
+15. 浅い岩礁の水中に、青緑色を基調とし顔に朱色の線がある細長い雄のニシキベラを横から描く。背景に岩を入れ、定番の熱帯魚の派手な縞に置き換えない。
+16. 淡水の水槽を模した岩の間を、体高があり背びれが長く一続きの無銘のシクリッドの一種が泳ぐ。サンゴや海水魚は入れず、実在の品種名は書かない。
+",data/batches/2026-12-29-fixed-cursor-35/crop-evidence.json,AI生成イラスト
+85161,でぃすくりぷた,ディスクリプタ,情報記憶と検索システムで項目を特定するのに用いられる保存された一片の情報。,next1248-ordinary35-word-85161.png,無銘の図書記録箱で、本の絵が描かれた一枚の札に目印の緑の葉が付き、同じ目印を手掛かりに別の棚から該当する本の札を見つける。文字やサービス名は出さない。,sheets/fixed-cursor-63a7d081-35.png,8,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ独自の鳥の下絵を二枚並べ、片方は塗る前の輪郭だけ、主役のもう片方はベタ塗りの色面に輪郭のはっきりした影を一段だけ重ねた色付きの絵にする。実在する作品やキャラクターは写さない。
+2. 無色透明なガラスのコップと淡い色がついたコップを、同じ白と灰色の背景の前に置く。主役の無色の器では向こうの色が変わらず見え、色付きの器では色が変わって見える。
+3. 生きたゾウの口の横から伸びる象牙の白っぽい色と滑らかな曲線を、野生の場面で優しく見せる。加工品、売買、取り外した牙は入れない。
+4. 架空の小さな公園を上から見た図に、遊歩道と池を淡く描き、中央の特定地点だけを無地の点で示す。実在の地理・地図サービスの記号や文字は描かない。
+5. 無銘の診療室で、座った患者のひじに医療従事者が清潔な冷却材をあて、患者を落ち着かせている。傷、薬の商品名や施術手順の説明は出さない。
+6. 同じ模型用の扇風機を左右に置き、つまみの位置を変えたことで同じ薄い紙の吹き流しが一方で大きく、もう一方で少しだけなびく。文字や実在の製品形状は使わない。
+7. 上から見た八掛ける八のチェス盤の右上を大きく示し、黒キングを右上隅h8、白クイーンを一段下の一つ左g7、白キングをその一段下の一つ左f6に置く。駒はこの三つだけ。黒キングが逃れられない位置関係を厳守し文字は出さない。
+8. 無銘の図書記録箱で、本の絵が描かれた一枚の札に目印の緑の葉が付き、同じ目印を手掛かりに別の棚から該当する本の札を見つける。文字やサービス名は出さない。
+9. 閉じた箱を積んだ無銘の引っ越し車が、荷物の減った古い家から、箱を待つ別の家へ向かう場面。古い家と新しい家の外観を変え、店名や社名を出さない。
+10. 無銘の民間軽飛行機の翼の模型、独自の模式的な輪郭図、小さな胴体の模型を同じ作業台に並べ、設計者が部品の位置を確かめている。機体の固有デザイン、軍用装備、寸法は入れない。
+11. 無地の舞台で一人の歌い手が無銘の木のアコースティックギターを持ち、少人数の聴衆の前で静かに歌う姿を描く。歌詞、譜面、特定歌手の容姿は使わない。
+12. 太く赤茶色のすじのある幹と、非常に高い樹冠を持つ一株のジャイアントセコイアを、近くの小さな人影と他の木と一緒に見せる。実在の木の名札や固有公園は描かない。
+13. 散歩の途中で木陰のベンチに腰掛け、水を飲みながらひと息つく人を描く。疲れて重かった肩が休んで和らぐ様子を自然な表情で見せる。
+14. 摘みたてのイチゴ一個と、形をほぼ保ったまま軽い乾燥状態になった同型の果実一個を左右に並べる。冷凍を表す白い霜を中間の小場面に置き、装置や条件値は描かない。
+15. 浅い岩礁の水中に、青緑色を基調とし顔に朱色の線がある細長い雄のニシキベラを横から描く。背景に岩を入れ、定番の熱帯魚の派手な縞に置き換えない。
+16. 淡水の水槽を模した岩の間を、体高があり背びれが長く一続きの無銘のシクリッドの一種が泳ぐ。サンゴや海水魚は入れず、実在の品種名は書かない。
+",data/batches/2026-12-29-fixed-cursor-35/crop-evidence.json,AI生成イラスト
+85687,りろけーしょん,リロケーション,住居または事業の場所を変える行為。,next1248-ordinary35-word-85687.png,閉じた箱を積んだ無銘の引っ越し車が、荷物の減った古い家から、箱を待つ別の家へ向かう場面。古い家と新しい家の外観を変え、店名や社名を出さない。,sheets/fixed-cursor-63a7d081-35.png,9,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ独自の鳥の下絵を二枚並べ、片方は塗る前の輪郭だけ、主役のもう片方はベタ塗りの色面に輪郭のはっきりした影を一段だけ重ねた色付きの絵にする。実在する作品やキャラクターは写さない。
+2. 無色透明なガラスのコップと淡い色がついたコップを、同じ白と灰色の背景の前に置く。主役の無色の器では向こうの色が変わらず見え、色付きの器では色が変わって見える。
+3. 生きたゾウの口の横から伸びる象牙の白っぽい色と滑らかな曲線を、野生の場面で優しく見せる。加工品、売買、取り外した牙は入れない。
+4. 架空の小さな公園を上から見た図に、遊歩道と池を淡く描き、中央の特定地点だけを無地の点で示す。実在の地理・地図サービスの記号や文字は描かない。
+5. 無銘の診療室で、座った患者のひじに医療従事者が清潔な冷却材をあて、患者を落ち着かせている。傷、薬の商品名や施術手順の説明は出さない。
+6. 同じ模型用の扇風機を左右に置き、つまみの位置を変えたことで同じ薄い紙の吹き流しが一方で大きく、もう一方で少しだけなびく。文字や実在の製品形状は使わない。
+7. 上から見た八掛ける八のチェス盤の右上を大きく示し、黒キングを右上隅h8、白クイーンを一段下の一つ左g7、白キングをその一段下の一つ左f6に置く。駒はこの三つだけ。黒キングが逃れられない位置関係を厳守し文字は出さない。
+8. 無銘の図書記録箱で、本の絵が描かれた一枚の札に目印の緑の葉が付き、同じ目印を手掛かりに別の棚から該当する本の札を見つける。文字やサービス名は出さない。
+9. 閉じた箱を積んだ無銘の引っ越し車が、荷物の減った古い家から、箱を待つ別の家へ向かう場面。古い家と新しい家の外観を変え、店名や社名を出さない。
+10. 無銘の民間軽飛行機の翼の模型、独自の模式的な輪郭図、小さな胴体の模型を同じ作業台に並べ、設計者が部品の位置を確かめている。機体の固有デザイン、軍用装備、寸法は入れない。
+11. 無地の舞台で一人の歌い手が無銘の木のアコースティックギターを持ち、少人数の聴衆の前で静かに歌う姿を描く。歌詞、譜面、特定歌手の容姿は使わない。
+12. 太く赤茶色のすじのある幹と、非常に高い樹冠を持つ一株のジャイアントセコイアを、近くの小さな人影と他の木と一緒に見せる。実在の木の名札や固有公園は描かない。
+13. 散歩の途中で木陰のベンチに腰掛け、水を飲みながらひと息つく人を描く。疲れて重かった肩が休んで和らぐ様子を自然な表情で見せる。
+14. 摘みたてのイチゴ一個と、形をほぼ保ったまま軽い乾燥状態になった同型の果実一個を左右に並べる。冷凍を表す白い霜を中間の小場面に置き、装置や条件値は描かない。
+15. 浅い岩礁の水中に、青緑色を基調とし顔に朱色の線がある細長い雄のニシキベラを横から描く。背景に岩を入れ、定番の熱帯魚の派手な縞に置き換えない。
+16. 淡水の水槽を模した岩の間を、体高があり背びれが長く一続きの無銘のシクリッドの一種が泳ぐ。サンゴや海水魚は入れず、実在の品種名は書かない。
+",data/batches/2026-12-29-fixed-cursor-35/crop-evidence.json,AI生成イラスト
+85986,こうくうこうがく,航空工学,航空機を設計し、組み立てる活動。,next1248-ordinary35-word-85986.png,無銘の民間軽飛行機の翼の模型、独自の模式的な輪郭図、小さな胴体の模型を同じ作業台に並べ、設計者が部品の位置を確かめている。機体の固有デザイン、軍用装備、寸法は入れない。,sheets/fixed-cursor-63a7d081-35.png,10,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ独自の鳥の下絵を二枚並べ、片方は塗る前の輪郭だけ、主役のもう片方はベタ塗りの色面に輪郭のはっきりした影を一段だけ重ねた色付きの絵にする。実在する作品やキャラクターは写さない。
+2. 無色透明なガラスのコップと淡い色がついたコップを、同じ白と灰色の背景の前に置く。主役の無色の器では向こうの色が変わらず見え、色付きの器では色が変わって見える。
+3. 生きたゾウの口の横から伸びる象牙の白っぽい色と滑らかな曲線を、野生の場面で優しく見せる。加工品、売買、取り外した牙は入れない。
+4. 架空の小さな公園を上から見た図に、遊歩道と池を淡く描き、中央の特定地点だけを無地の点で示す。実在の地理・地図サービスの記号や文字は描かない。
+5. 無銘の診療室で、座った患者のひじに医療従事者が清潔な冷却材をあて、患者を落ち着かせている。傷、薬の商品名や施術手順の説明は出さない。
+6. 同じ模型用の扇風機を左右に置き、つまみの位置を変えたことで同じ薄い紙の吹き流しが一方で大きく、もう一方で少しだけなびく。文字や実在の製品形状は使わない。
+7. 上から見た八掛ける八のチェス盤の右上を大きく示し、黒キングを右上隅h8、白クイーンを一段下の一つ左g7、白キングをその一段下の一つ左f6に置く。駒はこの三つだけ。黒キングが逃れられない位置関係を厳守し文字は出さない。
+8. 無銘の図書記録箱で、本の絵が描かれた一枚の札に目印の緑の葉が付き、同じ目印を手掛かりに別の棚から該当する本の札を見つける。文字やサービス名は出さない。
+9. 閉じた箱を積んだ無銘の引っ越し車が、荷物の減った古い家から、箱を待つ別の家へ向かう場面。古い家と新しい家の外観を変え、店名や社名を出さない。
+10. 無銘の民間軽飛行機の翼の模型、独自の模式的な輪郭図、小さな胴体の模型を同じ作業台に並べ、設計者が部品の位置を確かめている。機体の固有デザイン、軍用装備、寸法は入れない。
+11. 無地の舞台で一人の歌い手が無銘の木のアコースティックギターを持ち、少人数の聴衆の前で静かに歌う姿を描く。歌詞、譜面、特定歌手の容姿は使わない。
+12. 太く赤茶色のすじのある幹と、非常に高い樹冠を持つ一株のジャイアントセコイアを、近くの小さな人影と他の木と一緒に見せる。実在の木の名札や固有公園は描かない。
+13. 散歩の途中で木陰のベンチに腰掛け、水を飲みながらひと息つく人を描く。疲れて重かった肩が休んで和らぐ様子を自然な表情で見せる。
+14. 摘みたてのイチゴ一個と、形をほぼ保ったまま軽い乾燥状態になった同型の果実一個を左右に並べる。冷凍を表す白い霜を中間の小場面に置き、装置や条件値は描かない。
+15. 浅い岩礁の水中に、青緑色を基調とし顔に朱色の線がある細長い雄のニシキベラを横から描く。背景に岩を入れ、定番の熱帯魚の派手な縞に置き換えない。
+16. 淡水の水槽を模した岩の間を、体高があり背びれが長く一続きの無銘のシクリッドの一種が泳ぐ。サンゴや海水魚は入れず、実在の品種名は書かない。
+",data/batches/2026-12-29-fixed-cursor-35/crop-evidence.json,AI生成イラスト
+86410,ふぉーくしんがー,フォークシンガー,フォークソングの歌手。,next1248-ordinary35-word-86410.png,無地の舞台で一人の歌い手が無銘の木のアコースティックギターを持ち、少人数の聴衆の前で静かに歌う姿を描く。歌詞、譜面、特定歌手の容姿は使わない。,sheets/fixed-cursor-63a7d081-35.png,11,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ独自の鳥の下絵を二枚並べ、片方は塗る前の輪郭だけ、主役のもう片方はベタ塗りの色面に輪郭のはっきりした影を一段だけ重ねた色付きの絵にする。実在する作品やキャラクターは写さない。
+2. 無色透明なガラスのコップと淡い色がついたコップを、同じ白と灰色の背景の前に置く。主役の無色の器では向こうの色が変わらず見え、色付きの器では色が変わって見える。
+3. 生きたゾウの口の横から伸びる象牙の白っぽい色と滑らかな曲線を、野生の場面で優しく見せる。加工品、売買、取り外した牙は入れない。
+4. 架空の小さな公園を上から見た図に、遊歩道と池を淡く描き、中央の特定地点だけを無地の点で示す。実在の地理・地図サービスの記号や文字は描かない。
+5. 無銘の診療室で、座った患者のひじに医療従事者が清潔な冷却材をあて、患者を落ち着かせている。傷、薬の商品名や施術手順の説明は出さない。
+6. 同じ模型用の扇風機を左右に置き、つまみの位置を変えたことで同じ薄い紙の吹き流しが一方で大きく、もう一方で少しだけなびく。文字や実在の製品形状は使わない。
+7. 上から見た八掛ける八のチェス盤の右上を大きく示し、黒キングを右上隅h8、白クイーンを一段下の一つ左g7、白キングをその一段下の一つ左f6に置く。駒はこの三つだけ。黒キングが逃れられない位置関係を厳守し文字は出さない。
+8. 無銘の図書記録箱で、本の絵が描かれた一枚の札に目印の緑の葉が付き、同じ目印を手掛かりに別の棚から該当する本の札を見つける。文字やサービス名は出さない。
+9. 閉じた箱を積んだ無銘の引っ越し車が、荷物の減った古い家から、箱を待つ別の家へ向かう場面。古い家と新しい家の外観を変え、店名や社名を出さない。
+10. 無銘の民間軽飛行機の翼の模型、独自の模式的な輪郭図、小さな胴体の模型を同じ作業台に並べ、設計者が部品の位置を確かめている。機体の固有デザイン、軍用装備、寸法は入れない。
+11. 無地の舞台で一人の歌い手が無銘の木のアコースティックギターを持ち、少人数の聴衆の前で静かに歌う姿を描く。歌詞、譜面、特定歌手の容姿は使わない。
+12. 太く赤茶色のすじのある幹と、非常に高い樹冠を持つ一株のジャイアントセコイアを、近くの小さな人影と他の木と一緒に見せる。実在の木の名札や固有公園は描かない。
+13. 散歩の途中で木陰のベンチに腰掛け、水を飲みながらひと息つく人を描く。疲れて重かった肩が休んで和らぐ様子を自然な表情で見せる。
+14. 摘みたてのイチゴ一個と、形をほぼ保ったまま軽い乾燥状態になった同型の果実一個を左右に並べる。冷凍を表す白い霜を中間の小場面に置き、装置や条件値は描かない。
+15. 浅い岩礁の水中に、青緑色を基調とし顔に朱色の線がある細長い雄のニシキベラを横から描く。背景に岩を入れ、定番の熱帯魚の派手な縞に置き換えない。
+16. 淡水の水槽を模した岩の間を、体高があり背びれが長く一続きの無銘のシクリッドの一種が泳ぐ。サンゴや海水魚は入れず、実在の品種名は書かない。
+",data/batches/2026-12-29-fixed-cursor-35/crop-evidence.json,AI生成イラスト
+86862,せこいあでんどろん,セコイアデンドロン,カリフォルニアのシエラネバダの西部山麓の南端にある極端に高い常緑樹; 最大の生きている生物。,next1248-ordinary35-word-86862.png,太く赤茶色のすじのある幹と、非常に高い樹冠を持つ一株のジャイアントセコイアを、近くの小さな人影と他の木と一緒に見せる。実在の木の名札や固有公園は描かない。,sheets/fixed-cursor-63a7d081-35.png,12,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ独自の鳥の下絵を二枚並べ、片方は塗る前の輪郭だけ、主役のもう片方はベタ塗りの色面に輪郭のはっきりした影を一段だけ重ねた色付きの絵にする。実在する作品やキャラクターは写さない。
+2. 無色透明なガラスのコップと淡い色がついたコップを、同じ白と灰色の背景の前に置く。主役の無色の器では向こうの色が変わらず見え、色付きの器では色が変わって見える。
+3. 生きたゾウの口の横から伸びる象牙の白っぽい色と滑らかな曲線を、野生の場面で優しく見せる。加工品、売買、取り外した牙は入れない。
+4. 架空の小さな公園を上から見た図に、遊歩道と池を淡く描き、中央の特定地点だけを無地の点で示す。実在の地理・地図サービスの記号や文字は描かない。
+5. 無銘の診療室で、座った患者のひじに医療従事者が清潔な冷却材をあて、患者を落ち着かせている。傷、薬の商品名や施術手順の説明は出さない。
+6. 同じ模型用の扇風機を左右に置き、つまみの位置を変えたことで同じ薄い紙の吹き流しが一方で大きく、もう一方で少しだけなびく。文字や実在の製品形状は使わない。
+7. 上から見た八掛ける八のチェス盤の右上を大きく示し、黒キングを右上隅h8、白クイーンを一段下の一つ左g7、白キングをその一段下の一つ左f6に置く。駒はこの三つだけ。黒キングが逃れられない位置関係を厳守し文字は出さない。
+8. 無銘の図書記録箱で、本の絵が描かれた一枚の札に目印の緑の葉が付き、同じ目印を手掛かりに別の棚から該当する本の札を見つける。文字やサービス名は出さない。
+9. 閉じた箱を積んだ無銘の引っ越し車が、荷物の減った古い家から、箱を待つ別の家へ向かう場面。古い家と新しい家の外観を変え、店名や社名を出さない。
+10. 無銘の民間軽飛行機の翼の模型、独自の模式的な輪郭図、小さな胴体の模型を同じ作業台に並べ、設計者が部品の位置を確かめている。機体の固有デザイン、軍用装備、寸法は入れない。
+11. 無地の舞台で一人の歌い手が無銘の木のアコースティックギターを持ち、少人数の聴衆の前で静かに歌う姿を描く。歌詞、譜面、特定歌手の容姿は使わない。
+12. 太く赤茶色のすじのある幹と、非常に高い樹冠を持つ一株のジャイアントセコイアを、近くの小さな人影と他の木と一緒に見せる。実在の木の名札や固有公園は描かない。
+13. 散歩の途中で木陰のベンチに腰掛け、水を飲みながらひと息つく人を描く。疲れて重かった肩が休んで和らぐ様子を自然な表情で見せる。
+14. 摘みたてのイチゴ一個と、形をほぼ保ったまま軽い乾燥状態になった同型の果実一個を左右に並べる。冷凍を表す白い霜を中間の小場面に置き、装置や条件値は描かない。
+15. 浅い岩礁の水中に、青緑色を基調とし顔に朱色の線がある細長い雄のニシキベラを横から描く。背景に岩を入れ、定番の熱帯魚の派手な縞に置き換えない。
+16. 淡水の水槽を模した岩の間を、体高があり背びれが長く一続きの無銘のシクリッドの一種が泳ぐ。サンゴや海水魚は入れず、実在の品種名は書かない。
+",data/batches/2026-12-29-fixed-cursor-35/crop-evidence.json,AI生成イラスト
+87037,りふれっしゅめんと,リフレッシュメント,元気を回復して、休養する活動; 楽しみと緩和によってあなたの健康と気分を一新する活動。,next1248-ordinary35-word-87037.png,散歩の途中で木陰のベンチに腰掛け、水を飲みながらひと息つく人を描く。疲れて重かった肩が休んで和らぐ様子を自然な表情で見せる。,sheets/fixed-cursor-63a7d081-35.png,13,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ独自の鳥の下絵を二枚並べ、片方は塗る前の輪郭だけ、主役のもう片方はベタ塗りの色面に輪郭のはっきりした影を一段だけ重ねた色付きの絵にする。実在する作品やキャラクターは写さない。
+2. 無色透明なガラスのコップと淡い色がついたコップを、同じ白と灰色の背景の前に置く。主役の無色の器では向こうの色が変わらず見え、色付きの器では色が変わって見える。
+3. 生きたゾウの口の横から伸びる象牙の白っぽい色と滑らかな曲線を、野生の場面で優しく見せる。加工品、売買、取り外した牙は入れない。
+4. 架空の小さな公園を上から見た図に、遊歩道と池を淡く描き、中央の特定地点だけを無地の点で示す。実在の地理・地図サービスの記号や文字は描かない。
+5. 無銘の診療室で、座った患者のひじに医療従事者が清潔な冷却材をあて、患者を落ち着かせている。傷、薬の商品名や施術手順の説明は出さない。
+6. 同じ模型用の扇風機を左右に置き、つまみの位置を変えたことで同じ薄い紙の吹き流しが一方で大きく、もう一方で少しだけなびく。文字や実在の製品形状は使わない。
+7. 上から見た八掛ける八のチェス盤の右上を大きく示し、黒キングを右上隅h8、白クイーンを一段下の一つ左g7、白キングをその一段下の一つ左f6に置く。駒はこの三つだけ。黒キングが逃れられない位置関係を厳守し文字は出さない。
+8. 無銘の図書記録箱で、本の絵が描かれた一枚の札に目印の緑の葉が付き、同じ目印を手掛かりに別の棚から該当する本の札を見つける。文字やサービス名は出さない。
+9. 閉じた箱を積んだ無銘の引っ越し車が、荷物の減った古い家から、箱を待つ別の家へ向かう場面。古い家と新しい家の外観を変え、店名や社名を出さない。
+10. 無銘の民間軽飛行機の翼の模型、独自の模式的な輪郭図、小さな胴体の模型を同じ作業台に並べ、設計者が部品の位置を確かめている。機体の固有デザイン、軍用装備、寸法は入れない。
+11. 無地の舞台で一人の歌い手が無銘の木のアコースティックギターを持ち、少人数の聴衆の前で静かに歌う姿を描く。歌詞、譜面、特定歌手の容姿は使わない。
+12. 太く赤茶色のすじのある幹と、非常に高い樹冠を持つ一株のジャイアントセコイアを、近くの小さな人影と他の木と一緒に見せる。実在の木の名札や固有公園は描かない。
+13. 散歩の途中で木陰のベンチに腰掛け、水を飲みながらひと息つく人を描く。疲れて重かった肩が休んで和らぐ様子を自然な表情で見せる。
+14. 摘みたてのイチゴ一個と、形をほぼ保ったまま軽い乾燥状態になった同型の果実一個を左右に並べる。冷凍を表す白い霜を中間の小場面に置き、装置や条件値は描かない。
+15. 浅い岩礁の水中に、青緑色を基調とし顔に朱色の線がある細長い雄のニシキベラを横から描く。背景に岩を入れ、定番の熱帯魚の派手な縞に置き換えない。
+16. 淡水の水槽を模した岩の間を、体高があり背びれが長く一続きの無銘のシクリッドの一種が泳ぐ。サンゴや海水魚は入れず、実在の品種名は書かない。
+",data/batches/2026-12-29-fixed-cursor-35/crop-evidence.json,AI生成イラスト
+91516,にしきべら,ニシキベラ,青緑色などの鮮やかな色を持つ、岩礁にすむベラの仲間。,next1248-ordinary35-word-91516.png,浅い岩礁の水中に、青緑色を基調とし顔に朱色の線がある細長い雄のニシキベラを横から描く。背景に岩を入れ、定番の熱帯魚の派手な縞に置き換えない。,sheets/fixed-cursor-63a7d081-35.png,15,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ独自の鳥の下絵を二枚並べ、片方は塗る前の輪郭だけ、主役のもう片方はベタ塗りの色面に輪郭のはっきりした影を一段だけ重ねた色付きの絵にする。実在する作品やキャラクターは写さない。
+2. 無色透明なガラスのコップと淡い色がついたコップを、同じ白と灰色の背景の前に置く。主役の無色の器では向こうの色が変わらず見え、色付きの器では色が変わって見える。
+3. 生きたゾウの口の横から伸びる象牙の白っぽい色と滑らかな曲線を、野生の場面で優しく見せる。加工品、売買、取り外した牙は入れない。
+4. 架空の小さな公園を上から見た図に、遊歩道と池を淡く描き、中央の特定地点だけを無地の点で示す。実在の地理・地図サービスの記号や文字は描かない。
+5. 無銘の診療室で、座った患者のひじに医療従事者が清潔な冷却材をあて、患者を落ち着かせている。傷、薬の商品名や施術手順の説明は出さない。
+6. 同じ模型用の扇風機を左右に置き、つまみの位置を変えたことで同じ薄い紙の吹き流しが一方で大きく、もう一方で少しだけなびく。文字や実在の製品形状は使わない。
+7. 上から見た八掛ける八のチェス盤の右上を大きく示し、黒キングを右上隅h8、白クイーンを一段下の一つ左g7、白キングをその一段下の一つ左f6に置く。駒はこの三つだけ。黒キングが逃れられない位置関係を厳守し文字は出さない。
+8. 無銘の図書記録箱で、本の絵が描かれた一枚の札に目印の緑の葉が付き、同じ目印を手掛かりに別の棚から該当する本の札を見つける。文字やサービス名は出さない。
+9. 閉じた箱を積んだ無銘の引っ越し車が、荷物の減った古い家から、箱を待つ別の家へ向かう場面。古い家と新しい家の外観を変え、店名や社名を出さない。
+10. 無銘の民間軽飛行機の翼の模型、独自の模式的な輪郭図、小さな胴体の模型を同じ作業台に並べ、設計者が部品の位置を確かめている。機体の固有デザイン、軍用装備、寸法は入れない。
+11. 無地の舞台で一人の歌い手が無銘の木のアコースティックギターを持ち、少人数の聴衆の前で静かに歌う姿を描く。歌詞、譜面、特定歌手の容姿は使わない。
+12. 太く赤茶色のすじのある幹と、非常に高い樹冠を持つ一株のジャイアントセコイアを、近くの小さな人影と他の木と一緒に見せる。実在の木の名札や固有公園は描かない。
+13. 散歩の途中で木陰のベンチに腰掛け、水を飲みながらひと息つく人を描く。疲れて重かった肩が休んで和らぐ様子を自然な表情で見せる。
+14. 摘みたてのイチゴ一個と、形をほぼ保ったまま軽い乾燥状態になった同型の果実一個を左右に並べる。冷凍を表す白い霜を中間の小場面に置き、装置や条件値は描かない。
+15. 浅い岩礁の水中に、青緑色を基調とし顔に朱色の線がある細長い雄のニシキベラを横から描く。背景に岩を入れ、定番の熱帯魚の派手な縞に置き換えない。
+16. 淡水の水槽を模した岩の間を、体高があり背びれが長く一続きの無銘のシクリッドの一種が泳ぐ。サンゴや海水魚は入れず、実在の品種名は書かない。
+",data/batches/2026-12-29-fixed-cursor-35/crop-evidence.json,AI生成イラスト
+117087,しくりっど,シクリッド,アメリカのクロマス科の淡水魚と同様の熱帯アメリカ、アフリカとアジアの淡水魚; いくつかは食用魚である; 多くの小さいものは、水族館で人気がある。,next1248-ordinary35-word-117087.png,淡水の水槽を模した岩の間を、体高があり背びれが長く一続きの無銘のシクリッドの一種が泳ぐ。サンゴや海水魚は入れず、実在の品種名は書かない。,sheets/fixed-cursor-63a7d081-35.png,16,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ独自の鳥の下絵を二枚並べ、片方は塗る前の輪郭だけ、主役のもう片方はベタ塗りの色面に輪郭のはっきりした影を一段だけ重ねた色付きの絵にする。実在する作品やキャラクターは写さない。
+2. 無色透明なガラスのコップと淡い色がついたコップを、同じ白と灰色の背景の前に置く。主役の無色の器では向こうの色が変わらず見え、色付きの器では色が変わって見える。
+3. 生きたゾウの口の横から伸びる象牙の白っぽい色と滑らかな曲線を、野生の場面で優しく見せる。加工品、売買、取り外した牙は入れない。
+4. 架空の小さな公園を上から見た図に、遊歩道と池を淡く描き、中央の特定地点だけを無地の点で示す。実在の地理・地図サービスの記号や文字は描かない。
+5. 無銘の診療室で、座った患者のひじに医療従事者が清潔な冷却材をあて、患者を落ち着かせている。傷、薬の商品名や施術手順の説明は出さない。
+6. 同じ模型用の扇風機を左右に置き、つまみの位置を変えたことで同じ薄い紙の吹き流しが一方で大きく、もう一方で少しだけなびく。文字や実在の製品形状は使わない。
+7. 上から見た八掛ける八のチェス盤の右上を大きく示し、黒キングを右上隅h8、白クイーンを一段下の一つ左g7、白キングをその一段下の一つ左f6に置く。駒はこの三つだけ。黒キングが逃れられない位置関係を厳守し文字は出さない。
+8. 無銘の図書記録箱で、本の絵が描かれた一枚の札に目印の緑の葉が付き、同じ目印を手掛かりに別の棚から該当する本の札を見つける。文字やサービス名は出さない。
+9. 閉じた箱を積んだ無銘の引っ越し車が、荷物の減った古い家から、箱を待つ別の家へ向かう場面。古い家と新しい家の外観を変え、店名や社名を出さない。
+10. 無銘の民間軽飛行機の翼の模型、独自の模式的な輪郭図、小さな胴体の模型を同じ作業台に並べ、設計者が部品の位置を確かめている。機体の固有デザイン、軍用装備、寸法は入れない。
+11. 無地の舞台で一人の歌い手が無銘の木のアコースティックギターを持ち、少人数の聴衆の前で静かに歌う姿を描く。歌詞、譜面、特定歌手の容姿は使わない。
+12. 太く赤茶色のすじのある幹と、非常に高い樹冠を持つ一株のジャイアントセコイアを、近くの小さな人影と他の木と一緒に見せる。実在の木の名札や固有公園は描かない。
+13. 散歩の途中で木陰のベンチに腰掛け、水を飲みながらひと息つく人を描く。疲れて重かった肩が休んで和らぐ様子を自然な表情で見せる。
+14. 摘みたてのイチゴ一個と、形をほぼ保ったまま軽い乾燥状態になった同型の果実一個を左右に並べる。冷凍を表す白い霜を中間の小場面に置き、装置や条件値は描かない。
+15. 浅い岩礁の水中に、青緑色を基調とし顔に朱色の線がある細長い雄のニシキベラを横から描く。背景に岩を入れ、定番の熱帯魚の派手な縞に置き換えない。
+16. 淡水の水槽を模した岩の間を、体高があり背びれが長く一続きの無銘のシクリッドの一種が泳ぐ。サンゴや海水魚は入れず、実在の品種名は書かない。
+",data/batches/2026-12-29-fixed-cursor-35/crop-evidence.json,AI生成イラスト
