@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "source": "built-in ImageGen",
+  "tiles": [
+    {
+      "id": 68820,
+      "tileIndex": 1,
+      "cropBox": [
+        6,
+        5,
+        311,
+        312
+      ],
+      "edgeInkFraction": 0.8987972508591066,
+      "contentFraction": 0.9506701553906125,
+      "file": "next1248-ordinary34-word-68820.png",
+      "sha256": "4ef2726deab875d26ae3f19b1915f60de92b3802024fb9015bcde01422cebebc",
+      "sourceSha256": "3c18e195d8965fe063bb5ba537a5c56880251c9eba6ef7037c7c6c34150e1dce",
+      "sourceSheet": "sheets/fixed-cursor-63a7d081-34.png",
+      "method": "magenta-grid-full-color-v7",
+      "edgeException": {
+        "edgeMagentaPixels": 95,
+        "edgeMagentaStatus": "hold",
+        "dimensions": [
+          256,
+          256
+        ],
+        "edgeShareOfArea": 0.0014495849609375,
+        "perSide": {
+          "top": 0,
+          "bottom": 95,
+          "left": 0,
+          "right": 0
+        }
+      },
+      "review": "48pxと96pxで球2つと移動方向の矢印が判別できる。重要部分の切断・隣接タイルの混入なし。 256pxでは下端に1px程度の薄い残色だけが見える。",
+      "validatedPreviewDimensions": [
+        48,
+        96,
+        256
+      ]
+    },
+    {
+      "id": 71396,
+      "tileIndex": 2,
+      "cropBox": [
+        318,
+        5,
+        624,
+        312
+      ],
+      "edgeInkFraction": 0.9672955974842767,
+      "contentFraction": 0.9745161908411573,
+      "file": "next1248-ordinary34-word-71396.png",
+      "sha256": "2b97a83a97dcb782277f45e7b1142c270644769d2eab39e7daebad5241a924eb",
+      "sourceSha256": "3c18e195d8965fe063bb5ba537a5c56880251c9eba6ef7037c7c6c34150e1dce",
+      "sourceSheet": "sheets/fixed-cursor-63a7d081-34.png",
+      "method": "magenta-grid-full-color-v7",
+      "edgeException": {
+        "edgeMagentaPixels": 94,
+        "edgeMagentaStatus": "hold",
+        "dimensions": [
+          256,
+          256
+        ],
+        "edgeShareOfArea": 0.001434326171875,
+        "perSide": {
+          "top": 0,
+          "bottom": 94,
+          "left": 0,
+          "right": 0
+        }
+      },
+      "review": "48pxと96pxで先生、黒板と児童が判別できる。重要部分の切断・隣接タイルの混入なし。 256pxでは下端に1px程度の薄い残色だけが見える。",
+      "validatedPreviewDimensions": [
+        48,
+        96,
+        256
+      ]
+    }
+  ]
+}
