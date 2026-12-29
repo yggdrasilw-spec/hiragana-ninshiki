@@ -34,6 +34,30 @@ def load_json(path):
     return json.loads(path.read_bytes())
 
 
+def read_js_ledger(path, declaration):
+    _, marker, body = path.read_text(encoding="utf-8-sig").partition(declaration)
+    if not marker:
+        raise ValueError(f"Invalid published ledger: {path}")
+    entries, _ = json.JSONDecoder().raw_decode(body.lstrip())
+    if not isinstance(entries, list):
+        raise ValueError(f"Expected a list in published ledger: {path}")
+    return entries
+
+
+def load_synonym_keys(root, required):
+    path = root / "shiritori-synonyms.js"
+    if not path.is_file() and not required:
+        return {}
+    by_identity = {}
+    for group_id, group in read_js_ledger(path, "const definitions ="):
+        for entry in group["keys"]:
+            key = tuple(entry)
+            if len(key) != 3 or key in by_identity:
+                raise ValueError(f"Invalid or duplicate exact key in {path}")
+            by_identity[key] = group_id
+    return by_identity
+
+
 def load_editorial_groups(root, reserve_display_rows=None):
     path = root / 'shiritori-reviewed-spellings.js'
     if not path.is_file():
@@ -95,7 +119,7 @@ def load_editorial_groups(root, reserve_display_rows=None):
 class ImagePlan:
     """Use stable 1-based dictionary row numbers. Never update dictionary or assets."""
 
-    def __init__(self, root, rows, manifest=None, *, reserve_display_only=False):
+    def __init__(self, root, rows, manifest=None, *, reserve_display_only=False, require_synonyms=False):
         self.root = root
         self.rows = rows
         self.manifest = manifest
@@ -106,9 +130,18 @@ class ImagePlan:
         self.editorial_groups = (load_editorial_groups(root, rows) if reserve_display_only
                                  else load_editorial_groups(root))
         self.groups = defaultdict(list)
+        self.synonym_keys = load_synonym_keys(root, require_synonyms)
+        self.synonym_groups = defaultdict(list)
+        self.comparisons = None
         self.delivered = set()
         for row_id, row in enumerate(rows, 1):
             self.groups[sense_key(row)].append(row_id)
+            group_id = self.synonym_key(row)
+            if group_id is not None:
+                self.synonym_groups[group_id].append(row_id)
+
+    def synonym_key(self, row):
+        return self.synonym_keys.get(identity(row))
 
     def row(self, row_id):
         if not 1 <= row_id <= len(self.rows):
@@ -148,6 +181,34 @@ class ImagePlan:
         if group:
             return [member['id'] for member in group['members']]
         return self.groups[sense_key(self.row(row_id))]
+
+    def verified_alternate(self, row_id):
+        row = self.row(row_id)
+        if self.comparisons is None:
+            path = self.root / "shiritori-image-comparisons.js"
+            comparisons = read_js_ledger(path, "const imageComparisons =") if path.is_file() else []
+            self.comparisons = {entry["id"]: entry for entry in comparisons}
+            if len(self.comparisons) != len(comparisons):
+                raise ValueError("Repeated stable ID in published image comparisons")
+        entry = self.comparisons.get(row_id)
+        if (not entry or identity(entry) != identity(row)
+                or not row["image_asset"] or entry["expectedAsset"] != row["image_asset"]
+                or entry["asset"] != row["image_asset"] or not entry.get("alternate")
+                or entry["alternate"] == entry["asset"]):
+            return None
+        self.load_assets()
+        alternate = entry["alternate"]
+        asset = self.asset_index.get(alternate)
+        inventory = self.inventory.get(alternate, {})
+        sha = inventory.get("sha256") or ""
+        if (inventory.get("bucket") != "shiritori-images"
+                or not re.fullmatch(r"[0-9a-f]{64}", sha)):
+            return None
+        # Published comparisons can list a reviewed alternate removed from the
+        # primary manifest. If both ledgers have it, require matching evidence.
+        if asset is not None and (asset.get("status") != "reviewed" or asset.get("sha256") != sha):
+            return None
+        return {"asset": alternate, "sha256": sha}
 
     def editorial_match(self, group):
         for member in group['members']:
@@ -209,13 +270,16 @@ class ImagePlan:
             return "explicit-image-policy"
         return None
 
-    def reviewed_asset(self, row_id, editorial_group=None):
+    def load_assets(self):
         if self.asset_index is None:
             if self.manifest is None:
                 self.manifest = read_manifest(self.root / ASSET_PREFIX / "manifest.json")
             self.asset_index = {ASSET_PREFIX + a["file"]: a for a in self.manifest["assets"]}
             self.inventory = {r["key"]: r for r in load_json(
                 self.root / "data/image-coverage/r2-assets.json")["entries"]}
+
+    def reviewed_asset(self, row_id, editorial_group=None):
+        self.load_assets()
         row = self.row(row_id)
         key = row["image_asset"]
         asset = self.asset_index.get(key, {})
@@ -257,6 +321,9 @@ class ImagePlan:
     def decision(self, row_id, ids, reservations):
         row = self.row(row_id)
         base = {"id": row_id, "groupIds": ids}
+        synonym = self.synonym_key(row)
+        if synonym is not None:
+            base["synonymId"] = synonym
         reviewed = self.editorial_groups.get(row_id)
         if reviewed:
             if reviewed.get('displayOnly') is True:
@@ -266,9 +333,28 @@ class ImagePlan:
             return {**base, "action": "existing", "reason": "reviewed-spelling",
                     "representativeId": reviewed['representativeId']}
         if row["image_asset"]:
+            alternate = self.verified_alternate(row_id) if synonym is not None else None
+            if alternate:
+                base["existingAlternate"] = alternate
             return {**base, "action": "existing", "reason": "already-assigned"}
         if sense_key(row) in reservations:
             return {**base, "action": "hold", "reason": "previously-reserved"}
+        if synonym is not None:
+            linked = self.synonym_groups[synonym]
+            if ("synonym", synonym) in reservations or any(sense_key(self.row(i)) in reservations for i in linked):
+                return {**base, "action": "hold", "reason": "confirmed-synonym-reserved"}
+            pictured = [i for i in linked if self.row(i)["image_asset"]]
+            if pictured:
+                paths = {self.row(i)["image_asset"] for i in pictured}
+                source = next((i for i in pictured if self.reviewed_asset(i)), None) if len(paths) == 1 else None
+                if source is not None:
+                    return {**base, "action": "reuse", "reason": "confirmed-synonym-existing-image",
+                            "sourceId": source, "asset": self.row(source)["image_asset"]}
+                return {**base, "action": "hold", "reason": "confirmed-synonym-existing-image-review",
+                        "reuseCandidates": pictured}
+            if row_id != linked[0]:
+                return {**base, "action": "hold", "reason": "use-confirmed-synonym-representative",
+                        "representativeId": linked[0]}
         assets = {self.row(i)["image_asset"] for i in ids} - {""}
         credits = {self.row(i)["image_credit"] for i in ids if self.row(i)["image_asset"]}
         if len(assets) > 1 or len(credits) > 1:
@@ -311,9 +397,14 @@ def reservation_keys(path, policy):
         records = records["items"]
     for record in records:
         if record.get("reading") and record.get("meaning"):
-            yield sense_key(record)
+            row = record
         else:
-            yield sense_key(policy.row(int(record["id"])))
+            row = policy.row(int(record["id"]))
+        yield sense_key(row)
+        if row.get("word"):
+            group = policy.synonym_key(row)
+            if group is not None:
+                yield ("synonym", group)
 
 
 def main():
@@ -324,9 +415,12 @@ def main():
                         help="Prior generation plan or held/reserved array; may be repeated")
     parser.add_argument("--require-generated", action="store_true",
                         help="Exit nonzero unless every requested entry may generate")
+    parser.add_argument("--snapshot", type=Path, default=ROOT,
+                        help="Read dictionary and published image ledgers from this checkout")
     args = parser.parse_args()
-    with (ROOT / "whitelist.csv").open(encoding="utf-8-sig", newline="") as stream:
-        policy = ImagePlan(ROOT, list(csv.DictReader(stream)))
+    with (args.snapshot / "whitelist.csv").open(encoding="utf-8-sig", newline="") as stream:
+        policy = ImagePlan(args.snapshot, list(csv.DictReader(stream)), reserve_display_only=True,
+                           require_synonyms=True)
     ids = args.ids + (plan_ids(args.plan, policy) if args.plan else [])
     scoped = bool(args.ids or args.plan)
     if not scoped:
