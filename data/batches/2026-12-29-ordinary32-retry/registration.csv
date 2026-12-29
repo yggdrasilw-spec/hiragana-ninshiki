@@ -1,0 +1,646 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+34607,しょうか,昇華,固体が液体を経ないで気体に変化すること。相変化のひとつ。,ordinary1229-retry01-word-34607.png,透明な二つの皿を並べ、同じような大きさの氷とドライアイスを大人が安全に観察する場面。少し時間がたった姿として、氷には水たまりができ、ドライアイスは固体が小さくなっても液体が残らない。気体を白煙として描かず、触ったり密封したりしない。,sheets/ordinary32-retry-1e01c0e6-01.png,1,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+Treat the magenta grid as a locked overlay visible everywhere: keep all four full-length outside edges and all six full-length internal rules as drawn. Adjacent panels never merge. Give every numbered prompt exactly its assigned tile.
+
+1. 透明な二つの皿を並べ、同じような大きさの氷とドライアイスを大人が安全に観察する場面。少し時間がたった姿として、氷には水たまりができ、ドライアイスは固体が小さくなっても液体が残らない。気体を白煙として描かず、触ったり密封したりしない。
+2. 夢の世界を描いた独自の一枚絵。学校の机の引き出しの中から朝の空がのぞき、折り紙の舟が空に向かって静かに浮かぶ。普通の教室とありえない関係を同じ画面に自然に描く。実在作品の構図は用いない。
+3. 簡素な白い花瓶と青い布と黄色い果物を机に置く。その隣の画架に、同じ三つの物が形・位置とも見分けられるように描かれた新しい油彩画を大きく見せる。
+4. 同じ野原で綿尾のウサギが活動する二つの短い風景を一枚に。片側は朝の薄明りの中で草を食べ、もう片側は空に明るさが少し残る日没直後に巣穴から出る。真昼の強い光や真夜中の空にしない。
+5. 学校のお店ごっこの準備で、同じ工作用の部品から決まった分を取り分ける。中央に残りの部品、左右に三つの係の作業に必要な分としてすでに分けておいた小皿を見せる。小皿の隣の未完成の作品が用途を示す。
+6. ある店の方針に意見がある架空の買い物グループが、店先でそろって商品を棚に戻し、財布を閉じて購入を見送る場面。店員に穏やかに理由を伝える一人と、合わせて店を離れる仲間を描く。実在企業・ロゴ・標語・衝突なし。
+7. 同じ机のパソコンを短い二つの時点で。指が電源を入れる時点の暗い画面、その直後に電源ランプが点き、無地の初期画面と小さな待機の円が現れる。商標・特定OSの画面なし。
+8. 架空の町で一紙だけが珍しい新発見の現場を取材し、一面にその現場の絵を大きく載せた新聞を街に出した様子。隣の別の新聞社はまだカメラと空の紙を持って現場へ向かっている。文字や新聞名は描かない。
+9. 手作り劇の二つの短い場面。一方では子どもが得意げに珍しい葉を掲げ、隣では友達が全く同じ大げさなポーズで巨大なキャベツの葉を掲げ、観客が笑う。どちらも独自の場面と衣装。
+10. 南国の木の枝に付くアキーの実を接写する。一つはまだ閉じた赤い洋なし形、隣は赤いさやが自然に三つに開き、つやのある黒い丸い種とその根元の淡色の部分が見える。食べたり調理したりする場面なし。
+11. 緑陰をつくるニレの木の全体を奥に、手前にニレ属を示す枝を大きく置く。ぎざぎざの縁、葉の付け根の左右のずれ、平たい小さな翼のついた実を見せる。
+12. 道沿いに手前から遠くへ並ぶ同じ種類の標を、晴れと霧の前後の絵で比べる。晴れでは奥の標まで輪郭が見え、霧では近くの標だけ見分けられ、奥は白く消える。文字や距離の数字なし。
+13. 同じオコジョを夏と冬の二つの姿で比較。夏は背が茶色で腹側が白く、冬は雪の上で全身が白い。細長い胴と小さな耳を描き、どちらも尾の先だけ黒く見せる。
+14. 窓際にそろえた三つの同じ鉢で植物の育ち方を比べている人。明るさの条件が違う鉢を順に観察して、絵と印のあるノートに記録する。その人の行動と鉢がはっきり見える。
+15. 同量の水を入れた二つの透明なコップに、同じくらいの白い砂糖と明るい細かな砂をそれぞれ入れてかき混ぜた後の比較。砂糖を入れた水には粒が見えず、砂を入れた方は透明な水の底に砂の粒が残る。
+16. 透明なコップに吊るした一枚のろ紙。コップの底に浅い水たまりを描き、水が触れるのはろ紙の最下端だけ。黒いインク点は水面よりはっきり上に置き、その点から色が紙を上向きに分かれて伸びる。文字や数値なし。
+",data/batches/2026-12-29-ordinary32-retry/crop-evidence.json,AI生成イラスト
+22610,しゅるれありすむ,シュルレアリスム,夢や無意識の世界を手がかりに、現実をこえた表現を目指した芸術運動。,ordinary1229-retry01-word-22610.png,夢の世界を描いた独自の一枚絵。学校の机の引き出しの中から朝の空がのぞき、折り紙の舟が空に向かって静かに浮かぶ。普通の教室とありえない関係を同じ画面に自然に描く。実在作品の構図は用いない。,sheets/ordinary32-retry-1e01c0e6-01.png,2,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+Treat the magenta grid as a locked overlay visible everywhere: keep all four full-length outside edges and all six full-length internal rules as drawn. Adjacent panels never merge. Give every numbered prompt exactly its assigned tile.
+
+1. 透明な二つの皿を並べ、同じような大きさの氷とドライアイスを大人が安全に観察する場面。少し時間がたった姿として、氷には水たまりができ、ドライアイスは固体が小さくなっても液体が残らない。気体を白煙として描かず、触ったり密封したりしない。
+2. 夢の世界を描いた独自の一枚絵。学校の机の引き出しの中から朝の空がのぞき、折り紙の舟が空に向かって静かに浮かぶ。普通の教室とありえない関係を同じ画面に自然に描く。実在作品の構図は用いない。
+3. 簡素な白い花瓶と青い布と黄色い果物を机に置く。その隣の画架に、同じ三つの物が形・位置とも見分けられるように描かれた新しい油彩画を大きく見せる。
+4. 同じ野原で綿尾のウサギが活動する二つの短い風景を一枚に。片側は朝の薄明りの中で草を食べ、もう片側は空に明るさが少し残る日没直後に巣穴から出る。真昼の強い光や真夜中の空にしない。
+5. 学校のお店ごっこの準備で、同じ工作用の部品から決まった分を取り分ける。中央に残りの部品、左右に三つの係の作業に必要な分としてすでに分けておいた小皿を見せる。小皿の隣の未完成の作品が用途を示す。
+6. ある店の方針に意見がある架空の買い物グループが、店先でそろって商品を棚に戻し、財布を閉じて購入を見送る場面。店員に穏やかに理由を伝える一人と、合わせて店を離れる仲間を描く。実在企業・ロゴ・標語・衝突なし。
+7. 同じ机のパソコンを短い二つの時点で。指が電源を入れる時点の暗い画面、その直後に電源ランプが点き、無地の初期画面と小さな待機の円が現れる。商標・特定OSの画面なし。
+8. 架空の町で一紙だけが珍しい新発見の現場を取材し、一面にその現場の絵を大きく載せた新聞を街に出した様子。隣の別の新聞社はまだカメラと空の紙を持って現場へ向かっている。文字や新聞名は描かない。
+9. 手作り劇の二つの短い場面。一方では子どもが得意げに珍しい葉を掲げ、隣では友達が全く同じ大げさなポーズで巨大なキャベツの葉を掲げ、観客が笑う。どちらも独自の場面と衣装。
+10. 南国の木の枝に付くアキーの実を接写する。一つはまだ閉じた赤い洋なし形、隣は赤いさやが自然に三つに開き、つやのある黒い丸い種とその根元の淡色の部分が見える。食べたり調理したりする場面なし。
+11. 緑陰をつくるニレの木の全体を奥に、手前にニレ属を示す枝を大きく置く。ぎざぎざの縁、葉の付け根の左右のずれ、平たい小さな翼のついた実を見せる。
+12. 道沿いに手前から遠くへ並ぶ同じ種類の標を、晴れと霧の前後の絵で比べる。晴れでは奥の標まで輪郭が見え、霧では近くの標だけ見分けられ、奥は白く消える。文字や距離の数字なし。
+13. 同じオコジョを夏と冬の二つの姿で比較。夏は背が茶色で腹側が白く、冬は雪の上で全身が白い。細長い胴と小さな耳を描き、どちらも尾の先だけ黒く見せる。
+14. 窓際にそろえた三つの同じ鉢で植物の育ち方を比べている人。明るさの条件が違う鉢を順に観察して、絵と印のあるノートに記録する。その人の行動と鉢がはっきり見える。
+15. 同量の水を入れた二つの透明なコップに、同じくらいの白い砂糖と明るい細かな砂をそれぞれ入れてかき混ぜた後の比較。砂糖を入れた水には粒が見えず、砂を入れた方は透明な水の底に砂の粒が残る。
+16. 透明なコップに吊るした一枚のろ紙。コップの底に浅い水たまりを描き、水が触れるのはろ紙の最下端だけ。黒いインク点は水面よりはっきり上に置き、その点から色が紙を上向きに分かれて伸びる。文字や数値なし。
+",data/batches/2026-12-29-ordinary32-retry/crop-evidence.json,AI生成イラスト
+23640,ぐしょうかいが,具象絵画,人物、動物、風景、静物など、現実世界に存在する具体的な対象を描写・表現する絵画である。,ordinary1229-retry01-word-23640.png,簡素な白い花瓶と青い布と黄色い果物を机に置く。その隣の画架に、同じ三つの物が形・位置とも見分けられるように描かれた新しい油彩画を大きく見せる。,sheets/ordinary32-retry-1e01c0e6-01.png,3,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+Treat the magenta grid as a locked overlay visible everywhere: keep all four full-length outside edges and all six full-length internal rules as drawn. Adjacent panels never merge. Give every numbered prompt exactly its assigned tile.
+
+1. 透明な二つの皿を並べ、同じような大きさの氷とドライアイスを大人が安全に観察する場面。少し時間がたった姿として、氷には水たまりができ、ドライアイスは固体が小さくなっても液体が残らない。気体を白煙として描かず、触ったり密封したりしない。
+2. 夢の世界を描いた独自の一枚絵。学校の机の引き出しの中から朝の空がのぞき、折り紙の舟が空に向かって静かに浮かぶ。普通の教室とありえない関係を同じ画面に自然に描く。実在作品の構図は用いない。
+3. 簡素な白い花瓶と青い布と黄色い果物を机に置く。その隣の画架に、同じ三つの物が形・位置とも見分けられるように描かれた新しい油彩画を大きく見せる。
+4. 同じ野原で綿尾のウサギが活動する二つの短い風景を一枚に。片側は朝の薄明りの中で草を食べ、もう片側は空に明るさが少し残る日没直後に巣穴から出る。真昼の強い光や真夜中の空にしない。
+5. 学校のお店ごっこの準備で、同じ工作用の部品から決まった分を取り分ける。中央に残りの部品、左右に三つの係の作業に必要な分としてすでに分けておいた小皿を見せる。小皿の隣の未完成の作品が用途を示す。
+6. ある店の方針に意見がある架空の買い物グループが、店先でそろって商品を棚に戻し、財布を閉じて購入を見送る場面。店員に穏やかに理由を伝える一人と、合わせて店を離れる仲間を描く。実在企業・ロゴ・標語・衝突なし。
+7. 同じ机のパソコンを短い二つの時点で。指が電源を入れる時点の暗い画面、その直後に電源ランプが点き、無地の初期画面と小さな待機の円が現れる。商標・特定OSの画面なし。
+8. 架空の町で一紙だけが珍しい新発見の現場を取材し、一面にその現場の絵を大きく載せた新聞を街に出した様子。隣の別の新聞社はまだカメラと空の紙を持って現場へ向かっている。文字や新聞名は描かない。
+9. 手作り劇の二つの短い場面。一方では子どもが得意げに珍しい葉を掲げ、隣では友達が全く同じ大げさなポーズで巨大なキャベツの葉を掲げ、観客が笑う。どちらも独自の場面と衣装。
+10. 南国の木の枝に付くアキーの実を接写する。一つはまだ閉じた赤い洋なし形、隣は赤いさやが自然に三つに開き、つやのある黒い丸い種とその根元の淡色の部分が見える。食べたり調理したりする場面なし。
+11. 緑陰をつくるニレの木の全体を奥に、手前にニレ属を示す枝を大きく置く。ぎざぎざの縁、葉の付け根の左右のずれ、平たい小さな翼のついた実を見せる。
+12. 道沿いに手前から遠くへ並ぶ同じ種類の標を、晴れと霧の前後の絵で比べる。晴れでは奥の標まで輪郭が見え、霧では近くの標だけ見分けられ、奥は白く消える。文字や距離の数字なし。
+13. 同じオコジョを夏と冬の二つの姿で比較。夏は背が茶色で腹側が白く、冬は雪の上で全身が白い。細長い胴と小さな耳を描き、どちらも尾の先だけ黒く見せる。
+14. 窓際にそろえた三つの同じ鉢で植物の育ち方を比べている人。明るさの条件が違う鉢を順に観察して、絵と印のあるノートに記録する。その人の行動と鉢がはっきり見える。
+15. 同量の水を入れた二つの透明なコップに、同じくらいの白い砂糖と明るい細かな砂をそれぞれ入れてかき混ぜた後の比較。砂糖を入れた水には粒が見えず、砂を入れた方は透明な水の底に砂の粒が残る。
+16. 透明なコップに吊るした一枚のろ紙。コップの底に浅い水たまりを描き、水が触れるのはろ紙の最下端だけ。黒いインク点は水面よりはっきり上に置き、その点から色が紙を上向きに分かれて伸びる。文字や数値なし。
+",data/batches/2026-12-29-ordinary32-retry/crop-evidence.json,AI生成イラスト
+37922,はくめいはくぼせい,薄明薄暮性,夜明けや夕方の薄暗い時間帯に活動する生き物の性質。,ordinary1229-retry01-word-37922.png,同じ野原で綿尾のウサギが活動する二つの短い風景を一枚に。片側は朝の薄明りの中で草を食べ、もう片側は空に明るさが少し残る日没直後に巣穴から出る。真昼の強い光や真夜中の空にしない。,sheets/ordinary32-retry-1e01c0e6-01.png,4,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+Treat the magenta grid as a locked overlay visible everywhere: keep all four full-length outside edges and all six full-length internal rules as drawn. Adjacent panels never merge. Give every numbered prompt exactly its assigned tile.
+
+1. 透明な二つの皿を並べ、同じような大きさの氷とドライアイスを大人が安全に観察する場面。少し時間がたった姿として、氷には水たまりができ、ドライアイスは固体が小さくなっても液体が残らない。気体を白煙として描かず、触ったり密封したりしない。
+2. 夢の世界を描いた独自の一枚絵。学校の机の引き出しの中から朝の空がのぞき、折り紙の舟が空に向かって静かに浮かぶ。普通の教室とありえない関係を同じ画面に自然に描く。実在作品の構図は用いない。
+3. 簡素な白い花瓶と青い布と黄色い果物を机に置く。その隣の画架に、同じ三つの物が形・位置とも見分けられるように描かれた新しい油彩画を大きく見せる。
+4. 同じ野原で綿尾のウサギが活動する二つの短い風景を一枚に。片側は朝の薄明りの中で草を食べ、もう片側は空に明るさが少し残る日没直後に巣穴から出る。真昼の強い光や真夜中の空にしない。
+5. 学校のお店ごっこの準備で、同じ工作用の部品から決まった分を取り分ける。中央に残りの部品、左右に三つの係の作業に必要な分としてすでに分けておいた小皿を見せる。小皿の隣の未完成の作品が用途を示す。
+6. ある店の方針に意見がある架空の買い物グループが、店先でそろって商品を棚に戻し、財布を閉じて購入を見送る場面。店員に穏やかに理由を伝える一人と、合わせて店を離れる仲間を描く。実在企業・ロゴ・標語・衝突なし。
+7. 同じ机のパソコンを短い二つの時点で。指が電源を入れる時点の暗い画面、その直後に電源ランプが点き、無地の初期画面と小さな待機の円が現れる。商標・特定OSの画面なし。
+8. 架空の町で一紙だけが珍しい新発見の現場を取材し、一面にその現場の絵を大きく載せた新聞を街に出した様子。隣の別の新聞社はまだカメラと空の紙を持って現場へ向かっている。文字や新聞名は描かない。
+9. 手作り劇の二つの短い場面。一方では子どもが得意げに珍しい葉を掲げ、隣では友達が全く同じ大げさなポーズで巨大なキャベツの葉を掲げ、観客が笑う。どちらも独自の場面と衣装。
+10. 南国の木の枝に付くアキーの実を接写する。一つはまだ閉じた赤い洋なし形、隣は赤いさやが自然に三つに開き、つやのある黒い丸い種とその根元の淡色の部分が見える。食べたり調理したりする場面なし。
+11. 緑陰をつくるニレの木の全体を奥に、手前にニレ属を示す枝を大きく置く。ぎざぎざの縁、葉の付け根の左右のずれ、平たい小さな翼のついた実を見せる。
+12. 道沿いに手前から遠くへ並ぶ同じ種類の標を、晴れと霧の前後の絵で比べる。晴れでは奥の標まで輪郭が見え、霧では近くの標だけ見分けられ、奥は白く消える。文字や距離の数字なし。
+13. 同じオコジョを夏と冬の二つの姿で比較。夏は背が茶色で腹側が白く、冬は雪の上で全身が白い。細長い胴と小さな耳を描き、どちらも尾の先だけ黒く見せる。
+14. 窓際にそろえた三つの同じ鉢で植物の育ち方を比べている人。明るさの条件が違う鉢を順に観察して、絵と印のあるノートに記録する。その人の行動と鉢がはっきり見える。
+15. 同量の水を入れた二つの透明なコップに、同じくらいの白い砂糖と明るい細かな砂をそれぞれ入れてかき混ぜた後の比較。砂糖を入れた水には粒が見えず、砂を入れた方は透明な水の底に砂の粒が残る。
+16. 透明なコップに吊るした一枚のろ紙。コップの底に浅い水たまりを描き、水が触れるのはろ紙の最下端だけ。黒いインク点は水面よりはっきり上に置き、その点から色が紙を上向きに分かれて伸びる。文字や数値なし。
+",data/batches/2026-12-29-ordinary32-retry/crop-evidence.json,AI生成イラスト
+68393,わりあて,割当,特定の目的のために取って置かれる分け前。,ordinary1229-retry01-word-68393.png,学校のお店ごっこの準備で、同じ工作用の部品から決まった分を取り分ける。中央に残りの部品、左右に三つの係の作業に必要な分としてすでに分けておいた小皿を見せる。小皿の隣の未完成の作品が用途を示す。,sheets/ordinary32-retry-1e01c0e6-01.png,5,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+Treat the magenta grid as a locked overlay visible everywhere: keep all four full-length outside edges and all six full-length internal rules as drawn. Adjacent panels never merge. Give every numbered prompt exactly its assigned tile.
+
+1. 透明な二つの皿を並べ、同じような大きさの氷とドライアイスを大人が安全に観察する場面。少し時間がたった姿として、氷には水たまりができ、ドライアイスは固体が小さくなっても液体が残らない。気体を白煙として描かず、触ったり密封したりしない。
+2. 夢の世界を描いた独自の一枚絵。学校の机の引き出しの中から朝の空がのぞき、折り紙の舟が空に向かって静かに浮かぶ。普通の教室とありえない関係を同じ画面に自然に描く。実在作品の構図は用いない。
+3. 簡素な白い花瓶と青い布と黄色い果物を机に置く。その隣の画架に、同じ三つの物が形・位置とも見分けられるように描かれた新しい油彩画を大きく見せる。
+4. 同じ野原で綿尾のウサギが活動する二つの短い風景を一枚に。片側は朝の薄明りの中で草を食べ、もう片側は空に明るさが少し残る日没直後に巣穴から出る。真昼の強い光や真夜中の空にしない。
+5. 学校のお店ごっこの準備で、同じ工作用の部品から決まった分を取り分ける。中央に残りの部品、左右に三つの係の作業に必要な分としてすでに分けておいた小皿を見せる。小皿の隣の未完成の作品が用途を示す。
+6. ある店の方針に意見がある架空の買い物グループが、店先でそろって商品を棚に戻し、財布を閉じて購入を見送る場面。店員に穏やかに理由を伝える一人と、合わせて店を離れる仲間を描く。実在企業・ロゴ・標語・衝突なし。
+7. 同じ机のパソコンを短い二つの時点で。指が電源を入れる時点の暗い画面、その直後に電源ランプが点き、無地の初期画面と小さな待機の円が現れる。商標・特定OSの画面なし。
+8. 架空の町で一紙だけが珍しい新発見の現場を取材し、一面にその現場の絵を大きく載せた新聞を街に出した様子。隣の別の新聞社はまだカメラと空の紙を持って現場へ向かっている。文字や新聞名は描かない。
+9. 手作り劇の二つの短い場面。一方では子どもが得意げに珍しい葉を掲げ、隣では友達が全く同じ大げさなポーズで巨大なキャベツの葉を掲げ、観客が笑う。どちらも独自の場面と衣装。
+10. 南国の木の枝に付くアキーの実を接写する。一つはまだ閉じた赤い洋なし形、隣は赤いさやが自然に三つに開き、つやのある黒い丸い種とその根元の淡色の部分が見える。食べたり調理したりする場面なし。
+11. 緑陰をつくるニレの木の全体を奥に、手前にニレ属を示す枝を大きく置く。ぎざぎざの縁、葉の付け根の左右のずれ、平たい小さな翼のついた実を見せる。
+12. 道沿いに手前から遠くへ並ぶ同じ種類の標を、晴れと霧の前後の絵で比べる。晴れでは奥の標まで輪郭が見え、霧では近くの標だけ見分けられ、奥は白く消える。文字や距離の数字なし。
+13. 同じオコジョを夏と冬の二つの姿で比較。夏は背が茶色で腹側が白く、冬は雪の上で全身が白い。細長い胴と小さな耳を描き、どちらも尾の先だけ黒く見せる。
+14. 窓際にそろえた三つの同じ鉢で植物の育ち方を比べている人。明るさの条件が違う鉢を順に観察して、絵と印のあるノートに記録する。その人の行動と鉢がはっきり見える。
+15. 同量の水を入れた二つの透明なコップに、同じくらいの白い砂糖と明るい細かな砂をそれぞれ入れてかき混ぜた後の比較。砂糖を入れた水には粒が見えず、砂を入れた方は透明な水の底に砂の粒が残る。
+16. 透明なコップに吊るした一枚のろ紙。コップの底に浅い水たまりを描き、水が触れるのはろ紙の最下端だけ。黒いインク点は水面よりはっきり上に置き、その点から色が紙を上向きに分かれて伸びる。文字や数値なし。
+",data/batches/2026-12-29-ordinary32-retry/crop-evidence.json,AI生成イラスト
+69092,きどう,起動,運転を開始する行為。,ordinary1229-retry01-word-69092.png,同じ机のパソコンを短い二つの時点で。指が電源を入れる時点の暗い画面、その直後に電源ランプが点き、無地の初期画面と小さな待機の円が現れる。商標・特定OSの画面なし。,sheets/ordinary32-retry-1e01c0e6-01.png,7,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+Treat the magenta grid as a locked overlay visible everywhere: keep all four full-length outside edges and all six full-length internal rules as drawn. Adjacent panels never merge. Give every numbered prompt exactly its assigned tile.
+
+1. 透明な二つの皿を並べ、同じような大きさの氷とドライアイスを大人が安全に観察する場面。少し時間がたった姿として、氷には水たまりができ、ドライアイスは固体が小さくなっても液体が残らない。気体を白煙として描かず、触ったり密封したりしない。
+2. 夢の世界を描いた独自の一枚絵。学校の机の引き出しの中から朝の空がのぞき、折り紙の舟が空に向かって静かに浮かぶ。普通の教室とありえない関係を同じ画面に自然に描く。実在作品の構図は用いない。
+3. 簡素な白い花瓶と青い布と黄色い果物を机に置く。その隣の画架に、同じ三つの物が形・位置とも見分けられるように描かれた新しい油彩画を大きく見せる。
+4. 同じ野原で綿尾のウサギが活動する二つの短い風景を一枚に。片側は朝の薄明りの中で草を食べ、もう片側は空に明るさが少し残る日没直後に巣穴から出る。真昼の強い光や真夜中の空にしない。
+5. 学校のお店ごっこの準備で、同じ工作用の部品から決まった分を取り分ける。中央に残りの部品、左右に三つの係の作業に必要な分としてすでに分けておいた小皿を見せる。小皿の隣の未完成の作品が用途を示す。
+6. ある店の方針に意見がある架空の買い物グループが、店先でそろって商品を棚に戻し、財布を閉じて購入を見送る場面。店員に穏やかに理由を伝える一人と、合わせて店を離れる仲間を描く。実在企業・ロゴ・標語・衝突なし。
+7. 同じ机のパソコンを短い二つの時点で。指が電源を入れる時点の暗い画面、その直後に電源ランプが点き、無地の初期画面と小さな待機の円が現れる。商標・特定OSの画面なし。
+8. 架空の町で一紙だけが珍しい新発見の現場を取材し、一面にその現場の絵を大きく載せた新聞を街に出した様子。隣の別の新聞社はまだカメラと空の紙を持って現場へ向かっている。文字や新聞名は描かない。
+9. 手作り劇の二つの短い場面。一方では子どもが得意げに珍しい葉を掲げ、隣では友達が全く同じ大げさなポーズで巨大なキャベツの葉を掲げ、観客が笑う。どちらも独自の場面と衣装。
+10. 南国の木の枝に付くアキーの実を接写する。一つはまだ閉じた赤い洋なし形、隣は赤いさやが自然に三つに開き、つやのある黒い丸い種とその根元の淡色の部分が見える。食べたり調理したりする場面なし。
+11. 緑陰をつくるニレの木の全体を奥に、手前にニレ属を示す枝を大きく置く。ぎざぎざの縁、葉の付け根の左右のずれ、平たい小さな翼のついた実を見せる。
+12. 道沿いに手前から遠くへ並ぶ同じ種類の標を、晴れと霧の前後の絵で比べる。晴れでは奥の標まで輪郭が見え、霧では近くの標だけ見分けられ、奥は白く消える。文字や距離の数字なし。
+13. 同じオコジョを夏と冬の二つの姿で比較。夏は背が茶色で腹側が白く、冬は雪の上で全身が白い。細長い胴と小さな耳を描き、どちらも尾の先だけ黒く見せる。
+14. 窓際にそろえた三つの同じ鉢で植物の育ち方を比べている人。明るさの条件が違う鉢を順に観察して、絵と印のあるノートに記録する。その人の行動と鉢がはっきり見える。
+15. 同量の水を入れた二つの透明なコップに、同じくらいの白い砂糖と明るい細かな砂をそれぞれ入れてかき混ぜた後の比較。砂糖を入れた水には粒が見えず、砂を入れた方は透明な水の底に砂の粒が残る。
+16. 透明なコップに吊るした一枚のろ紙。コップの底に浅い水たまりを描き、水が触れるのはろ紙の最下端だけ。黒いインク点は水面よりはっきり上に置き、その点から色が紙を上向きに分かれて伸びる。文字や数値なし。
+",data/batches/2026-12-29-ordinary32-retry/crop-evidence.json,AI生成イラスト
+70380,すくーぷ,スクープ,1つの報道機関によって最初に報道されるニュース記事。,ordinary1229-retry01-word-70380.png,架空の町で一紙だけが珍しい新発見の現場を取材し、一面にその現場の絵を大きく載せた新聞を街に出した様子。隣の別の新聞社はまだカメラと空の紙を持って現場へ向かっている。文字や新聞名は描かない。,sheets/ordinary32-retry-1e01c0e6-01.png,8,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+Treat the magenta grid as a locked overlay visible everywhere: keep all four full-length outside edges and all six full-length internal rules as drawn. Adjacent panels never merge. Give every numbered prompt exactly its assigned tile.
+
+1. 透明な二つの皿を並べ、同じような大きさの氷とドライアイスを大人が安全に観察する場面。少し時間がたった姿として、氷には水たまりができ、ドライアイスは固体が小さくなっても液体が残らない。気体を白煙として描かず、触ったり密封したりしない。
+2. 夢の世界を描いた独自の一枚絵。学校の机の引き出しの中から朝の空がのぞき、折り紙の舟が空に向かって静かに浮かぶ。普通の教室とありえない関係を同じ画面に自然に描く。実在作品の構図は用いない。
+3. 簡素な白い花瓶と青い布と黄色い果物を机に置く。その隣の画架に、同じ三つの物が形・位置とも見分けられるように描かれた新しい油彩画を大きく見せる。
+4. 同じ野原で綿尾のウサギが活動する二つの短い風景を一枚に。片側は朝の薄明りの中で草を食べ、もう片側は空に明るさが少し残る日没直後に巣穴から出る。真昼の強い光や真夜中の空にしない。
+5. 学校のお店ごっこの準備で、同じ工作用の部品から決まった分を取り分ける。中央に残りの部品、左右に三つの係の作業に必要な分としてすでに分けておいた小皿を見せる。小皿の隣の未完成の作品が用途を示す。
+6. ある店の方針に意見がある架空の買い物グループが、店先でそろって商品を棚に戻し、財布を閉じて購入を見送る場面。店員に穏やかに理由を伝える一人と、合わせて店を離れる仲間を描く。実在企業・ロゴ・標語・衝突なし。
+7. 同じ机のパソコンを短い二つの時点で。指が電源を入れる時点の暗い画面、その直後に電源ランプが点き、無地の初期画面と小さな待機の円が現れる。商標・特定OSの画面なし。
+8. 架空の町で一紙だけが珍しい新発見の現場を取材し、一面にその現場の絵を大きく載せた新聞を街に出した様子。隣の別の新聞社はまだカメラと空の紙を持って現場へ向かっている。文字や新聞名は描かない。
+9. 手作り劇の二つの短い場面。一方では子どもが得意げに珍しい葉を掲げ、隣では友達が全く同じ大げさなポーズで巨大なキャベツの葉を掲げ、観客が笑う。どちらも独自の場面と衣装。
+10. 南国の木の枝に付くアキーの実を接写する。一つはまだ閉じた赤い洋なし形、隣は赤いさやが自然に三つに開き、つやのある黒い丸い種とその根元の淡色の部分が見える。食べたり調理したりする場面なし。
+11. 緑陰をつくるニレの木の全体を奥に、手前にニレ属を示す枝を大きく置く。ぎざぎざの縁、葉の付け根の左右のずれ、平たい小さな翼のついた実を見せる。
+12. 道沿いに手前から遠くへ並ぶ同じ種類の標を、晴れと霧の前後の絵で比べる。晴れでは奥の標まで輪郭が見え、霧では近くの標だけ見分けられ、奥は白く消える。文字や距離の数字なし。
+13. 同じオコジョを夏と冬の二つの姿で比較。夏は背が茶色で腹側が白く、冬は雪の上で全身が白い。細長い胴と小さな耳を描き、どちらも尾の先だけ黒く見せる。
+14. 窓際にそろえた三つの同じ鉢で植物の育ち方を比べている人。明るさの条件が違う鉢を順に観察して、絵と印のあるノートに記録する。その人の行動と鉢がはっきり見える。
+15. 同量の水を入れた二つの透明なコップに、同じくらいの白い砂糖と明るい細かな砂をそれぞれ入れてかき混ぜた後の比較。砂糖を入れた水には粒が見えず、砂を入れた方は透明な水の底に砂の粒が残る。
+16. 透明なコップに吊るした一枚のろ紙。コップの底に浅い水たまりを描き、水が触れるのはろ紙の最下端だけ。黒いインク点は水面よりはっきり上に置き、その点から色が紙を上向きに分かれて伸びる。文字や数値なし。
+",data/batches/2026-12-29-ordinary32-retry/crop-evidence.json,AI生成イラスト
+71655,ぱろでぃー,パロディー,ユーモラスな、または風刺的なまね。,ordinary1229-retry01-word-71655.png,手作り劇の二つの短い場面。一方では子どもが得意げに珍しい葉を掲げ、隣では友達が全く同じ大げさなポーズで巨大なキャベツの葉を掲げ、観客が笑う。どちらも独自の場面と衣装。,sheets/ordinary32-retry-1e01c0e6-01.png,9,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+Treat the magenta grid as a locked overlay visible everywhere: keep all four full-length outside edges and all six full-length internal rules as drawn. Adjacent panels never merge. Give every numbered prompt exactly its assigned tile.
+
+1. 透明な二つの皿を並べ、同じような大きさの氷とドライアイスを大人が安全に観察する場面。少し時間がたった姿として、氷には水たまりができ、ドライアイスは固体が小さくなっても液体が残らない。気体を白煙として描かず、触ったり密封したりしない。
+2. 夢の世界を描いた独自の一枚絵。学校の机の引き出しの中から朝の空がのぞき、折り紙の舟が空に向かって静かに浮かぶ。普通の教室とありえない関係を同じ画面に自然に描く。実在作品の構図は用いない。
+3. 簡素な白い花瓶と青い布と黄色い果物を机に置く。その隣の画架に、同じ三つの物が形・位置とも見分けられるように描かれた新しい油彩画を大きく見せる。
+4. 同じ野原で綿尾のウサギが活動する二つの短い風景を一枚に。片側は朝の薄明りの中で草を食べ、もう片側は空に明るさが少し残る日没直後に巣穴から出る。真昼の強い光や真夜中の空にしない。
+5. 学校のお店ごっこの準備で、同じ工作用の部品から決まった分を取り分ける。中央に残りの部品、左右に三つの係の作業に必要な分としてすでに分けておいた小皿を見せる。小皿の隣の未完成の作品が用途を示す。
+6. ある店の方針に意見がある架空の買い物グループが、店先でそろって商品を棚に戻し、財布を閉じて購入を見送る場面。店員に穏やかに理由を伝える一人と、合わせて店を離れる仲間を描く。実在企業・ロゴ・標語・衝突なし。
+7. 同じ机のパソコンを短い二つの時点で。指が電源を入れる時点の暗い画面、その直後に電源ランプが点き、無地の初期画面と小さな待機の円が現れる。商標・特定OSの画面なし。
+8. 架空の町で一紙だけが珍しい新発見の現場を取材し、一面にその現場の絵を大きく載せた新聞を街に出した様子。隣の別の新聞社はまだカメラと空の紙を持って現場へ向かっている。文字や新聞名は描かない。
+9. 手作り劇の二つの短い場面。一方では子どもが得意げに珍しい葉を掲げ、隣では友達が全く同じ大げさなポーズで巨大なキャベツの葉を掲げ、観客が笑う。どちらも独自の場面と衣装。
+10. 南国の木の枝に付くアキーの実を接写する。一つはまだ閉じた赤い洋なし形、隣は赤いさやが自然に三つに開き、つやのある黒い丸い種とその根元の淡色の部分が見える。食べたり調理したりする場面なし。
+11. 緑陰をつくるニレの木の全体を奥に、手前にニレ属を示す枝を大きく置く。ぎざぎざの縁、葉の付け根の左右のずれ、平たい小さな翼のついた実を見せる。
+12. 道沿いに手前から遠くへ並ぶ同じ種類の標を、晴れと霧の前後の絵で比べる。晴れでは奥の標まで輪郭が見え、霧では近くの標だけ見分けられ、奥は白く消える。文字や距離の数字なし。
+13. 同じオコジョを夏と冬の二つの姿で比較。夏は背が茶色で腹側が白く、冬は雪の上で全身が白い。細長い胴と小さな耳を描き、どちらも尾の先だけ黒く見せる。
+14. 窓際にそろえた三つの同じ鉢で植物の育ち方を比べている人。明るさの条件が違う鉢を順に観察して、絵と印のあるノートに記録する。その人の行動と鉢がはっきり見える。
+15. 同量の水を入れた二つの透明なコップに、同じくらいの白い砂糖と明るい細かな砂をそれぞれ入れてかき混ぜた後の比較。砂糖を入れた水には粒が見えず、砂を入れた方は透明な水の底に砂の粒が残る。
+16. 透明なコップに吊るした一枚のろ紙。コップの底に浅い水たまりを描き、水が触れるのはろ紙の最下端だけ。黒いインク点は水面よりはっきり上に置き、その点から色が紙を上向きに分かれて伸びる。文字や数値なし。
+",data/batches/2026-12-29-ordinary32-retry/crop-evidence.json,AI生成イラスト
+74187,あきー,アキー,有毒な種を持つ赤い洋ナシ形の熱帯果実; 熟していない、または、熟れすぎると、果肉は有毒である。,ordinary1229-retry01-word-74187.png,南国の木の枝に付くアキーの実を接写する。一つはまだ閉じた赤い洋なし形、隣は赤いさやが自然に三つに開き、つやのある黒い丸い種とその根元の淡色の部分が見える。食べたり調理したりする場面なし。,sheets/ordinary32-retry-1e01c0e6-01.png,10,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+Treat the magenta grid as a locked overlay visible everywhere: keep all four full-length outside edges and all six full-length internal rules as drawn. Adjacent panels never merge. Give every numbered prompt exactly its assigned tile.
+
+1. 透明な二つの皿を並べ、同じような大きさの氷とドライアイスを大人が安全に観察する場面。少し時間がたった姿として、氷には水たまりができ、ドライアイスは固体が小さくなっても液体が残らない。気体を白煙として描かず、触ったり密封したりしない。
+2. 夢の世界を描いた独自の一枚絵。学校の机の引き出しの中から朝の空がのぞき、折り紙の舟が空に向かって静かに浮かぶ。普通の教室とありえない関係を同じ画面に自然に描く。実在作品の構図は用いない。
+3. 簡素な白い花瓶と青い布と黄色い果物を机に置く。その隣の画架に、同じ三つの物が形・位置とも見分けられるように描かれた新しい油彩画を大きく見せる。
+4. 同じ野原で綿尾のウサギが活動する二つの短い風景を一枚に。片側は朝の薄明りの中で草を食べ、もう片側は空に明るさが少し残る日没直後に巣穴から出る。真昼の強い光や真夜中の空にしない。
+5. 学校のお店ごっこの準備で、同じ工作用の部品から決まった分を取り分ける。中央に残りの部品、左右に三つの係の作業に必要な分としてすでに分けておいた小皿を見せる。小皿の隣の未完成の作品が用途を示す。
+6. ある店の方針に意見がある架空の買い物グループが、店先でそろって商品を棚に戻し、財布を閉じて購入を見送る場面。店員に穏やかに理由を伝える一人と、合わせて店を離れる仲間を描く。実在企業・ロゴ・標語・衝突なし。
+7. 同じ机のパソコンを短い二つの時点で。指が電源を入れる時点の暗い画面、その直後に電源ランプが点き、無地の初期画面と小さな待機の円が現れる。商標・特定OSの画面なし。
+8. 架空の町で一紙だけが珍しい新発見の現場を取材し、一面にその現場の絵を大きく載せた新聞を街に出した様子。隣の別の新聞社はまだカメラと空の紙を持って現場へ向かっている。文字や新聞名は描かない。
+9. 手作り劇の二つの短い場面。一方では子どもが得意げに珍しい葉を掲げ、隣では友達が全く同じ大げさなポーズで巨大なキャベツの葉を掲げ、観客が笑う。どちらも独自の場面と衣装。
+10. 南国の木の枝に付くアキーの実を接写する。一つはまだ閉じた赤い洋なし形、隣は赤いさやが自然に三つに開き、つやのある黒い丸い種とその根元の淡色の部分が見える。食べたり調理したりする場面なし。
+11. 緑陰をつくるニレの木の全体を奥に、手前にニレ属を示す枝を大きく置く。ぎざぎざの縁、葉の付け根の左右のずれ、平たい小さな翼のついた実を見せる。
+12. 道沿いに手前から遠くへ並ぶ同じ種類の標を、晴れと霧の前後の絵で比べる。晴れでは奥の標まで輪郭が見え、霧では近くの標だけ見分けられ、奥は白く消える。文字や距離の数字なし。
+13. 同じオコジョを夏と冬の二つの姿で比較。夏は背が茶色で腹側が白く、冬は雪の上で全身が白い。細長い胴と小さな耳を描き、どちらも尾の先だけ黒く見せる。
+14. 窓際にそろえた三つの同じ鉢で植物の育ち方を比べている人。明るさの条件が違う鉢を順に観察して、絵と印のあるノートに記録する。その人の行動と鉢がはっきり見える。
+15. 同量の水を入れた二つの透明なコップに、同じくらいの白い砂糖と明るい細かな砂をそれぞれ入れてかき混ぜた後の比較。砂糖を入れた水には粒が見えず、砂を入れた方は透明な水の底に砂の粒が残る。
+16. 透明なコップに吊るした一枚のろ紙。コップの底に浅い水たまりを描き、水が触れるのはろ紙の最下端だけ。黒いインク点は水面よりはっきり上に置き、その点から色が紙を上向きに分かれて伸びる。文字や数値なし。
+",data/batches/2026-12-29-ordinary32-retry/crop-evidence.json,AI生成イラスト
+74326,えるむ,エルム,ニレ属の様々な木の総称：重要な材木あるいは緑陰樹。,ordinary1229-retry01-word-74326.png,緑陰をつくるニレの木の全体を奥に、手前にニレ属を示す枝を大きく置く。ぎざぎざの縁、葉の付け根の左右のずれ、平たい小さな翼のついた実を見せる。,sheets/ordinary32-retry-1e01c0e6-01.png,11,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+Treat the magenta grid as a locked overlay visible everywhere: keep all four full-length outside edges and all six full-length internal rules as drawn. Adjacent panels never merge. Give every numbered prompt exactly its assigned tile.
+
+1. 透明な二つの皿を並べ、同じような大きさの氷とドライアイスを大人が安全に観察する場面。少し時間がたった姿として、氷には水たまりができ、ドライアイスは固体が小さくなっても液体が残らない。気体を白煙として描かず、触ったり密封したりしない。
+2. 夢の世界を描いた独自の一枚絵。学校の机の引き出しの中から朝の空がのぞき、折り紙の舟が空に向かって静かに浮かぶ。普通の教室とありえない関係を同じ画面に自然に描く。実在作品の構図は用いない。
+3. 簡素な白い花瓶と青い布と黄色い果物を机に置く。その隣の画架に、同じ三つの物が形・位置とも見分けられるように描かれた新しい油彩画を大きく見せる。
+4. 同じ野原で綿尾のウサギが活動する二つの短い風景を一枚に。片側は朝の薄明りの中で草を食べ、もう片側は空に明るさが少し残る日没直後に巣穴から出る。真昼の強い光や真夜中の空にしない。
+5. 学校のお店ごっこの準備で、同じ工作用の部品から決まった分を取り分ける。中央に残りの部品、左右に三つの係の作業に必要な分としてすでに分けておいた小皿を見せる。小皿の隣の未完成の作品が用途を示す。
+6. ある店の方針に意見がある架空の買い物グループが、店先でそろって商品を棚に戻し、財布を閉じて購入を見送る場面。店員に穏やかに理由を伝える一人と、合わせて店を離れる仲間を描く。実在企業・ロゴ・標語・衝突なし。
+7. 同じ机のパソコンを短い二つの時点で。指が電源を入れる時点の暗い画面、その直後に電源ランプが点き、無地の初期画面と小さな待機の円が現れる。商標・特定OSの画面なし。
+8. 架空の町で一紙だけが珍しい新発見の現場を取材し、一面にその現場の絵を大きく載せた新聞を街に出した様子。隣の別の新聞社はまだカメラと空の紙を持って現場へ向かっている。文字や新聞名は描かない。
+9. 手作り劇の二つの短い場面。一方では子どもが得意げに珍しい葉を掲げ、隣では友達が全く同じ大げさなポーズで巨大なキャベツの葉を掲げ、観客が笑う。どちらも独自の場面と衣装。
+10. 南国の木の枝に付くアキーの実を接写する。一つはまだ閉じた赤い洋なし形、隣は赤いさやが自然に三つに開き、つやのある黒い丸い種とその根元の淡色の部分が見える。食べたり調理したりする場面なし。
+11. 緑陰をつくるニレの木の全体を奥に、手前にニレ属を示す枝を大きく置く。ぎざぎざの縁、葉の付け根の左右のずれ、平たい小さな翼のついた実を見せる。
+12. 道沿いに手前から遠くへ並ぶ同じ種類の標を、晴れと霧の前後の絵で比べる。晴れでは奥の標まで輪郭が見え、霧では近くの標だけ見分けられ、奥は白く消える。文字や距離の数字なし。
+13. 同じオコジョを夏と冬の二つの姿で比較。夏は背が茶色で腹側が白く、冬は雪の上で全身が白い。細長い胴と小さな耳を描き、どちらも尾の先だけ黒く見せる。
+14. 窓際にそろえた三つの同じ鉢で植物の育ち方を比べている人。明るさの条件が違う鉢を順に観察して、絵と印のあるノートに記録する。その人の行動と鉢がはっきり見える。
+15. 同量の水を入れた二つの透明なコップに、同じくらいの白い砂糖と明るい細かな砂をそれぞれ入れてかき混ぜた後の比較。砂糖を入れた水には粒が見えず、砂を入れた方は透明な水の底に砂の粒が残る。
+16. 透明なコップに吊るした一枚のろ紙。コップの底に浅い水たまりを描き、水が触れるのはろ紙の最下端だけ。黒いインク点は水面よりはっきり上に置き、その点から色が紙を上向きに分かれて伸びる。文字や数値なし。
+",data/batches/2026-12-29-ordinary32-retry/crop-evidence.json,AI生成イラスト
+74915,してい,視程,空気中で物を見分けられる距離。,ordinary1229-retry01-word-74915.png,道沿いに手前から遠くへ並ぶ同じ種類の標を、晴れと霧の前後の絵で比べる。晴れでは奥の標まで輪郭が見え、霧では近くの標だけ見分けられ、奥は白く消える。文字や距離の数字なし。,sheets/ordinary32-retry-1e01c0e6-01.png,12,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+Treat the magenta grid as a locked overlay visible everywhere: keep all four full-length outside edges and all six full-length internal rules as drawn. Adjacent panels never merge. Give every numbered prompt exactly its assigned tile.
+
+1. 透明な二つの皿を並べ、同じような大きさの氷とドライアイスを大人が安全に観察する場面。少し時間がたった姿として、氷には水たまりができ、ドライアイスは固体が小さくなっても液体が残らない。気体を白煙として描かず、触ったり密封したりしない。
+2. 夢の世界を描いた独自の一枚絵。学校の机の引き出しの中から朝の空がのぞき、折り紙の舟が空に向かって静かに浮かぶ。普通の教室とありえない関係を同じ画面に自然に描く。実在作品の構図は用いない。
+3. 簡素な白い花瓶と青い布と黄色い果物を机に置く。その隣の画架に、同じ三つの物が形・位置とも見分けられるように描かれた新しい油彩画を大きく見せる。
+4. 同じ野原で綿尾のウサギが活動する二つの短い風景を一枚に。片側は朝の薄明りの中で草を食べ、もう片側は空に明るさが少し残る日没直後に巣穴から出る。真昼の強い光や真夜中の空にしない。
+5. 学校のお店ごっこの準備で、同じ工作用の部品から決まった分を取り分ける。中央に残りの部品、左右に三つの係の作業に必要な分としてすでに分けておいた小皿を見せる。小皿の隣の未完成の作品が用途を示す。
+6. ある店の方針に意見がある架空の買い物グループが、店先でそろって商品を棚に戻し、財布を閉じて購入を見送る場面。店員に穏やかに理由を伝える一人と、合わせて店を離れる仲間を描く。実在企業・ロゴ・標語・衝突なし。
+7. 同じ机のパソコンを短い二つの時点で。指が電源を入れる時点の暗い画面、その直後に電源ランプが点き、無地の初期画面と小さな待機の円が現れる。商標・特定OSの画面なし。
+8. 架空の町で一紙だけが珍しい新発見の現場を取材し、一面にその現場の絵を大きく載せた新聞を街に出した様子。隣の別の新聞社はまだカメラと空の紙を持って現場へ向かっている。文字や新聞名は描かない。
+9. 手作り劇の二つの短い場面。一方では子どもが得意げに珍しい葉を掲げ、隣では友達が全く同じ大げさなポーズで巨大なキャベツの葉を掲げ、観客が笑う。どちらも独自の場面と衣装。
+10. 南国の木の枝に付くアキーの実を接写する。一つはまだ閉じた赤い洋なし形、隣は赤いさやが自然に三つに開き、つやのある黒い丸い種とその根元の淡色の部分が見える。食べたり調理したりする場面なし。
+11. 緑陰をつくるニレの木の全体を奥に、手前にニレ属を示す枝を大きく置く。ぎざぎざの縁、葉の付け根の左右のずれ、平たい小さな翼のついた実を見せる。
+12. 道沿いに手前から遠くへ並ぶ同じ種類の標を、晴れと霧の前後の絵で比べる。晴れでは奥の標まで輪郭が見え、霧では近くの標だけ見分けられ、奥は白く消える。文字や距離の数字なし。
+13. 同じオコジョを夏と冬の二つの姿で比較。夏は背が茶色で腹側が白く、冬は雪の上で全身が白い。細長い胴と小さな耳を描き、どちらも尾の先だけ黒く見せる。
+14. 窓際にそろえた三つの同じ鉢で植物の育ち方を比べている人。明るさの条件が違う鉢を順に観察して、絵と印のあるノートに記録する。その人の行動と鉢がはっきり見える。
+15. 同量の水を入れた二つの透明なコップに、同じくらいの白い砂糖と明るい細かな砂をそれぞれ入れてかき混ぜた後の比較。砂糖を入れた水には粒が見えず、砂を入れた方は透明な水の底に砂の粒が残る。
+16. 透明なコップに吊るした一枚のろ紙。コップの底に浅い水たまりを描き、水が触れるのはろ紙の最下端だけ。黒いインク点は水面よりはっきり上に置き、その点から色が紙を上向きに分かれて伸びる。文字や数値なし。
+",data/batches/2026-12-29-ordinary32-retry/crop-evidence.json,AI生成イラスト
+76395,おこじょ,オコジョ,冬は白い毛に変わる、北半球のイタチ科。,ordinary1229-retry01-word-76395.png,同じオコジョを夏と冬の二つの姿で比較。夏は背が茶色で腹側が白く、冬は雪の上で全身が白い。細長い胴と小さな耳を描き、どちらも尾の先だけ黒く見せる。,sheets/ordinary32-retry-1e01c0e6-01.png,13,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+Treat the magenta grid as a locked overlay visible everywhere: keep all four full-length outside edges and all six full-length internal rules as drawn. Adjacent panels never merge. Give every numbered prompt exactly its assigned tile.
+
+1. 透明な二つの皿を並べ、同じような大きさの氷とドライアイスを大人が安全に観察する場面。少し時間がたった姿として、氷には水たまりができ、ドライアイスは固体が小さくなっても液体が残らない。気体を白煙として描かず、触ったり密封したりしない。
+2. 夢の世界を描いた独自の一枚絵。学校の机の引き出しの中から朝の空がのぞき、折り紙の舟が空に向かって静かに浮かぶ。普通の教室とありえない関係を同じ画面に自然に描く。実在作品の構図は用いない。
+3. 簡素な白い花瓶と青い布と黄色い果物を机に置く。その隣の画架に、同じ三つの物が形・位置とも見分けられるように描かれた新しい油彩画を大きく見せる。
+4. 同じ野原で綿尾のウサギが活動する二つの短い風景を一枚に。片側は朝の薄明りの中で草を食べ、もう片側は空に明るさが少し残る日没直後に巣穴から出る。真昼の強い光や真夜中の空にしない。
+5. 学校のお店ごっこの準備で、同じ工作用の部品から決まった分を取り分ける。中央に残りの部品、左右に三つの係の作業に必要な分としてすでに分けておいた小皿を見せる。小皿の隣の未完成の作品が用途を示す。
+6. ある店の方針に意見がある架空の買い物グループが、店先でそろって商品を棚に戻し、財布を閉じて購入を見送る場面。店員に穏やかに理由を伝える一人と、合わせて店を離れる仲間を描く。実在企業・ロゴ・標語・衝突なし。
+7. 同じ机のパソコンを短い二つの時点で。指が電源を入れる時点の暗い画面、その直後に電源ランプが点き、無地の初期画面と小さな待機の円が現れる。商標・特定OSの画面なし。
+8. 架空の町で一紙だけが珍しい新発見の現場を取材し、一面にその現場の絵を大きく載せた新聞を街に出した様子。隣の別の新聞社はまだカメラと空の紙を持って現場へ向かっている。文字や新聞名は描かない。
+9. 手作り劇の二つの短い場面。一方では子どもが得意げに珍しい葉を掲げ、隣では友達が全く同じ大げさなポーズで巨大なキャベツの葉を掲げ、観客が笑う。どちらも独自の場面と衣装。
+10. 南国の木の枝に付くアキーの実を接写する。一つはまだ閉じた赤い洋なし形、隣は赤いさやが自然に三つに開き、つやのある黒い丸い種とその根元の淡色の部分が見える。食べたり調理したりする場面なし。
+11. 緑陰をつくるニレの木の全体を奥に、手前にニレ属を示す枝を大きく置く。ぎざぎざの縁、葉の付け根の左右のずれ、平たい小さな翼のついた実を見せる。
+12. 道沿いに手前から遠くへ並ぶ同じ種類の標を、晴れと霧の前後の絵で比べる。晴れでは奥の標まで輪郭が見え、霧では近くの標だけ見分けられ、奥は白く消える。文字や距離の数字なし。
+13. 同じオコジョを夏と冬の二つの姿で比較。夏は背が茶色で腹側が白く、冬は雪の上で全身が白い。細長い胴と小さな耳を描き、どちらも尾の先だけ黒く見せる。
+14. 窓際にそろえた三つの同じ鉢で植物の育ち方を比べている人。明るさの条件が違う鉢を順に観察して、絵と印のあるノートに記録する。その人の行動と鉢がはっきり見える。
+15. 同量の水を入れた二つの透明なコップに、同じくらいの白い砂糖と明るい細かな砂をそれぞれ入れてかき混ぜた後の比較。砂糖を入れた水には粒が見えず、砂を入れた方は透明な水の底に砂の粒が残る。
+16. 透明なコップに吊るした一枚のろ紙。コップの底に浅い水たまりを描き、水が触れるのはろ紙の最下端だけ。黒いインク点は水面よりはっきり上に置き、その点から色が紙を上向きに分かれて伸びる。文字や数値なし。
+",data/batches/2026-12-29-ordinary32-retry/crop-evidence.json,AI生成イラスト
+83077,じっけんしゃ,実験者,実験を行う研究者。,ordinary1229-retry01-word-83077.png,窓際にそろえた三つの同じ鉢で植物の育ち方を比べている人。明るさの条件が違う鉢を順に観察して、絵と印のあるノートに記録する。その人の行動と鉢がはっきり見える。,sheets/ordinary32-retry-1e01c0e6-01.png,14,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+Treat the magenta grid as a locked overlay visible everywhere: keep all four full-length outside edges and all six full-length internal rules as drawn. Adjacent panels never merge. Give every numbered prompt exactly its assigned tile.
+
+1. 透明な二つの皿を並べ、同じような大きさの氷とドライアイスを大人が安全に観察する場面。少し時間がたった姿として、氷には水たまりができ、ドライアイスは固体が小さくなっても液体が残らない。気体を白煙として描かず、触ったり密封したりしない。
+2. 夢の世界を描いた独自の一枚絵。学校の机の引き出しの中から朝の空がのぞき、折り紙の舟が空に向かって静かに浮かぶ。普通の教室とありえない関係を同じ画面に自然に描く。実在作品の構図は用いない。
+3. 簡素な白い花瓶と青い布と黄色い果物を机に置く。その隣の画架に、同じ三つの物が形・位置とも見分けられるように描かれた新しい油彩画を大きく見せる。
+4. 同じ野原で綿尾のウサギが活動する二つの短い風景を一枚に。片側は朝の薄明りの中で草を食べ、もう片側は空に明るさが少し残る日没直後に巣穴から出る。真昼の強い光や真夜中の空にしない。
+5. 学校のお店ごっこの準備で、同じ工作用の部品から決まった分を取り分ける。中央に残りの部品、左右に三つの係の作業に必要な分としてすでに分けておいた小皿を見せる。小皿の隣の未完成の作品が用途を示す。
+6. ある店の方針に意見がある架空の買い物グループが、店先でそろって商品を棚に戻し、財布を閉じて購入を見送る場面。店員に穏やかに理由を伝える一人と、合わせて店を離れる仲間を描く。実在企業・ロゴ・標語・衝突なし。
+7. 同じ机のパソコンを短い二つの時点で。指が電源を入れる時点の暗い画面、その直後に電源ランプが点き、無地の初期画面と小さな待機の円が現れる。商標・特定OSの画面なし。
+8. 架空の町で一紙だけが珍しい新発見の現場を取材し、一面にその現場の絵を大きく載せた新聞を街に出した様子。隣の別の新聞社はまだカメラと空の紙を持って現場へ向かっている。文字や新聞名は描かない。
+9. 手作り劇の二つの短い場面。一方では子どもが得意げに珍しい葉を掲げ、隣では友達が全く同じ大げさなポーズで巨大なキャベツの葉を掲げ、観客が笑う。どちらも独自の場面と衣装。
+10. 南国の木の枝に付くアキーの実を接写する。一つはまだ閉じた赤い洋なし形、隣は赤いさやが自然に三つに開き、つやのある黒い丸い種とその根元の淡色の部分が見える。食べたり調理したりする場面なし。
+11. 緑陰をつくるニレの木の全体を奥に、手前にニレ属を示す枝を大きく置く。ぎざぎざの縁、葉の付け根の左右のずれ、平たい小さな翼のついた実を見せる。
+12. 道沿いに手前から遠くへ並ぶ同じ種類の標を、晴れと霧の前後の絵で比べる。晴れでは奥の標まで輪郭が見え、霧では近くの標だけ見分けられ、奥は白く消える。文字や距離の数字なし。
+13. 同じオコジョを夏と冬の二つの姿で比較。夏は背が茶色で腹側が白く、冬は雪の上で全身が白い。細長い胴と小さな耳を描き、どちらも尾の先だけ黒く見せる。
+14. 窓際にそろえた三つの同じ鉢で植物の育ち方を比べている人。明るさの条件が違う鉢を順に観察して、絵と印のあるノートに記録する。その人の行動と鉢がはっきり見える。
+15. 同量の水を入れた二つの透明なコップに、同じくらいの白い砂糖と明るい細かな砂をそれぞれ入れてかき混ぜた後の比較。砂糖を入れた水には粒が見えず、砂を入れた方は透明な水の底に砂の粒が残る。
+16. 透明なコップに吊るした一枚のろ紙。コップの底に浅い水たまりを描き、水が触れるのはろ紙の最下端だけ。黒いインク点は水面よりはっきり上に置き、その点から色が紙を上向きに分かれて伸びる。文字や数値なし。
+",data/batches/2026-12-29-ordinary32-retry/crop-evidence.json,AI生成イラスト
+84142,ようかいせい,溶解性,溶解する性質。,ordinary1229-retry01-word-84142.png,同量の水を入れた二つの透明なコップに、同じくらいの白い砂糖と明るい細かな砂をそれぞれ入れてかき混ぜた後の比較。砂糖を入れた水には粒が見えず、砂を入れた方は透明な水の底に砂の粒が残る。,sheets/ordinary32-retry-1e01c0e6-01.png,15,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+Treat the magenta grid as a locked overlay visible everywhere: keep all four full-length outside edges and all six full-length internal rules as drawn. Adjacent panels never merge. Give every numbered prompt exactly its assigned tile.
+
+1. 透明な二つの皿を並べ、同じような大きさの氷とドライアイスを大人が安全に観察する場面。少し時間がたった姿として、氷には水たまりができ、ドライアイスは固体が小さくなっても液体が残らない。気体を白煙として描かず、触ったり密封したりしない。
+2. 夢の世界を描いた独自の一枚絵。学校の机の引き出しの中から朝の空がのぞき、折り紙の舟が空に向かって静かに浮かぶ。普通の教室とありえない関係を同じ画面に自然に描く。実在作品の構図は用いない。
+3. 簡素な白い花瓶と青い布と黄色い果物を机に置く。その隣の画架に、同じ三つの物が形・位置とも見分けられるように描かれた新しい油彩画を大きく見せる。
+4. 同じ野原で綿尾のウサギが活動する二つの短い風景を一枚に。片側は朝の薄明りの中で草を食べ、もう片側は空に明るさが少し残る日没直後に巣穴から出る。真昼の強い光や真夜中の空にしない。
+5. 学校のお店ごっこの準備で、同じ工作用の部品から決まった分を取り分ける。中央に残りの部品、左右に三つの係の作業に必要な分としてすでに分けておいた小皿を見せる。小皿の隣の未完成の作品が用途を示す。
+6. ある店の方針に意見がある架空の買い物グループが、店先でそろって商品を棚に戻し、財布を閉じて購入を見送る場面。店員に穏やかに理由を伝える一人と、合わせて店を離れる仲間を描く。実在企業・ロゴ・標語・衝突なし。
+7. 同じ机のパソコンを短い二つの時点で。指が電源を入れる時点の暗い画面、その直後に電源ランプが点き、無地の初期画面と小さな待機の円が現れる。商標・特定OSの画面なし。
+8. 架空の町で一紙だけが珍しい新発見の現場を取材し、一面にその現場の絵を大きく載せた新聞を街に出した様子。隣の別の新聞社はまだカメラと空の紙を持って現場へ向かっている。文字や新聞名は描かない。
+9. 手作り劇の二つの短い場面。一方では子どもが得意げに珍しい葉を掲げ、隣では友達が全く同じ大げさなポーズで巨大なキャベツの葉を掲げ、観客が笑う。どちらも独自の場面と衣装。
+10. 南国の木の枝に付くアキーの実を接写する。一つはまだ閉じた赤い洋なし形、隣は赤いさやが自然に三つに開き、つやのある黒い丸い種とその根元の淡色の部分が見える。食べたり調理したりする場面なし。
+11. 緑陰をつくるニレの木の全体を奥に、手前にニレ属を示す枝を大きく置く。ぎざぎざの縁、葉の付け根の左右のずれ、平たい小さな翼のついた実を見せる。
+12. 道沿いに手前から遠くへ並ぶ同じ種類の標を、晴れと霧の前後の絵で比べる。晴れでは奥の標まで輪郭が見え、霧では近くの標だけ見分けられ、奥は白く消える。文字や距離の数字なし。
+13. 同じオコジョを夏と冬の二つの姿で比較。夏は背が茶色で腹側が白く、冬は雪の上で全身が白い。細長い胴と小さな耳を描き、どちらも尾の先だけ黒く見せる。
+14. 窓際にそろえた三つの同じ鉢で植物の育ち方を比べている人。明るさの条件が違う鉢を順に観察して、絵と印のあるノートに記録する。その人の行動と鉢がはっきり見える。
+15. 同量の水を入れた二つの透明なコップに、同じくらいの白い砂糖と明るい細かな砂をそれぞれ入れてかき混ぜた後の比較。砂糖を入れた水には粒が見えず、砂を入れた方は透明な水の底に砂の粒が残る。
+16. 透明なコップに吊るした一枚のろ紙。コップの底に浅い水たまりを描き、水が触れるのはろ紙の最下端だけ。黒いインク点は水面よりはっきり上に置き、その点から色が紙を上向きに分かれて伸びる。文字や数値なし。
+",data/batches/2026-12-29-ordinary32-retry/crop-evidence.json,AI生成イラスト
+87479,ぺーぱーくろまとぐらふぃー,ペーパークロマトグラフィー,紙の一片の上で選択吸着を使用するクロマトグラフィ。,ordinary1229-retry01-word-87479.png,透明なコップに吊るした一枚のろ紙。コップの底に浅い水たまりを描き、水が触れるのはろ紙の最下端だけ。黒いインク点は水面よりはっきり上に置き、その点から色が紙を上向きに分かれて伸びる。文字や数値なし。,sheets/ordinary32-retry-1e01c0e6-01.png,16,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+Treat the magenta grid as a locked overlay visible everywhere: keep all four full-length outside edges and all six full-length internal rules as drawn. Adjacent panels never merge. Give every numbered prompt exactly its assigned tile.
+
+1. 透明な二つの皿を並べ、同じような大きさの氷とドライアイスを大人が安全に観察する場面。少し時間がたった姿として、氷には水たまりができ、ドライアイスは固体が小さくなっても液体が残らない。気体を白煙として描かず、触ったり密封したりしない。
+2. 夢の世界を描いた独自の一枚絵。学校の机の引き出しの中から朝の空がのぞき、折り紙の舟が空に向かって静かに浮かぶ。普通の教室とありえない関係を同じ画面に自然に描く。実在作品の構図は用いない。
+3. 簡素な白い花瓶と青い布と黄色い果物を机に置く。その隣の画架に、同じ三つの物が形・位置とも見分けられるように描かれた新しい油彩画を大きく見せる。
+4. 同じ野原で綿尾のウサギが活動する二つの短い風景を一枚に。片側は朝の薄明りの中で草を食べ、もう片側は空に明るさが少し残る日没直後に巣穴から出る。真昼の強い光や真夜中の空にしない。
+5. 学校のお店ごっこの準備で、同じ工作用の部品から決まった分を取り分ける。中央に残りの部品、左右に三つの係の作業に必要な分としてすでに分けておいた小皿を見せる。小皿の隣の未完成の作品が用途を示す。
+6. ある店の方針に意見がある架空の買い物グループが、店先でそろって商品を棚に戻し、財布を閉じて購入を見送る場面。店員に穏やかに理由を伝える一人と、合わせて店を離れる仲間を描く。実在企業・ロゴ・標語・衝突なし。
+7. 同じ机のパソコンを短い二つの時点で。指が電源を入れる時点の暗い画面、その直後に電源ランプが点き、無地の初期画面と小さな待機の円が現れる。商標・特定OSの画面なし。
+8. 架空の町で一紙だけが珍しい新発見の現場を取材し、一面にその現場の絵を大きく載せた新聞を街に出した様子。隣の別の新聞社はまだカメラと空の紙を持って現場へ向かっている。文字や新聞名は描かない。
+9. 手作り劇の二つの短い場面。一方では子どもが得意げに珍しい葉を掲げ、隣では友達が全く同じ大げさなポーズで巨大なキャベツの葉を掲げ、観客が笑う。どちらも独自の場面と衣装。
+10. 南国の木の枝に付くアキーの実を接写する。一つはまだ閉じた赤い洋なし形、隣は赤いさやが自然に三つに開き、つやのある黒い丸い種とその根元の淡色の部分が見える。食べたり調理したりする場面なし。
+11. 緑陰をつくるニレの木の全体を奥に、手前にニレ属を示す枝を大きく置く。ぎざぎざの縁、葉の付け根の左右のずれ、平たい小さな翼のついた実を見せる。
+12. 道沿いに手前から遠くへ並ぶ同じ種類の標を、晴れと霧の前後の絵で比べる。晴れでは奥の標まで輪郭が見え、霧では近くの標だけ見分けられ、奥は白く消える。文字や距離の数字なし。
+13. 同じオコジョを夏と冬の二つの姿で比較。夏は背が茶色で腹側が白く、冬は雪の上で全身が白い。細長い胴と小さな耳を描き、どちらも尾の先だけ黒く見せる。
+14. 窓際にそろえた三つの同じ鉢で植物の育ち方を比べている人。明るさの条件が違う鉢を順に観察して、絵と印のあるノートに記録する。その人の行動と鉢がはっきり見える。
+15. 同量の水を入れた二つの透明なコップに、同じくらいの白い砂糖と明るい細かな砂をそれぞれ入れてかき混ぜた後の比較。砂糖を入れた水には粒が見えず、砂を入れた方は透明な水の底に砂の粒が残る。
+16. 透明なコップに吊るした一枚のろ紙。コップの底に浅い水たまりを描き、水が触れるのはろ紙の最下端だけ。黒いインク点は水面よりはっきり上に置き、その点から色が紙を上向きに分かれて伸びる。文字や数値なし。
+",data/batches/2026-12-29-ordinary32-retry/crop-evidence.json,AI生成イラスト
