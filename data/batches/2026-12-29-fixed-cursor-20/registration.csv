@@ -1,0 +1,534 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+23730,そうたいきど,相対輝度,輝度の測光的定義に従うが、基準白を1ないし100として値が正規化されている。,next1248-ordinary20-word-23730.png,同じ照明条件の下で、白の基準見本・灰色の見本・濃い灰色の見本を並べる。白の見本に 1 を一つだけ付け、各見本の明るさを表す灰色の棒は順に短くする。,sheets/fixed-cursor-dd4a451f-20.png,1,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ照明条件の下で、白の基準見本・灰色の見本・濃い灰色の見本を並べる。白の見本に 1 を一つだけ付け、各見本の明るさを表す灰色の棒は順に短くする。
+2. 澱粉を長くつながった同色の粒の鎖で表し、中央に酵素の大きな模型を一つ描く。その後ろでは、同じ粒が数個ずつつながった短い鎖が離れている。
+3. アルコールの二例としてメタノールとエタノールを左右の球棒模型で描く。左右とも炭素についた酸素とその先の水素を同じ色の囲みで強調し、炭素骨格の長さの違いが見える。
+4. 膵臓から血中に出たインスリンの粒を小さく示し、その合図を受ける筋肉細胞にブドウ糖の粒が血中から入る様子を大きく描く。インスリンとブドウ糖は形を変えて区別する。
+5. 左の腎臓からホルモンの合図が中央の骨髄に届き、そこから右の血液へ新しい赤い円盤状の赤血球が出る三段の教材図。矢印は腎臓から骨髄、骨髄から血管の向きにする。
+6. 酸化マグネシウムの立体格子と、水の小さな分子模型を二つの別枠に描く。各例に含まれる酸素の球を共通の形と色にし、相手は片方で金属の球、他方で二個の小さな水素球にする。
+7. 同じ一個体を表す無名の魚形の輪郭から、小さな細胞拡大窓を一つ引く。窓の中には同じ大きさの細胞が複数あり、ある細胞の核と別の細胞の核には異なる型の印が見える。
+8. 空間に浮く小粒のうち何個かが触れないほど近い距離でまとまって、一つの小さな塊として離れて見える拡大教材模型。規則格子、化学反応装置、凝集した液面を添えない。
+9. 透明な液体の中に、ごく小さな粒が上部から下部までばらばらに浮く教材断面を描く。拡大窓でそれらが溶媒の小分子より大きいことを示し、底に厚くたまった堆積層は描かない。
+10. 一枚の教材図に、伸びた一本のたんぱく質の鎖、折りたたみを助ける大きなたんぱく質のくぼみ、そこから出た折りたたまれた同じ鎖を左から順に描く。
+11. 乾電池の豆電球回路を正面の教材図で描き、一つの異常経路が豆電球を飛ばしてつながった場所だけを色で目立たせる。過熱・火花や家庭のコンセントの場面は描かない。
+12. 四つの環が辺を共有して一続きにつながる骨格の教材模型を中央に大きく描く。六角形を三つと、端に五角形を一つ置き、環同士が一本の鎖でつながるように描かない。
+13. 中央にねじの回転軸を固定し、同じ長さの矢印で同じ強さの力を、軸に近い位置と遠い位置の二例で直角に加える。遠い位置の例の回転を曲がった矢印で大きく示す。
+14. 野球の内野手が地面を転がる白球を捕ろうとかがみ、球がグローブの下を通って両脚の間から後ろへ抜ける瞬間を低い視点から描く。使用するボールは一個。
+15. 同じ型の球が規則的に並ぶ半導体の格子図に、置き換わったごく少数の別色の球を混ぜた配置を左右比較で示す。右の格子では各別色の球は周囲の球と同じ格子点に置く。
+16. 五角形の糖モデルを中央に置き、片側に塩基を示す平たい形、別の側にリン酸を示す丸い形を結んだ三部品の構成模型。大きさを変えて三要素を区別する。
+",data/batches/2026-12-29-fixed-cursor-20/crop-evidence.json,AI生成イラスト
+33666,あみらーぜ,アミラーゼ,澱粉を分解する酵素の総称。,next1248-ordinary20-word-33666.png,澱粉を長くつながった同色の粒の鎖で表し、中央に酵素の大きな模型を一つ描く。その後ろでは、同じ粒が数個ずつつながった短い鎖が離れている。,sheets/fixed-cursor-dd4a451f-20.png,2,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ照明条件の下で、白の基準見本・灰色の見本・濃い灰色の見本を並べる。白の見本に 1 を一つだけ付け、各見本の明るさを表す灰色の棒は順に短くする。
+2. 澱粉を長くつながった同色の粒の鎖で表し、中央に酵素の大きな模型を一つ描く。その後ろでは、同じ粒が数個ずつつながった短い鎖が離れている。
+3. アルコールの二例としてメタノールとエタノールを左右の球棒模型で描く。左右とも炭素についた酸素とその先の水素を同じ色の囲みで強調し、炭素骨格の長さの違いが見える。
+4. 膵臓から血中に出たインスリンの粒を小さく示し、その合図を受ける筋肉細胞にブドウ糖の粒が血中から入る様子を大きく描く。インスリンとブドウ糖は形を変えて区別する。
+5. 左の腎臓からホルモンの合図が中央の骨髄に届き、そこから右の血液へ新しい赤い円盤状の赤血球が出る三段の教材図。矢印は腎臓から骨髄、骨髄から血管の向きにする。
+6. 酸化マグネシウムの立体格子と、水の小さな分子模型を二つの別枠に描く。各例に含まれる酸素の球を共通の形と色にし、相手は片方で金属の球、他方で二個の小さな水素球にする。
+7. 同じ一個体を表す無名の魚形の輪郭から、小さな細胞拡大窓を一つ引く。窓の中には同じ大きさの細胞が複数あり、ある細胞の核と別の細胞の核には異なる型の印が見える。
+8. 空間に浮く小粒のうち何個かが触れないほど近い距離でまとまって、一つの小さな塊として離れて見える拡大教材模型。規則格子、化学反応装置、凝集した液面を添えない。
+9. 透明な液体の中に、ごく小さな粒が上部から下部までばらばらに浮く教材断面を描く。拡大窓でそれらが溶媒の小分子より大きいことを示し、底に厚くたまった堆積層は描かない。
+10. 一枚の教材図に、伸びた一本のたんぱく質の鎖、折りたたみを助ける大きなたんぱく質のくぼみ、そこから出た折りたたまれた同じ鎖を左から順に描く。
+11. 乾電池の豆電球回路を正面の教材図で描き、一つの異常経路が豆電球を飛ばしてつながった場所だけを色で目立たせる。過熱・火花や家庭のコンセントの場面は描かない。
+12. 四つの環が辺を共有して一続きにつながる骨格の教材模型を中央に大きく描く。六角形を三つと、端に五角形を一つ置き、環同士が一本の鎖でつながるように描かない。
+13. 中央にねじの回転軸を固定し、同じ長さの矢印で同じ強さの力を、軸に近い位置と遠い位置の二例で直角に加える。遠い位置の例の回転を曲がった矢印で大きく示す。
+14. 野球の内野手が地面を転がる白球を捕ろうとかがみ、球がグローブの下を通って両脚の間から後ろへ抜ける瞬間を低い視点から描く。使用するボールは一個。
+15. 同じ型の球が規則的に並ぶ半導体の格子図に、置き換わったごく少数の別色の球を混ぜた配置を左右比較で示す。右の格子では各別色の球は周囲の球と同じ格子点に置く。
+16. 五角形の糖モデルを中央に置き、片側に塩基を示す平たい形、別の側にリン酸を示す丸い形を結んだ三部品の構成模型。大きさを変えて三要素を区別する。
+",data/batches/2026-12-29-fixed-cursor-20/crop-evidence.json,AI生成イラスト
+33670,あるこーる,アルコール,炭化水素の水素原子をヒドロキシ基で置換した有機化合物の総称。,next1248-ordinary20-word-33670.png,アルコールの二例としてメタノールとエタノールを左右の球棒模型で描く。左右とも炭素についた酸素とその先の水素を同じ色の囲みで強調し、炭素骨格の長さの違いが見える。,sheets/fixed-cursor-dd4a451f-20.png,3,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ照明条件の下で、白の基準見本・灰色の見本・濃い灰色の見本を並べる。白の見本に 1 を一つだけ付け、各見本の明るさを表す灰色の棒は順に短くする。
+2. 澱粉を長くつながった同色の粒の鎖で表し、中央に酵素の大きな模型を一つ描く。その後ろでは、同じ粒が数個ずつつながった短い鎖が離れている。
+3. アルコールの二例としてメタノールとエタノールを左右の球棒模型で描く。左右とも炭素についた酸素とその先の水素を同じ色の囲みで強調し、炭素骨格の長さの違いが見える。
+4. 膵臓から血中に出たインスリンの粒を小さく示し、その合図を受ける筋肉細胞にブドウ糖の粒が血中から入る様子を大きく描く。インスリンとブドウ糖は形を変えて区別する。
+5. 左の腎臓からホルモンの合図が中央の骨髄に届き、そこから右の血液へ新しい赤い円盤状の赤血球が出る三段の教材図。矢印は腎臓から骨髄、骨髄から血管の向きにする。
+6. 酸化マグネシウムの立体格子と、水の小さな分子模型を二つの別枠に描く。各例に含まれる酸素の球を共通の形と色にし、相手は片方で金属の球、他方で二個の小さな水素球にする。
+7. 同じ一個体を表す無名の魚形の輪郭から、小さな細胞拡大窓を一つ引く。窓の中には同じ大きさの細胞が複数あり、ある細胞の核と別の細胞の核には異なる型の印が見える。
+8. 空間に浮く小粒のうち何個かが触れないほど近い距離でまとまって、一つの小さな塊として離れて見える拡大教材模型。規則格子、化学反応装置、凝集した液面を添えない。
+9. 透明な液体の中に、ごく小さな粒が上部から下部までばらばらに浮く教材断面を描く。拡大窓でそれらが溶媒の小分子より大きいことを示し、底に厚くたまった堆積層は描かない。
+10. 一枚の教材図に、伸びた一本のたんぱく質の鎖、折りたたみを助ける大きなたんぱく質のくぼみ、そこから出た折りたたまれた同じ鎖を左から順に描く。
+11. 乾電池の豆電球回路を正面の教材図で描き、一つの異常経路が豆電球を飛ばしてつながった場所だけを色で目立たせる。過熱・火花や家庭のコンセントの場面は描かない。
+12. 四つの環が辺を共有して一続きにつながる骨格の教材模型を中央に大きく描く。六角形を三つと、端に五角形を一つ置き、環同士が一本の鎖でつながるように描かない。
+13. 中央にねじの回転軸を固定し、同じ長さの矢印で同じ強さの力を、軸に近い位置と遠い位置の二例で直角に加える。遠い位置の例の回転を曲がった矢印で大きく示す。
+14. 野球の内野手が地面を転がる白球を捕ろうとかがみ、球がグローブの下を通って両脚の間から後ろへ抜ける瞬間を低い視点から描く。使用するボールは一個。
+15. 同じ型の球が規則的に並ぶ半導体の格子図に、置き換わったごく少数の別色の球を混ぜた配置を左右比較で示す。右の格子では各別色の球は周囲の球と同じ格子点に置く。
+16. 五角形の糖モデルを中央に置き、片側に塩基を示す平たい形、別の側にリン酸を示す丸い形を結んだ三部品の構成模型。大きさを変えて三要素を区別する。
+",data/batches/2026-12-29-fixed-cursor-20/crop-evidence.json,AI生成イラスト
+33674,いんすりん,インスリン,膵臓に存在するランゲルハンス島のβ細胞から分泌されるペプチドホルモンの一種。,next1248-ordinary20-word-33674.png,膵臓から血中に出たインスリンの粒を小さく示し、その合図を受ける筋肉細胞にブドウ糖の粒が血中から入る様子を大きく描く。インスリンとブドウ糖は形を変えて区別する。,sheets/fixed-cursor-dd4a451f-20.png,4,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ照明条件の下で、白の基準見本・灰色の見本・濃い灰色の見本を並べる。白の見本に 1 を一つだけ付け、各見本の明るさを表す灰色の棒は順に短くする。
+2. 澱粉を長くつながった同色の粒の鎖で表し、中央に酵素の大きな模型を一つ描く。その後ろでは、同じ粒が数個ずつつながった短い鎖が離れている。
+3. アルコールの二例としてメタノールとエタノールを左右の球棒模型で描く。左右とも炭素についた酸素とその先の水素を同じ色の囲みで強調し、炭素骨格の長さの違いが見える。
+4. 膵臓から血中に出たインスリンの粒を小さく示し、その合図を受ける筋肉細胞にブドウ糖の粒が血中から入る様子を大きく描く。インスリンとブドウ糖は形を変えて区別する。
+5. 左の腎臓からホルモンの合図が中央の骨髄に届き、そこから右の血液へ新しい赤い円盤状の赤血球が出る三段の教材図。矢印は腎臓から骨髄、骨髄から血管の向きにする。
+6. 酸化マグネシウムの立体格子と、水の小さな分子模型を二つの別枠に描く。各例に含まれる酸素の球を共通の形と色にし、相手は片方で金属の球、他方で二個の小さな水素球にする。
+7. 同じ一個体を表す無名の魚形の輪郭から、小さな細胞拡大窓を一つ引く。窓の中には同じ大きさの細胞が複数あり、ある細胞の核と別の細胞の核には異なる型の印が見える。
+8. 空間に浮く小粒のうち何個かが触れないほど近い距離でまとまって、一つの小さな塊として離れて見える拡大教材模型。規則格子、化学反応装置、凝集した液面を添えない。
+9. 透明な液体の中に、ごく小さな粒が上部から下部までばらばらに浮く教材断面を描く。拡大窓でそれらが溶媒の小分子より大きいことを示し、底に厚くたまった堆積層は描かない。
+10. 一枚の教材図に、伸びた一本のたんぱく質の鎖、折りたたみを助ける大きなたんぱく質のくぼみ、そこから出た折りたたまれた同じ鎖を左から順に描く。
+11. 乾電池の豆電球回路を正面の教材図で描き、一つの異常経路が豆電球を飛ばしてつながった場所だけを色で目立たせる。過熱・火花や家庭のコンセントの場面は描かない。
+12. 四つの環が辺を共有して一続きにつながる骨格の教材模型を中央に大きく描く。六角形を三つと、端に五角形を一つ置き、環同士が一本の鎖でつながるように描かない。
+13. 中央にねじの回転軸を固定し、同じ長さの矢印で同じ強さの力を、軸に近い位置と遠い位置の二例で直角に加える。遠い位置の例の回転を曲がった矢印で大きく示す。
+14. 野球の内野手が地面を転がる白球を捕ろうとかがみ、球がグローブの下を通って両脚の間から後ろへ抜ける瞬間を低い視点から描く。使用するボールは一個。
+15. 同じ型の球が規則的に並ぶ半導体の格子図に、置き換わったごく少数の別色の球を混ぜた配置を左右比較で示す。右の格子では各別色の球は周囲の球と同じ格子点に置く。
+16. 五角形の糖モデルを中央に置き、片側に塩基を示す平たい形、別の側にリン酸を示す丸い形を結んだ三部品の構成模型。大きさを変えて三要素を区別する。
+",data/batches/2026-12-29-fixed-cursor-20/crop-evidence.json,AI生成イラスト
+33681,えりすろぽえちん,エリスロポエチン,赤血球の生成を促進するホルモン。腎臓で作られます。,next1248-ordinary20-word-33681.png,左の腎臓からホルモンの合図が中央の骨髄に届き、そこから右の血液へ新しい赤い円盤状の赤血球が出る三段の教材図。矢印は腎臓から骨髄、骨髄から血管の向きにする。,sheets/fixed-cursor-dd4a451f-20.png,5,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ照明条件の下で、白の基準見本・灰色の見本・濃い灰色の見本を並べる。白の見本に 1 を一つだけ付け、各見本の明るさを表す灰色の棒は順に短くする。
+2. 澱粉を長くつながった同色の粒の鎖で表し、中央に酵素の大きな模型を一つ描く。その後ろでは、同じ粒が数個ずつつながった短い鎖が離れている。
+3. アルコールの二例としてメタノールとエタノールを左右の球棒模型で描く。左右とも炭素についた酸素とその先の水素を同じ色の囲みで強調し、炭素骨格の長さの違いが見える。
+4. 膵臓から血中に出たインスリンの粒を小さく示し、その合図を受ける筋肉細胞にブドウ糖の粒が血中から入る様子を大きく描く。インスリンとブドウ糖は形を変えて区別する。
+5. 左の腎臓からホルモンの合図が中央の骨髄に届き、そこから右の血液へ新しい赤い円盤状の赤血球が出る三段の教材図。矢印は腎臓から骨髄、骨髄から血管の向きにする。
+6. 酸化マグネシウムの立体格子と、水の小さな分子模型を二つの別枠に描く。各例に含まれる酸素の球を共通の形と色にし、相手は片方で金属の球、他方で二個の小さな水素球にする。
+7. 同じ一個体を表す無名の魚形の輪郭から、小さな細胞拡大窓を一つ引く。窓の中には同じ大きさの細胞が複数あり、ある細胞の核と別の細胞の核には異なる型の印が見える。
+8. 空間に浮く小粒のうち何個かが触れないほど近い距離でまとまって、一つの小さな塊として離れて見える拡大教材模型。規則格子、化学反応装置、凝集した液面を添えない。
+9. 透明な液体の中に、ごく小さな粒が上部から下部までばらばらに浮く教材断面を描く。拡大窓でそれらが溶媒の小分子より大きいことを示し、底に厚くたまった堆積層は描かない。
+10. 一枚の教材図に、伸びた一本のたんぱく質の鎖、折りたたみを助ける大きなたんぱく質のくぼみ、そこから出た折りたたまれた同じ鎖を左から順に描く。
+11. 乾電池の豆電球回路を正面の教材図で描き、一つの異常経路が豆電球を飛ばしてつながった場所だけを色で目立たせる。過熱・火花や家庭のコンセントの場面は描かない。
+12. 四つの環が辺を共有して一続きにつながる骨格の教材模型を中央に大きく描く。六角形を三つと、端に五角形を一つ置き、環同士が一本の鎖でつながるように描かない。
+13. 中央にねじの回転軸を固定し、同じ長さの矢印で同じ強さの力を、軸に近い位置と遠い位置の二例で直角に加える。遠い位置の例の回転を曲がった矢印で大きく示す。
+14. 野球の内野手が地面を転がる白球を捕ろうとかがみ、球がグローブの下を通って両脚の間から後ろへ抜ける瞬間を低い視点から描く。使用するボールは一個。
+15. 同じ型の球が規則的に並ぶ半導体の格子図に、置き換わったごく少数の別色の球を混ぜた配置を左右比較で示す。右の格子では各別色の球は周囲の球と同じ格子点に置く。
+16. 五角形の糖モデルを中央に置き、片側に塩基を示す平たい形、別の側にリン酸を示す丸い形を結んだ三部品の構成模型。大きさを変えて三要素を区別する。
+",data/batches/2026-12-29-fixed-cursor-20/crop-evidence.json,AI生成イラスト
+33686,おきしど,オキシド,酸素と別の物質が化合してできた化学物質。,next1248-ordinary20-word-33686.png,酸化マグネシウムの立体格子と、水の小さな分子模型を二つの別枠に描く。各例に含まれる酸素の球を共通の形と色にし、相手は片方で金属の球、他方で二個の小さな水素球にする。,sheets/fixed-cursor-dd4a451f-20.png,6,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ照明条件の下で、白の基準見本・灰色の見本・濃い灰色の見本を並べる。白の見本に 1 を一つだけ付け、各見本の明るさを表す灰色の棒は順に短くする。
+2. 澱粉を長くつながった同色の粒の鎖で表し、中央に酵素の大きな模型を一つ描く。その後ろでは、同じ粒が数個ずつつながった短い鎖が離れている。
+3. アルコールの二例としてメタノールとエタノールを左右の球棒模型で描く。左右とも炭素についた酸素とその先の水素を同じ色の囲みで強調し、炭素骨格の長さの違いが見える。
+4. 膵臓から血中に出たインスリンの粒を小さく示し、その合図を受ける筋肉細胞にブドウ糖の粒が血中から入る様子を大きく描く。インスリンとブドウ糖は形を変えて区別する。
+5. 左の腎臓からホルモンの合図が中央の骨髄に届き、そこから右の血液へ新しい赤い円盤状の赤血球が出る三段の教材図。矢印は腎臓から骨髄、骨髄から血管の向きにする。
+6. 酸化マグネシウムの立体格子と、水の小さな分子模型を二つの別枠に描く。各例に含まれる酸素の球を共通の形と色にし、相手は片方で金属の球、他方で二個の小さな水素球にする。
+7. 同じ一個体を表す無名の魚形の輪郭から、小さな細胞拡大窓を一つ引く。窓の中には同じ大きさの細胞が複数あり、ある細胞の核と別の細胞の核には異なる型の印が見える。
+8. 空間に浮く小粒のうち何個かが触れないほど近い距離でまとまって、一つの小さな塊として離れて見える拡大教材模型。規則格子、化学反応装置、凝集した液面を添えない。
+9. 透明な液体の中に、ごく小さな粒が上部から下部までばらばらに浮く教材断面を描く。拡大窓でそれらが溶媒の小分子より大きいことを示し、底に厚くたまった堆積層は描かない。
+10. 一枚の教材図に、伸びた一本のたんぱく質の鎖、折りたたみを助ける大きなたんぱく質のくぼみ、そこから出た折りたたまれた同じ鎖を左から順に描く。
+11. 乾電池の豆電球回路を正面の教材図で描き、一つの異常経路が豆電球を飛ばしてつながった場所だけを色で目立たせる。過熱・火花や家庭のコンセントの場面は描かない。
+12. 四つの環が辺を共有して一続きにつながる骨格の教材模型を中央に大きく描く。六角形を三つと、端に五角形を一つ置き、環同士が一本の鎖でつながるように描かない。
+13. 中央にねじの回転軸を固定し、同じ長さの矢印で同じ強さの力を、軸に近い位置と遠い位置の二例で直角に加える。遠い位置の例の回転を曲がった矢印で大きく示す。
+14. 野球の内野手が地面を転がる白球を捕ろうとかがみ、球がグローブの下を通って両脚の間から後ろへ抜ける瞬間を低い視点から描く。使用するボールは一個。
+15. 同じ型の球が規則的に並ぶ半導体の格子図に、置き換わったごく少数の別色の球を混ぜた配置を左右比較で示す。右の格子では各別色の球は周囲の球と同じ格子点に置く。
+16. 五角形の糖モデルを中央に置き、片側に塩基を示す平たい形、別の側にリン酸を示す丸い形を結んだ三部品の構成模型。大きさを変えて三要素を区別する。
+",data/batches/2026-12-29-fixed-cursor-20/crop-evidence.json,AI生成イラスト
+33693,きめら,キメラ,一つの個体で遺伝子の型が異なる細胞が共存している状態。嵌合体。,next1248-ordinary20-word-33693.png,同じ一個体を表す無名の魚形の輪郭から、小さな細胞拡大窓を一つ引く。窓の中には同じ大きさの細胞が複数あり、ある細胞の核と別の細胞の核には異なる型の印が見える。,sheets/fixed-cursor-dd4a451f-20.png,7,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ照明条件の下で、白の基準見本・灰色の見本・濃い灰色の見本を並べる。白の見本に 1 を一つだけ付け、各見本の明るさを表す灰色の棒は順に短くする。
+2. 澱粉を長くつながった同色の粒の鎖で表し、中央に酵素の大きな模型を一つ描く。その後ろでは、同じ粒が数個ずつつながった短い鎖が離れている。
+3. アルコールの二例としてメタノールとエタノールを左右の球棒模型で描く。左右とも炭素についた酸素とその先の水素を同じ色の囲みで強調し、炭素骨格の長さの違いが見える。
+4. 膵臓から血中に出たインスリンの粒を小さく示し、その合図を受ける筋肉細胞にブドウ糖の粒が血中から入る様子を大きく描く。インスリンとブドウ糖は形を変えて区別する。
+5. 左の腎臓からホルモンの合図が中央の骨髄に届き、そこから右の血液へ新しい赤い円盤状の赤血球が出る三段の教材図。矢印は腎臓から骨髄、骨髄から血管の向きにする。
+6. 酸化マグネシウムの立体格子と、水の小さな分子模型を二つの別枠に描く。各例に含まれる酸素の球を共通の形と色にし、相手は片方で金属の球、他方で二個の小さな水素球にする。
+7. 同じ一個体を表す無名の魚形の輪郭から、小さな細胞拡大窓を一つ引く。窓の中には同じ大きさの細胞が複数あり、ある細胞の核と別の細胞の核には異なる型の印が見える。
+8. 空間に浮く小粒のうち何個かが触れないほど近い距離でまとまって、一つの小さな塊として離れて見える拡大教材模型。規則格子、化学反応装置、凝集した液面を添えない。
+9. 透明な液体の中に、ごく小さな粒が上部から下部までばらばらに浮く教材断面を描く。拡大窓でそれらが溶媒の小分子より大きいことを示し、底に厚くたまった堆積層は描かない。
+10. 一枚の教材図に、伸びた一本のたんぱく質の鎖、折りたたみを助ける大きなたんぱく質のくぼみ、そこから出た折りたたまれた同じ鎖を左から順に描く。
+11. 乾電池の豆電球回路を正面の教材図で描き、一つの異常経路が豆電球を飛ばしてつながった場所だけを色で目立たせる。過熱・火花や家庭のコンセントの場面は描かない。
+12. 四つの環が辺を共有して一続きにつながる骨格の教材模型を中央に大きく描く。六角形を三つと、端に五角形を一つ置き、環同士が一本の鎖でつながるように描かない。
+13. 中央にねじの回転軸を固定し、同じ長さの矢印で同じ強さの力を、軸に近い位置と遠い位置の二例で直角に加える。遠い位置の例の回転を曲がった矢印で大きく示す。
+14. 野球の内野手が地面を転がる白球を捕ろうとかがみ、球がグローブの下を通って両脚の間から後ろへ抜ける瞬間を低い視点から描く。使用するボールは一個。
+15. 同じ型の球が規則的に並ぶ半導体の格子図に、置き換わったごく少数の別色の球を混ぜた配置を左右比較で示す。右の格子では各別色の球は周囲の球と同じ格子点に置く。
+16. 五角形の糖モデルを中央に置き、片側に塩基を示す平たい形、別の側にリン酸を示す丸い形を結んだ三部品の構成模型。大きさを変えて三要素を区別する。
+",data/batches/2026-12-29-fixed-cursor-20/crop-evidence.json,AI生成イラスト
+33697,くらすたー,クラスター,原子や分子が相互作用により結合して一つの塊となっている状態。,next1248-ordinary20-word-33697.png,空間に浮く小粒のうち何個かが触れないほど近い距離でまとまって、一つの小さな塊として離れて見える拡大教材模型。規則格子、化学反応装置、凝集した液面を添えない。,sheets/fixed-cursor-dd4a451f-20.png,8,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ照明条件の下で、白の基準見本・灰色の見本・濃い灰色の見本を並べる。白の見本に 1 を一つだけ付け、各見本の明るさを表す灰色の棒は順に短くする。
+2. 澱粉を長くつながった同色の粒の鎖で表し、中央に酵素の大きな模型を一つ描く。その後ろでは、同じ粒が数個ずつつながった短い鎖が離れている。
+3. アルコールの二例としてメタノールとエタノールを左右の球棒模型で描く。左右とも炭素についた酸素とその先の水素を同じ色の囲みで強調し、炭素骨格の長さの違いが見える。
+4. 膵臓から血中に出たインスリンの粒を小さく示し、その合図を受ける筋肉細胞にブドウ糖の粒が血中から入る様子を大きく描く。インスリンとブドウ糖は形を変えて区別する。
+5. 左の腎臓からホルモンの合図が中央の骨髄に届き、そこから右の血液へ新しい赤い円盤状の赤血球が出る三段の教材図。矢印は腎臓から骨髄、骨髄から血管の向きにする。
+6. 酸化マグネシウムの立体格子と、水の小さな分子模型を二つの別枠に描く。各例に含まれる酸素の球を共通の形と色にし、相手は片方で金属の球、他方で二個の小さな水素球にする。
+7. 同じ一個体を表す無名の魚形の輪郭から、小さな細胞拡大窓を一つ引く。窓の中には同じ大きさの細胞が複数あり、ある細胞の核と別の細胞の核には異なる型の印が見える。
+8. 空間に浮く小粒のうち何個かが触れないほど近い距離でまとまって、一つの小さな塊として離れて見える拡大教材模型。規則格子、化学反応装置、凝集した液面を添えない。
+9. 透明な液体の中に、ごく小さな粒が上部から下部までばらばらに浮く教材断面を描く。拡大窓でそれらが溶媒の小分子より大きいことを示し、底に厚くたまった堆積層は描かない。
+10. 一枚の教材図に、伸びた一本のたんぱく質の鎖、折りたたみを助ける大きなたんぱく質のくぼみ、そこから出た折りたたまれた同じ鎖を左から順に描く。
+11. 乾電池の豆電球回路を正面の教材図で描き、一つの異常経路が豆電球を飛ばしてつながった場所だけを色で目立たせる。過熱・火花や家庭のコンセントの場面は描かない。
+12. 四つの環が辺を共有して一続きにつながる骨格の教材模型を中央に大きく描く。六角形を三つと、端に五角形を一つ置き、環同士が一本の鎖でつながるように描かない。
+13. 中央にねじの回転軸を固定し、同じ長さの矢印で同じ強さの力を、軸に近い位置と遠い位置の二例で直角に加える。遠い位置の例の回転を曲がった矢印で大きく示す。
+14. 野球の内野手が地面を転がる白球を捕ろうとかがみ、球がグローブの下を通って両脚の間から後ろへ抜ける瞬間を低い視点から描く。使用するボールは一個。
+15. 同じ型の球が規則的に並ぶ半導体の格子図に、置き換わったごく少数の別色の球を混ぜた配置を左右比較で示す。右の格子では各別色の球は周囲の球と同じ格子点に置く。
+16. 五角形の糖モデルを中央に置き、片側に塩基を示す平たい形、別の側にリン酸を示す丸い形を結んだ三部品の構成模型。大きさを変えて三要素を区別する。
+",data/batches/2026-12-29-fixed-cursor-20/crop-evidence.json,AI生成イラスト
+33704,ころいど,コロイド,微小な粒子が他の物質の中に分散した状態。粒子の大きさはおおむねナノメートルからマイクロメートル程度。,next1248-ordinary20-word-33704.png,透明な液体の中に、ごく小さな粒が上部から下部までばらばらに浮く教材断面を描く。拡大窓でそれらが溶媒の小分子より大きいことを示し、底に厚くたまった堆積層は描かない。,sheets/fixed-cursor-dd4a451f-20.png,9,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ照明条件の下で、白の基準見本・灰色の見本・濃い灰色の見本を並べる。白の見本に 1 を一つだけ付け、各見本の明るさを表す灰色の棒は順に短くする。
+2. 澱粉を長くつながった同色の粒の鎖で表し、中央に酵素の大きな模型を一つ描く。その後ろでは、同じ粒が数個ずつつながった短い鎖が離れている。
+3. アルコールの二例としてメタノールとエタノールを左右の球棒模型で描く。左右とも炭素についた酸素とその先の水素を同じ色の囲みで強調し、炭素骨格の長さの違いが見える。
+4. 膵臓から血中に出たインスリンの粒を小さく示し、その合図を受ける筋肉細胞にブドウ糖の粒が血中から入る様子を大きく描く。インスリンとブドウ糖は形を変えて区別する。
+5. 左の腎臓からホルモンの合図が中央の骨髄に届き、そこから右の血液へ新しい赤い円盤状の赤血球が出る三段の教材図。矢印は腎臓から骨髄、骨髄から血管の向きにする。
+6. 酸化マグネシウムの立体格子と、水の小さな分子模型を二つの別枠に描く。各例に含まれる酸素の球を共通の形と色にし、相手は片方で金属の球、他方で二個の小さな水素球にする。
+7. 同じ一個体を表す無名の魚形の輪郭から、小さな細胞拡大窓を一つ引く。窓の中には同じ大きさの細胞が複数あり、ある細胞の核と別の細胞の核には異なる型の印が見える。
+8. 空間に浮く小粒のうち何個かが触れないほど近い距離でまとまって、一つの小さな塊として離れて見える拡大教材模型。規則格子、化学反応装置、凝集した液面を添えない。
+9. 透明な液体の中に、ごく小さな粒が上部から下部までばらばらに浮く教材断面を描く。拡大窓でそれらが溶媒の小分子より大きいことを示し、底に厚くたまった堆積層は描かない。
+10. 一枚の教材図に、伸びた一本のたんぱく質の鎖、折りたたみを助ける大きなたんぱく質のくぼみ、そこから出た折りたたまれた同じ鎖を左から順に描く。
+11. 乾電池の豆電球回路を正面の教材図で描き、一つの異常経路が豆電球を飛ばしてつながった場所だけを色で目立たせる。過熱・火花や家庭のコンセントの場面は描かない。
+12. 四つの環が辺を共有して一続きにつながる骨格の教材模型を中央に大きく描く。六角形を三つと、端に五角形を一つ置き、環同士が一本の鎖でつながるように描かない。
+13. 中央にねじの回転軸を固定し、同じ長さの矢印で同じ強さの力を、軸に近い位置と遠い位置の二例で直角に加える。遠い位置の例の回転を曲がった矢印で大きく示す。
+14. 野球の内野手が地面を転がる白球を捕ろうとかがみ、球がグローブの下を通って両脚の間から後ろへ抜ける瞬間を低い視点から描く。使用するボールは一個。
+15. 同じ型の球が規則的に並ぶ半導体の格子図に、置き換わったごく少数の別色の球を混ぜた配置を左右比較で示す。右の格子では各別色の球は周囲の球と同じ格子点に置く。
+16. 五角形の糖モデルを中央に置き、片側に塩基を示す平たい形、別の側にリン酸を示す丸い形を結んだ三部品の構成模型。大きさを変えて三要素を区別する。
+",data/batches/2026-12-29-fixed-cursor-20/crop-evidence.json,AI生成イラスト
+33716,しゃぺろん,シャペロン,タンパク質が正しく折りたたまれるのを手助けする分子。,next1248-ordinary20-word-33716.png,一枚の教材図に、伸びた一本のたんぱく質の鎖、折りたたみを助ける大きなたんぱく質のくぼみ、そこから出た折りたたまれた同じ鎖を左から順に描く。,sheets/fixed-cursor-dd4a451f-20.png,10,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ照明条件の下で、白の基準見本・灰色の見本・濃い灰色の見本を並べる。白の見本に 1 を一つだけ付け、各見本の明るさを表す灰色の棒は順に短くする。
+2. 澱粉を長くつながった同色の粒の鎖で表し、中央に酵素の大きな模型を一つ描く。その後ろでは、同じ粒が数個ずつつながった短い鎖が離れている。
+3. アルコールの二例としてメタノールとエタノールを左右の球棒模型で描く。左右とも炭素についた酸素とその先の水素を同じ色の囲みで強調し、炭素骨格の長さの違いが見える。
+4. 膵臓から血中に出たインスリンの粒を小さく示し、その合図を受ける筋肉細胞にブドウ糖の粒が血中から入る様子を大きく描く。インスリンとブドウ糖は形を変えて区別する。
+5. 左の腎臓からホルモンの合図が中央の骨髄に届き、そこから右の血液へ新しい赤い円盤状の赤血球が出る三段の教材図。矢印は腎臓から骨髄、骨髄から血管の向きにする。
+6. 酸化マグネシウムの立体格子と、水の小さな分子模型を二つの別枠に描く。各例に含まれる酸素の球を共通の形と色にし、相手は片方で金属の球、他方で二個の小さな水素球にする。
+7. 同じ一個体を表す無名の魚形の輪郭から、小さな細胞拡大窓を一つ引く。窓の中には同じ大きさの細胞が複数あり、ある細胞の核と別の細胞の核には異なる型の印が見える。
+8. 空間に浮く小粒のうち何個かが触れないほど近い距離でまとまって、一つの小さな塊として離れて見える拡大教材模型。規則格子、化学反応装置、凝集した液面を添えない。
+9. 透明な液体の中に、ごく小さな粒が上部から下部までばらばらに浮く教材断面を描く。拡大窓でそれらが溶媒の小分子より大きいことを示し、底に厚くたまった堆積層は描かない。
+10. 一枚の教材図に、伸びた一本のたんぱく質の鎖、折りたたみを助ける大きなたんぱく質のくぼみ、そこから出た折りたたまれた同じ鎖を左から順に描く。
+11. 乾電池の豆電球回路を正面の教材図で描き、一つの異常経路が豆電球を飛ばしてつながった場所だけを色で目立たせる。過熱・火花や家庭のコンセントの場面は描かない。
+12. 四つの環が辺を共有して一続きにつながる骨格の教材模型を中央に大きく描く。六角形を三つと、端に五角形を一つ置き、環同士が一本の鎖でつながるように描かない。
+13. 中央にねじの回転軸を固定し、同じ長さの矢印で同じ強さの力を、軸に近い位置と遠い位置の二例で直角に加える。遠い位置の例の回転を曲がった矢印で大きく示す。
+14. 野球の内野手が地面を転がる白球を捕ろうとかがみ、球がグローブの下を通って両脚の間から後ろへ抜ける瞬間を低い視点から描く。使用するボールは一個。
+15. 同じ型の球が規則的に並ぶ半導体の格子図に、置き換わったごく少数の別色の球を混ぜた配置を左右比較で示す。右の格子では各別色の球は周囲の球と同じ格子点に置く。
+16. 五角形の糖モデルを中央に置き、片側に塩基を示す平たい形、別の側にリン酸を示す丸い形を結んだ三部品の構成模型。大きさを変えて三要素を区別する。
+",data/batches/2026-12-29-fixed-cursor-20/crop-evidence.json,AI生成イラスト
+33729,すてろいど,ステロイド,ステロールとそれに類似する化合物の総称。広く無色の結晶。,next1248-ordinary20-word-33729.png,四つの環が辺を共有して一続きにつながる骨格の教材模型を中央に大きく描く。六角形を三つと、端に五角形を一つ置き、環同士が一本の鎖でつながるように描かない。,sheets/fixed-cursor-dd4a451f-20.png,12,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ照明条件の下で、白の基準見本・灰色の見本・濃い灰色の見本を並べる。白の見本に 1 を一つだけ付け、各見本の明るさを表す灰色の棒は順に短くする。
+2. 澱粉を長くつながった同色の粒の鎖で表し、中央に酵素の大きな模型を一つ描く。その後ろでは、同じ粒が数個ずつつながった短い鎖が離れている。
+3. アルコールの二例としてメタノールとエタノールを左右の球棒模型で描く。左右とも炭素についた酸素とその先の水素を同じ色の囲みで強調し、炭素骨格の長さの違いが見える。
+4. 膵臓から血中に出たインスリンの粒を小さく示し、その合図を受ける筋肉細胞にブドウ糖の粒が血中から入る様子を大きく描く。インスリンとブドウ糖は形を変えて区別する。
+5. 左の腎臓からホルモンの合図が中央の骨髄に届き、そこから右の血液へ新しい赤い円盤状の赤血球が出る三段の教材図。矢印は腎臓から骨髄、骨髄から血管の向きにする。
+6. 酸化マグネシウムの立体格子と、水の小さな分子模型を二つの別枠に描く。各例に含まれる酸素の球を共通の形と色にし、相手は片方で金属の球、他方で二個の小さな水素球にする。
+7. 同じ一個体を表す無名の魚形の輪郭から、小さな細胞拡大窓を一つ引く。窓の中には同じ大きさの細胞が複数あり、ある細胞の核と別の細胞の核には異なる型の印が見える。
+8. 空間に浮く小粒のうち何個かが触れないほど近い距離でまとまって、一つの小さな塊として離れて見える拡大教材模型。規則格子、化学反応装置、凝集した液面を添えない。
+9. 透明な液体の中に、ごく小さな粒が上部から下部までばらばらに浮く教材断面を描く。拡大窓でそれらが溶媒の小分子より大きいことを示し、底に厚くたまった堆積層は描かない。
+10. 一枚の教材図に、伸びた一本のたんぱく質の鎖、折りたたみを助ける大きなたんぱく質のくぼみ、そこから出た折りたたまれた同じ鎖を左から順に描く。
+11. 乾電池の豆電球回路を正面の教材図で描き、一つの異常経路が豆電球を飛ばしてつながった場所だけを色で目立たせる。過熱・火花や家庭のコンセントの場面は描かない。
+12. 四つの環が辺を共有して一続きにつながる骨格の教材模型を中央に大きく描く。六角形を三つと、端に五角形を一つ置き、環同士が一本の鎖でつながるように描かない。
+13. 中央にねじの回転軸を固定し、同じ長さの矢印で同じ強さの力を、軸に近い位置と遠い位置の二例で直角に加える。遠い位置の例の回転を曲がった矢印で大きく示す。
+14. 野球の内野手が地面を転がる白球を捕ろうとかがみ、球がグローブの下を通って両脚の間から後ろへ抜ける瞬間を低い視点から描く。使用するボールは一個。
+15. 同じ型の球が規則的に並ぶ半導体の格子図に、置き換わったごく少数の別色の球を混ぜた配置を左右比較で示す。右の格子では各別色の球は周囲の球と同じ格子点に置く。
+16. 五角形の糖モデルを中央に置き、片側に塩基を示す平たい形、別の側にリン酸を示す丸い形を結んだ三部品の構成模型。大きさを変えて三要素を区別する。
+",data/batches/2026-12-29-fixed-cursor-20/crop-evidence.json,AI生成イラスト
+33739,どーぴんぐ,ドーピング,半導体の性質を制御するために不純物を添加すること。,next1248-ordinary20-word-33739.png,同じ型の球が規則的に並ぶ半導体の格子図に、置き換わったごく少数の別色の球を混ぜた配置を左右比較で示す。右の格子では各別色の球は周囲の球と同じ格子点に置く。,sheets/fixed-cursor-dd4a451f-20.png,15,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ照明条件の下で、白の基準見本・灰色の見本・濃い灰色の見本を並べる。白の見本に 1 を一つだけ付け、各見本の明るさを表す灰色の棒は順に短くする。
+2. 澱粉を長くつながった同色の粒の鎖で表し、中央に酵素の大きな模型を一つ描く。その後ろでは、同じ粒が数個ずつつながった短い鎖が離れている。
+3. アルコールの二例としてメタノールとエタノールを左右の球棒模型で描く。左右とも炭素についた酸素とその先の水素を同じ色の囲みで強調し、炭素骨格の長さの違いが見える。
+4. 膵臓から血中に出たインスリンの粒を小さく示し、その合図を受ける筋肉細胞にブドウ糖の粒が血中から入る様子を大きく描く。インスリンとブドウ糖は形を変えて区別する。
+5. 左の腎臓からホルモンの合図が中央の骨髄に届き、そこから右の血液へ新しい赤い円盤状の赤血球が出る三段の教材図。矢印は腎臓から骨髄、骨髄から血管の向きにする。
+6. 酸化マグネシウムの立体格子と、水の小さな分子模型を二つの別枠に描く。各例に含まれる酸素の球を共通の形と色にし、相手は片方で金属の球、他方で二個の小さな水素球にする。
+7. 同じ一個体を表す無名の魚形の輪郭から、小さな細胞拡大窓を一つ引く。窓の中には同じ大きさの細胞が複数あり、ある細胞の核と別の細胞の核には異なる型の印が見える。
+8. 空間に浮く小粒のうち何個かが触れないほど近い距離でまとまって、一つの小さな塊として離れて見える拡大教材模型。規則格子、化学反応装置、凝集した液面を添えない。
+9. 透明な液体の中に、ごく小さな粒が上部から下部までばらばらに浮く教材断面を描く。拡大窓でそれらが溶媒の小分子より大きいことを示し、底に厚くたまった堆積層は描かない。
+10. 一枚の教材図に、伸びた一本のたんぱく質の鎖、折りたたみを助ける大きなたんぱく質のくぼみ、そこから出た折りたたまれた同じ鎖を左から順に描く。
+11. 乾電池の豆電球回路を正面の教材図で描き、一つの異常経路が豆電球を飛ばしてつながった場所だけを色で目立たせる。過熱・火花や家庭のコンセントの場面は描かない。
+12. 四つの環が辺を共有して一続きにつながる骨格の教材模型を中央に大きく描く。六角形を三つと、端に五角形を一つ置き、環同士が一本の鎖でつながるように描かない。
+13. 中央にねじの回転軸を固定し、同じ長さの矢印で同じ強さの力を、軸に近い位置と遠い位置の二例で直角に加える。遠い位置の例の回転を曲がった矢印で大きく示す。
+14. 野球の内野手が地面を転がる白球を捕ろうとかがみ、球がグローブの下を通って両脚の間から後ろへ抜ける瞬間を低い視点から描く。使用するボールは一個。
+15. 同じ型の球が規則的に並ぶ半導体の格子図に、置き換わったごく少数の別色の球を混ぜた配置を左右比較で示す。右の格子では各別色の球は周囲の球と同じ格子点に置く。
+16. 五角形の糖モデルを中央に置き、片側に塩基を示す平たい形、別の側にリン酸を示す丸い形を結んだ三部品の構成模型。大きさを変えて三要素を区別する。
+",data/batches/2026-12-29-fixed-cursor-20/crop-evidence.json,AI生成イラスト
+33744,ぬくれおちど,ヌクレオチド,ヌクレオシドの糖の部分に燐酸が結合したもの。,next1248-ordinary20-word-33744.png,五角形の糖モデルを中央に置き、片側に塩基を示す平たい形、別の側にリン酸を示す丸い形を結んだ三部品の構成模型。大きさを変えて三要素を区別する。,sheets/fixed-cursor-dd4a451f-20.png,16,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ照明条件の下で、白の基準見本・灰色の見本・濃い灰色の見本を並べる。白の見本に 1 を一つだけ付け、各見本の明るさを表す灰色の棒は順に短くする。
+2. 澱粉を長くつながった同色の粒の鎖で表し、中央に酵素の大きな模型を一つ描く。その後ろでは、同じ粒が数個ずつつながった短い鎖が離れている。
+3. アルコールの二例としてメタノールとエタノールを左右の球棒模型で描く。左右とも炭素についた酸素とその先の水素を同じ色の囲みで強調し、炭素骨格の長さの違いが見える。
+4. 膵臓から血中に出たインスリンの粒を小さく示し、その合図を受ける筋肉細胞にブドウ糖の粒が血中から入る様子を大きく描く。インスリンとブドウ糖は形を変えて区別する。
+5. 左の腎臓からホルモンの合図が中央の骨髄に届き、そこから右の血液へ新しい赤い円盤状の赤血球が出る三段の教材図。矢印は腎臓から骨髄、骨髄から血管の向きにする。
+6. 酸化マグネシウムの立体格子と、水の小さな分子模型を二つの別枠に描く。各例に含まれる酸素の球を共通の形と色にし、相手は片方で金属の球、他方で二個の小さな水素球にする。
+7. 同じ一個体を表す無名の魚形の輪郭から、小さな細胞拡大窓を一つ引く。窓の中には同じ大きさの細胞が複数あり、ある細胞の核と別の細胞の核には異なる型の印が見える。
+8. 空間に浮く小粒のうち何個かが触れないほど近い距離でまとまって、一つの小さな塊として離れて見える拡大教材模型。規則格子、化学反応装置、凝集した液面を添えない。
+9. 透明な液体の中に、ごく小さな粒が上部から下部までばらばらに浮く教材断面を描く。拡大窓でそれらが溶媒の小分子より大きいことを示し、底に厚くたまった堆積層は描かない。
+10. 一枚の教材図に、伸びた一本のたんぱく質の鎖、折りたたみを助ける大きなたんぱく質のくぼみ、そこから出た折りたたまれた同じ鎖を左から順に描く。
+11. 乾電池の豆電球回路を正面の教材図で描き、一つの異常経路が豆電球を飛ばしてつながった場所だけを色で目立たせる。過熱・火花や家庭のコンセントの場面は描かない。
+12. 四つの環が辺を共有して一続きにつながる骨格の教材模型を中央に大きく描く。六角形を三つと、端に五角形を一つ置き、環同士が一本の鎖でつながるように描かない。
+13. 中央にねじの回転軸を固定し、同じ長さの矢印で同じ強さの力を、軸に近い位置と遠い位置の二例で直角に加える。遠い位置の例の回転を曲がった矢印で大きく示す。
+14. 野球の内野手が地面を転がる白球を捕ろうとかがみ、球がグローブの下を通って両脚の間から後ろへ抜ける瞬間を低い視点から描く。使用するボールは一個。
+15. 同じ型の球が規則的に並ぶ半導体の格子図に、置き換わったごく少数の別色の球を混ぜた配置を左右比較で示す。右の格子では各別色の球は周囲の球と同じ格子点に置く。
+16. 五角形の糖モデルを中央に置き、片側に塩基を示す平たい形、別の側にリン酸を示す丸い形を結んだ三部品の構成模型。大きさを変えて三要素を区別する。
+",data/batches/2026-12-29-fixed-cursor-20/crop-evidence.json,AI生成イラスト

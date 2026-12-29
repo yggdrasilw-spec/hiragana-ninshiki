@@ -188023,7 +188023,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104077,
@@ -188033,7 +188033,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -188052,7 +188052,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 103017,
@@ -188062,7 +188062,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 103018,
@@ -188072,7 +188072,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 103019,
@@ -188082,7 +188082,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -213380,7 +213380,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111731,
@@ -213390,7 +213390,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111732,
@@ -213400,7 +213400,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111733,
@@ -213410,7 +213410,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -261930,7 +261930,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 107877,
@@ -261940,7 +261940,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -286530,7 +286530,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113003,
@@ -286540,7 +286540,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -289460,7 +289460,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 108388,
@@ -289470,7 +289470,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -304704,7 +304704,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115608,
@@ -304714,7 +304714,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -305139,7 +305139,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104114,
@@ -305149,7 +305149,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -305371,7 +305371,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 106604,
@@ -305381,7 +305381,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -305429,7 +305429,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109042,
@@ -305439,7 +305439,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -308600,7 +308600,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111677,
@@ -308610,7 +308610,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -308716,7 +308716,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104404,
@@ -308726,7 +308726,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -308832,7 +308832,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116139,
@@ -308842,7 +308842,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -309238,7 +309238,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109257,
@@ -309248,7 +309248,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -309441,7 +309441,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 106824,
@@ -309451,7 +309451,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -310891,7 +310891,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109303,
@@ -310901,7 +310901,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -310920,7 +310920,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 106883,
@@ -310930,7 +310930,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -311529,7 +311529,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114879,
@@ -311539,7 +311539,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -312892,7 +312892,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113629,
@@ -312902,7 +312902,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -313414,7 +313414,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111786,
@@ -313424,7 +313424,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -313617,7 +313617,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109370,
@@ -313627,7 +313627,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -313646,7 +313646,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111789,
@@ -313656,7 +313656,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -313965,7 +313965,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104548,
@@ -313975,7 +313975,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -314226,7 +314226,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114903,
@@ -314236,7 +314236,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -314342,7 +314342,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104552,
@@ -314352,7 +314352,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -314893,7 +314893,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113650,
@@ -314903,7 +314903,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -315154,7 +315154,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 102196,
@@ -315164,7 +315164,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -315328,7 +315328,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111827,
@@ -315338,7 +315338,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -315705,7 +315705,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 106961,
@@ -315715,7 +315715,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -316401,7 +316401,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115723,
@@ -316411,7 +316411,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -316546,7 +316546,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 106967,
@@ -316556,7 +316556,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -317329,7 +317329,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116613,
@@ -317339,7 +317339,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -317358,7 +317358,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116163,
@@ -317368,7 +317368,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -317648,7 +317648,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116166,
@@ -317658,7 +317658,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -317822,7 +317822,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114924,
@@ -317832,7 +317832,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -318025,7 +318025,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109452,
@@ -318035,7 +318035,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -318112,7 +318112,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 106988,
@@ -318122,7 +318122,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -318257,7 +318257,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113700,
@@ -318267,7 +318267,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -318402,7 +318402,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114929,
@@ -318412,7 +318412,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -318576,7 +318576,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115737,
@@ -318586,7 +318586,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -318634,7 +318634,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104608,
@@ -318644,7 +318644,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -318721,7 +318721,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116170,
@@ -318731,7 +318731,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -318895,7 +318895,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109473,
@@ -318905,7 +318905,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -319127,7 +319127,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115739,
@@ -319137,7 +319137,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -319272,7 +319272,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104615,
@@ -319282,7 +319282,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -319562,7 +319562,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 103212,
@@ -319572,7 +319572,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -320026,7 +320026,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109507,
@@ -320036,7 +320036,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -320287,7 +320287,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109519,
@@ -320297,7 +320297,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -320461,7 +320461,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111911,
@@ -320471,7 +320471,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -321070,7 +321070,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109549,
@@ -321080,7 +321080,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -321186,7 +321186,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104657,
@@ -321196,7 +321196,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -321805,7 +321805,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 107068,
@@ -321815,7 +321815,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -322095,7 +322095,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109580,
@@ -322105,7 +322105,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -322443,7 +322443,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109588,
@@ -322453,7 +322453,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -322617,7 +322617,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113756,
@@ -322627,7 +322627,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -322675,7 +322675,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109592,
@@ -322685,7 +322685,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -322704,7 +322704,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114947,
@@ -322714,7 +322714,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -322762,7 +322762,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115753,
@@ -322772,7 +322772,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -322994,7 +322994,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116394,
@@ -323004,7 +323004,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -323052,7 +323052,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109595,
@@ -323062,7 +323062,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -323081,7 +323081,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109596,
@@ -323091,7 +323091,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -323226,7 +323226,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113764,
@@ -323236,7 +323236,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -323603,7 +323603,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 107104,
@@ -323613,7 +323613,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -323632,7 +323632,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116534,
@@ -323642,7 +323642,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -323690,7 +323690,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111957,
@@ -323700,7 +323700,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -323777,7 +323777,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111959,
@@ -323787,7 +323787,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -324676,7 +324676,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111973,
@@ -324686,7 +324686,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -326300,7 +326300,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104780,
@@ -326310,7 +326310,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -326474,7 +326474,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111995,
@@ -326484,7 +326484,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -326996,7 +326996,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113813,
@@ -327006,7 +327006,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -327054,7 +327054,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109689,
@@ -327064,7 +327064,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -327953,7 +327953,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112023,
@@ -327963,7 +327963,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -328997,7 +328997,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112045,
@@ -329007,7 +329007,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -329519,7 +329519,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113850,
@@ -329529,7 +329529,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -329751,7 +329751,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113854,
@@ -329761,7 +329761,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -329983,7 +329983,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104849,
@@ -329993,7 +329993,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -330157,7 +330157,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113858,
@@ -330167,7 +330167,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -330418,7 +330418,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 107245,
@@ -330428,7 +330428,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -330824,7 +330824,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109766,
@@ -330834,7 +330834,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -331172,7 +331172,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115798,
@@ -331182,7 +331182,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -331578,7 +331578,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112104,
@@ -331588,7 +331588,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -331723,7 +331723,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115026,
@@ -331733,7 +331733,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -331839,7 +331839,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 102236,
@@ -331849,7 +331849,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -332245,7 +332245,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104873,
@@ -332255,7 +332255,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -334604,7 +334604,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116195,
@@ -334614,7 +334614,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -334749,7 +334749,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113889,
@@ -334759,7 +334759,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -335068,7 +335068,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116406,
@@ -335078,7 +335078,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -335561,7 +335561,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109826,
@@ -335571,7 +335571,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -335735,7 +335735,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113903,
@@ -335745,7 +335745,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -335938,7 +335938,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109838,
@@ -335948,7 +335948,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -336460,7 +336460,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116200,
@@ -336470,7 +336470,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -337417,7 +337417,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115821,
@@ -337427,7 +337427,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -340802,7 +340802,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112522,
@@ -340812,7 +340812,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -340831,7 +340831,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116253,
@@ -340841,7 +340841,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -340918,7 +340918,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114183,
@@ -340928,7 +340928,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -341150,7 +341150,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116444,
@@ -341160,7 +341160,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -342194,7 +342194,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115920,
@@ -342204,7 +342204,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -342455,7 +342455,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110344,
@@ -342465,7 +342465,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -342542,7 +342542,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114209,
@@ -342552,7 +342552,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -342687,7 +342687,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114212,
@@ -342697,7 +342697,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -343267,7 +343267,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 107755,
@@ -343277,7 +343277,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -343325,7 +343325,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110374,
@@ -343335,7 +343335,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -343354,7 +343354,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112574,
@@ -343364,7 +343364,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -343499,7 +343499,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114223,
@@ -343509,7 +343509,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -344166,7 +344166,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 103488,
@@ -344176,7 +344176,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -344282,7 +344282,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 103489,
@@ -344292,7 +344292,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -344369,7 +344369,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110384,
@@ -344379,7 +344379,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -344427,7 +344427,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114230,
@@ -344437,7 +344437,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -344572,7 +344572,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112596,
@@ -344582,7 +344582,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -344601,7 +344601,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110396,
@@ -344611,7 +344611,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -344920,7 +344920,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110403,
@@ -344930,7 +344930,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -345152,7 +345152,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112608,
@@ -345162,7 +345162,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -345210,7 +345210,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 105333,
@@ -345220,7 +345220,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -345297,7 +345297,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 103490,
@@ -345307,7 +345307,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -345355,7 +345355,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 102307,
@@ -345365,7 +345365,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -346428,7 +346428,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 107801,
@@ -346438,7 +346438,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -346892,7 +346892,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 107827,
@@ -346902,7 +346902,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -347356,7 +347356,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 105395,
@@ -347366,7 +347366,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -347530,7 +347530,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116261,
@@ -347540,7 +347540,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -347588,7 +347588,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114274,
@@ -347598,7 +347598,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -347617,7 +347617,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 107840,
@@ -347627,7 +347627,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -347849,7 +347849,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115331,
@@ -347859,7 +347859,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -349792,7 +349792,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115342,
@@ -349802,7 +349802,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -350169,7 +350169,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 107922,
@@ -350179,7 +350179,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -350198,7 +350198,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112717,
@@ -350208,7 +350208,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -350227,7 +350227,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110544,
@@ -350237,7 +350237,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -350256,7 +350256,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 107924,
@@ -350266,7 +350266,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -350314,7 +350314,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112718,
@@ -350324,7 +350324,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -350488,7 +350488,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 107927,
@@ -350498,7 +350498,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -350517,7 +350517,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115955,
@@ -350527,7 +350527,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -351155,7 +351155,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115355,
@@ -351165,7 +351165,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -351242,7 +351242,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115356,
@@ -351252,7 +351252,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -351329,7 +351329,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115357,
@@ -351339,7 +351339,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -351358,7 +351358,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 107942,
@@ -351368,7 +351368,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -351503,7 +351503,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112743,
@@ -351513,7 +351513,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -351909,7 +351909,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116272,
@@ -351919,7 +351919,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -351938,7 +351938,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 107951,
@@ -351948,7 +351948,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -352228,7 +352228,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 107955,
@@ -352238,7 +352238,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -352895,7 +352895,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 107971,
@@ -352905,7 +352905,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -353446,7 +353446,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 102005,
@@ -353456,7 +353456,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -354316,7 +354316,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110638,
@@ -354326,7 +354326,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -354345,7 +354345,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 108016,
@@ -354355,7 +354355,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -354519,7 +354519,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114346,
@@ -354529,7 +354529,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -354751,7 +354751,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110649,
@@ -354761,7 +354761,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -354838,7 +354838,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112800,
@@ -354848,7 +354848,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -355041,7 +355041,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112802,
@@ -355051,7 +355051,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -356665,7 +356665,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115389,
@@ -356675,7 +356675,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -356781,7 +356781,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 108063,
@@ -356791,7 +356791,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -357158,7 +357158,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 103629,
@@ -357168,7 +357168,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -358086,7 +358086,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114400,
@@ -358096,7 +358096,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -358550,7 +358550,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 108105,
@@ -358560,7 +358560,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -358666,7 +358666,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110731,
@@ -358676,7 +358676,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -359217,7 +359217,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115413,
@@ -359227,7 +359227,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -359507,7 +359507,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 105716,
@@ -359517,7 +359517,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -359652,7 +359652,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115417,
@@ -359662,7 +359662,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -359739,7 +359739,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115418,
@@ -359749,7 +359749,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -359855,7 +359855,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112893,
@@ -359865,7 +359865,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -360087,7 +360087,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115419,
@@ -360097,7 +360097,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -360290,7 +360290,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112897,
@@ -360300,7 +360300,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -360493,7 +360493,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112898,
@@ -360503,7 +360503,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -360812,7 +360812,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114436,
@@ -360822,7 +360822,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -360870,7 +360870,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 105747,
@@ -360880,7 +360880,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -361943,7 +361943,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114452,
@@ -361953,7 +361953,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -362117,7 +362117,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110827,
@@ -362127,7 +362127,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -362494,7 +362494,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 108216,
@@ -362504,7 +362504,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -362523,7 +362523,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114461,
@@ -362533,7 +362533,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -362581,7 +362581,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 108217,
@@ -362591,7 +362591,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -362755,7 +362755,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114464,
@@ -362765,7 +362765,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -362784,7 +362784,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110845,
@@ -362794,7 +362794,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -362813,7 +362813,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110846,
@@ -362823,7 +362823,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -365086,7 +365086,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110850,
@@ -365096,7 +365096,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -365318,7 +365318,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 108230,
@@ -365328,7 +365328,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -366014,7 +366014,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 105775,
@@ -366024,7 +366024,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -366217,7 +366217,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110868,
@@ -366227,7 +366227,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -366362,7 +366362,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114487,
@@ -366372,7 +366372,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -367493,7 +367493,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 108273,
@@ -367503,7 +367503,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -367580,7 +367580,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110895,
@@ -367590,7 +367590,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -367609,7 +367609,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114505,
@@ -367619,7 +367619,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -368044,7 +368044,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115463,
@@ -368054,7 +368054,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -368102,7 +368102,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112977,
@@ -368112,7 +368112,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -368827,7 +368827,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 108295,
@@ -368837,7 +368837,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -369175,7 +369175,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116485,
@@ -369185,7 +369185,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -369233,7 +369233,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115471,
@@ -369243,7 +369243,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -369900,7 +369900,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115477,
@@ -369910,7 +369910,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -370306,7 +370306,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114536,
@@ -370316,7 +370316,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -370770,7 +370770,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 108336,
@@ -370780,7 +370780,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -373757,7 +373757,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114571,
@@ -373767,7 +373767,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -374018,7 +374018,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116316,
@@ -374028,7 +374028,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -374105,7 +374105,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115515,
@@ -374115,7 +374115,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -374250,7 +374250,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115517,
@@ -374260,7 +374260,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -374975,7 +374975,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113088,
@@ -374985,7 +374985,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -376135,7 +376135,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113114,
@@ -376145,7 +376145,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -376396,7 +376396,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 106034,
@@ -376406,7 +376406,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -376425,7 +376425,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111080,
@@ -376435,7 +376435,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -377353,7 +377353,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 108497,
@@ -377363,7 +377363,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -377411,7 +377411,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113137,
@@ -377421,7 +377421,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -377875,7 +377875,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111103,
@@ -377885,7 +377885,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -377904,7 +377904,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 106071,
@@ -377914,7 +377914,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -377933,7 +377933,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 108521,
@@ -377943,7 +377943,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -377991,7 +377991,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 106075,
@@ -378001,7 +378001,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -378977,7 +378977,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113162,
@@ -378987,7 +378987,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -379354,7 +379354,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 102124,
@@ -379364,7 +379364,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -379499,7 +379499,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113165,
@@ -379509,7 +379509,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -380514,7 +380514,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111152,
@@ -380524,7 +380524,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -381007,7 +381007,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115551,
@@ -381017,7 +381017,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -381761,7 +381761,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111175,
@@ -381771,7 +381771,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -382515,7 +382515,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114641,
@@ -382525,7 +382525,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -383182,7 +383182,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114651,
@@ -383192,7 +383192,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -383414,7 +383414,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111231,
@@ -383424,7 +383424,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -384342,7 +384342,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114665,
@@ -384352,7 +384352,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -384458,7 +384458,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116075,
@@ -384468,7 +384468,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -418405,7 +418405,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 108832,
@@ -418415,7 +418415,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 108833,
@@ -418425,7 +418425,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 108834,
@@ -418435,7 +418435,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -418454,7 +418454,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116098,
@@ -418464,7 +418464,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116099,
@@ -418474,7 +418474,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -418708,7 +418708,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104073,
@@ -418718,7 +418718,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104074,
@@ -418728,7 +418728,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -419274,7 +419274,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113416,
@@ -419284,7 +419284,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113417,
@@ -419294,7 +419294,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -419313,7 +419313,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113418,
@@ -419323,7 +419323,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113419,
@@ -419333,7 +419333,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -419597,7 +419597,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 106586,
@@ -419607,7 +419607,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 106587,
@@ -419617,7 +419617,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 106588,
@@ -419627,7 +419627,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -420262,7 +420262,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104291,
@@ -420272,7 +420272,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104292,
@@ -420282,7 +420282,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -420984,7 +420984,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114853,
@@ -420994,7 +420994,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114854,
@@ -421004,7 +421004,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -421404,7 +421404,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111736,
@@ -421414,7 +421414,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111737,
@@ -421424,7 +421424,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 111738,
@@ -421434,7 +421434,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -422713,7 +422713,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113770,
@@ -422723,7 +422723,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 113771,
@@ -422733,7 +422733,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -422879,7 +422879,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114966,
@@ -422889,7 +422889,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 114967,
@@ -422899,7 +422899,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -423367,7 +423367,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104774,
@@ -423377,7 +423377,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104775,
@@ -423387,7 +423387,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -424099,7 +424099,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104955,
@@ -424109,7 +424109,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104956,
@@ -424119,7 +424119,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -424460,7 +424460,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115150,
@@ -424470,7 +424470,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115151,
@@ -424480,7 +424480,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -424792,7 +424792,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115868,
@@ -424802,7 +424802,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115869,
@@ -424812,7 +424812,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -426198,7 +426198,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 105322,
@@ -426208,7 +426208,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 105323,
@@ -426218,7 +426218,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -428024,7 +428024,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112785,
@@ -428034,7 +428034,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112786,
@@ -428044,7 +428044,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -428063,7 +428063,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110657,
@@ -428073,7 +428073,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110658,
@@ -428083,7 +428083,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110659,
@@ -428093,7 +428093,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110660,
@@ -428103,7 +428103,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110661,
@@ -428113,7 +428113,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110662,
@@ -428123,7 +428123,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -428865,7 +428865,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116288,
@@ -428875,7 +428875,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116289,
@@ -428885,7 +428885,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 116290,
@@ -428895,7 +428895,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -437162,7 +437162,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 106353,
@@ -437172,7 +437172,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -437491,7 +437491,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 104066,
@@ -437501,7 +437501,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -440589,7 +440589,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 109276,
@@ -440599,7 +440599,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -443775,7 +443775,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 103313,
@@ -443785,7 +443785,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -450956,7 +450956,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 110866,
@@ -450966,7 +450966,7 @@ const reviewedSpellingGroups =
         "genre": "earthScience",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -451101,7 +451101,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 106054,
@@ -451111,7 +451111,7 @@ const reviewedSpellingGroups =
         "genre": "biology",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -451130,7 +451130,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 106061,
@@ -451140,7 +451140,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -451362,7 +451362,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 112613,
@@ -451372,7 +451372,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -451478,7 +451478,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 108496,
@@ -451488,7 +451488,7 @@ const reviewedSpellingGroups =
         "genre": "chemistry",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],
@@ -451692,7 +451692,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": null
+        "sourceStatus": "editorial-source-verified"
       },
       {
         "id": 115358,
@@ -451702,7 +451702,7 @@ const reviewedSpellingGroups =
         "genre": "physics",
         "asset": null,
         "imageMode": "none",
-        "sourceStatus": "source-checked-provisional"
+        "sourceStatus": "editorial-source-verified"
       }
     ],
     "comparisonIds": [],

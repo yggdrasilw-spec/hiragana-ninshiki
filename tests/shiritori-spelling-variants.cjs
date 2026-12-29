@@ -82,7 +82,16 @@ for (const group of editorial) {
   assert.deepEqual(view.comparisonImages?.[i]?.map(image => image.asset) || [], pictures);
   if (pictures.length) assert.deepEqual(vocab.project(view,[i]).comparisonImages,[view.comparisonImages[i]]);
 
-  assert.deepEqual(view.spellings[i], [...new Set(alternatives.map(member => member.word).filter(word => word !== chosen.word))]);
+  const expectedSpellings = alternatives.map(member => member.word).filter(word => word !== chosen.word);
+  if (group.representativeId === 12747) {
+    const additional = raw.words.findIndex((word, j) => word === '不断草'
+      && raw.meanings[j] === '長い水分の多い白っぽい茎に大きな緑色の葉をつける。'
+      && raw.imagequeries[j].synonym?.id === 'plant:12747');
+    assert.ok(additional >= 0, '不断草 must be the already reviewed Swiss chard sense');
+    assert.equal(raw.imagequeries.find(q => q.synonym?.id === 'plant:12747')?.synonym.id, 'plant:12747');
+    expectedSpellings.unshift(raw.words[additional]);
+  }
+  assert.deepEqual(view.spellings[i], [...new Set(expectedSpellings)]);
   for (const member of group.members) {
     const index = raw.meanings.findIndex((meaning, j) => meaning === member.meaning && raw.words[j] === member.word
       && raw.imagequeries[j].asset === member.asset && raw.meaningLevels[j] === member.level);
@@ -91,7 +100,7 @@ for (const group of editorial) {
     assert.deepEqual(alone.words, [member.word]);
     assert.deepEqual(alone.meaningLevels, [member.level]);
     assert.deepEqual(alone.genres, [member.genre]);
-    const expected = primaryAsset?.asset
+    const expected = group.representativeId === 12747 ? raw.imagequeries[index] : primaryAsset?.asset
       ? {...raw.imagequeries[index],asset:primaryAsset.asset,mode:'asset',credit:group.members.filter(m=>m.asset)
           .sort((a,b)=>a.id-b.id)[0].credit ?? raw.imagequeries.find(q=>q.asset===primaryAsset.asset)?.credit}
       : raw.imagequeries[index];

@@ -1,0 +1,493 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+39739,きかいせいたい,幾何異性体,二重結合などで回転が制限されるため、置換基の配置が異なる異性体どうし。,next1248-ordinary19-word-39739.png,左右二つの小さな分子模型で、炭素二個が作る二重結合と両端の置換基を同じ材料と数で描く。二重結合はそれぞれ横向きで中央の棒は二本。左は二つの大きな同色基が両方上、右は片方上で片方下。余る二つの位置には小さな同色の水素球を置く。,sheets/fixed-cursor-dd4a451f-19.png,2,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 電離度を見せるため、透明な容器の液体中に同じ二色の粒模型を用意する。つながった二色一組を三組、離れた二色の粒を各一個置く。離れた二粒を囲う枠と残り三組の間には十分な余白を取り、分裂が起きた一組だけをたどれるようにする。
+2. 左右二つの小さな分子模型で、炭素二個が作る二重結合と両端の置換基を同じ材料と数で描く。二重結合はそれぞれ横向きで中央の棒は二本。左は二つの大きな同色基が両方上、右は片方上で片方下。余る二つの位置には小さな同色の水素球を置く。
+3. 同じ時点の草地の小区画を真上から観察する。実際の草地に細い正方形の調査枠を置き、その中に生えていた植物一式を乾燥標本として真横の秤に載せ、枠全体と標本全体を細い線で対応させる。
+4. 海面の一般的な断面図で、空気中の二酸化炭素を表す小さな分子が海面から海水の中へ入る矢印を描く。下の小窓で、同じ海水のpHが吸収前より吸収後で少し下がることを、中央の中性線より上にある二本の目盛り付きの棒で示す。
+5. 中世日本の架空の役所で、役人が田畑を表す小さな区画図のわきに穴あき銭の束を置いて、土地の値を銭で換算した記録を作っている。銭は田の上で栽培される物のように描かず、米の収穫量を量る道具は画面に置かない。
+6. 清の税制を説明する架空の帳場。左側の人物の人数を表す小札が田地を表す札の束へ合流することを細い矢印で示し、右側では田地税の一つの受け皿へ銀の塊で納める。人物札に肖像や実在の税帳の文字を描かない。
+7. 同じ種類の薄い植物組織の顕微鏡用スライドを二枚並べる。片方は透明で細部が見えにくく、右の片方には色のついた一滴と、丸い観察窓で輪郭と内部が見えやすくなった多数の細胞を付す。薬品名や調製手順は描かない。
+8. 血管内を流れる丸い運搬たんぱく質の模式図を中央に描き、その表面に小さな鉄イオンの球が付いた状態を見せる。赤血球は背景に薄く置く。鉄の球は赤血球内や血管壁に直接結び付けない。
+9. 肩関節の教材断面を主図にして、肩甲骨の関節窩に上腕骨頭が乗る形を描く。肩甲骨から上腕骨頭付近に向かう四つの短い筋肉と腱を前面図・背面図の二方向で見せる。前面は肩甲下筋、背面は上から棘上筋・棘下筋・小円筋、同じ三角筋を重複して足さない。
+10. 人の背面から見た腰の解剖模型で、下の肋骨と骨盤の上縁、腰椎を簡略に示し、腰椎のすぐ左右にある深層の筋を強調する。骨盤の上縁と第12肋骨を結ぶ位置で、臀部や背中全体には広げない。
+11. 温度計の目盛りが摂氏20度を指す例と、秤に載せたおもりの質量が2キログラムと一つの値で表示される例を並べ、各値を器具のすぐそばに大きく見せる。左右の向きや方角、矢印は不要。
+12. アルケンの例としてエチレンの球棒模型を正面から一つ。中央の炭素二個を二本の平行な棒で結び、各炭素に小さな水素球二個ずつを単結合で結ぶ。四つの水素を含む模型は同一平面上に置く。
+13. アルカンの例としてエタンの球棒模型を斜めから一つ。大きな炭素球二個を一本の棒で結び、それぞれの炭素球から小さな水素球三個へ一本ずつの棒を伸ばす。水素が合計六個あることが見える角度で描く。
+14. 同じ色と個数の球を使い分子骨格を二つ並べる。左は炭素四球が一本道につながる骨格、右は炭素の中心一球からほかの炭素三球が枝分かれする骨格。二重結合を入れず、水素は省略した骨格モデルとして描く。
+15. 一般的なアルコールの球棒模型の端にあるヒドロキシ基を拡大する。酸素球一つは小さな水素球一つと大きな炭素球一つをそれぞれ一本の棒で結ぶ。酸素と水素だけを同じ淡い囲みで強調し、炭素は囲まない。
+16. 同じ三つの球を結んだ分子模型を左右に置き、左と右で末端の一球の色と形だけを変える。一組の矢印で左から右へ示し、交換後も骨格と総結合数を同じに保つ。特定の薬剤や反応条件は描かない。
+",data/batches/2026-12-29-fixed-cursor-19/crop-evidence.json,AI生成イラスト
+25486,かんだかせい,貫高制,土地の規模や軍役などの基準を銭の額で示した制度。,next1248-ordinary19-word-25486.png,中世日本の架空の役所で、役人が田畑を表す小さな区画図のわきに穴あき銭の束を置いて、土地の値を銭で換算した記録を作っている。銭は田の上で栽培される物のように描かず、米の収穫量を量る道具は画面に置かない。,sheets/fixed-cursor-dd4a451f-19.png,5,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 電離度を見せるため、透明な容器の液体中に同じ二色の粒模型を用意する。つながった二色一組を三組、離れた二色の粒を各一個置く。離れた二粒を囲う枠と残り三組の間には十分な余白を取り、分裂が起きた一組だけをたどれるようにする。
+2. 左右二つの小さな分子模型で、炭素二個が作る二重結合と両端の置換基を同じ材料と数で描く。二重結合はそれぞれ横向きで中央の棒は二本。左は二つの大きな同色基が両方上、右は片方上で片方下。余る二つの位置には小さな同色の水素球を置く。
+3. 同じ時点の草地の小区画を真上から観察する。実際の草地に細い正方形の調査枠を置き、その中に生えていた植物一式を乾燥標本として真横の秤に載せ、枠全体と標本全体を細い線で対応させる。
+4. 海面の一般的な断面図で、空気中の二酸化炭素を表す小さな分子が海面から海水の中へ入る矢印を描く。下の小窓で、同じ海水のpHが吸収前より吸収後で少し下がることを、中央の中性線より上にある二本の目盛り付きの棒で示す。
+5. 中世日本の架空の役所で、役人が田畑を表す小さな区画図のわきに穴あき銭の束を置いて、土地の値を銭で換算した記録を作っている。銭は田の上で栽培される物のように描かず、米の収穫量を量る道具は画面に置かない。
+6. 清の税制を説明する架空の帳場。左側の人物の人数を表す小札が田地を表す札の束へ合流することを細い矢印で示し、右側では田地税の一つの受け皿へ銀の塊で納める。人物札に肖像や実在の税帳の文字を描かない。
+7. 同じ種類の薄い植物組織の顕微鏡用スライドを二枚並べる。片方は透明で細部が見えにくく、右の片方には色のついた一滴と、丸い観察窓で輪郭と内部が見えやすくなった多数の細胞を付す。薬品名や調製手順は描かない。
+8. 血管内を流れる丸い運搬たんぱく質の模式図を中央に描き、その表面に小さな鉄イオンの球が付いた状態を見せる。赤血球は背景に薄く置く。鉄の球は赤血球内や血管壁に直接結び付けない。
+9. 肩関節の教材断面を主図にして、肩甲骨の関節窩に上腕骨頭が乗る形を描く。肩甲骨から上腕骨頭付近に向かう四つの短い筋肉と腱を前面図・背面図の二方向で見せる。前面は肩甲下筋、背面は上から棘上筋・棘下筋・小円筋、同じ三角筋を重複して足さない。
+10. 人の背面から見た腰の解剖模型で、下の肋骨と骨盤の上縁、腰椎を簡略に示し、腰椎のすぐ左右にある深層の筋を強調する。骨盤の上縁と第12肋骨を結ぶ位置で、臀部や背中全体には広げない。
+11. 温度計の目盛りが摂氏20度を指す例と、秤に載せたおもりの質量が2キログラムと一つの値で表示される例を並べ、各値を器具のすぐそばに大きく見せる。左右の向きや方角、矢印は不要。
+12. アルケンの例としてエチレンの球棒模型を正面から一つ。中央の炭素二個を二本の平行な棒で結び、各炭素に小さな水素球二個ずつを単結合で結ぶ。四つの水素を含む模型は同一平面上に置く。
+13. アルカンの例としてエタンの球棒模型を斜めから一つ。大きな炭素球二個を一本の棒で結び、それぞれの炭素球から小さな水素球三個へ一本ずつの棒を伸ばす。水素が合計六個あることが見える角度で描く。
+14. 同じ色と個数の球を使い分子骨格を二つ並べる。左は炭素四球が一本道につながる骨格、右は炭素の中心一球からほかの炭素三球が枝分かれする骨格。二重結合を入れず、水素は省略した骨格モデルとして描く。
+15. 一般的なアルコールの球棒模型の端にあるヒドロキシ基を拡大する。酸素球一つは小さな水素球一つと大きな炭素球一つをそれぞれ一本の棒で結ぶ。酸素と水素だけを同じ淡い囲みで強調し、炭素は囲まない。
+16. 同じ三つの球を結んだ分子模型を左右に置き、左と右で末端の一球の色と形だけを変える。一組の矢印で左から右へ示し、交換後も骨格と総結合数を同じに保つ。特定の薬剤や反応条件は描かない。
+",data/batches/2026-12-29-fixed-cursor-19/crop-evidence.json,AI生成イラスト
+25814,ちていぎん,地丁銀,清で人頭税を地税へ繰り入れて銀納した税制。,next1248-ordinary19-word-25814.png,清の税制を説明する架空の帳場。左側の人物の人数を表す小札が田地を表す札の束へ合流することを細い矢印で示し、右側では田地税の一つの受け皿へ銀の塊で納める。人物札に肖像や実在の税帳の文字を描かない。,sheets/fixed-cursor-dd4a451f-19.png,6,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 電離度を見せるため、透明な容器の液体中に同じ二色の粒模型を用意する。つながった二色一組を三組、離れた二色の粒を各一個置く。離れた二粒を囲う枠と残り三組の間には十分な余白を取り、分裂が起きた一組だけをたどれるようにする。
+2. 左右二つの小さな分子模型で、炭素二個が作る二重結合と両端の置換基を同じ材料と数で描く。二重結合はそれぞれ横向きで中央の棒は二本。左は二つの大きな同色基が両方上、右は片方上で片方下。余る二つの位置には小さな同色の水素球を置く。
+3. 同じ時点の草地の小区画を真上から観察する。実際の草地に細い正方形の調査枠を置き、その中に生えていた植物一式を乾燥標本として真横の秤に載せ、枠全体と標本全体を細い線で対応させる。
+4. 海面の一般的な断面図で、空気中の二酸化炭素を表す小さな分子が海面から海水の中へ入る矢印を描く。下の小窓で、同じ海水のpHが吸収前より吸収後で少し下がることを、中央の中性線より上にある二本の目盛り付きの棒で示す。
+5. 中世日本の架空の役所で、役人が田畑を表す小さな区画図のわきに穴あき銭の束を置いて、土地の値を銭で換算した記録を作っている。銭は田の上で栽培される物のように描かず、米の収穫量を量る道具は画面に置かない。
+6. 清の税制を説明する架空の帳場。左側の人物の人数を表す小札が田地を表す札の束へ合流することを細い矢印で示し、右側では田地税の一つの受け皿へ銀の塊で納める。人物札に肖像や実在の税帳の文字を描かない。
+7. 同じ種類の薄い植物組織の顕微鏡用スライドを二枚並べる。片方は透明で細部が見えにくく、右の片方には色のついた一滴と、丸い観察窓で輪郭と内部が見えやすくなった多数の細胞を付す。薬品名や調製手順は描かない。
+8. 血管内を流れる丸い運搬たんぱく質の模式図を中央に描き、その表面に小さな鉄イオンの球が付いた状態を見せる。赤血球は背景に薄く置く。鉄の球は赤血球内や血管壁に直接結び付けない。
+9. 肩関節の教材断面を主図にして、肩甲骨の関節窩に上腕骨頭が乗る形を描く。肩甲骨から上腕骨頭付近に向かう四つの短い筋肉と腱を前面図・背面図の二方向で見せる。前面は肩甲下筋、背面は上から棘上筋・棘下筋・小円筋、同じ三角筋を重複して足さない。
+10. 人の背面から見た腰の解剖模型で、下の肋骨と骨盤の上縁、腰椎を簡略に示し、腰椎のすぐ左右にある深層の筋を強調する。骨盤の上縁と第12肋骨を結ぶ位置で、臀部や背中全体には広げない。
+11. 温度計の目盛りが摂氏20度を指す例と、秤に載せたおもりの質量が2キログラムと一つの値で表示される例を並べ、各値を器具のすぐそばに大きく見せる。左右の向きや方角、矢印は不要。
+12. アルケンの例としてエチレンの球棒模型を正面から一つ。中央の炭素二個を二本の平行な棒で結び、各炭素に小さな水素球二個ずつを単結合で結ぶ。四つの水素を含む模型は同一平面上に置く。
+13. アルカンの例としてエタンの球棒模型を斜めから一つ。大きな炭素球二個を一本の棒で結び、それぞれの炭素球から小さな水素球三個へ一本ずつの棒を伸ばす。水素が合計六個あることが見える角度で描く。
+14. 同じ色と個数の球を使い分子骨格を二つ並べる。左は炭素四球が一本道につながる骨格、右は炭素の中心一球からほかの炭素三球が枝分かれする骨格。二重結合を入れず、水素は省略した骨格モデルとして描く。
+15. 一般的なアルコールの球棒模型の端にあるヒドロキシ基を拡大する。酸素球一つは小さな水素球一つと大きな炭素球一つをそれぞれ一本の棒で結ぶ。酸素と水素だけを同じ淡い囲みで強調し、炭素は囲まない。
+16. 同じ三つの球を結んだ分子模型を左右に置き、左と右で末端の一球の色と形だけを変える。一組の矢印で左から右へ示し、交換後も骨格と総結合数を同じに保つ。特定の薬剤や反応条件は描かない。
+",data/batches/2026-12-29-fixed-cursor-19/crop-evidence.json,AI生成イラスト
+36331,せんしょくほう,染色法,顕微鏡で観察するために、細胞や組織に色をつける技術。,next1248-ordinary19-word-36331.png,同じ種類の薄い植物組織の顕微鏡用スライドを二枚並べる。片方は透明で細部が見えにくく、右の片方には色のついた一滴と、丸い観察窓で輪郭と内部が見えやすくなった多数の細胞を付す。薬品名や調製手順は描かない。,sheets/fixed-cursor-dd4a451f-19.png,7,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 電離度を見せるため、透明な容器の液体中に同じ二色の粒模型を用意する。つながった二色一組を三組、離れた二色の粒を各一個置く。離れた二粒を囲う枠と残り三組の間には十分な余白を取り、分裂が起きた一組だけをたどれるようにする。
+2. 左右二つの小さな分子模型で、炭素二個が作る二重結合と両端の置換基を同じ材料と数で描く。二重結合はそれぞれ横向きで中央の棒は二本。左は二つの大きな同色基が両方上、右は片方上で片方下。余る二つの位置には小さな同色の水素球を置く。
+3. 同じ時点の草地の小区画を真上から観察する。実際の草地に細い正方形の調査枠を置き、その中に生えていた植物一式を乾燥標本として真横の秤に載せ、枠全体と標本全体を細い線で対応させる。
+4. 海面の一般的な断面図で、空気中の二酸化炭素を表す小さな分子が海面から海水の中へ入る矢印を描く。下の小窓で、同じ海水のpHが吸収前より吸収後で少し下がることを、中央の中性線より上にある二本の目盛り付きの棒で示す。
+5. 中世日本の架空の役所で、役人が田畑を表す小さな区画図のわきに穴あき銭の束を置いて、土地の値を銭で換算した記録を作っている。銭は田の上で栽培される物のように描かず、米の収穫量を量る道具は画面に置かない。
+6. 清の税制を説明する架空の帳場。左側の人物の人数を表す小札が田地を表す札の束へ合流することを細い矢印で示し、右側では田地税の一つの受け皿へ銀の塊で納める。人物札に肖像や実在の税帳の文字を描かない。
+7. 同じ種類の薄い植物組織の顕微鏡用スライドを二枚並べる。片方は透明で細部が見えにくく、右の片方には色のついた一滴と、丸い観察窓で輪郭と内部が見えやすくなった多数の細胞を付す。薬品名や調製手順は描かない。
+8. 血管内を流れる丸い運搬たんぱく質の模式図を中央に描き、その表面に小さな鉄イオンの球が付いた状態を見せる。赤血球は背景に薄く置く。鉄の球は赤血球内や血管壁に直接結び付けない。
+9. 肩関節の教材断面を主図にして、肩甲骨の関節窩に上腕骨頭が乗る形を描く。肩甲骨から上腕骨頭付近に向かう四つの短い筋肉と腱を前面図・背面図の二方向で見せる。前面は肩甲下筋、背面は上から棘上筋・棘下筋・小円筋、同じ三角筋を重複して足さない。
+10. 人の背面から見た腰の解剖模型で、下の肋骨と骨盤の上縁、腰椎を簡略に示し、腰椎のすぐ左右にある深層の筋を強調する。骨盤の上縁と第12肋骨を結ぶ位置で、臀部や背中全体には広げない。
+11. 温度計の目盛りが摂氏20度を指す例と、秤に載せたおもりの質量が2キログラムと一つの値で表示される例を並べ、各値を器具のすぐそばに大きく見せる。左右の向きや方角、矢印は不要。
+12. アルケンの例としてエチレンの球棒模型を正面から一つ。中央の炭素二個を二本の平行な棒で結び、各炭素に小さな水素球二個ずつを単結合で結ぶ。四つの水素を含む模型は同一平面上に置く。
+13. アルカンの例としてエタンの球棒模型を斜めから一つ。大きな炭素球二個を一本の棒で結び、それぞれの炭素球から小さな水素球三個へ一本ずつの棒を伸ばす。水素が合計六個あることが見える角度で描く。
+14. 同じ色と個数の球を使い分子骨格を二つ並べる。左は炭素四球が一本道につながる骨格、右は炭素の中心一球からほかの炭素三球が枝分かれする骨格。二重結合を入れず、水素は省略した骨格モデルとして描く。
+15. 一般的なアルコールの球棒模型の端にあるヒドロキシ基を拡大する。酸素球一つは小さな水素球一つと大きな炭素球一つをそれぞれ一本の棒で結ぶ。酸素と水素だけを同じ淡い囲みで強調し、炭素は囲まない。
+16. 同じ三つの球を結んだ分子模型を左右に置き、左と右で末端の一球の色と形だけを変える。一組の矢印で左から右へ示し、交換後も骨格と総結合数を同じに保つ。特定の薬剤や反応条件は描かない。
+",data/batches/2026-12-29-fixed-cursor-19/crop-evidence.json,AI生成イラスト
+38827,ろーてーたーかふ,ローテーターカフ,肩の関節を動かす4つの筋肉と腱からなる組織。肩の安定性と動きを支える。,next1248-ordinary19-word-38827.png,肩関節の教材断面を主図にして、肩甲骨の関節窩に上腕骨頭が乗る形を描く。肩甲骨から上腕骨頭付近に向かう四つの短い筋肉と腱を前面図・背面図の二方向で見せる。前面は肩甲下筋、背面は上から棘上筋・棘下筋・小円筋、同じ三角筋を重複して足さない。,sheets/fixed-cursor-dd4a451f-19.png,9,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 電離度を見せるため、透明な容器の液体中に同じ二色の粒模型を用意する。つながった二色一組を三組、離れた二色の粒を各一個置く。離れた二粒を囲う枠と残り三組の間には十分な余白を取り、分裂が起きた一組だけをたどれるようにする。
+2. 左右二つの小さな分子模型で、炭素二個が作る二重結合と両端の置換基を同じ材料と数で描く。二重結合はそれぞれ横向きで中央の棒は二本。左は二つの大きな同色基が両方上、右は片方上で片方下。余る二つの位置には小さな同色の水素球を置く。
+3. 同じ時点の草地の小区画を真上から観察する。実際の草地に細い正方形の調査枠を置き、その中に生えていた植物一式を乾燥標本として真横の秤に載せ、枠全体と標本全体を細い線で対応させる。
+4. 海面の一般的な断面図で、空気中の二酸化炭素を表す小さな分子が海面から海水の中へ入る矢印を描く。下の小窓で、同じ海水のpHが吸収前より吸収後で少し下がることを、中央の中性線より上にある二本の目盛り付きの棒で示す。
+5. 中世日本の架空の役所で、役人が田畑を表す小さな区画図のわきに穴あき銭の束を置いて、土地の値を銭で換算した記録を作っている。銭は田の上で栽培される物のように描かず、米の収穫量を量る道具は画面に置かない。
+6. 清の税制を説明する架空の帳場。左側の人物の人数を表す小札が田地を表す札の束へ合流することを細い矢印で示し、右側では田地税の一つの受け皿へ銀の塊で納める。人物札に肖像や実在の税帳の文字を描かない。
+7. 同じ種類の薄い植物組織の顕微鏡用スライドを二枚並べる。片方は透明で細部が見えにくく、右の片方には色のついた一滴と、丸い観察窓で輪郭と内部が見えやすくなった多数の細胞を付す。薬品名や調製手順は描かない。
+8. 血管内を流れる丸い運搬たんぱく質の模式図を中央に描き、その表面に小さな鉄イオンの球が付いた状態を見せる。赤血球は背景に薄く置く。鉄の球は赤血球内や血管壁に直接結び付けない。
+9. 肩関節の教材断面を主図にして、肩甲骨の関節窩に上腕骨頭が乗る形を描く。肩甲骨から上腕骨頭付近に向かう四つの短い筋肉と腱を前面図・背面図の二方向で見せる。前面は肩甲下筋、背面は上から棘上筋・棘下筋・小円筋、同じ三角筋を重複して足さない。
+10. 人の背面から見た腰の解剖模型で、下の肋骨と骨盤の上縁、腰椎を簡略に示し、腰椎のすぐ左右にある深層の筋を強調する。骨盤の上縁と第12肋骨を結ぶ位置で、臀部や背中全体には広げない。
+11. 温度計の目盛りが摂氏20度を指す例と、秤に載せたおもりの質量が2キログラムと一つの値で表示される例を並べ、各値を器具のすぐそばに大きく見せる。左右の向きや方角、矢印は不要。
+12. アルケンの例としてエチレンの球棒模型を正面から一つ。中央の炭素二個を二本の平行な棒で結び、各炭素に小さな水素球二個ずつを単結合で結ぶ。四つの水素を含む模型は同一平面上に置く。
+13. アルカンの例としてエタンの球棒模型を斜めから一つ。大きな炭素球二個を一本の棒で結び、それぞれの炭素球から小さな水素球三個へ一本ずつの棒を伸ばす。水素が合計六個あることが見える角度で描く。
+14. 同じ色と個数の球を使い分子骨格を二つ並べる。左は炭素四球が一本道につながる骨格、右は炭素の中心一球からほかの炭素三球が枝分かれする骨格。二重結合を入れず、水素は省略した骨格モデルとして描く。
+15. 一般的なアルコールの球棒模型の端にあるヒドロキシ基を拡大する。酸素球一つは小さな水素球一つと大きな炭素球一つをそれぞれ一本の棒で結ぶ。酸素と水素だけを同じ淡い囲みで強調し、炭素は囲まない。
+16. 同じ三つの球を結んだ分子模型を左右に置き、左と右で末端の一球の色と形だけを変える。一組の矢印で左から右へ示し、交換後も骨格と総結合数を同じに保つ。特定の薬剤や反応条件は描かない。
+",data/batches/2026-12-29-fixed-cursor-19/crop-evidence.json,AI生成イラスト
+39277,ようほうけいきん,腰方形筋,腰の深い部分にある筋肉で、体を横に曲げたり、腰を安定させるはたらきをする。,next1248-ordinary19-word-39277.png,人の背面から見た腰の解剖模型で、下の肋骨と骨盤の上縁、腰椎を簡略に示し、腰椎のすぐ左右にある深層の筋を強調する。骨盤の上縁と第12肋骨を結ぶ位置で、臀部や背中全体には広げない。,sheets/fixed-cursor-dd4a451f-19.png,10,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 電離度を見せるため、透明な容器の液体中に同じ二色の粒模型を用意する。つながった二色一組を三組、離れた二色の粒を各一個置く。離れた二粒を囲う枠と残り三組の間には十分な余白を取り、分裂が起きた一組だけをたどれるようにする。
+2. 左右二つの小さな分子模型で、炭素二個が作る二重結合と両端の置換基を同じ材料と数で描く。二重結合はそれぞれ横向きで中央の棒は二本。左は二つの大きな同色基が両方上、右は片方上で片方下。余る二つの位置には小さな同色の水素球を置く。
+3. 同じ時点の草地の小区画を真上から観察する。実際の草地に細い正方形の調査枠を置き、その中に生えていた植物一式を乾燥標本として真横の秤に載せ、枠全体と標本全体を細い線で対応させる。
+4. 海面の一般的な断面図で、空気中の二酸化炭素を表す小さな分子が海面から海水の中へ入る矢印を描く。下の小窓で、同じ海水のpHが吸収前より吸収後で少し下がることを、中央の中性線より上にある二本の目盛り付きの棒で示す。
+5. 中世日本の架空の役所で、役人が田畑を表す小さな区画図のわきに穴あき銭の束を置いて、土地の値を銭で換算した記録を作っている。銭は田の上で栽培される物のように描かず、米の収穫量を量る道具は画面に置かない。
+6. 清の税制を説明する架空の帳場。左側の人物の人数を表す小札が田地を表す札の束へ合流することを細い矢印で示し、右側では田地税の一つの受け皿へ銀の塊で納める。人物札に肖像や実在の税帳の文字を描かない。
+7. 同じ種類の薄い植物組織の顕微鏡用スライドを二枚並べる。片方は透明で細部が見えにくく、右の片方には色のついた一滴と、丸い観察窓で輪郭と内部が見えやすくなった多数の細胞を付す。薬品名や調製手順は描かない。
+8. 血管内を流れる丸い運搬たんぱく質の模式図を中央に描き、その表面に小さな鉄イオンの球が付いた状態を見せる。赤血球は背景に薄く置く。鉄の球は赤血球内や血管壁に直接結び付けない。
+9. 肩関節の教材断面を主図にして、肩甲骨の関節窩に上腕骨頭が乗る形を描く。肩甲骨から上腕骨頭付近に向かう四つの短い筋肉と腱を前面図・背面図の二方向で見せる。前面は肩甲下筋、背面は上から棘上筋・棘下筋・小円筋、同じ三角筋を重複して足さない。
+10. 人の背面から見た腰の解剖模型で、下の肋骨と骨盤の上縁、腰椎を簡略に示し、腰椎のすぐ左右にある深層の筋を強調する。骨盤の上縁と第12肋骨を結ぶ位置で、臀部や背中全体には広げない。
+11. 温度計の目盛りが摂氏20度を指す例と、秤に載せたおもりの質量が2キログラムと一つの値で表示される例を並べ、各値を器具のすぐそばに大きく見せる。左右の向きや方角、矢印は不要。
+12. アルケンの例としてエチレンの球棒模型を正面から一つ。中央の炭素二個を二本の平行な棒で結び、各炭素に小さな水素球二個ずつを単結合で結ぶ。四つの水素を含む模型は同一平面上に置く。
+13. アルカンの例としてエタンの球棒模型を斜めから一つ。大きな炭素球二個を一本の棒で結び、それぞれの炭素球から小さな水素球三個へ一本ずつの棒を伸ばす。水素が合計六個あることが見える角度で描く。
+14. 同じ色と個数の球を使い分子骨格を二つ並べる。左は炭素四球が一本道につながる骨格、右は炭素の中心一球からほかの炭素三球が枝分かれする骨格。二重結合を入れず、水素は省略した骨格モデルとして描く。
+15. 一般的なアルコールの球棒模型の端にあるヒドロキシ基を拡大する。酸素球一つは小さな水素球一つと大きな炭素球一つをそれぞれ一本の棒で結ぶ。酸素と水素だけを同じ淡い囲みで強調し、炭素は囲まない。
+16. 同じ三つの球を結んだ分子模型を左右に置き、左と右で末端の一球の色と形だけを変える。一組の矢印で左から右へ示し、交換後も骨格と総結合数を同じに保つ。特定の薬剤や反応条件は描かない。
+",data/batches/2026-12-29-fixed-cursor-19/crop-evidence.json,AI生成イラスト
+39365,すからー,スカラー,速さ・質量・温度といった、単一の数で表す量。ベクトルでないいわゆる普通の数。,next1248-ordinary19-word-39365.png,温度計の目盛りが摂氏20度を指す例と、秤に載せたおもりの質量が2キログラムと一つの値で表示される例を並べ、各値を器具のすぐそばに大きく見せる。左右の向きや方角、矢印は不要。,sheets/fixed-cursor-dd4a451f-19.png,11,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 電離度を見せるため、透明な容器の液体中に同じ二色の粒模型を用意する。つながった二色一組を三組、離れた二色の粒を各一個置く。離れた二粒を囲う枠と残り三組の間には十分な余白を取り、分裂が起きた一組だけをたどれるようにする。
+2. 左右二つの小さな分子模型で、炭素二個が作る二重結合と両端の置換基を同じ材料と数で描く。二重結合はそれぞれ横向きで中央の棒は二本。左は二つの大きな同色基が両方上、右は片方上で片方下。余る二つの位置には小さな同色の水素球を置く。
+3. 同じ時点の草地の小区画を真上から観察する。実際の草地に細い正方形の調査枠を置き、その中に生えていた植物一式を乾燥標本として真横の秤に載せ、枠全体と標本全体を細い線で対応させる。
+4. 海面の一般的な断面図で、空気中の二酸化炭素を表す小さな分子が海面から海水の中へ入る矢印を描く。下の小窓で、同じ海水のpHが吸収前より吸収後で少し下がることを、中央の中性線より上にある二本の目盛り付きの棒で示す。
+5. 中世日本の架空の役所で、役人が田畑を表す小さな区画図のわきに穴あき銭の束を置いて、土地の値を銭で換算した記録を作っている。銭は田の上で栽培される物のように描かず、米の収穫量を量る道具は画面に置かない。
+6. 清の税制を説明する架空の帳場。左側の人物の人数を表す小札が田地を表す札の束へ合流することを細い矢印で示し、右側では田地税の一つの受け皿へ銀の塊で納める。人物札に肖像や実在の税帳の文字を描かない。
+7. 同じ種類の薄い植物組織の顕微鏡用スライドを二枚並べる。片方は透明で細部が見えにくく、右の片方には色のついた一滴と、丸い観察窓で輪郭と内部が見えやすくなった多数の細胞を付す。薬品名や調製手順は描かない。
+8. 血管内を流れる丸い運搬たんぱく質の模式図を中央に描き、その表面に小さな鉄イオンの球が付いた状態を見せる。赤血球は背景に薄く置く。鉄の球は赤血球内や血管壁に直接結び付けない。
+9. 肩関節の教材断面を主図にして、肩甲骨の関節窩に上腕骨頭が乗る形を描く。肩甲骨から上腕骨頭付近に向かう四つの短い筋肉と腱を前面図・背面図の二方向で見せる。前面は肩甲下筋、背面は上から棘上筋・棘下筋・小円筋、同じ三角筋を重複して足さない。
+10. 人の背面から見た腰の解剖模型で、下の肋骨と骨盤の上縁、腰椎を簡略に示し、腰椎のすぐ左右にある深層の筋を強調する。骨盤の上縁と第12肋骨を結ぶ位置で、臀部や背中全体には広げない。
+11. 温度計の目盛りが摂氏20度を指す例と、秤に載せたおもりの質量が2キログラムと一つの値で表示される例を並べ、各値を器具のすぐそばに大きく見せる。左右の向きや方角、矢印は不要。
+12. アルケンの例としてエチレンの球棒模型を正面から一つ。中央の炭素二個を二本の平行な棒で結び、各炭素に小さな水素球二個ずつを単結合で結ぶ。四つの水素を含む模型は同一平面上に置く。
+13. アルカンの例としてエタンの球棒模型を斜めから一つ。大きな炭素球二個を一本の棒で結び、それぞれの炭素球から小さな水素球三個へ一本ずつの棒を伸ばす。水素が合計六個あることが見える角度で描く。
+14. 同じ色と個数の球を使い分子骨格を二つ並べる。左は炭素四球が一本道につながる骨格、右は炭素の中心一球からほかの炭素三球が枝分かれする骨格。二重結合を入れず、水素は省略した骨格モデルとして描く。
+15. 一般的なアルコールの球棒模型の端にあるヒドロキシ基を拡大する。酸素球一つは小さな水素球一つと大きな炭素球一つをそれぞれ一本の棒で結ぶ。酸素と水素だけを同じ淡い囲みで強調し、炭素は囲まない。
+16. 同じ三つの球を結んだ分子模型を左右に置き、左と右で末端の一球の色と形だけを変える。一組の矢印で左から右へ示し、交換後も骨格と総結合数を同じに保つ。特定の薬剤や反応条件は描かない。
+",data/batches/2026-12-29-fixed-cursor-19/crop-evidence.json,AI生成イラスト
+39571,あるけん,アルケン,一般式CₙH₂ₙで表される、二重結合を一つ持つ鎖式炭化水素。,next1248-ordinary19-word-39571.png,アルケンの例としてエチレンの球棒模型を正面から一つ。中央の炭素二個を二本の平行な棒で結び、各炭素に小さな水素球二個ずつを単結合で結ぶ。四つの水素を含む模型は同一平面上に置く。,sheets/fixed-cursor-dd4a451f-19.png,12,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 電離度を見せるため、透明な容器の液体中に同じ二色の粒模型を用意する。つながった二色一組を三組、離れた二色の粒を各一個置く。離れた二粒を囲う枠と残り三組の間には十分な余白を取り、分裂が起きた一組だけをたどれるようにする。
+2. 左右二つの小さな分子模型で、炭素二個が作る二重結合と両端の置換基を同じ材料と数で描く。二重結合はそれぞれ横向きで中央の棒は二本。左は二つの大きな同色基が両方上、右は片方上で片方下。余る二つの位置には小さな同色の水素球を置く。
+3. 同じ時点の草地の小区画を真上から観察する。実際の草地に細い正方形の調査枠を置き、その中に生えていた植物一式を乾燥標本として真横の秤に載せ、枠全体と標本全体を細い線で対応させる。
+4. 海面の一般的な断面図で、空気中の二酸化炭素を表す小さな分子が海面から海水の中へ入る矢印を描く。下の小窓で、同じ海水のpHが吸収前より吸収後で少し下がることを、中央の中性線より上にある二本の目盛り付きの棒で示す。
+5. 中世日本の架空の役所で、役人が田畑を表す小さな区画図のわきに穴あき銭の束を置いて、土地の値を銭で換算した記録を作っている。銭は田の上で栽培される物のように描かず、米の収穫量を量る道具は画面に置かない。
+6. 清の税制を説明する架空の帳場。左側の人物の人数を表す小札が田地を表す札の束へ合流することを細い矢印で示し、右側では田地税の一つの受け皿へ銀の塊で納める。人物札に肖像や実在の税帳の文字を描かない。
+7. 同じ種類の薄い植物組織の顕微鏡用スライドを二枚並べる。片方は透明で細部が見えにくく、右の片方には色のついた一滴と、丸い観察窓で輪郭と内部が見えやすくなった多数の細胞を付す。薬品名や調製手順は描かない。
+8. 血管内を流れる丸い運搬たんぱく質の模式図を中央に描き、その表面に小さな鉄イオンの球が付いた状態を見せる。赤血球は背景に薄く置く。鉄の球は赤血球内や血管壁に直接結び付けない。
+9. 肩関節の教材断面を主図にして、肩甲骨の関節窩に上腕骨頭が乗る形を描く。肩甲骨から上腕骨頭付近に向かう四つの短い筋肉と腱を前面図・背面図の二方向で見せる。前面は肩甲下筋、背面は上から棘上筋・棘下筋・小円筋、同じ三角筋を重複して足さない。
+10. 人の背面から見た腰の解剖模型で、下の肋骨と骨盤の上縁、腰椎を簡略に示し、腰椎のすぐ左右にある深層の筋を強調する。骨盤の上縁と第12肋骨を結ぶ位置で、臀部や背中全体には広げない。
+11. 温度計の目盛りが摂氏20度を指す例と、秤に載せたおもりの質量が2キログラムと一つの値で表示される例を並べ、各値を器具のすぐそばに大きく見せる。左右の向きや方角、矢印は不要。
+12. アルケンの例としてエチレンの球棒模型を正面から一つ。中央の炭素二個を二本の平行な棒で結び、各炭素に小さな水素球二個ずつを単結合で結ぶ。四つの水素を含む模型は同一平面上に置く。
+13. アルカンの例としてエタンの球棒模型を斜めから一つ。大きな炭素球二個を一本の棒で結び、それぞれの炭素球から小さな水素球三個へ一本ずつの棒を伸ばす。水素が合計六個あることが見える角度で描く。
+14. 同じ色と個数の球を使い分子骨格を二つ並べる。左は炭素四球が一本道につながる骨格、右は炭素の中心一球からほかの炭素三球が枝分かれする骨格。二重結合を入れず、水素は省略した骨格モデルとして描く。
+15. 一般的なアルコールの球棒模型の端にあるヒドロキシ基を拡大する。酸素球一つは小さな水素球一つと大きな炭素球一つをそれぞれ一本の棒で結ぶ。酸素と水素だけを同じ淡い囲みで強調し、炭素は囲まない。
+16. 同じ三つの球を結んだ分子模型を左右に置き、左と右で末端の一球の色と形だけを変える。一組の矢印で左から右へ示し、交換後も骨格と総結合数を同じに保つ。特定の薬剤や反応条件は描かない。
+",data/batches/2026-12-29-fixed-cursor-19/crop-evidence.json,AI生成イラスト
+39572,あるかん,アルカン,一般式CₙH₂ₙ₊₂で表される鎖式飽和炭化水素。,next1248-ordinary19-word-39572.png,アルカンの例としてエタンの球棒模型を斜めから一つ。大きな炭素球二個を一本の棒で結び、それぞれの炭素球から小さな水素球三個へ一本ずつの棒を伸ばす。水素が合計六個あることが見える角度で描く。,sheets/fixed-cursor-dd4a451f-19.png,13,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 電離度を見せるため、透明な容器の液体中に同じ二色の粒模型を用意する。つながった二色一組を三組、離れた二色の粒を各一個置く。離れた二粒を囲う枠と残り三組の間には十分な余白を取り、分裂が起きた一組だけをたどれるようにする。
+2. 左右二つの小さな分子模型で、炭素二個が作る二重結合と両端の置換基を同じ材料と数で描く。二重結合はそれぞれ横向きで中央の棒は二本。左は二つの大きな同色基が両方上、右は片方上で片方下。余る二つの位置には小さな同色の水素球を置く。
+3. 同じ時点の草地の小区画を真上から観察する。実際の草地に細い正方形の調査枠を置き、その中に生えていた植物一式を乾燥標本として真横の秤に載せ、枠全体と標本全体を細い線で対応させる。
+4. 海面の一般的な断面図で、空気中の二酸化炭素を表す小さな分子が海面から海水の中へ入る矢印を描く。下の小窓で、同じ海水のpHが吸収前より吸収後で少し下がることを、中央の中性線より上にある二本の目盛り付きの棒で示す。
+5. 中世日本の架空の役所で、役人が田畑を表す小さな区画図のわきに穴あき銭の束を置いて、土地の値を銭で換算した記録を作っている。銭は田の上で栽培される物のように描かず、米の収穫量を量る道具は画面に置かない。
+6. 清の税制を説明する架空の帳場。左側の人物の人数を表す小札が田地を表す札の束へ合流することを細い矢印で示し、右側では田地税の一つの受け皿へ銀の塊で納める。人物札に肖像や実在の税帳の文字を描かない。
+7. 同じ種類の薄い植物組織の顕微鏡用スライドを二枚並べる。片方は透明で細部が見えにくく、右の片方には色のついた一滴と、丸い観察窓で輪郭と内部が見えやすくなった多数の細胞を付す。薬品名や調製手順は描かない。
+8. 血管内を流れる丸い運搬たんぱく質の模式図を中央に描き、その表面に小さな鉄イオンの球が付いた状態を見せる。赤血球は背景に薄く置く。鉄の球は赤血球内や血管壁に直接結び付けない。
+9. 肩関節の教材断面を主図にして、肩甲骨の関節窩に上腕骨頭が乗る形を描く。肩甲骨から上腕骨頭付近に向かう四つの短い筋肉と腱を前面図・背面図の二方向で見せる。前面は肩甲下筋、背面は上から棘上筋・棘下筋・小円筋、同じ三角筋を重複して足さない。
+10. 人の背面から見た腰の解剖模型で、下の肋骨と骨盤の上縁、腰椎を簡略に示し、腰椎のすぐ左右にある深層の筋を強調する。骨盤の上縁と第12肋骨を結ぶ位置で、臀部や背中全体には広げない。
+11. 温度計の目盛りが摂氏20度を指す例と、秤に載せたおもりの質量が2キログラムと一つの値で表示される例を並べ、各値を器具のすぐそばに大きく見せる。左右の向きや方角、矢印は不要。
+12. アルケンの例としてエチレンの球棒模型を正面から一つ。中央の炭素二個を二本の平行な棒で結び、各炭素に小さな水素球二個ずつを単結合で結ぶ。四つの水素を含む模型は同一平面上に置く。
+13. アルカンの例としてエタンの球棒模型を斜めから一つ。大きな炭素球二個を一本の棒で結び、それぞれの炭素球から小さな水素球三個へ一本ずつの棒を伸ばす。水素が合計六個あることが見える角度で描く。
+14. 同じ色と個数の球を使い分子骨格を二つ並べる。左は炭素四球が一本道につながる骨格、右は炭素の中心一球からほかの炭素三球が枝分かれする骨格。二重結合を入れず、水素は省略した骨格モデルとして描く。
+15. 一般的なアルコールの球棒模型の端にあるヒドロキシ基を拡大する。酸素球一つは小さな水素球一つと大きな炭素球一つをそれぞれ一本の棒で結ぶ。酸素と水素だけを同じ淡い囲みで強調し、炭素は囲まない。
+16. 同じ三つの球を結んだ分子模型を左右に置き、左と右で末端の一球の色と形だけを変える。一組の矢印で左から右へ示し、交換後も骨格と総結合数を同じに保つ。特定の薬剤や反応条件は描かない。
+",data/batches/2026-12-29-fixed-cursor-19/crop-evidence.json,AI生成イラスト
+39738,こうぞういせいたい,構造異性体,分子式が同じで、原子の結び付き方が異なる化合物どうし。,next1248-ordinary19-word-39738.png,同じ色と個数の球を使い分子骨格を二つ並べる。左は炭素四球が一本道につながる骨格、右は炭素の中心一球からほかの炭素三球が枝分かれする骨格。二重結合を入れず、水素は省略した骨格モデルとして描く。,sheets/fixed-cursor-dd4a451f-19.png,14,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 電離度を見せるため、透明な容器の液体中に同じ二色の粒模型を用意する。つながった二色一組を三組、離れた二色の粒を各一個置く。離れた二粒を囲う枠と残り三組の間には十分な余白を取り、分裂が起きた一組だけをたどれるようにする。
+2. 左右二つの小さな分子模型で、炭素二個が作る二重結合と両端の置換基を同じ材料と数で描く。二重結合はそれぞれ横向きで中央の棒は二本。左は二つの大きな同色基が両方上、右は片方上で片方下。余る二つの位置には小さな同色の水素球を置く。
+3. 同じ時点の草地の小区画を真上から観察する。実際の草地に細い正方形の調査枠を置き、その中に生えていた植物一式を乾燥標本として真横の秤に載せ、枠全体と標本全体を細い線で対応させる。
+4. 海面の一般的な断面図で、空気中の二酸化炭素を表す小さな分子が海面から海水の中へ入る矢印を描く。下の小窓で、同じ海水のpHが吸収前より吸収後で少し下がることを、中央の中性線より上にある二本の目盛り付きの棒で示す。
+5. 中世日本の架空の役所で、役人が田畑を表す小さな区画図のわきに穴あき銭の束を置いて、土地の値を銭で換算した記録を作っている。銭は田の上で栽培される物のように描かず、米の収穫量を量る道具は画面に置かない。
+6. 清の税制を説明する架空の帳場。左側の人物の人数を表す小札が田地を表す札の束へ合流することを細い矢印で示し、右側では田地税の一つの受け皿へ銀の塊で納める。人物札に肖像や実在の税帳の文字を描かない。
+7. 同じ種類の薄い植物組織の顕微鏡用スライドを二枚並べる。片方は透明で細部が見えにくく、右の片方には色のついた一滴と、丸い観察窓で輪郭と内部が見えやすくなった多数の細胞を付す。薬品名や調製手順は描かない。
+8. 血管内を流れる丸い運搬たんぱく質の模式図を中央に描き、その表面に小さな鉄イオンの球が付いた状態を見せる。赤血球は背景に薄く置く。鉄の球は赤血球内や血管壁に直接結び付けない。
+9. 肩関節の教材断面を主図にして、肩甲骨の関節窩に上腕骨頭が乗る形を描く。肩甲骨から上腕骨頭付近に向かう四つの短い筋肉と腱を前面図・背面図の二方向で見せる。前面は肩甲下筋、背面は上から棘上筋・棘下筋・小円筋、同じ三角筋を重複して足さない。
+10. 人の背面から見た腰の解剖模型で、下の肋骨と骨盤の上縁、腰椎を簡略に示し、腰椎のすぐ左右にある深層の筋を強調する。骨盤の上縁と第12肋骨を結ぶ位置で、臀部や背中全体には広げない。
+11. 温度計の目盛りが摂氏20度を指す例と、秤に載せたおもりの質量が2キログラムと一つの値で表示される例を並べ、各値を器具のすぐそばに大きく見せる。左右の向きや方角、矢印は不要。
+12. アルケンの例としてエチレンの球棒模型を正面から一つ。中央の炭素二個を二本の平行な棒で結び、各炭素に小さな水素球二個ずつを単結合で結ぶ。四つの水素を含む模型は同一平面上に置く。
+13. アルカンの例としてエタンの球棒模型を斜めから一つ。大きな炭素球二個を一本の棒で結び、それぞれの炭素球から小さな水素球三個へ一本ずつの棒を伸ばす。水素が合計六個あることが見える角度で描く。
+14. 同じ色と個数の球を使い分子骨格を二つ並べる。左は炭素四球が一本道につながる骨格、右は炭素の中心一球からほかの炭素三球が枝分かれする骨格。二重結合を入れず、水素は省略した骨格モデルとして描く。
+15. 一般的なアルコールの球棒模型の端にあるヒドロキシ基を拡大する。酸素球一つは小さな水素球一つと大きな炭素球一つをそれぞれ一本の棒で結ぶ。酸素と水素だけを同じ淡い囲みで強調し、炭素は囲まない。
+16. 同じ三つの球を結んだ分子模型を左右に置き、左と右で末端の一球の色と形だけを変える。一組の矢印で左から右へ示し、交換後も骨格と総結合数を同じに保つ。特定の薬剤や反応条件は描かない。
+",data/batches/2026-12-29-fixed-cursor-19/crop-evidence.json,AI生成イラスト
+39742,ひどろきしき,ヒドロキシ基,酸素原子と水素原子が結合した、OHで表される原子団。,next1248-ordinary19-word-39742.png,一般的なアルコールの球棒模型の端にあるヒドロキシ基を拡大する。酸素球一つは小さな水素球一つと大きな炭素球一つをそれぞれ一本の棒で結ぶ。酸素と水素だけを同じ淡い囲みで強調し、炭素は囲まない。,sheets/fixed-cursor-dd4a451f-19.png,15,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 電離度を見せるため、透明な容器の液体中に同じ二色の粒模型を用意する。つながった二色一組を三組、離れた二色の粒を各一個置く。離れた二粒を囲う枠と残り三組の間には十分な余白を取り、分裂が起きた一組だけをたどれるようにする。
+2. 左右二つの小さな分子模型で、炭素二個が作る二重結合と両端の置換基を同じ材料と数で描く。二重結合はそれぞれ横向きで中央の棒は二本。左は二つの大きな同色基が両方上、右は片方上で片方下。余る二つの位置には小さな同色の水素球を置く。
+3. 同じ時点の草地の小区画を真上から観察する。実際の草地に細い正方形の調査枠を置き、その中に生えていた植物一式を乾燥標本として真横の秤に載せ、枠全体と標本全体を細い線で対応させる。
+4. 海面の一般的な断面図で、空気中の二酸化炭素を表す小さな分子が海面から海水の中へ入る矢印を描く。下の小窓で、同じ海水のpHが吸収前より吸収後で少し下がることを、中央の中性線より上にある二本の目盛り付きの棒で示す。
+5. 中世日本の架空の役所で、役人が田畑を表す小さな区画図のわきに穴あき銭の束を置いて、土地の値を銭で換算した記録を作っている。銭は田の上で栽培される物のように描かず、米の収穫量を量る道具は画面に置かない。
+6. 清の税制を説明する架空の帳場。左側の人物の人数を表す小札が田地を表す札の束へ合流することを細い矢印で示し、右側では田地税の一つの受け皿へ銀の塊で納める。人物札に肖像や実在の税帳の文字を描かない。
+7. 同じ種類の薄い植物組織の顕微鏡用スライドを二枚並べる。片方は透明で細部が見えにくく、右の片方には色のついた一滴と、丸い観察窓で輪郭と内部が見えやすくなった多数の細胞を付す。薬品名や調製手順は描かない。
+8. 血管内を流れる丸い運搬たんぱく質の模式図を中央に描き、その表面に小さな鉄イオンの球が付いた状態を見せる。赤血球は背景に薄く置く。鉄の球は赤血球内や血管壁に直接結び付けない。
+9. 肩関節の教材断面を主図にして、肩甲骨の関節窩に上腕骨頭が乗る形を描く。肩甲骨から上腕骨頭付近に向かう四つの短い筋肉と腱を前面図・背面図の二方向で見せる。前面は肩甲下筋、背面は上から棘上筋・棘下筋・小円筋、同じ三角筋を重複して足さない。
+10. 人の背面から見た腰の解剖模型で、下の肋骨と骨盤の上縁、腰椎を簡略に示し、腰椎のすぐ左右にある深層の筋を強調する。骨盤の上縁と第12肋骨を結ぶ位置で、臀部や背中全体には広げない。
+11. 温度計の目盛りが摂氏20度を指す例と、秤に載せたおもりの質量が2キログラムと一つの値で表示される例を並べ、各値を器具のすぐそばに大きく見せる。左右の向きや方角、矢印は不要。
+12. アルケンの例としてエチレンの球棒模型を正面から一つ。中央の炭素二個を二本の平行な棒で結び、各炭素に小さな水素球二個ずつを単結合で結ぶ。四つの水素を含む模型は同一平面上に置く。
+13. アルカンの例としてエタンの球棒模型を斜めから一つ。大きな炭素球二個を一本の棒で結び、それぞれの炭素球から小さな水素球三個へ一本ずつの棒を伸ばす。水素が合計六個あることが見える角度で描く。
+14. 同じ色と個数の球を使い分子骨格を二つ並べる。左は炭素四球が一本道につながる骨格、右は炭素の中心一球からほかの炭素三球が枝分かれする骨格。二重結合を入れず、水素は省略した骨格モデルとして描く。
+15. 一般的なアルコールの球棒模型の端にあるヒドロキシ基を拡大する。酸素球一つは小さな水素球一つと大きな炭素球一つをそれぞれ一本の棒で結ぶ。酸素と水素だけを同じ淡い囲みで強調し、炭素は囲まない。
+16. 同じ三つの球を結んだ分子模型を左右に置き、左と右で末端の一球の色と形だけを変える。一組の矢印で左から右へ示し、交換後も骨格と総結合数を同じに保つ。特定の薬剤や反応条件は描かない。
+",data/batches/2026-12-29-fixed-cursor-19/crop-evidence.json,AI生成イラスト
+39743,ちかんはんのう,置換反応,分子中の原子や原子団が、別の原子や原子団に置き換わる反応。,next1248-ordinary19-word-39743.png,同じ三つの球を結んだ分子模型を左右に置き、左と右で末端の一球の色と形だけを変える。一組の矢印で左から右へ示し、交換後も骨格と総結合数を同じに保つ。特定の薬剤や反応条件は描かない。,sheets/fixed-cursor-dd4a451f-19.png,16,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 電離度を見せるため、透明な容器の液体中に同じ二色の粒模型を用意する。つながった二色一組を三組、離れた二色の粒を各一個置く。離れた二粒を囲う枠と残り三組の間には十分な余白を取り、分裂が起きた一組だけをたどれるようにする。
+2. 左右二つの小さな分子模型で、炭素二個が作る二重結合と両端の置換基を同じ材料と数で描く。二重結合はそれぞれ横向きで中央の棒は二本。左は二つの大きな同色基が両方上、右は片方上で片方下。余る二つの位置には小さな同色の水素球を置く。
+3. 同じ時点の草地の小区画を真上から観察する。実際の草地に細い正方形の調査枠を置き、その中に生えていた植物一式を乾燥標本として真横の秤に載せ、枠全体と標本全体を細い線で対応させる。
+4. 海面の一般的な断面図で、空気中の二酸化炭素を表す小さな分子が海面から海水の中へ入る矢印を描く。下の小窓で、同じ海水のpHが吸収前より吸収後で少し下がることを、中央の中性線より上にある二本の目盛り付きの棒で示す。
+5. 中世日本の架空の役所で、役人が田畑を表す小さな区画図のわきに穴あき銭の束を置いて、土地の値を銭で換算した記録を作っている。銭は田の上で栽培される物のように描かず、米の収穫量を量る道具は画面に置かない。
+6. 清の税制を説明する架空の帳場。左側の人物の人数を表す小札が田地を表す札の束へ合流することを細い矢印で示し、右側では田地税の一つの受け皿へ銀の塊で納める。人物札に肖像や実在の税帳の文字を描かない。
+7. 同じ種類の薄い植物組織の顕微鏡用スライドを二枚並べる。片方は透明で細部が見えにくく、右の片方には色のついた一滴と、丸い観察窓で輪郭と内部が見えやすくなった多数の細胞を付す。薬品名や調製手順は描かない。
+8. 血管内を流れる丸い運搬たんぱく質の模式図を中央に描き、その表面に小さな鉄イオンの球が付いた状態を見せる。赤血球は背景に薄く置く。鉄の球は赤血球内や血管壁に直接結び付けない。
+9. 肩関節の教材断面を主図にして、肩甲骨の関節窩に上腕骨頭が乗る形を描く。肩甲骨から上腕骨頭付近に向かう四つの短い筋肉と腱を前面図・背面図の二方向で見せる。前面は肩甲下筋、背面は上から棘上筋・棘下筋・小円筋、同じ三角筋を重複して足さない。
+10. 人の背面から見た腰の解剖模型で、下の肋骨と骨盤の上縁、腰椎を簡略に示し、腰椎のすぐ左右にある深層の筋を強調する。骨盤の上縁と第12肋骨を結ぶ位置で、臀部や背中全体には広げない。
+11. 温度計の目盛りが摂氏20度を指す例と、秤に載せたおもりの質量が2キログラムと一つの値で表示される例を並べ、各値を器具のすぐそばに大きく見せる。左右の向きや方角、矢印は不要。
+12. アルケンの例としてエチレンの球棒模型を正面から一つ。中央の炭素二個を二本の平行な棒で結び、各炭素に小さな水素球二個ずつを単結合で結ぶ。四つの水素を含む模型は同一平面上に置く。
+13. アルカンの例としてエタンの球棒模型を斜めから一つ。大きな炭素球二個を一本の棒で結び、それぞれの炭素球から小さな水素球三個へ一本ずつの棒を伸ばす。水素が合計六個あることが見える角度で描く。
+14. 同じ色と個数の球を使い分子骨格を二つ並べる。左は炭素四球が一本道につながる骨格、右は炭素の中心一球からほかの炭素三球が枝分かれする骨格。二重結合を入れず、水素は省略した骨格モデルとして描く。
+15. 一般的なアルコールの球棒模型の端にあるヒドロキシ基を拡大する。酸素球一つは小さな水素球一つと大きな炭素球一つをそれぞれ一本の棒で結ぶ。酸素と水素だけを同じ淡い囲みで強調し、炭素は囲まない。
+16. 同じ三つの球を結んだ分子模型を左右に置き、左と右で末端の一球の色と形だけを変える。一組の矢印で左から右へ示し、交換後も骨格と総結合数を同じに保つ。特定の薬剤や反応条件は描かない。
+",data/batches/2026-12-29-fixed-cursor-19/crop-evidence.json,AI生成イラスト

@@ -1,6 +1,8 @@
 /* Reviewed images shared by the same sense in the detail card. */
 (function(root){
   const imageComparisons = [
+  {"id":34433,"reading":"へんとうせん","word":"扁桃腺","meaning":"咽頭を囲むようにあるリンパ組織。正しくは扁桃。","expectedAsset":null,"asset":"assets/shiritori/science-next-20261227-word-34432.png"},
+  {"id":87484,"reading":"あそしえーしょんふっとぼーる","word":"アソシエーションフットボール","meaning":"11人の選手2チームがキックやヘッドでボールを相手ゴールに入れるフットボールの試合。","expectedAsset":null,"asset":"assets/shiritori/expansion1024fv2-word-10859.png"},
   {"id":71217,"reading":"おぶざーば","word":"オブザーバ","meaning":"何かに対して観察し意見を述べる専門家。","expectedAsset":null,"asset":"assets/shiritori/general01-word-67038.png"},
   {"id":75089,"reading":"せんた","word":"センタ","meaning":"キャッチャーの真っ直ぐ前の外野部分。","expectedAsset":null,"asset":"assets/shiritori/general01-word-67103.png"},
   {"id":74566,"reading":"きっす","word":"キッス","meaning":"唇で愛撫することの行為（またはその例）。","expectedAsset":null,"asset":"assets/shiritori/general01-word-67131.png"},
