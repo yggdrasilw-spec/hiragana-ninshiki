@@ -2,6 +2,15 @@
 (function(root){
   const imageComparisons = [
   {
+  "id": 17477,
+  "reading": "らくよう",
+  "word": "らくよう",
+  "meaning": "きからおちたはっぱ。",
+  "expectedAsset": "assets/shiritori/fallen-leaves.png",
+  "asset": "assets/shiritori/fallen-leaves.png",
+  "alternate": "assets/shiritori/general-b62-word-87519.png"
+},
+  {
     "id": 118254,
     "reading": "じかく",
     "word": "耳殻",
