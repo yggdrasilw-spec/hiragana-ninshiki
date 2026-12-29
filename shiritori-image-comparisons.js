@@ -1,6 +1,7 @@
 /* Reviewed images shared by the same sense in the detail card. */
 (function(root){
   const imageComparisons = [
+  {"id":39754,"reading":"せいしまさつりょく","word":"静止摩擦力","meaning":"接触している物体どうしが滑り出すのを妨げる摩擦力。","expectedAsset":null,"asset":"assets/shiritori/general1221ad-word-37411.png","assetCredit":"AI生成イラスト"},
   {"id":34117,"reading":"しんぷく","word":"振幅","meaning":"振動の幅の半分。振動の中心から振動の最大変位までの幅。","expectedAsset":"assets/shiritori/science-vector-20261229-word-34117.png","asset":"assets/shiritori/science-vector-20261229-word-34117.png","alternate":"assets/shiritori/general1219x-word-42167.png","expectedCredit":"プログラム生成図","assetCredit":"プログラム生成図","alternateCredit":"AI生成イラスト"},
   {"id":42167,"reading":"しんぷく","word":"振幅","meaning":"波や振動の中心から最も離れた端までの距離。","expectedAsset":"assets/shiritori/general1219x-word-42167.png","asset":"assets/shiritori/general1219x-word-42167.png","alternate":"assets/shiritori/science-vector-20261229-word-34117.png","expectedCredit":"AI生成イラスト","assetCredit":"AI生成イラスト","alternateCredit":"プログラム生成図"},
   {"id":34433,"reading":"へんとうせん","word":"扁桃腺","meaning":"咽頭を囲むようにあるリンパ組織。正しくは扁桃。","expectedAsset":null,"asset":"assets/shiritori/science-next-20261227-word-34432.png"},

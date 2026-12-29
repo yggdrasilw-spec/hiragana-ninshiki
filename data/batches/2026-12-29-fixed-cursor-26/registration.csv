@@ -1,0 +1,575 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+37723,ばいおまーかー,バイオマーカー,病気や健康状態を判断するために、体内で測定できる物質や特徴。,next1248-ordinary26-word-37723.png,測定した体の状態の目印を、同じ人について前と後で比べる教材絵。横に二つの位置を記した同じものさしを置き、検体そのものや病名の診断ではなく、測定する指標に注目させる。,sheets/fixed-cursor-3406bf30-26.png,2,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. トウモロコシの粒とジャガイモを小さな原料の例として置き、デンプンの長い鎖から、まだ小単位が何個かつながった短い鎖が数本になる様子を大きく見せる。全部がばらばらの単糖にはならない。
+2. 測定した体の状態の目印を、同じ人について前と後で比べる教材絵。横に二つの位置を記した同じものさしを置き、検体そのものや病名の診断ではなく、測定する指標に注目させる。
+3. でんぷんの粒の一部が小腸で小さな糖へ分かれる場面と、分かれずに先へ進む別の粒の一例を対比する。最初の粒の色と形をそろえ、消化酵素が作用しにくい粒が残ることを見せる。
+4. 一つの細胞から小さな合図の粒が外に出て、曲がった一方向の道を通り、同じ細胞の受け口に戻る教材絵。周囲の細胞は薄い輪郭だけにして、いずれにも粒を向けない。
+5. 牛乳の乳糖を、色の異なる二つの糖がつながった一組で表す。隣で酵素の模型が働いた後、同じ二つの糖が一個ずつ離れている様子を並べる。
+6. 牛乳の入った無地の器を小さく置き、近くの拡大窓に異なる二つの糖の模型が一組につながった乳糖を大きく見せる。酵素、分解する矢印、単独に散らばる糖は入れない。
+7. こすった下敷きの教育的な例として、下敷きに触れる前の小さな紙片が、少し浮き上がって下敷き側へ引かれる様子を描く。大きな火花や電池、電線、磁石は描かない。
+8. 無銘の小さな瞬間接着剤のふたを閉めた容器と、薄い接合線でつながったプラスチック部品を、手を使う場面なしで並べる。木工用の白い接着剤、治療、加熱などは描かない。
+9. 並んだ細胞の下の薄い土台を拡大し、細胞の足元で十字形に近い細長いたんぱく質が連なって組織を支える様子を示す。細胞の外側に組織の網があると分かる向き。
+10. 筋肉の細い線維を拡大し、小さな球が連なったアクチン線維の溝に、細い長い帯が沿っているところを見せる。線維から離れた分子や筋肉全体が縮む写真だけにはしない。
+11. 透明な容器の中に、他の粒と結合せず一つずつ分かれた気体の粒を散らす。隣の同じ容器の反応しやすい材料では粒が別の相手と組になった状態を小さく対比する。
+12. 顔を正面に近い向きから拡大して目を一つ描き、鼻から遠い外側のまぶたの端一点を色または短い指示線で示す。目頭や黒目には印を付けない。
+13. 種類の異なるいくつかの生物を枝の先に描き、枝をすべて一つの根元につなげる。共通の祖先という考えを示す、特定の現生種を祖先の位置にしない模式図。
+14. 同じ台紙に最初に付いた五つの丸印と、時間が経った後に同じ台紙に残る四つの印を左右に置く。消えた一つは淡い輪郭だけで元の場所を示して、新しい印を追加しない。
+15. 体の組織の中で一つの細胞から小さな合図の粒が広がり、その合図へ別の細胞が向かう様子を教材模型で示す。矢印は合図の源へ向け、細胞培養、病原体や薬の手順は描かない。
+16. 割れものと段ボールの壁の間に、厚い柔らかな緩衝材が入っている断面を見せる。外からの揺れを受けても中の物が箱の固い壁に直接当たらないことを、接触の場所が見える構図で示す。
+",data/batches/2026-12-29-fixed-cursor-26/crop-evidence.json,AI生成イラスト
+37773,れじすたんとすたーち,レジスタントスターチ,消化されにくい澱粉で、血糖値の上昇を緩やかにする食物繊維のような成分。,next1248-ordinary26-word-37773.png,でんぷんの粒の一部が小腸で小さな糖へ分かれる場面と、分かれずに先へ進む別の粒の一例を対比する。最初の粒の色と形をそろえ、消化酵素が作用しにくい粒が残ることを見せる。,sheets/fixed-cursor-3406bf30-26.png,3,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. トウモロコシの粒とジャガイモを小さな原料の例として置き、デンプンの長い鎖から、まだ小単位が何個かつながった短い鎖が数本になる様子を大きく見せる。全部がばらばらの単糖にはならない。
+2. 測定した体の状態の目印を、同じ人について前と後で比べる教材絵。横に二つの位置を記した同じものさしを置き、検体そのものや病名の診断ではなく、測定する指標に注目させる。
+3. でんぷんの粒の一部が小腸で小さな糖へ分かれる場面と、分かれずに先へ進む別の粒の一例を対比する。最初の粒の色と形をそろえ、消化酵素が作用しにくい粒が残ることを見せる。
+4. 一つの細胞から小さな合図の粒が外に出て、曲がった一方向の道を通り、同じ細胞の受け口に戻る教材絵。周囲の細胞は薄い輪郭だけにして、いずれにも粒を向けない。
+5. 牛乳の乳糖を、色の異なる二つの糖がつながった一組で表す。隣で酵素の模型が働いた後、同じ二つの糖が一個ずつ離れている様子を並べる。
+6. 牛乳の入った無地の器を小さく置き、近くの拡大窓に異なる二つの糖の模型が一組につながった乳糖を大きく見せる。酵素、分解する矢印、単独に散らばる糖は入れない。
+7. こすった下敷きの教育的な例として、下敷きに触れる前の小さな紙片が、少し浮き上がって下敷き側へ引かれる様子を描く。大きな火花や電池、電線、磁石は描かない。
+8. 無銘の小さな瞬間接着剤のふたを閉めた容器と、薄い接合線でつながったプラスチック部品を、手を使う場面なしで並べる。木工用の白い接着剤、治療、加熱などは描かない。
+9. 並んだ細胞の下の薄い土台を拡大し、細胞の足元で十字形に近い細長いたんぱく質が連なって組織を支える様子を示す。細胞の外側に組織の網があると分かる向き。
+10. 筋肉の細い線維を拡大し、小さな球が連なったアクチン線維の溝に、細い長い帯が沿っているところを見せる。線維から離れた分子や筋肉全体が縮む写真だけにはしない。
+11. 透明な容器の中に、他の粒と結合せず一つずつ分かれた気体の粒を散らす。隣の同じ容器の反応しやすい材料では粒が別の相手と組になった状態を小さく対比する。
+12. 顔を正面に近い向きから拡大して目を一つ描き、鼻から遠い外側のまぶたの端一点を色または短い指示線で示す。目頭や黒目には印を付けない。
+13. 種類の異なるいくつかの生物を枝の先に描き、枝をすべて一つの根元につなげる。共通の祖先という考えを示す、特定の現生種を祖先の位置にしない模式図。
+14. 同じ台紙に最初に付いた五つの丸印と、時間が経った後に同じ台紙に残る四つの印を左右に置く。消えた一つは淡い輪郭だけで元の場所を示して、新しい印を追加しない。
+15. 体の組織の中で一つの細胞から小さな合図の粒が広がり、その合図へ別の細胞が向かう様子を教材模型で示す。矢印は合図の源へ向け、細胞培養、病原体や薬の手順は描かない。
+16. 割れものと段ボールの壁の間に、厚い柔らかな緩衝材が入っている断面を見せる。外からの揺れを受けても中の物が箱の固い壁に直接当たらないことを、接触の場所が見える構図で示す。
+",data/batches/2026-12-29-fixed-cursor-26/crop-evidence.json,AI生成イラスト
+37799,おーとくりん,オートクリン,細胞が自分自身で作った物質が、その細胞自身に作用する現象のこと。,next1248-ordinary26-word-37799.png,一つの細胞から小さな合図の粒が外に出て、曲がった一方向の道を通り、同じ細胞の受け口に戻る教材絵。周囲の細胞は薄い輪郭だけにして、いずれにも粒を向けない。,sheets/fixed-cursor-3406bf30-26.png,4,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. トウモロコシの粒とジャガイモを小さな原料の例として置き、デンプンの長い鎖から、まだ小単位が何個かつながった短い鎖が数本になる様子を大きく見せる。全部がばらばらの単糖にはならない。
+2. 測定した体の状態の目印を、同じ人について前と後で比べる教材絵。横に二つの位置を記した同じものさしを置き、検体そのものや病名の診断ではなく、測定する指標に注目させる。
+3. でんぷんの粒の一部が小腸で小さな糖へ分かれる場面と、分かれずに先へ進む別の粒の一例を対比する。最初の粒の色と形をそろえ、消化酵素が作用しにくい粒が残ることを見せる。
+4. 一つの細胞から小さな合図の粒が外に出て、曲がった一方向の道を通り、同じ細胞の受け口に戻る教材絵。周囲の細胞は薄い輪郭だけにして、いずれにも粒を向けない。
+5. 牛乳の乳糖を、色の異なる二つの糖がつながった一組で表す。隣で酵素の模型が働いた後、同じ二つの糖が一個ずつ離れている様子を並べる。
+6. 牛乳の入った無地の器を小さく置き、近くの拡大窓に異なる二つの糖の模型が一組につながった乳糖を大きく見せる。酵素、分解する矢印、単独に散らばる糖は入れない。
+7. こすった下敷きの教育的な例として、下敷きに触れる前の小さな紙片が、少し浮き上がって下敷き側へ引かれる様子を描く。大きな火花や電池、電線、磁石は描かない。
+8. 無銘の小さな瞬間接着剤のふたを閉めた容器と、薄い接合線でつながったプラスチック部品を、手を使う場面なしで並べる。木工用の白い接着剤、治療、加熱などは描かない。
+9. 並んだ細胞の下の薄い土台を拡大し、細胞の足元で十字形に近い細長いたんぱく質が連なって組織を支える様子を示す。細胞の外側に組織の網があると分かる向き。
+10. 筋肉の細い線維を拡大し、小さな球が連なったアクチン線維の溝に、細い長い帯が沿っているところを見せる。線維から離れた分子や筋肉全体が縮む写真だけにはしない。
+11. 透明な容器の中に、他の粒と結合せず一つずつ分かれた気体の粒を散らす。隣の同じ容器の反応しやすい材料では粒が別の相手と組になった状態を小さく対比する。
+12. 顔を正面に近い向きから拡大して目を一つ描き、鼻から遠い外側のまぶたの端一点を色または短い指示線で示す。目頭や黒目には印を付けない。
+13. 種類の異なるいくつかの生物を枝の先に描き、枝をすべて一つの根元につなげる。共通の祖先という考えを示す、特定の現生種を祖先の位置にしない模式図。
+14. 同じ台紙に最初に付いた五つの丸印と、時間が経った後に同じ台紙に残る四つの印を左右に置く。消えた一つは淡い輪郭だけで元の場所を示して、新しい印を追加しない。
+15. 体の組織の中で一つの細胞から小さな合図の粒が広がり、その合図へ別の細胞が向かう様子を教材模型で示す。矢印は合図の源へ向け、細胞培養、病原体や薬の手順は描かない。
+16. 割れものと段ボールの壁の間に、厚い柔らかな緩衝材が入っている断面を見せる。外からの揺れを受けても中の物が箱の固い壁に直接当たらないことを、接触の場所が見える構図で示す。
+",data/batches/2026-12-29-fixed-cursor-26/crop-evidence.json,AI生成イラスト
+37869,らくたーぜ,ラクターゼ,牛乳などに含まれる乳糖を分解する酵素。,next1248-ordinary26-word-37869.png,牛乳の乳糖を、色の異なる二つの糖がつながった一組で表す。隣で酵素の模型が働いた後、同じ二つの糖が一個ずつ離れている様子を並べる。,sheets/fixed-cursor-3406bf30-26.png,5,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. トウモロコシの粒とジャガイモを小さな原料の例として置き、デンプンの長い鎖から、まだ小単位が何個かつながった短い鎖が数本になる様子を大きく見せる。全部がばらばらの単糖にはならない。
+2. 測定した体の状態の目印を、同じ人について前と後で比べる教材絵。横に二つの位置を記した同じものさしを置き、検体そのものや病名の診断ではなく、測定する指標に注目させる。
+3. でんぷんの粒の一部が小腸で小さな糖へ分かれる場面と、分かれずに先へ進む別の粒の一例を対比する。最初の粒の色と形をそろえ、消化酵素が作用しにくい粒が残ることを見せる。
+4. 一つの細胞から小さな合図の粒が外に出て、曲がった一方向の道を通り、同じ細胞の受け口に戻る教材絵。周囲の細胞は薄い輪郭だけにして、いずれにも粒を向けない。
+5. 牛乳の乳糖を、色の異なる二つの糖がつながった一組で表す。隣で酵素の模型が働いた後、同じ二つの糖が一個ずつ離れている様子を並べる。
+6. 牛乳の入った無地の器を小さく置き、近くの拡大窓に異なる二つの糖の模型が一組につながった乳糖を大きく見せる。酵素、分解する矢印、単独に散らばる糖は入れない。
+7. こすった下敷きの教育的な例として、下敷きに触れる前の小さな紙片が、少し浮き上がって下敷き側へ引かれる様子を描く。大きな火花や電池、電線、磁石は描かない。
+8. 無銘の小さな瞬間接着剤のふたを閉めた容器と、薄い接合線でつながったプラスチック部品を、手を使う場面なしで並べる。木工用の白い接着剤、治療、加熱などは描かない。
+9. 並んだ細胞の下の薄い土台を拡大し、細胞の足元で十字形に近い細長いたんぱく質が連なって組織を支える様子を示す。細胞の外側に組織の網があると分かる向き。
+10. 筋肉の細い線維を拡大し、小さな球が連なったアクチン線維の溝に、細い長い帯が沿っているところを見せる。線維から離れた分子や筋肉全体が縮む写真だけにはしない。
+11. 透明な容器の中に、他の粒と結合せず一つずつ分かれた気体の粒を散らす。隣の同じ容器の反応しやすい材料では粒が別の相手と組になった状態を小さく対比する。
+12. 顔を正面に近い向きから拡大して目を一つ描き、鼻から遠い外側のまぶたの端一点を色または短い指示線で示す。目頭や黒目には印を付けない。
+13. 種類の異なるいくつかの生物を枝の先に描き、枝をすべて一つの根元につなげる。共通の祖先という考えを示す、特定の現生種を祖先の位置にしない模式図。
+14. 同じ台紙に最初に付いた五つの丸印と、時間が経った後に同じ台紙に残る四つの印を左右に置く。消えた一つは淡い輪郭だけで元の場所を示して、新しい印を追加しない。
+15. 体の組織の中で一つの細胞から小さな合図の粒が広がり、その合図へ別の細胞が向かう様子を教材模型で示す。矢印は合図の源へ向け、細胞培養、病原体や薬の手順は描かない。
+16. 割れものと段ボールの壁の間に、厚い柔らかな緩衝材が入っている断面を見せる。外からの揺れを受けても中の物が箱の固い壁に直接当たらないことを、接触の場所が見える構図で示す。
+",data/batches/2026-12-29-fixed-cursor-26/crop-evidence.json,AI生成イラスト
+37870,らくとーぜ,ラクトーゼ,牛乳などに含まれる、二種類の糖からできた甘い物質。,next1248-ordinary26-word-37870.png,牛乳の入った無地の器を小さく置き、近くの拡大窓に異なる二つの糖の模型が一組につながった乳糖を大きく見せる。酵素、分解する矢印、単独に散らばる糖は入れない。,sheets/fixed-cursor-3406bf30-26.png,6,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. トウモロコシの粒とジャガイモを小さな原料の例として置き、デンプンの長い鎖から、まだ小単位が何個かつながった短い鎖が数本になる様子を大きく見せる。全部がばらばらの単糖にはならない。
+2. 測定した体の状態の目印を、同じ人について前と後で比べる教材絵。横に二つの位置を記した同じものさしを置き、検体そのものや病名の診断ではなく、測定する指標に注目させる。
+3. でんぷんの粒の一部が小腸で小さな糖へ分かれる場面と、分かれずに先へ進む別の粒の一例を対比する。最初の粒の色と形をそろえ、消化酵素が作用しにくい粒が残ることを見せる。
+4. 一つの細胞から小さな合図の粒が外に出て、曲がった一方向の道を通り、同じ細胞の受け口に戻る教材絵。周囲の細胞は薄い輪郭だけにして、いずれにも粒を向けない。
+5. 牛乳の乳糖を、色の異なる二つの糖がつながった一組で表す。隣で酵素の模型が働いた後、同じ二つの糖が一個ずつ離れている様子を並べる。
+6. 牛乳の入った無地の器を小さく置き、近くの拡大窓に異なる二つの糖の模型が一組につながった乳糖を大きく見せる。酵素、分解する矢印、単独に散らばる糖は入れない。
+7. こすった下敷きの教育的な例として、下敷きに触れる前の小さな紙片が、少し浮き上がって下敷き側へ引かれる様子を描く。大きな火花や電池、電線、磁石は描かない。
+8. 無銘の小さな瞬間接着剤のふたを閉めた容器と、薄い接合線でつながったプラスチック部品を、手を使う場面なしで並べる。木工用の白い接着剤、治療、加熱などは描かない。
+9. 並んだ細胞の下の薄い土台を拡大し、細胞の足元で十字形に近い細長いたんぱく質が連なって組織を支える様子を示す。細胞の外側に組織の網があると分かる向き。
+10. 筋肉の細い線維を拡大し、小さな球が連なったアクチン線維の溝に、細い長い帯が沿っているところを見せる。線維から離れた分子や筋肉全体が縮む写真だけにはしない。
+11. 透明な容器の中に、他の粒と結合せず一つずつ分かれた気体の粒を散らす。隣の同じ容器の反応しやすい材料では粒が別の相手と組になった状態を小さく対比する。
+12. 顔を正面に近い向きから拡大して目を一つ描き、鼻から遠い外側のまぶたの端一点を色または短い指示線で示す。目頭や黒目には印を付けない。
+13. 種類の異なるいくつかの生物を枝の先に描き、枝をすべて一つの根元につなげる。共通の祖先という考えを示す、特定の現生種を祖先の位置にしない模式図。
+14. 同じ台紙に最初に付いた五つの丸印と、時間が経った後に同じ台紙に残る四つの印を左右に置く。消えた一つは淡い輪郭だけで元の場所を示して、新しい印を追加しない。
+15. 体の組織の中で一つの細胞から小さな合図の粒が広がり、その合図へ別の細胞が向かう様子を教材模型で示す。矢印は合図の源へ向け、細胞培養、病原体や薬の手順は描かない。
+16. 割れものと段ボールの壁の間に、厚い柔らかな緩衝材が入っている断面を見せる。外からの揺れを受けても中の物が箱の固い壁に直接当たらないことを、接触の場所が見える構図で示す。
+",data/batches/2026-12-29-fixed-cursor-26/crop-evidence.json,AI生成イラスト
+37885,せいでんきりょく,静電気力,クーロン力。,next1248-ordinary26-word-37885.png,こすった下敷きの教育的な例として、下敷きに触れる前の小さな紙片が、少し浮き上がって下敷き側へ引かれる様子を描く。大きな火花や電池、電線、磁石は描かない。,sheets/fixed-cursor-3406bf30-26.png,7,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. トウモロコシの粒とジャガイモを小さな原料の例として置き、デンプンの長い鎖から、まだ小単位が何個かつながった短い鎖が数本になる様子を大きく見せる。全部がばらばらの単糖にはならない。
+2. 測定した体の状態の目印を、同じ人について前と後で比べる教材絵。横に二つの位置を記した同じものさしを置き、検体そのものや病名の診断ではなく、測定する指標に注目させる。
+3. でんぷんの粒の一部が小腸で小さな糖へ分かれる場面と、分かれずに先へ進む別の粒の一例を対比する。最初の粒の色と形をそろえ、消化酵素が作用しにくい粒が残ることを見せる。
+4. 一つの細胞から小さな合図の粒が外に出て、曲がった一方向の道を通り、同じ細胞の受け口に戻る教材絵。周囲の細胞は薄い輪郭だけにして、いずれにも粒を向けない。
+5. 牛乳の乳糖を、色の異なる二つの糖がつながった一組で表す。隣で酵素の模型が働いた後、同じ二つの糖が一個ずつ離れている様子を並べる。
+6. 牛乳の入った無地の器を小さく置き、近くの拡大窓に異なる二つの糖の模型が一組につながった乳糖を大きく見せる。酵素、分解する矢印、単独に散らばる糖は入れない。
+7. こすった下敷きの教育的な例として、下敷きに触れる前の小さな紙片が、少し浮き上がって下敷き側へ引かれる様子を描く。大きな火花や電池、電線、磁石は描かない。
+8. 無銘の小さな瞬間接着剤のふたを閉めた容器と、薄い接合線でつながったプラスチック部品を、手を使う場面なしで並べる。木工用の白い接着剤、治療、加熱などは描かない。
+9. 並んだ細胞の下の薄い土台を拡大し、細胞の足元で十字形に近い細長いたんぱく質が連なって組織を支える様子を示す。細胞の外側に組織の網があると分かる向き。
+10. 筋肉の細い線維を拡大し、小さな球が連なったアクチン線維の溝に、細い長い帯が沿っているところを見せる。線維から離れた分子や筋肉全体が縮む写真だけにはしない。
+11. 透明な容器の中に、他の粒と結合せず一つずつ分かれた気体の粒を散らす。隣の同じ容器の反応しやすい材料では粒が別の相手と組になった状態を小さく対比する。
+12. 顔を正面に近い向きから拡大して目を一つ描き、鼻から遠い外側のまぶたの端一点を色または短い指示線で示す。目頭や黒目には印を付けない。
+13. 種類の異なるいくつかの生物を枝の先に描き、枝をすべて一つの根元につなげる。共通の祖先という考えを示す、特定の現生種を祖先の位置にしない模式図。
+14. 同じ台紙に最初に付いた五つの丸印と、時間が経った後に同じ台紙に残る四つの印を左右に置く。消えた一つは淡い輪郭だけで元の場所を示して、新しい印を追加しない。
+15. 体の組織の中で一つの細胞から小さな合図の粒が広がり、その合図へ別の細胞が向かう様子を教材模型で示す。矢印は合図の源へ向け、細胞培養、病原体や薬の手順は描かない。
+16. 割れものと段ボールの壁の間に、厚い柔らかな緩衝材が入っている断面を見せる。外からの揺れを受けても中の物が箱の固い壁に直接当たらないことを、接触の場所が見える構図で示す。
+",data/batches/2026-12-29-fixed-cursor-26/crop-evidence.json,AI生成イラスト
+37918,しあのあくりれーと,シアノアクリレート,瞬間的に硬化する強力な接着剤。プラスチックや金属などの材料を素早く接合する。,next1248-ordinary26-word-37918.png,無銘の小さな瞬間接着剤のふたを閉めた容器と、薄い接合線でつながったプラスチック部品を、手を使う場面なしで並べる。木工用の白い接着剤、治療、加熱などは描かない。,sheets/fixed-cursor-3406bf30-26.png,8,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. トウモロコシの粒とジャガイモを小さな原料の例として置き、デンプンの長い鎖から、まだ小単位が何個かつながった短い鎖が数本になる様子を大きく見せる。全部がばらばらの単糖にはならない。
+2. 測定した体の状態の目印を、同じ人について前と後で比べる教材絵。横に二つの位置を記した同じものさしを置き、検体そのものや病名の診断ではなく、測定する指標に注目させる。
+3. でんぷんの粒の一部が小腸で小さな糖へ分かれる場面と、分かれずに先へ進む別の粒の一例を対比する。最初の粒の色と形をそろえ、消化酵素が作用しにくい粒が残ることを見せる。
+4. 一つの細胞から小さな合図の粒が外に出て、曲がった一方向の道を通り、同じ細胞の受け口に戻る教材絵。周囲の細胞は薄い輪郭だけにして、いずれにも粒を向けない。
+5. 牛乳の乳糖を、色の異なる二つの糖がつながった一組で表す。隣で酵素の模型が働いた後、同じ二つの糖が一個ずつ離れている様子を並べる。
+6. 牛乳の入った無地の器を小さく置き、近くの拡大窓に異なる二つの糖の模型が一組につながった乳糖を大きく見せる。酵素、分解する矢印、単独に散らばる糖は入れない。
+7. こすった下敷きの教育的な例として、下敷きに触れる前の小さな紙片が、少し浮き上がって下敷き側へ引かれる様子を描く。大きな火花や電池、電線、磁石は描かない。
+8. 無銘の小さな瞬間接着剤のふたを閉めた容器と、薄い接合線でつながったプラスチック部品を、手を使う場面なしで並べる。木工用の白い接着剤、治療、加熱などは描かない。
+9. 並んだ細胞の下の薄い土台を拡大し、細胞の足元で十字形に近い細長いたんぱく質が連なって組織を支える様子を示す。細胞の外側に組織の網があると分かる向き。
+10. 筋肉の細い線維を拡大し、小さな球が連なったアクチン線維の溝に、細い長い帯が沿っているところを見せる。線維から離れた分子や筋肉全体が縮む写真だけにはしない。
+11. 透明な容器の中に、他の粒と結合せず一つずつ分かれた気体の粒を散らす。隣の同じ容器の反応しやすい材料では粒が別の相手と組になった状態を小さく対比する。
+12. 顔を正面に近い向きから拡大して目を一つ描き、鼻から遠い外側のまぶたの端一点を色または短い指示線で示す。目頭や黒目には印を付けない。
+13. 種類の異なるいくつかの生物を枝の先に描き、枝をすべて一つの根元につなげる。共通の祖先という考えを示す、特定の現生種を祖先の位置にしない模式図。
+14. 同じ台紙に最初に付いた五つの丸印と、時間が経った後に同じ台紙に残る四つの印を左右に置く。消えた一つは淡い輪郭だけで元の場所を示して、新しい印を追加しない。
+15. 体の組織の中で一つの細胞から小さな合図の粒が広がり、その合図へ別の細胞が向かう様子を教材模型で示す。矢印は合図の源へ向け、細胞培養、病原体や薬の手順は描かない。
+16. 割れものと段ボールの壁の間に、厚い柔らかな緩衝材が入っている断面を見せる。外からの揺れを受けても中の物が箱の固い壁に直接当たらないことを、接触の場所が見える構図で示す。
+",data/batches/2026-12-29-fixed-cursor-26/crop-evidence.json,AI生成イラスト
+37931,らみにん,ラミニン,細胞と組織を支える、細胞外基質に含まれるタンパク質。,next1248-ordinary26-word-37931.png,並んだ細胞の下の薄い土台を拡大し、細胞の足元で十字形に近い細長いたんぱく質が連なって組織を支える様子を示す。細胞の外側に組織の網があると分かる向き。,sheets/fixed-cursor-3406bf30-26.png,9,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. トウモロコシの粒とジャガイモを小さな原料の例として置き、デンプンの長い鎖から、まだ小単位が何個かつながった短い鎖が数本になる様子を大きく見せる。全部がばらばらの単糖にはならない。
+2. 測定した体の状態の目印を、同じ人について前と後で比べる教材絵。横に二つの位置を記した同じものさしを置き、検体そのものや病名の診断ではなく、測定する指標に注目させる。
+3. でんぷんの粒の一部が小腸で小さな糖へ分かれる場面と、分かれずに先へ進む別の粒の一例を対比する。最初の粒の色と形をそろえ、消化酵素が作用しにくい粒が残ることを見せる。
+4. 一つの細胞から小さな合図の粒が外に出て、曲がった一方向の道を通り、同じ細胞の受け口に戻る教材絵。周囲の細胞は薄い輪郭だけにして、いずれにも粒を向けない。
+5. 牛乳の乳糖を、色の異なる二つの糖がつながった一組で表す。隣で酵素の模型が働いた後、同じ二つの糖が一個ずつ離れている様子を並べる。
+6. 牛乳の入った無地の器を小さく置き、近くの拡大窓に異なる二つの糖の模型が一組につながった乳糖を大きく見せる。酵素、分解する矢印、単独に散らばる糖は入れない。
+7. こすった下敷きの教育的な例として、下敷きに触れる前の小さな紙片が、少し浮き上がって下敷き側へ引かれる様子を描く。大きな火花や電池、電線、磁石は描かない。
+8. 無銘の小さな瞬間接着剤のふたを閉めた容器と、薄い接合線でつながったプラスチック部品を、手を使う場面なしで並べる。木工用の白い接着剤、治療、加熱などは描かない。
+9. 並んだ細胞の下の薄い土台を拡大し、細胞の足元で十字形に近い細長いたんぱく質が連なって組織を支える様子を示す。細胞の外側に組織の網があると分かる向き。
+10. 筋肉の細い線維を拡大し、小さな球が連なったアクチン線維の溝に、細い長い帯が沿っているところを見せる。線維から離れた分子や筋肉全体が縮む写真だけにはしない。
+11. 透明な容器の中に、他の粒と結合せず一つずつ分かれた気体の粒を散らす。隣の同じ容器の反応しやすい材料では粒が別の相手と組になった状態を小さく対比する。
+12. 顔を正面に近い向きから拡大して目を一つ描き、鼻から遠い外側のまぶたの端一点を色または短い指示線で示す。目頭や黒目には印を付けない。
+13. 種類の異なるいくつかの生物を枝の先に描き、枝をすべて一つの根元につなげる。共通の祖先という考えを示す、特定の現生種を祖先の位置にしない模式図。
+14. 同じ台紙に最初に付いた五つの丸印と、時間が経った後に同じ台紙に残る四つの印を左右に置く。消えた一つは淡い輪郭だけで元の場所を示して、新しい印を追加しない。
+15. 体の組織の中で一つの細胞から小さな合図の粒が広がり、その合図へ別の細胞が向かう様子を教材模型で示す。矢印は合図の源へ向け、細胞培養、病原体や薬の手順は描かない。
+16. 割れものと段ボールの壁の間に、厚い柔らかな緩衝材が入っている断面を見せる。外からの揺れを受けても中の物が箱の固い壁に直接当たらないことを、接触の場所が見える構図で示す。
+",data/batches/2026-12-29-fixed-cursor-26/crop-evidence.json,AI生成イラスト
+37960,とろぽみおしん,トロポミオシン,筋肉の収縮を調整するタンパク質。アクチンフィラメント上に位置し、筋肉の動きを制御する。,next1248-ordinary26-word-37960.png,筋肉の細い線維を拡大し、小さな球が連なったアクチン線維の溝に、細い長い帯が沿っているところを見せる。線維から離れた分子や筋肉全体が縮む写真だけにはしない。,sheets/fixed-cursor-3406bf30-26.png,10,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. トウモロコシの粒とジャガイモを小さな原料の例として置き、デンプンの長い鎖から、まだ小単位が何個かつながった短い鎖が数本になる様子を大きく見せる。全部がばらばらの単糖にはならない。
+2. 測定した体の状態の目印を、同じ人について前と後で比べる教材絵。横に二つの位置を記した同じものさしを置き、検体そのものや病名の診断ではなく、測定する指標に注目させる。
+3. でんぷんの粒の一部が小腸で小さな糖へ分かれる場面と、分かれずに先へ進む別の粒の一例を対比する。最初の粒の色と形をそろえ、消化酵素が作用しにくい粒が残ることを見せる。
+4. 一つの細胞から小さな合図の粒が外に出て、曲がった一方向の道を通り、同じ細胞の受け口に戻る教材絵。周囲の細胞は薄い輪郭だけにして、いずれにも粒を向けない。
+5. 牛乳の乳糖を、色の異なる二つの糖がつながった一組で表す。隣で酵素の模型が働いた後、同じ二つの糖が一個ずつ離れている様子を並べる。
+6. 牛乳の入った無地の器を小さく置き、近くの拡大窓に異なる二つの糖の模型が一組につながった乳糖を大きく見せる。酵素、分解する矢印、単独に散らばる糖は入れない。
+7. こすった下敷きの教育的な例として、下敷きに触れる前の小さな紙片が、少し浮き上がって下敷き側へ引かれる様子を描く。大きな火花や電池、電線、磁石は描かない。
+8. 無銘の小さな瞬間接着剤のふたを閉めた容器と、薄い接合線でつながったプラスチック部品を、手を使う場面なしで並べる。木工用の白い接着剤、治療、加熱などは描かない。
+9. 並んだ細胞の下の薄い土台を拡大し、細胞の足元で十字形に近い細長いたんぱく質が連なって組織を支える様子を示す。細胞の外側に組織の網があると分かる向き。
+10. 筋肉の細い線維を拡大し、小さな球が連なったアクチン線維の溝に、細い長い帯が沿っているところを見せる。線維から離れた分子や筋肉全体が縮む写真だけにはしない。
+11. 透明な容器の中に、他の粒と結合せず一つずつ分かれた気体の粒を散らす。隣の同じ容器の反応しやすい材料では粒が別の相手と組になった状態を小さく対比する。
+12. 顔を正面に近い向きから拡大して目を一つ描き、鼻から遠い外側のまぶたの端一点を色または短い指示線で示す。目頭や黒目には印を付けない。
+13. 種類の異なるいくつかの生物を枝の先に描き、枝をすべて一つの根元につなげる。共通の祖先という考えを示す、特定の現生種を祖先の位置にしない模式図。
+14. 同じ台紙に最初に付いた五つの丸印と、時間が経った後に同じ台紙に残る四つの印を左右に置く。消えた一つは淡い輪郭だけで元の場所を示して、新しい印を追加しない。
+15. 体の組織の中で一つの細胞から小さな合図の粒が広がり、その合図へ別の細胞が向かう様子を教材模型で示す。矢印は合図の源へ向け、細胞培養、病原体や薬の手順は描かない。
+16. 割れものと段ボールの壁の間に、厚い柔らかな緩衝材が入っている断面を見せる。外からの揺れを受けても中の物が箱の固い壁に直接当たらないことを、接触の場所が見える構図で示す。
+",data/batches/2026-12-29-fixed-cursor-26/crop-evidence.json,AI生成イラスト
+38061,ぎょび,魚尾,目の外側の端の部分。目尻。,next1248-ordinary26-word-38061.png,顔を正面に近い向きから拡大して目を一つ描き、鼻から遠い外側のまぶたの端一点を色または短い指示線で示す。目頭や黒目には印を付けない。,sheets/fixed-cursor-3406bf30-26.png,12,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. トウモロコシの粒とジャガイモを小さな原料の例として置き、デンプンの長い鎖から、まだ小単位が何個かつながった短い鎖が数本になる様子を大きく見せる。全部がばらばらの単糖にはならない。
+2. 測定した体の状態の目印を、同じ人について前と後で比べる教材絵。横に二つの位置を記した同じものさしを置き、検体そのものや病名の診断ではなく、測定する指標に注目させる。
+3. でんぷんの粒の一部が小腸で小さな糖へ分かれる場面と、分かれずに先へ進む別の粒の一例を対比する。最初の粒の色と形をそろえ、消化酵素が作用しにくい粒が残ることを見せる。
+4. 一つの細胞から小さな合図の粒が外に出て、曲がった一方向の道を通り、同じ細胞の受け口に戻る教材絵。周囲の細胞は薄い輪郭だけにして、いずれにも粒を向けない。
+5. 牛乳の乳糖を、色の異なる二つの糖がつながった一組で表す。隣で酵素の模型が働いた後、同じ二つの糖が一個ずつ離れている様子を並べる。
+6. 牛乳の入った無地の器を小さく置き、近くの拡大窓に異なる二つの糖の模型が一組につながった乳糖を大きく見せる。酵素、分解する矢印、単独に散らばる糖は入れない。
+7. こすった下敷きの教育的な例として、下敷きに触れる前の小さな紙片が、少し浮き上がって下敷き側へ引かれる様子を描く。大きな火花や電池、電線、磁石は描かない。
+8. 無銘の小さな瞬間接着剤のふたを閉めた容器と、薄い接合線でつながったプラスチック部品を、手を使う場面なしで並べる。木工用の白い接着剤、治療、加熱などは描かない。
+9. 並んだ細胞の下の薄い土台を拡大し、細胞の足元で十字形に近い細長いたんぱく質が連なって組織を支える様子を示す。細胞の外側に組織の網があると分かる向き。
+10. 筋肉の細い線維を拡大し、小さな球が連なったアクチン線維の溝に、細い長い帯が沿っているところを見せる。線維から離れた分子や筋肉全体が縮む写真だけにはしない。
+11. 透明な容器の中に、他の粒と結合せず一つずつ分かれた気体の粒を散らす。隣の同じ容器の反応しやすい材料では粒が別の相手と組になった状態を小さく対比する。
+12. 顔を正面に近い向きから拡大して目を一つ描き、鼻から遠い外側のまぶたの端一点を色または短い指示線で示す。目頭や黒目には印を付けない。
+13. 種類の異なるいくつかの生物を枝の先に描き、枝をすべて一つの根元につなげる。共通の祖先という考えを示す、特定の現生種を祖先の位置にしない模式図。
+14. 同じ台紙に最初に付いた五つの丸印と、時間が経った後に同じ台紙に残る四つの印を左右に置く。消えた一つは淡い輪郭だけで元の場所を示して、新しい印を追加しない。
+15. 体の組織の中で一つの細胞から小さな合図の粒が広がり、その合図へ別の細胞が向かう様子を教材模型で示す。矢印は合図の源へ向け、細胞培養、病原体や薬の手順は描かない。
+16. 割れものと段ボールの壁の間に、厚い柔らかな緩衝材が入っている断面を見せる。外からの揺れを受けても中の物が箱の固い壁に直接当たらないことを、接触の場所が見える構図で示す。
+",data/batches/2026-12-29-fixed-cursor-26/crop-evidence.json,AI生成イラスト
+38174,たんげんろん,単元論,生物の多様性はすべて一つの共通の祖先から進化したという学説。,next1248-ordinary26-word-38174.png,種類の異なるいくつかの生物を枝の先に描き、枝をすべて一つの根元につなげる。共通の祖先という考えを示す、特定の現生種を祖先の位置にしない模式図。,sheets/fixed-cursor-3406bf30-26.png,13,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. トウモロコシの粒とジャガイモを小さな原料の例として置き、デンプンの長い鎖から、まだ小単位が何個かつながった短い鎖が数本になる様子を大きく見せる。全部がばらばらの単糖にはならない。
+2. 測定した体の状態の目印を、同じ人について前と後で比べる教材絵。横に二つの位置を記した同じものさしを置き、検体そのものや病名の診断ではなく、測定する指標に注目させる。
+3. でんぷんの粒の一部が小腸で小さな糖へ分かれる場面と、分かれずに先へ進む別の粒の一例を対比する。最初の粒の色と形をそろえ、消化酵素が作用しにくい粒が残ることを見せる。
+4. 一つの細胞から小さな合図の粒が外に出て、曲がった一方向の道を通り、同じ細胞の受け口に戻る教材絵。周囲の細胞は薄い輪郭だけにして、いずれにも粒を向けない。
+5. 牛乳の乳糖を、色の異なる二つの糖がつながった一組で表す。隣で酵素の模型が働いた後、同じ二つの糖が一個ずつ離れている様子を並べる。
+6. 牛乳の入った無地の器を小さく置き、近くの拡大窓に異なる二つの糖の模型が一組につながった乳糖を大きく見せる。酵素、分解する矢印、単独に散らばる糖は入れない。
+7. こすった下敷きの教育的な例として、下敷きに触れる前の小さな紙片が、少し浮き上がって下敷き側へ引かれる様子を描く。大きな火花や電池、電線、磁石は描かない。
+8. 無銘の小さな瞬間接着剤のふたを閉めた容器と、薄い接合線でつながったプラスチック部品を、手を使う場面なしで並べる。木工用の白い接着剤、治療、加熱などは描かない。
+9. 並んだ細胞の下の薄い土台を拡大し、細胞の足元で十字形に近い細長いたんぱく質が連なって組織を支える様子を示す。細胞の外側に組織の網があると分かる向き。
+10. 筋肉の細い線維を拡大し、小さな球が連なったアクチン線維の溝に、細い長い帯が沿っているところを見せる。線維から離れた分子や筋肉全体が縮む写真だけにはしない。
+11. 透明な容器の中に、他の粒と結合せず一つずつ分かれた気体の粒を散らす。隣の同じ容器の反応しやすい材料では粒が別の相手と組になった状態を小さく対比する。
+12. 顔を正面に近い向きから拡大して目を一つ描き、鼻から遠い外側のまぶたの端一点を色または短い指示線で示す。目頭や黒目には印を付けない。
+13. 種類の異なるいくつかの生物を枝の先に描き、枝をすべて一つの根元につなげる。共通の祖先という考えを示す、特定の現生種を祖先の位置にしない模式図。
+14. 同じ台紙に最初に付いた五つの丸印と、時間が経った後に同じ台紙に残る四つの印を左右に置く。消えた一つは淡い輪郭だけで元の場所を示して、新しい印を追加しない。
+15. 体の組織の中で一つの細胞から小さな合図の粒が広がり、その合図へ別の細胞が向かう様子を教材模型で示す。矢印は合図の源へ向け、細胞培養、病原体や薬の手順は描かない。
+16. 割れものと段ボールの壁の間に、厚い柔らかな緩衝材が入っている断面を見せる。外からの揺れを受けても中の物が箱の固い壁に直接当たらないことを、接触の場所が見える構図で示す。
+",data/batches/2026-12-29-fixed-cursor-26/crop-evidence.json,AI生成イラスト
+38175,ていちゃくりつ,定着率,何かが一度ついたら、そのままの状態で変わらずにいる程度。,next1248-ordinary26-word-38175.png,同じ台紙に最初に付いた五つの丸印と、時間が経った後に同じ台紙に残る四つの印を左右に置く。消えた一つは淡い輪郭だけで元の場所を示して、新しい印を追加しない。,sheets/fixed-cursor-3406bf30-26.png,14,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. トウモロコシの粒とジャガイモを小さな原料の例として置き、デンプンの長い鎖から、まだ小単位が何個かつながった短い鎖が数本になる様子を大きく見せる。全部がばらばらの単糖にはならない。
+2. 測定した体の状態の目印を、同じ人について前と後で比べる教材絵。横に二つの位置を記した同じものさしを置き、検体そのものや病名の診断ではなく、測定する指標に注目させる。
+3. でんぷんの粒の一部が小腸で小さな糖へ分かれる場面と、分かれずに先へ進む別の粒の一例を対比する。最初の粒の色と形をそろえ、消化酵素が作用しにくい粒が残ることを見せる。
+4. 一つの細胞から小さな合図の粒が外に出て、曲がった一方向の道を通り、同じ細胞の受け口に戻る教材絵。周囲の細胞は薄い輪郭だけにして、いずれにも粒を向けない。
+5. 牛乳の乳糖を、色の異なる二つの糖がつながった一組で表す。隣で酵素の模型が働いた後、同じ二つの糖が一個ずつ離れている様子を並べる。
+6. 牛乳の入った無地の器を小さく置き、近くの拡大窓に異なる二つの糖の模型が一組につながった乳糖を大きく見せる。酵素、分解する矢印、単独に散らばる糖は入れない。
+7. こすった下敷きの教育的な例として、下敷きに触れる前の小さな紙片が、少し浮き上がって下敷き側へ引かれる様子を描く。大きな火花や電池、電線、磁石は描かない。
+8. 無銘の小さな瞬間接着剤のふたを閉めた容器と、薄い接合線でつながったプラスチック部品を、手を使う場面なしで並べる。木工用の白い接着剤、治療、加熱などは描かない。
+9. 並んだ細胞の下の薄い土台を拡大し、細胞の足元で十字形に近い細長いたんぱく質が連なって組織を支える様子を示す。細胞の外側に組織の網があると分かる向き。
+10. 筋肉の細い線維を拡大し、小さな球が連なったアクチン線維の溝に、細い長い帯が沿っているところを見せる。線維から離れた分子や筋肉全体が縮む写真だけにはしない。
+11. 透明な容器の中に、他の粒と結合せず一つずつ分かれた気体の粒を散らす。隣の同じ容器の反応しやすい材料では粒が別の相手と組になった状態を小さく対比する。
+12. 顔を正面に近い向きから拡大して目を一つ描き、鼻から遠い外側のまぶたの端一点を色または短い指示線で示す。目頭や黒目には印を付けない。
+13. 種類の異なるいくつかの生物を枝の先に描き、枝をすべて一つの根元につなげる。共通の祖先という考えを示す、特定の現生種を祖先の位置にしない模式図。
+14. 同じ台紙に最初に付いた五つの丸印と、時間が経った後に同じ台紙に残る四つの印を左右に置く。消えた一つは淡い輪郭だけで元の場所を示して、新しい印を追加しない。
+15. 体の組織の中で一つの細胞から小さな合図の粒が広がり、その合図へ別の細胞が向かう様子を教材模型で示す。矢印は合図の源へ向け、細胞培養、病原体や薬の手順は描かない。
+16. 割れものと段ボールの壁の間に、厚い柔らかな緩衝材が入っている断面を見せる。外からの揺れを受けても中の物が箱の固い壁に直接当たらないことを、接触の場所が見える構図で示す。
+",data/batches/2026-12-29-fixed-cursor-26/crop-evidence.json,AI生成イラスト
+38254,けもかいん,ケモカイン,細胞を呼び寄せるタンパク質で、免疫反応や炎症に関わる物質。,next1248-ordinary26-word-38254.png,体の組織の中で一つの細胞から小さな合図の粒が広がり、その合図へ別の細胞が向かう様子を教材模型で示す。矢印は合図の源へ向け、細胞培養、病原体や薬の手順は描かない。,sheets/fixed-cursor-3406bf30-26.png,15,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. トウモロコシの粒とジャガイモを小さな原料の例として置き、デンプンの長い鎖から、まだ小単位が何個かつながった短い鎖が数本になる様子を大きく見せる。全部がばらばらの単糖にはならない。
+2. 測定した体の状態の目印を、同じ人について前と後で比べる教材絵。横に二つの位置を記した同じものさしを置き、検体そのものや病名の診断ではなく、測定する指標に注目させる。
+3. でんぷんの粒の一部が小腸で小さな糖へ分かれる場面と、分かれずに先へ進む別の粒の一例を対比する。最初の粒の色と形をそろえ、消化酵素が作用しにくい粒が残ることを見せる。
+4. 一つの細胞から小さな合図の粒が外に出て、曲がった一方向の道を通り、同じ細胞の受け口に戻る教材絵。周囲の細胞は薄い輪郭だけにして、いずれにも粒を向けない。
+5. 牛乳の乳糖を、色の異なる二つの糖がつながった一組で表す。隣で酵素の模型が働いた後、同じ二つの糖が一個ずつ離れている様子を並べる。
+6. 牛乳の入った無地の器を小さく置き、近くの拡大窓に異なる二つの糖の模型が一組につながった乳糖を大きく見せる。酵素、分解する矢印、単独に散らばる糖は入れない。
+7. こすった下敷きの教育的な例として、下敷きに触れる前の小さな紙片が、少し浮き上がって下敷き側へ引かれる様子を描く。大きな火花や電池、電線、磁石は描かない。
+8. 無銘の小さな瞬間接着剤のふたを閉めた容器と、薄い接合線でつながったプラスチック部品を、手を使う場面なしで並べる。木工用の白い接着剤、治療、加熱などは描かない。
+9. 並んだ細胞の下の薄い土台を拡大し、細胞の足元で十字形に近い細長いたんぱく質が連なって組織を支える様子を示す。細胞の外側に組織の網があると分かる向き。
+10. 筋肉の細い線維を拡大し、小さな球が連なったアクチン線維の溝に、細い長い帯が沿っているところを見せる。線維から離れた分子や筋肉全体が縮む写真だけにはしない。
+11. 透明な容器の中に、他の粒と結合せず一つずつ分かれた気体の粒を散らす。隣の同じ容器の反応しやすい材料では粒が別の相手と組になった状態を小さく対比する。
+12. 顔を正面に近い向きから拡大して目を一つ描き、鼻から遠い外側のまぶたの端一点を色または短い指示線で示す。目頭や黒目には印を付けない。
+13. 種類の異なるいくつかの生物を枝の先に描き、枝をすべて一つの根元につなげる。共通の祖先という考えを示す、特定の現生種を祖先の位置にしない模式図。
+14. 同じ台紙に最初に付いた五つの丸印と、時間が経った後に同じ台紙に残る四つの印を左右に置く。消えた一つは淡い輪郭だけで元の場所を示して、新しい印を追加しない。
+15. 体の組織の中で一つの細胞から小さな合図の粒が広がり、その合図へ別の細胞が向かう様子を教材模型で示す。矢印は合図の源へ向け、細胞培養、病原体や薬の手順は描かない。
+16. 割れものと段ボールの壁の間に、厚い柔らかな緩衝材が入っている断面を見せる。外からの揺れを受けても中の物が箱の固い壁に直接当たらないことを、接触の場所が見える構図で示す。
+",data/batches/2026-12-29-fixed-cursor-26/crop-evidence.json,AI生成イラスト
+38352,かんしょうざい,緩衝剤,衝突や摩擦を和らげるために使う物質や材料。,next1248-ordinary26-word-38352.png,割れものと段ボールの壁の間に、厚い柔らかな緩衝材が入っている断面を見せる。外からの揺れを受けても中の物が箱の固い壁に直接当たらないことを、接触の場所が見える構図で示す。,sheets/fixed-cursor-3406bf30-26.png,16,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. トウモロコシの粒とジャガイモを小さな原料の例として置き、デンプンの長い鎖から、まだ小単位が何個かつながった短い鎖が数本になる様子を大きく見せる。全部がばらばらの単糖にはならない。
+2. 測定した体の状態の目印を、同じ人について前と後で比べる教材絵。横に二つの位置を記した同じものさしを置き、検体そのものや病名の診断ではなく、測定する指標に注目させる。
+3. でんぷんの粒の一部が小腸で小さな糖へ分かれる場面と、分かれずに先へ進む別の粒の一例を対比する。最初の粒の色と形をそろえ、消化酵素が作用しにくい粒が残ることを見せる。
+4. 一つの細胞から小さな合図の粒が外に出て、曲がった一方向の道を通り、同じ細胞の受け口に戻る教材絵。周囲の細胞は薄い輪郭だけにして、いずれにも粒を向けない。
+5. 牛乳の乳糖を、色の異なる二つの糖がつながった一組で表す。隣で酵素の模型が働いた後、同じ二つの糖が一個ずつ離れている様子を並べる。
+6. 牛乳の入った無地の器を小さく置き、近くの拡大窓に異なる二つの糖の模型が一組につながった乳糖を大きく見せる。酵素、分解する矢印、単独に散らばる糖は入れない。
+7. こすった下敷きの教育的な例として、下敷きに触れる前の小さな紙片が、少し浮き上がって下敷き側へ引かれる様子を描く。大きな火花や電池、電線、磁石は描かない。
+8. 無銘の小さな瞬間接着剤のふたを閉めた容器と、薄い接合線でつながったプラスチック部品を、手を使う場面なしで並べる。木工用の白い接着剤、治療、加熱などは描かない。
+9. 並んだ細胞の下の薄い土台を拡大し、細胞の足元で十字形に近い細長いたんぱく質が連なって組織を支える様子を示す。細胞の外側に組織の網があると分かる向き。
+10. 筋肉の細い線維を拡大し、小さな球が連なったアクチン線維の溝に、細い長い帯が沿っているところを見せる。線維から離れた分子や筋肉全体が縮む写真だけにはしない。
+11. 透明な容器の中に、他の粒と結合せず一つずつ分かれた気体の粒を散らす。隣の同じ容器の反応しやすい材料では粒が別の相手と組になった状態を小さく対比する。
+12. 顔を正面に近い向きから拡大して目を一つ描き、鼻から遠い外側のまぶたの端一点を色または短い指示線で示す。目頭や黒目には印を付けない。
+13. 種類の異なるいくつかの生物を枝の先に描き、枝をすべて一つの根元につなげる。共通の祖先という考えを示す、特定の現生種を祖先の位置にしない模式図。
+14. 同じ台紙に最初に付いた五つの丸印と、時間が経った後に同じ台紙に残る四つの印を左右に置く。消えた一つは淡い輪郭だけで元の場所を示して、新しい印を追加しない。
+15. 体の組織の中で一つの細胞から小さな合図の粒が広がり、その合図へ別の細胞が向かう様子を教材模型で示す。矢印は合図の源へ向け、細胞培養、病原体や薬の手順は描かない。
+16. 割れものと段ボールの壁の間に、厚い柔らかな緩衝材が入っている断面を見せる。外からの揺れを受けても中の物が箱の固い壁に直接当たらないことを、接触の場所が見える構図で示す。
+",data/batches/2026-12-29-fixed-cursor-26/crop-evidence.json,AI生成イラスト
