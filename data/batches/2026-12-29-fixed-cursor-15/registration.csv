@@ -1,0 +1,657 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+87480,ぽりてとらふるおろえちれん,ポリテトラフルオロエチレン,へばりつくことを避けるべき産業上の応用においてと、料理器具を覆うのに使用される物質。,next1248-fixed-order-word-87480.png,台所の無地のフライパンに卵がくっつかず軽く滑り、その先に、同じ素材の用途を示す細い白い配管用シールテープの未使用の見本が置かれた静物教材。,sheets/fixed-cursor-cffa13ac-15.png,1,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 台所の無地のフライパンに卵がくっつかず軽く滑り、その先に、同じ素材の用途を示す細い白い配管用シールテープの未使用の見本が置かれた静物教材。
+2. 離れた住民に知らせが伝わる様子を一続きの学校行事の場面で描く。手前の人から中ほどの人へ知らせが伝わり、その人から奥の小集団へ同じ内容が伝えられるようゼスチャーと向きで示す。
+3. 工作教室で、三つの不揃いな形の木片がその場でどう組み合わさるかを、一人の学習者が手を止めて考え、すぐに組み合わせを見つけて手を伸ばす場面。
+4. 公民館で活動する二つのグループが別々のテーブルで相談する中、一人の連絡役が両方の話を聞き、互いの要望の書かれた無地の資料を手渡して両者を結ぶ場面。連絡役を構図の中心に置く。
+5. 長い準備のあと、児童が地域の読書会を開き、帰る参加者が用意していた本を借りながら笑顔でお礼を伝えている。手前に積み重ねた準備ノートが見え、催しの成果は物ではなく参加者の反応として描く。
+6. 電源の入っていない電子部品の標本台に、両端から一本ずつ導線が出ている小さな透明な軸型フィルムコンデンサーを一個だけ置く。透明筒の中には薄い樹脂フィルムと平らに巻かれた金属箔が見える。無地の殻、円筒と二本の導線を大きく描き、電池や発光素子は添えない。
+7. 架空の街の整地済みの区画に、低い測量杭が四隅に立つ。手前の担当者の無文字の平面図には、この区画に将来建てる建物の輪郭だけがある。土地全体と計画が一緒に見えるようにし、実在の街や地図は描かない。
+8. 無地の医療実習用標本トレーに、細く柔らかい透明なチューブをひと巻きに置く。一方の先端は滑らかに丸く、反対側には小さな連結口がある。チューブだけを大きく描き、人体、挿入、針、製品名は描かない。
+9. 架空の礼拝堂で、無地の祭服を着たカトリックの司祭が祭壇の向こうから会衆に向かって杯を掲げている。杯と祭壇のそばを主役にし、固有の施設、紋章や実在人物は使わない。
+10. 架空の歴史建物の切断模型で、地面の線より下にある、鉄格子つきの小さな石の部屋を大きく描く。地上から降りる石段が部屋へ続くことを一続きで見せる。人、拘束、実在施設は描かない。
+11. 検査室の白いトレーに、赤色の少量の試料を入れた密閉チューブと、淡い色の少量の試料を入れた蓋つき容器を並べる。器具より採取済み試料を主役にし、個人情報、薬品名、採取手技は描かない。
+12. 館名がない博物館の台に置いた架空の中世ヨーロッパの兜を描く。顔を覆う鋼板が片側の蝶番で兜に接続し、目の細い切れ込みが見える。一部分だけ少し上げ、兜と顔の板が別部品だと分かるようにする。人、武器、戦闘、特定収蔵品は描かない。
+13. 無地の透明な注ぎ容器に濃い赤の飲み物が入り、輪切りの柑橘と小さく切った果物が液の中に浮かぶ食文化の静物。果物片と注ぎ容器を主役にし、銘柄、分量、飲酒する人は描かない。
+14. 小さな地質標本の黒褐色の天然瀝青が、淡色の岩の割れ目から少しだけしみ出ている。母岩、砂粒、丸く垂れる光沢のある黒褐色の部分を無地の標本台で拡大する。道路舗装や採掘現場は描かない。
+15. 成人の手の甲を穏やかな保健教材として寄りで描く。以前の小さな傷が治って平らになった部分だけ、周りより薄い茶色の色が残る。傷口、治療器具、疾患名、色への価値評価は描かない。
+16. 無地の耐熱カップ一つに入った温かい深い赤のポートワインと、輪切りのオレンジ一枚、クローブ少量だけを中央に置いた静物。弱い湯気で温かさを示す。全ての着色をコマ中央に寄せ、四辺の内側に広い無地の余白を残す。格子以外の場所にマゼンタを使わず、容器・湯気・影・クローブを格子にかけない。
+",data/batches/2026-12-29-fixed-cursor-15/crop-evidence.json,AI生成イラスト
+123923,けいろ,経路,物事が広がったり、情報が伝わったりする道筋。,next1248-fixed-order-word-123923.png,離れた住民に知らせが伝わる様子を一続きの学校行事の場面で描く。手前の人から中ほどの人へ知らせが伝わり、その人から奥の小集団へ同じ内容が伝えられるようゼスチャーと向きで示す。,sheets/fixed-cursor-cffa13ac-15.png,2,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 台所の無地のフライパンに卵がくっつかず軽く滑り、その先に、同じ素材の用途を示す細い白い配管用シールテープの未使用の見本が置かれた静物教材。
+2. 離れた住民に知らせが伝わる様子を一続きの学校行事の場面で描く。手前の人から中ほどの人へ知らせが伝わり、その人から奥の小集団へ同じ内容が伝えられるようゼスチャーと向きで示す。
+3. 工作教室で、三つの不揃いな形の木片がその場でどう組み合わさるかを、一人の学習者が手を止めて考え、すぐに組み合わせを見つけて手を伸ばす場面。
+4. 公民館で活動する二つのグループが別々のテーブルで相談する中、一人の連絡役が両方の話を聞き、互いの要望の書かれた無地の資料を手渡して両者を結ぶ場面。連絡役を構図の中心に置く。
+5. 長い準備のあと、児童が地域の読書会を開き、帰る参加者が用意していた本を借りながら笑顔でお礼を伝えている。手前に積み重ねた準備ノートが見え、催しの成果は物ではなく参加者の反応として描く。
+6. 電源の入っていない電子部品の標本台に、両端から一本ずつ導線が出ている小さな透明な軸型フィルムコンデンサーを一個だけ置く。透明筒の中には薄い樹脂フィルムと平らに巻かれた金属箔が見える。無地の殻、円筒と二本の導線を大きく描き、電池や発光素子は添えない。
+7. 架空の街の整地済みの区画に、低い測量杭が四隅に立つ。手前の担当者の無文字の平面図には、この区画に将来建てる建物の輪郭だけがある。土地全体と計画が一緒に見えるようにし、実在の街や地図は描かない。
+8. 無地の医療実習用標本トレーに、細く柔らかい透明なチューブをひと巻きに置く。一方の先端は滑らかに丸く、反対側には小さな連結口がある。チューブだけを大きく描き、人体、挿入、針、製品名は描かない。
+9. 架空の礼拝堂で、無地の祭服を着たカトリックの司祭が祭壇の向こうから会衆に向かって杯を掲げている。杯と祭壇のそばを主役にし、固有の施設、紋章や実在人物は使わない。
+10. 架空の歴史建物の切断模型で、地面の線より下にある、鉄格子つきの小さな石の部屋を大きく描く。地上から降りる石段が部屋へ続くことを一続きで見せる。人、拘束、実在施設は描かない。
+11. 検査室の白いトレーに、赤色の少量の試料を入れた密閉チューブと、淡い色の少量の試料を入れた蓋つき容器を並べる。器具より採取済み試料を主役にし、個人情報、薬品名、採取手技は描かない。
+12. 館名がない博物館の台に置いた架空の中世ヨーロッパの兜を描く。顔を覆う鋼板が片側の蝶番で兜に接続し、目の細い切れ込みが見える。一部分だけ少し上げ、兜と顔の板が別部品だと分かるようにする。人、武器、戦闘、特定収蔵品は描かない。
+13. 無地の透明な注ぎ容器に濃い赤の飲み物が入り、輪切りの柑橘と小さく切った果物が液の中に浮かぶ食文化の静物。果物片と注ぎ容器を主役にし、銘柄、分量、飲酒する人は描かない。
+14. 小さな地質標本の黒褐色の天然瀝青が、淡色の岩の割れ目から少しだけしみ出ている。母岩、砂粒、丸く垂れる光沢のある黒褐色の部分を無地の標本台で拡大する。道路舗装や採掘現場は描かない。
+15. 成人の手の甲を穏やかな保健教材として寄りで描く。以前の小さな傷が治って平らになった部分だけ、周りより薄い茶色の色が残る。傷口、治療器具、疾患名、色への価値評価は描かない。
+16. 無地の耐熱カップ一つに入った温かい深い赤のポートワインと、輪切りのオレンジ一枚、クローブ少量だけを中央に置いた静物。弱い湯気で温かさを示す。全ての着色をコマ中央に寄せ、四辺の内側に広い無地の余白を残す。格子以外の場所にマゼンタを使わず、容器・湯気・影・クローブを格子にかけない。
+",data/batches/2026-12-29-fixed-cursor-15/crop-evidence.json,AI生成イラスト
+127581,かいてん,回転,頭を働かせること。「頭の回転が速い」のように使う。,next1248-fixed-order-word-127581.png,工作教室で、三つの不揃いな形の木片がその場でどう組み合わさるかを、一人の学習者が手を止めて考え、すぐに組み合わせを見つけて手を伸ばす場面。,sheets/fixed-cursor-cffa13ac-15.png,3,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 台所の無地のフライパンに卵がくっつかず軽く滑り、その先に、同じ素材の用途を示す細い白い配管用シールテープの未使用の見本が置かれた静物教材。
+2. 離れた住民に知らせが伝わる様子を一続きの学校行事の場面で描く。手前の人から中ほどの人へ知らせが伝わり、その人から奥の小集団へ同じ内容が伝えられるようゼスチャーと向きで示す。
+3. 工作教室で、三つの不揃いな形の木片がその場でどう組み合わさるかを、一人の学習者が手を止めて考え、すぐに組み合わせを見つけて手を伸ばす場面。
+4. 公民館で活動する二つのグループが別々のテーブルで相談する中、一人の連絡役が両方の話を聞き、互いの要望の書かれた無地の資料を手渡して両者を結ぶ場面。連絡役を構図の中心に置く。
+5. 長い準備のあと、児童が地域の読書会を開き、帰る参加者が用意していた本を借りながら笑顔でお礼を伝えている。手前に積み重ねた準備ノートが見え、催しの成果は物ではなく参加者の反応として描く。
+6. 電源の入っていない電子部品の標本台に、両端から一本ずつ導線が出ている小さな透明な軸型フィルムコンデンサーを一個だけ置く。透明筒の中には薄い樹脂フィルムと平らに巻かれた金属箔が見える。無地の殻、円筒と二本の導線を大きく描き、電池や発光素子は添えない。
+7. 架空の街の整地済みの区画に、低い測量杭が四隅に立つ。手前の担当者の無文字の平面図には、この区画に将来建てる建物の輪郭だけがある。土地全体と計画が一緒に見えるようにし、実在の街や地図は描かない。
+8. 無地の医療実習用標本トレーに、細く柔らかい透明なチューブをひと巻きに置く。一方の先端は滑らかに丸く、反対側には小さな連結口がある。チューブだけを大きく描き、人体、挿入、針、製品名は描かない。
+9. 架空の礼拝堂で、無地の祭服を着たカトリックの司祭が祭壇の向こうから会衆に向かって杯を掲げている。杯と祭壇のそばを主役にし、固有の施設、紋章や実在人物は使わない。
+10. 架空の歴史建物の切断模型で、地面の線より下にある、鉄格子つきの小さな石の部屋を大きく描く。地上から降りる石段が部屋へ続くことを一続きで見せる。人、拘束、実在施設は描かない。
+11. 検査室の白いトレーに、赤色の少量の試料を入れた密閉チューブと、淡い色の少量の試料を入れた蓋つき容器を並べる。器具より採取済み試料を主役にし、個人情報、薬品名、採取手技は描かない。
+12. 館名がない博物館の台に置いた架空の中世ヨーロッパの兜を描く。顔を覆う鋼板が片側の蝶番で兜に接続し、目の細い切れ込みが見える。一部分だけ少し上げ、兜と顔の板が別部品だと分かるようにする。人、武器、戦闘、特定収蔵品は描かない。
+13. 無地の透明な注ぎ容器に濃い赤の飲み物が入り、輪切りの柑橘と小さく切った果物が液の中に浮かぶ食文化の静物。果物片と注ぎ容器を主役にし、銘柄、分量、飲酒する人は描かない。
+14. 小さな地質標本の黒褐色の天然瀝青が、淡色の岩の割れ目から少しだけしみ出ている。母岩、砂粒、丸く垂れる光沢のある黒褐色の部分を無地の標本台で拡大する。道路舗装や採掘現場は描かない。
+15. 成人の手の甲を穏やかな保健教材として寄りで描く。以前の小さな傷が治って平らになった部分だけ、周りより薄い茶色の色が残る。傷口、治療器具、疾患名、色への価値評価は描かない。
+16. 無地の耐熱カップ一つに入った温かい深い赤のポートワインと、輪切りのオレンジ一枚、クローブ少量だけを中央に置いた静物。弱い湯気で温かさを示す。全ての着色をコマ中央に寄せ、四辺の内側に広い無地の余白を残す。格子以外の場所にマゼンタを使わず、容器・湯気・影・クローブを格子にかけない。
+",data/batches/2026-12-29-fixed-cursor-15/crop-evidence.json,AI生成イラスト
+125326,ぱいぷ,パイプ,人と人や、組織と組織との間をつなぐ連絡の経路。,next1248-fixed-order-word-125326.png,公民館で活動する二つのグループが別々のテーブルで相談する中、一人の連絡役が両方の話を聞き、互いの要望の書かれた無地の資料を手渡して両者を結ぶ場面。連絡役を構図の中心に置く。,sheets/fixed-cursor-cffa13ac-15.png,4,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 台所の無地のフライパンに卵がくっつかず軽く滑り、その先に、同じ素材の用途を示す細い白い配管用シールテープの未使用の見本が置かれた静物教材。
+2. 離れた住民に知らせが伝わる様子を一続きの学校行事の場面で描く。手前の人から中ほどの人へ知らせが伝わり、その人から奥の小集団へ同じ内容が伝えられるようゼスチャーと向きで示す。
+3. 工作教室で、三つの不揃いな形の木片がその場でどう組み合わさるかを、一人の学習者が手を止めて考え、すぐに組み合わせを見つけて手を伸ばす場面。
+4. 公民館で活動する二つのグループが別々のテーブルで相談する中、一人の連絡役が両方の話を聞き、互いの要望の書かれた無地の資料を手渡して両者を結ぶ場面。連絡役を構図の中心に置く。
+5. 長い準備のあと、児童が地域の読書会を開き、帰る参加者が用意していた本を借りながら笑顔でお礼を伝えている。手前に積み重ねた準備ノートが見え、催しの成果は物ではなく参加者の反応として描く。
+6. 電源の入っていない電子部品の標本台に、両端から一本ずつ導線が出ている小さな透明な軸型フィルムコンデンサーを一個だけ置く。透明筒の中には薄い樹脂フィルムと平らに巻かれた金属箔が見える。無地の殻、円筒と二本の導線を大きく描き、電池や発光素子は添えない。
+7. 架空の街の整地済みの区画に、低い測量杭が四隅に立つ。手前の担当者の無文字の平面図には、この区画に将来建てる建物の輪郭だけがある。土地全体と計画が一緒に見えるようにし、実在の街や地図は描かない。
+8. 無地の医療実習用標本トレーに、細く柔らかい透明なチューブをひと巻きに置く。一方の先端は滑らかに丸く、反対側には小さな連結口がある。チューブだけを大きく描き、人体、挿入、針、製品名は描かない。
+9. 架空の礼拝堂で、無地の祭服を着たカトリックの司祭が祭壇の向こうから会衆に向かって杯を掲げている。杯と祭壇のそばを主役にし、固有の施設、紋章や実在人物は使わない。
+10. 架空の歴史建物の切断模型で、地面の線より下にある、鉄格子つきの小さな石の部屋を大きく描く。地上から降りる石段が部屋へ続くことを一続きで見せる。人、拘束、実在施設は描かない。
+11. 検査室の白いトレーに、赤色の少量の試料を入れた密閉チューブと、淡い色の少量の試料を入れた蓋つき容器を並べる。器具より採取済み試料を主役にし、個人情報、薬品名、採取手技は描かない。
+12. 館名がない博物館の台に置いた架空の中世ヨーロッパの兜を描く。顔を覆う鋼板が片側の蝶番で兜に接続し、目の細い切れ込みが見える。一部分だけ少し上げ、兜と顔の板が別部品だと分かるようにする。人、武器、戦闘、特定収蔵品は描かない。
+13. 無地の透明な注ぎ容器に濃い赤の飲み物が入り、輪切りの柑橘と小さく切った果物が液の中に浮かぶ食文化の静物。果物片と注ぎ容器を主役にし、銘柄、分量、飲酒する人は描かない。
+14. 小さな地質標本の黒褐色の天然瀝青が、淡色の岩の割れ目から少しだけしみ出ている。母岩、砂粒、丸く垂れる光沢のある黒褐色の部分を無地の標本台で拡大する。道路舗装や採掘現場は描かない。
+15. 成人の手の甲を穏やかな保健教材として寄りで描く。以前の小さな傷が治って平らになった部分だけ、周りより薄い茶色の色が残る。傷口、治療器具、疾患名、色への価値評価は描かない。
+16. 無地の耐熱カップ一つに入った温かい深い赤のポートワインと、輪切りのオレンジ一枚、クローブ少量だけを中央に置いた静物。弱い湯気で温かさを示す。全ての着色をコマ中央に寄せ、四辺の内側に広い無地の余白を残す。格子以外の場所にマゼンタを使わず、容器・湯気・影・クローブを格子にかけない。
+",data/batches/2026-12-29-fixed-cursor-15/crop-evidence.json,AI生成イラスト
+125905,しゅうかく,収穫,何かに取り組んだ結果として得られた成果。,next1248-fixed-order-word-125905.png,長い準備のあと、児童が地域の読書会を開き、帰る参加者が用意していた本を借りながら笑顔でお礼を伝えている。手前に積み重ねた準備ノートが見え、催しの成果は物ではなく参加者の反応として描く。,sheets/fixed-cursor-cffa13ac-15.png,5,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 台所の無地のフライパンに卵がくっつかず軽く滑り、その先に、同じ素材の用途を示す細い白い配管用シールテープの未使用の見本が置かれた静物教材。
+2. 離れた住民に知らせが伝わる様子を一続きの学校行事の場面で描く。手前の人から中ほどの人へ知らせが伝わり、その人から奥の小集団へ同じ内容が伝えられるようゼスチャーと向きで示す。
+3. 工作教室で、三つの不揃いな形の木片がその場でどう組み合わさるかを、一人の学習者が手を止めて考え、すぐに組み合わせを見つけて手を伸ばす場面。
+4. 公民館で活動する二つのグループが別々のテーブルで相談する中、一人の連絡役が両方の話を聞き、互いの要望の書かれた無地の資料を手渡して両者を結ぶ場面。連絡役を構図の中心に置く。
+5. 長い準備のあと、児童が地域の読書会を開き、帰る参加者が用意していた本を借りながら笑顔でお礼を伝えている。手前に積み重ねた準備ノートが見え、催しの成果は物ではなく参加者の反応として描く。
+6. 電源の入っていない電子部品の標本台に、両端から一本ずつ導線が出ている小さな透明な軸型フィルムコンデンサーを一個だけ置く。透明筒の中には薄い樹脂フィルムと平らに巻かれた金属箔が見える。無地の殻、円筒と二本の導線を大きく描き、電池や発光素子は添えない。
+7. 架空の街の整地済みの区画に、低い測量杭が四隅に立つ。手前の担当者の無文字の平面図には、この区画に将来建てる建物の輪郭だけがある。土地全体と計画が一緒に見えるようにし、実在の街や地図は描かない。
+8. 無地の医療実習用標本トレーに、細く柔らかい透明なチューブをひと巻きに置く。一方の先端は滑らかに丸く、反対側には小さな連結口がある。チューブだけを大きく描き、人体、挿入、針、製品名は描かない。
+9. 架空の礼拝堂で、無地の祭服を着たカトリックの司祭が祭壇の向こうから会衆に向かって杯を掲げている。杯と祭壇のそばを主役にし、固有の施設、紋章や実在人物は使わない。
+10. 架空の歴史建物の切断模型で、地面の線より下にある、鉄格子つきの小さな石の部屋を大きく描く。地上から降りる石段が部屋へ続くことを一続きで見せる。人、拘束、実在施設は描かない。
+11. 検査室の白いトレーに、赤色の少量の試料を入れた密閉チューブと、淡い色の少量の試料を入れた蓋つき容器を並べる。器具より採取済み試料を主役にし、個人情報、薬品名、採取手技は描かない。
+12. 館名がない博物館の台に置いた架空の中世ヨーロッパの兜を描く。顔を覆う鋼板が片側の蝶番で兜に接続し、目の細い切れ込みが見える。一部分だけ少し上げ、兜と顔の板が別部品だと分かるようにする。人、武器、戦闘、特定収蔵品は描かない。
+13. 無地の透明な注ぎ容器に濃い赤の飲み物が入り、輪切りの柑橘と小さく切った果物が液の中に浮かぶ食文化の静物。果物片と注ぎ容器を主役にし、銘柄、分量、飲酒する人は描かない。
+14. 小さな地質標本の黒褐色の天然瀝青が、淡色の岩の割れ目から少しだけしみ出ている。母岩、砂粒、丸く垂れる光沢のある黒褐色の部分を無地の標本台で拡大する。道路舗装や採掘現場は描かない。
+15. 成人の手の甲を穏やかな保健教材として寄りで描く。以前の小さな傷が治って平らになった部分だけ、周りより薄い茶色の色が残る。傷口、治療器具、疾患名、色への価値評価は描かない。
+16. 無地の耐熱カップ一つに入った温かい深い赤のポートワインと、輪切りのオレンジ一枚、クローブ少量だけを中央に置いた静物。弱い湯気で温かさを示す。全ての着色をコマ中央に寄せ、四辺の内側に広い無地の余白を残す。格子以外の場所にマゼンタを使わず、容器・湯気・影・クローブを格子にかけない。
+",data/batches/2026-12-29-fixed-cursor-15/crop-evidence.json,AI生成イラスト
+34892,すちこん,スチコン,ポリスチレンやスチレン樹脂を使った電子部品の電気コンデンサー。,next1248-mixed15-word-34892.png,電源の入っていない電子部品の標本台に、両端から一本ずつ導線が出ている小さな透明な軸型フィルムコンデンサーを一個だけ置く。透明筒の中には薄い樹脂フィルムと平らに巻かれた金属箔が見える。無地の殻、円筒と二本の導線を大きく描き、電池や発光素子は添えない。,sheets/fixed-cursor-cffa13ac-15.png,6,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 台所の無地のフライパンに卵がくっつかず軽く滑り、その先に、同じ素材の用途を示す細い白い配管用シールテープの未使用の見本が置かれた静物教材。
+2. 離れた住民に知らせが伝わる様子を一続きの学校行事の場面で描く。手前の人から中ほどの人へ知らせが伝わり、その人から奥の小集団へ同じ内容が伝えられるようゼスチャーと向きで示す。
+3. 工作教室で、三つの不揃いな形の木片がその場でどう組み合わさるかを、一人の学習者が手を止めて考え、すぐに組み合わせを見つけて手を伸ばす場面。
+4. 公民館で活動する二つのグループが別々のテーブルで相談する中、一人の連絡役が両方の話を聞き、互いの要望の書かれた無地の資料を手渡して両者を結ぶ場面。連絡役を構図の中心に置く。
+5. 長い準備のあと、児童が地域の読書会を開き、帰る参加者が用意していた本を借りながら笑顔でお礼を伝えている。手前に積み重ねた準備ノートが見え、催しの成果は物ではなく参加者の反応として描く。
+6. 電源の入っていない電子部品の標本台に、両端から一本ずつ導線が出ている小さな透明な軸型フィルムコンデンサーを一個だけ置く。透明筒の中には薄い樹脂フィルムと平らに巻かれた金属箔が見える。無地の殻、円筒と二本の導線を大きく描き、電池や発光素子は添えない。
+7. 架空の街の整地済みの区画に、低い測量杭が四隅に立つ。手前の担当者の無文字の平面図には、この区画に将来建てる建物の輪郭だけがある。土地全体と計画が一緒に見えるようにし、実在の街や地図は描かない。
+8. 無地の医療実習用標本トレーに、細く柔らかい透明なチューブをひと巻きに置く。一方の先端は滑らかに丸く、反対側には小さな連結口がある。チューブだけを大きく描き、人体、挿入、針、製品名は描かない。
+9. 架空の礼拝堂で、無地の祭服を着たカトリックの司祭が祭壇の向こうから会衆に向かって杯を掲げている。杯と祭壇のそばを主役にし、固有の施設、紋章や実在人物は使わない。
+10. 架空の歴史建物の切断模型で、地面の線より下にある、鉄格子つきの小さな石の部屋を大きく描く。地上から降りる石段が部屋へ続くことを一続きで見せる。人、拘束、実在施設は描かない。
+11. 検査室の白いトレーに、赤色の少量の試料を入れた密閉チューブと、淡い色の少量の試料を入れた蓋つき容器を並べる。器具より採取済み試料を主役にし、個人情報、薬品名、採取手技は描かない。
+12. 館名がない博物館の台に置いた架空の中世ヨーロッパの兜を描く。顔を覆う鋼板が片側の蝶番で兜に接続し、目の細い切れ込みが見える。一部分だけ少し上げ、兜と顔の板が別部品だと分かるようにする。人、武器、戦闘、特定収蔵品は描かない。
+13. 無地の透明な注ぎ容器に濃い赤の飲み物が入り、輪切りの柑橘と小さく切った果物が液の中に浮かぶ食文化の静物。果物片と注ぎ容器を主役にし、銘柄、分量、飲酒する人は描かない。
+14. 小さな地質標本の黒褐色の天然瀝青が、淡色の岩の割れ目から少しだけしみ出ている。母岩、砂粒、丸く垂れる光沢のある黒褐色の部分を無地の標本台で拡大する。道路舗装や採掘現場は描かない。
+15. 成人の手の甲を穏やかな保健教材として寄りで描く。以前の小さな傷が治って平らになった部分だけ、周りより薄い茶色の色が残る。傷口、治療器具、疾患名、色への価値評価は描かない。
+16. 無地の耐熱カップ一つに入った温かい深い赤のポートワインと、輪切りのオレンジ一枚、クローブ少量だけを中央に置いた静物。弱い湯気で温かさを示す。全ての着色をコマ中央に寄せ、四辺の内側に広い無地の余白を残す。格子以外の場所にマゼンタを使わず、容器・湯気・影・クローブを格子にかけない。
+",data/batches/2026-12-29-fixed-cursor-15/crop-evidence.json,AI生成イラスト
+69755,ようち,用地,何かがある（予定の）土地の区画。,next1248-mixed15-word-69755.png,架空の街の整地済みの区画に、低い測量杭が四隅に立つ。手前の担当者の無文字の平面図には、この区画に将来建てる建物の輪郭だけがある。土地全体と計画が一緒に見えるようにし、実在の街や地図は描かない。,sheets/fixed-cursor-cffa13ac-15.png,7,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 台所の無地のフライパンに卵がくっつかず軽く滑り、その先に、同じ素材の用途を示す細い白い配管用シールテープの未使用の見本が置かれた静物教材。
+2. 離れた住民に知らせが伝わる様子を一続きの学校行事の場面で描く。手前の人から中ほどの人へ知らせが伝わり、その人から奥の小集団へ同じ内容が伝えられるようゼスチャーと向きで示す。
+3. 工作教室で、三つの不揃いな形の木片がその場でどう組み合わさるかを、一人の学習者が手を止めて考え、すぐに組み合わせを見つけて手を伸ばす場面。
+4. 公民館で活動する二つのグループが別々のテーブルで相談する中、一人の連絡役が両方の話を聞き、互いの要望の書かれた無地の資料を手渡して両者を結ぶ場面。連絡役を構図の中心に置く。
+5. 長い準備のあと、児童が地域の読書会を開き、帰る参加者が用意していた本を借りながら笑顔でお礼を伝えている。手前に積み重ねた準備ノートが見え、催しの成果は物ではなく参加者の反応として描く。
+6. 電源の入っていない電子部品の標本台に、両端から一本ずつ導線が出ている小さな透明な軸型フィルムコンデンサーを一個だけ置く。透明筒の中には薄い樹脂フィルムと平らに巻かれた金属箔が見える。無地の殻、円筒と二本の導線を大きく描き、電池や発光素子は添えない。
+7. 架空の街の整地済みの区画に、低い測量杭が四隅に立つ。手前の担当者の無文字の平面図には、この区画に将来建てる建物の輪郭だけがある。土地全体と計画が一緒に見えるようにし、実在の街や地図は描かない。
+8. 無地の医療実習用標本トレーに、細く柔らかい透明なチューブをひと巻きに置く。一方の先端は滑らかに丸く、反対側には小さな連結口がある。チューブだけを大きく描き、人体、挿入、針、製品名は描かない。
+9. 架空の礼拝堂で、無地の祭服を着たカトリックの司祭が祭壇の向こうから会衆に向かって杯を掲げている。杯と祭壇のそばを主役にし、固有の施設、紋章や実在人物は使わない。
+10. 架空の歴史建物の切断模型で、地面の線より下にある、鉄格子つきの小さな石の部屋を大きく描く。地上から降りる石段が部屋へ続くことを一続きで見せる。人、拘束、実在施設は描かない。
+11. 検査室の白いトレーに、赤色の少量の試料を入れた密閉チューブと、淡い色の少量の試料を入れた蓋つき容器を並べる。器具より採取済み試料を主役にし、個人情報、薬品名、採取手技は描かない。
+12. 館名がない博物館の台に置いた架空の中世ヨーロッパの兜を描く。顔を覆う鋼板が片側の蝶番で兜に接続し、目の細い切れ込みが見える。一部分だけ少し上げ、兜と顔の板が別部品だと分かるようにする。人、武器、戦闘、特定収蔵品は描かない。
+13. 無地の透明な注ぎ容器に濃い赤の飲み物が入り、輪切りの柑橘と小さく切った果物が液の中に浮かぶ食文化の静物。果物片と注ぎ容器を主役にし、銘柄、分量、飲酒する人は描かない。
+14. 小さな地質標本の黒褐色の天然瀝青が、淡色の岩の割れ目から少しだけしみ出ている。母岩、砂粒、丸く垂れる光沢のある黒褐色の部分を無地の標本台で拡大する。道路舗装や採掘現場は描かない。
+15. 成人の手の甲を穏やかな保健教材として寄りで描く。以前の小さな傷が治って平らになった部分だけ、周りより薄い茶色の色が残る。傷口、治療器具、疾患名、色への価値評価は描かない。
+16. 無地の耐熱カップ一つに入った温かい深い赤のポートワインと、輪切りのオレンジ一枚、クローブ少量だけを中央に置いた静物。弱い湯気で温かさを示す。全ての着色をコマ中央に寄せ、四辺の内側に広い無地の余白を残す。格子以外の場所にマゼンタを使わず、容器・湯気・影・クローブを格子にかけない。
+",data/batches/2026-12-29-fixed-cursor-15/crop-evidence.json,AI生成イラスト
+71240,かてーてる,カテーテル,流体を導入するまたは離脱させるため、または通路を開いていておくために体に挿入される細い柔軟なチューブ。,next1248-mixed15-word-71240.png,無地の医療実習用標本トレーに、細く柔らかい透明なチューブをひと巻きに置く。一方の先端は滑らかに丸く、反対側には小さな連結口がある。チューブだけを大きく描き、人体、挿入、針、製品名は描かない。,sheets/fixed-cursor-cffa13ac-15.png,8,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 台所の無地のフライパンに卵がくっつかず軽く滑り、その先に、同じ素材の用途を示す細い白い配管用シールテープの未使用の見本が置かれた静物教材。
+2. 離れた住民に知らせが伝わる様子を一続きの学校行事の場面で描く。手前の人から中ほどの人へ知らせが伝わり、その人から奥の小集団へ同じ内容が伝えられるようゼスチャーと向きで示す。
+3. 工作教室で、三つの不揃いな形の木片がその場でどう組み合わさるかを、一人の学習者が手を止めて考え、すぐに組み合わせを見つけて手を伸ばす場面。
+4. 公民館で活動する二つのグループが別々のテーブルで相談する中、一人の連絡役が両方の話を聞き、互いの要望の書かれた無地の資料を手渡して両者を結ぶ場面。連絡役を構図の中心に置く。
+5. 長い準備のあと、児童が地域の読書会を開き、帰る参加者が用意していた本を借りながら笑顔でお礼を伝えている。手前に積み重ねた準備ノートが見え、催しの成果は物ではなく参加者の反応として描く。
+6. 電源の入っていない電子部品の標本台に、両端から一本ずつ導線が出ている小さな透明な軸型フィルムコンデンサーを一個だけ置く。透明筒の中には薄い樹脂フィルムと平らに巻かれた金属箔が見える。無地の殻、円筒と二本の導線を大きく描き、電池や発光素子は添えない。
+7. 架空の街の整地済みの区画に、低い測量杭が四隅に立つ。手前の担当者の無文字の平面図には、この区画に将来建てる建物の輪郭だけがある。土地全体と計画が一緒に見えるようにし、実在の街や地図は描かない。
+8. 無地の医療実習用標本トレーに、細く柔らかい透明なチューブをひと巻きに置く。一方の先端は滑らかに丸く、反対側には小さな連結口がある。チューブだけを大きく描き、人体、挿入、針、製品名は描かない。
+9. 架空の礼拝堂で、無地の祭服を着たカトリックの司祭が祭壇の向こうから会衆に向かって杯を掲げている。杯と祭壇のそばを主役にし、固有の施設、紋章や実在人物は使わない。
+10. 架空の歴史建物の切断模型で、地面の線より下にある、鉄格子つきの小さな石の部屋を大きく描く。地上から降りる石段が部屋へ続くことを一続きで見せる。人、拘束、実在施設は描かない。
+11. 検査室の白いトレーに、赤色の少量の試料を入れた密閉チューブと、淡い色の少量の試料を入れた蓋つき容器を並べる。器具より採取済み試料を主役にし、個人情報、薬品名、採取手技は描かない。
+12. 館名がない博物館の台に置いた架空の中世ヨーロッパの兜を描く。顔を覆う鋼板が片側の蝶番で兜に接続し、目の細い切れ込みが見える。一部分だけ少し上げ、兜と顔の板が別部品だと分かるようにする。人、武器、戦闘、特定収蔵品は描かない。
+13. 無地の透明な注ぎ容器に濃い赤の飲み物が入り、輪切りの柑橘と小さく切った果物が液の中に浮かぶ食文化の静物。果物片と注ぎ容器を主役にし、銘柄、分量、飲酒する人は描かない。
+14. 小さな地質標本の黒褐色の天然瀝青が、淡色の岩の割れ目から少しだけしみ出ている。母岩、砂粒、丸く垂れる光沢のある黒褐色の部分を無地の標本台で拡大する。道路舗装や採掘現場は描かない。
+15. 成人の手の甲を穏やかな保健教材として寄りで描く。以前の小さな傷が治って平らになった部分だけ、周りより薄い茶色の色が残る。傷口、治療器具、疾患名、色への価値評価は描かない。
+16. 無地の耐熱カップ一つに入った温かい深い赤のポートワインと、輪切りのオレンジ一枚、クローブ少量だけを中央に置いた静物。弱い湯気で温かさを示す。全ての着色をコマ中央に寄せ、四辺の内側に広い無地の余白を残す。格子以外の場所にマゼンタを使わず、容器・湯気・影・クローブを格子にかけない。
+",data/batches/2026-12-29-fixed-cursor-15/crop-evidence.json,AI生成イラスト
+72425,しさい,司祭,様々な宗教的な儀式を行う、あるいは管理する権限があるキリスト教の教会の聖職者; 司祭職のひとつ。,next1248-mixed15-word-72425.png,架空の礼拝堂で、無地の祭服を着たカトリックの司祭が祭壇の向こうから会衆に向かって杯を掲げている。杯と祭壇のそばを主役にし、固有の施設、紋章や実在人物は使わない。,sheets/fixed-cursor-cffa13ac-15.png,9,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 台所の無地のフライパンに卵がくっつかず軽く滑り、その先に、同じ素材の用途を示す細い白い配管用シールテープの未使用の見本が置かれた静物教材。
+2. 離れた住民に知らせが伝わる様子を一続きの学校行事の場面で描く。手前の人から中ほどの人へ知らせが伝わり、その人から奥の小集団へ同じ内容が伝えられるようゼスチャーと向きで示す。
+3. 工作教室で、三つの不揃いな形の木片がその場でどう組み合わさるかを、一人の学習者が手を止めて考え、すぐに組み合わせを見つけて手を伸ばす場面。
+4. 公民館で活動する二つのグループが別々のテーブルで相談する中、一人の連絡役が両方の話を聞き、互いの要望の書かれた無地の資料を手渡して両者を結ぶ場面。連絡役を構図の中心に置く。
+5. 長い準備のあと、児童が地域の読書会を開き、帰る参加者が用意していた本を借りながら笑顔でお礼を伝えている。手前に積み重ねた準備ノートが見え、催しの成果は物ではなく参加者の反応として描く。
+6. 電源の入っていない電子部品の標本台に、両端から一本ずつ導線が出ている小さな透明な軸型フィルムコンデンサーを一個だけ置く。透明筒の中には薄い樹脂フィルムと平らに巻かれた金属箔が見える。無地の殻、円筒と二本の導線を大きく描き、電池や発光素子は添えない。
+7. 架空の街の整地済みの区画に、低い測量杭が四隅に立つ。手前の担当者の無文字の平面図には、この区画に将来建てる建物の輪郭だけがある。土地全体と計画が一緒に見えるようにし、実在の街や地図は描かない。
+8. 無地の医療実習用標本トレーに、細く柔らかい透明なチューブをひと巻きに置く。一方の先端は滑らかに丸く、反対側には小さな連結口がある。チューブだけを大きく描き、人体、挿入、針、製品名は描かない。
+9. 架空の礼拝堂で、無地の祭服を着たカトリックの司祭が祭壇の向こうから会衆に向かって杯を掲げている。杯と祭壇のそばを主役にし、固有の施設、紋章や実在人物は使わない。
+10. 架空の歴史建物の切断模型で、地面の線より下にある、鉄格子つきの小さな石の部屋を大きく描く。地上から降りる石段が部屋へ続くことを一続きで見せる。人、拘束、実在施設は描かない。
+11. 検査室の白いトレーに、赤色の少量の試料を入れた密閉チューブと、淡い色の少量の試料を入れた蓋つき容器を並べる。器具より採取済み試料を主役にし、個人情報、薬品名、採取手技は描かない。
+12. 館名がない博物館の台に置いた架空の中世ヨーロッパの兜を描く。顔を覆う鋼板が片側の蝶番で兜に接続し、目の細い切れ込みが見える。一部分だけ少し上げ、兜と顔の板が別部品だと分かるようにする。人、武器、戦闘、特定収蔵品は描かない。
+13. 無地の透明な注ぎ容器に濃い赤の飲み物が入り、輪切りの柑橘と小さく切った果物が液の中に浮かぶ食文化の静物。果物片と注ぎ容器を主役にし、銘柄、分量、飲酒する人は描かない。
+14. 小さな地質標本の黒褐色の天然瀝青が、淡色の岩の割れ目から少しだけしみ出ている。母岩、砂粒、丸く垂れる光沢のある黒褐色の部分を無地の標本台で拡大する。道路舗装や採掘現場は描かない。
+15. 成人の手の甲を穏やかな保健教材として寄りで描く。以前の小さな傷が治って平らになった部分だけ、周りより薄い茶色の色が残る。傷口、治療器具、疾患名、色への価値評価は描かない。
+16. 無地の耐熱カップ一つに入った温かい深い赤のポートワインと、輪切りのオレンジ一枚、クローブ少量だけを中央に置いた静物。弱い湯気で温かさを示す。全ての着色をコマ中央に寄せ、四辺の内側に広い無地の余白を残す。格子以外の場所にマゼンタを使わず、容器・湯気・影・クローブを格子にかけない。
+",data/batches/2026-12-29-fixed-cursor-15/crop-evidence.json,AI生成イラスト
+73022,ちかろう,地下牢,囚人を閉じ込めることができる暗い小室（通常地下の）。,next1248-mixed15-word-73022.png,架空の歴史建物の切断模型で、地面の線より下にある、鉄格子つきの小さな石の部屋を大きく描く。地上から降りる石段が部屋へ続くことを一続きで見せる。人、拘束、実在施設は描かない。,sheets/fixed-cursor-cffa13ac-15.png,10,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 台所の無地のフライパンに卵がくっつかず軽く滑り、その先に、同じ素材の用途を示す細い白い配管用シールテープの未使用の見本が置かれた静物教材。
+2. 離れた住民に知らせが伝わる様子を一続きの学校行事の場面で描く。手前の人から中ほどの人へ知らせが伝わり、その人から奥の小集団へ同じ内容が伝えられるようゼスチャーと向きで示す。
+3. 工作教室で、三つの不揃いな形の木片がその場でどう組み合わさるかを、一人の学習者が手を止めて考え、すぐに組み合わせを見つけて手を伸ばす場面。
+4. 公民館で活動する二つのグループが別々のテーブルで相談する中、一人の連絡役が両方の話を聞き、互いの要望の書かれた無地の資料を手渡して両者を結ぶ場面。連絡役を構図の中心に置く。
+5. 長い準備のあと、児童が地域の読書会を開き、帰る参加者が用意していた本を借りながら笑顔でお礼を伝えている。手前に積み重ねた準備ノートが見え、催しの成果は物ではなく参加者の反応として描く。
+6. 電源の入っていない電子部品の標本台に、両端から一本ずつ導線が出ている小さな透明な軸型フィルムコンデンサーを一個だけ置く。透明筒の中には薄い樹脂フィルムと平らに巻かれた金属箔が見える。無地の殻、円筒と二本の導線を大きく描き、電池や発光素子は添えない。
+7. 架空の街の整地済みの区画に、低い測量杭が四隅に立つ。手前の担当者の無文字の平面図には、この区画に将来建てる建物の輪郭だけがある。土地全体と計画が一緒に見えるようにし、実在の街や地図は描かない。
+8. 無地の医療実習用標本トレーに、細く柔らかい透明なチューブをひと巻きに置く。一方の先端は滑らかに丸く、反対側には小さな連結口がある。チューブだけを大きく描き、人体、挿入、針、製品名は描かない。
+9. 架空の礼拝堂で、無地の祭服を着たカトリックの司祭が祭壇の向こうから会衆に向かって杯を掲げている。杯と祭壇のそばを主役にし、固有の施設、紋章や実在人物は使わない。
+10. 架空の歴史建物の切断模型で、地面の線より下にある、鉄格子つきの小さな石の部屋を大きく描く。地上から降りる石段が部屋へ続くことを一続きで見せる。人、拘束、実在施設は描かない。
+11. 検査室の白いトレーに、赤色の少量の試料を入れた密閉チューブと、淡い色の少量の試料を入れた蓋つき容器を並べる。器具より採取済み試料を主役にし、個人情報、薬品名、採取手技は描かない。
+12. 館名がない博物館の台に置いた架空の中世ヨーロッパの兜を描く。顔を覆う鋼板が片側の蝶番で兜に接続し、目の細い切れ込みが見える。一部分だけ少し上げ、兜と顔の板が別部品だと分かるようにする。人、武器、戦闘、特定収蔵品は描かない。
+13. 無地の透明な注ぎ容器に濃い赤の飲み物が入り、輪切りの柑橘と小さく切った果物が液の中に浮かぶ食文化の静物。果物片と注ぎ容器を主役にし、銘柄、分量、飲酒する人は描かない。
+14. 小さな地質標本の黒褐色の天然瀝青が、淡色の岩の割れ目から少しだけしみ出ている。母岩、砂粒、丸く垂れる光沢のある黒褐色の部分を無地の標本台で拡大する。道路舗装や採掘現場は描かない。
+15. 成人の手の甲を穏やかな保健教材として寄りで描く。以前の小さな傷が治って平らになった部分だけ、周りより薄い茶色の色が残る。傷口、治療器具、疾患名、色への価値評価は描かない。
+16. 無地の耐熱カップ一つに入った温かい深い赤のポートワインと、輪切りのオレンジ一枚、クローブ少量だけを中央に置いた静物。弱い湯気で温かさを示す。全ての着色をコマ中央に寄せ、四辺の内側に広い無地の余白を残す。格子以外の場所にマゼンタを使わず、容器・湯気・影・クローブを格子にかけない。
+",data/batches/2026-12-29-fixed-cursor-15/crop-evidence.json,AI生成イラスト
+77014,けんたい,検体,診断の目的で採取される少量の組織、血液、または尿。,next1248-mixed15-word-77014.png,検査室の白いトレーに、赤色の少量の試料を入れた密閉チューブと、淡い色の少量の試料を入れた蓋つき容器を並べる。器具より採取済み試料を主役にし、個人情報、薬品名、採取手技は描かない。,sheets/fixed-cursor-cffa13ac-15.png,11,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 台所の無地のフライパンに卵がくっつかず軽く滑り、その先に、同じ素材の用途を示す細い白い配管用シールテープの未使用の見本が置かれた静物教材。
+2. 離れた住民に知らせが伝わる様子を一続きの学校行事の場面で描く。手前の人から中ほどの人へ知らせが伝わり、その人から奥の小集団へ同じ内容が伝えられるようゼスチャーと向きで示す。
+3. 工作教室で、三つの不揃いな形の木片がその場でどう組み合わさるかを、一人の学習者が手を止めて考え、すぐに組み合わせを見つけて手を伸ばす場面。
+4. 公民館で活動する二つのグループが別々のテーブルで相談する中、一人の連絡役が両方の話を聞き、互いの要望の書かれた無地の資料を手渡して両者を結ぶ場面。連絡役を構図の中心に置く。
+5. 長い準備のあと、児童が地域の読書会を開き、帰る参加者が用意していた本を借りながら笑顔でお礼を伝えている。手前に積み重ねた準備ノートが見え、催しの成果は物ではなく参加者の反応として描く。
+6. 電源の入っていない電子部品の標本台に、両端から一本ずつ導線が出ている小さな透明な軸型フィルムコンデンサーを一個だけ置く。透明筒の中には薄い樹脂フィルムと平らに巻かれた金属箔が見える。無地の殻、円筒と二本の導線を大きく描き、電池や発光素子は添えない。
+7. 架空の街の整地済みの区画に、低い測量杭が四隅に立つ。手前の担当者の無文字の平面図には、この区画に将来建てる建物の輪郭だけがある。土地全体と計画が一緒に見えるようにし、実在の街や地図は描かない。
+8. 無地の医療実習用標本トレーに、細く柔らかい透明なチューブをひと巻きに置く。一方の先端は滑らかに丸く、反対側には小さな連結口がある。チューブだけを大きく描き、人体、挿入、針、製品名は描かない。
+9. 架空の礼拝堂で、無地の祭服を着たカトリックの司祭が祭壇の向こうから会衆に向かって杯を掲げている。杯と祭壇のそばを主役にし、固有の施設、紋章や実在人物は使わない。
+10. 架空の歴史建物の切断模型で、地面の線より下にある、鉄格子つきの小さな石の部屋を大きく描く。地上から降りる石段が部屋へ続くことを一続きで見せる。人、拘束、実在施設は描かない。
+11. 検査室の白いトレーに、赤色の少量の試料を入れた密閉チューブと、淡い色の少量の試料を入れた蓋つき容器を並べる。器具より採取済み試料を主役にし、個人情報、薬品名、採取手技は描かない。
+12. 館名がない博物館の台に置いた架空の中世ヨーロッパの兜を描く。顔を覆う鋼板が片側の蝶番で兜に接続し、目の細い切れ込みが見える。一部分だけ少し上げ、兜と顔の板が別部品だと分かるようにする。人、武器、戦闘、特定収蔵品は描かない。
+13. 無地の透明な注ぎ容器に濃い赤の飲み物が入り、輪切りの柑橘と小さく切った果物が液の中に浮かぶ食文化の静物。果物片と注ぎ容器を主役にし、銘柄、分量、飲酒する人は描かない。
+14. 小さな地質標本の黒褐色の天然瀝青が、淡色の岩の割れ目から少しだけしみ出ている。母岩、砂粒、丸く垂れる光沢のある黒褐色の部分を無地の標本台で拡大する。道路舗装や採掘現場は描かない。
+15. 成人の手の甲を穏やかな保健教材として寄りで描く。以前の小さな傷が治って平らになった部分だけ、周りより薄い茶色の色が残る。傷口、治療器具、疾患名、色への価値評価は描かない。
+16. 無地の耐熱カップ一つに入った温かい深い赤のポートワインと、輪切りのオレンジ一枚、クローブ少量だけを中央に置いた静物。弱い湯気で温かさを示す。全ての着色をコマ中央に寄せ、四辺の内側に広い無地の余白を残す。格子以外の場所にマゼンタを使わず、容器・湯気・影・クローブを格子にかけない。
+",data/batches/2026-12-29-fixed-cursor-15/crop-evidence.json,AI生成イラスト
+79181,めんぽお,面頬,顔を保護するための中世のヘルメットに固定されるか、蝶番をつけられた装甲板（目切れ込みで）。,next1248-mixed15-word-79181.png,館名がない博物館の台に置いた架空の中世ヨーロッパの兜を描く。顔を覆う鋼板が片側の蝶番で兜に接続し、目の細い切れ込みが見える。一部分だけ少し上げ、兜と顔の板が別部品だと分かるようにする。人、武器、戦闘、特定収蔵品は描かない。,sheets/fixed-cursor-cffa13ac-15.png,12,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 台所の無地のフライパンに卵がくっつかず軽く滑り、その先に、同じ素材の用途を示す細い白い配管用シールテープの未使用の見本が置かれた静物教材。
+2. 離れた住民に知らせが伝わる様子を一続きの学校行事の場面で描く。手前の人から中ほどの人へ知らせが伝わり、その人から奥の小集団へ同じ内容が伝えられるようゼスチャーと向きで示す。
+3. 工作教室で、三つの不揃いな形の木片がその場でどう組み合わさるかを、一人の学習者が手を止めて考え、すぐに組み合わせを見つけて手を伸ばす場面。
+4. 公民館で活動する二つのグループが別々のテーブルで相談する中、一人の連絡役が両方の話を聞き、互いの要望の書かれた無地の資料を手渡して両者を結ぶ場面。連絡役を構図の中心に置く。
+5. 長い準備のあと、児童が地域の読書会を開き、帰る参加者が用意していた本を借りながら笑顔でお礼を伝えている。手前に積み重ねた準備ノートが見え、催しの成果は物ではなく参加者の反応として描く。
+6. 電源の入っていない電子部品の標本台に、両端から一本ずつ導線が出ている小さな透明な軸型フィルムコンデンサーを一個だけ置く。透明筒の中には薄い樹脂フィルムと平らに巻かれた金属箔が見える。無地の殻、円筒と二本の導線を大きく描き、電池や発光素子は添えない。
+7. 架空の街の整地済みの区画に、低い測量杭が四隅に立つ。手前の担当者の無文字の平面図には、この区画に将来建てる建物の輪郭だけがある。土地全体と計画が一緒に見えるようにし、実在の街や地図は描かない。
+8. 無地の医療実習用標本トレーに、細く柔らかい透明なチューブをひと巻きに置く。一方の先端は滑らかに丸く、反対側には小さな連結口がある。チューブだけを大きく描き、人体、挿入、針、製品名は描かない。
+9. 架空の礼拝堂で、無地の祭服を着たカトリックの司祭が祭壇の向こうから会衆に向かって杯を掲げている。杯と祭壇のそばを主役にし、固有の施設、紋章や実在人物は使わない。
+10. 架空の歴史建物の切断模型で、地面の線より下にある、鉄格子つきの小さな石の部屋を大きく描く。地上から降りる石段が部屋へ続くことを一続きで見せる。人、拘束、実在施設は描かない。
+11. 検査室の白いトレーに、赤色の少量の試料を入れた密閉チューブと、淡い色の少量の試料を入れた蓋つき容器を並べる。器具より採取済み試料を主役にし、個人情報、薬品名、採取手技は描かない。
+12. 館名がない博物館の台に置いた架空の中世ヨーロッパの兜を描く。顔を覆う鋼板が片側の蝶番で兜に接続し、目の細い切れ込みが見える。一部分だけ少し上げ、兜と顔の板が別部品だと分かるようにする。人、武器、戦闘、特定収蔵品は描かない。
+13. 無地の透明な注ぎ容器に濃い赤の飲み物が入り、輪切りの柑橘と小さく切った果物が液の中に浮かぶ食文化の静物。果物片と注ぎ容器を主役にし、銘柄、分量、飲酒する人は描かない。
+14. 小さな地質標本の黒褐色の天然瀝青が、淡色の岩の割れ目から少しだけしみ出ている。母岩、砂粒、丸く垂れる光沢のある黒褐色の部分を無地の標本台で拡大する。道路舗装や採掘現場は描かない。
+15. 成人の手の甲を穏やかな保健教材として寄りで描く。以前の小さな傷が治って平らになった部分だけ、周りより薄い茶色の色が残る。傷口、治療器具、疾患名、色への価値評価は描かない。
+16. 無地の耐熱カップ一つに入った温かい深い赤のポートワインと、輪切りのオレンジ一枚、クローブ少量だけを中央に置いた静物。弱い湯気で温かさを示す。全ての着色をコマ中央に寄せ、四辺の内側に広い無地の余白を残す。格子以外の場所にマゼンタを使わず、容器・湯気・影・クローブを格子にかけない。
+",data/batches/2026-12-29-fixed-cursor-15/crop-evidence.json,AI生成イラスト
+80416,さんぐりあ,サングリア,赤ワインとオレンジジュースまたはレモンジュースにソーダ水を加え甘くした。,next1248-mixed15-word-80416.png,無地の透明な注ぎ容器に濃い赤の飲み物が入り、輪切りの柑橘と小さく切った果物が液の中に浮かぶ食文化の静物。果物片と注ぎ容器を主役にし、銘柄、分量、飲酒する人は描かない。,sheets/fixed-cursor-cffa13ac-15.png,13,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 台所の無地のフライパンに卵がくっつかず軽く滑り、その先に、同じ素材の用途を示す細い白い配管用シールテープの未使用の見本が置かれた静物教材。
+2. 離れた住民に知らせが伝わる様子を一続きの学校行事の場面で描く。手前の人から中ほどの人へ知らせが伝わり、その人から奥の小集団へ同じ内容が伝えられるようゼスチャーと向きで示す。
+3. 工作教室で、三つの不揃いな形の木片がその場でどう組み合わさるかを、一人の学習者が手を止めて考え、すぐに組み合わせを見つけて手を伸ばす場面。
+4. 公民館で活動する二つのグループが別々のテーブルで相談する中、一人の連絡役が両方の話を聞き、互いの要望の書かれた無地の資料を手渡して両者を結ぶ場面。連絡役を構図の中心に置く。
+5. 長い準備のあと、児童が地域の読書会を開き、帰る参加者が用意していた本を借りながら笑顔でお礼を伝えている。手前に積み重ねた準備ノートが見え、催しの成果は物ではなく参加者の反応として描く。
+6. 電源の入っていない電子部品の標本台に、両端から一本ずつ導線が出ている小さな透明な軸型フィルムコンデンサーを一個だけ置く。透明筒の中には薄い樹脂フィルムと平らに巻かれた金属箔が見える。無地の殻、円筒と二本の導線を大きく描き、電池や発光素子は添えない。
+7. 架空の街の整地済みの区画に、低い測量杭が四隅に立つ。手前の担当者の無文字の平面図には、この区画に将来建てる建物の輪郭だけがある。土地全体と計画が一緒に見えるようにし、実在の街や地図は描かない。
+8. 無地の医療実習用標本トレーに、細く柔らかい透明なチューブをひと巻きに置く。一方の先端は滑らかに丸く、反対側には小さな連結口がある。チューブだけを大きく描き、人体、挿入、針、製品名は描かない。
+9. 架空の礼拝堂で、無地の祭服を着たカトリックの司祭が祭壇の向こうから会衆に向かって杯を掲げている。杯と祭壇のそばを主役にし、固有の施設、紋章や実在人物は使わない。
+10. 架空の歴史建物の切断模型で、地面の線より下にある、鉄格子つきの小さな石の部屋を大きく描く。地上から降りる石段が部屋へ続くことを一続きで見せる。人、拘束、実在施設は描かない。
+11. 検査室の白いトレーに、赤色の少量の試料を入れた密閉チューブと、淡い色の少量の試料を入れた蓋つき容器を並べる。器具より採取済み試料を主役にし、個人情報、薬品名、採取手技は描かない。
+12. 館名がない博物館の台に置いた架空の中世ヨーロッパの兜を描く。顔を覆う鋼板が片側の蝶番で兜に接続し、目の細い切れ込みが見える。一部分だけ少し上げ、兜と顔の板が別部品だと分かるようにする。人、武器、戦闘、特定収蔵品は描かない。
+13. 無地の透明な注ぎ容器に濃い赤の飲み物が入り、輪切りの柑橘と小さく切った果物が液の中に浮かぶ食文化の静物。果物片と注ぎ容器を主役にし、銘柄、分量、飲酒する人は描かない。
+14. 小さな地質標本の黒褐色の天然瀝青が、淡色の岩の割れ目から少しだけしみ出ている。母岩、砂粒、丸く垂れる光沢のある黒褐色の部分を無地の標本台で拡大する。道路舗装や採掘現場は描かない。
+15. 成人の手の甲を穏やかな保健教材として寄りで描く。以前の小さな傷が治って平らになった部分だけ、周りより薄い茶色の色が残る。傷口、治療器具、疾患名、色への価値評価は描かない。
+16. 無地の耐熱カップ一つに入った温かい深い赤のポートワインと、輪切りのオレンジ一枚、クローブ少量だけを中央に置いた静物。弱い湯気で温かさを示す。全ての着色をコマ中央に寄せ、四辺の内側に広い無地の余白を残す。格子以外の場所にマゼンタを使わず、容器・湯気・影・クローブを格子にかけない。
+",data/batches/2026-12-29-fixed-cursor-15/crop-evidence.json,AI生成イラスト
+83791,びちゅーめん,ビチューメン,天然に存在する不純物を含んだ炭化水素の混合物。,next1248-mixed15-word-83791.png,小さな地質標本の黒褐色の天然瀝青が、淡色の岩の割れ目から少しだけしみ出ている。母岩、砂粒、丸く垂れる光沢のある黒褐色の部分を無地の標本台で拡大する。道路舗装や採掘現場は描かない。,sheets/fixed-cursor-cffa13ac-15.png,14,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 台所の無地のフライパンに卵がくっつかず軽く滑り、その先に、同じ素材の用途を示す細い白い配管用シールテープの未使用の見本が置かれた静物教材。
+2. 離れた住民に知らせが伝わる様子を一続きの学校行事の場面で描く。手前の人から中ほどの人へ知らせが伝わり、その人から奥の小集団へ同じ内容が伝えられるようゼスチャーと向きで示す。
+3. 工作教室で、三つの不揃いな形の木片がその場でどう組み合わさるかを、一人の学習者が手を止めて考え、すぐに組み合わせを見つけて手を伸ばす場面。
+4. 公民館で活動する二つのグループが別々のテーブルで相談する中、一人の連絡役が両方の話を聞き、互いの要望の書かれた無地の資料を手渡して両者を結ぶ場面。連絡役を構図の中心に置く。
+5. 長い準備のあと、児童が地域の読書会を開き、帰る参加者が用意していた本を借りながら笑顔でお礼を伝えている。手前に積み重ねた準備ノートが見え、催しの成果は物ではなく参加者の反応として描く。
+6. 電源の入っていない電子部品の標本台に、両端から一本ずつ導線が出ている小さな透明な軸型フィルムコンデンサーを一個だけ置く。透明筒の中には薄い樹脂フィルムと平らに巻かれた金属箔が見える。無地の殻、円筒と二本の導線を大きく描き、電池や発光素子は添えない。
+7. 架空の街の整地済みの区画に、低い測量杭が四隅に立つ。手前の担当者の無文字の平面図には、この区画に将来建てる建物の輪郭だけがある。土地全体と計画が一緒に見えるようにし、実在の街や地図は描かない。
+8. 無地の医療実習用標本トレーに、細く柔らかい透明なチューブをひと巻きに置く。一方の先端は滑らかに丸く、反対側には小さな連結口がある。チューブだけを大きく描き、人体、挿入、針、製品名は描かない。
+9. 架空の礼拝堂で、無地の祭服を着たカトリックの司祭が祭壇の向こうから会衆に向かって杯を掲げている。杯と祭壇のそばを主役にし、固有の施設、紋章や実在人物は使わない。
+10. 架空の歴史建物の切断模型で、地面の線より下にある、鉄格子つきの小さな石の部屋を大きく描く。地上から降りる石段が部屋へ続くことを一続きで見せる。人、拘束、実在施設は描かない。
+11. 検査室の白いトレーに、赤色の少量の試料を入れた密閉チューブと、淡い色の少量の試料を入れた蓋つき容器を並べる。器具より採取済み試料を主役にし、個人情報、薬品名、採取手技は描かない。
+12. 館名がない博物館の台に置いた架空の中世ヨーロッパの兜を描く。顔を覆う鋼板が片側の蝶番で兜に接続し、目の細い切れ込みが見える。一部分だけ少し上げ、兜と顔の板が別部品だと分かるようにする。人、武器、戦闘、特定収蔵品は描かない。
+13. 無地の透明な注ぎ容器に濃い赤の飲み物が入り、輪切りの柑橘と小さく切った果物が液の中に浮かぶ食文化の静物。果物片と注ぎ容器を主役にし、銘柄、分量、飲酒する人は描かない。
+14. 小さな地質標本の黒褐色の天然瀝青が、淡色の岩の割れ目から少しだけしみ出ている。母岩、砂粒、丸く垂れる光沢のある黒褐色の部分を無地の標本台で拡大する。道路舗装や採掘現場は描かない。
+15. 成人の手の甲を穏やかな保健教材として寄りで描く。以前の小さな傷が治って平らになった部分だけ、周りより薄い茶色の色が残る。傷口、治療器具、疾患名、色への価値評価は描かない。
+16. 無地の耐熱カップ一つに入った温かい深い赤のポートワインと、輪切りのオレンジ一枚、クローブ少量だけを中央に置いた静物。弱い湯気で温かさを示す。全ての着色をコマ中央に寄せ、四辺の内側に広い無地の余白を残す。格子以外の場所にマゼンタを使わず、容器・湯気・影・クローブを格子にかけない。
+",data/batches/2026-12-29-fixed-cursor-15/crop-evidence.json,AI生成イラスト
+86056,しきそちんちゃく,色素沈着,色素による生きた組織の着色。,next1248-mixed15-word-86056.png,成人の手の甲を穏やかな保健教材として寄りで描く。以前の小さな傷が治って平らになった部分だけ、周りより薄い茶色の色が残る。傷口、治療器具、疾患名、色への価値評価は描かない。,sheets/fixed-cursor-cffa13ac-15.png,15,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 台所の無地のフライパンに卵がくっつかず軽く滑り、その先に、同じ素材の用途を示す細い白い配管用シールテープの未使用の見本が置かれた静物教材。
+2. 離れた住民に知らせが伝わる様子を一続きの学校行事の場面で描く。手前の人から中ほどの人へ知らせが伝わり、その人から奥の小集団へ同じ内容が伝えられるようゼスチャーと向きで示す。
+3. 工作教室で、三つの不揃いな形の木片がその場でどう組み合わさるかを、一人の学習者が手を止めて考え、すぐに組み合わせを見つけて手を伸ばす場面。
+4. 公民館で活動する二つのグループが別々のテーブルで相談する中、一人の連絡役が両方の話を聞き、互いの要望の書かれた無地の資料を手渡して両者を結ぶ場面。連絡役を構図の中心に置く。
+5. 長い準備のあと、児童が地域の読書会を開き、帰る参加者が用意していた本を借りながら笑顔でお礼を伝えている。手前に積み重ねた準備ノートが見え、催しの成果は物ではなく参加者の反応として描く。
+6. 電源の入っていない電子部品の標本台に、両端から一本ずつ導線が出ている小さな透明な軸型フィルムコンデンサーを一個だけ置く。透明筒の中には薄い樹脂フィルムと平らに巻かれた金属箔が見える。無地の殻、円筒と二本の導線を大きく描き、電池や発光素子は添えない。
+7. 架空の街の整地済みの区画に、低い測量杭が四隅に立つ。手前の担当者の無文字の平面図には、この区画に将来建てる建物の輪郭だけがある。土地全体と計画が一緒に見えるようにし、実在の街や地図は描かない。
+8. 無地の医療実習用標本トレーに、細く柔らかい透明なチューブをひと巻きに置く。一方の先端は滑らかに丸く、反対側には小さな連結口がある。チューブだけを大きく描き、人体、挿入、針、製品名は描かない。
+9. 架空の礼拝堂で、無地の祭服を着たカトリックの司祭が祭壇の向こうから会衆に向かって杯を掲げている。杯と祭壇のそばを主役にし、固有の施設、紋章や実在人物は使わない。
+10. 架空の歴史建物の切断模型で、地面の線より下にある、鉄格子つきの小さな石の部屋を大きく描く。地上から降りる石段が部屋へ続くことを一続きで見せる。人、拘束、実在施設は描かない。
+11. 検査室の白いトレーに、赤色の少量の試料を入れた密閉チューブと、淡い色の少量の試料を入れた蓋つき容器を並べる。器具より採取済み試料を主役にし、個人情報、薬品名、採取手技は描かない。
+12. 館名がない博物館の台に置いた架空の中世ヨーロッパの兜を描く。顔を覆う鋼板が片側の蝶番で兜に接続し、目の細い切れ込みが見える。一部分だけ少し上げ、兜と顔の板が別部品だと分かるようにする。人、武器、戦闘、特定収蔵品は描かない。
+13. 無地の透明な注ぎ容器に濃い赤の飲み物が入り、輪切りの柑橘と小さく切った果物が液の中に浮かぶ食文化の静物。果物片と注ぎ容器を主役にし、銘柄、分量、飲酒する人は描かない。
+14. 小さな地質標本の黒褐色の天然瀝青が、淡色の岩の割れ目から少しだけしみ出ている。母岩、砂粒、丸く垂れる光沢のある黒褐色の部分を無地の標本台で拡大する。道路舗装や採掘現場は描かない。
+15. 成人の手の甲を穏やかな保健教材として寄りで描く。以前の小さな傷が治って平らになった部分だけ、周りより薄い茶色の色が残る。傷口、治療器具、疾患名、色への価値評価は描かない。
+16. 無地の耐熱カップ一つに入った温かい深い赤のポートワインと、輪切りのオレンジ一枚、クローブ少量だけを中央に置いた静物。弱い湯気で温かさを示す。全ての着色をコマ中央に寄せ、四辺の内側に広い無地の余白を残す。格子以外の場所にマゼンタを使わず、容器・湯気・影・クローブを格子にかけない。
+",data/batches/2026-12-29-fixed-cursor-15/crop-evidence.json,AI生成イラスト
+81481,びしょっぷ,ビショップ,オレンジ・クローブを入れて温めたポートワイン。,next1248-mixed15-word-81481.png,無地の耐熱カップ一つに入った温かい深い赤のポートワインと、輪切りのオレンジ一枚、クローブ少量だけを中央に置いた静物。弱い湯気で温かさを示す。全ての着色をコマ中央に寄せ、四辺の内側に広い無地の余白を残す。格子以外の場所にマゼンタを使わず、容器・湯気・影・クローブを格子にかけない。,sheets/fixed-cursor-cffa13ac-15.png,16,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 台所の無地のフライパンに卵がくっつかず軽く滑り、その先に、同じ素材の用途を示す細い白い配管用シールテープの未使用の見本が置かれた静物教材。
+2. 離れた住民に知らせが伝わる様子を一続きの学校行事の場面で描く。手前の人から中ほどの人へ知らせが伝わり、その人から奥の小集団へ同じ内容が伝えられるようゼスチャーと向きで示す。
+3. 工作教室で、三つの不揃いな形の木片がその場でどう組み合わさるかを、一人の学習者が手を止めて考え、すぐに組み合わせを見つけて手を伸ばす場面。
+4. 公民館で活動する二つのグループが別々のテーブルで相談する中、一人の連絡役が両方の話を聞き、互いの要望の書かれた無地の資料を手渡して両者を結ぶ場面。連絡役を構図の中心に置く。
+5. 長い準備のあと、児童が地域の読書会を開き、帰る参加者が用意していた本を借りながら笑顔でお礼を伝えている。手前に積み重ねた準備ノートが見え、催しの成果は物ではなく参加者の反応として描く。
+6. 電源の入っていない電子部品の標本台に、両端から一本ずつ導線が出ている小さな透明な軸型フィルムコンデンサーを一個だけ置く。透明筒の中には薄い樹脂フィルムと平らに巻かれた金属箔が見える。無地の殻、円筒と二本の導線を大きく描き、電池や発光素子は添えない。
+7. 架空の街の整地済みの区画に、低い測量杭が四隅に立つ。手前の担当者の無文字の平面図には、この区画に将来建てる建物の輪郭だけがある。土地全体と計画が一緒に見えるようにし、実在の街や地図は描かない。
+8. 無地の医療実習用標本トレーに、細く柔らかい透明なチューブをひと巻きに置く。一方の先端は滑らかに丸く、反対側には小さな連結口がある。チューブだけを大きく描き、人体、挿入、針、製品名は描かない。
+9. 架空の礼拝堂で、無地の祭服を着たカトリックの司祭が祭壇の向こうから会衆に向かって杯を掲げている。杯と祭壇のそばを主役にし、固有の施設、紋章や実在人物は使わない。
+10. 架空の歴史建物の切断模型で、地面の線より下にある、鉄格子つきの小さな石の部屋を大きく描く。地上から降りる石段が部屋へ続くことを一続きで見せる。人、拘束、実在施設は描かない。
+11. 検査室の白いトレーに、赤色の少量の試料を入れた密閉チューブと、淡い色の少量の試料を入れた蓋つき容器を並べる。器具より採取済み試料を主役にし、個人情報、薬品名、採取手技は描かない。
+12. 館名がない博物館の台に置いた架空の中世ヨーロッパの兜を描く。顔を覆う鋼板が片側の蝶番で兜に接続し、目の細い切れ込みが見える。一部分だけ少し上げ、兜と顔の板が別部品だと分かるようにする。人、武器、戦闘、特定収蔵品は描かない。
+13. 無地の透明な注ぎ容器に濃い赤の飲み物が入り、輪切りの柑橘と小さく切った果物が液の中に浮かぶ食文化の静物。果物片と注ぎ容器を主役にし、銘柄、分量、飲酒する人は描かない。
+14. 小さな地質標本の黒褐色の天然瀝青が、淡色の岩の割れ目から少しだけしみ出ている。母岩、砂粒、丸く垂れる光沢のある黒褐色の部分を無地の標本台で拡大する。道路舗装や採掘現場は描かない。
+15. 成人の手の甲を穏やかな保健教材として寄りで描く。以前の小さな傷が治って平らになった部分だけ、周りより薄い茶色の色が残る。傷口、治療器具、疾患名、色への価値評価は描かない。
+16. 無地の耐熱カップ一つに入った温かい深い赤のポートワインと、輪切りのオレンジ一枚、クローブ少量だけを中央に置いた静物。弱い湯気で温かさを示す。全ての着色をコマ中央に寄せ、四辺の内側に広い無地の余白を残す。格子以外の場所にマゼンタを使わず、容器・湯気・影・クローブを格子にかけない。
+",data/batches/2026-12-29-fixed-cursor-15/crop-evidence.json,AI生成イラスト

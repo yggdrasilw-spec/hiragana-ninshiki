@@ -1,0 +1,616 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+126493,むよう,無用,してはいけないということ。「立ち入り無用」など。,next1248-fixed-order-word-126493.png,立ち入れない建物の通路に低い柵と文字のない丸い赤い進入禁止の標識が置かれ、近づいた二人が手前で止まって別の通路を選ぶ様子を描く。,sheets/fixed-cursor-cd6dae42-14.png,1,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 立ち入れない建物の通路に低い柵と文字のない丸い赤い進入禁止の標識が置かれ、近づいた二人が手前で止まって別の通路を選ぶ様子を描く。
+2. 画面に描かれた架空の山道を見ていた子どもが、同じような山のふもとの本物の石や草に実際に触れている。手にした端末の小さな画面と、目の前の生きた草や石の違いが見える。
+3. 旅の荷造りをしている人がいつも使っている角の擦れた小さな無地の手帳を、切符の横から取り上げ、自分の旅行バッグのすぐ取り出せる所へ入れている一場面。
+4. 小さな紙の橋の試作品が机の片隅で折れているが、作り手が折れた箇所を図に写し、同じ失敗を防ぐ補強を施した次の橋をその隣に組み立てている。ばねの部品は描かない。
+5. 昔の服装を整える場面の教材として、腰につける袴がきれいに畳まれ、一そろいずつ分けて二組並び、手がそれぞれを一つのまとまりとして数えている。武器は描かない。
+6. 架空の小売店の棚卸しをする人が、数か月上がり続けた売れ行きを示す線がしばらく水平となり、その後また上がり始める簡素な台帳のグラフを見ている。グラフには値や文字を入れない。
+7. 二つの大きな木製模型の部品を子どもの手が合わせて、一台の単純な動物の形が完全につながる直前を、組み目と二つの手が見える斜め前方から描く。
+8. 白いティッシュの上に、鼻をかんだときに出る小さく乾いた黄色がかったかけらが一つだけ置かれた、保健教材の控えめな静物イラスト。鼻の内部、出血、人物の顔は示さない。
+9. 架空の教会の礼拝堂で、聖霊降臨を記念する日の赤い布と小さな炎を表す一般的な装飾のある祭壇に、集まった礼拝者が静かに向かっている。
+10. 透明な安全窓がある試験プラントで、技術者が小型の実験容器と、受け皿・配管・大きめの攪拌槽が据えられた試験設備の両方を見比べている。実験器具と製造設備のつながりを一つの場面にする。
+11. 透明な脚付きのカクテル用グラス一つに、淡い桃色の飲み物と薄い白い泡が静かに乗った静物画を描く。横にレモンの薄切りとザクロの赤い粒を少量添える。
+12. アーケードの通りで、架空の無地の青い水筒の同じ図柄が、掲示板のポスター、バス停の広告面、店の外の小さな横断表示の三か所に繰り返される。商標や文字を入れず通りを一つの風景として見せる。
+13. 同じ色の無地の布の見本が二つある屋外の展示で、一方に太陽光が直接当たり、他方は日よけの影にあり、布のうち光にさらされた方の位置がはっきり分かる。写真の加工効果や人物の日光浴は描かない。
+14. 地域の人数の内訳を示す無地の教育展示で、子ども、中年の大人、高齢の大人を表す素朴な人型を、それぞれ別の高さの列に同じ大きさで並べる。展示を見ている人が列の長さを見比べる。
+15. 非常に大きな複数のパラボラアンテナと制御棟が並ぶ架空の研究施設で、手前にスケール比較できる研究員と小型の点検車がいて、大規模な共同研究設備の全景を見渡せる。
+16. 外装の簡素な歴史上のヨーロッパ風の架空の大修道院で、教会堂の周囲に回廊と居住棟が続き、回廊に集まった修道士たちが共同体の長から話を聞いている。
+",data/batches/2026-12-29-fixed-cursor-14/crop-evidence.json,AI生成イラスト
+126547,りある,リアル,ネットの中やゲームの中と区別した、現実の世界。,next1248-fixed-order-word-126547.png,画面に描かれた架空の山道を見ていた子どもが、同じような山のふもとの本物の石や草に実際に触れている。手にした端末の小さな画面と、目の前の生きた草や石の違いが見える。,sheets/fixed-cursor-cd6dae42-14.png,2,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 立ち入れない建物の通路に低い柵と文字のない丸い赤い進入禁止の標識が置かれ、近づいた二人が手前で止まって別の通路を選ぶ様子を描く。
+2. 画面に描かれた架空の山道を見ていた子どもが、同じような山のふもとの本物の石や草に実際に触れている。手にした端末の小さな画面と、目の前の生きた草や石の違いが見える。
+3. 旅の荷造りをしている人がいつも使っている角の擦れた小さな無地の手帳を、切符の横から取り上げ、自分の旅行バッグのすぐ取り出せる所へ入れている一場面。
+4. 小さな紙の橋の試作品が机の片隅で折れているが、作り手が折れた箇所を図に写し、同じ失敗を防ぐ補強を施した次の橋をその隣に組み立てている。ばねの部品は描かない。
+5. 昔の服装を整える場面の教材として、腰につける袴がきれいに畳まれ、一そろいずつ分けて二組並び、手がそれぞれを一つのまとまりとして数えている。武器は描かない。
+6. 架空の小売店の棚卸しをする人が、数か月上がり続けた売れ行きを示す線がしばらく水平となり、その後また上がり始める簡素な台帳のグラフを見ている。グラフには値や文字を入れない。
+7. 二つの大きな木製模型の部品を子どもの手が合わせて、一台の単純な動物の形が完全につながる直前を、組み目と二つの手が見える斜め前方から描く。
+8. 白いティッシュの上に、鼻をかんだときに出る小さく乾いた黄色がかったかけらが一つだけ置かれた、保健教材の控えめな静物イラスト。鼻の内部、出血、人物の顔は示さない。
+9. 架空の教会の礼拝堂で、聖霊降臨を記念する日の赤い布と小さな炎を表す一般的な装飾のある祭壇に、集まった礼拝者が静かに向かっている。
+10. 透明な安全窓がある試験プラントで、技術者が小型の実験容器と、受け皿・配管・大きめの攪拌槽が据えられた試験設備の両方を見比べている。実験器具と製造設備のつながりを一つの場面にする。
+11. 透明な脚付きのカクテル用グラス一つに、淡い桃色の飲み物と薄い白い泡が静かに乗った静物画を描く。横にレモンの薄切りとザクロの赤い粒を少量添える。
+12. アーケードの通りで、架空の無地の青い水筒の同じ図柄が、掲示板のポスター、バス停の広告面、店の外の小さな横断表示の三か所に繰り返される。商標や文字を入れず通りを一つの風景として見せる。
+13. 同じ色の無地の布の見本が二つある屋外の展示で、一方に太陽光が直接当たり、他方は日よけの影にあり、布のうち光にさらされた方の位置がはっきり分かる。写真の加工効果や人物の日光浴は描かない。
+14. 地域の人数の内訳を示す無地の教育展示で、子ども、中年の大人、高齢の大人を表す素朴な人型を、それぞれ別の高さの列に同じ大きさで並べる。展示を見ている人が列の長さを見比べる。
+15. 非常に大きな複数のパラボラアンテナと制御棟が並ぶ架空の研究施設で、手前にスケール比較できる研究員と小型の点検車がいて、大規模な共同研究設備の全景を見渡せる。
+16. 外装の簡素な歴史上のヨーロッパ風の架空の大修道院で、教会堂の周囲に回廊と居住棟が続き、回廊に集まった修道士たちが共同体の長から話を聞いている。
+",data/batches/2026-12-29-fixed-cursor-14/crop-evidence.json,AI生成イラスト
+126632,とも,友,いつも 持ち歩いたり、そばに 置いたりする もの。「旅の友」などと 使う。,next1248-fixed-order-word-126632.png,旅の荷造りをしている人がいつも使っている角の擦れた小さな無地の手帳を、切符の横から取り上げ、自分の旅行バッグのすぐ取り出せる所へ入れている一場面。,sheets/fixed-cursor-cd6dae42-14.png,3,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 立ち入れない建物の通路に低い柵と文字のない丸い赤い進入禁止の標識が置かれ、近づいた二人が手前で止まって別の通路を選ぶ様子を描く。
+2. 画面に描かれた架空の山道を見ていた子どもが、同じような山のふもとの本物の石や草に実際に触れている。手にした端末の小さな画面と、目の前の生きた草や石の違いが見える。
+3. 旅の荷造りをしている人がいつも使っている角の擦れた小さな無地の手帳を、切符の横から取り上げ、自分の旅行バッグのすぐ取り出せる所へ入れている一場面。
+4. 小さな紙の橋の試作品が机の片隅で折れているが、作り手が折れた箇所を図に写し、同じ失敗を防ぐ補強を施した次の橋をその隣に組み立てている。ばねの部品は描かない。
+5. 昔の服装を整える場面の教材として、腰につける袴がきれいに畳まれ、一そろいずつ分けて二組並び、手がそれぞれを一つのまとまりとして数えている。武器は描かない。
+6. 架空の小売店の棚卸しをする人が、数か月上がり続けた売れ行きを示す線がしばらく水平となり、その後また上がり始める簡素な台帳のグラフを見ている。グラフには値や文字を入れない。
+7. 二つの大きな木製模型の部品を子どもの手が合わせて、一台の単純な動物の形が完全につながる直前を、組み目と二つの手が見える斜め前方から描く。
+8. 白いティッシュの上に、鼻をかんだときに出る小さく乾いた黄色がかったかけらが一つだけ置かれた、保健教材の控えめな静物イラスト。鼻の内部、出血、人物の顔は示さない。
+9. 架空の教会の礼拝堂で、聖霊降臨を記念する日の赤い布と小さな炎を表す一般的な装飾のある祭壇に、集まった礼拝者が静かに向かっている。
+10. 透明な安全窓がある試験プラントで、技術者が小型の実験容器と、受け皿・配管・大きめの攪拌槽が据えられた試験設備の両方を見比べている。実験器具と製造設備のつながりを一つの場面にする。
+11. 透明な脚付きのカクテル用グラス一つに、淡い桃色の飲み物と薄い白い泡が静かに乗った静物画を描く。横にレモンの薄切りとザクロの赤い粒を少量添える。
+12. アーケードの通りで、架空の無地の青い水筒の同じ図柄が、掲示板のポスター、バス停の広告面、店の外の小さな横断表示の三か所に繰り返される。商標や文字を入れず通りを一つの風景として見せる。
+13. 同じ色の無地の布の見本が二つある屋外の展示で、一方に太陽光が直接当たり、他方は日よけの影にあり、布のうち光にさらされた方の位置がはっきり分かる。写真の加工効果や人物の日光浴は描かない。
+14. 地域の人数の内訳を示す無地の教育展示で、子ども、中年の大人、高齢の大人を表す素朴な人型を、それぞれ別の高さの列に同じ大きさで並べる。展示を見ている人が列の長さを見比べる。
+15. 非常に大きな複数のパラボラアンテナと制御棟が並ぶ架空の研究施設で、手前にスケール比較できる研究員と小型の点検車がいて、大規模な共同研究設備の全景を見渡せる。
+16. 外装の簡素な歴史上のヨーロッパ風の架空の大修道院で、教会堂の周囲に回廊と居住棟が続き、回廊に集まった修道士たちが共同体の長から話を聞いている。
+",data/batches/2026-12-29-fixed-cursor-14/crop-evidence.json,AI生成イラスト
+127654,ばね,ばね,ある経験や結果を次へ進むための力にするもの。「失敗をばねにする」などと使う。,next1248-fixed-order-word-127654.png,小さな紙の橋の試作品が机の片隅で折れているが、作り手が折れた箇所を図に写し、同じ失敗を防ぐ補強を施した次の橋をその隣に組み立てている。ばねの部品は描かない。,sheets/fixed-cursor-cd6dae42-14.png,4,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 立ち入れない建物の通路に低い柵と文字のない丸い赤い進入禁止の標識が置かれ、近づいた二人が手前で止まって別の通路を選ぶ様子を描く。
+2. 画面に描かれた架空の山道を見ていた子どもが、同じような山のふもとの本物の石や草に実際に触れている。手にした端末の小さな画面と、目の前の生きた草や石の違いが見える。
+3. 旅の荷造りをしている人がいつも使っている角の擦れた小さな無地の手帳を、切符の横から取り上げ、自分の旅行バッグのすぐ取り出せる所へ入れている一場面。
+4. 小さな紙の橋の試作品が机の片隅で折れているが、作り手が折れた箇所を図に写し、同じ失敗を防ぐ補強を施した次の橋をその隣に組み立てている。ばねの部品は描かない。
+5. 昔の服装を整える場面の教材として、腰につける袴がきれいに畳まれ、一そろいずつ分けて二組並び、手がそれぞれを一つのまとまりとして数えている。武器は描かない。
+6. 架空の小売店の棚卸しをする人が、数か月上がり続けた売れ行きを示す線がしばらく水平となり、その後また上がり始める簡素な台帳のグラフを見ている。グラフには値や文字を入れない。
+7. 二つの大きな木製模型の部品を子どもの手が合わせて、一台の単純な動物の形が完全につながる直前を、組み目と二つの手が見える斜め前方から描く。
+8. 白いティッシュの上に、鼻をかんだときに出る小さく乾いた黄色がかったかけらが一つだけ置かれた、保健教材の控えめな静物イラスト。鼻の内部、出血、人物の顔は示さない。
+9. 架空の教会の礼拝堂で、聖霊降臨を記念する日の赤い布と小さな炎を表す一般的な装飾のある祭壇に、集まった礼拝者が静かに向かっている。
+10. 透明な安全窓がある試験プラントで、技術者が小型の実験容器と、受け皿・配管・大きめの攪拌槽が据えられた試験設備の両方を見比べている。実験器具と製造設備のつながりを一つの場面にする。
+11. 透明な脚付きのカクテル用グラス一つに、淡い桃色の飲み物と薄い白い泡が静かに乗った静物画を描く。横にレモンの薄切りとザクロの赤い粒を少量添える。
+12. アーケードの通りで、架空の無地の青い水筒の同じ図柄が、掲示板のポスター、バス停の広告面、店の外の小さな横断表示の三か所に繰り返される。商標や文字を入れず通りを一つの風景として見せる。
+13. 同じ色の無地の布の見本が二つある屋外の展示で、一方に太陽光が直接当たり、他方は日よけの影にあり、布のうち光にさらされた方の位置がはっきり分かる。写真の加工効果や人物の日光浴は描かない。
+14. 地域の人数の内訳を示す無地の教育展示で、子ども、中年の大人、高齢の大人を表す素朴な人型を、それぞれ別の高さの列に同じ大きさで並べる。展示を見ている人が列の長さを見比べる。
+15. 非常に大きな複数のパラボラアンテナと制御棟が並ぶ架空の研究施設で、手前にスケール比較できる研究員と小型の点検車がいて、大規模な共同研究設備の全景を見渡せる。
+16. 外装の簡素な歴史上のヨーロッパ風の架空の大修道院で、教会堂の周囲に回廊と居住棟が続き、回廊に集まった修道士たちが共同体の長から話を聞いている。
+",data/batches/2026-12-29-fixed-cursor-14/crop-evidence.json,AI生成イラスト
+127667,こし,腰,刀やはかまなど、腰に着けるものを数えるときに使う昔からの言葉。,next1248-fixed-order-word-127667.png,昔の服装を整える場面の教材として、腰につける袴がきれいに畳まれ、一そろいずつ分けて二組並び、手がそれぞれを一つのまとまりとして数えている。武器は描かない。,sheets/fixed-cursor-cd6dae42-14.png,5,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 立ち入れない建物の通路に低い柵と文字のない丸い赤い進入禁止の標識が置かれ、近づいた二人が手前で止まって別の通路を選ぶ様子を描く。
+2. 画面に描かれた架空の山道を見ていた子どもが、同じような山のふもとの本物の石や草に実際に触れている。手にした端末の小さな画面と、目の前の生きた草や石の違いが見える。
+3. 旅の荷造りをしている人がいつも使っている角の擦れた小さな無地の手帳を、切符の横から取り上げ、自分の旅行バッグのすぐ取り出せる所へ入れている一場面。
+4. 小さな紙の橋の試作品が机の片隅で折れているが、作り手が折れた箇所を図に写し、同じ失敗を防ぐ補強を施した次の橋をその隣に組み立てている。ばねの部品は描かない。
+5. 昔の服装を整える場面の教材として、腰につける袴がきれいに畳まれ、一そろいずつ分けて二組並び、手がそれぞれを一つのまとまりとして数えている。武器は描かない。
+6. 架空の小売店の棚卸しをする人が、数か月上がり続けた売れ行きを示す線がしばらく水平となり、その後また上がり始める簡素な台帳のグラフを見ている。グラフには値や文字を入れない。
+7. 二つの大きな木製模型の部品を子どもの手が合わせて、一台の単純な動物の形が完全につながる直前を、組み目と二つの手が見える斜め前方から描く。
+8. 白いティッシュの上に、鼻をかんだときに出る小さく乾いた黄色がかったかけらが一つだけ置かれた、保健教材の控えめな静物イラスト。鼻の内部、出血、人物の顔は示さない。
+9. 架空の教会の礼拝堂で、聖霊降臨を記念する日の赤い布と小さな炎を表す一般的な装飾のある祭壇に、集まった礼拝者が静かに向かっている。
+10. 透明な安全窓がある試験プラントで、技術者が小型の実験容器と、受け皿・配管・大きめの攪拌槽が据えられた試験設備の両方を見比べている。実験器具と製造設備のつながりを一つの場面にする。
+11. 透明な脚付きのカクテル用グラス一つに、淡い桃色の飲み物と薄い白い泡が静かに乗った静物画を描く。横にレモンの薄切りとザクロの赤い粒を少量添える。
+12. アーケードの通りで、架空の無地の青い水筒の同じ図柄が、掲示板のポスター、バス停の広告面、店の外の小さな横断表示の三か所に繰り返される。商標や文字を入れず通りを一つの風景として見せる。
+13. 同じ色の無地の布の見本が二つある屋外の展示で、一方に太陽光が直接当たり、他方は日よけの影にあり、布のうち光にさらされた方の位置がはっきり分かる。写真の加工効果や人物の日光浴は描かない。
+14. 地域の人数の内訳を示す無地の教育展示で、子ども、中年の大人、高齢の大人を表す素朴な人型を、それぞれ別の高さの列に同じ大きさで並べる。展示を見ている人が列の長さを見比べる。
+15. 非常に大きな複数のパラボラアンテナと制御棟が並ぶ架空の研究施設で、手前にスケール比較できる研究員と小型の点検車がいて、大規模な共同研究設備の全景を見渡せる。
+16. 外装の簡素な歴史上のヨーロッパ風の架空の大修道院で、教会堂の周囲に回廊と居住棟が続き、回廊に集まった修道士たちが共同体の長から話を聞いている。
+",data/batches/2026-12-29-fixed-cursor-14/crop-evidence.json,AI生成イラスト
+128160,おどりば,踊り場,景気などがよくなっていく途中で、しばらく動きが落ち着く時期。,next1248-fixed-order-word-128160.png,架空の小売店の棚卸しをする人が、数か月上がり続けた売れ行きを示す線がしばらく水平となり、その後また上がり始める簡素な台帳のグラフを見ている。グラフには値や文字を入れない。,sheets/fixed-cursor-cd6dae42-14.png,6,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 立ち入れない建物の通路に低い柵と文字のない丸い赤い進入禁止の標識が置かれ、近づいた二人が手前で止まって別の通路を選ぶ様子を描く。
+2. 画面に描かれた架空の山道を見ていた子どもが、同じような山のふもとの本物の石や草に実際に触れている。手にした端末の小さな画面と、目の前の生きた草や石の違いが見える。
+3. 旅の荷造りをしている人がいつも使っている角の擦れた小さな無地の手帳を、切符の横から取り上げ、自分の旅行バッグのすぐ取り出せる所へ入れている一場面。
+4. 小さな紙の橋の試作品が机の片隅で折れているが、作り手が折れた箇所を図に写し、同じ失敗を防ぐ補強を施した次の橋をその隣に組み立てている。ばねの部品は描かない。
+5. 昔の服装を整える場面の教材として、腰につける袴がきれいに畳まれ、一そろいずつ分けて二組並び、手がそれぞれを一つのまとまりとして数えている。武器は描かない。
+6. 架空の小売店の棚卸しをする人が、数か月上がり続けた売れ行きを示す線がしばらく水平となり、その後また上がり始める簡素な台帳のグラフを見ている。グラフには値や文字を入れない。
+7. 二つの大きな木製模型の部品を子どもの手が合わせて、一台の単純な動物の形が完全につながる直前を、組み目と二つの手が見える斜め前方から描く。
+8. 白いティッシュの上に、鼻をかんだときに出る小さく乾いた黄色がかったかけらが一つだけ置かれた、保健教材の控えめな静物イラスト。鼻の内部、出血、人物の顔は示さない。
+9. 架空の教会の礼拝堂で、聖霊降臨を記念する日の赤い布と小さな炎を表す一般的な装飾のある祭壇に、集まった礼拝者が静かに向かっている。
+10. 透明な安全窓がある試験プラントで、技術者が小型の実験容器と、受け皿・配管・大きめの攪拌槽が据えられた試験設備の両方を見比べている。実験器具と製造設備のつながりを一つの場面にする。
+11. 透明な脚付きのカクテル用グラス一つに、淡い桃色の飲み物と薄い白い泡が静かに乗った静物画を描く。横にレモンの薄切りとザクロの赤い粒を少量添える。
+12. アーケードの通りで、架空の無地の青い水筒の同じ図柄が、掲示板のポスター、バス停の広告面、店の外の小さな横断表示の三か所に繰り返される。商標や文字を入れず通りを一つの風景として見せる。
+13. 同じ色の無地の布の見本が二つある屋外の展示で、一方に太陽光が直接当たり、他方は日よけの影にあり、布のうち光にさらされた方の位置がはっきり分かる。写真の加工効果や人物の日光浴は描かない。
+14. 地域の人数の内訳を示す無地の教育展示で、子ども、中年の大人、高齢の大人を表す素朴な人型を、それぞれ別の高さの列に同じ大きさで並べる。展示を見ている人が列の長さを見比べる。
+15. 非常に大きな複数のパラボラアンテナと制御棟が並ぶ架空の研究施設で、手前にスケール比較できる研究員と小型の点検車がいて、大規模な共同研究設備の全景を見渡せる。
+16. 外装の簡素な歴史上のヨーロッパ風の架空の大修道院で、教会堂の周囲に回廊と居住棟が続き、回廊に集まった修道士たちが共同体の長から話を聞いている。
+",data/batches/2026-12-29-fixed-cursor-14/crop-evidence.json,AI生成イラスト
+76732,がったい,合体,２つまたはそれ以上を統合する; １つの体（またはそれに）融合する。,next1248-fixed-order-word-76732.png,二つの大きな木製模型の部品を子どもの手が合わせて、一台の単純な動物の形が完全につながる直前を、組み目と二つの手が見える斜め前方から描く。,sheets/fixed-cursor-cd6dae42-14.png,7,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 立ち入れない建物の通路に低い柵と文字のない丸い赤い進入禁止の標識が置かれ、近づいた二人が手前で止まって別の通路を選ぶ様子を描く。
+2. 画面に描かれた架空の山道を見ていた子どもが、同じような山のふもとの本物の石や草に実際に触れている。手にした端末の小さな画面と、目の前の生きた草や石の違いが見える。
+3. 旅の荷造りをしている人がいつも使っている角の擦れた小さな無地の手帳を、切符の横から取り上げ、自分の旅行バッグのすぐ取り出せる所へ入れている一場面。
+4. 小さな紙の橋の試作品が机の片隅で折れているが、作り手が折れた箇所を図に写し、同じ失敗を防ぐ補強を施した次の橋をその隣に組み立てている。ばねの部品は描かない。
+5. 昔の服装を整える場面の教材として、腰につける袴がきれいに畳まれ、一そろいずつ分けて二組並び、手がそれぞれを一つのまとまりとして数えている。武器は描かない。
+6. 架空の小売店の棚卸しをする人が、数か月上がり続けた売れ行きを示す線がしばらく水平となり、その後また上がり始める簡素な台帳のグラフを見ている。グラフには値や文字を入れない。
+7. 二つの大きな木製模型の部品を子どもの手が合わせて、一台の単純な動物の形が完全につながる直前を、組み目と二つの手が見える斜め前方から描く。
+8. 白いティッシュの上に、鼻をかんだときに出る小さく乾いた黄色がかったかけらが一つだけ置かれた、保健教材の控えめな静物イラスト。鼻の内部、出血、人物の顔は示さない。
+9. 架空の教会の礼拝堂で、聖霊降臨を記念する日の赤い布と小さな炎を表す一般的な装飾のある祭壇に、集まった礼拝者が静かに向かっている。
+10. 透明な安全窓がある試験プラントで、技術者が小型の実験容器と、受け皿・配管・大きめの攪拌槽が据えられた試験設備の両方を見比べている。実験器具と製造設備のつながりを一つの場面にする。
+11. 透明な脚付きのカクテル用グラス一つに、淡い桃色の飲み物と薄い白い泡が静かに乗った静物画を描く。横にレモンの薄切りとザクロの赤い粒を少量添える。
+12. アーケードの通りで、架空の無地の青い水筒の同じ図柄が、掲示板のポスター、バス停の広告面、店の外の小さな横断表示の三か所に繰り返される。商標や文字を入れず通りを一つの風景として見せる。
+13. 同じ色の無地の布の見本が二つある屋外の展示で、一方に太陽光が直接当たり、他方は日よけの影にあり、布のうち光にさらされた方の位置がはっきり分かる。写真の加工効果や人物の日光浴は描かない。
+14. 地域の人数の内訳を示す無地の教育展示で、子ども、中年の大人、高齢の大人を表す素朴な人型を、それぞれ別の高さの列に同じ大きさで並べる。展示を見ている人が列の長さを見比べる。
+15. 非常に大きな複数のパラボラアンテナと制御棟が並ぶ架空の研究施設で、手前にスケール比較できる研究員と小型の点検車がいて、大規模な共同研究設備の全景を見渡せる。
+16. 外装の簡素な歴史上のヨーロッパ風の架空の大修道院で、教会堂の周囲に回廊と居住棟が続き、回廊に集まった修道士たちが共同体の長から話を聞いている。
+",data/batches/2026-12-29-fixed-cursor-14/crop-evidence.json,AI生成イラスト
+82833,ごじゅんせつ,五旬節,復活祭後の7番目の日曜日; 使徒信条への聖霊の開放を記念して; スコットランドの四期制勘定支払日。,next1248-fixed-order-word-82833.png,架空の教会の礼拝堂で、聖霊降臨を記念する日の赤い布と小さな炎を表す一般的な装飾のある祭壇に、集まった礼拝者が静かに向かっている。,sheets/fixed-cursor-cd6dae42-14.png,9,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 立ち入れない建物の通路に低い柵と文字のない丸い赤い進入禁止の標識が置かれ、近づいた二人が手前で止まって別の通路を選ぶ様子を描く。
+2. 画面に描かれた架空の山道を見ていた子どもが、同じような山のふもとの本物の石や草に実際に触れている。手にした端末の小さな画面と、目の前の生きた草や石の違いが見える。
+3. 旅の荷造りをしている人がいつも使っている角の擦れた小さな無地の手帳を、切符の横から取り上げ、自分の旅行バッグのすぐ取り出せる所へ入れている一場面。
+4. 小さな紙の橋の試作品が机の片隅で折れているが、作り手が折れた箇所を図に写し、同じ失敗を防ぐ補強を施した次の橋をその隣に組み立てている。ばねの部品は描かない。
+5. 昔の服装を整える場面の教材として、腰につける袴がきれいに畳まれ、一そろいずつ分けて二組並び、手がそれぞれを一つのまとまりとして数えている。武器は描かない。
+6. 架空の小売店の棚卸しをする人が、数か月上がり続けた売れ行きを示す線がしばらく水平となり、その後また上がり始める簡素な台帳のグラフを見ている。グラフには値や文字を入れない。
+7. 二つの大きな木製模型の部品を子どもの手が合わせて、一台の単純な動物の形が完全につながる直前を、組み目と二つの手が見える斜め前方から描く。
+8. 白いティッシュの上に、鼻をかんだときに出る小さく乾いた黄色がかったかけらが一つだけ置かれた、保健教材の控えめな静物イラスト。鼻の内部、出血、人物の顔は示さない。
+9. 架空の教会の礼拝堂で、聖霊降臨を記念する日の赤い布と小さな炎を表す一般的な装飾のある祭壇に、集まった礼拝者が静かに向かっている。
+10. 透明な安全窓がある試験プラントで、技術者が小型の実験容器と、受け皿・配管・大きめの攪拌槽が据えられた試験設備の両方を見比べている。実験器具と製造設備のつながりを一つの場面にする。
+11. 透明な脚付きのカクテル用グラス一つに、淡い桃色の飲み物と薄い白い泡が静かに乗った静物画を描く。横にレモンの薄切りとザクロの赤い粒を少量添える。
+12. アーケードの通りで、架空の無地の青い水筒の同じ図柄が、掲示板のポスター、バス停の広告面、店の外の小さな横断表示の三か所に繰り返される。商標や文字を入れず通りを一つの風景として見せる。
+13. 同じ色の無地の布の見本が二つある屋外の展示で、一方に太陽光が直接当たり、他方は日よけの影にあり、布のうち光にさらされた方の位置がはっきり分かる。写真の加工効果や人物の日光浴は描かない。
+14. 地域の人数の内訳を示す無地の教育展示で、子ども、中年の大人、高齢の大人を表す素朴な人型を、それぞれ別の高さの列に同じ大きさで並べる。展示を見ている人が列の長さを見比べる。
+15. 非常に大きな複数のパラボラアンテナと制御棟が並ぶ架空の研究施設で、手前にスケール比較できる研究員と小型の点検車がいて、大規模な共同研究設備の全景を見渡せる。
+16. 外装の簡素な歴史上のヨーロッパ風の架空の大修道院で、教会堂の周囲に回廊と居住棟が続き、回廊に集まった修道士たちが共同体の長から話を聞いている。
+",data/batches/2026-12-29-fixed-cursor-14/crop-evidence.json,AI生成イラスト
+84485,かがくこうがく,化学工学,実際的な問題の解決に化学を応用する活動。,next1248-fixed-order-word-84485.png,透明な安全窓がある試験プラントで、技術者が小型の実験容器と、受け皿・配管・大きめの攪拌槽が据えられた試験設備の両方を見比べている。実験器具と製造設備のつながりを一つの場面にする。,sheets/fixed-cursor-cd6dae42-14.png,10,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 立ち入れない建物の通路に低い柵と文字のない丸い赤い進入禁止の標識が置かれ、近づいた二人が手前で止まって別の通路を選ぶ様子を描く。
+2. 画面に描かれた架空の山道を見ていた子どもが、同じような山のふもとの本物の石や草に実際に触れている。手にした端末の小さな画面と、目の前の生きた草や石の違いが見える。
+3. 旅の荷造りをしている人がいつも使っている角の擦れた小さな無地の手帳を、切符の横から取り上げ、自分の旅行バッグのすぐ取り出せる所へ入れている一場面。
+4. 小さな紙の橋の試作品が机の片隅で折れているが、作り手が折れた箇所を図に写し、同じ失敗を防ぐ補強を施した次の橋をその隣に組み立てている。ばねの部品は描かない。
+5. 昔の服装を整える場面の教材として、腰につける袴がきれいに畳まれ、一そろいずつ分けて二組並び、手がそれぞれを一つのまとまりとして数えている。武器は描かない。
+6. 架空の小売店の棚卸しをする人が、数か月上がり続けた売れ行きを示す線がしばらく水平となり、その後また上がり始める簡素な台帳のグラフを見ている。グラフには値や文字を入れない。
+7. 二つの大きな木製模型の部品を子どもの手が合わせて、一台の単純な動物の形が完全につながる直前を、組み目と二つの手が見える斜め前方から描く。
+8. 白いティッシュの上に、鼻をかんだときに出る小さく乾いた黄色がかったかけらが一つだけ置かれた、保健教材の控えめな静物イラスト。鼻の内部、出血、人物の顔は示さない。
+9. 架空の教会の礼拝堂で、聖霊降臨を記念する日の赤い布と小さな炎を表す一般的な装飾のある祭壇に、集まった礼拝者が静かに向かっている。
+10. 透明な安全窓がある試験プラントで、技術者が小型の実験容器と、受け皿・配管・大きめの攪拌槽が据えられた試験設備の両方を見比べている。実験器具と製造設備のつながりを一つの場面にする。
+11. 透明な脚付きのカクテル用グラス一つに、淡い桃色の飲み物と薄い白い泡が静かに乗った静物画を描く。横にレモンの薄切りとザクロの赤い粒を少量添える。
+12. アーケードの通りで、架空の無地の青い水筒の同じ図柄が、掲示板のポスター、バス停の広告面、店の外の小さな横断表示の三か所に繰り返される。商標や文字を入れず通りを一つの風景として見せる。
+13. 同じ色の無地の布の見本が二つある屋外の展示で、一方に太陽光が直接当たり、他方は日よけの影にあり、布のうち光にさらされた方の位置がはっきり分かる。写真の加工効果や人物の日光浴は描かない。
+14. 地域の人数の内訳を示す無地の教育展示で、子ども、中年の大人、高齢の大人を表す素朴な人型を、それぞれ別の高さの列に同じ大きさで並べる。展示を見ている人が列の長さを見比べる。
+15. 非常に大きな複数のパラボラアンテナと制御棟が並ぶ架空の研究施設で、手前にスケール比較できる研究員と小型の点検車がいて、大規模な共同研究設備の全景を見渡せる。
+16. 外装の簡素な歴史上のヨーロッパ風の架空の大修道院で、教会堂の周囲に回廊と居住棟が続き、回廊に集まった修道士たちが共同体の長から話を聞いている。
+",data/batches/2026-12-29-fixed-cursor-14/crop-evidence.json,AI生成イラスト
+85400,ぴんくれでぃー,ピンクレディー,ジンとブランディーにレモンジュース・ザクロのシロップを入れ、卵白・氷を加えて振り混ぜたもの。,next1248-fixed-order-word-85400.png,透明な脚付きのカクテル用グラス一つに、淡い桃色の飲み物と薄い白い泡が静かに乗った静物画を描く。横にレモンの薄切りとザクロの赤い粒を少量添える。,sheets/fixed-cursor-cd6dae42-14.png,11,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 立ち入れない建物の通路に低い柵と文字のない丸い赤い進入禁止の標識が置かれ、近づいた二人が手前で止まって別の通路を選ぶ様子を描く。
+2. 画面に描かれた架空の山道を見ていた子どもが、同じような山のふもとの本物の石や草に実際に触れている。手にした端末の小さな画面と、目の前の生きた草や石の違いが見える。
+3. 旅の荷造りをしている人がいつも使っている角の擦れた小さな無地の手帳を、切符の横から取り上げ、自分の旅行バッグのすぐ取り出せる所へ入れている一場面。
+4. 小さな紙の橋の試作品が机の片隅で折れているが、作り手が折れた箇所を図に写し、同じ失敗を防ぐ補強を施した次の橋をその隣に組み立てている。ばねの部品は描かない。
+5. 昔の服装を整える場面の教材として、腰につける袴がきれいに畳まれ、一そろいずつ分けて二組並び、手がそれぞれを一つのまとまりとして数えている。武器は描かない。
+6. 架空の小売店の棚卸しをする人が、数か月上がり続けた売れ行きを示す線がしばらく水平となり、その後また上がり始める簡素な台帳のグラフを見ている。グラフには値や文字を入れない。
+7. 二つの大きな木製模型の部品を子どもの手が合わせて、一台の単純な動物の形が完全につながる直前を、組み目と二つの手が見える斜め前方から描く。
+8. 白いティッシュの上に、鼻をかんだときに出る小さく乾いた黄色がかったかけらが一つだけ置かれた、保健教材の控えめな静物イラスト。鼻の内部、出血、人物の顔は示さない。
+9. 架空の教会の礼拝堂で、聖霊降臨を記念する日の赤い布と小さな炎を表す一般的な装飾のある祭壇に、集まった礼拝者が静かに向かっている。
+10. 透明な安全窓がある試験プラントで、技術者が小型の実験容器と、受け皿・配管・大きめの攪拌槽が据えられた試験設備の両方を見比べている。実験器具と製造設備のつながりを一つの場面にする。
+11. 透明な脚付きのカクテル用グラス一つに、淡い桃色の飲み物と薄い白い泡が静かに乗った静物画を描く。横にレモンの薄切りとザクロの赤い粒を少量添える。
+12. アーケードの通りで、架空の無地の青い水筒の同じ図柄が、掲示板のポスター、バス停の広告面、店の外の小さな横断表示の三か所に繰り返される。商標や文字を入れず通りを一つの風景として見せる。
+13. 同じ色の無地の布の見本が二つある屋外の展示で、一方に太陽光が直接当たり、他方は日よけの影にあり、布のうち光にさらされた方の位置がはっきり分かる。写真の加工効果や人物の日光浴は描かない。
+14. 地域の人数の内訳を示す無地の教育展示で、子ども、中年の大人、高齢の大人を表す素朴な人型を、それぞれ別の高さの列に同じ大きさで並べる。展示を見ている人が列の長さを見比べる。
+15. 非常に大きな複数のパラボラアンテナと制御棟が並ぶ架空の研究施設で、手前にスケール比較できる研究員と小型の点検車がいて、大規模な共同研究設備の全景を見渡せる。
+16. 外装の簡素な歴史上のヨーロッパ風の架空の大修道院で、教会堂の周囲に回廊と居住棟が続き、回廊に集まった修道士たちが共同体の長から話を聞いている。
+",data/batches/2026-12-29-fixed-cursor-14/crop-evidence.json,AI生成イラスト
+85747,あどきゃんぺーん,アドキャンペーン,広告の組織化されたプログラム。,next1248-fixed-order-word-85747.png,アーケードの通りで、架空の無地の青い水筒の同じ図柄が、掲示板のポスター、バス停の広告面、店の外の小さな横断表示の三か所に繰り返される。商標や文字を入れず通りを一つの風景として見せる。,sheets/fixed-cursor-cd6dae42-14.png,12,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 立ち入れない建物の通路に低い柵と文字のない丸い赤い進入禁止の標識が置かれ、近づいた二人が手前で止まって別の通路を選ぶ様子を描く。
+2. 画面に描かれた架空の山道を見ていた子どもが、同じような山のふもとの本物の石や草に実際に触れている。手にした端末の小さな画面と、目の前の生きた草や石の違いが見える。
+3. 旅の荷造りをしている人がいつも使っている角の擦れた小さな無地の手帳を、切符の横から取り上げ、自分の旅行バッグのすぐ取り出せる所へ入れている一場面。
+4. 小さな紙の橋の試作品が机の片隅で折れているが、作り手が折れた箇所を図に写し、同じ失敗を防ぐ補強を施した次の橋をその隣に組み立てている。ばねの部品は描かない。
+5. 昔の服装を整える場面の教材として、腰につける袴がきれいに畳まれ、一そろいずつ分けて二組並び、手がそれぞれを一つのまとまりとして数えている。武器は描かない。
+6. 架空の小売店の棚卸しをする人が、数か月上がり続けた売れ行きを示す線がしばらく水平となり、その後また上がり始める簡素な台帳のグラフを見ている。グラフには値や文字を入れない。
+7. 二つの大きな木製模型の部品を子どもの手が合わせて、一台の単純な動物の形が完全につながる直前を、組み目と二つの手が見える斜め前方から描く。
+8. 白いティッシュの上に、鼻をかんだときに出る小さく乾いた黄色がかったかけらが一つだけ置かれた、保健教材の控えめな静物イラスト。鼻の内部、出血、人物の顔は示さない。
+9. 架空の教会の礼拝堂で、聖霊降臨を記念する日の赤い布と小さな炎を表す一般的な装飾のある祭壇に、集まった礼拝者が静かに向かっている。
+10. 透明な安全窓がある試験プラントで、技術者が小型の実験容器と、受け皿・配管・大きめの攪拌槽が据えられた試験設備の両方を見比べている。実験器具と製造設備のつながりを一つの場面にする。
+11. 透明な脚付きのカクテル用グラス一つに、淡い桃色の飲み物と薄い白い泡が静かに乗った静物画を描く。横にレモンの薄切りとザクロの赤い粒を少量添える。
+12. アーケードの通りで、架空の無地の青い水筒の同じ図柄が、掲示板のポスター、バス停の広告面、店の外の小さな横断表示の三か所に繰り返される。商標や文字を入れず通りを一つの風景として見せる。
+13. 同じ色の無地の布の見本が二つある屋外の展示で、一方に太陽光が直接当たり、他方は日よけの影にあり、布のうち光にさらされた方の位置がはっきり分かる。写真の加工効果や人物の日光浴は描かない。
+14. 地域の人数の内訳を示す無地の教育展示で、子ども、中年の大人、高齢の大人を表す素朴な人型を、それぞれ別の高さの列に同じ大きさで並べる。展示を見ている人が列の長さを見比べる。
+15. 非常に大きな複数のパラボラアンテナと制御棟が並ぶ架空の研究施設で、手前にスケール比較できる研究員と小型の点検車がいて、大規模な共同研究設備の全景を見渡せる。
+16. 外装の簡素な歴史上のヨーロッパ風の架空の大修道院で、教会堂の周囲に回廊と居住棟が続き、回廊に集まった修道士たちが共同体の長から話を聞いている。
+",data/batches/2026-12-29-fixed-cursor-14/crop-evidence.json,AI生成イラスト
+86211,そらりぜーしょん,ソラリゼーション,太陽光線にさらされること。,next1248-fixed-order-word-86211.png,同じ色の無地の布の見本が二つある屋外の展示で、一方に太陽光が直接当たり、他方は日よけの影にあり、布のうち光にさらされた方の位置がはっきり分かる。写真の加工効果や人物の日光浴は描かない。,sheets/fixed-cursor-cd6dae42-14.png,13,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 立ち入れない建物の通路に低い柵と文字のない丸い赤い進入禁止の標識が置かれ、近づいた二人が手前で止まって別の通路を選ぶ様子を描く。
+2. 画面に描かれた架空の山道を見ていた子どもが、同じような山のふもとの本物の石や草に実際に触れている。手にした端末の小さな画面と、目の前の生きた草や石の違いが見える。
+3. 旅の荷造りをしている人がいつも使っている角の擦れた小さな無地の手帳を、切符の横から取り上げ、自分の旅行バッグのすぐ取り出せる所へ入れている一場面。
+4. 小さな紙の橋の試作品が机の片隅で折れているが、作り手が折れた箇所を図に写し、同じ失敗を防ぐ補強を施した次の橋をその隣に組み立てている。ばねの部品は描かない。
+5. 昔の服装を整える場面の教材として、腰につける袴がきれいに畳まれ、一そろいずつ分けて二組並び、手がそれぞれを一つのまとまりとして数えている。武器は描かない。
+6. 架空の小売店の棚卸しをする人が、数か月上がり続けた売れ行きを示す線がしばらく水平となり、その後また上がり始める簡素な台帳のグラフを見ている。グラフには値や文字を入れない。
+7. 二つの大きな木製模型の部品を子どもの手が合わせて、一台の単純な動物の形が完全につながる直前を、組み目と二つの手が見える斜め前方から描く。
+8. 白いティッシュの上に、鼻をかんだときに出る小さく乾いた黄色がかったかけらが一つだけ置かれた、保健教材の控えめな静物イラスト。鼻の内部、出血、人物の顔は示さない。
+9. 架空の教会の礼拝堂で、聖霊降臨を記念する日の赤い布と小さな炎を表す一般的な装飾のある祭壇に、集まった礼拝者が静かに向かっている。
+10. 透明な安全窓がある試験プラントで、技術者が小型の実験容器と、受け皿・配管・大きめの攪拌槽が据えられた試験設備の両方を見比べている。実験器具と製造設備のつながりを一つの場面にする。
+11. 透明な脚付きのカクテル用グラス一つに、淡い桃色の飲み物と薄い白い泡が静かに乗った静物画を描く。横にレモンの薄切りとザクロの赤い粒を少量添える。
+12. アーケードの通りで、架空の無地の青い水筒の同じ図柄が、掲示板のポスター、バス停の広告面、店の外の小さな横断表示の三か所に繰り返される。商標や文字を入れず通りを一つの風景として見せる。
+13. 同じ色の無地の布の見本が二つある屋外の展示で、一方に太陽光が直接当たり、他方は日よけの影にあり、布のうち光にさらされた方の位置がはっきり分かる。写真の加工効果や人物の日光浴は描かない。
+14. 地域の人数の内訳を示す無地の教育展示で、子ども、中年の大人、高齢の大人を表す素朴な人型を、それぞれ別の高さの列に同じ大きさで並べる。展示を見ている人が列の長さを見比べる。
+15. 非常に大きな複数のパラボラアンテナと制御棟が並ぶ架空の研究施設で、手前にスケール比較できる研究員と小型の点検車がいて、大規模な共同研究設備の全景を見渡せる。
+16. 外装の簡素な歴史上のヨーロッパ風の架空の大修道院で、教会堂の周囲に回廊と居住棟が続き、回廊に集まった修道士たちが共同体の長から話を聞いている。
+",data/batches/2026-12-29-fixed-cursor-14/crop-evidence.json,AI生成イラスト
+86284,でもぐらふぃっく,デモグラフィック,人口（あるいは年齢、性別、収入などに分けられた人口の区分）の特性を表す統計。,next1248-fixed-order-word-86284.png,地域の人数の内訳を示す無地の教育展示で、子ども、中年の大人、高齢の大人を表す素朴な人型を、それぞれ別の高さの列に同じ大きさで並べる。展示を見ている人が列の長さを見比べる。,sheets/fixed-cursor-cd6dae42-14.png,14,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 立ち入れない建物の通路に低い柵と文字のない丸い赤い進入禁止の標識が置かれ、近づいた二人が手前で止まって別の通路を選ぶ様子を描く。
+2. 画面に描かれた架空の山道を見ていた子どもが、同じような山のふもとの本物の石や草に実際に触れている。手にした端末の小さな画面と、目の前の生きた草や石の違いが見える。
+3. 旅の荷造りをしている人がいつも使っている角の擦れた小さな無地の手帳を、切符の横から取り上げ、自分の旅行バッグのすぐ取り出せる所へ入れている一場面。
+4. 小さな紙の橋の試作品が机の片隅で折れているが、作り手が折れた箇所を図に写し、同じ失敗を防ぐ補強を施した次の橋をその隣に組み立てている。ばねの部品は描かない。
+5. 昔の服装を整える場面の教材として、腰につける袴がきれいに畳まれ、一そろいずつ分けて二組並び、手がそれぞれを一つのまとまりとして数えている。武器は描かない。
+6. 架空の小売店の棚卸しをする人が、数か月上がり続けた売れ行きを示す線がしばらく水平となり、その後また上がり始める簡素な台帳のグラフを見ている。グラフには値や文字を入れない。
+7. 二つの大きな木製模型の部品を子どもの手が合わせて、一台の単純な動物の形が完全につながる直前を、組み目と二つの手が見える斜め前方から描く。
+8. 白いティッシュの上に、鼻をかんだときに出る小さく乾いた黄色がかったかけらが一つだけ置かれた、保健教材の控えめな静物イラスト。鼻の内部、出血、人物の顔は示さない。
+9. 架空の教会の礼拝堂で、聖霊降臨を記念する日の赤い布と小さな炎を表す一般的な装飾のある祭壇に、集まった礼拝者が静かに向かっている。
+10. 透明な安全窓がある試験プラントで、技術者が小型の実験容器と、受け皿・配管・大きめの攪拌槽が据えられた試験設備の両方を見比べている。実験器具と製造設備のつながりを一つの場面にする。
+11. 透明な脚付きのカクテル用グラス一つに、淡い桃色の飲み物と薄い白い泡が静かに乗った静物画を描く。横にレモンの薄切りとザクロの赤い粒を少量添える。
+12. アーケードの通りで、架空の無地の青い水筒の同じ図柄が、掲示板のポスター、バス停の広告面、店の外の小さな横断表示の三か所に繰り返される。商標や文字を入れず通りを一つの風景として見せる。
+13. 同じ色の無地の布の見本が二つある屋外の展示で、一方に太陽光が直接当たり、他方は日よけの影にあり、布のうち光にさらされた方の位置がはっきり分かる。写真の加工効果や人物の日光浴は描かない。
+14. 地域の人数の内訳を示す無地の教育展示で、子ども、中年の大人、高齢の大人を表す素朴な人型を、それぞれ別の高さの列に同じ大きさで並べる。展示を見ている人が列の長さを見比べる。
+15. 非常に大きな複数のパラボラアンテナと制御棟が並ぶ架空の研究施設で、手前にスケール比較できる研究員と小型の点検車がいて、大規模な共同研究設備の全景を見渡せる。
+16. 外装の簡素な歴史上のヨーロッパ風の架空の大修道院で、教会堂の周囲に回廊と居住棟が続き、回廊に集まった修道士たちが共同体の長から話を聞いている。
+",data/batches/2026-12-29-fixed-cursor-14/crop-evidence.json,AI生成イラスト
+86392,びっぐさいえんす,ビッグサイエンス,巨額の資本投資を必要とするが非常に有意義な成果が期待される科学研究。,next1248-fixed-order-word-86392.png,非常に大きな複数のパラボラアンテナと制御棟が並ぶ架空の研究施設で、手前にスケール比較できる研究員と小型の点検車がいて、大規模な共同研究設備の全景を見渡せる。,sheets/fixed-cursor-cd6dae42-14.png,15,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 立ち入れない建物の通路に低い柵と文字のない丸い赤い進入禁止の標識が置かれ、近づいた二人が手前で止まって別の通路を選ぶ様子を描く。
+2. 画面に描かれた架空の山道を見ていた子どもが、同じような山のふもとの本物の石や草に実際に触れている。手にした端末の小さな画面と、目の前の生きた草や石の違いが見える。
+3. 旅の荷造りをしている人がいつも使っている角の擦れた小さな無地の手帳を、切符の横から取り上げ、自分の旅行バッグのすぐ取り出せる所へ入れている一場面。
+4. 小さな紙の橋の試作品が机の片隅で折れているが、作り手が折れた箇所を図に写し、同じ失敗を防ぐ補強を施した次の橋をその隣に組み立てている。ばねの部品は描かない。
+5. 昔の服装を整える場面の教材として、腰につける袴がきれいに畳まれ、一そろいずつ分けて二組並び、手がそれぞれを一つのまとまりとして数えている。武器は描かない。
+6. 架空の小売店の棚卸しをする人が、数か月上がり続けた売れ行きを示す線がしばらく水平となり、その後また上がり始める簡素な台帳のグラフを見ている。グラフには値や文字を入れない。
+7. 二つの大きな木製模型の部品を子どもの手が合わせて、一台の単純な動物の形が完全につながる直前を、組み目と二つの手が見える斜め前方から描く。
+8. 白いティッシュの上に、鼻をかんだときに出る小さく乾いた黄色がかったかけらが一つだけ置かれた、保健教材の控えめな静物イラスト。鼻の内部、出血、人物の顔は示さない。
+9. 架空の教会の礼拝堂で、聖霊降臨を記念する日の赤い布と小さな炎を表す一般的な装飾のある祭壇に、集まった礼拝者が静かに向かっている。
+10. 透明な安全窓がある試験プラントで、技術者が小型の実験容器と、受け皿・配管・大きめの攪拌槽が据えられた試験設備の両方を見比べている。実験器具と製造設備のつながりを一つの場面にする。
+11. 透明な脚付きのカクテル用グラス一つに、淡い桃色の飲み物と薄い白い泡が静かに乗った静物画を描く。横にレモンの薄切りとザクロの赤い粒を少量添える。
+12. アーケードの通りで、架空の無地の青い水筒の同じ図柄が、掲示板のポスター、バス停の広告面、店の外の小さな横断表示の三か所に繰り返される。商標や文字を入れず通りを一つの風景として見せる。
+13. 同じ色の無地の布の見本が二つある屋外の展示で、一方に太陽光が直接当たり、他方は日よけの影にあり、布のうち光にさらされた方の位置がはっきり分かる。写真の加工効果や人物の日光浴は描かない。
+14. 地域の人数の内訳を示す無地の教育展示で、子ども、中年の大人、高齢の大人を表す素朴な人型を、それぞれ別の高さの列に同じ大きさで並べる。展示を見ている人が列の長さを見比べる。
+15. 非常に大きな複数のパラボラアンテナと制御棟が並ぶ架空の研究施設で、手前にスケール比較できる研究員と小型の点検車がいて、大規模な共同研究設備の全景を見渡せる。
+16. 外装の簡素な歴史上のヨーロッパ風の架空の大修道院で、教会堂の周囲に回廊と居住棟が続き、回廊に集まった修道士たちが共同体の長から話を聞いている。
+",data/batches/2026-12-29-fixed-cursor-14/crop-evidence.json,AI生成イラスト
+86884,だいしゅうどういん,大修道院,大修道院長が管理する修道院。,next1248-fixed-order-word-86884.png,外装の簡素な歴史上のヨーロッパ風の架空の大修道院で、教会堂の周囲に回廊と居住棟が続き、回廊に集まった修道士たちが共同体の長から話を聞いている。,sheets/fixed-cursor-cd6dae42-14.png,16,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 立ち入れない建物の通路に低い柵と文字のない丸い赤い進入禁止の標識が置かれ、近づいた二人が手前で止まって別の通路を選ぶ様子を描く。
+2. 画面に描かれた架空の山道を見ていた子どもが、同じような山のふもとの本物の石や草に実際に触れている。手にした端末の小さな画面と、目の前の生きた草や石の違いが見える。
+3. 旅の荷造りをしている人がいつも使っている角の擦れた小さな無地の手帳を、切符の横から取り上げ、自分の旅行バッグのすぐ取り出せる所へ入れている一場面。
+4. 小さな紙の橋の試作品が机の片隅で折れているが、作り手が折れた箇所を図に写し、同じ失敗を防ぐ補強を施した次の橋をその隣に組み立てている。ばねの部品は描かない。
+5. 昔の服装を整える場面の教材として、腰につける袴がきれいに畳まれ、一そろいずつ分けて二組並び、手がそれぞれを一つのまとまりとして数えている。武器は描かない。
+6. 架空の小売店の棚卸しをする人が、数か月上がり続けた売れ行きを示す線がしばらく水平となり、その後また上がり始める簡素な台帳のグラフを見ている。グラフには値や文字を入れない。
+7. 二つの大きな木製模型の部品を子どもの手が合わせて、一台の単純な動物の形が完全につながる直前を、組み目と二つの手が見える斜め前方から描く。
+8. 白いティッシュの上に、鼻をかんだときに出る小さく乾いた黄色がかったかけらが一つだけ置かれた、保健教材の控えめな静物イラスト。鼻の内部、出血、人物の顔は示さない。
+9. 架空の教会の礼拝堂で、聖霊降臨を記念する日の赤い布と小さな炎を表す一般的な装飾のある祭壇に、集まった礼拝者が静かに向かっている。
+10. 透明な安全窓がある試験プラントで、技術者が小型の実験容器と、受け皿・配管・大きめの攪拌槽が据えられた試験設備の両方を見比べている。実験器具と製造設備のつながりを一つの場面にする。
+11. 透明な脚付きのカクテル用グラス一つに、淡い桃色の飲み物と薄い白い泡が静かに乗った静物画を描く。横にレモンの薄切りとザクロの赤い粒を少量添える。
+12. アーケードの通りで、架空の無地の青い水筒の同じ図柄が、掲示板のポスター、バス停の広告面、店の外の小さな横断表示の三か所に繰り返される。商標や文字を入れず通りを一つの風景として見せる。
+13. 同じ色の無地の布の見本が二つある屋外の展示で、一方に太陽光が直接当たり、他方は日よけの影にあり、布のうち光にさらされた方の位置がはっきり分かる。写真の加工効果や人物の日光浴は描かない。
+14. 地域の人数の内訳を示す無地の教育展示で、子ども、中年の大人、高齢の大人を表す素朴な人型を、それぞれ別の高さの列に同じ大きさで並べる。展示を見ている人が列の長さを見比べる。
+15. 非常に大きな複数のパラボラアンテナと制御棟が並ぶ架空の研究施設で、手前にスケール比較できる研究員と小型の点検車がいて、大規模な共同研究設備の全景を見渡せる。
+16. 外装の簡素な歴史上のヨーロッパ風の架空の大修道院で、教会堂の周囲に回廊と居住棟が続き、回廊に集まった修道士たちが共同体の長から話を聞いている。
+",data/batches/2026-12-29-fixed-cursor-14/crop-evidence.json,AI生成イラスト

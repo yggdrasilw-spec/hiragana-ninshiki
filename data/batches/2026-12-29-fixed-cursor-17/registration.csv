@@ -1,0 +1,575 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+17744,みんぶしょう,民部省,律令制で戸籍・租税・田地などを担当した役所。,next1248-ordinary17-word-17744.png,奈良時代の律令国家を説明する架空の役所の一室。人物の似顔絵を描かず、和紙の戸籍や土地の記録を筆で確認する役人たちと、租を納める穀物の束を同じ室内に描く。現代の地図、官庁名の看板、読める史料の複写は出さない。,sheets/fixed-cursor-dd4a451f-17.png,1,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 奈良時代の律令国家を説明する架空の役所の一室。人物の似顔絵を描かず、和紙の戸籍や土地の記録を筆で確認する役人たちと、租を納める穀物の束を同じ室内に描く。現代の地図、官庁名の看板、読める史料の複写は出さない。
+2. 同じ透明な色の溶液が入った横長のくさび形のガラス容器に、同じ白色光を横から当てる。液体を短い距離だけ通る薄い端と長い距離を通る厚い端で、見える色が異なることを一つの実験展示として示す。二つの液を混ぜる描写はない。
+3. 十九世紀の写真版画のしくみを説明する静物。黒い膜を塗った無地のガラスの片側に、膜を引っかいて透明になった単純な枝葉の線がある。すぐ横の感光紙にその同じ線が写った見本を置き、ガラスと紙を並べて観察できるようにする。
+4. 小さな理科の模型で、白色光がプリズムを通った後、色が帯のように分かれる。薄い板の小さな開口は帯の緑色の部分だけにあり、その先に一本の緑色の光だけが出る。
+5. 平安時代の架空の田地の縁で、有力な農民が水田を耕す人々の作業を見渡し、租税として役所へ納めるために集めた稲束を、無文字の帳面と照合している様子。身分を示す豪華な武具や建物は不要。
+6. 北宋の架空の町の役所の前を一続きで描く。手前で住民が役務の代わりに銭を納め、隣では役所の担当者が雇った作業者へ支払い、奥にはその作業者が担当する公共の仕事の場所が見える。肖像、文字、税額は描かない。
+7. 小さな地球と、それを包む大きな透明の天球の模型を斜めから見る。地球の北極・南極を結ぶ軸を細く示し、その軸に直交し、地球の赤道面を外へ延ばした大きな一周の線を透明球の表面にだけ太く描く。
+8. 透明な模型の槽を薄い一枚の膜で左右に分け、小さな粒は膜を通って両側にある一方、大きなコロイド粒子は片側に残るしくみを、一枚の単純な教材画として見せる。膜を通る方向の小さい矢印は小粒だけに添える。
+9. 上から見た一つのだ円の軌道に小さな天体を一つ置く。中心天体はだ円の真ん中ではなく焦点の一つに置き、小さい天体はそこから最も遠い側の軌道上の端に置く。中心天体からその端までの距離の線を一つだけ強調する。
+10. 水の丸い分子が互いにつながってできた、透けて見えるかご状の模型を大きく描く。その網の内側に、別の色と形の小さなメタン分子の模型が一つ納まっている。模型の周囲には同じ構造を控えめに数個置く。
+11. 透明な一枚の細胞膜の模型を大きく見せ、膜を横切って埋まっているたんぱく質の外側だけに小さな物質がぴたりとはまる。膜の内側には、その合図が伝わったことを示す小さな光の印を描く。
+12. 丸い頭をもち尾が向かい合う二層の細胞膜を横からの模型にする。その二層を貫通する一つのたんぱく質の通り穴を通って、水を表す小さな滴が一列で行き来している。通り穴のそばの別の形の粒は膜の同じ側に残す。
+13. 架空の標本台に、立方体の金色の黄鉄鉱の参考見本と、その立方体の外形を残して中身が褐色の別の鉱物に入れ替わった仮晶の断面模型を並べる。外形の同じ角と、中の色の違いを大きく示す。
+14. 装置の外側を透かして見せた一般的な薄膜形成の教材イラスト。真空容器の中で、板状の金属標的へ向かう粒子と、その板から離れて反対側の基板へ飛ぶ別の色の粒子を見せ、基板に薄い層が重なる。
+15. 単純な酵素の模型のくぼみを大きく描き、そのくぼみにはまろうとする小さな一個の分子模型だけに視線が集まる構図。酵素と小分子は色も形も違い、触れる面が分かるようにする。
+16. 同じ透明な受け皿の中に、色の異なる大小二粒が結び付いた模型を同じ形・同じ組み合わせで多数並べる。隣の参考皿では、形の異なる組み合わせが混在する様子を小さく示す。
+",data/batches/2026-12-29-fixed-cursor-17/crop-evidence.json,AI生成イラスト
+23657,だいくろまてぃずむ,ダイクロマティズム,ダイクロマティズムあるいはポリクロマティズムとは物体や溶液の色相が色素の濃度や物体・溶液の厚さに依存して変化する現象である。,next1248-ordinary17-word-23657.png,同じ透明な色の溶液が入った横長のくさび形のガラス容器に、同じ白色光を横から当てる。液体を短い距離だけ通る薄い端と長い距離を通る厚い端で、見える色が異なることを一つの実験展示として示す。二つの液を混ぜる描写はない。,sheets/fixed-cursor-dd4a451f-17.png,2,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 奈良時代の律令国家を説明する架空の役所の一室。人物の似顔絵を描かず、和紙の戸籍や土地の記録を筆で確認する役人たちと、租を納める穀物の束を同じ室内に描く。現代の地図、官庁名の看板、読める史料の複写は出さない。
+2. 同じ透明な色の溶液が入った横長のくさび形のガラス容器に、同じ白色光を横から当てる。液体を短い距離だけ通る薄い端と長い距離を通る厚い端で、見える色が異なることを一つの実験展示として示す。二つの液を混ぜる描写はない。
+3. 十九世紀の写真版画のしくみを説明する静物。黒い膜を塗った無地のガラスの片側に、膜を引っかいて透明になった単純な枝葉の線がある。すぐ横の感光紙にその同じ線が写った見本を置き、ガラスと紙を並べて観察できるようにする。
+4. 小さな理科の模型で、白色光がプリズムを通った後、色が帯のように分かれる。薄い板の小さな開口は帯の緑色の部分だけにあり、その先に一本の緑色の光だけが出る。
+5. 平安時代の架空の田地の縁で、有力な農民が水田を耕す人々の作業を見渡し、租税として役所へ納めるために集めた稲束を、無文字の帳面と照合している様子。身分を示す豪華な武具や建物は不要。
+6. 北宋の架空の町の役所の前を一続きで描く。手前で住民が役務の代わりに銭を納め、隣では役所の担当者が雇った作業者へ支払い、奥にはその作業者が担当する公共の仕事の場所が見える。肖像、文字、税額は描かない。
+7. 小さな地球と、それを包む大きな透明の天球の模型を斜めから見る。地球の北極・南極を結ぶ軸を細く示し、その軸に直交し、地球の赤道面を外へ延ばした大きな一周の線を透明球の表面にだけ太く描く。
+8. 透明な模型の槽を薄い一枚の膜で左右に分け、小さな粒は膜を通って両側にある一方、大きなコロイド粒子は片側に残るしくみを、一枚の単純な教材画として見せる。膜を通る方向の小さい矢印は小粒だけに添える。
+9. 上から見た一つのだ円の軌道に小さな天体を一つ置く。中心天体はだ円の真ん中ではなく焦点の一つに置き、小さい天体はそこから最も遠い側の軌道上の端に置く。中心天体からその端までの距離の線を一つだけ強調する。
+10. 水の丸い分子が互いにつながってできた、透けて見えるかご状の模型を大きく描く。その網の内側に、別の色と形の小さなメタン分子の模型が一つ納まっている。模型の周囲には同じ構造を控えめに数個置く。
+11. 透明な一枚の細胞膜の模型を大きく見せ、膜を横切って埋まっているたんぱく質の外側だけに小さな物質がぴたりとはまる。膜の内側には、その合図が伝わったことを示す小さな光の印を描く。
+12. 丸い頭をもち尾が向かい合う二層の細胞膜を横からの模型にする。その二層を貫通する一つのたんぱく質の通り穴を通って、水を表す小さな滴が一列で行き来している。通り穴のそばの別の形の粒は膜の同じ側に残す。
+13. 架空の標本台に、立方体の金色の黄鉄鉱の参考見本と、その立方体の外形を残して中身が褐色の別の鉱物に入れ替わった仮晶の断面模型を並べる。外形の同じ角と、中の色の違いを大きく示す。
+14. 装置の外側を透かして見せた一般的な薄膜形成の教材イラスト。真空容器の中で、板状の金属標的へ向かう粒子と、その板から離れて反対側の基板へ飛ぶ別の色の粒子を見せ、基板に薄い層が重なる。
+15. 単純な酵素の模型のくぼみを大きく描き、そのくぼみにはまろうとする小さな一個の分子模型だけに視線が集まる構図。酵素と小分子は色も形も違い、触れる面が分かるようにする。
+16. 同じ透明な受け皿の中に、色の異なる大小二粒が結び付いた模型を同じ形・同じ組み合わせで多数並べる。隣の参考皿では、形の異なる組み合わせが混在する様子を小さく示す。
+",data/batches/2026-12-29-fixed-cursor-17/crop-evidence.json,AI生成イラスト
+23695,くりしぇゔぇーる,クリシェ・ヴェール,写真技術の創成期の19世紀に発明された印刷技術の一つで、写真と版画の結合した技術である。,next1248-ordinary17-word-23695.png,十九世紀の写真版画のしくみを説明する静物。黒い膜を塗った無地のガラスの片側に、膜を引っかいて透明になった単純な枝葉の線がある。すぐ横の感光紙にその同じ線が写った見本を置き、ガラスと紙を並べて観察できるようにする。,sheets/fixed-cursor-dd4a451f-17.png,3,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 奈良時代の律令国家を説明する架空の役所の一室。人物の似顔絵を描かず、和紙の戸籍や土地の記録を筆で確認する役人たちと、租を納める穀物の束を同じ室内に描く。現代の地図、官庁名の看板、読める史料の複写は出さない。
+2. 同じ透明な色の溶液が入った横長のくさび形のガラス容器に、同じ白色光を横から当てる。液体を短い距離だけ通る薄い端と長い距離を通る厚い端で、見える色が異なることを一つの実験展示として示す。二つの液を混ぜる描写はない。
+3. 十九世紀の写真版画のしくみを説明する静物。黒い膜を塗った無地のガラスの片側に、膜を引っかいて透明になった単純な枝葉の線がある。すぐ横の感光紙にその同じ線が写った見本を置き、ガラスと紙を並べて観察できるようにする。
+4. 小さな理科の模型で、白色光がプリズムを通った後、色が帯のように分かれる。薄い板の小さな開口は帯の緑色の部分だけにあり、その先に一本の緑色の光だけが出る。
+5. 平安時代の架空の田地の縁で、有力な農民が水田を耕す人々の作業を見渡し、租税として役所へ納めるために集めた稲束を、無文字の帳面と照合している様子。身分を示す豪華な武具や建物は不要。
+6. 北宋の架空の町の役所の前を一続きで描く。手前で住民が役務の代わりに銭を納め、隣では役所の担当者が雇った作業者へ支払い、奥にはその作業者が担当する公共の仕事の場所が見える。肖像、文字、税額は描かない。
+7. 小さな地球と、それを包む大きな透明の天球の模型を斜めから見る。地球の北極・南極を結ぶ軸を細く示し、その軸に直交し、地球の赤道面を外へ延ばした大きな一周の線を透明球の表面にだけ太く描く。
+8. 透明な模型の槽を薄い一枚の膜で左右に分け、小さな粒は膜を通って両側にある一方、大きなコロイド粒子は片側に残るしくみを、一枚の単純な教材画として見せる。膜を通る方向の小さい矢印は小粒だけに添える。
+9. 上から見た一つのだ円の軌道に小さな天体を一つ置く。中心天体はだ円の真ん中ではなく焦点の一つに置き、小さい天体はそこから最も遠い側の軌道上の端に置く。中心天体からその端までの距離の線を一つだけ強調する。
+10. 水の丸い分子が互いにつながってできた、透けて見えるかご状の模型を大きく描く。その網の内側に、別の色と形の小さなメタン分子の模型が一つ納まっている。模型の周囲には同じ構造を控えめに数個置く。
+11. 透明な一枚の細胞膜の模型を大きく見せ、膜を横切って埋まっているたんぱく質の外側だけに小さな物質がぴたりとはまる。膜の内側には、その合図が伝わったことを示す小さな光の印を描く。
+12. 丸い頭をもち尾が向かい合う二層の細胞膜を横からの模型にする。その二層を貫通する一つのたんぱく質の通り穴を通って、水を表す小さな滴が一列で行き来している。通り穴のそばの別の形の粒は膜の同じ側に残す。
+13. 架空の標本台に、立方体の金色の黄鉄鉱の参考見本と、その立方体の外形を残して中身が褐色の別の鉱物に入れ替わった仮晶の断面模型を並べる。外形の同じ角と、中の色の違いを大きく示す。
+14. 装置の外側を透かして見せた一般的な薄膜形成の教材イラスト。真空容器の中で、板状の金属標的へ向かう粒子と、その板から離れて反対側の基板へ飛ぶ別の色の粒子を見せ、基板に薄い層が重なる。
+15. 単純な酵素の模型のくぼみを大きく描き、そのくぼみにはまろうとする小さな一個の分子模型だけに視線が集まる構図。酵素と小分子は色も形も違い、触れる面が分かるようにする。
+16. 同じ透明な受け皿の中に、色の異なる大小二粒が結び付いた模型を同じ形・同じ組み合わせで多数並べる。隣の参考皿では、形の異なる組み合わせが混在する様子を小さく示す。
+",data/batches/2026-12-29-fixed-cursor-17/crop-evidence.json,AI生成イラスト
+23806,すぺくとるしょく,スペクトル色,可視光のスペクトルの中に見られる単一の波長を持つ単色光の色である。,next1248-ordinary17-word-23806.png,小さな理科の模型で、白色光がプリズムを通った後、色が帯のように分かれる。薄い板の小さな開口は帯の緑色の部分だけにあり、その先に一本の緑色の光だけが出る。,sheets/fixed-cursor-dd4a451f-17.png,4,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 奈良時代の律令国家を説明する架空の役所の一室。人物の似顔絵を描かず、和紙の戸籍や土地の記録を筆で確認する役人たちと、租を納める穀物の束を同じ室内に描く。現代の地図、官庁名の看板、読める史料の複写は出さない。
+2. 同じ透明な色の溶液が入った横長のくさび形のガラス容器に、同じ白色光を横から当てる。液体を短い距離だけ通る薄い端と長い距離を通る厚い端で、見える色が異なることを一つの実験展示として示す。二つの液を混ぜる描写はない。
+3. 十九世紀の写真版画のしくみを説明する静物。黒い膜を塗った無地のガラスの片側に、膜を引っかいて透明になった単純な枝葉の線がある。すぐ横の感光紙にその同じ線が写った見本を置き、ガラスと紙を並べて観察できるようにする。
+4. 小さな理科の模型で、白色光がプリズムを通った後、色が帯のように分かれる。薄い板の小さな開口は帯の緑色の部分だけにあり、その先に一本の緑色の光だけが出る。
+5. 平安時代の架空の田地の縁で、有力な農民が水田を耕す人々の作業を見渡し、租税として役所へ納めるために集めた稲束を、無文字の帳面と照合している様子。身分を示す豪華な武具や建物は不要。
+6. 北宋の架空の町の役所の前を一続きで描く。手前で住民が役務の代わりに銭を納め、隣では役所の担当者が雇った作業者へ支払い、奥にはその作業者が担当する公共の仕事の場所が見える。肖像、文字、税額は描かない。
+7. 小さな地球と、それを包む大きな透明の天球の模型を斜めから見る。地球の北極・南極を結ぶ軸を細く示し、その軸に直交し、地球の赤道面を外へ延ばした大きな一周の線を透明球の表面にだけ太く描く。
+8. 透明な模型の槽を薄い一枚の膜で左右に分け、小さな粒は膜を通って両側にある一方、大きなコロイド粒子は片側に残るしくみを、一枚の単純な教材画として見せる。膜を通る方向の小さい矢印は小粒だけに添える。
+9. 上から見た一つのだ円の軌道に小さな天体を一つ置く。中心天体はだ円の真ん中ではなく焦点の一つに置き、小さい天体はそこから最も遠い側の軌道上の端に置く。中心天体からその端までの距離の線を一つだけ強調する。
+10. 水の丸い分子が互いにつながってできた、透けて見えるかご状の模型を大きく描く。その網の内側に、別の色と形の小さなメタン分子の模型が一つ納まっている。模型の周囲には同じ構造を控えめに数個置く。
+11. 透明な一枚の細胞膜の模型を大きく見せ、膜を横切って埋まっているたんぱく質の外側だけに小さな物質がぴたりとはまる。膜の内側には、その合図が伝わったことを示す小さな光の印を描く。
+12. 丸い頭をもち尾が向かい合う二層の細胞膜を横からの模型にする。その二層を貫通する一つのたんぱく質の通り穴を通って、水を表す小さな滴が一列で行き来している。通り穴のそばの別の形の粒は膜の同じ側に残す。
+13. 架空の標本台に、立方体の金色の黄鉄鉱の参考見本と、その立方体の外形を残して中身が褐色の別の鉱物に入れ替わった仮晶の断面模型を並べる。外形の同じ角と、中の色の違いを大きく示す。
+14. 装置の外側を透かして見せた一般的な薄膜形成の教材イラスト。真空容器の中で、板状の金属標的へ向かう粒子と、その板から離れて反対側の基板へ飛ぶ別の色の粒子を見せ、基板に薄い層が重なる。
+15. 単純な酵素の模型のくぼみを大きく描き、そのくぼみにはまろうとする小さな一個の分子模型だけに視線が集まる構図。酵素と小分子は色も形も違い、触れる面が分かるようにする。
+16. 同じ透明な受け皿の中に、色の異なる大小二粒が結び付いた模型を同じ形・同じ組み合わせで多数並べる。隣の参考皿では、形の異なる組み合わせが混在する様子を小さく示す。
+",data/batches/2026-12-29-fixed-cursor-17/crop-evidence.json,AI生成イラスト
+25454,ふみょう,負名,平安時代に名田の経営と租税納入を請け負った有力農民。,next1248-ordinary17-word-25454.png,平安時代の架空の田地の縁で、有力な農民が水田を耕す人々の作業を見渡し、租税として役所へ納めるために集めた稲束を、無文字の帳面と照合している様子。身分を示す豪華な武具や建物は不要。,sheets/fixed-cursor-dd4a451f-17.png,5,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 奈良時代の律令国家を説明する架空の役所の一室。人物の似顔絵を描かず、和紙の戸籍や土地の記録を筆で確認する役人たちと、租を納める穀物の束を同じ室内に描く。現代の地図、官庁名の看板、読める史料の複写は出さない。
+2. 同じ透明な色の溶液が入った横長のくさび形のガラス容器に、同じ白色光を横から当てる。液体を短い距離だけ通る薄い端と長い距離を通る厚い端で、見える色が異なることを一つの実験展示として示す。二つの液を混ぜる描写はない。
+3. 十九世紀の写真版画のしくみを説明する静物。黒い膜を塗った無地のガラスの片側に、膜を引っかいて透明になった単純な枝葉の線がある。すぐ横の感光紙にその同じ線が写った見本を置き、ガラスと紙を並べて観察できるようにする。
+4. 小さな理科の模型で、白色光がプリズムを通った後、色が帯のように分かれる。薄い板の小さな開口は帯の緑色の部分だけにあり、その先に一本の緑色の光だけが出る。
+5. 平安時代の架空の田地の縁で、有力な農民が水田を耕す人々の作業を見渡し、租税として役所へ納めるために集めた稲束を、無文字の帳面と照合している様子。身分を示す豪華な武具や建物は不要。
+6. 北宋の架空の町の役所の前を一続きで描く。手前で住民が役務の代わりに銭を納め、隣では役所の担当者が雇った作業者へ支払い、奥にはその作業者が担当する公共の仕事の場所が見える。肖像、文字、税額は描かない。
+7. 小さな地球と、それを包む大きな透明の天球の模型を斜めから見る。地球の北極・南極を結ぶ軸を細く示し、その軸に直交し、地球の赤道面を外へ延ばした大きな一周の線を透明球の表面にだけ太く描く。
+8. 透明な模型の槽を薄い一枚の膜で左右に分け、小さな粒は膜を通って両側にある一方、大きなコロイド粒子は片側に残るしくみを、一枚の単純な教材画として見せる。膜を通る方向の小さい矢印は小粒だけに添える。
+9. 上から見た一つのだ円の軌道に小さな天体を一つ置く。中心天体はだ円の真ん中ではなく焦点の一つに置き、小さい天体はそこから最も遠い側の軌道上の端に置く。中心天体からその端までの距離の線を一つだけ強調する。
+10. 水の丸い分子が互いにつながってできた、透けて見えるかご状の模型を大きく描く。その網の内側に、別の色と形の小さなメタン分子の模型が一つ納まっている。模型の周囲には同じ構造を控えめに数個置く。
+11. 透明な一枚の細胞膜の模型を大きく見せ、膜を横切って埋まっているたんぱく質の外側だけに小さな物質がぴたりとはまる。膜の内側には、その合図が伝わったことを示す小さな光の印を描く。
+12. 丸い頭をもち尾が向かい合う二層の細胞膜を横からの模型にする。その二層を貫通する一つのたんぱく質の通り穴を通って、水を表す小さな滴が一列で行き来している。通り穴のそばの別の形の粒は膜の同じ側に残す。
+13. 架空の標本台に、立方体の金色の黄鉄鉱の参考見本と、その立方体の外形を残して中身が褐色の別の鉱物に入れ替わった仮晶の断面模型を並べる。外形の同じ角と、中の色の違いを大きく示す。
+14. 装置の外側を透かして見せた一般的な薄膜形成の教材イラスト。真空容器の中で、板状の金属標的へ向かう粒子と、その板から離れて反対側の基板へ飛ぶ別の色の粒子を見せ、基板に薄い層が重なる。
+15. 単純な酵素の模型のくぼみを大きく描き、そのくぼみにはまろうとする小さな一個の分子模型だけに視線が集まる構図。酵素と小分子は色も形も違い、触れる面が分かるようにする。
+16. 同じ透明な受け皿の中に、色の異なる大小二粒が結び付いた模型を同じ形・同じ組み合わせで多数並べる。隣の参考皿では、形の異なる組み合わせが混在する様子を小さく示す。
+",data/batches/2026-12-29-fixed-cursor-17/crop-evidence.json,AI生成イラスト
+25811,ぼえきほう,募役法,王安石の新法の一つで徭役の代わりに銭を徴収し人を雇った政策。,next1248-ordinary17-word-25811.png,北宋の架空の町の役所の前を一続きで描く。手前で住民が役務の代わりに銭を納め、隣では役所の担当者が雇った作業者へ支払い、奥にはその作業者が担当する公共の仕事の場所が見える。肖像、文字、税額は描かない。,sheets/fixed-cursor-dd4a451f-17.png,6,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 奈良時代の律令国家を説明する架空の役所の一室。人物の似顔絵を描かず、和紙の戸籍や土地の記録を筆で確認する役人たちと、租を納める穀物の束を同じ室内に描く。現代の地図、官庁名の看板、読める史料の複写は出さない。
+2. 同じ透明な色の溶液が入った横長のくさび形のガラス容器に、同じ白色光を横から当てる。液体を短い距離だけ通る薄い端と長い距離を通る厚い端で、見える色が異なることを一つの実験展示として示す。二つの液を混ぜる描写はない。
+3. 十九世紀の写真版画のしくみを説明する静物。黒い膜を塗った無地のガラスの片側に、膜を引っかいて透明になった単純な枝葉の線がある。すぐ横の感光紙にその同じ線が写った見本を置き、ガラスと紙を並べて観察できるようにする。
+4. 小さな理科の模型で、白色光がプリズムを通った後、色が帯のように分かれる。薄い板の小さな開口は帯の緑色の部分だけにあり、その先に一本の緑色の光だけが出る。
+5. 平安時代の架空の田地の縁で、有力な農民が水田を耕す人々の作業を見渡し、租税として役所へ納めるために集めた稲束を、無文字の帳面と照合している様子。身分を示す豪華な武具や建物は不要。
+6. 北宋の架空の町の役所の前を一続きで描く。手前で住民が役務の代わりに銭を納め、隣では役所の担当者が雇った作業者へ支払い、奥にはその作業者が担当する公共の仕事の場所が見える。肖像、文字、税額は描かない。
+7. 小さな地球と、それを包む大きな透明の天球の模型を斜めから見る。地球の北極・南極を結ぶ軸を細く示し、その軸に直交し、地球の赤道面を外へ延ばした大きな一周の線を透明球の表面にだけ太く描く。
+8. 透明な模型の槽を薄い一枚の膜で左右に分け、小さな粒は膜を通って両側にある一方、大きなコロイド粒子は片側に残るしくみを、一枚の単純な教材画として見せる。膜を通る方向の小さい矢印は小粒だけに添える。
+9. 上から見た一つのだ円の軌道に小さな天体を一つ置く。中心天体はだ円の真ん中ではなく焦点の一つに置き、小さい天体はそこから最も遠い側の軌道上の端に置く。中心天体からその端までの距離の線を一つだけ強調する。
+10. 水の丸い分子が互いにつながってできた、透けて見えるかご状の模型を大きく描く。その網の内側に、別の色と形の小さなメタン分子の模型が一つ納まっている。模型の周囲には同じ構造を控えめに数個置く。
+11. 透明な一枚の細胞膜の模型を大きく見せ、膜を横切って埋まっているたんぱく質の外側だけに小さな物質がぴたりとはまる。膜の内側には、その合図が伝わったことを示す小さな光の印を描く。
+12. 丸い頭をもち尾が向かい合う二層の細胞膜を横からの模型にする。その二層を貫通する一つのたんぱく質の通り穴を通って、水を表す小さな滴が一列で行き来している。通り穴のそばの別の形の粒は膜の同じ側に残す。
+13. 架空の標本台に、立方体の金色の黄鉄鉱の参考見本と、その立方体の外形を残して中身が褐色の別の鉱物に入れ替わった仮晶の断面模型を並べる。外形の同じ角と、中の色の違いを大きく示す。
+14. 装置の外側を透かして見せた一般的な薄膜形成の教材イラスト。真空容器の中で、板状の金属標的へ向かう粒子と、その板から離れて反対側の基板へ飛ぶ別の色の粒子を見せ、基板に薄い層が重なる。
+15. 単純な酵素の模型のくぼみを大きく描き、そのくぼみにはまろうとする小さな一個の分子模型だけに視線が集まる構図。酵素と小分子は色も形も違い、触れる面が分かるようにする。
+16. 同じ透明な受け皿の中に、色の異なる大小二粒が結び付いた模型を同じ形・同じ組み合わせで多数並べる。隣の参考皿では、形の異なる組み合わせが混在する様子を小さく示す。
+",data/batches/2026-12-29-fixed-cursor-17/crop-evidence.json,AI生成イラスト
+34156,せきどう,赤道,天の北極と天の南極の中間にあたる地点を結ぶ線。天の赤道。,next1248-ordinary17-word-34156.png,小さな地球と、それを包む大きな透明の天球の模型を斜めから見る。地球の北極・南極を結ぶ軸を細く示し、その軸に直交し、地球の赤道面を外へ延ばした大きな一周の線を透明球の表面にだけ太く描く。,sheets/fixed-cursor-dd4a451f-17.png,7,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 奈良時代の律令国家を説明する架空の役所の一室。人物の似顔絵を描かず、和紙の戸籍や土地の記録を筆で確認する役人たちと、租を納める穀物の束を同じ室内に描く。現代の地図、官庁名の看板、読める史料の複写は出さない。
+2. 同じ透明な色の溶液が入った横長のくさび形のガラス容器に、同じ白色光を横から当てる。液体を短い距離だけ通る薄い端と長い距離を通る厚い端で、見える色が異なることを一つの実験展示として示す。二つの液を混ぜる描写はない。
+3. 十九世紀の写真版画のしくみを説明する静物。黒い膜を塗った無地のガラスの片側に、膜を引っかいて透明になった単純な枝葉の線がある。すぐ横の感光紙にその同じ線が写った見本を置き、ガラスと紙を並べて観察できるようにする。
+4. 小さな理科の模型で、白色光がプリズムを通った後、色が帯のように分かれる。薄い板の小さな開口は帯の緑色の部分だけにあり、その先に一本の緑色の光だけが出る。
+5. 平安時代の架空の田地の縁で、有力な農民が水田を耕す人々の作業を見渡し、租税として役所へ納めるために集めた稲束を、無文字の帳面と照合している様子。身分を示す豪華な武具や建物は不要。
+6. 北宋の架空の町の役所の前を一続きで描く。手前で住民が役務の代わりに銭を納め、隣では役所の担当者が雇った作業者へ支払い、奥にはその作業者が担当する公共の仕事の場所が見える。肖像、文字、税額は描かない。
+7. 小さな地球と、それを包む大きな透明の天球の模型を斜めから見る。地球の北極・南極を結ぶ軸を細く示し、その軸に直交し、地球の赤道面を外へ延ばした大きな一周の線を透明球の表面にだけ太く描く。
+8. 透明な模型の槽を薄い一枚の膜で左右に分け、小さな粒は膜を通って両側にある一方、大きなコロイド粒子は片側に残るしくみを、一枚の単純な教材画として見せる。膜を通る方向の小さい矢印は小粒だけに添える。
+9. 上から見た一つのだ円の軌道に小さな天体を一つ置く。中心天体はだ円の真ん中ではなく焦点の一つに置き、小さい天体はそこから最も遠い側の軌道上の端に置く。中心天体からその端までの距離の線を一つだけ強調する。
+10. 水の丸い分子が互いにつながってできた、透けて見えるかご状の模型を大きく描く。その網の内側に、別の色と形の小さなメタン分子の模型が一つ納まっている。模型の周囲には同じ構造を控えめに数個置く。
+11. 透明な一枚の細胞膜の模型を大きく見せ、膜を横切って埋まっているたんぱく質の外側だけに小さな物質がぴたりとはまる。膜の内側には、その合図が伝わったことを示す小さな光の印を描く。
+12. 丸い頭をもち尾が向かい合う二層の細胞膜を横からの模型にする。その二層を貫通する一つのたんぱく質の通り穴を通って、水を表す小さな滴が一列で行き来している。通り穴のそばの別の形の粒は膜の同じ側に残す。
+13. 架空の標本台に、立方体の金色の黄鉄鉱の参考見本と、その立方体の外形を残して中身が褐色の別の鉱物に入れ替わった仮晶の断面模型を並べる。外形の同じ角と、中の色の違いを大きく示す。
+14. 装置の外側を透かして見せた一般的な薄膜形成の教材イラスト。真空容器の中で、板状の金属標的へ向かう粒子と、その板から離れて反対側の基板へ飛ぶ別の色の粒子を見せ、基板に薄い層が重なる。
+15. 単純な酵素の模型のくぼみを大きく描き、そのくぼみにはまろうとする小さな一個の分子模型だけに視線が集まる構図。酵素と小分子は色も形も違い、触れる面が分かるようにする。
+16. 同じ透明な受け皿の中に、色の異なる大小二粒が結び付いた模型を同じ形・同じ組み合わせで多数並べる。隣の参考皿では、形の異なる組み合わせが混在する様子を小さく示す。
+",data/batches/2026-12-29-fixed-cursor-17/crop-evidence.json,AI生成イラスト
+34545,とうせき,透析,分子、イオンは通すがコロイドの粒子を通さない膀胱膜などの半透膜によりコロイドの溶液を精製する方法。,next1248-ordinary17-word-34545.png,透明な模型の槽を薄い一枚の膜で左右に分け、小さな粒は膜を通って両側にある一方、大きなコロイド粒子は片側に残るしくみを、一枚の単純な教材画として見せる。膜を通る方向の小さい矢印は小粒だけに添える。,sheets/fixed-cursor-dd4a451f-17.png,8,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 奈良時代の律令国家を説明する架空の役所の一室。人物の似顔絵を描かず、和紙の戸籍や土地の記録を筆で確認する役人たちと、租を納める穀物の束を同じ室内に描く。現代の地図、官庁名の看板、読める史料の複写は出さない。
+2. 同じ透明な色の溶液が入った横長のくさび形のガラス容器に、同じ白色光を横から当てる。液体を短い距離だけ通る薄い端と長い距離を通る厚い端で、見える色が異なることを一つの実験展示として示す。二つの液を混ぜる描写はない。
+3. 十九世紀の写真版画のしくみを説明する静物。黒い膜を塗った無地のガラスの片側に、膜を引っかいて透明になった単純な枝葉の線がある。すぐ横の感光紙にその同じ線が写った見本を置き、ガラスと紙を並べて観察できるようにする。
+4. 小さな理科の模型で、白色光がプリズムを通った後、色が帯のように分かれる。薄い板の小さな開口は帯の緑色の部分だけにあり、その先に一本の緑色の光だけが出る。
+5. 平安時代の架空の田地の縁で、有力な農民が水田を耕す人々の作業を見渡し、租税として役所へ納めるために集めた稲束を、無文字の帳面と照合している様子。身分を示す豪華な武具や建物は不要。
+6. 北宋の架空の町の役所の前を一続きで描く。手前で住民が役務の代わりに銭を納め、隣では役所の担当者が雇った作業者へ支払い、奥にはその作業者が担当する公共の仕事の場所が見える。肖像、文字、税額は描かない。
+7. 小さな地球と、それを包む大きな透明の天球の模型を斜めから見る。地球の北極・南極を結ぶ軸を細く示し、その軸に直交し、地球の赤道面を外へ延ばした大きな一周の線を透明球の表面にだけ太く描く。
+8. 透明な模型の槽を薄い一枚の膜で左右に分け、小さな粒は膜を通って両側にある一方、大きなコロイド粒子は片側に残るしくみを、一枚の単純な教材画として見せる。膜を通る方向の小さい矢印は小粒だけに添える。
+9. 上から見た一つのだ円の軌道に小さな天体を一つ置く。中心天体はだ円の真ん中ではなく焦点の一つに置き、小さい天体はそこから最も遠い側の軌道上の端に置く。中心天体からその端までの距離の線を一つだけ強調する。
+10. 水の丸い分子が互いにつながってできた、透けて見えるかご状の模型を大きく描く。その網の内側に、別の色と形の小さなメタン分子の模型が一つ納まっている。模型の周囲には同じ構造を控えめに数個置く。
+11. 透明な一枚の細胞膜の模型を大きく見せ、膜を横切って埋まっているたんぱく質の外側だけに小さな物質がぴたりとはまる。膜の内側には、その合図が伝わったことを示す小さな光の印を描く。
+12. 丸い頭をもち尾が向かい合う二層の細胞膜を横からの模型にする。その二層を貫通する一つのたんぱく質の通り穴を通って、水を表す小さな滴が一列で行き来している。通り穴のそばの別の形の粒は膜の同じ側に残す。
+13. 架空の標本台に、立方体の金色の黄鉄鉱の参考見本と、その立方体の外形を残して中身が褐色の別の鉱物に入れ替わった仮晶の断面模型を並べる。外形の同じ角と、中の色の違いを大きく示す。
+14. 装置の外側を透かして見せた一般的な薄膜形成の教材イラスト。真空容器の中で、板状の金属標的へ向かう粒子と、その板から離れて反対側の基板へ飛ぶ別の色の粒子を見せ、基板に薄い層が重なる。
+15. 単純な酵素の模型のくぼみを大きく描き、そのくぼみにはまろうとする小さな一個の分子模型だけに視線が集まる構図。酵素と小分子は色も形も違い、触れる面が分かるようにする。
+16. 同じ透明な受け皿の中に、色の異なる大小二粒が結び付いた模型を同じ形・同じ組み合わせで多数並べる。隣の参考皿では、形の異なる組み合わせが混在する様子を小さく示す。
+",data/batches/2026-12-29-fixed-cursor-17/crop-evidence.json,AI生成イラスト
+35956,れせぷたー,レセプター,細胞や組織が化学物質や刺激を感じ取るたんぱく質。,next1248-ordinary17-word-35956.png,透明な一枚の細胞膜の模型を大きく見せ、膜を横切って埋まっているたんぱく質の外側だけに小さな物質がぴたりとはまる。膜の内側には、その合図が伝わったことを示す小さな光の印を描く。,sheets/fixed-cursor-dd4a451f-17.png,11,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 奈良時代の律令国家を説明する架空の役所の一室。人物の似顔絵を描かず、和紙の戸籍や土地の記録を筆で確認する役人たちと、租を納める穀物の束を同じ室内に描く。現代の地図、官庁名の看板、読める史料の複写は出さない。
+2. 同じ透明な色の溶液が入った横長のくさび形のガラス容器に、同じ白色光を横から当てる。液体を短い距離だけ通る薄い端と長い距離を通る厚い端で、見える色が異なることを一つの実験展示として示す。二つの液を混ぜる描写はない。
+3. 十九世紀の写真版画のしくみを説明する静物。黒い膜を塗った無地のガラスの片側に、膜を引っかいて透明になった単純な枝葉の線がある。すぐ横の感光紙にその同じ線が写った見本を置き、ガラスと紙を並べて観察できるようにする。
+4. 小さな理科の模型で、白色光がプリズムを通った後、色が帯のように分かれる。薄い板の小さな開口は帯の緑色の部分だけにあり、その先に一本の緑色の光だけが出る。
+5. 平安時代の架空の田地の縁で、有力な農民が水田を耕す人々の作業を見渡し、租税として役所へ納めるために集めた稲束を、無文字の帳面と照合している様子。身分を示す豪華な武具や建物は不要。
+6. 北宋の架空の町の役所の前を一続きで描く。手前で住民が役務の代わりに銭を納め、隣では役所の担当者が雇った作業者へ支払い、奥にはその作業者が担当する公共の仕事の場所が見える。肖像、文字、税額は描かない。
+7. 小さな地球と、それを包む大きな透明の天球の模型を斜めから見る。地球の北極・南極を結ぶ軸を細く示し、その軸に直交し、地球の赤道面を外へ延ばした大きな一周の線を透明球の表面にだけ太く描く。
+8. 透明な模型の槽を薄い一枚の膜で左右に分け、小さな粒は膜を通って両側にある一方、大きなコロイド粒子は片側に残るしくみを、一枚の単純な教材画として見せる。膜を通る方向の小さい矢印は小粒だけに添える。
+9. 上から見た一つのだ円の軌道に小さな天体を一つ置く。中心天体はだ円の真ん中ではなく焦点の一つに置き、小さい天体はそこから最も遠い側の軌道上の端に置く。中心天体からその端までの距離の線を一つだけ強調する。
+10. 水の丸い分子が互いにつながってできた、透けて見えるかご状の模型を大きく描く。その網の内側に、別の色と形の小さなメタン分子の模型が一つ納まっている。模型の周囲には同じ構造を控えめに数個置く。
+11. 透明な一枚の細胞膜の模型を大きく見せ、膜を横切って埋まっているたんぱく質の外側だけに小さな物質がぴたりとはまる。膜の内側には、その合図が伝わったことを示す小さな光の印を描く。
+12. 丸い頭をもち尾が向かい合う二層の細胞膜を横からの模型にする。その二層を貫通する一つのたんぱく質の通り穴を通って、水を表す小さな滴が一列で行き来している。通り穴のそばの別の形の粒は膜の同じ側に残す。
+13. 架空の標本台に、立方体の金色の黄鉄鉱の参考見本と、その立方体の外形を残して中身が褐色の別の鉱物に入れ替わった仮晶の断面模型を並べる。外形の同じ角と、中の色の違いを大きく示す。
+14. 装置の外側を透かして見せた一般的な薄膜形成の教材イラスト。真空容器の中で、板状の金属標的へ向かう粒子と、その板から離れて反対側の基板へ飛ぶ別の色の粒子を見せ、基板に薄い層が重なる。
+15. 単純な酵素の模型のくぼみを大きく描き、そのくぼみにはまろうとする小さな一個の分子模型だけに視線が集まる構図。酵素と小分子は色も形も違い、触れる面が分かるようにする。
+16. 同じ透明な受け皿の中に、色の異なる大小二粒が結び付いた模型を同じ形・同じ組み合わせで多数並べる。隣の参考皿では、形の異なる組み合わせが混在する様子を小さく示す。
+",data/batches/2026-12-29-fixed-cursor-17/crop-evidence.json,AI生成イラスト
+36029,あくあぽりん,アクアポリン,細胞膜にあって、水分子を通す蛋白質。,next1248-ordinary17-word-36029.png,丸い頭をもち尾が向かい合う二層の細胞膜を横からの模型にする。その二層を貫通する一つのたんぱく質の通り穴を通って、水を表す小さな滴が一列で行き来している。通り穴のそばの別の形の粒は膜の同じ側に残す。,sheets/fixed-cursor-dd4a451f-17.png,12,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 奈良時代の律令国家を説明する架空の役所の一室。人物の似顔絵を描かず、和紙の戸籍や土地の記録を筆で確認する役人たちと、租を納める穀物の束を同じ室内に描く。現代の地図、官庁名の看板、読める史料の複写は出さない。
+2. 同じ透明な色の溶液が入った横長のくさび形のガラス容器に、同じ白色光を横から当てる。液体を短い距離だけ通る薄い端と長い距離を通る厚い端で、見える色が異なることを一つの実験展示として示す。二つの液を混ぜる描写はない。
+3. 十九世紀の写真版画のしくみを説明する静物。黒い膜を塗った無地のガラスの片側に、膜を引っかいて透明になった単純な枝葉の線がある。すぐ横の感光紙にその同じ線が写った見本を置き、ガラスと紙を並べて観察できるようにする。
+4. 小さな理科の模型で、白色光がプリズムを通った後、色が帯のように分かれる。薄い板の小さな開口は帯の緑色の部分だけにあり、その先に一本の緑色の光だけが出る。
+5. 平安時代の架空の田地の縁で、有力な農民が水田を耕す人々の作業を見渡し、租税として役所へ納めるために集めた稲束を、無文字の帳面と照合している様子。身分を示す豪華な武具や建物は不要。
+6. 北宋の架空の町の役所の前を一続きで描く。手前で住民が役務の代わりに銭を納め、隣では役所の担当者が雇った作業者へ支払い、奥にはその作業者が担当する公共の仕事の場所が見える。肖像、文字、税額は描かない。
+7. 小さな地球と、それを包む大きな透明の天球の模型を斜めから見る。地球の北極・南極を結ぶ軸を細く示し、その軸に直交し、地球の赤道面を外へ延ばした大きな一周の線を透明球の表面にだけ太く描く。
+8. 透明な模型の槽を薄い一枚の膜で左右に分け、小さな粒は膜を通って両側にある一方、大きなコロイド粒子は片側に残るしくみを、一枚の単純な教材画として見せる。膜を通る方向の小さい矢印は小粒だけに添える。
+9. 上から見た一つのだ円の軌道に小さな天体を一つ置く。中心天体はだ円の真ん中ではなく焦点の一つに置き、小さい天体はそこから最も遠い側の軌道上の端に置く。中心天体からその端までの距離の線を一つだけ強調する。
+10. 水の丸い分子が互いにつながってできた、透けて見えるかご状の模型を大きく描く。その網の内側に、別の色と形の小さなメタン分子の模型が一つ納まっている。模型の周囲には同じ構造を控えめに数個置く。
+11. 透明な一枚の細胞膜の模型を大きく見せ、膜を横切って埋まっているたんぱく質の外側だけに小さな物質がぴたりとはまる。膜の内側には、その合図が伝わったことを示す小さな光の印を描く。
+12. 丸い頭をもち尾が向かい合う二層の細胞膜を横からの模型にする。その二層を貫通する一つのたんぱく質の通り穴を通って、水を表す小さな滴が一列で行き来している。通り穴のそばの別の形の粒は膜の同じ側に残す。
+13. 架空の標本台に、立方体の金色の黄鉄鉱の参考見本と、その立方体の外形を残して中身が褐色の別の鉱物に入れ替わった仮晶の断面模型を並べる。外形の同じ角と、中の色の違いを大きく示す。
+14. 装置の外側を透かして見せた一般的な薄膜形成の教材イラスト。真空容器の中で、板状の金属標的へ向かう粒子と、その板から離れて反対側の基板へ飛ぶ別の色の粒子を見せ、基板に薄い層が重なる。
+15. 単純な酵素の模型のくぼみを大きく描き、そのくぼみにはまろうとする小さな一個の分子模型だけに視線が集まる構図。酵素と小分子は色も形も違い、触れる面が分かるようにする。
+16. 同じ透明な受け皿の中に、色の異なる大小二粒が結び付いた模型を同じ形・同じ組み合わせで多数並べる。隣の参考皿では、形の異なる組み合わせが混在する様子を小さく示す。
+",data/batches/2026-12-29-fixed-cursor-17/crop-evidence.json,AI生成イラスト
+38368,かしょう,仮晶,鉱物が本来の結晶形を保ったまま中身が別の鉱物によって置き換えられることで、異常な結晶形となる現象。,next1248-ordinary17-word-38368.png,架空の標本台に、立方体の金色の黄鉄鉱の参考見本と、その立方体の外形を残して中身が褐色の別の鉱物に入れ替わった仮晶の断面模型を並べる。外形の同じ角と、中の色の違いを大きく示す。,sheets/fixed-cursor-dd4a451f-17.png,13,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 奈良時代の律令国家を説明する架空の役所の一室。人物の似顔絵を描かず、和紙の戸籍や土地の記録を筆で確認する役人たちと、租を納める穀物の束を同じ室内に描く。現代の地図、官庁名の看板、読める史料の複写は出さない。
+2. 同じ透明な色の溶液が入った横長のくさび形のガラス容器に、同じ白色光を横から当てる。液体を短い距離だけ通る薄い端と長い距離を通る厚い端で、見える色が異なることを一つの実験展示として示す。二つの液を混ぜる描写はない。
+3. 十九世紀の写真版画のしくみを説明する静物。黒い膜を塗った無地のガラスの片側に、膜を引っかいて透明になった単純な枝葉の線がある。すぐ横の感光紙にその同じ線が写った見本を置き、ガラスと紙を並べて観察できるようにする。
+4. 小さな理科の模型で、白色光がプリズムを通った後、色が帯のように分かれる。薄い板の小さな開口は帯の緑色の部分だけにあり、その先に一本の緑色の光だけが出る。
+5. 平安時代の架空の田地の縁で、有力な農民が水田を耕す人々の作業を見渡し、租税として役所へ納めるために集めた稲束を、無文字の帳面と照合している様子。身分を示す豪華な武具や建物は不要。
+6. 北宋の架空の町の役所の前を一続きで描く。手前で住民が役務の代わりに銭を納め、隣では役所の担当者が雇った作業者へ支払い、奥にはその作業者が担当する公共の仕事の場所が見える。肖像、文字、税額は描かない。
+7. 小さな地球と、それを包む大きな透明の天球の模型を斜めから見る。地球の北極・南極を結ぶ軸を細く示し、その軸に直交し、地球の赤道面を外へ延ばした大きな一周の線を透明球の表面にだけ太く描く。
+8. 透明な模型の槽を薄い一枚の膜で左右に分け、小さな粒は膜を通って両側にある一方、大きなコロイド粒子は片側に残るしくみを、一枚の単純な教材画として見せる。膜を通る方向の小さい矢印は小粒だけに添える。
+9. 上から見た一つのだ円の軌道に小さな天体を一つ置く。中心天体はだ円の真ん中ではなく焦点の一つに置き、小さい天体はそこから最も遠い側の軌道上の端に置く。中心天体からその端までの距離の線を一つだけ強調する。
+10. 水の丸い分子が互いにつながってできた、透けて見えるかご状の模型を大きく描く。その網の内側に、別の色と形の小さなメタン分子の模型が一つ納まっている。模型の周囲には同じ構造を控えめに数個置く。
+11. 透明な一枚の細胞膜の模型を大きく見せ、膜を横切って埋まっているたんぱく質の外側だけに小さな物質がぴたりとはまる。膜の内側には、その合図が伝わったことを示す小さな光の印を描く。
+12. 丸い頭をもち尾が向かい合う二層の細胞膜を横からの模型にする。その二層を貫通する一つのたんぱく質の通り穴を通って、水を表す小さな滴が一列で行き来している。通り穴のそばの別の形の粒は膜の同じ側に残す。
+13. 架空の標本台に、立方体の金色の黄鉄鉱の参考見本と、その立方体の外形を残して中身が褐色の別の鉱物に入れ替わった仮晶の断面模型を並べる。外形の同じ角と、中の色の違いを大きく示す。
+14. 装置の外側を透かして見せた一般的な薄膜形成の教材イラスト。真空容器の中で、板状の金属標的へ向かう粒子と、その板から離れて反対側の基板へ飛ぶ別の色の粒子を見せ、基板に薄い層が重なる。
+15. 単純な酵素の模型のくぼみを大きく描き、そのくぼみにはまろうとする小さな一個の分子模型だけに視線が集まる構図。酵素と小分子は色も形も違い、触れる面が分かるようにする。
+16. 同じ透明な受け皿の中に、色の異なる大小二粒が結び付いた模型を同じ形・同じ組み合わせで多数並べる。隣の参考皿では、形の異なる組み合わせが混在する様子を小さく示す。
+",data/batches/2026-12-29-fixed-cursor-17/crop-evidence.json,AI生成イラスト
+38489,すぱったりんぐ,スパッタリング,高真空中で気体を電離させて、陰極の物質を蒸発させ薄膜を作る製造技術。,next1248-ordinary17-word-38489.png,装置の外側を透かして見せた一般的な薄膜形成の教材イラスト。真空容器の中で、板状の金属標的へ向かう粒子と、その板から離れて反対側の基板へ飛ぶ別の色の粒子を見せ、基板に薄い層が重なる。,sheets/fixed-cursor-dd4a451f-17.png,14,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 奈良時代の律令国家を説明する架空の役所の一室。人物の似顔絵を描かず、和紙の戸籍や土地の記録を筆で確認する役人たちと、租を納める穀物の束を同じ室内に描く。現代の地図、官庁名の看板、読める史料の複写は出さない。
+2. 同じ透明な色の溶液が入った横長のくさび形のガラス容器に、同じ白色光を横から当てる。液体を短い距離だけ通る薄い端と長い距離を通る厚い端で、見える色が異なることを一つの実験展示として示す。二つの液を混ぜる描写はない。
+3. 十九世紀の写真版画のしくみを説明する静物。黒い膜を塗った無地のガラスの片側に、膜を引っかいて透明になった単純な枝葉の線がある。すぐ横の感光紙にその同じ線が写った見本を置き、ガラスと紙を並べて観察できるようにする。
+4. 小さな理科の模型で、白色光がプリズムを通った後、色が帯のように分かれる。薄い板の小さな開口は帯の緑色の部分だけにあり、その先に一本の緑色の光だけが出る。
+5. 平安時代の架空の田地の縁で、有力な農民が水田を耕す人々の作業を見渡し、租税として役所へ納めるために集めた稲束を、無文字の帳面と照合している様子。身分を示す豪華な武具や建物は不要。
+6. 北宋の架空の町の役所の前を一続きで描く。手前で住民が役務の代わりに銭を納め、隣では役所の担当者が雇った作業者へ支払い、奥にはその作業者が担当する公共の仕事の場所が見える。肖像、文字、税額は描かない。
+7. 小さな地球と、それを包む大きな透明の天球の模型を斜めから見る。地球の北極・南極を結ぶ軸を細く示し、その軸に直交し、地球の赤道面を外へ延ばした大きな一周の線を透明球の表面にだけ太く描く。
+8. 透明な模型の槽を薄い一枚の膜で左右に分け、小さな粒は膜を通って両側にある一方、大きなコロイド粒子は片側に残るしくみを、一枚の単純な教材画として見せる。膜を通る方向の小さい矢印は小粒だけに添える。
+9. 上から見た一つのだ円の軌道に小さな天体を一つ置く。中心天体はだ円の真ん中ではなく焦点の一つに置き、小さい天体はそこから最も遠い側の軌道上の端に置く。中心天体からその端までの距離の線を一つだけ強調する。
+10. 水の丸い分子が互いにつながってできた、透けて見えるかご状の模型を大きく描く。その網の内側に、別の色と形の小さなメタン分子の模型が一つ納まっている。模型の周囲には同じ構造を控えめに数個置く。
+11. 透明な一枚の細胞膜の模型を大きく見せ、膜を横切って埋まっているたんぱく質の外側だけに小さな物質がぴたりとはまる。膜の内側には、その合図が伝わったことを示す小さな光の印を描く。
+12. 丸い頭をもち尾が向かい合う二層の細胞膜を横からの模型にする。その二層を貫通する一つのたんぱく質の通り穴を通って、水を表す小さな滴が一列で行き来している。通り穴のそばの別の形の粒は膜の同じ側に残す。
+13. 架空の標本台に、立方体の金色の黄鉄鉱の参考見本と、その立方体の外形を残して中身が褐色の別の鉱物に入れ替わった仮晶の断面模型を並べる。外形の同じ角と、中の色の違いを大きく示す。
+14. 装置の外側を透かして見せた一般的な薄膜形成の教材イラスト。真空容器の中で、板状の金属標的へ向かう粒子と、その板から離れて反対側の基板へ飛ぶ別の色の粒子を見せ、基板に薄い層が重なる。
+15. 単純な酵素の模型のくぼみを大きく描き、そのくぼみにはまろうとする小さな一個の分子模型だけに視線が集まる構図。酵素と小分子は色も形も違い、触れる面が分かるようにする。
+16. 同じ透明な受け皿の中に、色の異なる大小二粒が結び付いた模型を同じ形・同じ組み合わせで多数並べる。隣の参考皿では、形の異なる組み合わせが混在する様子を小さく示す。
+",data/batches/2026-12-29-fixed-cursor-17/crop-evidence.json,AI生成イラスト
+39645,きしつ,基質,酵素によって反応を受ける物質。酵素の活性部位に結合する。,next1248-ordinary17-word-39645.png,単純な酵素の模型のくぼみを大きく描き、そのくぼみにはまろうとする小さな一個の分子模型だけに視線が集まる構図。酵素と小分子は色も形も違い、触れる面が分かるようにする。,sheets/fixed-cursor-dd4a451f-17.png,15,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 奈良時代の律令国家を説明する架空の役所の一室。人物の似顔絵を描かず、和紙の戸籍や土地の記録を筆で確認する役人たちと、租を納める穀物の束を同じ室内に描く。現代の地図、官庁名の看板、読める史料の複写は出さない。
+2. 同じ透明な色の溶液が入った横長のくさび形のガラス容器に、同じ白色光を横から当てる。液体を短い距離だけ通る薄い端と長い距離を通る厚い端で、見える色が異なることを一つの実験展示として示す。二つの液を混ぜる描写はない。
+3. 十九世紀の写真版画のしくみを説明する静物。黒い膜を塗った無地のガラスの片側に、膜を引っかいて透明になった単純な枝葉の線がある。すぐ横の感光紙にその同じ線が写った見本を置き、ガラスと紙を並べて観察できるようにする。
+4. 小さな理科の模型で、白色光がプリズムを通った後、色が帯のように分かれる。薄い板の小さな開口は帯の緑色の部分だけにあり、その先に一本の緑色の光だけが出る。
+5. 平安時代の架空の田地の縁で、有力な農民が水田を耕す人々の作業を見渡し、租税として役所へ納めるために集めた稲束を、無文字の帳面と照合している様子。身分を示す豪華な武具や建物は不要。
+6. 北宋の架空の町の役所の前を一続きで描く。手前で住民が役務の代わりに銭を納め、隣では役所の担当者が雇った作業者へ支払い、奥にはその作業者が担当する公共の仕事の場所が見える。肖像、文字、税額は描かない。
+7. 小さな地球と、それを包む大きな透明の天球の模型を斜めから見る。地球の北極・南極を結ぶ軸を細く示し、その軸に直交し、地球の赤道面を外へ延ばした大きな一周の線を透明球の表面にだけ太く描く。
+8. 透明な模型の槽を薄い一枚の膜で左右に分け、小さな粒は膜を通って両側にある一方、大きなコロイド粒子は片側に残るしくみを、一枚の単純な教材画として見せる。膜を通る方向の小さい矢印は小粒だけに添える。
+9. 上から見た一つのだ円の軌道に小さな天体を一つ置く。中心天体はだ円の真ん中ではなく焦点の一つに置き、小さい天体はそこから最も遠い側の軌道上の端に置く。中心天体からその端までの距離の線を一つだけ強調する。
+10. 水の丸い分子が互いにつながってできた、透けて見えるかご状の模型を大きく描く。その網の内側に、別の色と形の小さなメタン分子の模型が一つ納まっている。模型の周囲には同じ構造を控えめに数個置く。
+11. 透明な一枚の細胞膜の模型を大きく見せ、膜を横切って埋まっているたんぱく質の外側だけに小さな物質がぴたりとはまる。膜の内側には、その合図が伝わったことを示す小さな光の印を描く。
+12. 丸い頭をもち尾が向かい合う二層の細胞膜を横からの模型にする。その二層を貫通する一つのたんぱく質の通り穴を通って、水を表す小さな滴が一列で行き来している。通り穴のそばの別の形の粒は膜の同じ側に残す。
+13. 架空の標本台に、立方体の金色の黄鉄鉱の参考見本と、その立方体の外形を残して中身が褐色の別の鉱物に入れ替わった仮晶の断面模型を並べる。外形の同じ角と、中の色の違いを大きく示す。
+14. 装置の外側を透かして見せた一般的な薄膜形成の教材イラスト。真空容器の中で、板状の金属標的へ向かう粒子と、その板から離れて反対側の基板へ飛ぶ別の色の粒子を見せ、基板に薄い層が重なる。
+15. 単純な酵素の模型のくぼみを大きく描き、そのくぼみにはまろうとする小さな一個の分子模型だけに視線が集まる構図。酵素と小分子は色も形も違い、触れる面が分かるようにする。
+16. 同じ透明な受け皿の中に、色の異なる大小二粒が結び付いた模型を同じ形・同じ組み合わせで多数並べる。隣の参考皿では、形の異なる組み合わせが混在する様子を小さく示す。
+",data/batches/2026-12-29-fixed-cursor-17/crop-evidence.json,AI生成イラスト
+39702,じゅんぶっしつ,純物質,一種類の物質だけからできている物質。単体と化合物に分けられる。,next1248-ordinary17-word-39702.png,同じ透明な受け皿の中に、色の異なる大小二粒が結び付いた模型を同じ形・同じ組み合わせで多数並べる。隣の参考皿では、形の異なる組み合わせが混在する様子を小さく示す。,sheets/fixed-cursor-dd4a451f-17.png,16,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 奈良時代の律令国家を説明する架空の役所の一室。人物の似顔絵を描かず、和紙の戸籍や土地の記録を筆で確認する役人たちと、租を納める穀物の束を同じ室内に描く。現代の地図、官庁名の看板、読める史料の複写は出さない。
+2. 同じ透明な色の溶液が入った横長のくさび形のガラス容器に、同じ白色光を横から当てる。液体を短い距離だけ通る薄い端と長い距離を通る厚い端で、見える色が異なることを一つの実験展示として示す。二つの液を混ぜる描写はない。
+3. 十九世紀の写真版画のしくみを説明する静物。黒い膜を塗った無地のガラスの片側に、膜を引っかいて透明になった単純な枝葉の線がある。すぐ横の感光紙にその同じ線が写った見本を置き、ガラスと紙を並べて観察できるようにする。
+4. 小さな理科の模型で、白色光がプリズムを通った後、色が帯のように分かれる。薄い板の小さな開口は帯の緑色の部分だけにあり、その先に一本の緑色の光だけが出る。
+5. 平安時代の架空の田地の縁で、有力な農民が水田を耕す人々の作業を見渡し、租税として役所へ納めるために集めた稲束を、無文字の帳面と照合している様子。身分を示す豪華な武具や建物は不要。
+6. 北宋の架空の町の役所の前を一続きで描く。手前で住民が役務の代わりに銭を納め、隣では役所の担当者が雇った作業者へ支払い、奥にはその作業者が担当する公共の仕事の場所が見える。肖像、文字、税額は描かない。
+7. 小さな地球と、それを包む大きな透明の天球の模型を斜めから見る。地球の北極・南極を結ぶ軸を細く示し、その軸に直交し、地球の赤道面を外へ延ばした大きな一周の線を透明球の表面にだけ太く描く。
+8. 透明な模型の槽を薄い一枚の膜で左右に分け、小さな粒は膜を通って両側にある一方、大きなコロイド粒子は片側に残るしくみを、一枚の単純な教材画として見せる。膜を通る方向の小さい矢印は小粒だけに添える。
+9. 上から見た一つのだ円の軌道に小さな天体を一つ置く。中心天体はだ円の真ん中ではなく焦点の一つに置き、小さい天体はそこから最も遠い側の軌道上の端に置く。中心天体からその端までの距離の線を一つだけ強調する。
+10. 水の丸い分子が互いにつながってできた、透けて見えるかご状の模型を大きく描く。その網の内側に、別の色と形の小さなメタン分子の模型が一つ納まっている。模型の周囲には同じ構造を控えめに数個置く。
+11. 透明な一枚の細胞膜の模型を大きく見せ、膜を横切って埋まっているたんぱく質の外側だけに小さな物質がぴたりとはまる。膜の内側には、その合図が伝わったことを示す小さな光の印を描く。
+12. 丸い頭をもち尾が向かい合う二層の細胞膜を横からの模型にする。その二層を貫通する一つのたんぱく質の通り穴を通って、水を表す小さな滴が一列で行き来している。通り穴のそばの別の形の粒は膜の同じ側に残す。
+13. 架空の標本台に、立方体の金色の黄鉄鉱の参考見本と、その立方体の外形を残して中身が褐色の別の鉱物に入れ替わった仮晶の断面模型を並べる。外形の同じ角と、中の色の違いを大きく示す。
+14. 装置の外側を透かして見せた一般的な薄膜形成の教材イラスト。真空容器の中で、板状の金属標的へ向かう粒子と、その板から離れて反対側の基板へ飛ぶ別の色の粒子を見せ、基板に薄い層が重なる。
+15. 単純な酵素の模型のくぼみを大きく描き、そのくぼみにはまろうとする小さな一個の分子模型だけに視線が集まる構図。酵素と小分子は色も形も違い、触れる面が分かるようにする。
+16. 同じ透明な受け皿の中に、色の異なる大小二粒が結び付いた模型を同じ形・同じ組み合わせで多数並べる。隣の参考皿では、形の異なる組み合わせが混在する様子を小さく示す。
+",data/batches/2026-12-29-fixed-cursor-17/crop-evidence.json,AI生成イラスト

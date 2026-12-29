@@ -1,0 +1,534 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+39188,せるかりあ,セルカリア,吸虫の幼虫期で、尾を持ち水中を泳ぎ回る形態。,next1248-mixed16-word-39188.png,明るい顕微鏡の視野に、細長い体と泳ぐための長い尾をもつ吸虫の幼虫を一個体だけ大きく描く。尾の先が二つに分かれる型のセルカリアを一例とし、体の形と尾のつながりを見せる。,sheets/fixed-cursor-cffa13ac-16.png,1,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 明るい顕微鏡の視野に、細長い体と泳ぐための長い尾をもつ吸虫の幼虫を一個体だけ大きく描く。尾の先が二つに分かれる型のセルカリアを一例とし、体の形と尾のつながりを見せる。
+2. 架空の野球場を三塁側の斜め上から見て、打者が振り抜いたばかりのバットと、内野手の間へ抜ける一球を中央に描く。同じ時間の流れの中で、三塁から来た別の走者が本塁を踏み、打者の打球によって得点が入った関係を一つの場面で見せる。
+3. 学校の天文展示用のシュミットカメラを、一方向に開いた無地の円筒模型として見せる。筒の入口を薄い透明な円形補正板が塞ぎ、反対側の奥に大きな球面の主鏡があり、その間の筒内に小さな湾曲した記録面を置く。
+4. 透明で細かい泡の立つ炭酸飲料を、無地のグラスに一杯だけ描く。そばに香りを示す少量のライムと、成分の由来を説明する独立した乾いたキナの樹皮標本を並べる。酒瓶や混ぜる動作は描かない。
+5. 耳の教育用模型を透明な土台に置き、耳の奥の内耳だけを拡大する。渦巻き形の蝸牛と三つの弧状の半規管、その間をつなぐ前庭を一組として見せ、外耳の輪郭は位置の参考に淡く添える。
+6. 架空の剣道の稽古場を少し離れた横から見て、面と胴をつけた二人が向かい合い、片方が竹刀で相手の面へ打ちかかる一瞬をスポーツ教材として描く。全身と対面する相手が同じ場面内で見える構図にする。
+7. 普段着の架空の男女が二人でこれからの結婚式を相談している。婚約済みの男性を中央にし、隣の相手とすでに指にはめた指輪を見比べている様子を大きく描く。開いた空の指輪ケースと無文字の式場の見取り図を卓上に置く。
+8. 明るい翌朝、普段着の成人が額を押さえ、コップの水を飲まず手に取って休んでいる。卓上の奥には前夜の片づけ前の食卓が少し続き、赤ワインの色が底に残った脚付きグラスとほぼ空の無地のワイン瓶が離れて見える。
+9. 暗すぎない実験台を上から斜めに見て、一本の光が小さな分光板で二つに分かれるホログラフィーの教育模型を描く。一方は小さな立体模型に当たり、模型で散乱した光の一部が記録板に届く。他方は鏡を経て同じ記録板の同じ面へ直接届く。
+10. 透明な電気測定模型の正面を拡大し、左と右に一つずつ金属端子を置く。二端子間に短い銅色の金属帯がある。これとは別に、測定器から下りる二本の線を描き、一本は同じ左端子、もう一本は同じ右端子にそれぞれ明確に接触させる。
+11. 保健教材として、同じ大きさの二つの顕微鏡観察模型を無地の薬包と一緒に描く。左の観察範囲には多数の棒状の細菌の模型、右の同じ広さの観察範囲にはごく少数を置き、同じ範囲を比較して細菌の増殖が抑えられる意味を示す。
+12. 透明なポンチ鉢に、果肉や氷の大きな塊が入っていない、なめらかで乳白色の飲み物を描く。同じ飲み物を入れた無地の小さな脚付きグラス、長い柄のおたま、ごく少量の粉の香辛料を添える。
+13. 架空の古代の集落の近くで、稲を植えた田が小さな境杭とあぜで数区画に区切られている。田の管理を担当する人が田の境を手で示し、別々の家族がそれぞれ示された自分の区画へ向かう過程を一場面に描く。
+14. 透明な卓上の理科模型で、同じ大きさの中身の違う球二個が、並んだ平らな道を同じ向き・同じ速さで進む例を見せる。台の脇には同じ二個の試料のうち金属の方が重いと分かる傾いた天秤を置き、進行方向の矢印の長さは等しくする。
+15. 自然科学の小さな卵巣模型の断面を大きく見せ、内部に丸い小さな卵胞がいくつか並び、うち一か所に排卵後のしわのある淡黄色のまとまりが残るように描く。淡黄色の組織を観察する側の中心に寄せる。
+16. 草地の近くに浅い水たまりがある教育用の一枚絵で、草、バッタ、野ウサギ、小鳥、カエル、キツネを置く。草からバッタと野ウサギへ、バッタから小鳥とカエルへ、野ウサギからキツネへ細い矢印をつなぎ、食べられる側から食べる側に向ける。
+",data/batches/2026-12-29-fixed-cursor-16/crop-evidence.json,AI生成イラスト
+72250,しゅみっとかめら,シュミットカメラ,空の広い領域が写真に写るように収差を補正する板がある。,next1248-mixed16-word-72250.png,学校の天文展示用のシュミットカメラを、一方向に開いた無地の円筒模型として見せる。筒の入口を薄い透明な円形補正板が塞ぎ、反対側の奥に大きな球面の主鏡があり、その間の筒内に小さな湾曲した記録面を置く。,sheets/fixed-cursor-cffa13ac-16.png,3,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 明るい顕微鏡の視野に、細長い体と泳ぐための長い尾をもつ吸虫の幼虫を一個体だけ大きく描く。尾の先が二つに分かれる型のセルカリアを一例とし、体の形と尾のつながりを見せる。
+2. 架空の野球場を三塁側の斜め上から見て、打者が振り抜いたばかりのバットと、内野手の間へ抜ける一球を中央に描く。同じ時間の流れの中で、三塁から来た別の走者が本塁を踏み、打者の打球によって得点が入った関係を一つの場面で見せる。
+3. 学校の天文展示用のシュミットカメラを、一方向に開いた無地の円筒模型として見せる。筒の入口を薄い透明な円形補正板が塞ぎ、反対側の奥に大きな球面の主鏡があり、その間の筒内に小さな湾曲した記録面を置く。
+4. 透明で細かい泡の立つ炭酸飲料を、無地のグラスに一杯だけ描く。そばに香りを示す少量のライムと、成分の由来を説明する独立した乾いたキナの樹皮標本を並べる。酒瓶や混ぜる動作は描かない。
+5. 耳の教育用模型を透明な土台に置き、耳の奥の内耳だけを拡大する。渦巻き形の蝸牛と三つの弧状の半規管、その間をつなぐ前庭を一組として見せ、外耳の輪郭は位置の参考に淡く添える。
+6. 架空の剣道の稽古場を少し離れた横から見て、面と胴をつけた二人が向かい合い、片方が竹刀で相手の面へ打ちかかる一瞬をスポーツ教材として描く。全身と対面する相手が同じ場面内で見える構図にする。
+7. 普段着の架空の男女が二人でこれからの結婚式を相談している。婚約済みの男性を中央にし、隣の相手とすでに指にはめた指輪を見比べている様子を大きく描く。開いた空の指輪ケースと無文字の式場の見取り図を卓上に置く。
+8. 明るい翌朝、普段着の成人が額を押さえ、コップの水を飲まず手に取って休んでいる。卓上の奥には前夜の片づけ前の食卓が少し続き、赤ワインの色が底に残った脚付きグラスとほぼ空の無地のワイン瓶が離れて見える。
+9. 暗すぎない実験台を上から斜めに見て、一本の光が小さな分光板で二つに分かれるホログラフィーの教育模型を描く。一方は小さな立体模型に当たり、模型で散乱した光の一部が記録板に届く。他方は鏡を経て同じ記録板の同じ面へ直接届く。
+10. 透明な電気測定模型の正面を拡大し、左と右に一つずつ金属端子を置く。二端子間に短い銅色の金属帯がある。これとは別に、測定器から下りる二本の線を描き、一本は同じ左端子、もう一本は同じ右端子にそれぞれ明確に接触させる。
+11. 保健教材として、同じ大きさの二つの顕微鏡観察模型を無地の薬包と一緒に描く。左の観察範囲には多数の棒状の細菌の模型、右の同じ広さの観察範囲にはごく少数を置き、同じ範囲を比較して細菌の増殖が抑えられる意味を示す。
+12. 透明なポンチ鉢に、果肉や氷の大きな塊が入っていない、なめらかで乳白色の飲み物を描く。同じ飲み物を入れた無地の小さな脚付きグラス、長い柄のおたま、ごく少量の粉の香辛料を添える。
+13. 架空の古代の集落の近くで、稲を植えた田が小さな境杭とあぜで数区画に区切られている。田の管理を担当する人が田の境を手で示し、別々の家族がそれぞれ示された自分の区画へ向かう過程を一場面に描く。
+14. 透明な卓上の理科模型で、同じ大きさの中身の違う球二個が、並んだ平らな道を同じ向き・同じ速さで進む例を見せる。台の脇には同じ二個の試料のうち金属の方が重いと分かる傾いた天秤を置き、進行方向の矢印の長さは等しくする。
+15. 自然科学の小さな卵巣模型の断面を大きく見せ、内部に丸い小さな卵胞がいくつか並び、うち一か所に排卵後のしわのある淡黄色のまとまりが残るように描く。淡黄色の組織を観察する側の中心に寄せる。
+16. 草地の近くに浅い水たまりがある教育用の一枚絵で、草、バッタ、野ウサギ、小鳥、カエル、キツネを置く。草からバッタと野ウサギへ、バッタから小鳥とカエルへ、野ウサギからキツネへ細い矢印をつなぎ、食べられる側から食べる側に向ける。
+",data/batches/2026-12-29-fixed-cursor-16/crop-evidence.json,AI生成イラスト
+86929,とにっくうぉーたー,トニックウォーター,ライムかレモンの香りをつけたキニーネ入りの炭酸水。,next1248-mixed16-word-86929.png,透明で細かい泡の立つ炭酸飲料を、無地のグラスに一杯だけ描く。そばに香りを示す少量のライムと、成分の由来を説明する独立した乾いたキナの樹皮標本を並べる。酒瓶や混ぜる動作は描かない。,sheets/fixed-cursor-cffa13ac-16.png,4,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 明るい顕微鏡の視野に、細長い体と泳ぐための長い尾をもつ吸虫の幼虫を一個体だけ大きく描く。尾の先が二つに分かれる型のセルカリアを一例とし、体の形と尾のつながりを見せる。
+2. 架空の野球場を三塁側の斜め上から見て、打者が振り抜いたばかりのバットと、内野手の間へ抜ける一球を中央に描く。同じ時間の流れの中で、三塁から来た別の走者が本塁を踏み、打者の打球によって得点が入った関係を一つの場面で見せる。
+3. 学校の天文展示用のシュミットカメラを、一方向に開いた無地の円筒模型として見せる。筒の入口を薄い透明な円形補正板が塞ぎ、反対側の奥に大きな球面の主鏡があり、その間の筒内に小さな湾曲した記録面を置く。
+4. 透明で細かい泡の立つ炭酸飲料を、無地のグラスに一杯だけ描く。そばに香りを示す少量のライムと、成分の由来を説明する独立した乾いたキナの樹皮標本を並べる。酒瓶や混ぜる動作は描かない。
+5. 耳の教育用模型を透明な土台に置き、耳の奥の内耳だけを拡大する。渦巻き形の蝸牛と三つの弧状の半規管、その間をつなぐ前庭を一組として見せ、外耳の輪郭は位置の参考に淡く添える。
+6. 架空の剣道の稽古場を少し離れた横から見て、面と胴をつけた二人が向かい合い、片方が竹刀で相手の面へ打ちかかる一瞬をスポーツ教材として描く。全身と対面する相手が同じ場面内で見える構図にする。
+7. 普段着の架空の男女が二人でこれからの結婚式を相談している。婚約済みの男性を中央にし、隣の相手とすでに指にはめた指輪を見比べている様子を大きく描く。開いた空の指輪ケースと無文字の式場の見取り図を卓上に置く。
+8. 明るい翌朝、普段着の成人が額を押さえ、コップの水を飲まず手に取って休んでいる。卓上の奥には前夜の片づけ前の食卓が少し続き、赤ワインの色が底に残った脚付きグラスとほぼ空の無地のワイン瓶が離れて見える。
+9. 暗すぎない実験台を上から斜めに見て、一本の光が小さな分光板で二つに分かれるホログラフィーの教育模型を描く。一方は小さな立体模型に当たり、模型で散乱した光の一部が記録板に届く。他方は鏡を経て同じ記録板の同じ面へ直接届く。
+10. 透明な電気測定模型の正面を拡大し、左と右に一つずつ金属端子を置く。二端子間に短い銅色の金属帯がある。これとは別に、測定器から下りる二本の線を描き、一本は同じ左端子、もう一本は同じ右端子にそれぞれ明確に接触させる。
+11. 保健教材として、同じ大きさの二つの顕微鏡観察模型を無地の薬包と一緒に描く。左の観察範囲には多数の棒状の細菌の模型、右の同じ広さの観察範囲にはごく少数を置き、同じ範囲を比較して細菌の増殖が抑えられる意味を示す。
+12. 透明なポンチ鉢に、果肉や氷の大きな塊が入っていない、なめらかで乳白色の飲み物を描く。同じ飲み物を入れた無地の小さな脚付きグラス、長い柄のおたま、ごく少量の粉の香辛料を添える。
+13. 架空の古代の集落の近くで、稲を植えた田が小さな境杭とあぜで数区画に区切られている。田の管理を担当する人が田の境を手で示し、別々の家族がそれぞれ示された自分の区画へ向かう過程を一場面に描く。
+14. 透明な卓上の理科模型で、同じ大きさの中身の違う球二個が、並んだ平らな道を同じ向き・同じ速さで進む例を見せる。台の脇には同じ二個の試料のうち金属の方が重いと分かる傾いた天秤を置き、進行方向の矢印の長さは等しくする。
+15. 自然科学の小さな卵巣模型の断面を大きく見せ、内部に丸い小さな卵胞がいくつか並び、うち一か所に排卵後のしわのある淡黄色のまとまりが残るように描く。淡黄色の組織を観察する側の中心に寄せる。
+16. 草地の近くに浅い水たまりがある教育用の一枚絵で、草、バッタ、野ウサギ、小鳥、カエル、キツネを置く。草からバッタと野ウサギへ、バッタから小鳥とカエルへ、野ウサギからキツネへ細い矢印をつなぎ、食べられる側から食べる側に向ける。
+",data/batches/2026-12-29-fixed-cursor-16/crop-evidence.json,AI生成イラスト
+125567,めいろ,迷路,耳の奥にあって、音を感じたり体のつり合いをとったりする部分。,next1248-mixed16-word-125567.png,耳の教育用模型を透明な土台に置き、耳の奥の内耳だけを拡大する。渦巻き形の蝸牛と三つの弧状の半規管、その間をつなぐ前庭を一組として見せ、外耳の輪郭は位置の参考に淡く添える。,sheets/fixed-cursor-cffa13ac-16.png,5,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 明るい顕微鏡の視野に、細長い体と泳ぐための長い尾をもつ吸虫の幼虫を一個体だけ大きく描く。尾の先が二つに分かれる型のセルカリアを一例とし、体の形と尾のつながりを見せる。
+2. 架空の野球場を三塁側の斜め上から見て、打者が振り抜いたばかりのバットと、内野手の間へ抜ける一球を中央に描く。同じ時間の流れの中で、三塁から来た別の走者が本塁を踏み、打者の打球によって得点が入った関係を一つの場面で見せる。
+3. 学校の天文展示用のシュミットカメラを、一方向に開いた無地の円筒模型として見せる。筒の入口を薄い透明な円形補正板が塞ぎ、反対側の奥に大きな球面の主鏡があり、その間の筒内に小さな湾曲した記録面を置く。
+4. 透明で細かい泡の立つ炭酸飲料を、無地のグラスに一杯だけ描く。そばに香りを示す少量のライムと、成分の由来を説明する独立した乾いたキナの樹皮標本を並べる。酒瓶や混ぜる動作は描かない。
+5. 耳の教育用模型を透明な土台に置き、耳の奥の内耳だけを拡大する。渦巻き形の蝸牛と三つの弧状の半規管、その間をつなぐ前庭を一組として見せ、外耳の輪郭は位置の参考に淡く添える。
+6. 架空の剣道の稽古場を少し離れた横から見て、面と胴をつけた二人が向かい合い、片方が竹刀で相手の面へ打ちかかる一瞬をスポーツ教材として描く。全身と対面する相手が同じ場面内で見える構図にする。
+7. 普段着の架空の男女が二人でこれからの結婚式を相談している。婚約済みの男性を中央にし、隣の相手とすでに指にはめた指輪を見比べている様子を大きく描く。開いた空の指輪ケースと無文字の式場の見取り図を卓上に置く。
+8. 明るい翌朝、普段着の成人が額を押さえ、コップの水を飲まず手に取って休んでいる。卓上の奥には前夜の片づけ前の食卓が少し続き、赤ワインの色が底に残った脚付きグラスとほぼ空の無地のワイン瓶が離れて見える。
+9. 暗すぎない実験台を上から斜めに見て、一本の光が小さな分光板で二つに分かれるホログラフィーの教育模型を描く。一方は小さな立体模型に当たり、模型で散乱した光の一部が記録板に届く。他方は鏡を経て同じ記録板の同じ面へ直接届く。
+10. 透明な電気測定模型の正面を拡大し、左と右に一つずつ金属端子を置く。二端子間に短い銅色の金属帯がある。これとは別に、測定器から下りる二本の線を描き、一本は同じ左端子、もう一本は同じ右端子にそれぞれ明確に接触させる。
+11. 保健教材として、同じ大きさの二つの顕微鏡観察模型を無地の薬包と一緒に描く。左の観察範囲には多数の棒状の細菌の模型、右の同じ広さの観察範囲にはごく少数を置き、同じ範囲を比較して細菌の増殖が抑えられる意味を示す。
+12. 透明なポンチ鉢に、果肉や氷の大きな塊が入っていない、なめらかで乳白色の飲み物を描く。同じ飲み物を入れた無地の小さな脚付きグラス、長い柄のおたま、ごく少量の粉の香辛料を添える。
+13. 架空の古代の集落の近くで、稲を植えた田が小さな境杭とあぜで数区画に区切られている。田の管理を担当する人が田の境を手で示し、別々の家族がそれぞれ示された自分の区画へ向かう過程を一場面に描く。
+14. 透明な卓上の理科模型で、同じ大きさの中身の違う球二個が、並んだ平らな道を同じ向き・同じ速さで進む例を見せる。台の脇には同じ二個の試料のうち金属の方が重いと分かる傾いた天秤を置き、進行方向の矢印の長さは等しくする。
+15. 自然科学の小さな卵巣模型の断面を大きく見せ、内部に丸い小さな卵胞がいくつか並び、うち一か所に排卵後のしわのある淡黄色のまとまりが残るように描く。淡黄色の組織を観察する側の中心に寄せる。
+16. 草地の近くに浅い水たまりがある教育用の一枚絵で、草、バッタ、野ウサギ、小鳥、カエル、キツネを置く。草からバッタと野ウサギへ、バッタから小鳥とカエルへ、野ウサギからキツネへ細い矢印をつなぎ、食べられる側から食べる側に向ける。
+",data/batches/2026-12-29-fixed-cursor-16/crop-evidence.json,AI生成イラスト
+126752,うちこむ,打ち込む,剣道などで、相手に打ちかかる。,next1248-mixed16-word-126752.png,架空の剣道の稽古場を少し離れた横から見て、面と胴をつけた二人が向かい合い、片方が竹刀で相手の面へ打ちかかる一瞬をスポーツ教材として描く。全身と対面する相手が同じ場面内で見える構図にする。,sheets/fixed-cursor-cffa13ac-16.png,6,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 明るい顕微鏡の視野に、細長い体と泳ぐための長い尾をもつ吸虫の幼虫を一個体だけ大きく描く。尾の先が二つに分かれる型のセルカリアを一例とし、体の形と尾のつながりを見せる。
+2. 架空の野球場を三塁側の斜め上から見て、打者が振り抜いたばかりのバットと、内野手の間へ抜ける一球を中央に描く。同じ時間の流れの中で、三塁から来た別の走者が本塁を踏み、打者の打球によって得点が入った関係を一つの場面で見せる。
+3. 学校の天文展示用のシュミットカメラを、一方向に開いた無地の円筒模型として見せる。筒の入口を薄い透明な円形補正板が塞ぎ、反対側の奥に大きな球面の主鏡があり、その間の筒内に小さな湾曲した記録面を置く。
+4. 透明で細かい泡の立つ炭酸飲料を、無地のグラスに一杯だけ描く。そばに香りを示す少量のライムと、成分の由来を説明する独立した乾いたキナの樹皮標本を並べる。酒瓶や混ぜる動作は描かない。
+5. 耳の教育用模型を透明な土台に置き、耳の奥の内耳だけを拡大する。渦巻き形の蝸牛と三つの弧状の半規管、その間をつなぐ前庭を一組として見せ、外耳の輪郭は位置の参考に淡く添える。
+6. 架空の剣道の稽古場を少し離れた横から見て、面と胴をつけた二人が向かい合い、片方が竹刀で相手の面へ打ちかかる一瞬をスポーツ教材として描く。全身と対面する相手が同じ場面内で見える構図にする。
+7. 普段着の架空の男女が二人でこれからの結婚式を相談している。婚約済みの男性を中央にし、隣の相手とすでに指にはめた指輪を見比べている様子を大きく描く。開いた空の指輪ケースと無文字の式場の見取り図を卓上に置く。
+8. 明るい翌朝、普段着の成人が額を押さえ、コップの水を飲まず手に取って休んでいる。卓上の奥には前夜の片づけ前の食卓が少し続き、赤ワインの色が底に残った脚付きグラスとほぼ空の無地のワイン瓶が離れて見える。
+9. 暗すぎない実験台を上から斜めに見て、一本の光が小さな分光板で二つに分かれるホログラフィーの教育模型を描く。一方は小さな立体模型に当たり、模型で散乱した光の一部が記録板に届く。他方は鏡を経て同じ記録板の同じ面へ直接届く。
+10. 透明な電気測定模型の正面を拡大し、左と右に一つずつ金属端子を置く。二端子間に短い銅色の金属帯がある。これとは別に、測定器から下りる二本の線を描き、一本は同じ左端子、もう一本は同じ右端子にそれぞれ明確に接触させる。
+11. 保健教材として、同じ大きさの二つの顕微鏡観察模型を無地の薬包と一緒に描く。左の観察範囲には多数の棒状の細菌の模型、右の同じ広さの観察範囲にはごく少数を置き、同じ範囲を比較して細菌の増殖が抑えられる意味を示す。
+12. 透明なポンチ鉢に、果肉や氷の大きな塊が入っていない、なめらかで乳白色の飲み物を描く。同じ飲み物を入れた無地の小さな脚付きグラス、長い柄のおたま、ごく少量の粉の香辛料を添える。
+13. 架空の古代の集落の近くで、稲を植えた田が小さな境杭とあぜで数区画に区切られている。田の管理を担当する人が田の境を手で示し、別々の家族がそれぞれ示された自分の区画へ向かう過程を一場面に描く。
+14. 透明な卓上の理科模型で、同じ大きさの中身の違う球二個が、並んだ平らな道を同じ向き・同じ速さで進む例を見せる。台の脇には同じ二個の試料のうち金属の方が重いと分かる傾いた天秤を置き、進行方向の矢印の長さは等しくする。
+15. 自然科学の小さな卵巣模型の断面を大きく見せ、内部に丸い小さな卵胞がいくつか並び、うち一か所に排卵後のしわのある淡黄色のまとまりが残るように描く。淡黄色の組織を観察する側の中心に寄せる。
+16. 草地の近くに浅い水たまりがある教育用の一枚絵で、草、バッタ、野ウサギ、小鳥、カエル、キツネを置く。草からバッタと野ウサギへ、バッタから小鳥とカエルへ、野ウサギからキツネへ細い矢印をつなぎ、食べられる側から食べる側に向ける。
+",data/batches/2026-12-29-fixed-cursor-16/crop-evidence.json,AI生成イラスト
+71681,ふぃあんせ,フィアンセ,結婚する約束をしている男性。,next1248-mixed16-word-71681.png,普段着の架空の男女が二人でこれからの結婚式を相談している。婚約済みの男性を中央にし、隣の相手とすでに指にはめた指輪を見比べている様子を大きく描く。開いた空の指輪ケースと無文字の式場の見取り図を卓上に置く。,sheets/fixed-cursor-cffa13ac-16.png,7,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 明るい顕微鏡の視野に、細長い体と泳ぐための長い尾をもつ吸虫の幼虫を一個体だけ大きく描く。尾の先が二つに分かれる型のセルカリアを一例とし、体の形と尾のつながりを見せる。
+2. 架空の野球場を三塁側の斜め上から見て、打者が振り抜いたばかりのバットと、内野手の間へ抜ける一球を中央に描く。同じ時間の流れの中で、三塁から来た別の走者が本塁を踏み、打者の打球によって得点が入った関係を一つの場面で見せる。
+3. 学校の天文展示用のシュミットカメラを、一方向に開いた無地の円筒模型として見せる。筒の入口を薄い透明な円形補正板が塞ぎ、反対側の奥に大きな球面の主鏡があり、その間の筒内に小さな湾曲した記録面を置く。
+4. 透明で細かい泡の立つ炭酸飲料を、無地のグラスに一杯だけ描く。そばに香りを示す少量のライムと、成分の由来を説明する独立した乾いたキナの樹皮標本を並べる。酒瓶や混ぜる動作は描かない。
+5. 耳の教育用模型を透明な土台に置き、耳の奥の内耳だけを拡大する。渦巻き形の蝸牛と三つの弧状の半規管、その間をつなぐ前庭を一組として見せ、外耳の輪郭は位置の参考に淡く添える。
+6. 架空の剣道の稽古場を少し離れた横から見て、面と胴をつけた二人が向かい合い、片方が竹刀で相手の面へ打ちかかる一瞬をスポーツ教材として描く。全身と対面する相手が同じ場面内で見える構図にする。
+7. 普段着の架空の男女が二人でこれからの結婚式を相談している。婚約済みの男性を中央にし、隣の相手とすでに指にはめた指輪を見比べている様子を大きく描く。開いた空の指輪ケースと無文字の式場の見取り図を卓上に置く。
+8. 明るい翌朝、普段着の成人が額を押さえ、コップの水を飲まず手に取って休んでいる。卓上の奥には前夜の片づけ前の食卓が少し続き、赤ワインの色が底に残った脚付きグラスとほぼ空の無地のワイン瓶が離れて見える。
+9. 暗すぎない実験台を上から斜めに見て、一本の光が小さな分光板で二つに分かれるホログラフィーの教育模型を描く。一方は小さな立体模型に当たり、模型で散乱した光の一部が記録板に届く。他方は鏡を経て同じ記録板の同じ面へ直接届く。
+10. 透明な電気測定模型の正面を拡大し、左と右に一つずつ金属端子を置く。二端子間に短い銅色の金属帯がある。これとは別に、測定器から下りる二本の線を描き、一本は同じ左端子、もう一本は同じ右端子にそれぞれ明確に接触させる。
+11. 保健教材として、同じ大きさの二つの顕微鏡観察模型を無地の薬包と一緒に描く。左の観察範囲には多数の棒状の細菌の模型、右の同じ広さの観察範囲にはごく少数を置き、同じ範囲を比較して細菌の増殖が抑えられる意味を示す。
+12. 透明なポンチ鉢に、果肉や氷の大きな塊が入っていない、なめらかで乳白色の飲み物を描く。同じ飲み物を入れた無地の小さな脚付きグラス、長い柄のおたま、ごく少量の粉の香辛料を添える。
+13. 架空の古代の集落の近くで、稲を植えた田が小さな境杭とあぜで数区画に区切られている。田の管理を担当する人が田の境を手で示し、別々の家族がそれぞれ示された自分の区画へ向かう過程を一場面に描く。
+14. 透明な卓上の理科模型で、同じ大きさの中身の違う球二個が、並んだ平らな道を同じ向き・同じ速さで進む例を見せる。台の脇には同じ二個の試料のうち金属の方が重いと分かる傾いた天秤を置き、進行方向の矢印の長さは等しくする。
+15. 自然科学の小さな卵巣模型の断面を大きく見せ、内部に丸い小さな卵胞がいくつか並び、うち一か所に排卵後のしわのある淡黄色のまとまりが残るように描く。淡黄色の組織を観察する側の中心に寄せる。
+16. 草地の近くに浅い水たまりがある教育用の一枚絵で、草、バッタ、野ウサギ、小鳥、カエル、キツネを置く。草からバッタと野ウサギへ、バッタから小鳥とカエルへ、野ウサギからキツネへ細い矢印をつなぎ、食べられる側から食べる側に向ける。
+",data/batches/2026-12-29-fixed-cursor-16/crop-evidence.json,AI生成イラスト
+73219,ふつかよい,二日酔い,薬の使用によって遅れて現れる不愉快な結果（特にアルコール）。,next1248-mixed16-word-73219.png,明るい翌朝、普段着の成人が額を押さえ、コップの水を飲まず手に取って休んでいる。卓上の奥には前夜の片づけ前の食卓が少し続き、赤ワインの色が底に残った脚付きグラスとほぼ空の無地のワイン瓶が離れて見える。,sheets/fixed-cursor-cffa13ac-16.png,8,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 明るい顕微鏡の視野に、細長い体と泳ぐための長い尾をもつ吸虫の幼虫を一個体だけ大きく描く。尾の先が二つに分かれる型のセルカリアを一例とし、体の形と尾のつながりを見せる。
+2. 架空の野球場を三塁側の斜め上から見て、打者が振り抜いたばかりのバットと、内野手の間へ抜ける一球を中央に描く。同じ時間の流れの中で、三塁から来た別の走者が本塁を踏み、打者の打球によって得点が入った関係を一つの場面で見せる。
+3. 学校の天文展示用のシュミットカメラを、一方向に開いた無地の円筒模型として見せる。筒の入口を薄い透明な円形補正板が塞ぎ、反対側の奥に大きな球面の主鏡があり、その間の筒内に小さな湾曲した記録面を置く。
+4. 透明で細かい泡の立つ炭酸飲料を、無地のグラスに一杯だけ描く。そばに香りを示す少量のライムと、成分の由来を説明する独立した乾いたキナの樹皮標本を並べる。酒瓶や混ぜる動作は描かない。
+5. 耳の教育用模型を透明な土台に置き、耳の奥の内耳だけを拡大する。渦巻き形の蝸牛と三つの弧状の半規管、その間をつなぐ前庭を一組として見せ、外耳の輪郭は位置の参考に淡く添える。
+6. 架空の剣道の稽古場を少し離れた横から見て、面と胴をつけた二人が向かい合い、片方が竹刀で相手の面へ打ちかかる一瞬をスポーツ教材として描く。全身と対面する相手が同じ場面内で見える構図にする。
+7. 普段着の架空の男女が二人でこれからの結婚式を相談している。婚約済みの男性を中央にし、隣の相手とすでに指にはめた指輪を見比べている様子を大きく描く。開いた空の指輪ケースと無文字の式場の見取り図を卓上に置く。
+8. 明るい翌朝、普段着の成人が額を押さえ、コップの水を飲まず手に取って休んでいる。卓上の奥には前夜の片づけ前の食卓が少し続き、赤ワインの色が底に残った脚付きグラスとほぼ空の無地のワイン瓶が離れて見える。
+9. 暗すぎない実験台を上から斜めに見て、一本の光が小さな分光板で二つに分かれるホログラフィーの教育模型を描く。一方は小さな立体模型に当たり、模型で散乱した光の一部が記録板に届く。他方は鏡を経て同じ記録板の同じ面へ直接届く。
+10. 透明な電気測定模型の正面を拡大し、左と右に一つずつ金属端子を置く。二端子間に短い銅色の金属帯がある。これとは別に、測定器から下りる二本の線を描き、一本は同じ左端子、もう一本は同じ右端子にそれぞれ明確に接触させる。
+11. 保健教材として、同じ大きさの二つの顕微鏡観察模型を無地の薬包と一緒に描く。左の観察範囲には多数の棒状の細菌の模型、右の同じ広さの観察範囲にはごく少数を置き、同じ範囲を比較して細菌の増殖が抑えられる意味を示す。
+12. 透明なポンチ鉢に、果肉や氷の大きな塊が入っていない、なめらかで乳白色の飲み物を描く。同じ飲み物を入れた無地の小さな脚付きグラス、長い柄のおたま、ごく少量の粉の香辛料を添える。
+13. 架空の古代の集落の近くで、稲を植えた田が小さな境杭とあぜで数区画に区切られている。田の管理を担当する人が田の境を手で示し、別々の家族がそれぞれ示された自分の区画へ向かう過程を一場面に描く。
+14. 透明な卓上の理科模型で、同じ大きさの中身の違う球二個が、並んだ平らな道を同じ向き・同じ速さで進む例を見せる。台の脇には同じ二個の試料のうち金属の方が重いと分かる傾いた天秤を置き、進行方向の矢印の長さは等しくする。
+15. 自然科学の小さな卵巣模型の断面を大きく見せ、内部に丸い小さな卵胞がいくつか並び、うち一か所に排卵後のしわのある淡黄色のまとまりが残るように描く。淡黄色の組織を観察する側の中心に寄せる。
+16. 草地の近くに浅い水たまりがある教育用の一枚絵で、草、バッタ、野ウサギ、小鳥、カエル、キツネを置く。草からバッタと野ウサギへ、バッタから小鳥とカエルへ、野ウサギからキツネへ細い矢印をつなぎ、食べられる側から食べる側に向ける。
+",data/batches/2026-12-29-fixed-cursor-16/crop-evidence.json,AI生成イラスト
+77388,しゃんと,シャント,電流の一部の方向を変える、別の装置と並列に接続した低い抵抗を持つ導体。,next1248-mixed16-word-77388.png,透明な電気測定模型の正面を拡大し、左と右に一つずつ金属端子を置く。二端子間に短い銅色の金属帯がある。これとは別に、測定器から下りる二本の線を描き、一本は同じ左端子、もう一本は同じ右端子にそれぞれ明確に接触させる。,sheets/fixed-cursor-cffa13ac-16.png,10,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 明るい顕微鏡の視野に、細長い体と泳ぐための長い尾をもつ吸虫の幼虫を一個体だけ大きく描く。尾の先が二つに分かれる型のセルカリアを一例とし、体の形と尾のつながりを見せる。
+2. 架空の野球場を三塁側の斜め上から見て、打者が振り抜いたばかりのバットと、内野手の間へ抜ける一球を中央に描く。同じ時間の流れの中で、三塁から来た別の走者が本塁を踏み、打者の打球によって得点が入った関係を一つの場面で見せる。
+3. 学校の天文展示用のシュミットカメラを、一方向に開いた無地の円筒模型として見せる。筒の入口を薄い透明な円形補正板が塞ぎ、反対側の奥に大きな球面の主鏡があり、その間の筒内に小さな湾曲した記録面を置く。
+4. 透明で細かい泡の立つ炭酸飲料を、無地のグラスに一杯だけ描く。そばに香りを示す少量のライムと、成分の由来を説明する独立した乾いたキナの樹皮標本を並べる。酒瓶や混ぜる動作は描かない。
+5. 耳の教育用模型を透明な土台に置き、耳の奥の内耳だけを拡大する。渦巻き形の蝸牛と三つの弧状の半規管、その間をつなぐ前庭を一組として見せ、外耳の輪郭は位置の参考に淡く添える。
+6. 架空の剣道の稽古場を少し離れた横から見て、面と胴をつけた二人が向かい合い、片方が竹刀で相手の面へ打ちかかる一瞬をスポーツ教材として描く。全身と対面する相手が同じ場面内で見える構図にする。
+7. 普段着の架空の男女が二人でこれからの結婚式を相談している。婚約済みの男性を中央にし、隣の相手とすでに指にはめた指輪を見比べている様子を大きく描く。開いた空の指輪ケースと無文字の式場の見取り図を卓上に置く。
+8. 明るい翌朝、普段着の成人が額を押さえ、コップの水を飲まず手に取って休んでいる。卓上の奥には前夜の片づけ前の食卓が少し続き、赤ワインの色が底に残った脚付きグラスとほぼ空の無地のワイン瓶が離れて見える。
+9. 暗すぎない実験台を上から斜めに見て、一本の光が小さな分光板で二つに分かれるホログラフィーの教育模型を描く。一方は小さな立体模型に当たり、模型で散乱した光の一部が記録板に届く。他方は鏡を経て同じ記録板の同じ面へ直接届く。
+10. 透明な電気測定模型の正面を拡大し、左と右に一つずつ金属端子を置く。二端子間に短い銅色の金属帯がある。これとは別に、測定器から下りる二本の線を描き、一本は同じ左端子、もう一本は同じ右端子にそれぞれ明確に接触させる。
+11. 保健教材として、同じ大きさの二つの顕微鏡観察模型を無地の薬包と一緒に描く。左の観察範囲には多数の棒状の細菌の模型、右の同じ広さの観察範囲にはごく少数を置き、同じ範囲を比較して細菌の増殖が抑えられる意味を示す。
+12. 透明なポンチ鉢に、果肉や氷の大きな塊が入っていない、なめらかで乳白色の飲み物を描く。同じ飲み物を入れた無地の小さな脚付きグラス、長い柄のおたま、ごく少量の粉の香辛料を添える。
+13. 架空の古代の集落の近くで、稲を植えた田が小さな境杭とあぜで数区画に区切られている。田の管理を担当する人が田の境を手で示し、別々の家族がそれぞれ示された自分の区画へ向かう過程を一場面に描く。
+14. 透明な卓上の理科模型で、同じ大きさの中身の違う球二個が、並んだ平らな道を同じ向き・同じ速さで進む例を見せる。台の脇には同じ二個の試料のうち金属の方が重いと分かる傾いた天秤を置き、進行方向の矢印の長さは等しくする。
+15. 自然科学の小さな卵巣模型の断面を大きく見せ、内部に丸い小さな卵胞がいくつか並び、うち一か所に排卵後のしわのある淡黄色のまとまりが残るように描く。淡黄色の組織を観察する側の中心に寄せる。
+16. 草地の近くに浅い水たまりがある教育用の一枚絵で、草、バッタ、野ウサギ、小鳥、カエル、キツネを置く。草からバッタと野ウサギへ、バッタから小鳥とカエルへ、野ウサギからキツネへ細い矢印をつなぎ、食べられる側から食べる側に向ける。
+",data/batches/2026-12-29-fixed-cursor-16/crop-evidence.json,AI生成イラスト
+82735,こうきんざい,抗菌剤,バクテリアを破壊しその成長を阻止するあらゆる薬。,next1248-mixed16-word-82735.png,保健教材として、同じ大きさの二つの顕微鏡観察模型を無地の薬包と一緒に描く。左の観察範囲には多数の棒状の細菌の模型、右の同じ広さの観察範囲にはごく少数を置き、同じ範囲を比較して細菌の増殖が抑えられる意味を示す。,sheets/fixed-cursor-cffa13ac-16.png,11,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 明るい顕微鏡の視野に、細長い体と泳ぐための長い尾をもつ吸虫の幼虫を一個体だけ大きく描く。尾の先が二つに分かれる型のセルカリアを一例とし、体の形と尾のつながりを見せる。
+2. 架空の野球場を三塁側の斜め上から見て、打者が振り抜いたばかりのバットと、内野手の間へ抜ける一球を中央に描く。同じ時間の流れの中で、三塁から来た別の走者が本塁を踏み、打者の打球によって得点が入った関係を一つの場面で見せる。
+3. 学校の天文展示用のシュミットカメラを、一方向に開いた無地の円筒模型として見せる。筒の入口を薄い透明な円形補正板が塞ぎ、反対側の奥に大きな球面の主鏡があり、その間の筒内に小さな湾曲した記録面を置く。
+4. 透明で細かい泡の立つ炭酸飲料を、無地のグラスに一杯だけ描く。そばに香りを示す少量のライムと、成分の由来を説明する独立した乾いたキナの樹皮標本を並べる。酒瓶や混ぜる動作は描かない。
+5. 耳の教育用模型を透明な土台に置き、耳の奥の内耳だけを拡大する。渦巻き形の蝸牛と三つの弧状の半規管、その間をつなぐ前庭を一組として見せ、外耳の輪郭は位置の参考に淡く添える。
+6. 架空の剣道の稽古場を少し離れた横から見て、面と胴をつけた二人が向かい合い、片方が竹刀で相手の面へ打ちかかる一瞬をスポーツ教材として描く。全身と対面する相手が同じ場面内で見える構図にする。
+7. 普段着の架空の男女が二人でこれからの結婚式を相談している。婚約済みの男性を中央にし、隣の相手とすでに指にはめた指輪を見比べている様子を大きく描く。開いた空の指輪ケースと無文字の式場の見取り図を卓上に置く。
+8. 明るい翌朝、普段着の成人が額を押さえ、コップの水を飲まず手に取って休んでいる。卓上の奥には前夜の片づけ前の食卓が少し続き、赤ワインの色が底に残った脚付きグラスとほぼ空の無地のワイン瓶が離れて見える。
+9. 暗すぎない実験台を上から斜めに見て、一本の光が小さな分光板で二つに分かれるホログラフィーの教育模型を描く。一方は小さな立体模型に当たり、模型で散乱した光の一部が記録板に届く。他方は鏡を経て同じ記録板の同じ面へ直接届く。
+10. 透明な電気測定模型の正面を拡大し、左と右に一つずつ金属端子を置く。二端子間に短い銅色の金属帯がある。これとは別に、測定器から下りる二本の線を描き、一本は同じ左端子、もう一本は同じ右端子にそれぞれ明確に接触させる。
+11. 保健教材として、同じ大きさの二つの顕微鏡観察模型を無地の薬包と一緒に描く。左の観察範囲には多数の棒状の細菌の模型、右の同じ広さの観察範囲にはごく少数を置き、同じ範囲を比較して細菌の増殖が抑えられる意味を示す。
+12. 透明なポンチ鉢に、果肉や氷の大きな塊が入っていない、なめらかで乳白色の飲み物を描く。同じ飲み物を入れた無地の小さな脚付きグラス、長い柄のおたま、ごく少量の粉の香辛料を添える。
+13. 架空の古代の集落の近くで、稲を植えた田が小さな境杭とあぜで数区画に区切られている。田の管理を担当する人が田の境を手で示し、別々の家族がそれぞれ示された自分の区画へ向かう過程を一場面に描く。
+14. 透明な卓上の理科模型で、同じ大きさの中身の違う球二個が、並んだ平らな道を同じ向き・同じ速さで進む例を見せる。台の脇には同じ二個の試料のうち金属の方が重いと分かる傾いた天秤を置き、進行方向の矢印の長さは等しくする。
+15. 自然科学の小さな卵巣模型の断面を大きく見せ、内部に丸い小さな卵胞がいくつか並び、うち一か所に排卵後のしわのある淡黄色のまとまりが残るように描く。淡黄色の組織を観察する側の中心に寄せる。
+16. 草地の近くに浅い水たまりがある教育用の一枚絵で、草、バッタ、野ウサギ、小鳥、カエル、キツネを置く。草からバッタと野ウサギへ、バッタから小鳥とカエルへ、野ウサギからキツネへ細い矢印をつなぎ、食べられる側から食べる側に向ける。
+",data/batches/2026-12-29-fixed-cursor-16/crop-evidence.json,AI生成イラスト
+84058,みるくぽんち,ミルクポンチ,アルコール・牛乳・砂糖・香料で作ったポンチ。,next1248-mixed16-word-84058.png,透明なポンチ鉢に、果肉や氷の大きな塊が入っていない、なめらかで乳白色の飲み物を描く。同じ飲み物を入れた無地の小さな脚付きグラス、長い柄のおたま、ごく少量の粉の香辛料を添える。,sheets/fixed-cursor-cffa13ac-16.png,12,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 明るい顕微鏡の視野に、細長い体と泳ぐための長い尾をもつ吸虫の幼虫を一個体だけ大きく描く。尾の先が二つに分かれる型のセルカリアを一例とし、体の形と尾のつながりを見せる。
+2. 架空の野球場を三塁側の斜め上から見て、打者が振り抜いたばかりのバットと、内野手の間へ抜ける一球を中央に描く。同じ時間の流れの中で、三塁から来た別の走者が本塁を踏み、打者の打球によって得点が入った関係を一つの場面で見せる。
+3. 学校の天文展示用のシュミットカメラを、一方向に開いた無地の円筒模型として見せる。筒の入口を薄い透明な円形補正板が塞ぎ、反対側の奥に大きな球面の主鏡があり、その間の筒内に小さな湾曲した記録面を置く。
+4. 透明で細かい泡の立つ炭酸飲料を、無地のグラスに一杯だけ描く。そばに香りを示す少量のライムと、成分の由来を説明する独立した乾いたキナの樹皮標本を並べる。酒瓶や混ぜる動作は描かない。
+5. 耳の教育用模型を透明な土台に置き、耳の奥の内耳だけを拡大する。渦巻き形の蝸牛と三つの弧状の半規管、その間をつなぐ前庭を一組として見せ、外耳の輪郭は位置の参考に淡く添える。
+6. 架空の剣道の稽古場を少し離れた横から見て、面と胴をつけた二人が向かい合い、片方が竹刀で相手の面へ打ちかかる一瞬をスポーツ教材として描く。全身と対面する相手が同じ場面内で見える構図にする。
+7. 普段着の架空の男女が二人でこれからの結婚式を相談している。婚約済みの男性を中央にし、隣の相手とすでに指にはめた指輪を見比べている様子を大きく描く。開いた空の指輪ケースと無文字の式場の見取り図を卓上に置く。
+8. 明るい翌朝、普段着の成人が額を押さえ、コップの水を飲まず手に取って休んでいる。卓上の奥には前夜の片づけ前の食卓が少し続き、赤ワインの色が底に残った脚付きグラスとほぼ空の無地のワイン瓶が離れて見える。
+9. 暗すぎない実験台を上から斜めに見て、一本の光が小さな分光板で二つに分かれるホログラフィーの教育模型を描く。一方は小さな立体模型に当たり、模型で散乱した光の一部が記録板に届く。他方は鏡を経て同じ記録板の同じ面へ直接届く。
+10. 透明な電気測定模型の正面を拡大し、左と右に一つずつ金属端子を置く。二端子間に短い銅色の金属帯がある。これとは別に、測定器から下りる二本の線を描き、一本は同じ左端子、もう一本は同じ右端子にそれぞれ明確に接触させる。
+11. 保健教材として、同じ大きさの二つの顕微鏡観察模型を無地の薬包と一緒に描く。左の観察範囲には多数の棒状の細菌の模型、右の同じ広さの観察範囲にはごく少数を置き、同じ範囲を比較して細菌の増殖が抑えられる意味を示す。
+12. 透明なポンチ鉢に、果肉や氷の大きな塊が入っていない、なめらかで乳白色の飲み物を描く。同じ飲み物を入れた無地の小さな脚付きグラス、長い柄のおたま、ごく少量の粉の香辛料を添える。
+13. 架空の古代の集落の近くで、稲を植えた田が小さな境杭とあぜで数区画に区切られている。田の管理を担当する人が田の境を手で示し、別々の家族がそれぞれ示された自分の区画へ向かう過程を一場面に描く。
+14. 透明な卓上の理科模型で、同じ大きさの中身の違う球二個が、並んだ平らな道を同じ向き・同じ速さで進む例を見せる。台の脇には同じ二個の試料のうち金属の方が重いと分かる傾いた天秤を置き、進行方向の矢印の長さは等しくする。
+15. 自然科学の小さな卵巣模型の断面を大きく見せ、内部に丸い小さな卵胞がいくつか並び、うち一か所に排卵後のしわのある淡黄色のまとまりが残るように描く。淡黄色の組織を観察する側の中心に寄せる。
+16. 草地の近くに浅い水たまりがある教育用の一枚絵で、草、バッタ、野ウサギ、小鳥、カエル、キツネを置く。草からバッタと野ウサギへ、バッタから小鳥とカエルへ、野ウサギからキツネへ細い矢印をつなぎ、食べられる側から食べる側に向ける。
+",data/batches/2026-12-29-fixed-cursor-16/crop-evidence.json,AI生成イラスト
+17710,くぶんでん,口分田,律令制で人々に割り当てられた田。,next1248-mixed16-word-17710.png,架空の古代の集落の近くで、稲を植えた田が小さな境杭とあぜで数区画に区切られている。田の管理を担当する人が田の境を手で示し、別々の家族がそれぞれ示された自分の区画へ向かう過程を一場面に描く。,sheets/fixed-cursor-cffa13ac-16.png,13,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 明るい顕微鏡の視野に、細長い体と泳ぐための長い尾をもつ吸虫の幼虫を一個体だけ大きく描く。尾の先が二つに分かれる型のセルカリアを一例とし、体の形と尾のつながりを見せる。
+2. 架空の野球場を三塁側の斜め上から見て、打者が振り抜いたばかりのバットと、内野手の間へ抜ける一球を中央に描く。同じ時間の流れの中で、三塁から来た別の走者が本塁を踏み、打者の打球によって得点が入った関係を一つの場面で見せる。
+3. 学校の天文展示用のシュミットカメラを、一方向に開いた無地の円筒模型として見せる。筒の入口を薄い透明な円形補正板が塞ぎ、反対側の奥に大きな球面の主鏡があり、その間の筒内に小さな湾曲した記録面を置く。
+4. 透明で細かい泡の立つ炭酸飲料を、無地のグラスに一杯だけ描く。そばに香りを示す少量のライムと、成分の由来を説明する独立した乾いたキナの樹皮標本を並べる。酒瓶や混ぜる動作は描かない。
+5. 耳の教育用模型を透明な土台に置き、耳の奥の内耳だけを拡大する。渦巻き形の蝸牛と三つの弧状の半規管、その間をつなぐ前庭を一組として見せ、外耳の輪郭は位置の参考に淡く添える。
+6. 架空の剣道の稽古場を少し離れた横から見て、面と胴をつけた二人が向かい合い、片方が竹刀で相手の面へ打ちかかる一瞬をスポーツ教材として描く。全身と対面する相手が同じ場面内で見える構図にする。
+7. 普段着の架空の男女が二人でこれからの結婚式を相談している。婚約済みの男性を中央にし、隣の相手とすでに指にはめた指輪を見比べている様子を大きく描く。開いた空の指輪ケースと無文字の式場の見取り図を卓上に置く。
+8. 明るい翌朝、普段着の成人が額を押さえ、コップの水を飲まず手に取って休んでいる。卓上の奥には前夜の片づけ前の食卓が少し続き、赤ワインの色が底に残った脚付きグラスとほぼ空の無地のワイン瓶が離れて見える。
+9. 暗すぎない実験台を上から斜めに見て、一本の光が小さな分光板で二つに分かれるホログラフィーの教育模型を描く。一方は小さな立体模型に当たり、模型で散乱した光の一部が記録板に届く。他方は鏡を経て同じ記録板の同じ面へ直接届く。
+10. 透明な電気測定模型の正面を拡大し、左と右に一つずつ金属端子を置く。二端子間に短い銅色の金属帯がある。これとは別に、測定器から下りる二本の線を描き、一本は同じ左端子、もう一本は同じ右端子にそれぞれ明確に接触させる。
+11. 保健教材として、同じ大きさの二つの顕微鏡観察模型を無地の薬包と一緒に描く。左の観察範囲には多数の棒状の細菌の模型、右の同じ広さの観察範囲にはごく少数を置き、同じ範囲を比較して細菌の増殖が抑えられる意味を示す。
+12. 透明なポンチ鉢に、果肉や氷の大きな塊が入っていない、なめらかで乳白色の飲み物を描く。同じ飲み物を入れた無地の小さな脚付きグラス、長い柄のおたま、ごく少量の粉の香辛料を添える。
+13. 架空の古代の集落の近くで、稲を植えた田が小さな境杭とあぜで数区画に区切られている。田の管理を担当する人が田の境を手で示し、別々の家族がそれぞれ示された自分の区画へ向かう過程を一場面に描く。
+14. 透明な卓上の理科模型で、同じ大きさの中身の違う球二個が、並んだ平らな道を同じ向き・同じ速さで進む例を見せる。台の脇には同じ二個の試料のうち金属の方が重いと分かる傾いた天秤を置き、進行方向の矢印の長さは等しくする。
+15. 自然科学の小さな卵巣模型の断面を大きく見せ、内部に丸い小さな卵胞がいくつか並び、うち一か所に排卵後のしわのある淡黄色のまとまりが残るように描く。淡黄色の組織を観察する側の中心に寄せる。
+16. 草地の近くに浅い水たまりがある教育用の一枚絵で、草、バッタ、野ウサギ、小鳥、カエル、キツネを置く。草からバッタと野ウサギへ、バッタから小鳥とカエルへ、野ウサギからキツネへ細い矢印をつなぎ、食べられる側から食べる側に向ける。
+",data/batches/2026-12-29-fixed-cursor-16/crop-evidence.json,AI生成イラスト
+33863,おうたい,黄体,脊椎動物（特に哺乳類）の卵巣で排卵した後の卵胞から生じる淡い黄色の組織。,next1248-mixed16-word-33863.png,自然科学の小さな卵巣模型の断面を大きく見せ、内部に丸い小さな卵胞がいくつか並び、うち一か所に排卵後のしわのある淡黄色のまとまりが残るように描く。淡黄色の組織を観察する側の中心に寄せる。,sheets/fixed-cursor-cffa13ac-16.png,15,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 明るい顕微鏡の視野に、細長い体と泳ぐための長い尾をもつ吸虫の幼虫を一個体だけ大きく描く。尾の先が二つに分かれる型のセルカリアを一例とし、体の形と尾のつながりを見せる。
+2. 架空の野球場を三塁側の斜め上から見て、打者が振り抜いたばかりのバットと、内野手の間へ抜ける一球を中央に描く。同じ時間の流れの中で、三塁から来た別の走者が本塁を踏み、打者の打球によって得点が入った関係を一つの場面で見せる。
+3. 学校の天文展示用のシュミットカメラを、一方向に開いた無地の円筒模型として見せる。筒の入口を薄い透明な円形補正板が塞ぎ、反対側の奥に大きな球面の主鏡があり、その間の筒内に小さな湾曲した記録面を置く。
+4. 透明で細かい泡の立つ炭酸飲料を、無地のグラスに一杯だけ描く。そばに香りを示す少量のライムと、成分の由来を説明する独立した乾いたキナの樹皮標本を並べる。酒瓶や混ぜる動作は描かない。
+5. 耳の教育用模型を透明な土台に置き、耳の奥の内耳だけを拡大する。渦巻き形の蝸牛と三つの弧状の半規管、その間をつなぐ前庭を一組として見せ、外耳の輪郭は位置の参考に淡く添える。
+6. 架空の剣道の稽古場を少し離れた横から見て、面と胴をつけた二人が向かい合い、片方が竹刀で相手の面へ打ちかかる一瞬をスポーツ教材として描く。全身と対面する相手が同じ場面内で見える構図にする。
+7. 普段着の架空の男女が二人でこれからの結婚式を相談している。婚約済みの男性を中央にし、隣の相手とすでに指にはめた指輪を見比べている様子を大きく描く。開いた空の指輪ケースと無文字の式場の見取り図を卓上に置く。
+8. 明るい翌朝、普段着の成人が額を押さえ、コップの水を飲まず手に取って休んでいる。卓上の奥には前夜の片づけ前の食卓が少し続き、赤ワインの色が底に残った脚付きグラスとほぼ空の無地のワイン瓶が離れて見える。
+9. 暗すぎない実験台を上から斜めに見て、一本の光が小さな分光板で二つに分かれるホログラフィーの教育模型を描く。一方は小さな立体模型に当たり、模型で散乱した光の一部が記録板に届く。他方は鏡を経て同じ記録板の同じ面へ直接届く。
+10. 透明な電気測定模型の正面を拡大し、左と右に一つずつ金属端子を置く。二端子間に短い銅色の金属帯がある。これとは別に、測定器から下りる二本の線を描き、一本は同じ左端子、もう一本は同じ右端子にそれぞれ明確に接触させる。
+11. 保健教材として、同じ大きさの二つの顕微鏡観察模型を無地の薬包と一緒に描く。左の観察範囲には多数の棒状の細菌の模型、右の同じ広さの観察範囲にはごく少数を置き、同じ範囲を比較して細菌の増殖が抑えられる意味を示す。
+12. 透明なポンチ鉢に、果肉や氷の大きな塊が入っていない、なめらかで乳白色の飲み物を描く。同じ飲み物を入れた無地の小さな脚付きグラス、長い柄のおたま、ごく少量の粉の香辛料を添える。
+13. 架空の古代の集落の近くで、稲を植えた田が小さな境杭とあぜで数区画に区切られている。田の管理を担当する人が田の境を手で示し、別々の家族がそれぞれ示された自分の区画へ向かう過程を一場面に描く。
+14. 透明な卓上の理科模型で、同じ大きさの中身の違う球二個が、並んだ平らな道を同じ向き・同じ速さで進む例を見せる。台の脇には同じ二個の試料のうち金属の方が重いと分かる傾いた天秤を置き、進行方向の矢印の長さは等しくする。
+15. 自然科学の小さな卵巣模型の断面を大きく見せ、内部に丸い小さな卵胞がいくつか並び、うち一か所に排卵後のしわのある淡黄色のまとまりが残るように描く。淡黄色の組織を観察する側の中心に寄せる。
+16. 草地の近くに浅い水たまりがある教育用の一枚絵で、草、バッタ、野ウサギ、小鳥、カエル、キツネを置く。草からバッタと野ウサギへ、バッタから小鳥とカエルへ、野ウサギからキツネへ細い矢印をつなぎ、食べられる側から食べる側に向ける。
+",data/batches/2026-12-29-fixed-cursor-16/crop-evidence.json,AI生成イラスト
+39824,しょくもつもう,食物網,生物どうしの食う・食われる関係が、複数の食物連鎖によって網のようにつながったもの。,next1248-mixed16-word-39824.png,草地の近くに浅い水たまりがある教育用の一枚絵で、草、バッタ、野ウサギ、小鳥、カエル、キツネを置く。草からバッタと野ウサギへ、バッタから小鳥とカエルへ、野ウサギからキツネへ細い矢印をつなぎ、食べられる側から食べる側に向ける。,sheets/fixed-cursor-cffa13ac-16.png,16,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 明るい顕微鏡の視野に、細長い体と泳ぐための長い尾をもつ吸虫の幼虫を一個体だけ大きく描く。尾の先が二つに分かれる型のセルカリアを一例とし、体の形と尾のつながりを見せる。
+2. 架空の野球場を三塁側の斜め上から見て、打者が振り抜いたばかりのバットと、内野手の間へ抜ける一球を中央に描く。同じ時間の流れの中で、三塁から来た別の走者が本塁を踏み、打者の打球によって得点が入った関係を一つの場面で見せる。
+3. 学校の天文展示用のシュミットカメラを、一方向に開いた無地の円筒模型として見せる。筒の入口を薄い透明な円形補正板が塞ぎ、反対側の奥に大きな球面の主鏡があり、その間の筒内に小さな湾曲した記録面を置く。
+4. 透明で細かい泡の立つ炭酸飲料を、無地のグラスに一杯だけ描く。そばに香りを示す少量のライムと、成分の由来を説明する独立した乾いたキナの樹皮標本を並べる。酒瓶や混ぜる動作は描かない。
+5. 耳の教育用模型を透明な土台に置き、耳の奥の内耳だけを拡大する。渦巻き形の蝸牛と三つの弧状の半規管、その間をつなぐ前庭を一組として見せ、外耳の輪郭は位置の参考に淡く添える。
+6. 架空の剣道の稽古場を少し離れた横から見て、面と胴をつけた二人が向かい合い、片方が竹刀で相手の面へ打ちかかる一瞬をスポーツ教材として描く。全身と対面する相手が同じ場面内で見える構図にする。
+7. 普段着の架空の男女が二人でこれからの結婚式を相談している。婚約済みの男性を中央にし、隣の相手とすでに指にはめた指輪を見比べている様子を大きく描く。開いた空の指輪ケースと無文字の式場の見取り図を卓上に置く。
+8. 明るい翌朝、普段着の成人が額を押さえ、コップの水を飲まず手に取って休んでいる。卓上の奥には前夜の片づけ前の食卓が少し続き、赤ワインの色が底に残った脚付きグラスとほぼ空の無地のワイン瓶が離れて見える。
+9. 暗すぎない実験台を上から斜めに見て、一本の光が小さな分光板で二つに分かれるホログラフィーの教育模型を描く。一方は小さな立体模型に当たり、模型で散乱した光の一部が記録板に届く。他方は鏡を経て同じ記録板の同じ面へ直接届く。
+10. 透明な電気測定模型の正面を拡大し、左と右に一つずつ金属端子を置く。二端子間に短い銅色の金属帯がある。これとは別に、測定器から下りる二本の線を描き、一本は同じ左端子、もう一本は同じ右端子にそれぞれ明確に接触させる。
+11. 保健教材として、同じ大きさの二つの顕微鏡観察模型を無地の薬包と一緒に描く。左の観察範囲には多数の棒状の細菌の模型、右の同じ広さの観察範囲にはごく少数を置き、同じ範囲を比較して細菌の増殖が抑えられる意味を示す。
+12. 透明なポンチ鉢に、果肉や氷の大きな塊が入っていない、なめらかで乳白色の飲み物を描く。同じ飲み物を入れた無地の小さな脚付きグラス、長い柄のおたま、ごく少量の粉の香辛料を添える。
+13. 架空の古代の集落の近くで、稲を植えた田が小さな境杭とあぜで数区画に区切られている。田の管理を担当する人が田の境を手で示し、別々の家族がそれぞれ示された自分の区画へ向かう過程を一場面に描く。
+14. 透明な卓上の理科模型で、同じ大きさの中身の違う球二個が、並んだ平らな道を同じ向き・同じ速さで進む例を見せる。台の脇には同じ二個の試料のうち金属の方が重いと分かる傾いた天秤を置き、進行方向の矢印の長さは等しくする。
+15. 自然科学の小さな卵巣模型の断面を大きく見せ、内部に丸い小さな卵胞がいくつか並び、うち一か所に排卵後のしわのある淡黄色のまとまりが残るように描く。淡黄色の組織を観察する側の中心に寄せる。
+16. 草地の近くに浅い水たまりがある教育用の一枚絵で、草、バッタ、野ウサギ、小鳥、カエル、キツネを置く。草からバッタと野ウサギへ、バッタから小鳥とカエルへ、野ウサギからキツネへ細い矢印をつなぎ、食べられる側から食べる側に向ける。
+",data/batches/2026-12-29-fixed-cursor-16/crop-evidence.json,AI生成イラスト
