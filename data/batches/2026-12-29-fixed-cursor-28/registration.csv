@@ -1,0 +1,575 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+39377,ぷろもーたー,プロモーター,新しい商品やサービス、イベントなどを宣伝し、売上や人気を増やすために活動する人。,next1248-ordinary28-word-39377.png,催しの案内を担当する人物が、会場の外で、イベントの簡単な絵を載せた案内紙を近づいてきた人へ渡している。会場名や商標は描かず、舞台で上演する人は主役にしない。,sheets/fixed-cursor-038f691f-28.png,1,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 催しの案内を担当する人物が、会場の外で、イベントの簡単な絵を載せた案内紙を近づいてきた人へ渡している。会場名や商標は描かず、舞台で上演する人は主役にしない。
+2. 筋肉の細い筋原線維の拡大で、太いミオシンの線維を中央に置き、その小さな突起がそばの細いアクチンの線維に触れている様子を見せる。太い側を濃い色、細い側を淡い別色にする。
+3. 丸い模型一個と四角い模型一個が組になって一個の完成品になる。作る前には丸い模型が二個、四角い模型が三個あり、作ったあとは二組の完成品と一個の四角い模型が残る。丸い側の材料が先になくなる構図。
+4. 生体膜の小さな断面を、親水性の丸い頭が外側、疎水性の細い尾が向かい合う二層として描く。大きさや形の異なるたんぱく質が、その一部に島のように埋め込まれ、膜の面に沿う短い動きで流動性も示す。
+5. 一枚の生体膜の横断面を境に、同じ側から近づく二種類の粒を描く。片方は通路を経て反対側へ進み、ほかの粒は同じ側にとどまる。
+6. 大きい一つの酵素のくぼみと、形が違う二つの小さな分子を描く。ぴったり合う一方だけが反応し、横の小窓ではその分子からできた生成物が外へ離れる。もう一方は酵素から離れたまま。
+7. 一本の長い神経の軸索が数個の短い髄鞘でとぎれとぎれに覆われているところを描き、隣り合う髄鞘の間のごく狭い切れ目の一つを短い指示線で示す。中心の軸索は連続させる。
+8. 一本の神経の軸索にそって覆いがとぎれる短いすき間を三つ描く。信号は等しい向きの短い弧で一つのすき間から次のすき間へ順に伝わる。軸索は一本につながったまま。
+9. 横紋筋の小さな内部構造を、ゆるんだときと縮んだときで対比する。色の異なる二種類の糸の長さは両方の状態で変えず、縮んだ側では両端からの細い糸が、中央の太い糸の上へ深く滑り込む。
+10. 緑の草が広い段、その草を食べるバッタが中ほどの段、バッタを食べるカエルが小さい段をなす三段のピラミッド。段は下から上へ幅が狭まり、余分な動物や森林の風景は足さない。
+11. 同じ種類の二本の若木がすぐ近くに生え、葉を広げて同じ日光を受けようとする様子。葉の形をそろえ、別の種類や捕食、争う動物の表情は入れない。
+12. 異なる種類だと分かる二つの植物が、乾いた土の同じ小さな湿った部分に根を伸ばしている断面。葉や根の色を描き分け、共通の限られた水分に視線が集まるようにする。
+13. 同じ狭い湿地の場所に始めは別の種類の植物が二つ育っているが、時間がたつと水を得やすい一方だけがその場所を占める様子を左右に並べる。場所の輪郭、日光、土は同じに保つ。
+14. 二つの近縁な生き物を示す枝のそばに、祖先から各枝へ時間に沿って少しずつ違いがたまる二組の短い色の並びを置く。違いの何個かを目印で示し、その蓄積から枝が分かれた時点を推定する視線の流れを作る。
+15. 三つのよく似た植物の小さな姿を枝先に置き、各植物の配列を単純な色の並びで見せる。似た配列を持つ二つの枝は短い共通の枝で結び、もう一つはより手前で分ける。
+16. 地震計が左から右へ記録する一本の線を大きく描く。初めは静かな線、次に小さな揺れ、その後により大きな揺れが続く。最初の小さな区間だけを淡く囲む。
+",data/batches/2026-12-29-fixed-cursor-28/crop-evidence.json,AI生成イラスト
+39631,みおしん,ミオシン,筋肉の収縮を起こさせるたんぱく質。,next1248-ordinary28-word-39631.png,筋肉の細い筋原線維の拡大で、太いミオシンの線維を中央に置き、その小さな突起がそばの細いアクチンの線維に触れている様子を見せる。太い側を濃い色、細い側を淡い別色にする。,sheets/fixed-cursor-038f691f-28.png,2,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 催しの案内を担当する人物が、会場の外で、イベントの簡単な絵を載せた案内紙を近づいてきた人へ渡している。会場名や商標は描かず、舞台で上演する人は主役にしない。
+2. 筋肉の細い筋原線維の拡大で、太いミオシンの線維を中央に置き、その小さな突起がそばの細いアクチンの線維に触れている様子を見せる。太い側を濃い色、細い側を淡い別色にする。
+3. 丸い模型一個と四角い模型一個が組になって一個の完成品になる。作る前には丸い模型が二個、四角い模型が三個あり、作ったあとは二組の完成品と一個の四角い模型が残る。丸い側の材料が先になくなる構図。
+4. 生体膜の小さな断面を、親水性の丸い頭が外側、疎水性の細い尾が向かい合う二層として描く。大きさや形の異なるたんぱく質が、その一部に島のように埋め込まれ、膜の面に沿う短い動きで流動性も示す。
+5. 一枚の生体膜の横断面を境に、同じ側から近づく二種類の粒を描く。片方は通路を経て反対側へ進み、ほかの粒は同じ側にとどまる。
+6. 大きい一つの酵素のくぼみと、形が違う二つの小さな分子を描く。ぴったり合う一方だけが反応し、横の小窓ではその分子からできた生成物が外へ離れる。もう一方は酵素から離れたまま。
+7. 一本の長い神経の軸索が数個の短い髄鞘でとぎれとぎれに覆われているところを描き、隣り合う髄鞘の間のごく狭い切れ目の一つを短い指示線で示す。中心の軸索は連続させる。
+8. 一本の神経の軸索にそって覆いがとぎれる短いすき間を三つ描く。信号は等しい向きの短い弧で一つのすき間から次のすき間へ順に伝わる。軸索は一本につながったまま。
+9. 横紋筋の小さな内部構造を、ゆるんだときと縮んだときで対比する。色の異なる二種類の糸の長さは両方の状態で変えず、縮んだ側では両端からの細い糸が、中央の太い糸の上へ深く滑り込む。
+10. 緑の草が広い段、その草を食べるバッタが中ほどの段、バッタを食べるカエルが小さい段をなす三段のピラミッド。段は下から上へ幅が狭まり、余分な動物や森林の風景は足さない。
+11. 同じ種類の二本の若木がすぐ近くに生え、葉を広げて同じ日光を受けようとする様子。葉の形をそろえ、別の種類や捕食、争う動物の表情は入れない。
+12. 異なる種類だと分かる二つの植物が、乾いた土の同じ小さな湿った部分に根を伸ばしている断面。葉や根の色を描き分け、共通の限られた水分に視線が集まるようにする。
+13. 同じ狭い湿地の場所に始めは別の種類の植物が二つ育っているが、時間がたつと水を得やすい一方だけがその場所を占める様子を左右に並べる。場所の輪郭、日光、土は同じに保つ。
+14. 二つの近縁な生き物を示す枝のそばに、祖先から各枝へ時間に沿って少しずつ違いがたまる二組の短い色の並びを置く。違いの何個かを目印で示し、その蓄積から枝が分かれた時点を推定する視線の流れを作る。
+15. 三つのよく似た植物の小さな姿を枝先に置き、各植物の配列を単純な色の並びで見せる。似た配列を持つ二つの枝は短い共通の枝で結び、もう一つはより手前で分ける。
+16. 地震計が左から右へ記録する一本の線を大きく描く。初めは静かな線、次に小さな揺れ、その後により大きな揺れが続く。最初の小さな区間だけを淡く囲む。
+",data/batches/2026-12-29-fixed-cursor-28/crop-evidence.json,AI生成イラスト
+39715,げんていはんのうぶつ,限定反応物,反応で先に使い切られ、生成物の最大量を決める反応物。,next1248-ordinary28-word-39715.png,丸い模型一個と四角い模型一個が組になって一個の完成品になる。作る前には丸い模型が二個、四角い模型が三個あり、作ったあとは二組の完成品と一個の四角い模型が残る。丸い側の材料が先になくなる構図。,sheets/fixed-cursor-038f691f-28.png,3,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 催しの案内を担当する人物が、会場の外で、イベントの簡単な絵を載せた案内紙を近づいてきた人へ渡している。会場名や商標は描かず、舞台で上演する人は主役にしない。
+2. 筋肉の細い筋原線維の拡大で、太いミオシンの線維を中央に置き、その小さな突起がそばの細いアクチンの線維に触れている様子を見せる。太い側を濃い色、細い側を淡い別色にする。
+3. 丸い模型一個と四角い模型一個が組になって一個の完成品になる。作る前には丸い模型が二個、四角い模型が三個あり、作ったあとは二組の完成品と一個の四角い模型が残る。丸い側の材料が先になくなる構図。
+4. 生体膜の小さな断面を、親水性の丸い頭が外側、疎水性の細い尾が向かい合う二層として描く。大きさや形の異なるたんぱく質が、その一部に島のように埋め込まれ、膜の面に沿う短い動きで流動性も示す。
+5. 一枚の生体膜の横断面を境に、同じ側から近づく二種類の粒を描く。片方は通路を経て反対側へ進み、ほかの粒は同じ側にとどまる。
+6. 大きい一つの酵素のくぼみと、形が違う二つの小さな分子を描く。ぴったり合う一方だけが反応し、横の小窓ではその分子からできた生成物が外へ離れる。もう一方は酵素から離れたまま。
+7. 一本の長い神経の軸索が数個の短い髄鞘でとぎれとぎれに覆われているところを描き、隣り合う髄鞘の間のごく狭い切れ目の一つを短い指示線で示す。中心の軸索は連続させる。
+8. 一本の神経の軸索にそって覆いがとぎれる短いすき間を三つ描く。信号は等しい向きの短い弧で一つのすき間から次のすき間へ順に伝わる。軸索は一本につながったまま。
+9. 横紋筋の小さな内部構造を、ゆるんだときと縮んだときで対比する。色の異なる二種類の糸の長さは両方の状態で変えず、縮んだ側では両端からの細い糸が、中央の太い糸の上へ深く滑り込む。
+10. 緑の草が広い段、その草を食べるバッタが中ほどの段、バッタを食べるカエルが小さい段をなす三段のピラミッド。段は下から上へ幅が狭まり、余分な動物や森林の風景は足さない。
+11. 同じ種類の二本の若木がすぐ近くに生え、葉を広げて同じ日光を受けようとする様子。葉の形をそろえ、別の種類や捕食、争う動物の表情は入れない。
+12. 異なる種類だと分かる二つの植物が、乾いた土の同じ小さな湿った部分に根を伸ばしている断面。葉や根の色を描き分け、共通の限られた水分に視線が集まるようにする。
+13. 同じ狭い湿地の場所に始めは別の種類の植物が二つ育っているが、時間がたつと水を得やすい一方だけがその場所を占める様子を左右に並べる。場所の輪郭、日光、土は同じに保つ。
+14. 二つの近縁な生き物を示す枝のそばに、祖先から各枝へ時間に沿って少しずつ違いがたまる二組の短い色の並びを置く。違いの何個かを目印で示し、その蓄積から枝が分かれた時点を推定する視線の流れを作る。
+15. 三つのよく似た植物の小さな姿を枝先に置き、各植物の配列を単純な色の並びで見せる。似た配列を持つ二つの枝は短い共通の枝で結び、もう一つはより手前で分ける。
+16. 地震計が左から右へ記録する一本の線を大きく描く。初めは静かな線、次に小さな揺れ、その後により大きな揺れが続く。最初の小さな区間だけを淡く囲む。
+",data/batches/2026-12-29-fixed-cursor-28/crop-evidence.json,AI生成イラスト
+39784,りゅうどうもざいくもでる,流動モザイクモデル,流動性のある脂質二重層にタンパク質が組み込まれたものとして、生体膜を説明する模型。,next1248-ordinary28-word-39784.png,生体膜の小さな断面を、親水性の丸い頭が外側、疎水性の細い尾が向かい合う二層として描く。大きさや形の異なるたんぱく質が、その一部に島のように埋め込まれ、膜の面に沿う短い動きで流動性も示す。,sheets/fixed-cursor-038f691f-28.png,4,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 催しの案内を担当する人物が、会場の外で、イベントの簡単な絵を載せた案内紙を近づいてきた人へ渡している。会場名や商標は描かず、舞台で上演する人は主役にしない。
+2. 筋肉の細い筋原線維の拡大で、太いミオシンの線維を中央に置き、その小さな突起がそばの細いアクチンの線維に触れている様子を見せる。太い側を濃い色、細い側を淡い別色にする。
+3. 丸い模型一個と四角い模型一個が組になって一個の完成品になる。作る前には丸い模型が二個、四角い模型が三個あり、作ったあとは二組の完成品と一個の四角い模型が残る。丸い側の材料が先になくなる構図。
+4. 生体膜の小さな断面を、親水性の丸い頭が外側、疎水性の細い尾が向かい合う二層として描く。大きさや形の異なるたんぱく質が、その一部に島のように埋め込まれ、膜の面に沿う短い動きで流動性も示す。
+5. 一枚の生体膜の横断面を境に、同じ側から近づく二種類の粒を描く。片方は通路を経て反対側へ進み、ほかの粒は同じ側にとどまる。
+6. 大きい一つの酵素のくぼみと、形が違う二つの小さな分子を描く。ぴったり合う一方だけが反応し、横の小窓ではその分子からできた生成物が外へ離れる。もう一方は酵素から離れたまま。
+7. 一本の長い神経の軸索が数個の短い髄鞘でとぎれとぎれに覆われているところを描き、隣り合う髄鞘の間のごく狭い切れ目の一つを短い指示線で示す。中心の軸索は連続させる。
+8. 一本の神経の軸索にそって覆いがとぎれる短いすき間を三つ描く。信号は等しい向きの短い弧で一つのすき間から次のすき間へ順に伝わる。軸索は一本につながったまま。
+9. 横紋筋の小さな内部構造を、ゆるんだときと縮んだときで対比する。色の異なる二種類の糸の長さは両方の状態で変えず、縮んだ側では両端からの細い糸が、中央の太い糸の上へ深く滑り込む。
+10. 緑の草が広い段、その草を食べるバッタが中ほどの段、バッタを食べるカエルが小さい段をなす三段のピラミッド。段は下から上へ幅が狭まり、余分な動物や森林の風景は足さない。
+11. 同じ種類の二本の若木がすぐ近くに生え、葉を広げて同じ日光を受けようとする様子。葉の形をそろえ、別の種類や捕食、争う動物の表情は入れない。
+12. 異なる種類だと分かる二つの植物が、乾いた土の同じ小さな湿った部分に根を伸ばしている断面。葉や根の色を描き分け、共通の限られた水分に視線が集まるようにする。
+13. 同じ狭い湿地の場所に始めは別の種類の植物が二つ育っているが、時間がたつと水を得やすい一方だけがその場所を占める様子を左右に並べる。場所の輪郭、日光、土は同じに保つ。
+14. 二つの近縁な生き物を示す枝のそばに、祖先から各枝へ時間に沿って少しずつ違いがたまる二組の短い色の並びを置く。違いの何個かを目印で示し、その蓄積から枝が分かれた時点を推定する視線の流れを作る。
+15. 三つのよく似た植物の小さな姿を枝先に置き、各植物の配列を単純な色の並びで見せる。似た配列を持つ二つの枝は短い共通の枝で結び、もう一つはより手前で分ける。
+16. 地震計が左から右へ記録する一本の線を大きく描く。初めは静かな線、次に小さな揺れ、その後により大きな揺れが続く。最初の小さな区間だけを淡く囲む。
+",data/batches/2026-12-29-fixed-cursor-28/crop-evidence.json,AI生成イラスト
+39786,せんたくてきとうかせい,選択的透過性,生体膜が、物質の種類などによって通しやすさを変える性質。,next1248-ordinary28-word-39786.png,一枚の生体膜の横断面を境に、同じ側から近づく二種類の粒を描く。片方は通路を経て反対側へ進み、ほかの粒は同じ側にとどまる。,sheets/fixed-cursor-038f691f-28.png,5,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 催しの案内を担当する人物が、会場の外で、イベントの簡単な絵を載せた案内紙を近づいてきた人へ渡している。会場名や商標は描かず、舞台で上演する人は主役にしない。
+2. 筋肉の細い筋原線維の拡大で、太いミオシンの線維を中央に置き、その小さな突起がそばの細いアクチンの線維に触れている様子を見せる。太い側を濃い色、細い側を淡い別色にする。
+3. 丸い模型一個と四角い模型一個が組になって一個の完成品になる。作る前には丸い模型が二個、四角い模型が三個あり、作ったあとは二組の完成品と一個の四角い模型が残る。丸い側の材料が先になくなる構図。
+4. 生体膜の小さな断面を、親水性の丸い頭が外側、疎水性の細い尾が向かい合う二層として描く。大きさや形の異なるたんぱく質が、その一部に島のように埋め込まれ、膜の面に沿う短い動きで流動性も示す。
+5. 一枚の生体膜の横断面を境に、同じ側から近づく二種類の粒を描く。片方は通路を経て反対側へ進み、ほかの粒は同じ側にとどまる。
+6. 大きい一つの酵素のくぼみと、形が違う二つの小さな分子を描く。ぴったり合う一方だけが反応し、横の小窓ではその分子からできた生成物が外へ離れる。もう一方は酵素から離れたまま。
+7. 一本の長い神経の軸索が数個の短い髄鞘でとぎれとぎれに覆われているところを描き、隣り合う髄鞘の間のごく狭い切れ目の一つを短い指示線で示す。中心の軸索は連続させる。
+8. 一本の神経の軸索にそって覆いがとぎれる短いすき間を三つ描く。信号は等しい向きの短い弧で一つのすき間から次のすき間へ順に伝わる。軸索は一本につながったまま。
+9. 横紋筋の小さな内部構造を、ゆるんだときと縮んだときで対比する。色の異なる二種類の糸の長さは両方の状態で変えず、縮んだ側では両端からの細い糸が、中央の太い糸の上へ深く滑り込む。
+10. 緑の草が広い段、その草を食べるバッタが中ほどの段、バッタを食べるカエルが小さい段をなす三段のピラミッド。段は下から上へ幅が狭まり、余分な動物や森林の風景は足さない。
+11. 同じ種類の二本の若木がすぐ近くに生え、葉を広げて同じ日光を受けようとする様子。葉の形をそろえ、別の種類や捕食、争う動物の表情は入れない。
+12. 異なる種類だと分かる二つの植物が、乾いた土の同じ小さな湿った部分に根を伸ばしている断面。葉や根の色を描き分け、共通の限られた水分に視線が集まるようにする。
+13. 同じ狭い湿地の場所に始めは別の種類の植物が二つ育っているが、時間がたつと水を得やすい一方だけがその場所を占める様子を左右に並べる。場所の輪郭、日光、土は同じに保つ。
+14. 二つの近縁な生き物を示す枝のそばに、祖先から各枝へ時間に沿って少しずつ違いがたまる二組の短い色の並びを置く。違いの何個かを目印で示し、その蓄積から枝が分かれた時点を推定する視線の流れを作る。
+15. 三つのよく似た植物の小さな姿を枝先に置き、各植物の配列を単純な色の並びで見せる。似た配列を持つ二つの枝は短い共通の枝で結び、もう一つはより手前で分ける。
+16. 地震計が左から右へ記録する一本の線を大きく描く。初めは静かな線、次に小さな揺れ、その後により大きな揺れが続く。最初の小さな区間だけを淡く囲む。
+",data/batches/2026-12-29-fixed-cursor-28/crop-evidence.json,AI生成イラスト
+39787,きしつとくいせい,基質特異性,酵素が、特定の基質を選んで反応させる性質。,next1248-ordinary28-word-39787.png,大きい一つの酵素のくぼみと、形が違う二つの小さな分子を描く。ぴったり合う一方だけが反応し、横の小窓ではその分子からできた生成物が外へ離れる。もう一方は酵素から離れたまま。,sheets/fixed-cursor-038f691f-28.png,6,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 催しの案内を担当する人物が、会場の外で、イベントの簡単な絵を載せた案内紙を近づいてきた人へ渡している。会場名や商標は描かず、舞台で上演する人は主役にしない。
+2. 筋肉の細い筋原線維の拡大で、太いミオシンの線維を中央に置き、その小さな突起がそばの細いアクチンの線維に触れている様子を見せる。太い側を濃い色、細い側を淡い別色にする。
+3. 丸い模型一個と四角い模型一個が組になって一個の完成品になる。作る前には丸い模型が二個、四角い模型が三個あり、作ったあとは二組の完成品と一個の四角い模型が残る。丸い側の材料が先になくなる構図。
+4. 生体膜の小さな断面を、親水性の丸い頭が外側、疎水性の細い尾が向かい合う二層として描く。大きさや形の異なるたんぱく質が、その一部に島のように埋め込まれ、膜の面に沿う短い動きで流動性も示す。
+5. 一枚の生体膜の横断面を境に、同じ側から近づく二種類の粒を描く。片方は通路を経て反対側へ進み、ほかの粒は同じ側にとどまる。
+6. 大きい一つの酵素のくぼみと、形が違う二つの小さな分子を描く。ぴったり合う一方だけが反応し、横の小窓ではその分子からできた生成物が外へ離れる。もう一方は酵素から離れたまま。
+7. 一本の長い神経の軸索が数個の短い髄鞘でとぎれとぎれに覆われているところを描き、隣り合う髄鞘の間のごく狭い切れ目の一つを短い指示線で示す。中心の軸索は連続させる。
+8. 一本の神経の軸索にそって覆いがとぎれる短いすき間を三つ描く。信号は等しい向きの短い弧で一つのすき間から次のすき間へ順に伝わる。軸索は一本につながったまま。
+9. 横紋筋の小さな内部構造を、ゆるんだときと縮んだときで対比する。色の異なる二種類の糸の長さは両方の状態で変えず、縮んだ側では両端からの細い糸が、中央の太い糸の上へ深く滑り込む。
+10. 緑の草が広い段、その草を食べるバッタが中ほどの段、バッタを食べるカエルが小さい段をなす三段のピラミッド。段は下から上へ幅が狭まり、余分な動物や森林の風景は足さない。
+11. 同じ種類の二本の若木がすぐ近くに生え、葉を広げて同じ日光を受けようとする様子。葉の形をそろえ、別の種類や捕食、争う動物の表情は入れない。
+12. 異なる種類だと分かる二つの植物が、乾いた土の同じ小さな湿った部分に根を伸ばしている断面。葉や根の色を描き分け、共通の限られた水分に視線が集まるようにする。
+13. 同じ狭い湿地の場所に始めは別の種類の植物が二つ育っているが、時間がたつと水を得やすい一方だけがその場所を占める様子を左右に並べる。場所の輪郭、日光、土は同じに保つ。
+14. 二つの近縁な生き物を示す枝のそばに、祖先から各枝へ時間に沿って少しずつ違いがたまる二組の短い色の並びを置く。違いの何個かを目印で示し、その蓄積から枝が分かれた時点を推定する視線の流れを作る。
+15. 三つのよく似た植物の小さな姿を枝先に置き、各植物の配列を単純な色の並びで見せる。似た配列を持つ二つの枝は短い共通の枝で結び、もう一つはより手前で分ける。
+16. 地震計が左から右へ記録する一本の線を大きく描く。初めは静かな線、次に小さな揺れ、その後により大きな揺れが続く。最初の小さな区間だけを淡く囲む。
+",data/batches/2026-12-29-fixed-cursor-28/crop-evidence.json,AI生成イラスト
+39810,らんびえこうりん,ランビエ絞輪,有髄神経の軸索で髄鞘が途切れている部分。跳躍伝導に関わる。,next1248-ordinary28-word-39810.png,一本の長い神経の軸索が数個の短い髄鞘でとぎれとぎれに覆われているところを描き、隣り合う髄鞘の間のごく狭い切れ目の一つを短い指示線で示す。中心の軸索は連続させる。,sheets/fixed-cursor-038f691f-28.png,7,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 催しの案内を担当する人物が、会場の外で、イベントの簡単な絵を載せた案内紙を近づいてきた人へ渡している。会場名や商標は描かず、舞台で上演する人は主役にしない。
+2. 筋肉の細い筋原線維の拡大で、太いミオシンの線維を中央に置き、その小さな突起がそばの細いアクチンの線維に触れている様子を見せる。太い側を濃い色、細い側を淡い別色にする。
+3. 丸い模型一個と四角い模型一個が組になって一個の完成品になる。作る前には丸い模型が二個、四角い模型が三個あり、作ったあとは二組の完成品と一個の四角い模型が残る。丸い側の材料が先になくなる構図。
+4. 生体膜の小さな断面を、親水性の丸い頭が外側、疎水性の細い尾が向かい合う二層として描く。大きさや形の異なるたんぱく質が、その一部に島のように埋め込まれ、膜の面に沿う短い動きで流動性も示す。
+5. 一枚の生体膜の横断面を境に、同じ側から近づく二種類の粒を描く。片方は通路を経て反対側へ進み、ほかの粒は同じ側にとどまる。
+6. 大きい一つの酵素のくぼみと、形が違う二つの小さな分子を描く。ぴったり合う一方だけが反応し、横の小窓ではその分子からできた生成物が外へ離れる。もう一方は酵素から離れたまま。
+7. 一本の長い神経の軸索が数個の短い髄鞘でとぎれとぎれに覆われているところを描き、隣り合う髄鞘の間のごく狭い切れ目の一つを短い指示線で示す。中心の軸索は連続させる。
+8. 一本の神経の軸索にそって覆いがとぎれる短いすき間を三つ描く。信号は等しい向きの短い弧で一つのすき間から次のすき間へ順に伝わる。軸索は一本につながったまま。
+9. 横紋筋の小さな内部構造を、ゆるんだときと縮んだときで対比する。色の異なる二種類の糸の長さは両方の状態で変えず、縮んだ側では両端からの細い糸が、中央の太い糸の上へ深く滑り込む。
+10. 緑の草が広い段、その草を食べるバッタが中ほどの段、バッタを食べるカエルが小さい段をなす三段のピラミッド。段は下から上へ幅が狭まり、余分な動物や森林の風景は足さない。
+11. 同じ種類の二本の若木がすぐ近くに生え、葉を広げて同じ日光を受けようとする様子。葉の形をそろえ、別の種類や捕食、争う動物の表情は入れない。
+12. 異なる種類だと分かる二つの植物が、乾いた土の同じ小さな湿った部分に根を伸ばしている断面。葉や根の色を描き分け、共通の限られた水分に視線が集まるようにする。
+13. 同じ狭い湿地の場所に始めは別の種類の植物が二つ育っているが、時間がたつと水を得やすい一方だけがその場所を占める様子を左右に並べる。場所の輪郭、日光、土は同じに保つ。
+14. 二つの近縁な生き物を示す枝のそばに、祖先から各枝へ時間に沿って少しずつ違いがたまる二組の短い色の並びを置く。違いの何個かを目印で示し、その蓄積から枝が分かれた時点を推定する視線の流れを作る。
+15. 三つのよく似た植物の小さな姿を枝先に置き、各植物の配列を単純な色の並びで見せる。似た配列を持つ二つの枝は短い共通の枝で結び、もう一つはより手前で分ける。
+16. 地震計が左から右へ記録する一本の線を大きく描く。初めは静かな線、次に小さな揺れ、その後により大きな揺れが続く。最初の小さな区間だけを淡く囲む。
+",data/batches/2026-12-29-fixed-cursor-28/crop-evidence.json,AI生成イラスト
+39813,ちょうやくでんどう,跳躍伝導,有髄神経で、ランビエ絞輪から次の絞輪へ興奮が伝わる速い伝導方式。,next1248-ordinary28-word-39813.png,一本の神経の軸索にそって覆いがとぎれる短いすき間を三つ描く。信号は等しい向きの短い弧で一つのすき間から次のすき間へ順に伝わる。軸索は一本につながったまま。,sheets/fixed-cursor-038f691f-28.png,8,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 催しの案内を担当する人物が、会場の外で、イベントの簡単な絵を載せた案内紙を近づいてきた人へ渡している。会場名や商標は描かず、舞台で上演する人は主役にしない。
+2. 筋肉の細い筋原線維の拡大で、太いミオシンの線維を中央に置き、その小さな突起がそばの細いアクチンの線維に触れている様子を見せる。太い側を濃い色、細い側を淡い別色にする。
+3. 丸い模型一個と四角い模型一個が組になって一個の完成品になる。作る前には丸い模型が二個、四角い模型が三個あり、作ったあとは二組の完成品と一個の四角い模型が残る。丸い側の材料が先になくなる構図。
+4. 生体膜の小さな断面を、親水性の丸い頭が外側、疎水性の細い尾が向かい合う二層として描く。大きさや形の異なるたんぱく質が、その一部に島のように埋め込まれ、膜の面に沿う短い動きで流動性も示す。
+5. 一枚の生体膜の横断面を境に、同じ側から近づく二種類の粒を描く。片方は通路を経て反対側へ進み、ほかの粒は同じ側にとどまる。
+6. 大きい一つの酵素のくぼみと、形が違う二つの小さな分子を描く。ぴったり合う一方だけが反応し、横の小窓ではその分子からできた生成物が外へ離れる。もう一方は酵素から離れたまま。
+7. 一本の長い神経の軸索が数個の短い髄鞘でとぎれとぎれに覆われているところを描き、隣り合う髄鞘の間のごく狭い切れ目の一つを短い指示線で示す。中心の軸索は連続させる。
+8. 一本の神経の軸索にそって覆いがとぎれる短いすき間を三つ描く。信号は等しい向きの短い弧で一つのすき間から次のすき間へ順に伝わる。軸索は一本につながったまま。
+9. 横紋筋の小さな内部構造を、ゆるんだときと縮んだときで対比する。色の異なる二種類の糸の長さは両方の状態で変えず、縮んだ側では両端からの細い糸が、中央の太い糸の上へ深く滑り込む。
+10. 緑の草が広い段、その草を食べるバッタが中ほどの段、バッタを食べるカエルが小さい段をなす三段のピラミッド。段は下から上へ幅が狭まり、余分な動物や森林の風景は足さない。
+11. 同じ種類の二本の若木がすぐ近くに生え、葉を広げて同じ日光を受けようとする様子。葉の形をそろえ、別の種類や捕食、争う動物の表情は入れない。
+12. 異なる種類だと分かる二つの植物が、乾いた土の同じ小さな湿った部分に根を伸ばしている断面。葉や根の色を描き分け、共通の限られた水分に視線が集まるようにする。
+13. 同じ狭い湿地の場所に始めは別の種類の植物が二つ育っているが、時間がたつと水を得やすい一方だけがその場所を占める様子を左右に並べる。場所の輪郭、日光、土は同じに保つ。
+14. 二つの近縁な生き物を示す枝のそばに、祖先から各枝へ時間に沿って少しずつ違いがたまる二組の短い色の並びを置く。違いの何個かを目印で示し、その蓄積から枝が分かれた時点を推定する視線の流れを作る。
+15. 三つのよく似た植物の小さな姿を枝先に置き、各植物の配列を単純な色の並びで見せる。似た配列を持つ二つの枝は短い共通の枝で結び、もう一つはより手前で分ける。
+16. 地震計が左から右へ記録する一本の線を大きく描く。初めは静かな線、次に小さな揺れ、その後により大きな揺れが続く。最初の小さな区間だけを淡く囲む。
+",data/batches/2026-12-29-fixed-cursor-28/crop-evidence.json,AI生成イラスト
+39816,かっそうせつ,滑走説,アクチンとミオシンのフィラメントが互いに滑り込むことで、筋肉が収縮するという説明。,next1248-ordinary28-word-39816.png,横紋筋の小さな内部構造を、ゆるんだときと縮んだときで対比する。色の異なる二種類の糸の長さは両方の状態で変えず、縮んだ側では両端からの細い糸が、中央の太い糸の上へ深く滑り込む。,sheets/fixed-cursor-038f691f-28.png,9,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 催しの案内を担当する人物が、会場の外で、イベントの簡単な絵を載せた案内紙を近づいてきた人へ渡している。会場名や商標は描かず、舞台で上演する人は主役にしない。
+2. 筋肉の細い筋原線維の拡大で、太いミオシンの線維を中央に置き、その小さな突起がそばの細いアクチンの線維に触れている様子を見せる。太い側を濃い色、細い側を淡い別色にする。
+3. 丸い模型一個と四角い模型一個が組になって一個の完成品になる。作る前には丸い模型が二個、四角い模型が三個あり、作ったあとは二組の完成品と一個の四角い模型が残る。丸い側の材料が先になくなる構図。
+4. 生体膜の小さな断面を、親水性の丸い頭が外側、疎水性の細い尾が向かい合う二層として描く。大きさや形の異なるたんぱく質が、その一部に島のように埋め込まれ、膜の面に沿う短い動きで流動性も示す。
+5. 一枚の生体膜の横断面を境に、同じ側から近づく二種類の粒を描く。片方は通路を経て反対側へ進み、ほかの粒は同じ側にとどまる。
+6. 大きい一つの酵素のくぼみと、形が違う二つの小さな分子を描く。ぴったり合う一方だけが反応し、横の小窓ではその分子からできた生成物が外へ離れる。もう一方は酵素から離れたまま。
+7. 一本の長い神経の軸索が数個の短い髄鞘でとぎれとぎれに覆われているところを描き、隣り合う髄鞘の間のごく狭い切れ目の一つを短い指示線で示す。中心の軸索は連続させる。
+8. 一本の神経の軸索にそって覆いがとぎれる短いすき間を三つ描く。信号は等しい向きの短い弧で一つのすき間から次のすき間へ順に伝わる。軸索は一本につながったまま。
+9. 横紋筋の小さな内部構造を、ゆるんだときと縮んだときで対比する。色の異なる二種類の糸の長さは両方の状態で変えず、縮んだ側では両端からの細い糸が、中央の太い糸の上へ深く滑り込む。
+10. 緑の草が広い段、その草を食べるバッタが中ほどの段、バッタを食べるカエルが小さい段をなす三段のピラミッド。段は下から上へ幅が狭まり、余分な動物や森林の風景は足さない。
+11. 同じ種類の二本の若木がすぐ近くに生え、葉を広げて同じ日光を受けようとする様子。葉の形をそろえ、別の種類や捕食、争う動物の表情は入れない。
+12. 異なる種類だと分かる二つの植物が、乾いた土の同じ小さな湿った部分に根を伸ばしている断面。葉や根の色を描き分け、共通の限られた水分に視線が集まるようにする。
+13. 同じ狭い湿地の場所に始めは別の種類の植物が二つ育っているが、時間がたつと水を得やすい一方だけがその場所を占める様子を左右に並べる。場所の輪郭、日光、土は同じに保つ。
+14. 二つの近縁な生き物を示す枝のそばに、祖先から各枝へ時間に沿って少しずつ違いがたまる二組の短い色の並びを置く。違いの何個かを目印で示し、その蓄積から枝が分かれた時点を推定する視線の流れを作る。
+15. 三つのよく似た植物の小さな姿を枝先に置き、各植物の配列を単純な色の並びで見せる。似た配列を持つ二つの枝は短い共通の枝で結び、もう一つはより手前で分ける。
+16. 地震計が左から右へ記録する一本の線を大きく描く。初めは静かな線、次に小さな揺れ、その後により大きな揺れが続く。最初の小さな区間だけを淡く囲む。
+",data/batches/2026-12-29-fixed-cursor-28/crop-evidence.json,AI生成イラスト
+39825,せいたいぴらみっど,生態ピラミッド,栄養段階ごとの個体数・生物量・エネルギー量などを積み重ねて表した図。,next1248-ordinary28-word-39825.png,緑の草が広い段、その草を食べるバッタが中ほどの段、バッタを食べるカエルが小さい段をなす三段のピラミッド。段は下から上へ幅が狭まり、余分な動物や森林の風景は足さない。,sheets/fixed-cursor-038f691f-28.png,10,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 催しの案内を担当する人物が、会場の外で、イベントの簡単な絵を載せた案内紙を近づいてきた人へ渡している。会場名や商標は描かず、舞台で上演する人は主役にしない。
+2. 筋肉の細い筋原線維の拡大で、太いミオシンの線維を中央に置き、その小さな突起がそばの細いアクチンの線維に触れている様子を見せる。太い側を濃い色、細い側を淡い別色にする。
+3. 丸い模型一個と四角い模型一個が組になって一個の完成品になる。作る前には丸い模型が二個、四角い模型が三個あり、作ったあとは二組の完成品と一個の四角い模型が残る。丸い側の材料が先になくなる構図。
+4. 生体膜の小さな断面を、親水性の丸い頭が外側、疎水性の細い尾が向かい合う二層として描く。大きさや形の異なるたんぱく質が、その一部に島のように埋め込まれ、膜の面に沿う短い動きで流動性も示す。
+5. 一枚の生体膜の横断面を境に、同じ側から近づく二種類の粒を描く。片方は通路を経て反対側へ進み、ほかの粒は同じ側にとどまる。
+6. 大きい一つの酵素のくぼみと、形が違う二つの小さな分子を描く。ぴったり合う一方だけが反応し、横の小窓ではその分子からできた生成物が外へ離れる。もう一方は酵素から離れたまま。
+7. 一本の長い神経の軸索が数個の短い髄鞘でとぎれとぎれに覆われているところを描き、隣り合う髄鞘の間のごく狭い切れ目の一つを短い指示線で示す。中心の軸索は連続させる。
+8. 一本の神経の軸索にそって覆いがとぎれる短いすき間を三つ描く。信号は等しい向きの短い弧で一つのすき間から次のすき間へ順に伝わる。軸索は一本につながったまま。
+9. 横紋筋の小さな内部構造を、ゆるんだときと縮んだときで対比する。色の異なる二種類の糸の長さは両方の状態で変えず、縮んだ側では両端からの細い糸が、中央の太い糸の上へ深く滑り込む。
+10. 緑の草が広い段、その草を食べるバッタが中ほどの段、バッタを食べるカエルが小さい段をなす三段のピラミッド。段は下から上へ幅が狭まり、余分な動物や森林の風景は足さない。
+11. 同じ種類の二本の若木がすぐ近くに生え、葉を広げて同じ日光を受けようとする様子。葉の形をそろえ、別の種類や捕食、争う動物の表情は入れない。
+12. 異なる種類だと分かる二つの植物が、乾いた土の同じ小さな湿った部分に根を伸ばしている断面。葉や根の色を描き分け、共通の限られた水分に視線が集まるようにする。
+13. 同じ狭い湿地の場所に始めは別の種類の植物が二つ育っているが、時間がたつと水を得やすい一方だけがその場所を占める様子を左右に並べる。場所の輪郭、日光、土は同じに保つ。
+14. 二つの近縁な生き物を示す枝のそばに、祖先から各枝へ時間に沿って少しずつ違いがたまる二組の短い色の並びを置く。違いの何個かを目印で示し、その蓄積から枝が分かれた時点を推定する視線の流れを作る。
+15. 三つのよく似た植物の小さな姿を枝先に置き、各植物の配列を単純な色の並びで見せる。似た配列を持つ二つの枝は短い共通の枝で結び、もう一つはより手前で分ける。
+16. 地震計が左から右へ記録する一本の線を大きく描く。初めは静かな線、次に小さな揺れ、その後により大きな揺れが続く。最初の小さな区間だけを淡く囲む。
+",data/batches/2026-12-29-fixed-cursor-28/crop-evidence.json,AI生成イラスト
+39832,しゅないきょうそう,種内競争,同じ種の個体どうしが、食物や生育場所などの限られた資源をめぐって競うこと。,next1248-ordinary28-word-39832.png,同じ種類の二本の若木がすぐ近くに生え、葉を広げて同じ日光を受けようとする様子。葉の形をそろえ、別の種類や捕食、争う動物の表情は入れない。,sheets/fixed-cursor-038f691f-28.png,11,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 催しの案内を担当する人物が、会場の外で、イベントの簡単な絵を載せた案内紙を近づいてきた人へ渡している。会場名や商標は描かず、舞台で上演する人は主役にしない。
+2. 筋肉の細い筋原線維の拡大で、太いミオシンの線維を中央に置き、その小さな突起がそばの細いアクチンの線維に触れている様子を見せる。太い側を濃い色、細い側を淡い別色にする。
+3. 丸い模型一個と四角い模型一個が組になって一個の完成品になる。作る前には丸い模型が二個、四角い模型が三個あり、作ったあとは二組の完成品と一個の四角い模型が残る。丸い側の材料が先になくなる構図。
+4. 生体膜の小さな断面を、親水性の丸い頭が外側、疎水性の細い尾が向かい合う二層として描く。大きさや形の異なるたんぱく質が、その一部に島のように埋め込まれ、膜の面に沿う短い動きで流動性も示す。
+5. 一枚の生体膜の横断面を境に、同じ側から近づく二種類の粒を描く。片方は通路を経て反対側へ進み、ほかの粒は同じ側にとどまる。
+6. 大きい一つの酵素のくぼみと、形が違う二つの小さな分子を描く。ぴったり合う一方だけが反応し、横の小窓ではその分子からできた生成物が外へ離れる。もう一方は酵素から離れたまま。
+7. 一本の長い神経の軸索が数個の短い髄鞘でとぎれとぎれに覆われているところを描き、隣り合う髄鞘の間のごく狭い切れ目の一つを短い指示線で示す。中心の軸索は連続させる。
+8. 一本の神経の軸索にそって覆いがとぎれる短いすき間を三つ描く。信号は等しい向きの短い弧で一つのすき間から次のすき間へ順に伝わる。軸索は一本につながったまま。
+9. 横紋筋の小さな内部構造を、ゆるんだときと縮んだときで対比する。色の異なる二種類の糸の長さは両方の状態で変えず、縮んだ側では両端からの細い糸が、中央の太い糸の上へ深く滑り込む。
+10. 緑の草が広い段、その草を食べるバッタが中ほどの段、バッタを食べるカエルが小さい段をなす三段のピラミッド。段は下から上へ幅が狭まり、余分な動物や森林の風景は足さない。
+11. 同じ種類の二本の若木がすぐ近くに生え、葉を広げて同じ日光を受けようとする様子。葉の形をそろえ、別の種類や捕食、争う動物の表情は入れない。
+12. 異なる種類だと分かる二つの植物が、乾いた土の同じ小さな湿った部分に根を伸ばしている断面。葉や根の色を描き分け、共通の限られた水分に視線が集まるようにする。
+13. 同じ狭い湿地の場所に始めは別の種類の植物が二つ育っているが、時間がたつと水を得やすい一方だけがその場所を占める様子を左右に並べる。場所の輪郭、日光、土は同じに保つ。
+14. 二つの近縁な生き物を示す枝のそばに、祖先から各枝へ時間に沿って少しずつ違いがたまる二組の短い色の並びを置く。違いの何個かを目印で示し、その蓄積から枝が分かれた時点を推定する視線の流れを作る。
+15. 三つのよく似た植物の小さな姿を枝先に置き、各植物の配列を単純な色の並びで見せる。似た配列を持つ二つの枝は短い共通の枝で結び、もう一つはより手前で分ける。
+16. 地震計が左から右へ記録する一本の線を大きく描く。初めは静かな線、次に小さな揺れ、その後により大きな揺れが続く。最初の小さな区間だけを淡く囲む。
+",data/batches/2026-12-29-fixed-cursor-28/crop-evidence.json,AI生成イラスト
+39833,しゅかんきょうそう,種間競争,異なる種の生物どうしが、共通して必要とする限られた資源をめぐって競うこと。,next1248-ordinary28-word-39833.png,異なる種類だと分かる二つの植物が、乾いた土の同じ小さな湿った部分に根を伸ばしている断面。葉や根の色を描き分け、共通の限られた水分に視線が集まるようにする。,sheets/fixed-cursor-038f691f-28.png,12,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 催しの案内を担当する人物が、会場の外で、イベントの簡単な絵を載せた案内紙を近づいてきた人へ渡している。会場名や商標は描かず、舞台で上演する人は主役にしない。
+2. 筋肉の細い筋原線維の拡大で、太いミオシンの線維を中央に置き、その小さな突起がそばの細いアクチンの線維に触れている様子を見せる。太い側を濃い色、細い側を淡い別色にする。
+3. 丸い模型一個と四角い模型一個が組になって一個の完成品になる。作る前には丸い模型が二個、四角い模型が三個あり、作ったあとは二組の完成品と一個の四角い模型が残る。丸い側の材料が先になくなる構図。
+4. 生体膜の小さな断面を、親水性の丸い頭が外側、疎水性の細い尾が向かい合う二層として描く。大きさや形の異なるたんぱく質が、その一部に島のように埋め込まれ、膜の面に沿う短い動きで流動性も示す。
+5. 一枚の生体膜の横断面を境に、同じ側から近づく二種類の粒を描く。片方は通路を経て反対側へ進み、ほかの粒は同じ側にとどまる。
+6. 大きい一つの酵素のくぼみと、形が違う二つの小さな分子を描く。ぴったり合う一方だけが反応し、横の小窓ではその分子からできた生成物が外へ離れる。もう一方は酵素から離れたまま。
+7. 一本の長い神経の軸索が数個の短い髄鞘でとぎれとぎれに覆われているところを描き、隣り合う髄鞘の間のごく狭い切れ目の一つを短い指示線で示す。中心の軸索は連続させる。
+8. 一本の神経の軸索にそって覆いがとぎれる短いすき間を三つ描く。信号は等しい向きの短い弧で一つのすき間から次のすき間へ順に伝わる。軸索は一本につながったまま。
+9. 横紋筋の小さな内部構造を、ゆるんだときと縮んだときで対比する。色の異なる二種類の糸の長さは両方の状態で変えず、縮んだ側では両端からの細い糸が、中央の太い糸の上へ深く滑り込む。
+10. 緑の草が広い段、その草を食べるバッタが中ほどの段、バッタを食べるカエルが小さい段をなす三段のピラミッド。段は下から上へ幅が狭まり、余分な動物や森林の風景は足さない。
+11. 同じ種類の二本の若木がすぐ近くに生え、葉を広げて同じ日光を受けようとする様子。葉の形をそろえ、別の種類や捕食、争う動物の表情は入れない。
+12. 異なる種類だと分かる二つの植物が、乾いた土の同じ小さな湿った部分に根を伸ばしている断面。葉や根の色を描き分け、共通の限られた水分に視線が集まるようにする。
+13. 同じ狭い湿地の場所に始めは別の種類の植物が二つ育っているが、時間がたつと水を得やすい一方だけがその場所を占める様子を左右に並べる。場所の輪郭、日光、土は同じに保つ。
+14. 二つの近縁な生き物を示す枝のそばに、祖先から各枝へ時間に沿って少しずつ違いがたまる二組の短い色の並びを置く。違いの何個かを目印で示し、その蓄積から枝が分かれた時点を推定する視線の流れを作る。
+15. 三つのよく似た植物の小さな姿を枝先に置き、各植物の配列を単純な色の並びで見せる。似た配列を持つ二つの枝は短い共通の枝で結び、もう一つはより手前で分ける。
+16. 地震計が左から右へ記録する一本の線を大きく描く。初めは静かな線、次に小さな揺れ、その後により大きな揺れが続く。最初の小さな区間だけを淡く囲む。
+",data/batches/2026-12-29-fixed-cursor-28/crop-evidence.json,AI生成イラスト
+39834,きょうそうてきはいじょ,競争的排除,限られた同じ資源を利用する種の競争で、一方がその場所から排除されること。,next1248-ordinary28-word-39834.png,同じ狭い湿地の場所に始めは別の種類の植物が二つ育っているが、時間がたつと水を得やすい一方だけがその場所を占める様子を左右に並べる。場所の輪郭、日光、土は同じに保つ。,sheets/fixed-cursor-038f691f-28.png,13,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 催しの案内を担当する人物が、会場の外で、イベントの簡単な絵を載せた案内紙を近づいてきた人へ渡している。会場名や商標は描かず、舞台で上演する人は主役にしない。
+2. 筋肉の細い筋原線維の拡大で、太いミオシンの線維を中央に置き、その小さな突起がそばの細いアクチンの線維に触れている様子を見せる。太い側を濃い色、細い側を淡い別色にする。
+3. 丸い模型一個と四角い模型一個が組になって一個の完成品になる。作る前には丸い模型が二個、四角い模型が三個あり、作ったあとは二組の完成品と一個の四角い模型が残る。丸い側の材料が先になくなる構図。
+4. 生体膜の小さな断面を、親水性の丸い頭が外側、疎水性の細い尾が向かい合う二層として描く。大きさや形の異なるたんぱく質が、その一部に島のように埋め込まれ、膜の面に沿う短い動きで流動性も示す。
+5. 一枚の生体膜の横断面を境に、同じ側から近づく二種類の粒を描く。片方は通路を経て反対側へ進み、ほかの粒は同じ側にとどまる。
+6. 大きい一つの酵素のくぼみと、形が違う二つの小さな分子を描く。ぴったり合う一方だけが反応し、横の小窓ではその分子からできた生成物が外へ離れる。もう一方は酵素から離れたまま。
+7. 一本の長い神経の軸索が数個の短い髄鞘でとぎれとぎれに覆われているところを描き、隣り合う髄鞘の間のごく狭い切れ目の一つを短い指示線で示す。中心の軸索は連続させる。
+8. 一本の神経の軸索にそって覆いがとぎれる短いすき間を三つ描く。信号は等しい向きの短い弧で一つのすき間から次のすき間へ順に伝わる。軸索は一本につながったまま。
+9. 横紋筋の小さな内部構造を、ゆるんだときと縮んだときで対比する。色の異なる二種類の糸の長さは両方の状態で変えず、縮んだ側では両端からの細い糸が、中央の太い糸の上へ深く滑り込む。
+10. 緑の草が広い段、その草を食べるバッタが中ほどの段、バッタを食べるカエルが小さい段をなす三段のピラミッド。段は下から上へ幅が狭まり、余分な動物や森林の風景は足さない。
+11. 同じ種類の二本の若木がすぐ近くに生え、葉を広げて同じ日光を受けようとする様子。葉の形をそろえ、別の種類や捕食、争う動物の表情は入れない。
+12. 異なる種類だと分かる二つの植物が、乾いた土の同じ小さな湿った部分に根を伸ばしている断面。葉や根の色を描き分け、共通の限られた水分に視線が集まるようにする。
+13. 同じ狭い湿地の場所に始めは別の種類の植物が二つ育っているが、時間がたつと水を得やすい一方だけがその場所を占める様子を左右に並べる。場所の輪郭、日光、土は同じに保つ。
+14. 二つの近縁な生き物を示す枝のそばに、祖先から各枝へ時間に沿って少しずつ違いがたまる二組の短い色の並びを置く。違いの何個かを目印で示し、その蓄積から枝が分かれた時点を推定する視線の流れを作る。
+15. 三つのよく似た植物の小さな姿を枝先に置き、各植物の配列を単純な色の並びで見せる。似た配列を持つ二つの枝は短い共通の枝で結び、もう一つはより手前で分ける。
+16. 地震計が左から右へ記録する一本の線を大きく描く。初めは静かな線、次に小さな揺れ、その後により大きな揺れが続く。最初の小さな区間だけを淡く囲む。
+",data/batches/2026-12-29-fixed-cursor-28/crop-evidence.json,AI生成イラスト
+39836,ぶんしけいとうじゅ,分子系統樹,DNAやタンパク質の配列などを比較して推定した、生物の進化上の関係を表す樹形図。,next1248-ordinary28-word-39836.png,三つのよく似た植物の小さな姿を枝先に置き、各植物の配列を単純な色の並びで見せる。似た配列を持つ二つの枝は短い共通の枝で結び、もう一つはより手前で分ける。,sheets/fixed-cursor-038f691f-28.png,15,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 催しの案内を担当する人物が、会場の外で、イベントの簡単な絵を載せた案内紙を近づいてきた人へ渡している。会場名や商標は描かず、舞台で上演する人は主役にしない。
+2. 筋肉の細い筋原線維の拡大で、太いミオシンの線維を中央に置き、その小さな突起がそばの細いアクチンの線維に触れている様子を見せる。太い側を濃い色、細い側を淡い別色にする。
+3. 丸い模型一個と四角い模型一個が組になって一個の完成品になる。作る前には丸い模型が二個、四角い模型が三個あり、作ったあとは二組の完成品と一個の四角い模型が残る。丸い側の材料が先になくなる構図。
+4. 生体膜の小さな断面を、親水性の丸い頭が外側、疎水性の細い尾が向かい合う二層として描く。大きさや形の異なるたんぱく質が、その一部に島のように埋め込まれ、膜の面に沿う短い動きで流動性も示す。
+5. 一枚の生体膜の横断面を境に、同じ側から近づく二種類の粒を描く。片方は通路を経て反対側へ進み、ほかの粒は同じ側にとどまる。
+6. 大きい一つの酵素のくぼみと、形が違う二つの小さな分子を描く。ぴったり合う一方だけが反応し、横の小窓ではその分子からできた生成物が外へ離れる。もう一方は酵素から離れたまま。
+7. 一本の長い神経の軸索が数個の短い髄鞘でとぎれとぎれに覆われているところを描き、隣り合う髄鞘の間のごく狭い切れ目の一つを短い指示線で示す。中心の軸索は連続させる。
+8. 一本の神経の軸索にそって覆いがとぎれる短いすき間を三つ描く。信号は等しい向きの短い弧で一つのすき間から次のすき間へ順に伝わる。軸索は一本につながったまま。
+9. 横紋筋の小さな内部構造を、ゆるんだときと縮んだときで対比する。色の異なる二種類の糸の長さは両方の状態で変えず、縮んだ側では両端からの細い糸が、中央の太い糸の上へ深く滑り込む。
+10. 緑の草が広い段、その草を食べるバッタが中ほどの段、バッタを食べるカエルが小さい段をなす三段のピラミッド。段は下から上へ幅が狭まり、余分な動物や森林の風景は足さない。
+11. 同じ種類の二本の若木がすぐ近くに生え、葉を広げて同じ日光を受けようとする様子。葉の形をそろえ、別の種類や捕食、争う動物の表情は入れない。
+12. 異なる種類だと分かる二つの植物が、乾いた土の同じ小さな湿った部分に根を伸ばしている断面。葉や根の色を描き分け、共通の限られた水分に視線が集まるようにする。
+13. 同じ狭い湿地の場所に始めは別の種類の植物が二つ育っているが、時間がたつと水を得やすい一方だけがその場所を占める様子を左右に並べる。場所の輪郭、日光、土は同じに保つ。
+14. 二つの近縁な生き物を示す枝のそばに、祖先から各枝へ時間に沿って少しずつ違いがたまる二組の短い色の並びを置く。違いの何個かを目印で示し、その蓄積から枝が分かれた時点を推定する視線の流れを作る。
+15. 三つのよく似た植物の小さな姿を枝先に置き、各植物の配列を単純な色の並びで見せる。似た配列を持つ二つの枝は短い共通の枝で結び、もう一つはより手前で分ける。
+16. 地震計が左から右へ記録する一本の線を大きく描く。初めは静かな線、次に小さな揺れ、その後により大きな揺れが続く。最初の小さな区間だけを淡く囲む。
+",data/batches/2026-12-29-fixed-cursor-28/crop-evidence.json,AI生成イラスト
