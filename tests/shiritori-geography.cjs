@@ -54,7 +54,7 @@ const Catalog=require('../shiritori-dictionary.js'),vocabulary=require('../shiri
   assert.equal((await dictionary.prepare('ぬ',1,['japanPlace'])).length,0);
   const unknown=pack.rows.find(r=>!normal.rows.some(n=>n.reading===r.reading)).reading;
   await dictionary.setJapanPlaces(false);assert.equal(dictionary.lookup(unknown),null);assert.ok(dictionary.lookup('りんご'));assert.equal(dictionary.index.size,normal.rows.length);
-  failPack=true;await assert.rejects(dictionary.setJapanPlaces(true),/offline/);assert.equal(dictionary.extra,null);assert.equal(dictionary.index.size,normal.rows.length);
+  failPack=true;await assert.rejects(dictionary.setJapanPlaces(true),e=>e.name==='DictionaryError'&&e.code==='network'&&e.file==='index.json'&&requests.at(-1)==='japan-places/index.json');assert.equal(dictionary.extra,null);assert.equal(dictionary.index.size,normal.rows.length);
   failPack=false;await dictionary.setJapanPlaces(true);assert.ok(dictionary.lookup(unknown));
   for(const [name,body] of pack.files)assert.equal(fs.readFileSync(path.join(root,'data/shiritori-delivery/japan-places',name),'utf8'),body);
   const snapshot=JSON.parse(fs.readFileSync(path.join(root,'data/japan-places/metadata.json'),'utf8'));
