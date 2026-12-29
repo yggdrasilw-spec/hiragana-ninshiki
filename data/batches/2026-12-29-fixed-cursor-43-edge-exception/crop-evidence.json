@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "source": "built-in ImageGen",
+  "tiles": [
+    {
+      "id": 120858,
+      "tileIndex": 10,
+      "cropBox": [
+        316,
+        630,
+        624,
+        936
+      ],
+      "edgeInkFraction": 0.9694063926940639,
+      "contentFraction": 0.9829598506069094,
+      "file": "next1248-ordinary43-word-120858.png",
+      "sha256": "10738aa4fc9b23625051134580d5b95e68f8cbf4d3f04d675ca1c64d3b4b48bf",
+      "sourceSha256": "f10c83c3081d2de367674b87d1de5b1753db091c7e0e39093b45b931ae5454e9",
+      "sourceSheet": "sheets/fixed-cursor-63a7d081-43.png",
+      "method": "magenta-grid-full-color-v7",
+      "edgeException": {
+        "formalEdgeStatus": "hold",
+        "edgeMagentaPixels": 79,
+        "residualEdge": "left",
+        "deepMagenta": 5,
+        "pixelsOutsideEdge": 0,
+        "checkedPixels": [
+          48,
+          96
+        ],
+        "neighbouringArtworkIntrusion": false,
+        "importantSubjectClipped": false,
+        "meaningMatches": true,
+        "readableAtNativeTileSize": true,
+        "review": "At both 48 and 96 px the apples read separately from the packaging and scale. The leftmost-column residual does not cross into the content or obscure the scene. The original measured hold is retained. The meaning holds on IDs 77189 and 120894 remain in the existing ledger."
+      }
+    }
+  ]
+}
