@@ -1,0 +1,534 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+33770,ぺぷちど,ペプチド,ペプチド結合により複数のアミノ酸が結合した化合物。,next1248-ordinary21-word-33770.png,アミノ酸の小片を十個未満の短い連なりにまとめ、同じ種類のつなぎ目を連続して強調する。小片は少しずつ形を変え、最初と最後の端が見えるようにする。,sheets/fixed-cursor-82328143-21.png,2,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 研究用の透明な観察窓を二つ横に並べ、共通の検出用の小さな分子模型を両方に置く。片側だけで探している物質を示す形と検出分子が組み合わさり、そこだけ小さな光の印が出る。他の粒は灰色で識別できる。
+2. アミノ酸の小片を十個未満の短い連なりにまとめ、同じ種類のつなぎ目を連続して強調する。小片は少しずつ形を変え、最初と最後の端が見えるようにする。
+3. 同じ輪郭の小さな単位を数個ばらばらに左に置き、右では同じ単位を十個前後つないでひと続きの長い鎖にする。個々の単位の反復が色と輪郭で一目で分かるようにする。
+4. 卵黄の入った器の横に、水と油を分けた瓶と、ごく細かな油滴が水の中に分散した瓶を並べる。卵黄に含まれる乳化成分が油滴の表面を覆う様子を、右の一つの小さな拡大窓で示す。
+5. 同じ湿った空気の条件に置いた無色のガラス片とむき出しの鉄片を、左の置く前と右の時間経過後に並べる。鉄の表面だけに赤茶色のさびが現れ、ガラスの表面は同じ状態を保つ。
+6. 細胞を示す薄い囲いの中で、大きくつながった栄養分子が数個の小さな単位に分かれ、その横に体が使えるエネルギーを小さな発光マークで示す。一方向の流れを一枚にまとめる。
+7. 運動服を着た子どもの全身の教育用シルエットに、腰から先の左右の脚を淡い青の帯で目立たせる。片足を少し前に出し、股関節から足先まで脚として続く形が見える。
+8. 同じ服を着た人の片腕を二例で描く。左は椅子で腕を自然に下げ、右は軽い本を水平に持ったまま肘の角度を保つ。右のひじの上の筋を半透明の拡大窓で控えめに強調する。
+9. 実験室の机の上に、ふたを閉めた透明な小水槽の小さな生態系モデルを一つ置く。水槽のガラスで囲まれる水、植物、底の石を観察対象としてはっきり見せ、部屋や机は薄く背景へ退かせる。
+10. 自然史の展示台に、植物の葉や茎の立体形状を保った透明な保存瓶を一つ置き、その横に保存前の同じ形の枝を見本として置く。ラベル、薬品名、作業手順は描かない。
+11. 血液中の拡大模型で、一般的なＹ字形の抗体が無名の抗原を示す小さな形に先端で結合する様子を大きく示す。同じ組合せを二つ置き、他の形の粒はつながっていない。
+12. 太陽の端を大きく寄った宇宙の教材イラスト。表面の縁から高く伸びた細い赤橙の弧が太陽の縁の別の場所へ戻り、両端がつながって見える。背景は暗く、噴出物が宇宙へ離れて飛ぶ流線は描かない。
+13. 臓器の一部を拡大した教材図に、機能を担う細胞の房と房を支える細い間質を色と形で区別して描く。機能細胞の房だけを明るく強調し、間質・血管は薄い背景にする。
+14. 青い海でサメとイルカを離して並べ、両方の流線型の体と背びれが似ていることを見せる。サメにはえらの切れ込み、イルカには頭の上の呼吸孔と水平の尾びれを描き分ける。
+15. 服を着た児童の正面を教材用に簡略化し、胸の中央やや左の位置へ小さな人体模型の心臓の形を重ねる。肩、腹、左胸の端は強調しない。
+16. 指先を伸ばした人体の一部と、皮膚から腕の中を走る細い神経の束を半透明で描く。指先の感覚の合図が束に沿って中枢側へ伝わる方向を、線に沿う小さな点で示す。
+",data/batches/2026-12-29-fixed-cursor-21/crop-evidence.json,AI生成イラスト
+33778,ぽりまー,ポリマー,多数の単量体が繰り返し結合した高分子。天然にあるものと人工的に合成するものがある。,next1248-ordinary21-word-33778.png,同じ輪郭の小さな単位を数個ばらばらに左に置き、右では同じ単位を十個前後つないでひと続きの長い鎖にする。個々の単位の反復が色と輪郭で一目で分かるようにする。,sheets/fixed-cursor-82328143-21.png,3,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 研究用の透明な観察窓を二つ横に並べ、共通の検出用の小さな分子模型を両方に置く。片側だけで探している物質を示す形と検出分子が組み合わさり、そこだけ小さな光の印が出る。他の粒は灰色で識別できる。
+2. アミノ酸の小片を十個未満の短い連なりにまとめ、同じ種類のつなぎ目を連続して強調する。小片は少しずつ形を変え、最初と最後の端が見えるようにする。
+3. 同じ輪郭の小さな単位を数個ばらばらに左に置き、右では同じ単位を十個前後つないでひと続きの長い鎖にする。個々の単位の反復が色と輪郭で一目で分かるようにする。
+4. 卵黄の入った器の横に、水と油を分けた瓶と、ごく細かな油滴が水の中に分散した瓶を並べる。卵黄に含まれる乳化成分が油滴の表面を覆う様子を、右の一つの小さな拡大窓で示す。
+5. 同じ湿った空気の条件に置いた無色のガラス片とむき出しの鉄片を、左の置く前と右の時間経過後に並べる。鉄の表面だけに赤茶色のさびが現れ、ガラスの表面は同じ状態を保つ。
+6. 細胞を示す薄い囲いの中で、大きくつながった栄養分子が数個の小さな単位に分かれ、その横に体が使えるエネルギーを小さな発光マークで示す。一方向の流れを一枚にまとめる。
+7. 運動服を着た子どもの全身の教育用シルエットに、腰から先の左右の脚を淡い青の帯で目立たせる。片足を少し前に出し、股関節から足先まで脚として続く形が見える。
+8. 同じ服を着た人の片腕を二例で描く。左は椅子で腕を自然に下げ、右は軽い本を水平に持ったまま肘の角度を保つ。右のひじの上の筋を半透明の拡大窓で控えめに強調する。
+9. 実験室の机の上に、ふたを閉めた透明な小水槽の小さな生態系モデルを一つ置く。水槽のガラスで囲まれる水、植物、底の石を観察対象としてはっきり見せ、部屋や机は薄く背景へ退かせる。
+10. 自然史の展示台に、植物の葉や茎の立体形状を保った透明な保存瓶を一つ置き、その横に保存前の同じ形の枝を見本として置く。ラベル、薬品名、作業手順は描かない。
+11. 血液中の拡大模型で、一般的なＹ字形の抗体が無名の抗原を示す小さな形に先端で結合する様子を大きく示す。同じ組合せを二つ置き、他の形の粒はつながっていない。
+12. 太陽の端を大きく寄った宇宙の教材イラスト。表面の縁から高く伸びた細い赤橙の弧が太陽の縁の別の場所へ戻り、両端がつながって見える。背景は暗く、噴出物が宇宙へ離れて飛ぶ流線は描かない。
+13. 臓器の一部を拡大した教材図に、機能を担う細胞の房と房を支える細い間質を色と形で区別して描く。機能細胞の房だけを明るく強調し、間質・血管は薄い背景にする。
+14. 青い海でサメとイルカを離して並べ、両方の流線型の体と背びれが似ていることを見せる。サメにはえらの切れ込み、イルカには頭の上の呼吸孔と水平の尾びれを描き分ける。
+15. 服を着た児童の正面を教材用に簡略化し、胸の中央やや左の位置へ小さな人体模型の心臓の形を重ねる。肩、腹、左胸の端は強調しない。
+16. 指先を伸ばした人体の一部と、皮膚から腕の中を走る細い神経の束を半透明で描く。指先の感覚の合図が束に沿って中枢側へ伝わる方向を、線に沿う小さな点で示す。
+",data/batches/2026-12-29-fixed-cursor-21/crop-evidence.json,AI生成イラスト
+33813,あんてい,安定,物質が化学変化を起こしにくいこと。不活性。,next1248-ordinary21-word-33813.png,同じ湿った空気の条件に置いた無色のガラス片とむき出しの鉄片を、左の置く前と右の時間経過後に並べる。鉄の表面だけに赤茶色のさびが現れ、ガラスの表面は同じ状態を保つ。,sheets/fixed-cursor-82328143-21.png,5,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 研究用の透明な観察窓を二つ横に並べ、共通の検出用の小さな分子模型を両方に置く。片側だけで探している物質を示す形と検出分子が組み合わさり、そこだけ小さな光の印が出る。他の粒は灰色で識別できる。
+2. アミノ酸の小片を十個未満の短い連なりにまとめ、同じ種類のつなぎ目を連続して強調する。小片は少しずつ形を変え、最初と最後の端が見えるようにする。
+3. 同じ輪郭の小さな単位を数個ばらばらに左に置き、右では同じ単位を十個前後つないでひと続きの長い鎖にする。個々の単位の反復が色と輪郭で一目で分かるようにする。
+4. 卵黄の入った器の横に、水と油を分けた瓶と、ごく細かな油滴が水の中に分散した瓶を並べる。卵黄に含まれる乳化成分が油滴の表面を覆う様子を、右の一つの小さな拡大窓で示す。
+5. 同じ湿った空気の条件に置いた無色のガラス片とむき出しの鉄片を、左の置く前と右の時間経過後に並べる。鉄の表面だけに赤茶色のさびが現れ、ガラスの表面は同じ状態を保つ。
+6. 細胞を示す薄い囲いの中で、大きくつながった栄養分子が数個の小さな単位に分かれ、その横に体が使えるエネルギーを小さな発光マークで示す。一方向の流れを一枚にまとめる。
+7. 運動服を着た子どもの全身の教育用シルエットに、腰から先の左右の脚を淡い青の帯で目立たせる。片足を少し前に出し、股関節から足先まで脚として続く形が見える。
+8. 同じ服を着た人の片腕を二例で描く。左は椅子で腕を自然に下げ、右は軽い本を水平に持ったまま肘の角度を保つ。右のひじの上の筋を半透明の拡大窓で控えめに強調する。
+9. 実験室の机の上に、ふたを閉めた透明な小水槽の小さな生態系モデルを一つ置く。水槽のガラスで囲まれる水、植物、底の石を観察対象としてはっきり見せ、部屋や机は薄く背景へ退かせる。
+10. 自然史の展示台に、植物の葉や茎の立体形状を保った透明な保存瓶を一つ置き、その横に保存前の同じ形の枝を見本として置く。ラベル、薬品名、作業手順は描かない。
+11. 血液中の拡大模型で、一般的なＹ字形の抗体が無名の抗原を示す小さな形に先端で結合する様子を大きく示す。同じ組合せを二つ置き、他の形の粒はつながっていない。
+12. 太陽の端を大きく寄った宇宙の教材イラスト。表面の縁から高く伸びた細い赤橙の弧が太陽の縁の別の場所へ戻り、両端がつながって見える。背景は暗く、噴出物が宇宙へ離れて飛ぶ流線は描かない。
+13. 臓器の一部を拡大した教材図に、機能を担う細胞の房と房を支える細い間質を色と形で区別して描く。機能細胞の房だけを明るく強調し、間質・血管は薄い背景にする。
+14. 青い海でサメとイルカを離して並べ、両方の流線型の体と背びれが似ていることを見せる。サメにはえらの切れ込み、イルカには頭の上の呼吸孔と水平の尾びれを描き分ける。
+15. 服を着た児童の正面を教材用に簡略化し、胸の中央やや左の位置へ小さな人体模型の心臓の形を重ねる。肩、腹、左胸の端は強調しない。
+16. 指先を伸ばした人体の一部と、皮膚から腕の中を走る細い神経の束を半透明で描く。指先の感覚の合図が束に沿って中枢側へ伝わる方向を、線に沿う小さな点で示す。
+",data/batches/2026-12-29-fixed-cursor-21/crop-evidence.json,AI生成イラスト
+33869,かし,下肢,脚部。あし。,next1248-ordinary21-word-33869.png,運動服を着た子どもの全身の教育用シルエットに、腰から先の左右の脚を淡い青の帯で目立たせる。片足を少し前に出し、股関節から足先まで脚として続く形が見える。,sheets/fixed-cursor-82328143-21.png,7,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 研究用の透明な観察窓を二つ横に並べ、共通の検出用の小さな分子模型を両方に置く。片側だけで探している物質を示す形と検出分子が組み合わさり、そこだけ小さな光の印が出る。他の粒は灰色で識別できる。
+2. アミノ酸の小片を十個未満の短い連なりにまとめ、同じ種類のつなぎ目を連続して強調する。小片は少しずつ形を変え、最初と最後の端が見えるようにする。
+3. 同じ輪郭の小さな単位を数個ばらばらに左に置き、右では同じ単位を十個前後つないでひと続きの長い鎖にする。個々の単位の反復が色と輪郭で一目で分かるようにする。
+4. 卵黄の入った器の横に、水と油を分けた瓶と、ごく細かな油滴が水の中に分散した瓶を並べる。卵黄に含まれる乳化成分が油滴の表面を覆う様子を、右の一つの小さな拡大窓で示す。
+5. 同じ湿った空気の条件に置いた無色のガラス片とむき出しの鉄片を、左の置く前と右の時間経過後に並べる。鉄の表面だけに赤茶色のさびが現れ、ガラスの表面は同じ状態を保つ。
+6. 細胞を示す薄い囲いの中で、大きくつながった栄養分子が数個の小さな単位に分かれ、その横に体が使えるエネルギーを小さな発光マークで示す。一方向の流れを一枚にまとめる。
+7. 運動服を着た子どもの全身の教育用シルエットに、腰から先の左右の脚を淡い青の帯で目立たせる。片足を少し前に出し、股関節から足先まで脚として続く形が見える。
+8. 同じ服を着た人の片腕を二例で描く。左は椅子で腕を自然に下げ、右は軽い本を水平に持ったまま肘の角度を保つ。右のひじの上の筋を半透明の拡大窓で控えめに強調する。
+9. 実験室の机の上に、ふたを閉めた透明な小水槽の小さな生態系モデルを一つ置く。水槽のガラスで囲まれる水、植物、底の石を観察対象としてはっきり見せ、部屋や机は薄く背景へ退かせる。
+10. 自然史の展示台に、植物の葉や茎の立体形状を保った透明な保存瓶を一つ置き、その横に保存前の同じ形の枝を見本として置く。ラベル、薬品名、作業手順は描かない。
+11. 血液中の拡大模型で、一般的なＹ字形の抗体が無名の抗原を示す小さな形に先端で結合する様子を大きく示す。同じ組合せを二つ置き、他の形の粒はつながっていない。
+12. 太陽の端を大きく寄った宇宙の教材イラスト。表面の縁から高く伸びた細い赤橙の弧が太陽の縁の別の場所へ戻り、両端がつながって見える。背景は暗く、噴出物が宇宙へ離れて飛ぶ流線は描かない。
+13. 臓器の一部を拡大した教材図に、機能を担う細胞の房と房を支える細い間質を色と形で区別して描く。機能細胞の房だけを明るく強調し、間質・血管は薄い背景にする。
+14. 青い海でサメとイルカを離して並べ、両方の流線型の体と背びれが似ていることを見せる。サメにはえらの切れ込み、イルカには頭の上の呼吸孔と水平の尾びれを描き分ける。
+15. 服を着た児童の正面を教材用に簡略化し、胸の中央やや左の位置へ小さな人体模型の心臓の形を重ねる。肩、腹、左胸の端は強調しない。
+16. 指先を伸ばした人体の一部と、皮膚から腕の中を走る細い神経の束を半透明で描く。指先の感覚の合図が束に沿って中枢側へ伝わる方向を、線に沿う小さな点で示す。
+",data/batches/2026-12-29-fixed-cursor-21/crop-evidence.json,AI生成イラスト
+33963,きんちょう,緊張,生理学では、筋肉が持続的にある程度収縮した状態などを指す。,next1248-ordinary21-word-33963.png,同じ服を着た人の片腕を二例で描く。左は椅子で腕を自然に下げ、右は軽い本を水平に持ったまま肘の角度を保つ。右のひじの上の筋を半透明の拡大窓で控えめに強調する。,sheets/fixed-cursor-82328143-21.png,8,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 研究用の透明な観察窓を二つ横に並べ、共通の検出用の小さな分子模型を両方に置く。片側だけで探している物質を示す形と検出分子が組み合わさり、そこだけ小さな光の印が出る。他の粒は灰色で識別できる。
+2. アミノ酸の小片を十個未満の短い連なりにまとめ、同じ種類のつなぎ目を連続して強調する。小片は少しずつ形を変え、最初と最後の端が見えるようにする。
+3. 同じ輪郭の小さな単位を数個ばらばらに左に置き、右では同じ単位を十個前後つないでひと続きの長い鎖にする。個々の単位の反復が色と輪郭で一目で分かるようにする。
+4. 卵黄の入った器の横に、水と油を分けた瓶と、ごく細かな油滴が水の中に分散した瓶を並べる。卵黄に含まれる乳化成分が油滴の表面を覆う様子を、右の一つの小さな拡大窓で示す。
+5. 同じ湿った空気の条件に置いた無色のガラス片とむき出しの鉄片を、左の置く前と右の時間経過後に並べる。鉄の表面だけに赤茶色のさびが現れ、ガラスの表面は同じ状態を保つ。
+6. 細胞を示す薄い囲いの中で、大きくつながった栄養分子が数個の小さな単位に分かれ、その横に体が使えるエネルギーを小さな発光マークで示す。一方向の流れを一枚にまとめる。
+7. 運動服を着た子どもの全身の教育用シルエットに、腰から先の左右の脚を淡い青の帯で目立たせる。片足を少し前に出し、股関節から足先まで脚として続く形が見える。
+8. 同じ服を着た人の片腕を二例で描く。左は椅子で腕を自然に下げ、右は軽い本を水平に持ったまま肘の角度を保つ。右のひじの上の筋を半透明の拡大窓で控えめに強調する。
+9. 実験室の机の上に、ふたを閉めた透明な小水槽の小さな生態系モデルを一つ置く。水槽のガラスで囲まれる水、植物、底の石を観察対象としてはっきり見せ、部屋や机は薄く背景へ退かせる。
+10. 自然史の展示台に、植物の葉や茎の立体形状を保った透明な保存瓶を一つ置き、その横に保存前の同じ形の枝を見本として置く。ラベル、薬品名、作業手順は描かない。
+11. 血液中の拡大模型で、一般的なＹ字形の抗体が無名の抗原を示す小さな形に先端で結合する様子を大きく示す。同じ組合せを二つ置き、他の形の粒はつながっていない。
+12. 太陽の端を大きく寄った宇宙の教材イラスト。表面の縁から高く伸びた細い赤橙の弧が太陽の縁の別の場所へ戻り、両端がつながって見える。背景は暗く、噴出物が宇宙へ離れて飛ぶ流線は描かない。
+13. 臓器の一部を拡大した教材図に、機能を担う細胞の房と房を支える細い間質を色と形で区別して描く。機能細胞の房だけを明るく強調し、間質・血管は薄い背景にする。
+14. 青い海でサメとイルカを離して並べ、両方の流線型の体と背びれが似ていることを見せる。サメにはえらの切れ込み、イルカには頭の上の呼吸孔と水平の尾びれを描き分ける。
+15. 服を着た児童の正面を教材用に簡略化し、胸の中央やや左の位置へ小さな人体模型の心臓の形を重ねる。肩、腹、左胸の端は強調しない。
+16. 指先を伸ばした人体の一部と、皮膚から腕の中を走る細い神経の束を半透明で描く。指先の感覚の合図が束に沿って中枢側へ伝わる方向を、線に沿う小さな点で示す。
+",data/batches/2026-12-29-fixed-cursor-21/crop-evidence.json,AI生成イラスト
+33972,けい,系,対象とする範囲。ある関心によって区切られた世界の特定の部分。,next1248-ordinary21-word-33972.png,実験室の机の上に、ふたを閉めた透明な小水槽の小さな生態系モデルを一つ置く。水槽のガラスで囲まれる水、植物、底の石を観察対象としてはっきり見せ、部屋や机は薄く背景へ退かせる。,sheets/fixed-cursor-82328143-21.png,9,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 研究用の透明な観察窓を二つ横に並べ、共通の検出用の小さな分子模型を両方に置く。片側だけで探している物質を示す形と検出分子が組み合わさり、そこだけ小さな光の印が出る。他の粒は灰色で識別できる。
+2. アミノ酸の小片を十個未満の短い連なりにまとめ、同じ種類のつなぎ目を連続して強調する。小片は少しずつ形を変え、最初と最後の端が見えるようにする。
+3. 同じ輪郭の小さな単位を数個ばらばらに左に置き、右では同じ単位を十個前後つないでひと続きの長い鎖にする。個々の単位の反復が色と輪郭で一目で分かるようにする。
+4. 卵黄の入った器の横に、水と油を分けた瓶と、ごく細かな油滴が水の中に分散した瓶を並べる。卵黄に含まれる乳化成分が油滴の表面を覆う様子を、右の一つの小さな拡大窓で示す。
+5. 同じ湿った空気の条件に置いた無色のガラス片とむき出しの鉄片を、左の置く前と右の時間経過後に並べる。鉄の表面だけに赤茶色のさびが現れ、ガラスの表面は同じ状態を保つ。
+6. 細胞を示す薄い囲いの中で、大きくつながった栄養分子が数個の小さな単位に分かれ、その横に体が使えるエネルギーを小さな発光マークで示す。一方向の流れを一枚にまとめる。
+7. 運動服を着た子どもの全身の教育用シルエットに、腰から先の左右の脚を淡い青の帯で目立たせる。片足を少し前に出し、股関節から足先まで脚として続く形が見える。
+8. 同じ服を着た人の片腕を二例で描く。左は椅子で腕を自然に下げ、右は軽い本を水平に持ったまま肘の角度を保つ。右のひじの上の筋を半透明の拡大窓で控えめに強調する。
+9. 実験室の机の上に、ふたを閉めた透明な小水槽の小さな生態系モデルを一つ置く。水槽のガラスで囲まれる水、植物、底の石を観察対象としてはっきり見せ、部屋や机は薄く背景へ退かせる。
+10. 自然史の展示台に、植物の葉や茎の立体形状を保った透明な保存瓶を一つ置き、その横に保存前の同じ形の枝を見本として置く。ラベル、薬品名、作業手順は描かない。
+11. 血液中の拡大模型で、一般的なＹ字形の抗体が無名の抗原を示す小さな形に先端で結合する様子を大きく示す。同じ組合せを二つ置き、他の形の粒はつながっていない。
+12. 太陽の端を大きく寄った宇宙の教材イラスト。表面の縁から高く伸びた細い赤橙の弧が太陽の縁の別の場所へ戻り、両端がつながって見える。背景は暗く、噴出物が宇宙へ離れて飛ぶ流線は描かない。
+13. 臓器の一部を拡大した教材図に、機能を担う細胞の房と房を支える細い間質を色と形で区別して描く。機能細胞の房だけを明るく強調し、間質・血管は薄い背景にする。
+14. 青い海でサメとイルカを離して並べ、両方の流線型の体と背びれが似ていることを見せる。サメにはえらの切れ込み、イルカには頭の上の呼吸孔と水平の尾びれを描き分ける。
+15. 服を着た児童の正面を教材用に簡略化し、胸の中央やや左の位置へ小さな人体模型の心臓の形を重ねる。肩、腹、左胸の端は強調しない。
+16. 指先を伸ばした人体の一部と、皮膚から腕の中を走る細い神経の束を半透明で描く。指先の感覚の合図が束に沿って中枢側へ伝わる方向を、線に沿う小さな点で示す。
+",data/batches/2026-12-29-fixed-cursor-21/crop-evidence.json,AI生成イラスト
+33991,こてい,固定,生物の標本を生体の状態に近い形で保つ処理。,next1248-ordinary21-word-33991.png,自然史の展示台に、植物の葉や茎の立体形状を保った透明な保存瓶を一つ置き、その横に保存前の同じ形の枝を見本として置く。ラベル、薬品名、作業手順は描かない。,sheets/fixed-cursor-82328143-21.png,10,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 研究用の透明な観察窓を二つ横に並べ、共通の検出用の小さな分子模型を両方に置く。片側だけで探している物質を示す形と検出分子が組み合わさり、そこだけ小さな光の印が出る。他の粒は灰色で識別できる。
+2. アミノ酸の小片を十個未満の短い連なりにまとめ、同じ種類のつなぎ目を連続して強調する。小片は少しずつ形を変え、最初と最後の端が見えるようにする。
+3. 同じ輪郭の小さな単位を数個ばらばらに左に置き、右では同じ単位を十個前後つないでひと続きの長い鎖にする。個々の単位の反復が色と輪郭で一目で分かるようにする。
+4. 卵黄の入った器の横に、水と油を分けた瓶と、ごく細かな油滴が水の中に分散した瓶を並べる。卵黄に含まれる乳化成分が油滴の表面を覆う様子を、右の一つの小さな拡大窓で示す。
+5. 同じ湿った空気の条件に置いた無色のガラス片とむき出しの鉄片を、左の置く前と右の時間経過後に並べる。鉄の表面だけに赤茶色のさびが現れ、ガラスの表面は同じ状態を保つ。
+6. 細胞を示す薄い囲いの中で、大きくつながった栄養分子が数個の小さな単位に分かれ、その横に体が使えるエネルギーを小さな発光マークで示す。一方向の流れを一枚にまとめる。
+7. 運動服を着た子どもの全身の教育用シルエットに、腰から先の左右の脚を淡い青の帯で目立たせる。片足を少し前に出し、股関節から足先まで脚として続く形が見える。
+8. 同じ服を着た人の片腕を二例で描く。左は椅子で腕を自然に下げ、右は軽い本を水平に持ったまま肘の角度を保つ。右のひじの上の筋を半透明の拡大窓で控えめに強調する。
+9. 実験室の机の上に、ふたを閉めた透明な小水槽の小さな生態系モデルを一つ置く。水槽のガラスで囲まれる水、植物、底の石を観察対象としてはっきり見せ、部屋や机は薄く背景へ退かせる。
+10. 自然史の展示台に、植物の葉や茎の立体形状を保った透明な保存瓶を一つ置き、その横に保存前の同じ形の枝を見本として置く。ラベル、薬品名、作業手順は描かない。
+11. 血液中の拡大模型で、一般的なＹ字形の抗体が無名の抗原を示す小さな形に先端で結合する様子を大きく示す。同じ組合せを二つ置き、他の形の粒はつながっていない。
+12. 太陽の端を大きく寄った宇宙の教材イラスト。表面の縁から高く伸びた細い赤橙の弧が太陽の縁の別の場所へ戻り、両端がつながって見える。背景は暗く、噴出物が宇宙へ離れて飛ぶ流線は描かない。
+13. 臓器の一部を拡大した教材図に、機能を担う細胞の房と房を支える細い間質を色と形で区別して描く。機能細胞の房だけを明るく強調し、間質・血管は薄い背景にする。
+14. 青い海でサメとイルカを離して並べ、両方の流線型の体と背びれが似ていることを見せる。サメにはえらの切れ込み、イルカには頭の上の呼吸孔と水平の尾びれを描き分ける。
+15. 服を着た児童の正面を教材用に簡略化し、胸の中央やや左の位置へ小さな人体模型の心臓の形を重ねる。肩、腹、左胸の端は強調しない。
+16. 指先を伸ばした人体の一部と、皮膚から腕の中を走る細い神経の束を半透明で描く。指先の感覚の合図が束に沿って中枢側へ伝わる方向を、線に沿う小さな点で示す。
+",data/batches/2026-12-29-fixed-cursor-21/crop-evidence.json,AI生成イラスト
+34012,こうたい,抗体,生体の体内に細菌などの抗原が侵入することによりB細胞が産生・放出する糖タンパク分子。,next1248-ordinary21-word-34012.png,血液中の拡大模型で、一般的なＹ字形の抗体が無名の抗原を示す小さな形に先端で結合する様子を大きく示す。同じ組合せを二つ置き、他の形の粒はつながっていない。,sheets/fixed-cursor-82328143-21.png,11,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 研究用の透明な観察窓を二つ横に並べ、共通の検出用の小さな分子模型を両方に置く。片側だけで探している物質を示す形と検出分子が組み合わさり、そこだけ小さな光の印が出る。他の粒は灰色で識別できる。
+2. アミノ酸の小片を十個未満の短い連なりにまとめ、同じ種類のつなぎ目を連続して強調する。小片は少しずつ形を変え、最初と最後の端が見えるようにする。
+3. 同じ輪郭の小さな単位を数個ばらばらに左に置き、右では同じ単位を十個前後つないでひと続きの長い鎖にする。個々の単位の反復が色と輪郭で一目で分かるようにする。
+4. 卵黄の入った器の横に、水と油を分けた瓶と、ごく細かな油滴が水の中に分散した瓶を並べる。卵黄に含まれる乳化成分が油滴の表面を覆う様子を、右の一つの小さな拡大窓で示す。
+5. 同じ湿った空気の条件に置いた無色のガラス片とむき出しの鉄片を、左の置く前と右の時間経過後に並べる。鉄の表面だけに赤茶色のさびが現れ、ガラスの表面は同じ状態を保つ。
+6. 細胞を示す薄い囲いの中で、大きくつながった栄養分子が数個の小さな単位に分かれ、その横に体が使えるエネルギーを小さな発光マークで示す。一方向の流れを一枚にまとめる。
+7. 運動服を着た子どもの全身の教育用シルエットに、腰から先の左右の脚を淡い青の帯で目立たせる。片足を少し前に出し、股関節から足先まで脚として続く形が見える。
+8. 同じ服を着た人の片腕を二例で描く。左は椅子で腕を自然に下げ、右は軽い本を水平に持ったまま肘の角度を保つ。右のひじの上の筋を半透明の拡大窓で控えめに強調する。
+9. 実験室の机の上に、ふたを閉めた透明な小水槽の小さな生態系モデルを一つ置く。水槽のガラスで囲まれる水、植物、底の石を観察対象としてはっきり見せ、部屋や机は薄く背景へ退かせる。
+10. 自然史の展示台に、植物の葉や茎の立体形状を保った透明な保存瓶を一つ置き、その横に保存前の同じ形の枝を見本として置く。ラベル、薬品名、作業手順は描かない。
+11. 血液中の拡大模型で、一般的なＹ字形の抗体が無名の抗原を示す小さな形に先端で結合する様子を大きく示す。同じ組合せを二つ置き、他の形の粒はつながっていない。
+12. 太陽の端を大きく寄った宇宙の教材イラスト。表面の縁から高く伸びた細い赤橙の弧が太陽の縁の別の場所へ戻り、両端がつながって見える。背景は暗く、噴出物が宇宙へ離れて飛ぶ流線は描かない。
+13. 臓器の一部を拡大した教材図に、機能を担う細胞の房と房を支える細い間質を色と形で区別して描く。機能細胞の房だけを明るく強調し、間質・血管は薄い背景にする。
+14. 青い海でサメとイルカを離して並べ、両方の流線型の体と背びれが似ていることを見せる。サメにはえらの切れ込み、イルカには頭の上の呼吸孔と水平の尾びれを描き分ける。
+15. 服を着た児童の正面を教材用に簡略化し、胸の中央やや左の位置へ小さな人体模型の心臓の形を重ねる。肩、腹、左胸の端は強調しない。
+16. 指先を伸ばした人体の一部と、皮膚から腕の中を走る細い神経の束を半透明で描く。指先の感覚の合図が束に沿って中枢側へ伝わる方向を、線に沿う小さな点で示す。
+",data/batches/2026-12-29-fixed-cursor-21/crop-evidence.json,AI生成イラスト
+34017,こうえん,紅炎,太陽の縁などで見られる、磁場に支えられた比較的低温で高密度のプラズマの構造。プロミネンスともいう。,next1248-ordinary21-word-34017.png,太陽の端を大きく寄った宇宙の教材イラスト。表面の縁から高く伸びた細い赤橙の弧が太陽の縁の別の場所へ戻り、両端がつながって見える。背景は暗く、噴出物が宇宙へ離れて飛ぶ流線は描かない。,sheets/fixed-cursor-82328143-21.png,12,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 研究用の透明な観察窓を二つ横に並べ、共通の検出用の小さな分子模型を両方に置く。片側だけで探している物質を示す形と検出分子が組み合わさり、そこだけ小さな光の印が出る。他の粒は灰色で識別できる。
+2. アミノ酸の小片を十個未満の短い連なりにまとめ、同じ種類のつなぎ目を連続して強調する。小片は少しずつ形を変え、最初と最後の端が見えるようにする。
+3. 同じ輪郭の小さな単位を数個ばらばらに左に置き、右では同じ単位を十個前後つないでひと続きの長い鎖にする。個々の単位の反復が色と輪郭で一目で分かるようにする。
+4. 卵黄の入った器の横に、水と油を分けた瓶と、ごく細かな油滴が水の中に分散した瓶を並べる。卵黄に含まれる乳化成分が油滴の表面を覆う様子を、右の一つの小さな拡大窓で示す。
+5. 同じ湿った空気の条件に置いた無色のガラス片とむき出しの鉄片を、左の置く前と右の時間経過後に並べる。鉄の表面だけに赤茶色のさびが現れ、ガラスの表面は同じ状態を保つ。
+6. 細胞を示す薄い囲いの中で、大きくつながった栄養分子が数個の小さな単位に分かれ、その横に体が使えるエネルギーを小さな発光マークで示す。一方向の流れを一枚にまとめる。
+7. 運動服を着た子どもの全身の教育用シルエットに、腰から先の左右の脚を淡い青の帯で目立たせる。片足を少し前に出し、股関節から足先まで脚として続く形が見える。
+8. 同じ服を着た人の片腕を二例で描く。左は椅子で腕を自然に下げ、右は軽い本を水平に持ったまま肘の角度を保つ。右のひじの上の筋を半透明の拡大窓で控えめに強調する。
+9. 実験室の机の上に、ふたを閉めた透明な小水槽の小さな生態系モデルを一つ置く。水槽のガラスで囲まれる水、植物、底の石を観察対象としてはっきり見せ、部屋や机は薄く背景へ退かせる。
+10. 自然史の展示台に、植物の葉や茎の立体形状を保った透明な保存瓶を一つ置き、その横に保存前の同じ形の枝を見本として置く。ラベル、薬品名、作業手順は描かない。
+11. 血液中の拡大模型で、一般的なＹ字形の抗体が無名の抗原を示す小さな形に先端で結合する様子を大きく示す。同じ組合せを二つ置き、他の形の粒はつながっていない。
+12. 太陽の端を大きく寄った宇宙の教材イラスト。表面の縁から高く伸びた細い赤橙の弧が太陽の縁の別の場所へ戻り、両端がつながって見える。背景は暗く、噴出物が宇宙へ離れて飛ぶ流線は描かない。
+13. 臓器の一部を拡大した教材図に、機能を担う細胞の房と房を支える細い間質を色と形で区別して描く。機能細胞の房だけを明るく強調し、間質・血管は薄い背景にする。
+14. 青い海でサメとイルカを離して並べ、両方の流線型の体と背びれが似ていることを見せる。サメにはえらの切れ込み、イルカには頭の上の呼吸孔と水平の尾びれを描き分ける。
+15. 服を着た児童の正面を教材用に簡略化し、胸の中央やや左の位置へ小さな人体模型の心臓の形を重ねる。肩、腹、左胸の端は強調しない。
+16. 指先を伸ばした人体の一部と、皮膚から腕の中を走る細い神経の束を半透明で描く。指先の感覚の合図が束に沿って中枢側へ伝わる方向を、線に沿う小さな点で示す。
+",data/batches/2026-12-29-fixed-cursor-21/crop-evidence.json,AI生成イラスト
+34071,じっしつ,実質,生物学では、器官に特有の働きを担う細胞や組織。支えとなる間質と区別して用いる。,next1248-ordinary21-word-34071.png,臓器の一部を拡大した教材図に、機能を担う細胞の房と房を支える細い間質を色と形で区別して描く。機能細胞の房だけを明るく強調し、間質・血管は薄い背景にする。,sheets/fixed-cursor-82328143-21.png,13,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 研究用の透明な観察窓を二つ横に並べ、共通の検出用の小さな分子模型を両方に置く。片側だけで探している物質を示す形と検出分子が組み合わさり、そこだけ小さな光の印が出る。他の粒は灰色で識別できる。
+2. アミノ酸の小片を十個未満の短い連なりにまとめ、同じ種類のつなぎ目を連続して強調する。小片は少しずつ形を変え、最初と最後の端が見えるようにする。
+3. 同じ輪郭の小さな単位を数個ばらばらに左に置き、右では同じ単位を十個前後つないでひと続きの長い鎖にする。個々の単位の反復が色と輪郭で一目で分かるようにする。
+4. 卵黄の入った器の横に、水と油を分けた瓶と、ごく細かな油滴が水の中に分散した瓶を並べる。卵黄に含まれる乳化成分が油滴の表面を覆う様子を、右の一つの小さな拡大窓で示す。
+5. 同じ湿った空気の条件に置いた無色のガラス片とむき出しの鉄片を、左の置く前と右の時間経過後に並べる。鉄の表面だけに赤茶色のさびが現れ、ガラスの表面は同じ状態を保つ。
+6. 細胞を示す薄い囲いの中で、大きくつながった栄養分子が数個の小さな単位に分かれ、その横に体が使えるエネルギーを小さな発光マークで示す。一方向の流れを一枚にまとめる。
+7. 運動服を着た子どもの全身の教育用シルエットに、腰から先の左右の脚を淡い青の帯で目立たせる。片足を少し前に出し、股関節から足先まで脚として続く形が見える。
+8. 同じ服を着た人の片腕を二例で描く。左は椅子で腕を自然に下げ、右は軽い本を水平に持ったまま肘の角度を保つ。右のひじの上の筋を半透明の拡大窓で控えめに強調する。
+9. 実験室の机の上に、ふたを閉めた透明な小水槽の小さな生態系モデルを一つ置く。水槽のガラスで囲まれる水、植物、底の石を観察対象としてはっきり見せ、部屋や机は薄く背景へ退かせる。
+10. 自然史の展示台に、植物の葉や茎の立体形状を保った透明な保存瓶を一つ置き、その横に保存前の同じ形の枝を見本として置く。ラベル、薬品名、作業手順は描かない。
+11. 血液中の拡大模型で、一般的なＹ字形の抗体が無名の抗原を示す小さな形に先端で結合する様子を大きく示す。同じ組合せを二つ置き、他の形の粒はつながっていない。
+12. 太陽の端を大きく寄った宇宙の教材イラスト。表面の縁から高く伸びた細い赤橙の弧が太陽の縁の別の場所へ戻り、両端がつながって見える。背景は暗く、噴出物が宇宙へ離れて飛ぶ流線は描かない。
+13. 臓器の一部を拡大した教材図に、機能を担う細胞の房と房を支える細い間質を色と形で区別して描く。機能細胞の房だけを明るく強調し、間質・血管は薄い背景にする。
+14. 青い海でサメとイルカを離して並べ、両方の流線型の体と背びれが似ていることを見せる。サメにはえらの切れ込み、イルカには頭の上の呼吸孔と水平の尾びれを描き分ける。
+15. 服を着た児童の正面を教材用に簡略化し、胸の中央やや左の位置へ小さな人体模型の心臓の形を重ねる。肩、腹、左胸の端は強調しない。
+16. 指先を伸ばした人体の一部と、皮膚から腕の中を走る細い神経の束を半透明で描く。指先の感覚の合図が束に沿って中枢側へ伝わる方向を、線に沿う小さな点で示す。
+",data/batches/2026-12-29-fixed-cursor-21/crop-evidence.json,AI生成イラスト
+34081,しゅうれん,収斂,系統の異なる生物が次第に相似的な形質を表わすように進化すること。,next1248-ordinary21-word-34081.png,青い海でサメとイルカを離して並べ、両方の流線型の体と背びれが似ていることを見せる。サメにはえらの切れ込み、イルカには頭の上の呼吸孔と水平の尾びれを描き分ける。,sheets/fixed-cursor-82328143-21.png,14,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 研究用の透明な観察窓を二つ横に並べ、共通の検出用の小さな分子模型を両方に置く。片側だけで探している物質を示す形と検出分子が組み合わさり、そこだけ小さな光の印が出る。他の粒は灰色で識別できる。
+2. アミノ酸の小片を十個未満の短い連なりにまとめ、同じ種類のつなぎ目を連続して強調する。小片は少しずつ形を変え、最初と最後の端が見えるようにする。
+3. 同じ輪郭の小さな単位を数個ばらばらに左に置き、右では同じ単位を十個前後つないでひと続きの長い鎖にする。個々の単位の反復が色と輪郭で一目で分かるようにする。
+4. 卵黄の入った器の横に、水と油を分けた瓶と、ごく細かな油滴が水の中に分散した瓶を並べる。卵黄に含まれる乳化成分が油滴の表面を覆う様子を、右の一つの小さな拡大窓で示す。
+5. 同じ湿った空気の条件に置いた無色のガラス片とむき出しの鉄片を、左の置く前と右の時間経過後に並べる。鉄の表面だけに赤茶色のさびが現れ、ガラスの表面は同じ状態を保つ。
+6. 細胞を示す薄い囲いの中で、大きくつながった栄養分子が数個の小さな単位に分かれ、その横に体が使えるエネルギーを小さな発光マークで示す。一方向の流れを一枚にまとめる。
+7. 運動服を着た子どもの全身の教育用シルエットに、腰から先の左右の脚を淡い青の帯で目立たせる。片足を少し前に出し、股関節から足先まで脚として続く形が見える。
+8. 同じ服を着た人の片腕を二例で描く。左は椅子で腕を自然に下げ、右は軽い本を水平に持ったまま肘の角度を保つ。右のひじの上の筋を半透明の拡大窓で控えめに強調する。
+9. 実験室の机の上に、ふたを閉めた透明な小水槽の小さな生態系モデルを一つ置く。水槽のガラスで囲まれる水、植物、底の石を観察対象としてはっきり見せ、部屋や机は薄く背景へ退かせる。
+10. 自然史の展示台に、植物の葉や茎の立体形状を保った透明な保存瓶を一つ置き、その横に保存前の同じ形の枝を見本として置く。ラベル、薬品名、作業手順は描かない。
+11. 血液中の拡大模型で、一般的なＹ字形の抗体が無名の抗原を示す小さな形に先端で結合する様子を大きく示す。同じ組合せを二つ置き、他の形の粒はつながっていない。
+12. 太陽の端を大きく寄った宇宙の教材イラスト。表面の縁から高く伸びた細い赤橙の弧が太陽の縁の別の場所へ戻り、両端がつながって見える。背景は暗く、噴出物が宇宙へ離れて飛ぶ流線は描かない。
+13. 臓器の一部を拡大した教材図に、機能を担う細胞の房と房を支える細い間質を色と形で区別して描く。機能細胞の房だけを明るく強調し、間質・血管は薄い背景にする。
+14. 青い海でサメとイルカを離して並べ、両方の流線型の体と背びれが似ていることを見せる。サメにはえらの切れ込み、イルカには頭の上の呼吸孔と水平の尾びれを描き分ける。
+15. 服を着た児童の正面を教材用に簡略化し、胸の中央やや左の位置へ小さな人体模型の心臓の形を重ねる。肩、腹、左胸の端は強調しない。
+16. 指先を伸ばした人体の一部と、皮膚から腕の中を走る細い神経の束を半透明で描く。指先の感覚の合図が束に沿って中枢側へ伝わる方向を、線に沿う小さな点で示す。
+",data/batches/2026-12-29-fixed-cursor-21/crop-evidence.json,AI生成イラスト
+34116,しんぞうぶ,心臓部,胸の中央にある心臓のある部分。,next1248-ordinary21-word-34116.png,服を着た児童の正面を教材用に簡略化し、胸の中央やや左の位置へ小さな人体模型の心臓の形を重ねる。肩、腹、左胸の端は強調しない。,sheets/fixed-cursor-82328143-21.png,15,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 研究用の透明な観察窓を二つ横に並べ、共通の検出用の小さな分子模型を両方に置く。片側だけで探している物質を示す形と検出分子が組み合わさり、そこだけ小さな光の印が出る。他の粒は灰色で識別できる。
+2. アミノ酸の小片を十個未満の短い連なりにまとめ、同じ種類のつなぎ目を連続して強調する。小片は少しずつ形を変え、最初と最後の端が見えるようにする。
+3. 同じ輪郭の小さな単位を数個ばらばらに左に置き、右では同じ単位を十個前後つないでひと続きの長い鎖にする。個々の単位の反復が色と輪郭で一目で分かるようにする。
+4. 卵黄の入った器の横に、水と油を分けた瓶と、ごく細かな油滴が水の中に分散した瓶を並べる。卵黄に含まれる乳化成分が油滴の表面を覆う様子を、右の一つの小さな拡大窓で示す。
+5. 同じ湿った空気の条件に置いた無色のガラス片とむき出しの鉄片を、左の置く前と右の時間経過後に並べる。鉄の表面だけに赤茶色のさびが現れ、ガラスの表面は同じ状態を保つ。
+6. 細胞を示す薄い囲いの中で、大きくつながった栄養分子が数個の小さな単位に分かれ、その横に体が使えるエネルギーを小さな発光マークで示す。一方向の流れを一枚にまとめる。
+7. 運動服を着た子どもの全身の教育用シルエットに、腰から先の左右の脚を淡い青の帯で目立たせる。片足を少し前に出し、股関節から足先まで脚として続く形が見える。
+8. 同じ服を着た人の片腕を二例で描く。左は椅子で腕を自然に下げ、右は軽い本を水平に持ったまま肘の角度を保つ。右のひじの上の筋を半透明の拡大窓で控えめに強調する。
+9. 実験室の机の上に、ふたを閉めた透明な小水槽の小さな生態系モデルを一つ置く。水槽のガラスで囲まれる水、植物、底の石を観察対象としてはっきり見せ、部屋や机は薄く背景へ退かせる。
+10. 自然史の展示台に、植物の葉や茎の立体形状を保った透明な保存瓶を一つ置き、その横に保存前の同じ形の枝を見本として置く。ラベル、薬品名、作業手順は描かない。
+11. 血液中の拡大模型で、一般的なＹ字形の抗体が無名の抗原を示す小さな形に先端で結合する様子を大きく示す。同じ組合せを二つ置き、他の形の粒はつながっていない。
+12. 太陽の端を大きく寄った宇宙の教材イラスト。表面の縁から高く伸びた細い赤橙の弧が太陽の縁の別の場所へ戻り、両端がつながって見える。背景は暗く、噴出物が宇宙へ離れて飛ぶ流線は描かない。
+13. 臓器の一部を拡大した教材図に、機能を担う細胞の房と房を支える細い間質を色と形で区別して描く。機能細胞の房だけを明るく強調し、間質・血管は薄い背景にする。
+14. 青い海でサメとイルカを離して並べ、両方の流線型の体と背びれが似ていることを見せる。サメにはえらの切れ込み、イルカには頭の上の呼吸孔と水平の尾びれを描き分ける。
+15. 服を着た児童の正面を教材用に簡略化し、胸の中央やや左の位置へ小さな人体模型の心臓の形を重ねる。肩、腹、左胸の端は強調しない。
+16. 指先を伸ばした人体の一部と、皮膚から腕の中を走る細い神経の束を半透明で描く。指先の感覚の合図が束に沿って中枢側へ伝わる方向を、線に沿う小さな点で示す。
+",data/batches/2026-12-29-fixed-cursor-21/crop-evidence.json,AI生成イラスト
+34122,しんけい,神経,生体における運動や知覚などの情報伝達を担う組織。,next1248-ordinary21-word-34122.png,指先を伸ばした人体の一部と、皮膚から腕の中を走る細い神経の束を半透明で描く。指先の感覚の合図が束に沿って中枢側へ伝わる方向を、線に沿う小さな点で示す。,sheets/fixed-cursor-82328143-21.png,16,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 研究用の透明な観察窓を二つ横に並べ、共通の検出用の小さな分子模型を両方に置く。片側だけで探している物質を示す形と検出分子が組み合わさり、そこだけ小さな光の印が出る。他の粒は灰色で識別できる。
+2. アミノ酸の小片を十個未満の短い連なりにまとめ、同じ種類のつなぎ目を連続して強調する。小片は少しずつ形を変え、最初と最後の端が見えるようにする。
+3. 同じ輪郭の小さな単位を数個ばらばらに左に置き、右では同じ単位を十個前後つないでひと続きの長い鎖にする。個々の単位の反復が色と輪郭で一目で分かるようにする。
+4. 卵黄の入った器の横に、水と油を分けた瓶と、ごく細かな油滴が水の中に分散した瓶を並べる。卵黄に含まれる乳化成分が油滴の表面を覆う様子を、右の一つの小さな拡大窓で示す。
+5. 同じ湿った空気の条件に置いた無色のガラス片とむき出しの鉄片を、左の置く前と右の時間経過後に並べる。鉄の表面だけに赤茶色のさびが現れ、ガラスの表面は同じ状態を保つ。
+6. 細胞を示す薄い囲いの中で、大きくつながった栄養分子が数個の小さな単位に分かれ、その横に体が使えるエネルギーを小さな発光マークで示す。一方向の流れを一枚にまとめる。
+7. 運動服を着た子どもの全身の教育用シルエットに、腰から先の左右の脚を淡い青の帯で目立たせる。片足を少し前に出し、股関節から足先まで脚として続く形が見える。
+8. 同じ服を着た人の片腕を二例で描く。左は椅子で腕を自然に下げ、右は軽い本を水平に持ったまま肘の角度を保つ。右のひじの上の筋を半透明の拡大窓で控えめに強調する。
+9. 実験室の机の上に、ふたを閉めた透明な小水槽の小さな生態系モデルを一つ置く。水槽のガラスで囲まれる水、植物、底の石を観察対象としてはっきり見せ、部屋や机は薄く背景へ退かせる。
+10. 自然史の展示台に、植物の葉や茎の立体形状を保った透明な保存瓶を一つ置き、その横に保存前の同じ形の枝を見本として置く。ラベル、薬品名、作業手順は描かない。
+11. 血液中の拡大模型で、一般的なＹ字形の抗体が無名の抗原を示す小さな形に先端で結合する様子を大きく示す。同じ組合せを二つ置き、他の形の粒はつながっていない。
+12. 太陽の端を大きく寄った宇宙の教材イラスト。表面の縁から高く伸びた細い赤橙の弧が太陽の縁の別の場所へ戻り、両端がつながって見える。背景は暗く、噴出物が宇宙へ離れて飛ぶ流線は描かない。
+13. 臓器の一部を拡大した教材図に、機能を担う細胞の房と房を支える細い間質を色と形で区別して描く。機能細胞の房だけを明るく強調し、間質・血管は薄い背景にする。
+14. 青い海でサメとイルカを離して並べ、両方の流線型の体と背びれが似ていることを見せる。サメにはえらの切れ込み、イルカには頭の上の呼吸孔と水平の尾びれを描き分ける。
+15. 服を着た児童の正面を教材用に簡略化し、胸の中央やや左の位置へ小さな人体模型の心臓の形を重ねる。肩、腹、左胸の端は強調しない。
+16. 指先を伸ばした人体の一部と、皮膚から腕の中を走る細い神経の束を半透明で描く。指先の感覚の合図が束に沿って中枢側へ伝わる方向を、線に沿う小さな点で示す。
+",data/batches/2026-12-29-fixed-cursor-21/crop-evidence.json,AI生成イラスト

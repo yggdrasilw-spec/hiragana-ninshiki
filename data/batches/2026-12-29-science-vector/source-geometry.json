@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "figures": [
+    {
+      "id": 33852,
+      "svgSha256": "5376af33a33b3d32723e5b9495874146e49c69dfd31891ee0e9c3e3bf2cccf49",
+      "pngSha256": "219531bd900813073a9b75fe15475255ac879c4239de707fcdd9a4f05839192c",
+      "sourceSheet": "sheets/diagram-single-20261229-word-33852.png",
+      "sourceSheetSha256": "8a477bed94bc007f48a5c2e238e2ddb3f75d3dcf961c775a7eee982a90090f12",
+      "caption": "月が手前を通ると 星が隠れる",
+      "geometry": {
+        "starAlignedOnlyInMiddle": true,
+        "starVisibleInFirstAndLast": true,
+        "moonRadius": 23,
+        "offsets": [
+          -39,
+          0,
+          39
+        ]
+      },
+      "review": "星と月の前後関係を三場面で示す。月の輪郭で星が隠れた場合だけ光点を省いた。"
+    },
+    {
+      "id": 33952,
+      "svgSha256": "ea007b2dffef8e7940475d84c4e959896009af12826b16417966c2fd625c2f5a",
+      "pngSha256": "6739680f3274f57015672ef7831d46f41dbc66a7defd273277d384fbf5461a7a",
+      "sourceSheet": "sheets/diagram-single-20261229-word-33952.png",
+      "sourceSheetSha256": "f53c679731922362c363c54772b1a7b4b75a9b9ef27900edf3f1b6c5e0e1bba5",
+      "caption": "鏡の後ろに 像が見える",
+      "geometry": {
+        "objectDistance": 127,
+        "virtualImageDistance": 127,
+        "reflectedPaths": 2,
+        "backwardExtensions": 2
+      },
+      "review": "物体と像は鏡面から同距離。反射線を左右対称に作図し、点線を鏡の後方に限定した。"
+    },
+    {
+      "id": 34117,
+      "svgSha256": "9eb15be19d2f7fdd7a5b43ee6c2e31c2e45deb8a682577305e9665b3becb63cd",
+      "pngSha256": "eab819fb95ee6433fb5ed5d327240d6eef8bbeb0de98336c5058544794231acc",
+      "sourceSheet": "sheets/diagram-single-20261229-word-34117.png",
+      "sourceSheetSha256": "bca7502ef8b5cf9d71733c94c5ed6e9caf5837dfad0c1cc33a6148b67c319231",
+      "caption": "中心から いちばん動いた位置まで",
+      "geometry": {
+        "center": 250.0,
+        "peak": 171.0,
+        "amplitude": 79,
+        "measuresFromCenter": true
+      },
+      "review": "波形の上下全体でなく中心線から山までに限った両矢印。時刻差や周期は省いた。"
+    }
+  ]
+}
