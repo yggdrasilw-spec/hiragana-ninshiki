@@ -1,6 +1,7 @@
 /* Reviewed images shared by the same sense in the detail card. */
 (function(root){
   const imageComparisons = [
+  {"id":22712,"reading":"ゆさい","word":"油彩","meaning":"乾性油を媒材とする絵具である、油絵具を用いた絵画の制作手法、またこれで描かれた作品のことである。","expectedAsset":null,"asset":"assets/shiritori/expansion1024g-word-11349.png","assetCredit":"AI生成イラスト"},
   {"id":41241,"reading":"めでぃあ","word":"メディア","meaning":"情報を記録したり伝えたりする媒体や手段。","expectedAsset":null,"asset":"assets/shiritori/wave9-word-4529.png","assetCredit":"AI生成イラスト"},
   {"id":68040,"reading":"はいち","word":"配置","meaning":"物の置き方の空間的性質。","expectedAsset":null,"asset":"assets/shiritori/general1218c-word-81260.png","assetCredit":"AI生成イラスト"},
   {"id":69942,"reading":"おーばー","word":"オーバー","meaning":"冬に服の上に着られる重いコート。","expectedAsset":null,"asset":"assets/shiritori/general1219x-word-73425.png","assetCredit":"AI生成イラスト"},
