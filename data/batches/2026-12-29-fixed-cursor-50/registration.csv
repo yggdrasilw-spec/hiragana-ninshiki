@@ -1,0 +1,575 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+23245,びじゅつひひょう,美術批評,視覚芸術について論じ、評価することである。,next1248-ordinary50-word-23245.png,架空のギャラリーで二人が独自の風景画を前にし、片方が画面の手前と奥に順に指を差して構図を論じ、もう片方が比較のため小さなスケッチを示す。実在作品、文字と点数は出さない。,sheets/fixed-cursor-8991b4c9-50.png,1,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空のギャラリーで二人が独自の風景画を前にし、片方が画面の手前と奥に順に指を差して構図を論じ、もう片方が比較のため小さなスケッチを示す。実在作品、文字と点数は出さない。
+2. 学年を三つの等間隔の時期に区切った教室の無地の予定帯を描く。最初の区間だけを明るく残し、後の二つは淡く描く。学年の話らしく机やランドセルを小さく示す。
+3. 架空の小さな禅寺の静かな坐禅堂を、庭を望む木の廊下から描く。畳の部屋には座布団を使って壁に向かって静かに座る人がいる。実在寺院、宗派紋、既存の境内配置は再現しない。
+4. 学校から帰って足を痛がった子が、日暮れ前の明るい診察室で医療者に軽いけがを見せ、その場で初めて清潔なガーゼを当ててもらう。傷口や投薬量は描かない。
+5. 架空の組織で、役職に就く三人が同時に会議机へおそろいの役職札と鍵を返し、まとめて席を立つ。特定の政党や人物を出さない。
+6. 丸みのある互生の桑の葉をつけた木が、低くそろえられた何本もの畝に並ぶ。手前には収穫した葉を入れたかご、遠くまで桑の列が続く。
+7. 小さな組織の共通事務を担う人が、各部屋へ配る無地の資料、予備の鍵、備品の箱を受付の机で仕分けしている。会社のロゴや個人名なし。
+8. 亡くなった人を送る一般の行列。花を手にした人たちが静かに同じ方向へ歩き、前方には閉じられた棺を運ぶ数人がいる。遺体、実在の葬儀、宗教の固有標章は出さない。
+9. 午前に出された一つの包みを夕方に届ける二つの場面を並べ、同じ一枚のカレンダーの一つの枠につながるようにする。無銘の荷物の色と形を両場面でそろえる。
+10. 人手が足りないパン工房に経験のある新しい作業者が来て、その場ですぐに慣れた手つきで生地を分け、先輩と同じ仕事を始める。制服や製品は無銘。
+11. 同じ商品の価格を示す小さな硬貨の山を三日分並べ、真ん中のいちばん低い山を一つだけ明るく見せる。商品は同じ無銘の小瓶とする。
+12. 不注意で隣の人の植木鉢を割った人が、同じ無銘の鉢と植物を用意して持ち主に渡す。割れた鉢は画面の端に置き、物を回復する行為を中心に描く。
+13. 花粉で鼻がつらい人が診察室で症状を軽くする対応を相談し、冷たい布で目元のかゆみを和らげる場面。窓の外に花粉の原因となる植物は残っている。薬剤や用量は描かない。
+14. 小さな劇の幕が開き、俳優がまだ静かな舞台で初めて声を出す瞬間を一つの小さな声の記号で描く。他の出演者は発声せず耳を傾ける。
+15. 同じ大きさの丸い木片を十二個置き、そのうち十個を一方に寄せ、残る二個だけを反対側に離す。全数でも同数でもない割合にする。
+16. 無銘のエレキギターの指板を大きく寄って描く。一本の弦を押さえた指が横へ持ち上げ、一弦だけがまっすぐの他の弦より明確に曲がる。音符や曲、実在するブランドは出さない。
+",data/batches/2026-12-29-fixed-cursor-50/crop-evidence.json,AI生成イラスト
+121359,ぜんき,前期,ある期間を二つまたは三つ、あるいはそれ以上に分けたときの最初またはそれに近い時期。二つに分けた場合は「前期」「後期」、三つに分けた場合は一般に「前期」「中期」「後期」、それ以上に分けた場合はたとえば「早期」「前期」「中期」「後期」「晩期」などとなる。,next1248-ordinary50-word-121359.png,学年を三つの等間隔の時期に区切った教室の無地の予定帯を描く。最初の区間だけを明るく残し、後の二つは淡く描く。学年の話らしく机やランドセルを小さく示す。,sheets/fixed-cursor-8991b4c9-50.png,2,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空のギャラリーで二人が独自の風景画を前にし、片方が画面の手前と奥に順に指を差して構図を論じ、もう片方が比較のため小さなスケッチを示す。実在作品、文字と点数は出さない。
+2. 学年を三つの等間隔の時期に区切った教室の無地の予定帯を描く。最初の区間だけを明るく残し、後の二つは淡く描く。学年の話らしく机やランドセルを小さく示す。
+3. 架空の小さな禅寺の静かな坐禅堂を、庭を望む木の廊下から描く。畳の部屋には座布団を使って壁に向かって静かに座る人がいる。実在寺院、宗派紋、既存の境内配置は再現しない。
+4. 学校から帰って足を痛がった子が、日暮れ前の明るい診察室で医療者に軽いけがを見せ、その場で初めて清潔なガーゼを当ててもらう。傷口や投薬量は描かない。
+5. 架空の組織で、役職に就く三人が同時に会議机へおそろいの役職札と鍵を返し、まとめて席を立つ。特定の政党や人物を出さない。
+6. 丸みのある互生の桑の葉をつけた木が、低くそろえられた何本もの畝に並ぶ。手前には収穫した葉を入れたかご、遠くまで桑の列が続く。
+7. 小さな組織の共通事務を担う人が、各部屋へ配る無地の資料、予備の鍵、備品の箱を受付の机で仕分けしている。会社のロゴや個人名なし。
+8. 亡くなった人を送る一般の行列。花を手にした人たちが静かに同じ方向へ歩き、前方には閉じられた棺を運ぶ数人がいる。遺体、実在の葬儀、宗教の固有標章は出さない。
+9. 午前に出された一つの包みを夕方に届ける二つの場面を並べ、同じ一枚のカレンダーの一つの枠につながるようにする。無銘の荷物の色と形を両場面でそろえる。
+10. 人手が足りないパン工房に経験のある新しい作業者が来て、その場ですぐに慣れた手つきで生地を分け、先輩と同じ仕事を始める。制服や製品は無銘。
+11. 同じ商品の価格を示す小さな硬貨の山を三日分並べ、真ん中のいちばん低い山を一つだけ明るく見せる。商品は同じ無銘の小瓶とする。
+12. 不注意で隣の人の植木鉢を割った人が、同じ無銘の鉢と植物を用意して持ち主に渡す。割れた鉢は画面の端に置き、物を回復する行為を中心に描く。
+13. 花粉で鼻がつらい人が診察室で症状を軽くする対応を相談し、冷たい布で目元のかゆみを和らげる場面。窓の外に花粉の原因となる植物は残っている。薬剤や用量は描かない。
+14. 小さな劇の幕が開き、俳優がまだ静かな舞台で初めて声を出す瞬間を一つの小さな声の記号で描く。他の出演者は発声せず耳を傾ける。
+15. 同じ大きさの丸い木片を十二個置き、そのうち十個を一方に寄せ、残る二個だけを反対側に離す。全数でも同数でもない割合にする。
+16. 無銘のエレキギターの指板を大きく寄って描く。一本の弦を押さえた指が横へ持ち上げ、一弦だけがまっすぐの他の弦より明確に曲がる。音符や曲、実在するブランドは出さない。
+",data/batches/2026-12-29-fixed-cursor-50/crop-evidence.json,AI生成イラスト
+121367,ぜんでら,禅寺,禅宗に属する寺院。,next1248-ordinary50-word-121367.png,架空の小さな禅寺の静かな坐禅堂を、庭を望む木の廊下から描く。畳の部屋には座布団を使って壁に向かって静かに座る人がいる。実在寺院、宗派紋、既存の境内配置は再現しない。,sheets/fixed-cursor-8991b4c9-50.png,3,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空のギャラリーで二人が独自の風景画を前にし、片方が画面の手前と奥に順に指を差して構図を論じ、もう片方が比較のため小さなスケッチを示す。実在作品、文字と点数は出さない。
+2. 学年を三つの等間隔の時期に区切った教室の無地の予定帯を描く。最初の区間だけを明るく残し、後の二つは淡く描く。学年の話らしく机やランドセルを小さく示す。
+3. 架空の小さな禅寺の静かな坐禅堂を、庭を望む木の廊下から描く。畳の部屋には座布団を使って壁に向かって静かに座る人がいる。実在寺院、宗派紋、既存の境内配置は再現しない。
+4. 学校から帰って足を痛がった子が、日暮れ前の明るい診察室で医療者に軽いけがを見せ、その場で初めて清潔なガーゼを当ててもらう。傷口や投薬量は描かない。
+5. 架空の組織で、役職に就く三人が同時に会議机へおそろいの役職札と鍵を返し、まとめて席を立つ。特定の政党や人物を出さない。
+6. 丸みのある互生の桑の葉をつけた木が、低くそろえられた何本もの畝に並ぶ。手前には収穫した葉を入れたかご、遠くまで桑の列が続く。
+7. 小さな組織の共通事務を担う人が、各部屋へ配る無地の資料、予備の鍵、備品の箱を受付の机で仕分けしている。会社のロゴや個人名なし。
+8. 亡くなった人を送る一般の行列。花を手にした人たちが静かに同じ方向へ歩き、前方には閉じられた棺を運ぶ数人がいる。遺体、実在の葬儀、宗教の固有標章は出さない。
+9. 午前に出された一つの包みを夕方に届ける二つの場面を並べ、同じ一枚のカレンダーの一つの枠につながるようにする。無銘の荷物の色と形を両場面でそろえる。
+10. 人手が足りないパン工房に経験のある新しい作業者が来て、その場ですぐに慣れた手つきで生地を分け、先輩と同じ仕事を始める。制服や製品は無銘。
+11. 同じ商品の価格を示す小さな硬貨の山を三日分並べ、真ん中のいちばん低い山を一つだけ明るく見せる。商品は同じ無銘の小瓶とする。
+12. 不注意で隣の人の植木鉢を割った人が、同じ無銘の鉢と植物を用意して持ち主に渡す。割れた鉢は画面の端に置き、物を回復する行為を中心に描く。
+13. 花粉で鼻がつらい人が診察室で症状を軽くする対応を相談し、冷たい布で目元のかゆみを和らげる場面。窓の外に花粉の原因となる植物は残っている。薬剤や用量は描かない。
+14. 小さな劇の幕が開き、俳優がまだ静かな舞台で初めて声を出す瞬間を一つの小さな声の記号で描く。他の出演者は発声せず耳を傾ける。
+15. 同じ大きさの丸い木片を十二個置き、そのうち十個を一方に寄せ、残る二個だけを反対側に離す。全数でも同数でもない割合にする。
+16. 無銘のエレキギターの指板を大きく寄って描く。一本の弦を押さえた指が横へ持ち上げ、一弦だけがまっすぐの他の弦より明確に曲がる。音符や曲、実在するブランドは出さない。
+",data/batches/2026-12-29-fixed-cursor-50/crop-evidence.json,AI生成イラスト
+121399,そうじしょく,総辞職,組織の役職に就く人々が、そろって辞めること。,next1248-ordinary50-word-121399.png,架空の組織で、役職に就く三人が同時に会議机へおそろいの役職札と鍵を返し、まとめて席を立つ。特定の政党や人物を出さない。,sheets/fixed-cursor-8991b4c9-50.png,5,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空のギャラリーで二人が独自の風景画を前にし、片方が画面の手前と奥に順に指を差して構図を論じ、もう片方が比較のため小さなスケッチを示す。実在作品、文字と点数は出さない。
+2. 学年を三つの等間隔の時期に区切った教室の無地の予定帯を描く。最初の区間だけを明るく残し、後の二つは淡く描く。学年の話らしく机やランドセルを小さく示す。
+3. 架空の小さな禅寺の静かな坐禅堂を、庭を望む木の廊下から描く。畳の部屋には座布団を使って壁に向かって静かに座る人がいる。実在寺院、宗派紋、既存の境内配置は再現しない。
+4. 学校から帰って足を痛がった子が、日暮れ前の明るい診察室で医療者に軽いけがを見せ、その場で初めて清潔なガーゼを当ててもらう。傷口や投薬量は描かない。
+5. 架空の組織で、役職に就く三人が同時に会議机へおそろいの役職札と鍵を返し、まとめて席を立つ。特定の政党や人物を出さない。
+6. 丸みのある互生の桑の葉をつけた木が、低くそろえられた何本もの畝に並ぶ。手前には収穫した葉を入れたかご、遠くまで桑の列が続く。
+7. 小さな組織の共通事務を担う人が、各部屋へ配る無地の資料、予備の鍵、備品の箱を受付の机で仕分けしている。会社のロゴや個人名なし。
+8. 亡くなった人を送る一般の行列。花を手にした人たちが静かに同じ方向へ歩き、前方には閉じられた棺を運ぶ数人がいる。遺体、実在の葬儀、宗教の固有標章は出さない。
+9. 午前に出された一つの包みを夕方に届ける二つの場面を並べ、同じ一枚のカレンダーの一つの枠につながるようにする。無銘の荷物の色と形を両場面でそろえる。
+10. 人手が足りないパン工房に経験のある新しい作業者が来て、その場ですぐに慣れた手つきで生地を分け、先輩と同じ仕事を始める。制服や製品は無銘。
+11. 同じ商品の価格を示す小さな硬貨の山を三日分並べ、真ん中のいちばん低い山を一つだけ明るく見せる。商品は同じ無銘の小瓶とする。
+12. 不注意で隣の人の植木鉢を割った人が、同じ無銘の鉢と植物を用意して持ち主に渡す。割れた鉢は画面の端に置き、物を回復する行為を中心に描く。
+13. 花粉で鼻がつらい人が診察室で症状を軽くする対応を相談し、冷たい布で目元のかゆみを和らげる場面。窓の外に花粉の原因となる植物は残っている。薬剤や用量は描かない。
+14. 小さな劇の幕が開き、俳優がまだ静かな舞台で初めて声を出す瞬間を一つの小さな声の記号で描く。他の出演者は発声せず耳を傾ける。
+15. 同じ大きさの丸い木片を十二個置き、そのうち十個を一方に寄せ、残る二個だけを反対側に離す。全数でも同数でもない割合にする。
+16. 無銘のエレキギターの指板を大きく寄って描く。一本の弦を押さえた指が横へ持ち上げ、一弦だけがまっすぐの他の弦より明確に曲がる。音符や曲、実在するブランドは出さない。
+",data/batches/2026-12-29-fixed-cursor-50/crop-evidence.json,AI生成イラスト
+121403,そうでん,桑田,くわばたけ。,next1248-ordinary50-word-121403.png,丸みのある互生の桑の葉をつけた木が、低くそろえられた何本もの畝に並ぶ。手前には収穫した葉を入れたかご、遠くまで桑の列が続く。,sheets/fixed-cursor-8991b4c9-50.png,6,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空のギャラリーで二人が独自の風景画を前にし、片方が画面の手前と奥に順に指を差して構図を論じ、もう片方が比較のため小さなスケッチを示す。実在作品、文字と点数は出さない。
+2. 学年を三つの等間隔の時期に区切った教室の無地の予定帯を描く。最初の区間だけを明るく残し、後の二つは淡く描く。学年の話らしく机やランドセルを小さく示す。
+3. 架空の小さな禅寺の静かな坐禅堂を、庭を望む木の廊下から描く。畳の部屋には座布団を使って壁に向かって静かに座る人がいる。実在寺院、宗派紋、既存の境内配置は再現しない。
+4. 学校から帰って足を痛がった子が、日暮れ前の明るい診察室で医療者に軽いけがを見せ、その場で初めて清潔なガーゼを当ててもらう。傷口や投薬量は描かない。
+5. 架空の組織で、役職に就く三人が同時に会議机へおそろいの役職札と鍵を返し、まとめて席を立つ。特定の政党や人物を出さない。
+6. 丸みのある互生の桑の葉をつけた木が、低くそろえられた何本もの畝に並ぶ。手前には収穫した葉を入れたかご、遠くまで桑の列が続く。
+7. 小さな組織の共通事務を担う人が、各部屋へ配る無地の資料、予備の鍵、備品の箱を受付の机で仕分けしている。会社のロゴや個人名なし。
+8. 亡くなった人を送る一般の行列。花を手にした人たちが静かに同じ方向へ歩き、前方には閉じられた棺を運ぶ数人がいる。遺体、実在の葬儀、宗教の固有標章は出さない。
+9. 午前に出された一つの包みを夕方に届ける二つの場面を並べ、同じ一枚のカレンダーの一つの枠につながるようにする。無銘の荷物の色と形を両場面でそろえる。
+10. 人手が足りないパン工房に経験のある新しい作業者が来て、その場ですぐに慣れた手つきで生地を分け、先輩と同じ仕事を始める。制服や製品は無銘。
+11. 同じ商品の価格を示す小さな硬貨の山を三日分並べ、真ん中のいちばん低い山を一つだけ明るく見せる。商品は同じ無銘の小瓶とする。
+12. 不注意で隣の人の植木鉢を割った人が、同じ無銘の鉢と植物を用意して持ち主に渡す。割れた鉢は画面の端に置き、物を回復する行為を中心に描く。
+13. 花粉で鼻がつらい人が診察室で症状を軽くする対応を相談し、冷たい布で目元のかゆみを和らげる場面。窓の外に花粉の原因となる植物は残っている。薬剤や用量は描かない。
+14. 小さな劇の幕が開き、俳優がまだ静かな舞台で初めて声を出す瞬間を一つの小さな声の記号で描く。他の出演者は発声せず耳を傾ける。
+15. 同じ大きさの丸い木片を十二個置き、そのうち十個を一方に寄せ、残る二個だけを反対側に離す。全数でも同数でもない割合にする。
+16. 無銘のエレキギターの指板を大きく寄って描く。一本の弦を押さえた指が横へ持ち上げ、一弦だけがまっすぐの他の弦より明確に曲がる。音符や曲、実在するブランドは出さない。
+",data/batches/2026-12-29-fixed-cursor-50/crop-evidence.json,AI生成イラスト
+121408,そうむ,総務,組織全体に関する事務を処理すること。,next1248-ordinary50-word-121408.png,小さな組織の共通事務を担う人が、各部屋へ配る無地の資料、予備の鍵、備品の箱を受付の机で仕分けしている。会社のロゴや個人名なし。,sheets/fixed-cursor-8991b4c9-50.png,7,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空のギャラリーで二人が独自の風景画を前にし、片方が画面の手前と奥に順に指を差して構図を論じ、もう片方が比較のため小さなスケッチを示す。実在作品、文字と点数は出さない。
+2. 学年を三つの等間隔の時期に区切った教室の無地の予定帯を描く。最初の区間だけを明るく残し、後の二つは淡く描く。学年の話らしく机やランドセルを小さく示す。
+3. 架空の小さな禅寺の静かな坐禅堂を、庭を望む木の廊下から描く。畳の部屋には座布団を使って壁に向かって静かに座る人がいる。実在寺院、宗派紋、既存の境内配置は再現しない。
+4. 学校から帰って足を痛がった子が、日暮れ前の明るい診察室で医療者に軽いけがを見せ、その場で初めて清潔なガーゼを当ててもらう。傷口や投薬量は描かない。
+5. 架空の組織で、役職に就く三人が同時に会議机へおそろいの役職札と鍵を返し、まとめて席を立つ。特定の政党や人物を出さない。
+6. 丸みのある互生の桑の葉をつけた木が、低くそろえられた何本もの畝に並ぶ。手前には収穫した葉を入れたかご、遠くまで桑の列が続く。
+7. 小さな組織の共通事務を担う人が、各部屋へ配る無地の資料、予備の鍵、備品の箱を受付の机で仕分けしている。会社のロゴや個人名なし。
+8. 亡くなった人を送る一般の行列。花を手にした人たちが静かに同じ方向へ歩き、前方には閉じられた棺を運ぶ数人がいる。遺体、実在の葬儀、宗教の固有標章は出さない。
+9. 午前に出された一つの包みを夕方に届ける二つの場面を並べ、同じ一枚のカレンダーの一つの枠につながるようにする。無銘の荷物の色と形を両場面でそろえる。
+10. 人手が足りないパン工房に経験のある新しい作業者が来て、その場ですぐに慣れた手つきで生地を分け、先輩と同じ仕事を始める。制服や製品は無銘。
+11. 同じ商品の価格を示す小さな硬貨の山を三日分並べ、真ん中のいちばん低い山を一つだけ明るく見せる。商品は同じ無銘の小瓶とする。
+12. 不注意で隣の人の植木鉢を割った人が、同じ無銘の鉢と植物を用意して持ち主に渡す。割れた鉢は画面の端に置き、物を回復する行為を中心に描く。
+13. 花粉で鼻がつらい人が診察室で症状を軽くする対応を相談し、冷たい布で目元のかゆみを和らげる場面。窓の外に花粉の原因となる植物は残っている。薬剤や用量は描かない。
+14. 小さな劇の幕が開き、俳優がまだ静かな舞台で初めて声を出す瞬間を一つの小さな声の記号で描く。他の出演者は発声せず耳を傾ける。
+15. 同じ大きさの丸い木片を十二個置き、そのうち十個を一方に寄せ、残る二個だけを反対側に離す。全数でも同数でもない割合にする。
+16. 無銘のエレキギターの指板を大きく寄って描く。一本の弦を押さえた指が横へ持ち上げ、一弦だけがまっすぐの他の弦より明確に曲がる。音符や曲、実在するブランドは出さない。
+",data/batches/2026-12-29-fixed-cursor-50/crop-evidence.json,AI生成イラスト
+121414,そうれつ,葬列,葬送の行列。,next1248-ordinary50-word-121414.png,亡くなった人を送る一般の行列。花を手にした人たちが静かに同じ方向へ歩き、前方には閉じられた棺を運ぶ数人がいる。遺体、実在の葬儀、宗教の固有標章は出さない。,sheets/fixed-cursor-8991b4c9-50.png,8,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空のギャラリーで二人が独自の風景画を前にし、片方が画面の手前と奥に順に指を差して構図を論じ、もう片方が比較のため小さなスケッチを示す。実在作品、文字と点数は出さない。
+2. 学年を三つの等間隔の時期に区切った教室の無地の予定帯を描く。最初の区間だけを明るく残し、後の二つは淡く描く。学年の話らしく机やランドセルを小さく示す。
+3. 架空の小さな禅寺の静かな坐禅堂を、庭を望む木の廊下から描く。畳の部屋には座布団を使って壁に向かって静かに座る人がいる。実在寺院、宗派紋、既存の境内配置は再現しない。
+4. 学校から帰って足を痛がった子が、日暮れ前の明るい診察室で医療者に軽いけがを見せ、その場で初めて清潔なガーゼを当ててもらう。傷口や投薬量は描かない。
+5. 架空の組織で、役職に就く三人が同時に会議机へおそろいの役職札と鍵を返し、まとめて席を立つ。特定の政党や人物を出さない。
+6. 丸みのある互生の桑の葉をつけた木が、低くそろえられた何本もの畝に並ぶ。手前には収穫した葉を入れたかご、遠くまで桑の列が続く。
+7. 小さな組織の共通事務を担う人が、各部屋へ配る無地の資料、予備の鍵、備品の箱を受付の机で仕分けしている。会社のロゴや個人名なし。
+8. 亡くなった人を送る一般の行列。花を手にした人たちが静かに同じ方向へ歩き、前方には閉じられた棺を運ぶ数人がいる。遺体、実在の葬儀、宗教の固有標章は出さない。
+9. 午前に出された一つの包みを夕方に届ける二つの場面を並べ、同じ一枚のカレンダーの一つの枠につながるようにする。無銘の荷物の色と形を両場面でそろえる。
+10. 人手が足りないパン工房に経験のある新しい作業者が来て、その場ですぐに慣れた手つきで生地を分け、先輩と同じ仕事を始める。制服や製品は無銘。
+11. 同じ商品の価格を示す小さな硬貨の山を三日分並べ、真ん中のいちばん低い山を一つだけ明るく見せる。商品は同じ無銘の小瓶とする。
+12. 不注意で隣の人の植木鉢を割った人が、同じ無銘の鉢と植物を用意して持ち主に渡す。割れた鉢は画面の端に置き、物を回復する行為を中心に描く。
+13. 花粉で鼻がつらい人が診察室で症状を軽くする対応を相談し、冷たい布で目元のかゆみを和らげる場面。窓の外に花粉の原因となる植物は残っている。薬剤や用量は描かない。
+14. 小さな劇の幕が開き、俳優がまだ静かな舞台で初めて声を出す瞬間を一つの小さな声の記号で描く。他の出演者は発声せず耳を傾ける。
+15. 同じ大きさの丸い木片を十二個置き、そのうち十個を一方に寄せ、残る二個だけを反対側に離す。全数でも同数でもない割合にする。
+16. 無銘のエレキギターの指板を大きく寄って描く。一本の弦を押さえた指が横へ持ち上げ、一弦だけがまっすぐの他の弦より明確に曲がる。音符や曲、実在するブランドは出さない。
+",data/batches/2026-12-29-fixed-cursor-50/crop-evidence.json,AI生成イラスト
+121418,そくじつ,即日,その日すぐ。当日。,next1248-ordinary50-word-121418.png,午前に出された一つの包みを夕方に届ける二つの場面を並べ、同じ一枚のカレンダーの一つの枠につながるようにする。無銘の荷物の色と形を両場面でそろえる。,sheets/fixed-cursor-8991b4c9-50.png,9,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空のギャラリーで二人が独自の風景画を前にし、片方が画面の手前と奥に順に指を差して構図を論じ、もう片方が比較のため小さなスケッチを示す。実在作品、文字と点数は出さない。
+2. 学年を三つの等間隔の時期に区切った教室の無地の予定帯を描く。最初の区間だけを明るく残し、後の二つは淡く描く。学年の話らしく机やランドセルを小さく示す。
+3. 架空の小さな禅寺の静かな坐禅堂を、庭を望む木の廊下から描く。畳の部屋には座布団を使って壁に向かって静かに座る人がいる。実在寺院、宗派紋、既存の境内配置は再現しない。
+4. 学校から帰って足を痛がった子が、日暮れ前の明るい診察室で医療者に軽いけがを見せ、その場で初めて清潔なガーゼを当ててもらう。傷口や投薬量は描かない。
+5. 架空の組織で、役職に就く三人が同時に会議机へおそろいの役職札と鍵を返し、まとめて席を立つ。特定の政党や人物を出さない。
+6. 丸みのある互生の桑の葉をつけた木が、低くそろえられた何本もの畝に並ぶ。手前には収穫した葉を入れたかご、遠くまで桑の列が続く。
+7. 小さな組織の共通事務を担う人が、各部屋へ配る無地の資料、予備の鍵、備品の箱を受付の机で仕分けしている。会社のロゴや個人名なし。
+8. 亡くなった人を送る一般の行列。花を手にした人たちが静かに同じ方向へ歩き、前方には閉じられた棺を運ぶ数人がいる。遺体、実在の葬儀、宗教の固有標章は出さない。
+9. 午前に出された一つの包みを夕方に届ける二つの場面を並べ、同じ一枚のカレンダーの一つの枠につながるようにする。無銘の荷物の色と形を両場面でそろえる。
+10. 人手が足りないパン工房に経験のある新しい作業者が来て、その場ですぐに慣れた手つきで生地を分け、先輩と同じ仕事を始める。制服や製品は無銘。
+11. 同じ商品の価格を示す小さな硬貨の山を三日分並べ、真ん中のいちばん低い山を一つだけ明るく見せる。商品は同じ無銘の小瓶とする。
+12. 不注意で隣の人の植木鉢を割った人が、同じ無銘の鉢と植物を用意して持ち主に渡す。割れた鉢は画面の端に置き、物を回復する行為を中心に描く。
+13. 花粉で鼻がつらい人が診察室で症状を軽くする対応を相談し、冷たい布で目元のかゆみを和らげる場面。窓の外に花粉の原因となる植物は残っている。薬剤や用量は描かない。
+14. 小さな劇の幕が開き、俳優がまだ静かな舞台で初めて声を出す瞬間を一つの小さな声の記号で描く。他の出演者は発声せず耳を傾ける。
+15. 同じ大きさの丸い木片を十二個置き、そのうち十個を一方に寄せ、残る二個だけを反対側に離す。全数でも同数でもない割合にする。
+16. 無銘のエレキギターの指板を大きく寄って描く。一本の弦を押さえた指が横へ持ち上げ、一弦だけがまっすぐの他の弦より明確に曲がる。音符や曲、実在するブランドは出さない。
+",data/batches/2026-12-29-fixed-cursor-50/crop-evidence.json,AI生成イラスト
+121425,そこね,底値,相場で最低の値段。,next1248-ordinary50-word-121425.png,同じ商品の価格を示す小さな硬貨の山を三日分並べ、真ん中のいちばん低い山を一つだけ明るく見せる。商品は同じ無銘の小瓶とする。,sheets/fixed-cursor-8991b4c9-50.png,11,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空のギャラリーで二人が独自の風景画を前にし、片方が画面の手前と奥に順に指を差して構図を論じ、もう片方が比較のため小さなスケッチを示す。実在作品、文字と点数は出さない。
+2. 学年を三つの等間隔の時期に区切った教室の無地の予定帯を描く。最初の区間だけを明るく残し、後の二つは淡く描く。学年の話らしく机やランドセルを小さく示す。
+3. 架空の小さな禅寺の静かな坐禅堂を、庭を望む木の廊下から描く。畳の部屋には座布団を使って壁に向かって静かに座る人がいる。実在寺院、宗派紋、既存の境内配置は再現しない。
+4. 学校から帰って足を痛がった子が、日暮れ前の明るい診察室で医療者に軽いけがを見せ、その場で初めて清潔なガーゼを当ててもらう。傷口や投薬量は描かない。
+5. 架空の組織で、役職に就く三人が同時に会議机へおそろいの役職札と鍵を返し、まとめて席を立つ。特定の政党や人物を出さない。
+6. 丸みのある互生の桑の葉をつけた木が、低くそろえられた何本もの畝に並ぶ。手前には収穫した葉を入れたかご、遠くまで桑の列が続く。
+7. 小さな組織の共通事務を担う人が、各部屋へ配る無地の資料、予備の鍵、備品の箱を受付の机で仕分けしている。会社のロゴや個人名なし。
+8. 亡くなった人を送る一般の行列。花を手にした人たちが静かに同じ方向へ歩き、前方には閉じられた棺を運ぶ数人がいる。遺体、実在の葬儀、宗教の固有標章は出さない。
+9. 午前に出された一つの包みを夕方に届ける二つの場面を並べ、同じ一枚のカレンダーの一つの枠につながるようにする。無銘の荷物の色と形を両場面でそろえる。
+10. 人手が足りないパン工房に経験のある新しい作業者が来て、その場ですぐに慣れた手つきで生地を分け、先輩と同じ仕事を始める。制服や製品は無銘。
+11. 同じ商品の価格を示す小さな硬貨の山を三日分並べ、真ん中のいちばん低い山を一つだけ明るく見せる。商品は同じ無銘の小瓶とする。
+12. 不注意で隣の人の植木鉢を割った人が、同じ無銘の鉢と植物を用意して持ち主に渡す。割れた鉢は画面の端に置き、物を回復する行為を中心に描く。
+13. 花粉で鼻がつらい人が診察室で症状を軽くする対応を相談し、冷たい布で目元のかゆみを和らげる場面。窓の外に花粉の原因となる植物は残っている。薬剤や用量は描かない。
+14. 小さな劇の幕が開き、俳優がまだ静かな舞台で初めて声を出す瞬間を一つの小さな声の記号で描く。他の出演者は発声せず耳を傾ける。
+15. 同じ大きさの丸い木片を十二個置き、そのうち十個を一方に寄せ、残る二個だけを反対側に離す。全数でも同数でもない割合にする。
+16. 無銘のエレキギターの指板を大きく寄って描く。一本の弦を押さえた指が横へ持ち上げ、一弦だけがまっすぐの他の弦より明確に曲がる。音符や曲、実在するブランドは出さない。
+",data/batches/2026-12-29-fixed-cursor-50/crop-evidence.json,AI生成イラスト
+121446,そんがいばいしょう,損害賠償,債務不履行や不法行為などで他人に損害を与えた者が、金銭の給付やその他の方法により損害がなかったと同じ状態にすること。,next1248-ordinary50-word-121446.png,不注意で隣の人の植木鉢を割った人が、同じ無銘の鉢と植物を用意して持ち主に渡す。割れた鉢は画面の端に置き、物を回復する行為を中心に描く。,sheets/fixed-cursor-8991b4c9-50.png,12,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空のギャラリーで二人が独自の風景画を前にし、片方が画面の手前と奥に順に指を差して構図を論じ、もう片方が比較のため小さなスケッチを示す。実在作品、文字と点数は出さない。
+2. 学年を三つの等間隔の時期に区切った教室の無地の予定帯を描く。最初の区間だけを明るく残し、後の二つは淡く描く。学年の話らしく机やランドセルを小さく示す。
+3. 架空の小さな禅寺の静かな坐禅堂を、庭を望む木の廊下から描く。畳の部屋には座布団を使って壁に向かって静かに座る人がいる。実在寺院、宗派紋、既存の境内配置は再現しない。
+4. 学校から帰って足を痛がった子が、日暮れ前の明るい診察室で医療者に軽いけがを見せ、その場で初めて清潔なガーゼを当ててもらう。傷口や投薬量は描かない。
+5. 架空の組織で、役職に就く三人が同時に会議机へおそろいの役職札と鍵を返し、まとめて席を立つ。特定の政党や人物を出さない。
+6. 丸みのある互生の桑の葉をつけた木が、低くそろえられた何本もの畝に並ぶ。手前には収穫した葉を入れたかご、遠くまで桑の列が続く。
+7. 小さな組織の共通事務を担う人が、各部屋へ配る無地の資料、予備の鍵、備品の箱を受付の机で仕分けしている。会社のロゴや個人名なし。
+8. 亡くなった人を送る一般の行列。花を手にした人たちが静かに同じ方向へ歩き、前方には閉じられた棺を運ぶ数人がいる。遺体、実在の葬儀、宗教の固有標章は出さない。
+9. 午前に出された一つの包みを夕方に届ける二つの場面を並べ、同じ一枚のカレンダーの一つの枠につながるようにする。無銘の荷物の色と形を両場面でそろえる。
+10. 人手が足りないパン工房に経験のある新しい作業者が来て、その場ですぐに慣れた手つきで生地を分け、先輩と同じ仕事を始める。制服や製品は無銘。
+11. 同じ商品の価格を示す小さな硬貨の山を三日分並べ、真ん中のいちばん低い山を一つだけ明るく見せる。商品は同じ無銘の小瓶とする。
+12. 不注意で隣の人の植木鉢を割った人が、同じ無銘の鉢と植物を用意して持ち主に渡す。割れた鉢は画面の端に置き、物を回復する行為を中心に描く。
+13. 花粉で鼻がつらい人が診察室で症状を軽くする対応を相談し、冷たい布で目元のかゆみを和らげる場面。窓の外に花粉の原因となる植物は残っている。薬剤や用量は描かない。
+14. 小さな劇の幕が開き、俳優がまだ静かな舞台で初めて声を出す瞬間を一つの小さな声の記号で描く。他の出演者は発声せず耳を傾ける。
+15. 同じ大きさの丸い木片を十二個置き、そのうち十個を一方に寄せ、残る二個だけを反対側に離す。全数でも同数でもない割合にする。
+16. 無銘のエレキギターの指板を大きく寄って描く。一本の弦を押さえた指が横へ持ち上げ、一弦だけがまっすぐの他の弦より明確に曲がる。音符や曲、実在するブランドは出さない。
+",data/batches/2026-12-29-fixed-cursor-50/crop-evidence.json,AI生成イラスト
+121485,たいしょうりょうほう,対症療法,病気の原因ではなく、その時強く現れている症状などを軽減することを目的に行われる治療。,next1248-ordinary50-word-121485.png,花粉で鼻がつらい人が診察室で症状を軽くする対応を相談し、冷たい布で目元のかゆみを和らげる場面。窓の外に花粉の原因となる植物は残っている。薬剤や用量は描かない。,sheets/fixed-cursor-8991b4c9-50.png,13,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空のギャラリーで二人が独自の風景画を前にし、片方が画面の手前と奥に順に指を差して構図を論じ、もう片方が比較のため小さなスケッチを示す。実在作品、文字と点数は出さない。
+2. 学年を三つの等間隔の時期に区切った教室の無地の予定帯を描く。最初の区間だけを明るく残し、後の二つは淡く描く。学年の話らしく机やランドセルを小さく示す。
+3. 架空の小さな禅寺の静かな坐禅堂を、庭を望む木の廊下から描く。畳の部屋には座布団を使って壁に向かって静かに座る人がいる。実在寺院、宗派紋、既存の境内配置は再現しない。
+4. 学校から帰って足を痛がった子が、日暮れ前の明るい診察室で医療者に軽いけがを見せ、その場で初めて清潔なガーゼを当ててもらう。傷口や投薬量は描かない。
+5. 架空の組織で、役職に就く三人が同時に会議机へおそろいの役職札と鍵を返し、まとめて席を立つ。特定の政党や人物を出さない。
+6. 丸みのある互生の桑の葉をつけた木が、低くそろえられた何本もの畝に並ぶ。手前には収穫した葉を入れたかご、遠くまで桑の列が続く。
+7. 小さな組織の共通事務を担う人が、各部屋へ配る無地の資料、予備の鍵、備品の箱を受付の机で仕分けしている。会社のロゴや個人名なし。
+8. 亡くなった人を送る一般の行列。花を手にした人たちが静かに同じ方向へ歩き、前方には閉じられた棺を運ぶ数人がいる。遺体、実在の葬儀、宗教の固有標章は出さない。
+9. 午前に出された一つの包みを夕方に届ける二つの場面を並べ、同じ一枚のカレンダーの一つの枠につながるようにする。無銘の荷物の色と形を両場面でそろえる。
+10. 人手が足りないパン工房に経験のある新しい作業者が来て、その場ですぐに慣れた手つきで生地を分け、先輩と同じ仕事を始める。制服や製品は無銘。
+11. 同じ商品の価格を示す小さな硬貨の山を三日分並べ、真ん中のいちばん低い山を一つだけ明るく見せる。商品は同じ無銘の小瓶とする。
+12. 不注意で隣の人の植木鉢を割った人が、同じ無銘の鉢と植物を用意して持ち主に渡す。割れた鉢は画面の端に置き、物を回復する行為を中心に描く。
+13. 花粉で鼻がつらい人が診察室で症状を軽くする対応を相談し、冷たい布で目元のかゆみを和らげる場面。窓の外に花粉の原因となる植物は残っている。薬剤や用量は描かない。
+14. 小さな劇の幕が開き、俳優がまだ静かな舞台で初めて声を出す瞬間を一つの小さな声の記号で描く。他の出演者は発声せず耳を傾ける。
+15. 同じ大きさの丸い木片を十二個置き、そのうち十個を一方に寄せ、残る二個だけを反対側に離す。全数でも同数でもない割合にする。
+16. 無銘のエレキギターの指板を大きく寄って描く。一本の弦を押さえた指が横へ持ち上げ、一弦だけがまっすぐの他の弦より明確に曲がる。音符や曲、実在するブランドは出さない。
+",data/batches/2026-12-29-fixed-cursor-50/crop-evidence.json,AI生成イラスト
+121547,だいいっせい,第一声,最初に発する言葉や声。,next1248-ordinary50-word-121547.png,小さな劇の幕が開き、俳優がまだ静かな舞台で初めて声を出す瞬間を一つの小さな声の記号で描く。他の出演者は発声せず耳を傾ける。,sheets/fixed-cursor-8991b4c9-50.png,14,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空のギャラリーで二人が独自の風景画を前にし、片方が画面の手前と奥に順に指を差して構図を論じ、もう片方が比較のため小さなスケッチを示す。実在作品、文字と点数は出さない。
+2. 学年を三つの等間隔の時期に区切った教室の無地の予定帯を描く。最初の区間だけを明るく残し、後の二つは淡く描く。学年の話らしく机やランドセルを小さく示す。
+3. 架空の小さな禅寺の静かな坐禅堂を、庭を望む木の廊下から描く。畳の部屋には座布団を使って壁に向かって静かに座る人がいる。実在寺院、宗派紋、既存の境内配置は再現しない。
+4. 学校から帰って足を痛がった子が、日暮れ前の明るい診察室で医療者に軽いけがを見せ、その場で初めて清潔なガーゼを当ててもらう。傷口や投薬量は描かない。
+5. 架空の組織で、役職に就く三人が同時に会議机へおそろいの役職札と鍵を返し、まとめて席を立つ。特定の政党や人物を出さない。
+6. 丸みのある互生の桑の葉をつけた木が、低くそろえられた何本もの畝に並ぶ。手前には収穫した葉を入れたかご、遠くまで桑の列が続く。
+7. 小さな組織の共通事務を担う人が、各部屋へ配る無地の資料、予備の鍵、備品の箱を受付の机で仕分けしている。会社のロゴや個人名なし。
+8. 亡くなった人を送る一般の行列。花を手にした人たちが静かに同じ方向へ歩き、前方には閉じられた棺を運ぶ数人がいる。遺体、実在の葬儀、宗教の固有標章は出さない。
+9. 午前に出された一つの包みを夕方に届ける二つの場面を並べ、同じ一枚のカレンダーの一つの枠につながるようにする。無銘の荷物の色と形を両場面でそろえる。
+10. 人手が足りないパン工房に経験のある新しい作業者が来て、その場ですぐに慣れた手つきで生地を分け、先輩と同じ仕事を始める。制服や製品は無銘。
+11. 同じ商品の価格を示す小さな硬貨の山を三日分並べ、真ん中のいちばん低い山を一つだけ明るく見せる。商品は同じ無銘の小瓶とする。
+12. 不注意で隣の人の植木鉢を割った人が、同じ無銘の鉢と植物を用意して持ち主に渡す。割れた鉢は画面の端に置き、物を回復する行為を中心に描く。
+13. 花粉で鼻がつらい人が診察室で症状を軽くする対応を相談し、冷たい布で目元のかゆみを和らげる場面。窓の外に花粉の原因となる植物は残っている。薬剤や用量は描かない。
+14. 小さな劇の幕が開き、俳優がまだ静かな舞台で初めて声を出す瞬間を一つの小さな声の記号で描く。他の出演者は発声せず耳を傾ける。
+15. 同じ大きさの丸い木片を十二個置き、そのうち十個を一方に寄せ、残る二個だけを反対側に離す。全数でも同数でもない割合にする。
+16. 無銘のエレキギターの指板を大きく寄って描く。一本の弦を押さえた指が横へ持ち上げ、一弦だけがまっすぐの他の弦より明確に曲がる。音符や曲、実在するブランドは出さない。
+",data/batches/2026-12-29-fixed-cursor-50/crop-evidence.json,AI生成イラスト
+121559,だいたすう,大多数,あるまとまりのうちの殆ど全部。,next1248-ordinary50-word-121559.png,同じ大きさの丸い木片を十二個置き、そのうち十個を一方に寄せ、残る二個だけを反対側に離す。全数でも同数でもない割合にする。,sheets/fixed-cursor-8991b4c9-50.png,15,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空のギャラリーで二人が独自の風景画を前にし、片方が画面の手前と奥に順に指を差して構図を論じ、もう片方が比較のため小さなスケッチを示す。実在作品、文字と点数は出さない。
+2. 学年を三つの等間隔の時期に区切った教室の無地の予定帯を描く。最初の区間だけを明るく残し、後の二つは淡く描く。学年の話らしく机やランドセルを小さく示す。
+3. 架空の小さな禅寺の静かな坐禅堂を、庭を望む木の廊下から描く。畳の部屋には座布団を使って壁に向かって静かに座る人がいる。実在寺院、宗派紋、既存の境内配置は再現しない。
+4. 学校から帰って足を痛がった子が、日暮れ前の明るい診察室で医療者に軽いけがを見せ、その場で初めて清潔なガーゼを当ててもらう。傷口や投薬量は描かない。
+5. 架空の組織で、役職に就く三人が同時に会議机へおそろいの役職札と鍵を返し、まとめて席を立つ。特定の政党や人物を出さない。
+6. 丸みのある互生の桑の葉をつけた木が、低くそろえられた何本もの畝に並ぶ。手前には収穫した葉を入れたかご、遠くまで桑の列が続く。
+7. 小さな組織の共通事務を担う人が、各部屋へ配る無地の資料、予備の鍵、備品の箱を受付の机で仕分けしている。会社のロゴや個人名なし。
+8. 亡くなった人を送る一般の行列。花を手にした人たちが静かに同じ方向へ歩き、前方には閉じられた棺を運ぶ数人がいる。遺体、実在の葬儀、宗教の固有標章は出さない。
+9. 午前に出された一つの包みを夕方に届ける二つの場面を並べ、同じ一枚のカレンダーの一つの枠につながるようにする。無銘の荷物の色と形を両場面でそろえる。
+10. 人手が足りないパン工房に経験のある新しい作業者が来て、その場ですぐに慣れた手つきで生地を分け、先輩と同じ仕事を始める。制服や製品は無銘。
+11. 同じ商品の価格を示す小さな硬貨の山を三日分並べ、真ん中のいちばん低い山を一つだけ明るく見せる。商品は同じ無銘の小瓶とする。
+12. 不注意で隣の人の植木鉢を割った人が、同じ無銘の鉢と植物を用意して持ち主に渡す。割れた鉢は画面の端に置き、物を回復する行為を中心に描く。
+13. 花粉で鼻がつらい人が診察室で症状を軽くする対応を相談し、冷たい布で目元のかゆみを和らげる場面。窓の外に花粉の原因となる植物は残っている。薬剤や用量は描かない。
+14. 小さな劇の幕が開き、俳優がまだ静かな舞台で初めて声を出す瞬間を一つの小さな声の記号で描く。他の出演者は発声せず耳を傾ける。
+15. 同じ大きさの丸い木片を十二個置き、そのうち十個を一方に寄せ、残る二個だけを反対側に離す。全数でも同数でもない割合にする。
+16. 無銘のエレキギターの指板を大きく寄って描く。一本の弦を押さえた指が横へ持ち上げ、一弦だけがまっすぐの他の弦より明確に曲がる。音符や曲、実在するブランドは出さない。
+",data/batches/2026-12-29-fixed-cursor-50/crop-evidence.json,AI生成イラスト
+121692,ちょーきんぐ,チョーキング,ギターの弦を押し上げるなどして、音の高さを変える奏法。,next1248-ordinary50-word-121692.png,無銘のエレキギターの指板を大きく寄って描く。一本の弦を押さえた指が横へ持ち上げ、一弦だけがまっすぐの他の弦より明確に曲がる。音符や曲、実在するブランドは出さない。,sheets/fixed-cursor-8991b4c9-50.png,16,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空のギャラリーで二人が独自の風景画を前にし、片方が画面の手前と奥に順に指を差して構図を論じ、もう片方が比較のため小さなスケッチを示す。実在作品、文字と点数は出さない。
+2. 学年を三つの等間隔の時期に区切った教室の無地の予定帯を描く。最初の区間だけを明るく残し、後の二つは淡く描く。学年の話らしく机やランドセルを小さく示す。
+3. 架空の小さな禅寺の静かな坐禅堂を、庭を望む木の廊下から描く。畳の部屋には座布団を使って壁に向かって静かに座る人がいる。実在寺院、宗派紋、既存の境内配置は再現しない。
+4. 学校から帰って足を痛がった子が、日暮れ前の明るい診察室で医療者に軽いけがを見せ、その場で初めて清潔なガーゼを当ててもらう。傷口や投薬量は描かない。
+5. 架空の組織で、役職に就く三人が同時に会議机へおそろいの役職札と鍵を返し、まとめて席を立つ。特定の政党や人物を出さない。
+6. 丸みのある互生の桑の葉をつけた木が、低くそろえられた何本もの畝に並ぶ。手前には収穫した葉を入れたかご、遠くまで桑の列が続く。
+7. 小さな組織の共通事務を担う人が、各部屋へ配る無地の資料、予備の鍵、備品の箱を受付の机で仕分けしている。会社のロゴや個人名なし。
+8. 亡くなった人を送る一般の行列。花を手にした人たちが静かに同じ方向へ歩き、前方には閉じられた棺を運ぶ数人がいる。遺体、実在の葬儀、宗教の固有標章は出さない。
+9. 午前に出された一つの包みを夕方に届ける二つの場面を並べ、同じ一枚のカレンダーの一つの枠につながるようにする。無銘の荷物の色と形を両場面でそろえる。
+10. 人手が足りないパン工房に経験のある新しい作業者が来て、その場ですぐに慣れた手つきで生地を分け、先輩と同じ仕事を始める。制服や製品は無銘。
+11. 同じ商品の価格を示す小さな硬貨の山を三日分並べ、真ん中のいちばん低い山を一つだけ明るく見せる。商品は同じ無銘の小瓶とする。
+12. 不注意で隣の人の植木鉢を割った人が、同じ無銘の鉢と植物を用意して持ち主に渡す。割れた鉢は画面の端に置き、物を回復する行為を中心に描く。
+13. 花粉で鼻がつらい人が診察室で症状を軽くする対応を相談し、冷たい布で目元のかゆみを和らげる場面。窓の外に花粉の原因となる植物は残っている。薬剤や用量は描かない。
+14. 小さな劇の幕が開き、俳優がまだ静かな舞台で初めて声を出す瞬間を一つの小さな声の記号で描く。他の出演者は発声せず耳を傾ける。
+15. 同じ大きさの丸い木片を十二個置き、そのうち十個を一方に寄せ、残る二個だけを反対側に離す。全数でも同数でもない割合にする。
+16. 無銘のエレキギターの指板を大きく寄って描く。一本の弦を押さえた指が横へ持ち上げ、一弦だけがまっすぐの他の弦より明確に曲がる。音符や曲、実在するブランドは出さない。
+",data/batches/2026-12-29-fixed-cursor-50/crop-evidence.json,AI生成イラスト

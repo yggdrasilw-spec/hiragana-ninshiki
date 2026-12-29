@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "source": "built-in ImageGen",
+  "tiles": [
+    {
+      "id": 22989,
+      "tileIndex": 2,
+      "cropBox": [
+        316,
+        4,
+        625,
+        310
+      ],
+      "edgeInkFraction": 0.9956695156695157,
+      "contentFraction": 0.9989212513484358,
+      "file": "next1248-ordinary48-word-22989.png",
+      "sha256": "99569dd42253cb45183a723ffc7eb66f68a39946699957dd838d8447e3d3f0a2",
+      "sourceSha256": "5cb80a71365967a5b08451f1869c2f27b4772f7a28b210a64bbf9793e5548a59",
+      "sourceSheet": "sheets/fixed-cursor-b0176d40-48.png",
+      "method": "magenta-grid-full-color-v7",
+      "edgeException": {
+        "formalEdgeStatus": "hold",
+        "diagnostic": {
+          "edgeMagentaPixels": 121,
+          "edgeMagentaStatus": "hold",
+          "dimensions": [
+            256,
+            256
+          ],
+          "edgeShareOfArea": 0.0018463134765625,
+          "perSide": {
+            "top": 0,
+            "bottom": 0,
+            "left": 120,
+            "right": 1
+          }
+        },
+        "checkedPixels": [
+          48,
+          96,
+          256
+        ],
+        "review": "48pxで布の鳥を作る人物と窓辺の飾りが見え、96pxで手元と縫い合わせる様子を判別できる。重要部分の欠けや隣のコマの混入は見当たらない。外縁色は細い線に限られ、縮小表示で語義を妨げない。"
+      }
+    },
+    {
+      "id": 23255,
+      "tileIndex": 6,
+      "cropBox": [
+        316,
+        316,
+        625,
+        622
+      ],
+      "edgeInkFraction": 0.98997150997151,
+      "contentFraction": 0.9972290966008841,
+      "file": "next1248-ordinary48-word-23255.png",
+      "sha256": "767877e6f3a4daba64bdf57dc40512a99452f1879344506aa277d5af43acad73",
+      "sourceSha256": "5cb80a71365967a5b08451f1869c2f27b4772f7a28b210a64bbf9793e5548a59",
+      "sourceSheet": "sheets/fixed-cursor-b0176d40-48.png",
+      "method": "magenta-grid-full-color-v7",
+      "edgeException": {
+        "formalEdgeStatus": "hold",
+        "diagnostic": {
+          "edgeMagentaPixels": 125,
+          "edgeMagentaStatus": "hold",
+          "dimensions": [
+            256,
+            256
+          ],
+          "edgeShareOfArea": 0.0019073486328125,
+          "perSide": {
+            "top": 0,
+            "bottom": 0,
+            "left": 124,
+            "right": 1
+          }
+        },
+        "checkedPixels": [
+          48,
+          96,
+          256
+        ],
+        "review": "48pxでも赤い水筒と窓の外の庭を前景・背景として判別でき、96pxで庭の細部が見える。重要部分の欠けや隣のコマの混入は見当たらない。外縁色は細い線に限られ、縮小表示で語義を妨げない。"
+      }
+    }
+  ]
+}
