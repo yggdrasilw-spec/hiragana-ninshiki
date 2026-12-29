@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "source": "built-in ImageGen",
+  "tiles": [
+    {
+      "id": 75064,
+      "tileIndex": 6,
+      "cropBox": [
+        318,
+        317,
+        624,
+        625
+      ],
+      "edgeInkFraction": 0.9806506849315069,
+      "contentFraction": 0.9891668788727612,
+      "file": "next1248-ordinary41-word-75064.png",
+      "sha256": "9511af5cdbdd12aa0ff15e960d409a24eb3a63e53fa6f14895306163e6b49ece",
+      "sourceSha256": "82e3c6828ca7ca9997fb6d7f7cb62ba00b27cc3ed79e9893a4f5941a4419d941",
+      "sourceSheet": "sheets/fixed-cursor-63a7d081-41.png",
+      "method": "magenta-grid-full-color-v7",
+      "edgeException": {
+        "formalEdgeStatus": "hold",
+        "edgeMagentaPixels": 85,
+        "bottomEdgeOnlyVisualResidue": true,
+        "deepMagenta": 8,
+        "pixelsOutsideEdge": 1,
+        "neighbouringArtworkIntrusion": false,
+        "importantSubjectClipped": false,
+        "meaningMatches": true,
+        "readableAtNativeTileSize": true,
+        "review": "The bottom-edge residual is visually slight at 256px, does not touch the magnifier, part, or comparison sketch, and contains no neighbouring artwork. The unchanged measured output exceeds the broad marker area limit and includes eight more saturated pixels; this qualifies for separate review under the minor bleed policy, with the recorded automated hold retained."
+      }
+    }
+  ]
+}
