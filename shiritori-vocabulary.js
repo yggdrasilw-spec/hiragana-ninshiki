@@ -266,16 +266,16 @@
       return entry && keys.indexOf(key) === keys.lastIndexOf(key)
         && (!entry.alternate || entry.alternate !== entry.asset)
         && !view.comparisonImages?.[i] && (current?.asset || null) === entry.expectedAsset && !namedAt(view, i)
-        && (!current?.asset || (current.mode === 'asset' && current.credit === imageCredit)) ? entry : null;
+        && (!current?.asset || (current.mode === 'asset' && current.credit === (entry.expectedCredit || imageCredit))) ? entry : null;
     });
     if (!entries.some(Boolean)) return view;
-    const savedImage = asset => ({mode:'asset', asset, credit:imageCredit});
+    const savedImage = (asset, credit = imageCredit) => ({mode:'asset', asset, credit});
     return {
       ...view,
       imagequeries: view.imagequeries.map((query, i) => entries[i]
-        ? {...query, ...savedImage(entries[i].asset)} : query),
+        ? {...query, ...savedImage(entries[i].asset, entries[i].assetCredit)} : query),
       comparisonImages: entries.map((entry, i) => view.comparisonImages?.[i]
-        || (entry?.alternate ? [savedImage(entry.asset), savedImage(entry.alternate)] : null)),
+        || (entry?.alternate ? [savedImage(entry.asset, entry.assetCredit), savedImage(entry.alternate, entry.alternateCredit)] : null)),
     };
   }
 
@@ -294,7 +294,14 @@
     const synonyms=[...bySynonym.values()].filter(indices=>indices.length>1);
     const groups=[
       ...reviewed.filter(group=>!synonyms.some(indices=>indices.some(i=>group.indices.includes(i)))),
-      ...synonyms.map(indices=>({indices,representative:indices[0],reason:'reviewed-synonym'}))
+      ...synonyms.map(indices=>{
+        const spelling = reviewed.find(group =>
+          (group.reason === 'editorial-spelling' || group.reason === 'reviewed-spelling')
+          && group.indices.length === indices.length
+          && group.indices.every(i => indices.includes(i)));
+        // Keep the approved image and comparison when both groups cover the same readings.
+        return spelling ?? {indices, representative:indices[0], reason:'reviewed-synonym'};
+      })
     ];
     if (!groups.length && !eligible) return row;
     const allowed = new Set(eligible || row.words.map((_, i) => i));

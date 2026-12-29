@@ -1,0 +1,575 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+36053,くうちょう,空腸,小腸の前半部分。,next1248-ordinary24-word-36053.png,胃の下にある小腸の教材用断面を見せる。胃の直後の短い十二指腸を淡く残し、それに続く小腸の前寄りの曲がった部分を色で強調する。小腸の終わりや大腸は同じ色にしない。,sheets/fixed-cursor-efe0f2a6-24.png,1,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 胃の下にある小腸の教材用断面を見せる。胃の直後の短い十二指腸を淡く残し、それに続く小腸の前寄りの曲がった部分を色で強調する。小腸の終わりや大腸は同じ色にしない。
+2. 森の湿った地面に倒れた古い木にキノコが生え、木の中へ白い菌糸が伸びる様子を、一部を開いた自然観察の絵で見せる。背景の生きた木は立たせて薄く描く。
+3. 同じ血管の小さな模型を左右で比較する。左は血管が広く、右は血管壁に届いたシグナルの後で管の内側が狭まる。赤血球を少量だけ残し、血栓で詰まる場面にしない。
+4. 同じ細い繊維の網が横に伸びた状態と、力をゆるめて元の短さに戻った状態を二枠で描く。人体の血管壁の一部を薄く添え、繊維を取ってゴム製品を作るような絵にしない。
+5. 人体の一部を教材絵にし、筋肉で生じた小さな粒が血管を通って腎臓へ行き、尿の側へ出ていく様子を一本の流れで示す。薬瓶や診断数値は描かない。
+6. 浅い海を泳ぐカニのメガロパ幼生の教材画。頭胸部にはカニに近い輪郭と小さなはさみが見え、後方には腹部が伸びている。成体のカニは向きと位置を変えた小さな参考例にだけ置く。
+7. 無名の弾性材料の同じ小片を二つ並べ、左では曲げて形を変えられ、右では軽く伸ばして手をゆるめると元の形へ戻る。製造機械や温度条件、特定製品は描かない。
+8. 膜を横から見た教材モデルに、膜を貫くたんぱく質の道筋を一つ置く。小さな球にプラスまたはマイナスの印を付け、道へ入るイオンと、膜自体をそのまま越えない粒を区別する。
+9. 望遠鏡で見た丸い視野に、ふだんの星より近接して並ぶ二つの明るい光点を置く。背景の星はごく薄くし、二つの点を同じ図の主役にする。二つの間に軌道線は入れない。
+10. 同じ床にある一個の細胞を三つの観察枠で追う。右側へふくらみを伸ばし、そのあと細胞全体の位置が少し右へ変わる。膜と核を同じ色で通し、細胞は各枠一個。
+11. 頭部の上を少し開いた教材模型で、脳を覆う硬膜に沿う太い静脈の通路へ、青い細い静脈が合流する景色を見せる。頭蓋骨の外の血管と大脳深部の空洞は主役にしない。
+12. 切ったウコンの橙色の根茎と、そこに含まれる黄色みの強い色素が白い面に色を付ける簡略な教材絵。薬、カレーの具材組み合わせ、特定の健康効果の記号は添えない。
+13. 同じ種類の透明な調味液をすくう二本のスプーンを比べ、一方だけがゆっくり落ちる太い筋となるように描く。キサンタンガムのとろみづけという用途を示し、医薬や微生物の培養は描かない。
+14. 小さな結晶片の一部から拡大窓を二段で引き、肉眼の表面より細かい段階、さらに原子模型が並ぶ段階へと光景を拡大する。特定の元素名や実測倍率は表示しない。
+15. 同じ四足動物の横向きの絵に、頭からしっぽ方向に走る背中側だけを色の帯で示す。おなか、横腹、脚には色を広げない。
+16. 上から見たヒトの足の骨格を教材模型にし、足の指の骨だけを色で一部ずつ強調する。足首、足の甲の長い骨、かかとには別の淡い色を使う。
+",data/batches/2026-12-29-fixed-cursor-24/crop-evidence.json,AI生成イラスト
+36060,ふせい,腐生,生物が他の生物の死体や排泄物を栄養源として生活すること。,next1248-ordinary24-word-36060.png,森の湿った地面に倒れた古い木にキノコが生え、木の中へ白い菌糸が伸びる様子を、一部を開いた自然観察の絵で見せる。背景の生きた木は立たせて薄く描く。,sheets/fixed-cursor-efe0f2a6-24.png,2,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 胃の下にある小腸の教材用断面を見せる。胃の直後の短い十二指腸を淡く残し、それに続く小腸の前寄りの曲がった部分を色で強調する。小腸の終わりや大腸は同じ色にしない。
+2. 森の湿った地面に倒れた古い木にキノコが生え、木の中へ白い菌糸が伸びる様子を、一部を開いた自然観察の絵で見せる。背景の生きた木は立たせて薄く描く。
+3. 同じ血管の小さな模型を左右で比較する。左は血管が広く、右は血管壁に届いたシグナルの後で管の内側が狭まる。赤血球を少量だけ残し、血栓で詰まる場面にしない。
+4. 同じ細い繊維の網が横に伸びた状態と、力をゆるめて元の短さに戻った状態を二枠で描く。人体の血管壁の一部を薄く添え、繊維を取ってゴム製品を作るような絵にしない。
+5. 人体の一部を教材絵にし、筋肉で生じた小さな粒が血管を通って腎臓へ行き、尿の側へ出ていく様子を一本の流れで示す。薬瓶や診断数値は描かない。
+6. 浅い海を泳ぐカニのメガロパ幼生の教材画。頭胸部にはカニに近い輪郭と小さなはさみが見え、後方には腹部が伸びている。成体のカニは向きと位置を変えた小さな参考例にだけ置く。
+7. 無名の弾性材料の同じ小片を二つ並べ、左では曲げて形を変えられ、右では軽く伸ばして手をゆるめると元の形へ戻る。製造機械や温度条件、特定製品は描かない。
+8. 膜を横から見た教材モデルに、膜を貫くたんぱく質の道筋を一つ置く。小さな球にプラスまたはマイナスの印を付け、道へ入るイオンと、膜自体をそのまま越えない粒を区別する。
+9. 望遠鏡で見た丸い視野に、ふだんの星より近接して並ぶ二つの明るい光点を置く。背景の星はごく薄くし、二つの点を同じ図の主役にする。二つの間に軌道線は入れない。
+10. 同じ床にある一個の細胞を三つの観察枠で追う。右側へふくらみを伸ばし、そのあと細胞全体の位置が少し右へ変わる。膜と核を同じ色で通し、細胞は各枠一個。
+11. 頭部の上を少し開いた教材模型で、脳を覆う硬膜に沿う太い静脈の通路へ、青い細い静脈が合流する景色を見せる。頭蓋骨の外の血管と大脳深部の空洞は主役にしない。
+12. 切ったウコンの橙色の根茎と、そこに含まれる黄色みの強い色素が白い面に色を付ける簡略な教材絵。薬、カレーの具材組み合わせ、特定の健康効果の記号は添えない。
+13. 同じ種類の透明な調味液をすくう二本のスプーンを比べ、一方だけがゆっくり落ちる太い筋となるように描く。キサンタンガムのとろみづけという用途を示し、医薬や微生物の培養は描かない。
+14. 小さな結晶片の一部から拡大窓を二段で引き、肉眼の表面より細かい段階、さらに原子模型が並ぶ段階へと光景を拡大する。特定の元素名や実測倍率は表示しない。
+15. 同じ四足動物の横向きの絵に、頭からしっぽ方向に走る背中側だけを色の帯で示す。おなか、横腹、脚には色を広げない。
+16. 上から見たヒトの足の骨格を教材模型にし、足の指の骨だけを色で一部ずつ強調する。足首、足の甲の長い骨、かかとには別の淡い色を使う。
+",data/batches/2026-12-29-fixed-cursor-24/crop-evidence.json,AI生成イラスト
+36075,あんじおてんしん,アンジオテンシン,血管を収縮させて血圧を上げるはたらきをもつ、体内で作られるホルモン。,next1248-ordinary24-word-36075.png,同じ血管の小さな模型を左右で比較する。左は血管が広く、右は血管壁に届いたシグナルの後で管の内側が狭まる。赤血球を少量だけ残し、血栓で詰まる場面にしない。,sheets/fixed-cursor-efe0f2a6-24.png,3,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 胃の下にある小腸の教材用断面を見せる。胃の直後の短い十二指腸を淡く残し、それに続く小腸の前寄りの曲がった部分を色で強調する。小腸の終わりや大腸は同じ色にしない。
+2. 森の湿った地面に倒れた古い木にキノコが生え、木の中へ白い菌糸が伸びる様子を、一部を開いた自然観察の絵で見せる。背景の生きた木は立たせて薄く描く。
+3. 同じ血管の小さな模型を左右で比較する。左は血管が広く、右は血管壁に届いたシグナルの後で管の内側が狭まる。赤血球を少量だけ残し、血栓で詰まる場面にしない。
+4. 同じ細い繊維の網が横に伸びた状態と、力をゆるめて元の短さに戻った状態を二枠で描く。人体の血管壁の一部を薄く添え、繊維を取ってゴム製品を作るような絵にしない。
+5. 人体の一部を教材絵にし、筋肉で生じた小さな粒が血管を通って腎臓へ行き、尿の側へ出ていく様子を一本の流れで示す。薬瓶や診断数値は描かない。
+6. 浅い海を泳ぐカニのメガロパ幼生の教材画。頭胸部にはカニに近い輪郭と小さなはさみが見え、後方には腹部が伸びている。成体のカニは向きと位置を変えた小さな参考例にだけ置く。
+7. 無名の弾性材料の同じ小片を二つ並べ、左では曲げて形を変えられ、右では軽く伸ばして手をゆるめると元の形へ戻る。製造機械や温度条件、特定製品は描かない。
+8. 膜を横から見た教材モデルに、膜を貫くたんぱく質の道筋を一つ置く。小さな球にプラスまたはマイナスの印を付け、道へ入るイオンと、膜自体をそのまま越えない粒を区別する。
+9. 望遠鏡で見た丸い視野に、ふだんの星より近接して並ぶ二つの明るい光点を置く。背景の星はごく薄くし、二つの点を同じ図の主役にする。二つの間に軌道線は入れない。
+10. 同じ床にある一個の細胞を三つの観察枠で追う。右側へふくらみを伸ばし、そのあと細胞全体の位置が少し右へ変わる。膜と核を同じ色で通し、細胞は各枠一個。
+11. 頭部の上を少し開いた教材模型で、脳を覆う硬膜に沿う太い静脈の通路へ、青い細い静脈が合流する景色を見せる。頭蓋骨の外の血管と大脳深部の空洞は主役にしない。
+12. 切ったウコンの橙色の根茎と、そこに含まれる黄色みの強い色素が白い面に色を付ける簡略な教材絵。薬、カレーの具材組み合わせ、特定の健康効果の記号は添えない。
+13. 同じ種類の透明な調味液をすくう二本のスプーンを比べ、一方だけがゆっくり落ちる太い筋となるように描く。キサンタンガムのとろみづけという用途を示し、医薬や微生物の培養は描かない。
+14. 小さな結晶片の一部から拡大窓を二段で引き、肉眼の表面より細かい段階、さらに原子模型が並ぶ段階へと光景を拡大する。特定の元素名や実測倍率は表示しない。
+15. 同じ四足動物の横向きの絵に、頭からしっぽ方向に走る背中側だけを色の帯で示す。おなか、横腹、脚には色を広げない。
+16. 上から見たヒトの足の骨格を教材模型にし、足の指の骨だけを色で一部ずつ強調する。足首、足の甲の長い骨、かかとには別の淡い色を使う。
+",data/batches/2026-12-29-fixed-cursor-24/crop-evidence.json,AI生成イラスト
+36080,えらすちん,エラスチン,皮膚や血管などの組織に含まれ、伸び縮みする性質を持つ蛋白質。,next1248-ordinary24-word-36080.png,同じ細い繊維の網が横に伸びた状態と、力をゆるめて元の短さに戻った状態を二枠で描く。人体の血管壁の一部を薄く添え、繊維を取ってゴム製品を作るような絵にしない。,sheets/fixed-cursor-efe0f2a6-24.png,4,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 胃の下にある小腸の教材用断面を見せる。胃の直後の短い十二指腸を淡く残し、それに続く小腸の前寄りの曲がった部分を色で強調する。小腸の終わりや大腸は同じ色にしない。
+2. 森の湿った地面に倒れた古い木にキノコが生え、木の中へ白い菌糸が伸びる様子を、一部を開いた自然観察の絵で見せる。背景の生きた木は立たせて薄く描く。
+3. 同じ血管の小さな模型を左右で比較する。左は血管が広く、右は血管壁に届いたシグナルの後で管の内側が狭まる。赤血球を少量だけ残し、血栓で詰まる場面にしない。
+4. 同じ細い繊維の網が横に伸びた状態と、力をゆるめて元の短さに戻った状態を二枠で描く。人体の血管壁の一部を薄く添え、繊維を取ってゴム製品を作るような絵にしない。
+5. 人体の一部を教材絵にし、筋肉で生じた小さな粒が血管を通って腎臓へ行き、尿の側へ出ていく様子を一本の流れで示す。薬瓶や診断数値は描かない。
+6. 浅い海を泳ぐカニのメガロパ幼生の教材画。頭胸部にはカニに近い輪郭と小さなはさみが見え、後方には腹部が伸びている。成体のカニは向きと位置を変えた小さな参考例にだけ置く。
+7. 無名の弾性材料の同じ小片を二つ並べ、左では曲げて形を変えられ、右では軽く伸ばして手をゆるめると元の形へ戻る。製造機械や温度条件、特定製品は描かない。
+8. 膜を横から見た教材モデルに、膜を貫くたんぱく質の道筋を一つ置く。小さな球にプラスまたはマイナスの印を付け、道へ入るイオンと、膜自体をそのまま越えない粒を区別する。
+9. 望遠鏡で見た丸い視野に、ふだんの星より近接して並ぶ二つの明るい光点を置く。背景の星はごく薄くし、二つの点を同じ図の主役にする。二つの間に軌道線は入れない。
+10. 同じ床にある一個の細胞を三つの観察枠で追う。右側へふくらみを伸ばし、そのあと細胞全体の位置が少し右へ変わる。膜と核を同じ色で通し、細胞は各枠一個。
+11. 頭部の上を少し開いた教材模型で、脳を覆う硬膜に沿う太い静脈の通路へ、青い細い静脈が合流する景色を見せる。頭蓋骨の外の血管と大脳深部の空洞は主役にしない。
+12. 切ったウコンの橙色の根茎と、そこに含まれる黄色みの強い色素が白い面に色を付ける簡略な教材絵。薬、カレーの具材組み合わせ、特定の健康効果の記号は添えない。
+13. 同じ種類の透明な調味液をすくう二本のスプーンを比べ、一方だけがゆっくり落ちる太い筋となるように描く。キサンタンガムのとろみづけという用途を示し、医薬や微生物の培養は描かない。
+14. 小さな結晶片の一部から拡大窓を二段で引き、肉眼の表面より細かい段階、さらに原子模型が並ぶ段階へと光景を拡大する。特定の元素名や実測倍率は表示しない。
+15. 同じ四足動物の横向きの絵に、頭からしっぽ方向に走る背中側だけを色の帯で示す。おなか、横腹、脚には色を広げない。
+16. 上から見たヒトの足の骨格を教材模型にし、足の指の骨だけを色で一部ずつ強調する。足首、足の甲の長い骨、かかとには別の淡い色を使う。
+",data/batches/2026-12-29-fixed-cursor-24/crop-evidence.json,AI生成イラスト
+36136,くれあちにん,クレアチニン,筋肉の代謝によって生じ、腎臓を通じて尿中に排出される窒素化合物。,next1248-ordinary24-word-36136.png,人体の一部を教材絵にし、筋肉で生じた小さな粒が血管を通って腎臓へ行き、尿の側へ出ていく様子を一本の流れで示す。薬瓶や診断数値は描かない。,sheets/fixed-cursor-efe0f2a6-24.png,5,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 胃の下にある小腸の教材用断面を見せる。胃の直後の短い十二指腸を淡く残し、それに続く小腸の前寄りの曲がった部分を色で強調する。小腸の終わりや大腸は同じ色にしない。
+2. 森の湿った地面に倒れた古い木にキノコが生え、木の中へ白い菌糸が伸びる様子を、一部を開いた自然観察の絵で見せる。背景の生きた木は立たせて薄く描く。
+3. 同じ血管の小さな模型を左右で比較する。左は血管が広く、右は血管壁に届いたシグナルの後で管の内側が狭まる。赤血球を少量だけ残し、血栓で詰まる場面にしない。
+4. 同じ細い繊維の網が横に伸びた状態と、力をゆるめて元の短さに戻った状態を二枠で描く。人体の血管壁の一部を薄く添え、繊維を取ってゴム製品を作るような絵にしない。
+5. 人体の一部を教材絵にし、筋肉で生じた小さな粒が血管を通って腎臓へ行き、尿の側へ出ていく様子を一本の流れで示す。薬瓶や診断数値は描かない。
+6. 浅い海を泳ぐカニのメガロパ幼生の教材画。頭胸部にはカニに近い輪郭と小さなはさみが見え、後方には腹部が伸びている。成体のカニは向きと位置を変えた小さな参考例にだけ置く。
+7. 無名の弾性材料の同じ小片を二つ並べ、左では曲げて形を変えられ、右では軽く伸ばして手をゆるめると元の形へ戻る。製造機械や温度条件、特定製品は描かない。
+8. 膜を横から見た教材モデルに、膜を貫くたんぱく質の道筋を一つ置く。小さな球にプラスまたはマイナスの印を付け、道へ入るイオンと、膜自体をそのまま越えない粒を区別する。
+9. 望遠鏡で見た丸い視野に、ふだんの星より近接して並ぶ二つの明るい光点を置く。背景の星はごく薄くし、二つの点を同じ図の主役にする。二つの間に軌道線は入れない。
+10. 同じ床にある一個の細胞を三つの観察枠で追う。右側へふくらみを伸ばし、そのあと細胞全体の位置が少し右へ変わる。膜と核を同じ色で通し、細胞は各枠一個。
+11. 頭部の上を少し開いた教材模型で、脳を覆う硬膜に沿う太い静脈の通路へ、青い細い静脈が合流する景色を見せる。頭蓋骨の外の血管と大脳深部の空洞は主役にしない。
+12. 切ったウコンの橙色の根茎と、そこに含まれる黄色みの強い色素が白い面に色を付ける簡略な教材絵。薬、カレーの具材組み合わせ、特定の健康効果の記号は添えない。
+13. 同じ種類の透明な調味液をすくう二本のスプーンを比べ、一方だけがゆっくり落ちる太い筋となるように描く。キサンタンガムのとろみづけという用途を示し、医薬や微生物の培養は描かない。
+14. 小さな結晶片の一部から拡大窓を二段で引き、肉眼の表面より細かい段階、さらに原子模型が並ぶ段階へと光景を拡大する。特定の元素名や実測倍率は表示しない。
+15. 同じ四足動物の横向きの絵に、頭からしっぽ方向に走る背中側だけを色の帯で示す。おなか、横腹、脚には色を広げない。
+16. 上から見たヒトの足の骨格を教材模型にし、足の指の骨だけを色で一部ずつ強調する。足首、足の甲の長い骨、かかとには別の淡い色を使う。
+",data/batches/2026-12-29-fixed-cursor-24/crop-evidence.json,AI生成イラスト
+36154,めがろぱ,メガロパ,エビやカニなどの幼生が成体に近づいた段階の姿。,next1248-ordinary24-word-36154.png,浅い海を泳ぐカニのメガロパ幼生の教材画。頭胸部にはカニに近い輪郭と小さなはさみが見え、後方には腹部が伸びている。成体のカニは向きと位置を変えた小さな参考例にだけ置く。,sheets/fixed-cursor-efe0f2a6-24.png,6,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 胃の下にある小腸の教材用断面を見せる。胃の直後の短い十二指腸を淡く残し、それに続く小腸の前寄りの曲がった部分を色で強調する。小腸の終わりや大腸は同じ色にしない。
+2. 森の湿った地面に倒れた古い木にキノコが生え、木の中へ白い菌糸が伸びる様子を、一部を開いた自然観察の絵で見せる。背景の生きた木は立たせて薄く描く。
+3. 同じ血管の小さな模型を左右で比較する。左は血管が広く、右は血管壁に届いたシグナルの後で管の内側が狭まる。赤血球を少量だけ残し、血栓で詰まる場面にしない。
+4. 同じ細い繊維の網が横に伸びた状態と、力をゆるめて元の短さに戻った状態を二枠で描く。人体の血管壁の一部を薄く添え、繊維を取ってゴム製品を作るような絵にしない。
+5. 人体の一部を教材絵にし、筋肉で生じた小さな粒が血管を通って腎臓へ行き、尿の側へ出ていく様子を一本の流れで示す。薬瓶や診断数値は描かない。
+6. 浅い海を泳ぐカニのメガロパ幼生の教材画。頭胸部にはカニに近い輪郭と小さなはさみが見え、後方には腹部が伸びている。成体のカニは向きと位置を変えた小さな参考例にだけ置く。
+7. 無名の弾性材料の同じ小片を二つ並べ、左では曲げて形を変えられ、右では軽く伸ばして手をゆるめると元の形へ戻る。製造機械や温度条件、特定製品は描かない。
+8. 膜を横から見た教材モデルに、膜を貫くたんぱく質の道筋を一つ置く。小さな球にプラスまたはマイナスの印を付け、道へ入るイオンと、膜自体をそのまま越えない粒を区別する。
+9. 望遠鏡で見た丸い視野に、ふだんの星より近接して並ぶ二つの明るい光点を置く。背景の星はごく薄くし、二つの点を同じ図の主役にする。二つの間に軌道線は入れない。
+10. 同じ床にある一個の細胞を三つの観察枠で追う。右側へふくらみを伸ばし、そのあと細胞全体の位置が少し右へ変わる。膜と核を同じ色で通し、細胞は各枠一個。
+11. 頭部の上を少し開いた教材模型で、脳を覆う硬膜に沿う太い静脈の通路へ、青い細い静脈が合流する景色を見せる。頭蓋骨の外の血管と大脳深部の空洞は主役にしない。
+12. 切ったウコンの橙色の根茎と、そこに含まれる黄色みの強い色素が白い面に色を付ける簡略な教材絵。薬、カレーの具材組み合わせ、特定の健康効果の記号は添えない。
+13. 同じ種類の透明な調味液をすくう二本のスプーンを比べ、一方だけがゆっくり落ちる太い筋となるように描く。キサンタンガムのとろみづけという用途を示し、医薬や微生物の培養は描かない。
+14. 小さな結晶片の一部から拡大窓を二段で引き、肉眼の表面より細かい段階、さらに原子模型が並ぶ段階へと光景を拡大する。特定の元素名や実測倍率は表示しない。
+15. 同じ四足動物の横向きの絵に、頭からしっぽ方向に走る背中側だけを色の帯で示す。おなか、横腹、脚には色を広げない。
+16. 上から見たヒトの足の骨格を教材模型にし、足の指の骨だけを色で一部ずつ強調する。足首、足の甲の長い骨、かかとには別の淡い色を使う。
+",data/batches/2026-12-29-fixed-cursor-24/crop-evidence.json,AI生成イラスト
+36182,いおんちゃねる,イオンチャネル,細胞膜にあり、イオンが通過するための通路となるタンパク質。,next1248-ordinary24-word-36182.png,膜を横から見た教材モデルに、膜を貫くたんぱく質の道筋を一つ置く。小さな球にプラスまたはマイナスの印を付け、道へ入るイオンと、膜自体をそのまま越えない粒を区別する。,sheets/fixed-cursor-efe0f2a6-24.png,8,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 胃の下にある小腸の教材用断面を見せる。胃の直後の短い十二指腸を淡く残し、それに続く小腸の前寄りの曲がった部分を色で強調する。小腸の終わりや大腸は同じ色にしない。
+2. 森の湿った地面に倒れた古い木にキノコが生え、木の中へ白い菌糸が伸びる様子を、一部を開いた自然観察の絵で見せる。背景の生きた木は立たせて薄く描く。
+3. 同じ血管の小さな模型を左右で比較する。左は血管が広く、右は血管壁に届いたシグナルの後で管の内側が狭まる。赤血球を少量だけ残し、血栓で詰まる場面にしない。
+4. 同じ細い繊維の網が横に伸びた状態と、力をゆるめて元の短さに戻った状態を二枠で描く。人体の血管壁の一部を薄く添え、繊維を取ってゴム製品を作るような絵にしない。
+5. 人体の一部を教材絵にし、筋肉で生じた小さな粒が血管を通って腎臓へ行き、尿の側へ出ていく様子を一本の流れで示す。薬瓶や診断数値は描かない。
+6. 浅い海を泳ぐカニのメガロパ幼生の教材画。頭胸部にはカニに近い輪郭と小さなはさみが見え、後方には腹部が伸びている。成体のカニは向きと位置を変えた小さな参考例にだけ置く。
+7. 無名の弾性材料の同じ小片を二つ並べ、左では曲げて形を変えられ、右では軽く伸ばして手をゆるめると元の形へ戻る。製造機械や温度条件、特定製品は描かない。
+8. 膜を横から見た教材モデルに、膜を貫くたんぱく質の道筋を一つ置く。小さな球にプラスまたはマイナスの印を付け、道へ入るイオンと、膜自体をそのまま越えない粒を区別する。
+9. 望遠鏡で見た丸い視野に、ふだんの星より近接して並ぶ二つの明るい光点を置く。背景の星はごく薄くし、二つの点を同じ図の主役にする。二つの間に軌道線は入れない。
+10. 同じ床にある一個の細胞を三つの観察枠で追う。右側へふくらみを伸ばし、そのあと細胞全体の位置が少し右へ変わる。膜と核を同じ色で通し、細胞は各枠一個。
+11. 頭部の上を少し開いた教材模型で、脳を覆う硬膜に沿う太い静脈の通路へ、青い細い静脈が合流する景色を見せる。頭蓋骨の外の血管と大脳深部の空洞は主役にしない。
+12. 切ったウコンの橙色の根茎と、そこに含まれる黄色みの強い色素が白い面に色を付ける簡略な教材絵。薬、カレーの具材組み合わせ、特定の健康効果の記号は添えない。
+13. 同じ種類の透明な調味液をすくう二本のスプーンを比べ、一方だけがゆっくり落ちる太い筋となるように描く。キサンタンガムのとろみづけという用途を示し、医薬や微生物の培養は描かない。
+14. 小さな結晶片の一部から拡大窓を二段で引き、肉眼の表面より細かい段階、さらに原子模型が並ぶ段階へと光景を拡大する。特定の元素名や実測倍率は表示しない。
+15. 同じ四足動物の横向きの絵に、頭からしっぽ方向に走る背中側だけを色の帯で示す。おなか、横腹、脚には色を広げない。
+16. 上から見たヒトの足の骨格を教材模型にし、足の指の骨だけを色で一部ずつ強調する。足首、足の甲の長い骨、かかとには別の淡い色を使う。
+",data/batches/2026-12-29-fixed-cursor-24/crop-evidence.json,AI生成イラスト
+36258,そうせい,双星,二つ並んで見える星。,next1248-ordinary24-word-36258.png,望遠鏡で見た丸い視野に、ふだんの星より近接して並ぶ二つの明るい光点を置く。背景の星はごく薄くし、二つの点を同じ図の主役にする。二つの間に軌道線は入れない。,sheets/fixed-cursor-efe0f2a6-24.png,9,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 胃の下にある小腸の教材用断面を見せる。胃の直後の短い十二指腸を淡く残し、それに続く小腸の前寄りの曲がった部分を色で強調する。小腸の終わりや大腸は同じ色にしない。
+2. 森の湿った地面に倒れた古い木にキノコが生え、木の中へ白い菌糸が伸びる様子を、一部を開いた自然観察の絵で見せる。背景の生きた木は立たせて薄く描く。
+3. 同じ血管の小さな模型を左右で比較する。左は血管が広く、右は血管壁に届いたシグナルの後で管の内側が狭まる。赤血球を少量だけ残し、血栓で詰まる場面にしない。
+4. 同じ細い繊維の網が横に伸びた状態と、力をゆるめて元の短さに戻った状態を二枠で描く。人体の血管壁の一部を薄く添え、繊維を取ってゴム製品を作るような絵にしない。
+5. 人体の一部を教材絵にし、筋肉で生じた小さな粒が血管を通って腎臓へ行き、尿の側へ出ていく様子を一本の流れで示す。薬瓶や診断数値は描かない。
+6. 浅い海を泳ぐカニのメガロパ幼生の教材画。頭胸部にはカニに近い輪郭と小さなはさみが見え、後方には腹部が伸びている。成体のカニは向きと位置を変えた小さな参考例にだけ置く。
+7. 無名の弾性材料の同じ小片を二つ並べ、左では曲げて形を変えられ、右では軽く伸ばして手をゆるめると元の形へ戻る。製造機械や温度条件、特定製品は描かない。
+8. 膜を横から見た教材モデルに、膜を貫くたんぱく質の道筋を一つ置く。小さな球にプラスまたはマイナスの印を付け、道へ入るイオンと、膜自体をそのまま越えない粒を区別する。
+9. 望遠鏡で見た丸い視野に、ふだんの星より近接して並ぶ二つの明るい光点を置く。背景の星はごく薄くし、二つの点を同じ図の主役にする。二つの間に軌道線は入れない。
+10. 同じ床にある一個の細胞を三つの観察枠で追う。右側へふくらみを伸ばし、そのあと細胞全体の位置が少し右へ変わる。膜と核を同じ色で通し、細胞は各枠一個。
+11. 頭部の上を少し開いた教材模型で、脳を覆う硬膜に沿う太い静脈の通路へ、青い細い静脈が合流する景色を見せる。頭蓋骨の外の血管と大脳深部の空洞は主役にしない。
+12. 切ったウコンの橙色の根茎と、そこに含まれる黄色みの強い色素が白い面に色を付ける簡略な教材絵。薬、カレーの具材組み合わせ、特定の健康効果の記号は添えない。
+13. 同じ種類の透明な調味液をすくう二本のスプーンを比べ、一方だけがゆっくり落ちる太い筋となるように描く。キサンタンガムのとろみづけという用途を示し、医薬や微生物の培養は描かない。
+14. 小さな結晶片の一部から拡大窓を二段で引き、肉眼の表面より細かい段階、さらに原子模型が並ぶ段階へと光景を拡大する。特定の元素名や実測倍率は表示しない。
+15. 同じ四足動物の横向きの絵に、頭からしっぽ方向に走る背中側だけを色の帯で示す。おなか、横腹、脚には色を広げない。
+16. 上から見たヒトの足の骨格を教材模型にし、足の指の骨だけを色で一部ずつ強調する。足首、足の甲の長い骨、かかとには別の淡い色を使う。
+",data/batches/2026-12-29-fixed-cursor-24/crop-evidence.json,AI生成イラスト
+36288,ゆうそう,遊走,細胞が体内を移動する現象。,next1248-ordinary24-word-36288.png,同じ床にある一個の細胞を三つの観察枠で追う。右側へふくらみを伸ばし、そのあと細胞全体の位置が少し右へ変わる。膜と核を同じ色で通し、細胞は各枠一個。,sheets/fixed-cursor-efe0f2a6-24.png,10,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 胃の下にある小腸の教材用断面を見せる。胃の直後の短い十二指腸を淡く残し、それに続く小腸の前寄りの曲がった部分を色で強調する。小腸の終わりや大腸は同じ色にしない。
+2. 森の湿った地面に倒れた古い木にキノコが生え、木の中へ白い菌糸が伸びる様子を、一部を開いた自然観察の絵で見せる。背景の生きた木は立たせて薄く描く。
+3. 同じ血管の小さな模型を左右で比較する。左は血管が広く、右は血管壁に届いたシグナルの後で管の内側が狭まる。赤血球を少量だけ残し、血栓で詰まる場面にしない。
+4. 同じ細い繊維の網が横に伸びた状態と、力をゆるめて元の短さに戻った状態を二枠で描く。人体の血管壁の一部を薄く添え、繊維を取ってゴム製品を作るような絵にしない。
+5. 人体の一部を教材絵にし、筋肉で生じた小さな粒が血管を通って腎臓へ行き、尿の側へ出ていく様子を一本の流れで示す。薬瓶や診断数値は描かない。
+6. 浅い海を泳ぐカニのメガロパ幼生の教材画。頭胸部にはカニに近い輪郭と小さなはさみが見え、後方には腹部が伸びている。成体のカニは向きと位置を変えた小さな参考例にだけ置く。
+7. 無名の弾性材料の同じ小片を二つ並べ、左では曲げて形を変えられ、右では軽く伸ばして手をゆるめると元の形へ戻る。製造機械や温度条件、特定製品は描かない。
+8. 膜を横から見た教材モデルに、膜を貫くたんぱく質の道筋を一つ置く。小さな球にプラスまたはマイナスの印を付け、道へ入るイオンと、膜自体をそのまま越えない粒を区別する。
+9. 望遠鏡で見た丸い視野に、ふだんの星より近接して並ぶ二つの明るい光点を置く。背景の星はごく薄くし、二つの点を同じ図の主役にする。二つの間に軌道線は入れない。
+10. 同じ床にある一個の細胞を三つの観察枠で追う。右側へふくらみを伸ばし、そのあと細胞全体の位置が少し右へ変わる。膜と核を同じ色で通し、細胞は各枠一個。
+11. 頭部の上を少し開いた教材模型で、脳を覆う硬膜に沿う太い静脈の通路へ、青い細い静脈が合流する景色を見せる。頭蓋骨の外の血管と大脳深部の空洞は主役にしない。
+12. 切ったウコンの橙色の根茎と、そこに含まれる黄色みの強い色素が白い面に色を付ける簡略な教材絵。薬、カレーの具材組み合わせ、特定の健康効果の記号は添えない。
+13. 同じ種類の透明な調味液をすくう二本のスプーンを比べ、一方だけがゆっくり落ちる太い筋となるように描く。キサンタンガムのとろみづけという用途を示し、医薬や微生物の培養は描かない。
+14. 小さな結晶片の一部から拡大窓を二段で引き、肉眼の表面より細かい段階、さらに原子模型が並ぶ段階へと光景を拡大する。特定の元素名や実測倍率は表示しない。
+15. 同じ四足動物の横向きの絵に、頭からしっぽ方向に走る背中側だけを色の帯で示す。おなか、横腹、脚には色を広げない。
+16. 上から見たヒトの足の骨格を教材模型にし、足の指の骨だけを色で一部ずつ強調する。足首、足の甲の長い骨、かかとには別の淡い色を使う。
+",data/batches/2026-12-29-fixed-cursor-24/crop-evidence.json,AI生成イラスト
+36443,じょうみゃくどう,静脈洞,脳の静脈血が集まる太い血管のこと。,next1248-ordinary24-word-36443.png,頭部の上を少し開いた教材模型で、脳を覆う硬膜に沿う太い静脈の通路へ、青い細い静脈が合流する景色を見せる。頭蓋骨の外の血管と大脳深部の空洞は主役にしない。,sheets/fixed-cursor-efe0f2a6-24.png,11,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 胃の下にある小腸の教材用断面を見せる。胃の直後の短い十二指腸を淡く残し、それに続く小腸の前寄りの曲がった部分を色で強調する。小腸の終わりや大腸は同じ色にしない。
+2. 森の湿った地面に倒れた古い木にキノコが生え、木の中へ白い菌糸が伸びる様子を、一部を開いた自然観察の絵で見せる。背景の生きた木は立たせて薄く描く。
+3. 同じ血管の小さな模型を左右で比較する。左は血管が広く、右は血管壁に届いたシグナルの後で管の内側が狭まる。赤血球を少量だけ残し、血栓で詰まる場面にしない。
+4. 同じ細い繊維の網が横に伸びた状態と、力をゆるめて元の短さに戻った状態を二枠で描く。人体の血管壁の一部を薄く添え、繊維を取ってゴム製品を作るような絵にしない。
+5. 人体の一部を教材絵にし、筋肉で生じた小さな粒が血管を通って腎臓へ行き、尿の側へ出ていく様子を一本の流れで示す。薬瓶や診断数値は描かない。
+6. 浅い海を泳ぐカニのメガロパ幼生の教材画。頭胸部にはカニに近い輪郭と小さなはさみが見え、後方には腹部が伸びている。成体のカニは向きと位置を変えた小さな参考例にだけ置く。
+7. 無名の弾性材料の同じ小片を二つ並べ、左では曲げて形を変えられ、右では軽く伸ばして手をゆるめると元の形へ戻る。製造機械や温度条件、特定製品は描かない。
+8. 膜を横から見た教材モデルに、膜を貫くたんぱく質の道筋を一つ置く。小さな球にプラスまたはマイナスの印を付け、道へ入るイオンと、膜自体をそのまま越えない粒を区別する。
+9. 望遠鏡で見た丸い視野に、ふだんの星より近接して並ぶ二つの明るい光点を置く。背景の星はごく薄くし、二つの点を同じ図の主役にする。二つの間に軌道線は入れない。
+10. 同じ床にある一個の細胞を三つの観察枠で追う。右側へふくらみを伸ばし、そのあと細胞全体の位置が少し右へ変わる。膜と核を同じ色で通し、細胞は各枠一個。
+11. 頭部の上を少し開いた教材模型で、脳を覆う硬膜に沿う太い静脈の通路へ、青い細い静脈が合流する景色を見せる。頭蓋骨の外の血管と大脳深部の空洞は主役にしない。
+12. 切ったウコンの橙色の根茎と、そこに含まれる黄色みの強い色素が白い面に色を付ける簡略な教材絵。薬、カレーの具材組み合わせ、特定の健康効果の記号は添えない。
+13. 同じ種類の透明な調味液をすくう二本のスプーンを比べ、一方だけがゆっくり落ちる太い筋となるように描く。キサンタンガムのとろみづけという用途を示し、医薬や微生物の培養は描かない。
+14. 小さな結晶片の一部から拡大窓を二段で引き、肉眼の表面より細かい段階、さらに原子模型が並ぶ段階へと光景を拡大する。特定の元素名や実測倍率は表示しない。
+15. 同じ四足動物の横向きの絵に、頭からしっぽ方向に走る背中側だけを色の帯で示す。おなか、横腹、脚には色を広げない。
+16. 上から見たヒトの足の骨格を教材模型にし、足の指の骨だけを色で一部ずつ強調する。足首、足の甲の長い骨、かかとには別の淡い色を使う。
+",data/batches/2026-12-29-fixed-cursor-24/crop-evidence.json,AI生成イラスト
+36592,くるくみん,クルクミン,ウコンに含まれる黄色い色素で、抗酸化作用や抗炎症作用があることで知られている物質。,next1248-ordinary24-word-36592.png,切ったウコンの橙色の根茎と、そこに含まれる黄色みの強い色素が白い面に色を付ける簡略な教材絵。薬、カレーの具材組み合わせ、特定の健康効果の記号は添えない。,sheets/fixed-cursor-efe0f2a6-24.png,12,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 胃の下にある小腸の教材用断面を見せる。胃の直後の短い十二指腸を淡く残し、それに続く小腸の前寄りの曲がった部分を色で強調する。小腸の終わりや大腸は同じ色にしない。
+2. 森の湿った地面に倒れた古い木にキノコが生え、木の中へ白い菌糸が伸びる様子を、一部を開いた自然観察の絵で見せる。背景の生きた木は立たせて薄く描く。
+3. 同じ血管の小さな模型を左右で比較する。左は血管が広く、右は血管壁に届いたシグナルの後で管の内側が狭まる。赤血球を少量だけ残し、血栓で詰まる場面にしない。
+4. 同じ細い繊維の網が横に伸びた状態と、力をゆるめて元の短さに戻った状態を二枠で描く。人体の血管壁の一部を薄く添え、繊維を取ってゴム製品を作るような絵にしない。
+5. 人体の一部を教材絵にし、筋肉で生じた小さな粒が血管を通って腎臓へ行き、尿の側へ出ていく様子を一本の流れで示す。薬瓶や診断数値は描かない。
+6. 浅い海を泳ぐカニのメガロパ幼生の教材画。頭胸部にはカニに近い輪郭と小さなはさみが見え、後方には腹部が伸びている。成体のカニは向きと位置を変えた小さな参考例にだけ置く。
+7. 無名の弾性材料の同じ小片を二つ並べ、左では曲げて形を変えられ、右では軽く伸ばして手をゆるめると元の形へ戻る。製造機械や温度条件、特定製品は描かない。
+8. 膜を横から見た教材モデルに、膜を貫くたんぱく質の道筋を一つ置く。小さな球にプラスまたはマイナスの印を付け、道へ入るイオンと、膜自体をそのまま越えない粒を区別する。
+9. 望遠鏡で見た丸い視野に、ふだんの星より近接して並ぶ二つの明るい光点を置く。背景の星はごく薄くし、二つの点を同じ図の主役にする。二つの間に軌道線は入れない。
+10. 同じ床にある一個の細胞を三つの観察枠で追う。右側へふくらみを伸ばし、そのあと細胞全体の位置が少し右へ変わる。膜と核を同じ色で通し、細胞は各枠一個。
+11. 頭部の上を少し開いた教材模型で、脳を覆う硬膜に沿う太い静脈の通路へ、青い細い静脈が合流する景色を見せる。頭蓋骨の外の血管と大脳深部の空洞は主役にしない。
+12. 切ったウコンの橙色の根茎と、そこに含まれる黄色みの強い色素が白い面に色を付ける簡略な教材絵。薬、カレーの具材組み合わせ、特定の健康効果の記号は添えない。
+13. 同じ種類の透明な調味液をすくう二本のスプーンを比べ、一方だけがゆっくり落ちる太い筋となるように描く。キサンタンガムのとろみづけという用途を示し、医薬や微生物の培養は描かない。
+14. 小さな結晶片の一部から拡大窓を二段で引き、肉眼の表面より細かい段階、さらに原子模型が並ぶ段階へと光景を拡大する。特定の元素名や実測倍率は表示しない。
+15. 同じ四足動物の横向きの絵に、頭からしっぽ方向に走る背中側だけを色の帯で示す。おなか、横腹、脚には色を広げない。
+16. 上から見たヒトの足の骨格を教材模型にし、足の指の骨だけを色で一部ずつ強調する。足首、足の甲の長い骨、かかとには別の淡い色を使う。
+",data/batches/2026-12-29-fixed-cursor-24/crop-evidence.json,AI生成イラスト
+36662,びさいこうぞう,微細構造,原子や分子レベルで観察される物質の詳細な構造。,next1248-ordinary24-word-36662.png,小さな結晶片の一部から拡大窓を二段で引き、肉眼の表面より細かい段階、さらに原子模型が並ぶ段階へと光景を拡大する。特定の元素名や実測倍率は表示しない。,sheets/fixed-cursor-efe0f2a6-24.png,14,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 胃の下にある小腸の教材用断面を見せる。胃の直後の短い十二指腸を淡く残し、それに続く小腸の前寄りの曲がった部分を色で強調する。小腸の終わりや大腸は同じ色にしない。
+2. 森の湿った地面に倒れた古い木にキノコが生え、木の中へ白い菌糸が伸びる様子を、一部を開いた自然観察の絵で見せる。背景の生きた木は立たせて薄く描く。
+3. 同じ血管の小さな模型を左右で比較する。左は血管が広く、右は血管壁に届いたシグナルの後で管の内側が狭まる。赤血球を少量だけ残し、血栓で詰まる場面にしない。
+4. 同じ細い繊維の網が横に伸びた状態と、力をゆるめて元の短さに戻った状態を二枠で描く。人体の血管壁の一部を薄く添え、繊維を取ってゴム製品を作るような絵にしない。
+5. 人体の一部を教材絵にし、筋肉で生じた小さな粒が血管を通って腎臓へ行き、尿の側へ出ていく様子を一本の流れで示す。薬瓶や診断数値は描かない。
+6. 浅い海を泳ぐカニのメガロパ幼生の教材画。頭胸部にはカニに近い輪郭と小さなはさみが見え、後方には腹部が伸びている。成体のカニは向きと位置を変えた小さな参考例にだけ置く。
+7. 無名の弾性材料の同じ小片を二つ並べ、左では曲げて形を変えられ、右では軽く伸ばして手をゆるめると元の形へ戻る。製造機械や温度条件、特定製品は描かない。
+8. 膜を横から見た教材モデルに、膜を貫くたんぱく質の道筋を一つ置く。小さな球にプラスまたはマイナスの印を付け、道へ入るイオンと、膜自体をそのまま越えない粒を区別する。
+9. 望遠鏡で見た丸い視野に、ふだんの星より近接して並ぶ二つの明るい光点を置く。背景の星はごく薄くし、二つの点を同じ図の主役にする。二つの間に軌道線は入れない。
+10. 同じ床にある一個の細胞を三つの観察枠で追う。右側へふくらみを伸ばし、そのあと細胞全体の位置が少し右へ変わる。膜と核を同じ色で通し、細胞は各枠一個。
+11. 頭部の上を少し開いた教材模型で、脳を覆う硬膜に沿う太い静脈の通路へ、青い細い静脈が合流する景色を見せる。頭蓋骨の外の血管と大脳深部の空洞は主役にしない。
+12. 切ったウコンの橙色の根茎と、そこに含まれる黄色みの強い色素が白い面に色を付ける簡略な教材絵。薬、カレーの具材組み合わせ、特定の健康効果の記号は添えない。
+13. 同じ種類の透明な調味液をすくう二本のスプーンを比べ、一方だけがゆっくり落ちる太い筋となるように描く。キサンタンガムのとろみづけという用途を示し、医薬や微生物の培養は描かない。
+14. 小さな結晶片の一部から拡大窓を二段で引き、肉眼の表面より細かい段階、さらに原子模型が並ぶ段階へと光景を拡大する。特定の元素名や実測倍率は表示しない。
+15. 同じ四足動物の横向きの絵に、頭からしっぽ方向に走る背中側だけを色の帯で示す。おなか、横腹、脚には色を広げない。
+16. 上から見たヒトの足の骨格を教材模型にし、足の指の骨だけを色で一部ずつ強調する。足首、足の甲の長い骨、かかとには別の淡い色を使う。
+",data/batches/2026-12-29-fixed-cursor-24/crop-evidence.json,AI生成イラスト
+36747,はいそく,背側,体の背中側。大脳の上方。,next1248-ordinary24-word-36747.png,同じ四足動物の横向きの絵に、頭からしっぽ方向に走る背中側だけを色の帯で示す。おなか、横腹、脚には色を広げない。,sheets/fixed-cursor-efe0f2a6-24.png,15,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 胃の下にある小腸の教材用断面を見せる。胃の直後の短い十二指腸を淡く残し、それに続く小腸の前寄りの曲がった部分を色で強調する。小腸の終わりや大腸は同じ色にしない。
+2. 森の湿った地面に倒れた古い木にキノコが生え、木の中へ白い菌糸が伸びる様子を、一部を開いた自然観察の絵で見せる。背景の生きた木は立たせて薄く描く。
+3. 同じ血管の小さな模型を左右で比較する。左は血管が広く、右は血管壁に届いたシグナルの後で管の内側が狭まる。赤血球を少量だけ残し、血栓で詰まる場面にしない。
+4. 同じ細い繊維の網が横に伸びた状態と、力をゆるめて元の短さに戻った状態を二枠で描く。人体の血管壁の一部を薄く添え、繊維を取ってゴム製品を作るような絵にしない。
+5. 人体の一部を教材絵にし、筋肉で生じた小さな粒が血管を通って腎臓へ行き、尿の側へ出ていく様子を一本の流れで示す。薬瓶や診断数値は描かない。
+6. 浅い海を泳ぐカニのメガロパ幼生の教材画。頭胸部にはカニに近い輪郭と小さなはさみが見え、後方には腹部が伸びている。成体のカニは向きと位置を変えた小さな参考例にだけ置く。
+7. 無名の弾性材料の同じ小片を二つ並べ、左では曲げて形を変えられ、右では軽く伸ばして手をゆるめると元の形へ戻る。製造機械や温度条件、特定製品は描かない。
+8. 膜を横から見た教材モデルに、膜を貫くたんぱく質の道筋を一つ置く。小さな球にプラスまたはマイナスの印を付け、道へ入るイオンと、膜自体をそのまま越えない粒を区別する。
+9. 望遠鏡で見た丸い視野に、ふだんの星より近接して並ぶ二つの明るい光点を置く。背景の星はごく薄くし、二つの点を同じ図の主役にする。二つの間に軌道線は入れない。
+10. 同じ床にある一個の細胞を三つの観察枠で追う。右側へふくらみを伸ばし、そのあと細胞全体の位置が少し右へ変わる。膜と核を同じ色で通し、細胞は各枠一個。
+11. 頭部の上を少し開いた教材模型で、脳を覆う硬膜に沿う太い静脈の通路へ、青い細い静脈が合流する景色を見せる。頭蓋骨の外の血管と大脳深部の空洞は主役にしない。
+12. 切ったウコンの橙色の根茎と、そこに含まれる黄色みの強い色素が白い面に色を付ける簡略な教材絵。薬、カレーの具材組み合わせ、特定の健康効果の記号は添えない。
+13. 同じ種類の透明な調味液をすくう二本のスプーンを比べ、一方だけがゆっくり落ちる太い筋となるように描く。キサンタンガムのとろみづけという用途を示し、医薬や微生物の培養は描かない。
+14. 小さな結晶片の一部から拡大窓を二段で引き、肉眼の表面より細かい段階、さらに原子模型が並ぶ段階へと光景を拡大する。特定の元素名や実測倍率は表示しない。
+15. 同じ四足動物の横向きの絵に、頭からしっぽ方向に走る背中側だけを色の帯で示す。おなか、横腹、脚には色を広げない。
+16. 上から見たヒトの足の骨格を教材模型にし、足の指の骨だけを色で一部ずつ強調する。足首、足の甲の長い骨、かかとには別の淡い色を使う。
+",data/batches/2026-12-29-fixed-cursor-24/crop-evidence.json,AI生成イラスト
+36762,そくしせつ,足趾節,足の指の骨のこと。,next1248-ordinary24-word-36762.png,上から見たヒトの足の骨格を教材模型にし、足の指の骨だけを色で一部ずつ強調する。足首、足の甲の長い骨、かかとには別の淡い色を使う。,sheets/fixed-cursor-efe0f2a6-24.png,16,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 胃の下にある小腸の教材用断面を見せる。胃の直後の短い十二指腸を淡く残し、それに続く小腸の前寄りの曲がった部分を色で強調する。小腸の終わりや大腸は同じ色にしない。
+2. 森の湿った地面に倒れた古い木にキノコが生え、木の中へ白い菌糸が伸びる様子を、一部を開いた自然観察の絵で見せる。背景の生きた木は立たせて薄く描く。
+3. 同じ血管の小さな模型を左右で比較する。左は血管が広く、右は血管壁に届いたシグナルの後で管の内側が狭まる。赤血球を少量だけ残し、血栓で詰まる場面にしない。
+4. 同じ細い繊維の網が横に伸びた状態と、力をゆるめて元の短さに戻った状態を二枠で描く。人体の血管壁の一部を薄く添え、繊維を取ってゴム製品を作るような絵にしない。
+5. 人体の一部を教材絵にし、筋肉で生じた小さな粒が血管を通って腎臓へ行き、尿の側へ出ていく様子を一本の流れで示す。薬瓶や診断数値は描かない。
+6. 浅い海を泳ぐカニのメガロパ幼生の教材画。頭胸部にはカニに近い輪郭と小さなはさみが見え、後方には腹部が伸びている。成体のカニは向きと位置を変えた小さな参考例にだけ置く。
+7. 無名の弾性材料の同じ小片を二つ並べ、左では曲げて形を変えられ、右では軽く伸ばして手をゆるめると元の形へ戻る。製造機械や温度条件、特定製品は描かない。
+8. 膜を横から見た教材モデルに、膜を貫くたんぱく質の道筋を一つ置く。小さな球にプラスまたはマイナスの印を付け、道へ入るイオンと、膜自体をそのまま越えない粒を区別する。
+9. 望遠鏡で見た丸い視野に、ふだんの星より近接して並ぶ二つの明るい光点を置く。背景の星はごく薄くし、二つの点を同じ図の主役にする。二つの間に軌道線は入れない。
+10. 同じ床にある一個の細胞を三つの観察枠で追う。右側へふくらみを伸ばし、そのあと細胞全体の位置が少し右へ変わる。膜と核を同じ色で通し、細胞は各枠一個。
+11. 頭部の上を少し開いた教材模型で、脳を覆う硬膜に沿う太い静脈の通路へ、青い細い静脈が合流する景色を見せる。頭蓋骨の外の血管と大脳深部の空洞は主役にしない。
+12. 切ったウコンの橙色の根茎と、そこに含まれる黄色みの強い色素が白い面に色を付ける簡略な教材絵。薬、カレーの具材組み合わせ、特定の健康効果の記号は添えない。
+13. 同じ種類の透明な調味液をすくう二本のスプーンを比べ、一方だけがゆっくり落ちる太い筋となるように描く。キサンタンガムのとろみづけという用途を示し、医薬や微生物の培養は描かない。
+14. 小さな結晶片の一部から拡大窓を二段で引き、肉眼の表面より細かい段階、さらに原子模型が並ぶ段階へと光景を拡大する。特定の元素名や実測倍率は表示しない。
+15. 同じ四足動物の横向きの絵に、頭からしっぽ方向に走る背中側だけを色の帯で示す。おなか、横腹、脚には色を広げない。
+16. 上から見たヒトの足の骨格を教材模型にし、足の指の骨だけを色で一部ずつ強調する。足首、足の甲の長い骨、かかとには別の淡い色を使う。
+",data/batches/2026-12-29-fixed-cursor-24/crop-evidence.json,AI生成イラスト

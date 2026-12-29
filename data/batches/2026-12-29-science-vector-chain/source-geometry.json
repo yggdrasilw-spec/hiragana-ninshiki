@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "figures": [
+    {
+      "id": 36526,
+      "svgSha256": "09eab17b5fd14d18b636769528bbc3338e81ee48c3d09081b97385f81ca9c7f8",
+      "pngSha256": "401a89cd5171212834e8cffb8be5907af818d267742319de81c626ed09b7fab8",
+      "sourceSheet": "sheets/diagram-single-20261229-word-36526.png",
+      "sourceSheetSha256": "37137b28672d0ebc6c68a9d54a52631704aadc79cbed9b52ef06198178b0d22f",
+      "caption": "原子が枝分かれせずに連なる。輪には閉じず、端は二つ。",
+      "geometry": {
+        "chain": {
+          "atoms": 4,
+          "bonds": 3,
+          "degrees": [
+            1,
+            1,
+            2,
+            2
+          ]
+        },
+        "ring": {
+          "atoms": 4,
+          "bonds": 4,
+          "degrees": [
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "review": {
+        "sizes": [
+          112,
+          192,
+          256
+        ],
+        "observed": "輪の有無と端の数を見比べられる。112pxでは補助文は小さいため、本文は192px以上で読む想定。"
+      }
+    }
+  ]
+}

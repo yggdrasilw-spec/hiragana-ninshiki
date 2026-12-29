@@ -1,6 +1,8 @@
 /* Reviewed images shared by the same sense in the detail card. */
 (function(root){
   const imageComparisons = [
+  {"id":34117,"reading":"しんぷく","word":"振幅","meaning":"振動の幅の半分。振動の中心から振動の最大変位までの幅。","expectedAsset":"assets/shiritori/science-vector-20261229-word-34117.png","asset":"assets/shiritori/science-vector-20261229-word-34117.png","alternate":"assets/shiritori/general1219x-word-42167.png","expectedCredit":"プログラム生成図","assetCredit":"プログラム生成図","alternateCredit":"AI生成イラスト"},
+  {"id":42167,"reading":"しんぷく","word":"振幅","meaning":"波や振動の中心から最も離れた端までの距離。","expectedAsset":"assets/shiritori/general1219x-word-42167.png","asset":"assets/shiritori/general1219x-word-42167.png","alternate":"assets/shiritori/science-vector-20261229-word-34117.png","expectedCredit":"AI生成イラスト","assetCredit":"AI生成イラスト","alternateCredit":"プログラム生成図"},
   {"id":34433,"reading":"へんとうせん","word":"扁桃腺","meaning":"咽頭を囲むようにあるリンパ組織。正しくは扁桃。","expectedAsset":null,"asset":"assets/shiritori/science-next-20261227-word-34432.png"},
   {"id":87484,"reading":"あそしえーしょんふっとぼーる","word":"アソシエーションフットボール","meaning":"11人の選手2チームがキックやヘッドでボールを相手ゴールに入れるフットボールの試合。","expectedAsset":null,"asset":"assets/shiritori/expansion1024fv2-word-10859.png"},
   {"id":71217,"reading":"おぶざーば","word":"オブザーバ","meaning":"何かに対して観察し意見を述べる専門家。","expectedAsset":null,"asset":"assets/shiritori/general01-word-67038.png"},

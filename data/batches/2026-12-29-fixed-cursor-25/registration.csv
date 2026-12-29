@@ -1,0 +1,534 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+36765,きゅうしんてき,求心的,あるものを中核として、そこへ近づいていくさま。人の意識などがそこへ向かうさま。,next1248-ordinary25-word-36765.png,公園を真上から見下ろした絵。円形広場のまわりから何人かが中央の花壇へ向かって歩く。歩く方向を三本の短い矢印で示し、すべて花壇の中心へ向ける。,sheets/fixed-cursor-efe0f2a6-25.png,1,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 公園を真上から見下ろした絵。円形広場のまわりから何人かが中央の花壇へ向かって歩く。歩く方向を三本の短い矢印で示し、すべて花壇の中心へ向ける。
+2. 体育館で二つの班が別色のゼッケンをつけ、同じ練習をする。手前の子から見て、同じ班はすぐ隣、もう一つの班は向かい。中央に簡素な床の線だけを置き、対立や敵意の描写はしない。
+3. 同じ人が寝たまま時をおいて体温を測る三連の観察図。各場面に同じ体温計を置き、液柱が高い位置から中間、低い位置へと徐々に下がる。薬や治療方法は描かない。
+4. 筋肉の細長い繊維を側面から見る教材模型。一本の神経が伸び、その先が細かく枝分かれして同じ筋線維の表面に接する部分だけを拡大する。血管や毛細血管を同じ色で重ねない。
+5. 人体の一部を寄った教材図で、太い赤寄りの小動脈と青寄りの小静脈の間だけをつなぐ、髪の毛ほどの細い毛細血管の網を明るく示す。周りの細胞に栄養が届く様子は小さく添える。
+6. 血液を顕微鏡で見た教材絵。核のない小さな赤血球を薄く残し、その中に一個だけ大きな白血球を置く。大きく少しくぼんだ腎臓形の核が一つ見え、三つの核に分かれない。
+7. 細胞の中に不要になった小さな部品が一つあり、膜の小袋に包まれ、最後に利用できる小さな単位へ分かれる三場面。細胞の外から侵入する病原体は描かない。
+8. 架空の海岸から沖を側面の教材模型で見せる。水面より十分下の大陸棚のうち、周囲の棚面より高く盛り上がった平たい場所を強調し、その上には魚のほか水面を通る船が見える。
+9. 同じ種類の昆虫の卵・幼虫・成虫を、春と夏の二つの季節に一巡ずつ並べる。暦は一年の区切りを示し、同じ見た目の成虫から次の世代の卵へつながる。
+10. 透明な耐熱試験用のガラス容器を大きく見せ、後ろに実験用ガラスであることが分かる小さな冷却模型を置く。破片や直火の実験手順は描かず、無傷の耐熱ガラスを主役にする。
+11. 同じ台の上の同じ色の積み木が、左では少なく右では前よりふえている。増えた分は色調を少し明るくし、元にあった分と同じ積み木であることを保つ。
+12. 細胞膜にあるたんぱく質の表面から、色のついた小さな糖の単位が数珠のように枝をつくって伸びる拡大図。枝の根元のたんぱく質と糖の小さな単位を大きさ・色で区別する。
+13. ばらばらの一つの糖の単位を主役にし、隣にそのような小単位が数個つながった長い糖の例を薄く添える。一個の単位を太い輪郭で区切り、砂糖の白い皿は不要。
+14. 古代ローマの兵士用の胴鎧の一例を、博物館の架空の展示用模型に掛けた静物。横長の金属板が重なる胴部分と肩を守る帯が見える。武器、戦場、実在標本の札は出さない。
+15. 地球の輪郭に、都市、農地、運河と道路が地表に広がる部分を拡大した教材画。自然の地形と土地を作り替えた人間活動の両方を示す。時代の始まった年や正式認定を書かない。
+16. カニの抜け殻の小さな見本と、その殻を原料に得られる透明なうすい天然高分子の膜の見本を並べる。殻そのものだけで終わらせず、抽出工程や薬品操作は描かない。
+",data/batches/2026-12-29-fixed-cursor-25/crop-evidence.json,AI生成イラスト
+36775,あうとぐるーぷ,アウトグループ,自分たちの所属する集団以外の、比較の対象となる別の集団。,next1248-ordinary25-word-36775.png,体育館で二つの班が別色のゼッケンをつけ、同じ練習をする。手前の子から見て、同じ班はすぐ隣、もう一つの班は向かい。中央に簡素な床の線だけを置き、対立や敵意の描写はしない。,sheets/fixed-cursor-efe0f2a6-25.png,2,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 公園を真上から見下ろした絵。円形広場のまわりから何人かが中央の花壇へ向かって歩く。歩く方向を三本の短い矢印で示し、すべて花壇の中心へ向ける。
+2. 体育館で二つの班が別色のゼッケンをつけ、同じ練習をする。手前の子から見て、同じ班はすぐ隣、もう一つの班は向かい。中央に簡素な床の線だけを置き、対立や敵意の描写はしない。
+3. 同じ人が寝たまま時をおいて体温を測る三連の観察図。各場面に同じ体温計を置き、液柱が高い位置から中間、低い位置へと徐々に下がる。薬や治療方法は描かない。
+4. 筋肉の細長い繊維を側面から見る教材模型。一本の神経が伸び、その先が細かく枝分かれして同じ筋線維の表面に接する部分だけを拡大する。血管や毛細血管を同じ色で重ねない。
+5. 人体の一部を寄った教材図で、太い赤寄りの小動脈と青寄りの小静脈の間だけをつなぐ、髪の毛ほどの細い毛細血管の網を明るく示す。周りの細胞に栄養が届く様子は小さく添える。
+6. 血液を顕微鏡で見た教材絵。核のない小さな赤血球を薄く残し、その中に一個だけ大きな白血球を置く。大きく少しくぼんだ腎臓形の核が一つ見え、三つの核に分かれない。
+7. 細胞の中に不要になった小さな部品が一つあり、膜の小袋に包まれ、最後に利用できる小さな単位へ分かれる三場面。細胞の外から侵入する病原体は描かない。
+8. 架空の海岸から沖を側面の教材模型で見せる。水面より十分下の大陸棚のうち、周囲の棚面より高く盛り上がった平たい場所を強調し、その上には魚のほか水面を通る船が見える。
+9. 同じ種類の昆虫の卵・幼虫・成虫を、春と夏の二つの季節に一巡ずつ並べる。暦は一年の区切りを示し、同じ見た目の成虫から次の世代の卵へつながる。
+10. 透明な耐熱試験用のガラス容器を大きく見せ、後ろに実験用ガラスであることが分かる小さな冷却模型を置く。破片や直火の実験手順は描かず、無傷の耐熱ガラスを主役にする。
+11. 同じ台の上の同じ色の積み木が、左では少なく右では前よりふえている。増えた分は色調を少し明るくし、元にあった分と同じ積み木であることを保つ。
+12. 細胞膜にあるたんぱく質の表面から、色のついた小さな糖の単位が数珠のように枝をつくって伸びる拡大図。枝の根元のたんぱく質と糖の小さな単位を大きさ・色で区別する。
+13. ばらばらの一つの糖の単位を主役にし、隣にそのような小単位が数個つながった長い糖の例を薄く添える。一個の単位を太い輪郭で区切り、砂糖の白い皿は不要。
+14. 古代ローマの兵士用の胴鎧の一例を、博物館の架空の展示用模型に掛けた静物。横長の金属板が重なる胴部分と肩を守る帯が見える。武器、戦場、実在標本の札は出さない。
+15. 地球の輪郭に、都市、農地、運河と道路が地表に広がる部分を拡大した教材画。自然の地形と土地を作り替えた人間活動の両方を示す。時代の始まった年や正式認定を書かない。
+16. カニの抜け殻の小さな見本と、その殻を原料に得られる透明なうすい天然高分子の膜の見本を並べる。殻そのものだけで終わらせず、抽出工程や薬品操作は描かない。
+",data/batches/2026-12-29-fixed-cursor-25/crop-evidence.json,AI生成イラスト
+36998,しゅうばん,終板,神経線維の先端にある、筋肉との接触部分。,next1248-ordinary25-word-36998.png,筋肉の細長い繊維を側面から見る教材模型。一本の神経が伸び、その先が細かく枝分かれして同じ筋線維の表面に接する部分だけを拡大する。血管や毛細血管を同じ色で重ねない。,sheets/fixed-cursor-efe0f2a6-25.png,4,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 公園を真上から見下ろした絵。円形広場のまわりから何人かが中央の花壇へ向かって歩く。歩く方向を三本の短い矢印で示し、すべて花壇の中心へ向ける。
+2. 体育館で二つの班が別色のゼッケンをつけ、同じ練習をする。手前の子から見て、同じ班はすぐ隣、もう一つの班は向かい。中央に簡素な床の線だけを置き、対立や敵意の描写はしない。
+3. 同じ人が寝たまま時をおいて体温を測る三連の観察図。各場面に同じ体温計を置き、液柱が高い位置から中間、低い位置へと徐々に下がる。薬や治療方法は描かない。
+4. 筋肉の細長い繊維を側面から見る教材模型。一本の神経が伸び、その先が細かく枝分かれして同じ筋線維の表面に接する部分だけを拡大する。血管や毛細血管を同じ色で重ねない。
+5. 人体の一部を寄った教材図で、太い赤寄りの小動脈と青寄りの小静脈の間だけをつなぐ、髪の毛ほどの細い毛細血管の網を明るく示す。周りの細胞に栄養が届く様子は小さく添える。
+6. 血液を顕微鏡で見た教材絵。核のない小さな赤血球を薄く残し、その中に一個だけ大きな白血球を置く。大きく少しくぼんだ腎臓形の核が一つ見え、三つの核に分かれない。
+7. 細胞の中に不要になった小さな部品が一つあり、膜の小袋に包まれ、最後に利用できる小さな単位へ分かれる三場面。細胞の外から侵入する病原体は描かない。
+8. 架空の海岸から沖を側面の教材模型で見せる。水面より十分下の大陸棚のうち、周囲の棚面より高く盛り上がった平たい場所を強調し、その上には魚のほか水面を通る船が見える。
+9. 同じ種類の昆虫の卵・幼虫・成虫を、春と夏の二つの季節に一巡ずつ並べる。暦は一年の区切りを示し、同じ見た目の成虫から次の世代の卵へつながる。
+10. 透明な耐熱試験用のガラス容器を大きく見せ、後ろに実験用ガラスであることが分かる小さな冷却模型を置く。破片や直火の実験手順は描かず、無傷の耐熱ガラスを主役にする。
+11. 同じ台の上の同じ色の積み木が、左では少なく右では前よりふえている。増えた分は色調を少し明るくし、元にあった分と同じ積み木であることを保つ。
+12. 細胞膜にあるたんぱく質の表面から、色のついた小さな糖の単位が数珠のように枝をつくって伸びる拡大図。枝の根元のたんぱく質と糖の小さな単位を大きさ・色で区別する。
+13. ばらばらの一つの糖の単位を主役にし、隣にそのような小単位が数個つながった長い糖の例を薄く添える。一個の単位を太い輪郭で区切り、砂糖の白い皿は不要。
+14. 古代ローマの兵士用の胴鎧の一例を、博物館の架空の展示用模型に掛けた静物。横長の金属板が重なる胴部分と肩を守る帯が見える。武器、戦場、実在標本の札は出さない。
+15. 地球の輪郭に、都市、農地、運河と道路が地表に広がる部分を拡大した教材画。自然の地形と土地を作り替えた人間活動の両方を示す。時代の始まった年や正式認定を書かない。
+16. カニの抜け殻の小さな見本と、その殻を原料に得られる透明なうすい天然高分子の膜の見本を並べる。殻そのものだけで終わらせず、抽出工程や薬品操作は描かない。
+",data/batches/2026-12-29-fixed-cursor-25/crop-evidence.json,AI生成イラスト
+37083,きゃぴらりー,キャピラリー,髪の毛のように細い血管。体中の組織に酸素や栄養を届ける。,next1248-ordinary25-word-37083.png,人体の一部を寄った教材図で、太い赤寄りの小動脈と青寄りの小静脈の間だけをつなぐ、髪の毛ほどの細い毛細血管の網を明るく示す。周りの細胞に栄養が届く様子は小さく添える。,sheets/fixed-cursor-efe0f2a6-25.png,5,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 公園を真上から見下ろした絵。円形広場のまわりから何人かが中央の花壇へ向かって歩く。歩く方向を三本の短い矢印で示し、すべて花壇の中心へ向ける。
+2. 体育館で二つの班が別色のゼッケンをつけ、同じ練習をする。手前の子から見て、同じ班はすぐ隣、もう一つの班は向かい。中央に簡素な床の線だけを置き、対立や敵意の描写はしない。
+3. 同じ人が寝たまま時をおいて体温を測る三連の観察図。各場面に同じ体温計を置き、液柱が高い位置から中間、低い位置へと徐々に下がる。薬や治療方法は描かない。
+4. 筋肉の細長い繊維を側面から見る教材模型。一本の神経が伸び、その先が細かく枝分かれして同じ筋線維の表面に接する部分だけを拡大する。血管や毛細血管を同じ色で重ねない。
+5. 人体の一部を寄った教材図で、太い赤寄りの小動脈と青寄りの小静脈の間だけをつなぐ、髪の毛ほどの細い毛細血管の網を明るく示す。周りの細胞に栄養が届く様子は小さく添える。
+6. 血液を顕微鏡で見た教材絵。核のない小さな赤血球を薄く残し、その中に一個だけ大きな白血球を置く。大きく少しくぼんだ腎臓形の核が一つ見え、三つの核に分かれない。
+7. 細胞の中に不要になった小さな部品が一つあり、膜の小袋に包まれ、最後に利用できる小さな単位へ分かれる三場面。細胞の外から侵入する病原体は描かない。
+8. 架空の海岸から沖を側面の教材模型で見せる。水面より十分下の大陸棚のうち、周囲の棚面より高く盛り上がった平たい場所を強調し、その上には魚のほか水面を通る船が見える。
+9. 同じ種類の昆虫の卵・幼虫・成虫を、春と夏の二つの季節に一巡ずつ並べる。暦は一年の区切りを示し、同じ見た目の成虫から次の世代の卵へつながる。
+10. 透明な耐熱試験用のガラス容器を大きく見せ、後ろに実験用ガラスであることが分かる小さな冷却模型を置く。破片や直火の実験手順は描かず、無傷の耐熱ガラスを主役にする。
+11. 同じ台の上の同じ色の積み木が、左では少なく右では前よりふえている。増えた分は色調を少し明るくし、元にあった分と同じ積み木であることを保つ。
+12. 細胞膜にあるたんぱく質の表面から、色のついた小さな糖の単位が数珠のように枝をつくって伸びる拡大図。枝の根元のたんぱく質と糖の小さな単位を大きさ・色で区別する。
+13. ばらばらの一つの糖の単位を主役にし、隣にそのような小単位が数個つながった長い糖の例を薄く添える。一個の単位を太い輪郭で区切り、砂糖の白い皿は不要。
+14. 古代ローマの兵士用の胴鎧の一例を、博物館の架空の展示用模型に掛けた静物。横長の金属板が重なる胴部分と肩を守る帯が見える。武器、戦場、実在標本の札は出さない。
+15. 地球の輪郭に、都市、農地、運河と道路が地表に広がる部分を拡大した教材画。自然の地形と土地を作り替えた人間活動の両方を示す。時代の始まった年や正式認定を書かない。
+16. カニの抜け殻の小さな見本と、その殻を原料に得られる透明なうすい天然高分子の膜の見本を並べる。殻そのものだけで終わらせず、抽出工程や薬品操作は描かない。
+",data/batches/2026-12-29-fixed-cursor-25/crop-evidence.json,AI生成イラスト
+37165,たんきゅう,単球,白血球の一つ。核をもつ細胞で、血球のなかで最大。,next1248-ordinary25-word-37165.png,血液を顕微鏡で見た教材絵。核のない小さな赤血球を薄く残し、その中に一個だけ大きな白血球を置く。大きく少しくぼんだ腎臓形の核が一つ見え、三つの核に分かれない。,sheets/fixed-cursor-efe0f2a6-25.png,6,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 公園を真上から見下ろした絵。円形広場のまわりから何人かが中央の花壇へ向かって歩く。歩く方向を三本の短い矢印で示し、すべて花壇の中心へ向ける。
+2. 体育館で二つの班が別色のゼッケンをつけ、同じ練習をする。手前の子から見て、同じ班はすぐ隣、もう一つの班は向かい。中央に簡素な床の線だけを置き、対立や敵意の描写はしない。
+3. 同じ人が寝たまま時をおいて体温を測る三連の観察図。各場面に同じ体温計を置き、液柱が高い位置から中間、低い位置へと徐々に下がる。薬や治療方法は描かない。
+4. 筋肉の細長い繊維を側面から見る教材模型。一本の神経が伸び、その先が細かく枝分かれして同じ筋線維の表面に接する部分だけを拡大する。血管や毛細血管を同じ色で重ねない。
+5. 人体の一部を寄った教材図で、太い赤寄りの小動脈と青寄りの小静脈の間だけをつなぐ、髪の毛ほどの細い毛細血管の網を明るく示す。周りの細胞に栄養が届く様子は小さく添える。
+6. 血液を顕微鏡で見た教材絵。核のない小さな赤血球を薄く残し、その中に一個だけ大きな白血球を置く。大きく少しくぼんだ腎臓形の核が一つ見え、三つの核に分かれない。
+7. 細胞の中に不要になった小さな部品が一つあり、膜の小袋に包まれ、最後に利用できる小さな単位へ分かれる三場面。細胞の外から侵入する病原体は描かない。
+8. 架空の海岸から沖を側面の教材模型で見せる。水面より十分下の大陸棚のうち、周囲の棚面より高く盛り上がった平たい場所を強調し、その上には魚のほか水面を通る船が見える。
+9. 同じ種類の昆虫の卵・幼虫・成虫を、春と夏の二つの季節に一巡ずつ並べる。暦は一年の区切りを示し、同じ見た目の成虫から次の世代の卵へつながる。
+10. 透明な耐熱試験用のガラス容器を大きく見せ、後ろに実験用ガラスであることが分かる小さな冷却模型を置く。破片や直火の実験手順は描かず、無傷の耐熱ガラスを主役にする。
+11. 同じ台の上の同じ色の積み木が、左では少なく右では前よりふえている。増えた分は色調を少し明るくし、元にあった分と同じ積み木であることを保つ。
+12. 細胞膜にあるたんぱく質の表面から、色のついた小さな糖の単位が数珠のように枝をつくって伸びる拡大図。枝の根元のたんぱく質と糖の小さな単位を大きさ・色で区別する。
+13. ばらばらの一つの糖の単位を主役にし、隣にそのような小単位が数個つながった長い糖の例を薄く添える。一個の単位を太い輪郭で区切り、砂糖の白い皿は不要。
+14. 古代ローマの兵士用の胴鎧の一例を、博物館の架空の展示用模型に掛けた静物。横長の金属板が重なる胴部分と肩を守る帯が見える。武器、戦場、実在標本の札は出さない。
+15. 地球の輪郭に、都市、農地、運河と道路が地表に広がる部分を拡大した教材画。自然の地形と土地を作り替えた人間活動の両方を示す。時代の始まった年や正式認定を書かない。
+16. カニの抜け殻の小さな見本と、その殻を原料に得られる透明なうすい天然高分子の膜の見本を並べる。殻そのものだけで終わらせず、抽出工程や薬品操作は描かない。
+",data/batches/2026-12-29-fixed-cursor-25/crop-evidence.json,AI生成イラスト
+37290,おーとふぁじー,オートファジー,細胞が自分の中の不要な部分を分解して、栄養として使う仕組み。,next1248-ordinary25-word-37290.png,細胞の中に不要になった小さな部品が一つあり、膜の小袋に包まれ、最後に利用できる小さな単位へ分かれる三場面。細胞の外から侵入する病原体は描かない。,sheets/fixed-cursor-efe0f2a6-25.png,7,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 公園を真上から見下ろした絵。円形広場のまわりから何人かが中央の花壇へ向かって歩く。歩く方向を三本の短い矢印で示し、すべて花壇の中心へ向ける。
+2. 体育館で二つの班が別色のゼッケンをつけ、同じ練習をする。手前の子から見て、同じ班はすぐ隣、もう一つの班は向かい。中央に簡素な床の線だけを置き、対立や敵意の描写はしない。
+3. 同じ人が寝たまま時をおいて体温を測る三連の観察図。各場面に同じ体温計を置き、液柱が高い位置から中間、低い位置へと徐々に下がる。薬や治療方法は描かない。
+4. 筋肉の細長い繊維を側面から見る教材模型。一本の神経が伸び、その先が細かく枝分かれして同じ筋線維の表面に接する部分だけを拡大する。血管や毛細血管を同じ色で重ねない。
+5. 人体の一部を寄った教材図で、太い赤寄りの小動脈と青寄りの小静脈の間だけをつなぐ、髪の毛ほどの細い毛細血管の網を明るく示す。周りの細胞に栄養が届く様子は小さく添える。
+6. 血液を顕微鏡で見た教材絵。核のない小さな赤血球を薄く残し、その中に一個だけ大きな白血球を置く。大きく少しくぼんだ腎臓形の核が一つ見え、三つの核に分かれない。
+7. 細胞の中に不要になった小さな部品が一つあり、膜の小袋に包まれ、最後に利用できる小さな単位へ分かれる三場面。細胞の外から侵入する病原体は描かない。
+8. 架空の海岸から沖を側面の教材模型で見せる。水面より十分下の大陸棚のうち、周囲の棚面より高く盛り上がった平たい場所を強調し、その上には魚のほか水面を通る船が見える。
+9. 同じ種類の昆虫の卵・幼虫・成虫を、春と夏の二つの季節に一巡ずつ並べる。暦は一年の区切りを示し、同じ見た目の成虫から次の世代の卵へつながる。
+10. 透明な耐熱試験用のガラス容器を大きく見せ、後ろに実験用ガラスであることが分かる小さな冷却模型を置く。破片や直火の実験手順は描かず、無傷の耐熱ガラスを主役にする。
+11. 同じ台の上の同じ色の積み木が、左では少なく右では前よりふえている。増えた分は色調を少し明るくし、元にあった分と同じ積み木であることを保つ。
+12. 細胞膜にあるたんぱく質の表面から、色のついた小さな糖の単位が数珠のように枝をつくって伸びる拡大図。枝の根元のたんぱく質と糖の小さな単位を大きさ・色で区別する。
+13. ばらばらの一つの糖の単位を主役にし、隣にそのような小単位が数個つながった長い糖の例を薄く添える。一個の単位を太い輪郭で区切り、砂糖の白い皿は不要。
+14. 古代ローマの兵士用の胴鎧の一例を、博物館の架空の展示用模型に掛けた静物。横長の金属板が重なる胴部分と肩を守る帯が見える。武器、戦場、実在標本の札は出さない。
+15. 地球の輪郭に、都市、農地、運河と道路が地表に広がる部分を拡大した教材画。自然の地形と土地を作り替えた人間活動の両方を示す。時代の始まった年や正式認定を書かない。
+16. カニの抜け殻の小さな見本と、その殻を原料に得られる透明なうすい天然高分子の膜の見本を並べる。殻そのものだけで終わらせず、抽出工程や薬品操作は描かない。
+",data/batches/2026-12-29-fixed-cursor-25/crop-evidence.json,AI生成イラスト
+37309,たい,堆,大陸棚あるいは島棚の上で特に浅くなっているが船の航行には支障のないところ。,next1248-ordinary25-word-37309.png,架空の海岸から沖を側面の教材模型で見せる。水面より十分下の大陸棚のうち、周囲の棚面より高く盛り上がった平たい場所を強調し、その上には魚のほか水面を通る船が見える。,sheets/fixed-cursor-efe0f2a6-25.png,8,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 公園を真上から見下ろした絵。円形広場のまわりから何人かが中央の花壇へ向かって歩く。歩く方向を三本の短い矢印で示し、すべて花壇の中心へ向ける。
+2. 体育館で二つの班が別色のゼッケンをつけ、同じ練習をする。手前の子から見て、同じ班はすぐ隣、もう一つの班は向かい。中央に簡素な床の線だけを置き、対立や敵意の描写はしない。
+3. 同じ人が寝たまま時をおいて体温を測る三連の観察図。各場面に同じ体温計を置き、液柱が高い位置から中間、低い位置へと徐々に下がる。薬や治療方法は描かない。
+4. 筋肉の細長い繊維を側面から見る教材模型。一本の神経が伸び、その先が細かく枝分かれして同じ筋線維の表面に接する部分だけを拡大する。血管や毛細血管を同じ色で重ねない。
+5. 人体の一部を寄った教材図で、太い赤寄りの小動脈と青寄りの小静脈の間だけをつなぐ、髪の毛ほどの細い毛細血管の網を明るく示す。周りの細胞に栄養が届く様子は小さく添える。
+6. 血液を顕微鏡で見た教材絵。核のない小さな赤血球を薄く残し、その中に一個だけ大きな白血球を置く。大きく少しくぼんだ腎臓形の核が一つ見え、三つの核に分かれない。
+7. 細胞の中に不要になった小さな部品が一つあり、膜の小袋に包まれ、最後に利用できる小さな単位へ分かれる三場面。細胞の外から侵入する病原体は描かない。
+8. 架空の海岸から沖を側面の教材模型で見せる。水面より十分下の大陸棚のうち、周囲の棚面より高く盛り上がった平たい場所を強調し、その上には魚のほか水面を通る船が見える。
+9. 同じ種類の昆虫の卵・幼虫・成虫を、春と夏の二つの季節に一巡ずつ並べる。暦は一年の区切りを示し、同じ見た目の成虫から次の世代の卵へつながる。
+10. 透明な耐熱試験用のガラス容器を大きく見せ、後ろに実験用ガラスであることが分かる小さな冷却模型を置く。破片や直火の実験手順は描かず、無傷の耐熱ガラスを主役にする。
+11. 同じ台の上の同じ色の積み木が、左では少なく右では前よりふえている。増えた分は色調を少し明るくし、元にあった分と同じ積み木であることを保つ。
+12. 細胞膜にあるたんぱく質の表面から、色のついた小さな糖の単位が数珠のように枝をつくって伸びる拡大図。枝の根元のたんぱく質と糖の小さな単位を大きさ・色で区別する。
+13. ばらばらの一つの糖の単位を主役にし、隣にそのような小単位が数個つながった長い糖の例を薄く添える。一個の単位を太い輪郭で区切り、砂糖の白い皿は不要。
+14. 古代ローマの兵士用の胴鎧の一例を、博物館の架空の展示用模型に掛けた静物。横長の金属板が重なる胴部分と肩を守る帯が見える。武器、戦場、実在標本の札は出さない。
+15. 地球の輪郭に、都市、農地、運河と道路が地表に広がる部分を拡大した教材画。自然の地形と土地を作り替えた人間活動の両方を示す。時代の始まった年や正式認定を書かない。
+16. カニの抜け殻の小さな見本と、その殻を原料に得られる透明なうすい天然高分子の膜の見本を並べる。殻そのものだけで終わらせず、抽出工程や薬品操作は描かない。
+",data/batches/2026-12-29-fixed-cursor-25/crop-evidence.json,AI生成イラスト
+37471,ぞうせい,増成,従来よりも増加または増大すること。前にもまして大きくなったり増えたりすること。,next1248-ordinary25-word-37471.png,同じ台の上の同じ色の積み木が、左では少なく右では前よりふえている。増えた分は色調を少し明るくし、元にあった分と同じ積み木であることを保つ。,sheets/fixed-cursor-efe0f2a6-25.png,11,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 公園を真上から見下ろした絵。円形広場のまわりから何人かが中央の花壇へ向かって歩く。歩く方向を三本の短い矢印で示し、すべて花壇の中心へ向ける。
+2. 体育館で二つの班が別色のゼッケンをつけ、同じ練習をする。手前の子から見て、同じ班はすぐ隣、もう一つの班は向かい。中央に簡素な床の線だけを置き、対立や敵意の描写はしない。
+3. 同じ人が寝たまま時をおいて体温を測る三連の観察図。各場面に同じ体温計を置き、液柱が高い位置から中間、低い位置へと徐々に下がる。薬や治療方法は描かない。
+4. 筋肉の細長い繊維を側面から見る教材模型。一本の神経が伸び、その先が細かく枝分かれして同じ筋線維の表面に接する部分だけを拡大する。血管や毛細血管を同じ色で重ねない。
+5. 人体の一部を寄った教材図で、太い赤寄りの小動脈と青寄りの小静脈の間だけをつなぐ、髪の毛ほどの細い毛細血管の網を明るく示す。周りの細胞に栄養が届く様子は小さく添える。
+6. 血液を顕微鏡で見た教材絵。核のない小さな赤血球を薄く残し、その中に一個だけ大きな白血球を置く。大きく少しくぼんだ腎臓形の核が一つ見え、三つの核に分かれない。
+7. 細胞の中に不要になった小さな部品が一つあり、膜の小袋に包まれ、最後に利用できる小さな単位へ分かれる三場面。細胞の外から侵入する病原体は描かない。
+8. 架空の海岸から沖を側面の教材模型で見せる。水面より十分下の大陸棚のうち、周囲の棚面より高く盛り上がった平たい場所を強調し、その上には魚のほか水面を通る船が見える。
+9. 同じ種類の昆虫の卵・幼虫・成虫を、春と夏の二つの季節に一巡ずつ並べる。暦は一年の区切りを示し、同じ見た目の成虫から次の世代の卵へつながる。
+10. 透明な耐熱試験用のガラス容器を大きく見せ、後ろに実験用ガラスであることが分かる小さな冷却模型を置く。破片や直火の実験手順は描かず、無傷の耐熱ガラスを主役にする。
+11. 同じ台の上の同じ色の積み木が、左では少なく右では前よりふえている。増えた分は色調を少し明るくし、元にあった分と同じ積み木であることを保つ。
+12. 細胞膜にあるたんぱく質の表面から、色のついた小さな糖の単位が数珠のように枝をつくって伸びる拡大図。枝の根元のたんぱく質と糖の小さな単位を大きさ・色で区別する。
+13. ばらばらの一つの糖の単位を主役にし、隣にそのような小単位が数個つながった長い糖の例を薄く添える。一個の単位を太い輪郭で区切り、砂糖の白い皿は不要。
+14. 古代ローマの兵士用の胴鎧の一例を、博物館の架空の展示用模型に掛けた静物。横長の金属板が重なる胴部分と肩を守る帯が見える。武器、戦場、実在標本の札は出さない。
+15. 地球の輪郭に、都市、農地、運河と道路が地表に広がる部分を拡大した教材画。自然の地形と土地を作り替えた人間活動の両方を示す。時代の始まった年や正式認定を書かない。
+16. カニの抜け殻の小さな見本と、その殻を原料に得られる透明なうすい天然高分子の膜の見本を並べる。殻そのものだけで終わらせず、抽出工程や薬品操作は描かない。
+",data/batches/2026-12-29-fixed-cursor-25/crop-evidence.json,AI生成イラスト
+37532,とうさ,糖鎖,タンパク質や脂質の表面に付着した、複数のブドウ糖などの単糖がつながった構造。,next1248-ordinary25-word-37532.png,細胞膜にあるたんぱく質の表面から、色のついた小さな糖の単位が数珠のように枝をつくって伸びる拡大図。枝の根元のたんぱく質と糖の小さな単位を大きさ・色で区別する。,sheets/fixed-cursor-efe0f2a6-25.png,12,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 公園を真上から見下ろした絵。円形広場のまわりから何人かが中央の花壇へ向かって歩く。歩く方向を三本の短い矢印で示し、すべて花壇の中心へ向ける。
+2. 体育館で二つの班が別色のゼッケンをつけ、同じ練習をする。手前の子から見て、同じ班はすぐ隣、もう一つの班は向かい。中央に簡素な床の線だけを置き、対立や敵意の描写はしない。
+3. 同じ人が寝たまま時をおいて体温を測る三連の観察図。各場面に同じ体温計を置き、液柱が高い位置から中間、低い位置へと徐々に下がる。薬や治療方法は描かない。
+4. 筋肉の細長い繊維を側面から見る教材模型。一本の神経が伸び、その先が細かく枝分かれして同じ筋線維の表面に接する部分だけを拡大する。血管や毛細血管を同じ色で重ねない。
+5. 人体の一部を寄った教材図で、太い赤寄りの小動脈と青寄りの小静脈の間だけをつなぐ、髪の毛ほどの細い毛細血管の網を明るく示す。周りの細胞に栄養が届く様子は小さく添える。
+6. 血液を顕微鏡で見た教材絵。核のない小さな赤血球を薄く残し、その中に一個だけ大きな白血球を置く。大きく少しくぼんだ腎臓形の核が一つ見え、三つの核に分かれない。
+7. 細胞の中に不要になった小さな部品が一つあり、膜の小袋に包まれ、最後に利用できる小さな単位へ分かれる三場面。細胞の外から侵入する病原体は描かない。
+8. 架空の海岸から沖を側面の教材模型で見せる。水面より十分下の大陸棚のうち、周囲の棚面より高く盛り上がった平たい場所を強調し、その上には魚のほか水面を通る船が見える。
+9. 同じ種類の昆虫の卵・幼虫・成虫を、春と夏の二つの季節に一巡ずつ並べる。暦は一年の区切りを示し、同じ見た目の成虫から次の世代の卵へつながる。
+10. 透明な耐熱試験用のガラス容器を大きく見せ、後ろに実験用ガラスであることが分かる小さな冷却模型を置く。破片や直火の実験手順は描かず、無傷の耐熱ガラスを主役にする。
+11. 同じ台の上の同じ色の積み木が、左では少なく右では前よりふえている。増えた分は色調を少し明るくし、元にあった分と同じ積み木であることを保つ。
+12. 細胞膜にあるたんぱく質の表面から、色のついた小さな糖の単位が数珠のように枝をつくって伸びる拡大図。枝の根元のたんぱく質と糖の小さな単位を大きさ・色で区別する。
+13. ばらばらの一つの糖の単位を主役にし、隣にそのような小単位が数個つながった長い糖の例を薄く添える。一個の単位を太い輪郭で区切り、砂糖の白い皿は不要。
+14. 古代ローマの兵士用の胴鎧の一例を、博物館の架空の展示用模型に掛けた静物。横長の金属板が重なる胴部分と肩を守る帯が見える。武器、戦場、実在標本の札は出さない。
+15. 地球の輪郭に、都市、農地、運河と道路が地表に広がる部分を拡大した教材画。自然の地形と土地を作り替えた人間活動の両方を示す。時代の始まった年や正式認定を書かない。
+16. カニの抜け殻の小さな見本と、その殻を原料に得られる透明なうすい天然高分子の膜の見本を並べる。殻そのものだけで終わらせず、抽出工程や薬品操作は描かない。
+",data/batches/2026-12-29-fixed-cursor-25/crop-evidence.json,AI生成イラスト
+37533,たんとう,単糖,これ以上分解できない最も小さい糖の単位。ブドウ糖などが例です。,next1248-ordinary25-word-37533.png,ばらばらの一つの糖の単位を主役にし、隣にそのような小単位が数個つながった長い糖の例を薄く添える。一個の単位を太い輪郭で区切り、砂糖の白い皿は不要。,sheets/fixed-cursor-efe0f2a6-25.png,13,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 公園を真上から見下ろした絵。円形広場のまわりから何人かが中央の花壇へ向かって歩く。歩く方向を三本の短い矢印で示し、すべて花壇の中心へ向ける。
+2. 体育館で二つの班が別色のゼッケンをつけ、同じ練習をする。手前の子から見て、同じ班はすぐ隣、もう一つの班は向かい。中央に簡素な床の線だけを置き、対立や敵意の描写はしない。
+3. 同じ人が寝たまま時をおいて体温を測る三連の観察図。各場面に同じ体温計を置き、液柱が高い位置から中間、低い位置へと徐々に下がる。薬や治療方法は描かない。
+4. 筋肉の細長い繊維を側面から見る教材模型。一本の神経が伸び、その先が細かく枝分かれして同じ筋線維の表面に接する部分だけを拡大する。血管や毛細血管を同じ色で重ねない。
+5. 人体の一部を寄った教材図で、太い赤寄りの小動脈と青寄りの小静脈の間だけをつなぐ、髪の毛ほどの細い毛細血管の網を明るく示す。周りの細胞に栄養が届く様子は小さく添える。
+6. 血液を顕微鏡で見た教材絵。核のない小さな赤血球を薄く残し、その中に一個だけ大きな白血球を置く。大きく少しくぼんだ腎臓形の核が一つ見え、三つの核に分かれない。
+7. 細胞の中に不要になった小さな部品が一つあり、膜の小袋に包まれ、最後に利用できる小さな単位へ分かれる三場面。細胞の外から侵入する病原体は描かない。
+8. 架空の海岸から沖を側面の教材模型で見せる。水面より十分下の大陸棚のうち、周囲の棚面より高く盛り上がった平たい場所を強調し、その上には魚のほか水面を通る船が見える。
+9. 同じ種類の昆虫の卵・幼虫・成虫を、春と夏の二つの季節に一巡ずつ並べる。暦は一年の区切りを示し、同じ見た目の成虫から次の世代の卵へつながる。
+10. 透明な耐熱試験用のガラス容器を大きく見せ、後ろに実験用ガラスであることが分かる小さな冷却模型を置く。破片や直火の実験手順は描かず、無傷の耐熱ガラスを主役にする。
+11. 同じ台の上の同じ色の積み木が、左では少なく右では前よりふえている。増えた分は色調を少し明るくし、元にあった分と同じ積み木であることを保つ。
+12. 細胞膜にあるたんぱく質の表面から、色のついた小さな糖の単位が数珠のように枝をつくって伸びる拡大図。枝の根元のたんぱく質と糖の小さな単位を大きさ・色で区別する。
+13. ばらばらの一つの糖の単位を主役にし、隣にそのような小単位が数個つながった長い糖の例を薄く添える。一個の単位を太い輪郭で区切り、砂糖の白い皿は不要。
+14. 古代ローマの兵士用の胴鎧の一例を、博物館の架空の展示用模型に掛けた静物。横長の金属板が重なる胴部分と肩を守る帯が見える。武器、戦場、実在標本の札は出さない。
+15. 地球の輪郭に、都市、農地、運河と道路が地表に広がる部分を拡大した教材画。自然の地形と土地を作り替えた人間活動の両方を示す。時代の始まった年や正式認定を書かない。
+16. カニの抜け殻の小さな見本と、その殻を原料に得られる透明なうすい天然高分子の膜の見本を並べる。殻そのものだけで終わらせず、抽出工程や薬品操作は描かない。
+",data/batches/2026-12-29-fixed-cursor-25/crop-evidence.json,AI生成イラスト
+37701,ろりか,ロリカ,古代ローマの兵士が着た、金属製の鎧。,next1248-ordinary25-word-37701.png,古代ローマの兵士用の胴鎧の一例を、博物館の架空の展示用模型に掛けた静物。横長の金属板が重なる胴部分と肩を守る帯が見える。武器、戦場、実在標本の札は出さない。,sheets/fixed-cursor-efe0f2a6-25.png,14,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 公園を真上から見下ろした絵。円形広場のまわりから何人かが中央の花壇へ向かって歩く。歩く方向を三本の短い矢印で示し、すべて花壇の中心へ向ける。
+2. 体育館で二つの班が別色のゼッケンをつけ、同じ練習をする。手前の子から見て、同じ班はすぐ隣、もう一つの班は向かい。中央に簡素な床の線だけを置き、対立や敵意の描写はしない。
+3. 同じ人が寝たまま時をおいて体温を測る三連の観察図。各場面に同じ体温計を置き、液柱が高い位置から中間、低い位置へと徐々に下がる。薬や治療方法は描かない。
+4. 筋肉の細長い繊維を側面から見る教材模型。一本の神経が伸び、その先が細かく枝分かれして同じ筋線維の表面に接する部分だけを拡大する。血管や毛細血管を同じ色で重ねない。
+5. 人体の一部を寄った教材図で、太い赤寄りの小動脈と青寄りの小静脈の間だけをつなぐ、髪の毛ほどの細い毛細血管の網を明るく示す。周りの細胞に栄養が届く様子は小さく添える。
+6. 血液を顕微鏡で見た教材絵。核のない小さな赤血球を薄く残し、その中に一個だけ大きな白血球を置く。大きく少しくぼんだ腎臓形の核が一つ見え、三つの核に分かれない。
+7. 細胞の中に不要になった小さな部品が一つあり、膜の小袋に包まれ、最後に利用できる小さな単位へ分かれる三場面。細胞の外から侵入する病原体は描かない。
+8. 架空の海岸から沖を側面の教材模型で見せる。水面より十分下の大陸棚のうち、周囲の棚面より高く盛り上がった平たい場所を強調し、その上には魚のほか水面を通る船が見える。
+9. 同じ種類の昆虫の卵・幼虫・成虫を、春と夏の二つの季節に一巡ずつ並べる。暦は一年の区切りを示し、同じ見た目の成虫から次の世代の卵へつながる。
+10. 透明な耐熱試験用のガラス容器を大きく見せ、後ろに実験用ガラスであることが分かる小さな冷却模型を置く。破片や直火の実験手順は描かず、無傷の耐熱ガラスを主役にする。
+11. 同じ台の上の同じ色の積み木が、左では少なく右では前よりふえている。増えた分は色調を少し明るくし、元にあった分と同じ積み木であることを保つ。
+12. 細胞膜にあるたんぱく質の表面から、色のついた小さな糖の単位が数珠のように枝をつくって伸びる拡大図。枝の根元のたんぱく質と糖の小さな単位を大きさ・色で区別する。
+13. ばらばらの一つの糖の単位を主役にし、隣にそのような小単位が数個つながった長い糖の例を薄く添える。一個の単位を太い輪郭で区切り、砂糖の白い皿は不要。
+14. 古代ローマの兵士用の胴鎧の一例を、博物館の架空の展示用模型に掛けた静物。横長の金属板が重なる胴部分と肩を守る帯が見える。武器、戦場、実在標本の札は出さない。
+15. 地球の輪郭に、都市、農地、運河と道路が地表に広がる部分を拡大した教材画。自然の地形と土地を作り替えた人間活動の両方を示す。時代の始まった年や正式認定を書かない。
+16. カニの抜け殻の小さな見本と、その殻を原料に得られる透明なうすい天然高分子の膜の見本を並べる。殻そのものだけで終わらせず、抽出工程や薬品操作は描かない。
+",data/batches/2026-12-29-fixed-cursor-25/crop-evidence.json,AI生成イラスト
+37704,あんとろぽせん,アントロポセン,人間の活動が地球環境に大きな影響を与えている現在の地質時代。,next1248-ordinary25-word-37704.png,地球の輪郭に、都市、農地、運河と道路が地表に広がる部分を拡大した教材画。自然の地形と土地を作り替えた人間活動の両方を示す。時代の始まった年や正式認定を書かない。,sheets/fixed-cursor-efe0f2a6-25.png,15,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 公園を真上から見下ろした絵。円形広場のまわりから何人かが中央の花壇へ向かって歩く。歩く方向を三本の短い矢印で示し、すべて花壇の中心へ向ける。
+2. 体育館で二つの班が別色のゼッケンをつけ、同じ練習をする。手前の子から見て、同じ班はすぐ隣、もう一つの班は向かい。中央に簡素な床の線だけを置き、対立や敵意の描写はしない。
+3. 同じ人が寝たまま時をおいて体温を測る三連の観察図。各場面に同じ体温計を置き、液柱が高い位置から中間、低い位置へと徐々に下がる。薬や治療方法は描かない。
+4. 筋肉の細長い繊維を側面から見る教材模型。一本の神経が伸び、その先が細かく枝分かれして同じ筋線維の表面に接する部分だけを拡大する。血管や毛細血管を同じ色で重ねない。
+5. 人体の一部を寄った教材図で、太い赤寄りの小動脈と青寄りの小静脈の間だけをつなぐ、髪の毛ほどの細い毛細血管の網を明るく示す。周りの細胞に栄養が届く様子は小さく添える。
+6. 血液を顕微鏡で見た教材絵。核のない小さな赤血球を薄く残し、その中に一個だけ大きな白血球を置く。大きく少しくぼんだ腎臓形の核が一つ見え、三つの核に分かれない。
+7. 細胞の中に不要になった小さな部品が一つあり、膜の小袋に包まれ、最後に利用できる小さな単位へ分かれる三場面。細胞の外から侵入する病原体は描かない。
+8. 架空の海岸から沖を側面の教材模型で見せる。水面より十分下の大陸棚のうち、周囲の棚面より高く盛り上がった平たい場所を強調し、その上には魚のほか水面を通る船が見える。
+9. 同じ種類の昆虫の卵・幼虫・成虫を、春と夏の二つの季節に一巡ずつ並べる。暦は一年の区切りを示し、同じ見た目の成虫から次の世代の卵へつながる。
+10. 透明な耐熱試験用のガラス容器を大きく見せ、後ろに実験用ガラスであることが分かる小さな冷却模型を置く。破片や直火の実験手順は描かず、無傷の耐熱ガラスを主役にする。
+11. 同じ台の上の同じ色の積み木が、左では少なく右では前よりふえている。増えた分は色調を少し明るくし、元にあった分と同じ積み木であることを保つ。
+12. 細胞膜にあるたんぱく質の表面から、色のついた小さな糖の単位が数珠のように枝をつくって伸びる拡大図。枝の根元のたんぱく質と糖の小さな単位を大きさ・色で区別する。
+13. ばらばらの一つの糖の単位を主役にし、隣にそのような小単位が数個つながった長い糖の例を薄く添える。一個の単位を太い輪郭で区切り、砂糖の白い皿は不要。
+14. 古代ローマの兵士用の胴鎧の一例を、博物館の架空の展示用模型に掛けた静物。横長の金属板が重なる胴部分と肩を守る帯が見える。武器、戦場、実在標本の札は出さない。
+15. 地球の輪郭に、都市、農地、運河と道路が地表に広がる部分を拡大した教材画。自然の地形と土地を作り替えた人間活動の両方を示す。時代の始まった年や正式認定を書かない。
+16. カニの抜け殻の小さな見本と、その殻を原料に得られる透明なうすい天然高分子の膜の見本を並べる。殻そのものだけで終わらせず、抽出工程や薬品操作は描かない。
+",data/batches/2026-12-29-fixed-cursor-25/crop-evidence.json,AI生成イラスト
+37719,きとさん,キトサン,カニやエビの殻から取られる、食品や医療に使われる天然高分子物質。,next1248-ordinary25-word-37719.png,カニの抜け殻の小さな見本と、その殻を原料に得られる透明なうすい天然高分子の膜の見本を並べる。殻そのものだけで終わらせず、抽出工程や薬品操作は描かない。,sheets/fixed-cursor-efe0f2a6-25.png,16,2026-12-29,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 公園を真上から見下ろした絵。円形広場のまわりから何人かが中央の花壇へ向かって歩く。歩く方向を三本の短い矢印で示し、すべて花壇の中心へ向ける。
+2. 体育館で二つの班が別色のゼッケンをつけ、同じ練習をする。手前の子から見て、同じ班はすぐ隣、もう一つの班は向かい。中央に簡素な床の線だけを置き、対立や敵意の描写はしない。
+3. 同じ人が寝たまま時をおいて体温を測る三連の観察図。各場面に同じ体温計を置き、液柱が高い位置から中間、低い位置へと徐々に下がる。薬や治療方法は描かない。
+4. 筋肉の細長い繊維を側面から見る教材模型。一本の神経が伸び、その先が細かく枝分かれして同じ筋線維の表面に接する部分だけを拡大する。血管や毛細血管を同じ色で重ねない。
+5. 人体の一部を寄った教材図で、太い赤寄りの小動脈と青寄りの小静脈の間だけをつなぐ、髪の毛ほどの細い毛細血管の網を明るく示す。周りの細胞に栄養が届く様子は小さく添える。
+6. 血液を顕微鏡で見た教材絵。核のない小さな赤血球を薄く残し、その中に一個だけ大きな白血球を置く。大きく少しくぼんだ腎臓形の核が一つ見え、三つの核に分かれない。
+7. 細胞の中に不要になった小さな部品が一つあり、膜の小袋に包まれ、最後に利用できる小さな単位へ分かれる三場面。細胞の外から侵入する病原体は描かない。
+8. 架空の海岸から沖を側面の教材模型で見せる。水面より十分下の大陸棚のうち、周囲の棚面より高く盛り上がった平たい場所を強調し、その上には魚のほか水面を通る船が見える。
+9. 同じ種類の昆虫の卵・幼虫・成虫を、春と夏の二つの季節に一巡ずつ並べる。暦は一年の区切りを示し、同じ見た目の成虫から次の世代の卵へつながる。
+10. 透明な耐熱試験用のガラス容器を大きく見せ、後ろに実験用ガラスであることが分かる小さな冷却模型を置く。破片や直火の実験手順は描かず、無傷の耐熱ガラスを主役にする。
+11. 同じ台の上の同じ色の積み木が、左では少なく右では前よりふえている。増えた分は色調を少し明るくし、元にあった分と同じ積み木であることを保つ。
+12. 細胞膜にあるたんぱく質の表面から、色のついた小さな糖の単位が数珠のように枝をつくって伸びる拡大図。枝の根元のたんぱく質と糖の小さな単位を大きさ・色で区別する。
+13. ばらばらの一つの糖の単位を主役にし、隣にそのような小単位が数個つながった長い糖の例を薄く添える。一個の単位を太い輪郭で区切り、砂糖の白い皿は不要。
+14. 古代ローマの兵士用の胴鎧の一例を、博物館の架空の展示用模型に掛けた静物。横長の金属板が重なる胴部分と肩を守る帯が見える。武器、戦場、実在標本の札は出さない。
+15. 地球の輪郭に、都市、農地、運河と道路が地表に広がる部分を拡大した教材画。自然の地形と土地を作り替えた人間活動の両方を示す。時代の始まった年や正式認定を書かない。
+16. カニの抜け殻の小さな見本と、その殻を原料に得られる透明なうすい天然高分子の膜の見本を並べる。殻そのものだけで終わらせず、抽出工程や薬品操作は描かない。
+",data/batches/2026-12-29-fixed-cursor-25/crop-evidence.json,AI生成イラスト

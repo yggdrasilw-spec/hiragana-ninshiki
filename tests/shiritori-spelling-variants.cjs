@@ -64,27 +64,29 @@ assert.deepEqual(rain.words, ['雨', '飴', '雨']);
 assert.deepEqual(rain.genres, ['nature', 'food', 'entertainment']);
 assert.equal(read('japan-places/index.json').coreSha256, index.sourceSha256);
 
+const amplitudeReading = 'しんぷく';
+const amplitudeChunk = index.readings.find(([reading]) => reading === amplitudeReading)[2];
+const amplitude = read(index.chunks[amplitudeChunk].file).find(row => row.reading === amplitudeReading);
+const amplitudeSenses = amplitude.imagequeries.flatMap((query, i) =>
+  query.synonym?.id === 'dictionary:34117' ? [i] : []);
+assert.equal(amplitudeSenses.length, 2);
+const amplitudeAssets = [
+  'assets/shiritori/science-vector-20261229-word-34117.png',
+  'assets/shiritori/general1219x-word-42167.png',
+];
+assert.deepEqual(amplitudeSenses.map(i => amplitude.imagequeries[i].asset).sort(), [...amplitudeAssets].sort());
+const imageAndCredit = query => ({asset: query.asset, credit: query.credit});
+for (const [i, j] of [amplitudeSenses, [...amplitudeSenses].reverse()]) {
+  const exact = vocab.collapseDetailVariants(amplitude, [i]);
+  assert.deepEqual(imageAndCredit(exact.imagequeries[0]), imageAndCredit(amplitude.imagequeries[i]));
+  assert.deepEqual(exact.comparisonImages[0].map(imageAndCredit),
+    [amplitude.imagequeries[i], amplitude.imagequeries[j]].map(imageAndCredit));
+}
+assert.equal(vocab.collapseDetailVariants(amplitude, amplitudeSenses).words.length, 1);
+
+
 assert.equal(counts.compatible + counts['reviewed-spelling'], 183);
 assert.equal(counts['editorial-spelling'], editorial.length);
-// Approved cross-reading groups keep each selected spelling's own image.
-const exactImageSynonyms = new Map([
-  [6445, 'dictionary:6445'],
-  [6810, 'dictionary:6810'],
-  [8682, 'dictionary:8682'],
-  [10626, 'dictionary:10626'],
-  [67065, 'dictionary:67065'],
-  [67356, 'dictionary:67356'],
-  [69767, 'dictionary:67065'],
-  [72999, 'dictionary:72999'],
-  [75474, 'dictionary:72999'],
-  [76271, 'dictionary:73115'],
-  [76435, 'dictionary:76435'],
-  [79462, 'dictionary:67406'],
-  [80708, 'dictionary:67356'],
-  [82379, 'dictionary:76435'],
-  [82754, 'dictionary:82754'],
-  [85351, 'dictionary:82754'],
-]);
 for (const group of editorial) {
   const raw = editorialRows.get(group.reading);
   const original = structuredClone(raw);
@@ -119,9 +121,7 @@ for (const group of editorial) {
     assert.deepEqual(alone.words, [member.word]);
     assert.deepEqual(alone.meaningLevels, [member.level]);
     assert.deepEqual(alone.genres, [member.genre]);
-    const approvedSynonym = exactImageSynonyms.get(group.representativeId);
-    if (approvedSynonym) assert.equal(raw.imagequeries[index].synonym?.id, approvedSynonym);
-    const retainsOwnAsset = group.representativeId === 12747 || approvedSynonym;
+    const retainsOwnAsset = group.representativeId === 12747;
     const expected = retainsOwnAsset ? raw.imagequeries[index] : primaryAsset?.asset
       ? {...raw.imagequeries[index],asset:primaryAsset.asset,mode:'asset',credit:group.members.filter(m=>m.asset)
           .sort((a,b)=>a.id-b.id)[0].credit ?? raw.imagequeries.find(q=>q.asset===primaryAsset.asset)?.credit}
