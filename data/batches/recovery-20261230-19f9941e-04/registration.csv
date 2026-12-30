@@ -1,0 +1,561 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+69360,だてん,打点,バッターのパフォーマンスの結果を受けての走行。,recovery-20261230-19f9941e-04-word-69360.png,野球の試合で、打者の打った白球が野手の間に落ち、仲間の走者が先に本塁を踏んで生還する瞬間を、全国共通の無地ユニフォームとグラウンドで示す。,sheets/recovery-20261230-19f9941e-04.png,1,2026-12-30,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+1. 野球の試合で、打者の打った白球が野手の間に落ち、仲間の走者が先に本塁を踏んで生還する瞬間を、全国共通の無地ユニフォームとグラウンドで示す。
+2. 直径の等しい二つの電子雲が少し重なり、重なった部分の内側に共有電子を小点でちょうど二つ置く。原子核は各円の中心に一つずつ別の形で描き、共有電子と混同しない。共有領域外に電子を描かない。
+3. 正八面体の一例。中央の粒子に、上下の二球と赤道面の四球が接続する。奥の球も見える斜めの視点。直接つながる周囲の球は計六個、棒は中心から六本だけを数えられるように描く。
+4. 同じ二原子分子を８組だけ、奥行き２段、高さ２段、横２列の模型に並べる。各組に球２個と組内の結合棒１本。隣の分子までの間隔を組の内部より広くし、組同士を結合棒でつながない。
+5. ダイヤモンドを一つと、その内部を拡大した炭素だけの立体模型を描く。中央の炭素１個から正四面体方向に伸びる結合棒を４本だけ描き、その四つの先の炭素からさらに外へ結合が続く。孤立した分子や平面の格子は描かない。
+6. 金属陽イオンを表す同じ大きさ・同色の球を奥行きのある規則的な格子に並べる。球より十分小さい別色の自由電子の点を球間の空間に散らし、特定の２球に帰属させない。球間に結合棒を入れない。
+7. 中央の炭素から伸びる結合を必ず４本。平面の通常線を２本、手前に出る太いくさびを１本、奥へ向かう細い破線のくさびを１本。各線の端に他と形も違う置換基の模型を一つずつ置き、重複と五本目を出さない。
+8. 腎臓の一部を拡大した教材断面。原尿を通す尿細管と周囲の毛細血管を離して並べ、水とブドウ糖を示す小粒だけを細管の壁から組織を経て血管へ向かう短い矢印で示す。管は互いに接続させず、血管から細管への矢印を入れない。
+9. 人の頭の正中矢状断。鼻腔、軟口蓋、それらの奥の上咽頭を輪郭で区別する。強調するリンパ組織は軟口蓋より上の上咽頭の天井から後壁の一か所だけ。口の奥にある口蓋扁桃、鼻先の内部、舌の付け根は強調しない。
+10. 奈良時代の架空の田地で、水路を整え新しく耕した区画を同じ農家の大人と子が手入れする場面を描く。開墾前の草地と開墾後の田を土の色と畦で区別し、割当てを受ける場面や史料の文面は描かない。
+11. 江戸時代の架空の大名方から幕府の蔵へ米俵を納める場面を中央に描く。その横に、江戸の滞在を示す同じ幅の二つの無文字の帯を上下に置き、納米後の帯の着色期間を短く示す。
+12. 江戸時代の架空の町内で、普段の町の支出の節約分から取り分けた銭を共同の木箱に積み立て、飢饉のときは同じ木箱の資金で買った米を困窮する町人へ配る。上下二場面で共通の木箱を同じ外観で描く。
+13. 江戸時代の架空の学者が、古い日本の和歌集や古典を模した冊子を二冊机に開き、記述を互いに指し示しながら読み比べる静かな学習風景。冊子は和綴じの冊子形で本文は判読できない。肖像や特定の古書の複製を描かない。
+14. 北宋の架空の農村で、植付け前に種籾の入った小さな袋のそばで役所の係が農民へ銭を渡す場面と、収穫後に同じ農民が稲束を背に係へ返済する場面を左右に描く。顔は無名の人物とし、銭の枚数や利率を文字で示さない。
+15. 同じ低い始点と同じ高い終点を結ぶ、勾配の異なる二本の斜面に、同じ形の球を一つずつ置く。終点には同じ水平の高さ線を引き、重力の矢印は二つの球とも鉛直下向き。横方向の力の矢印は描かない。
+16. 膵臓の外形図のわきに、臓器内の小さな細胞の島とその周りの毛細血管だけを拡大する。島の細胞から出た小さなホルモンの粒がすぐ横の毛細血管の中に入る向きの矢印を一つだけ描く。
+",data/batches/recovery-20261230-19f9941e-04/crop-evidence.json,AI生成イラスト
+39705,きょうゆうでんしつい,共有電子対,二つの原子が共有し、共有結合をつくる一組の電子。,recovery-20261230-19f9941e-04-word-39705.png,直径の等しい二つの電子雲が少し重なり、重なった部分の内側に共有電子を小点でちょうど二つ置く。原子核は各円の中心に一つずつ別の形で描き、共有電子と混同しない。共有領域外に電子を描かない。,sheets/recovery-20261230-19f9941e-04.png,2,2026-12-30,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+1. 野球の試合で、打者の打った白球が野手の間に落ち、仲間の走者が先に本塁を踏んで生還する瞬間を、全国共通の無地ユニフォームとグラウンドで示す。
+2. 直径の等しい二つの電子雲が少し重なり、重なった部分の内側に共有電子を小点でちょうど二つ置く。原子核は各円の中心に一つずつ別の形で描き、共有電子と混同しない。共有領域外に電子を描かない。
+3. 正八面体の一例。中央の粒子に、上下の二球と赤道面の四球が接続する。奥の球も見える斜めの視点。直接つながる周囲の球は計六個、棒は中心から六本だけを数えられるように描く。
+4. 同じ二原子分子を８組だけ、奥行き２段、高さ２段、横２列の模型に並べる。各組に球２個と組内の結合棒１本。隣の分子までの間隔を組の内部より広くし、組同士を結合棒でつながない。
+5. ダイヤモンドを一つと、その内部を拡大した炭素だけの立体模型を描く。中央の炭素１個から正四面体方向に伸びる結合棒を４本だけ描き、その四つの先の炭素からさらに外へ結合が続く。孤立した分子や平面の格子は描かない。
+6. 金属陽イオンを表す同じ大きさ・同色の球を奥行きのある規則的な格子に並べる。球より十分小さい別色の自由電子の点を球間の空間に散らし、特定の２球に帰属させない。球間に結合棒を入れない。
+7. 中央の炭素から伸びる結合を必ず４本。平面の通常線を２本、手前に出る太いくさびを１本、奥へ向かう細い破線のくさびを１本。各線の端に他と形も違う置換基の模型を一つずつ置き、重複と五本目を出さない。
+8. 腎臓の一部を拡大した教材断面。原尿を通す尿細管と周囲の毛細血管を離して並べ、水とブドウ糖を示す小粒だけを細管の壁から組織を経て血管へ向かう短い矢印で示す。管は互いに接続させず、血管から細管への矢印を入れない。
+9. 人の頭の正中矢状断。鼻腔、軟口蓋、それらの奥の上咽頭を輪郭で区別する。強調するリンパ組織は軟口蓋より上の上咽頭の天井から後壁の一か所だけ。口の奥にある口蓋扁桃、鼻先の内部、舌の付け根は強調しない。
+10. 奈良時代の架空の田地で、水路を整え新しく耕した区画を同じ農家の大人と子が手入れする場面を描く。開墾前の草地と開墾後の田を土の色と畦で区別し、割当てを受ける場面や史料の文面は描かない。
+11. 江戸時代の架空の大名方から幕府の蔵へ米俵を納める場面を中央に描く。その横に、江戸の滞在を示す同じ幅の二つの無文字の帯を上下に置き、納米後の帯の着色期間を短く示す。
+12. 江戸時代の架空の町内で、普段の町の支出の節約分から取り分けた銭を共同の木箱に積み立て、飢饉のときは同じ木箱の資金で買った米を困窮する町人へ配る。上下二場面で共通の木箱を同じ外観で描く。
+13. 江戸時代の架空の学者が、古い日本の和歌集や古典を模した冊子を二冊机に開き、記述を互いに指し示しながら読み比べる静かな学習風景。冊子は和綴じの冊子形で本文は判読できない。肖像や特定の古書の複製を描かない。
+14. 北宋の架空の農村で、植付け前に種籾の入った小さな袋のそばで役所の係が農民へ銭を渡す場面と、収穫後に同じ農民が稲束を背に係へ返済する場面を左右に描く。顔は無名の人物とし、銭の枚数や利率を文字で示さない。
+15. 同じ低い始点と同じ高い終点を結ぶ、勾配の異なる二本の斜面に、同じ形の球を一つずつ置く。終点には同じ水平の高さ線を引き、重力の矢印は二つの球とも鉛直下向き。横方向の力の矢印は描かない。
+16. 膵臓の外形図のわきに、臓器内の小さな細胞の島とその周りの毛細血管だけを拡大する。島の細胞から出た小さなホルモンの粒がすぐ横の毛細血管の中に入る向きの矢印を一つだけ描く。
+",data/batches/recovery-20261230-19f9941e-04/crop-evidence.json,AI生成イラスト
+39706,はいいすう,配位数,結晶中で一つの粒子に隣接する粒子の数。または錯体の中心原子に直接結合する配位原子の数。,recovery-20261230-19f9941e-04-word-39706.png,正八面体の一例。中央の粒子に、上下の二球と赤道面の四球が接続する。奥の球も見える斜めの視点。直接つながる周囲の球は計六個、棒は中心から六本だけを数えられるように描く。,sheets/recovery-20261230-19f9941e-04.png,3,2026-12-30,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+1. 野球の試合で、打者の打った白球が野手の間に落ち、仲間の走者が先に本塁を踏んで生還する瞬間を、全国共通の無地ユニフォームとグラウンドで示す。
+2. 直径の等しい二つの電子雲が少し重なり、重なった部分の内側に共有電子を小点でちょうど二つ置く。原子核は各円の中心に一つずつ別の形で描き、共有電子と混同しない。共有領域外に電子を描かない。
+3. 正八面体の一例。中央の粒子に、上下の二球と赤道面の四球が接続する。奥の球も見える斜めの視点。直接つながる周囲の球は計六個、棒は中心から六本だけを数えられるように描く。
+4. 同じ二原子分子を８組だけ、奥行き２段、高さ２段、横２列の模型に並べる。各組に球２個と組内の結合棒１本。隣の分子までの間隔を組の内部より広くし、組同士を結合棒でつながない。
+5. ダイヤモンドを一つと、その内部を拡大した炭素だけの立体模型を描く。中央の炭素１個から正四面体方向に伸びる結合棒を４本だけ描き、その四つの先の炭素からさらに外へ結合が続く。孤立した分子や平面の格子は描かない。
+6. 金属陽イオンを表す同じ大きさ・同色の球を奥行きのある規則的な格子に並べる。球より十分小さい別色の自由電子の点を球間の空間に散らし、特定の２球に帰属させない。球間に結合棒を入れない。
+7. 中央の炭素から伸びる結合を必ず４本。平面の通常線を２本、手前に出る太いくさびを１本、奥へ向かう細い破線のくさびを１本。各線の端に他と形も違う置換基の模型を一つずつ置き、重複と五本目を出さない。
+8. 腎臓の一部を拡大した教材断面。原尿を通す尿細管と周囲の毛細血管を離して並べ、水とブドウ糖を示す小粒だけを細管の壁から組織を経て血管へ向かう短い矢印で示す。管は互いに接続させず、血管から細管への矢印を入れない。
+9. 人の頭の正中矢状断。鼻腔、軟口蓋、それらの奥の上咽頭を輪郭で区別する。強調するリンパ組織は軟口蓋より上の上咽頭の天井から後壁の一か所だけ。口の奥にある口蓋扁桃、鼻先の内部、舌の付け根は強調しない。
+10. 奈良時代の架空の田地で、水路を整え新しく耕した区画を同じ農家の大人と子が手入れする場面を描く。開墾前の草地と開墾後の田を土の色と畦で区別し、割当てを受ける場面や史料の文面は描かない。
+11. 江戸時代の架空の大名方から幕府の蔵へ米俵を納める場面を中央に描く。その横に、江戸の滞在を示す同じ幅の二つの無文字の帯を上下に置き、納米後の帯の着色期間を短く示す。
+12. 江戸時代の架空の町内で、普段の町の支出の節約分から取り分けた銭を共同の木箱に積み立て、飢饉のときは同じ木箱の資金で買った米を困窮する町人へ配る。上下二場面で共通の木箱を同じ外観で描く。
+13. 江戸時代の架空の学者が、古い日本の和歌集や古典を模した冊子を二冊机に開き、記述を互いに指し示しながら読み比べる静かな学習風景。冊子は和綴じの冊子形で本文は判読できない。肖像や特定の古書の複製を描かない。
+14. 北宋の架空の農村で、植付け前に種籾の入った小さな袋のそばで役所の係が農民へ銭を渡す場面と、収穫後に同じ農民が稲束を背に係へ返済する場面を左右に描く。顔は無名の人物とし、銭の枚数や利率を文字で示さない。
+15. 同じ低い始点と同じ高い終点を結ぶ、勾配の異なる二本の斜面に、同じ形の球を一つずつ置く。終点には同じ水平の高さ線を引き、重力の矢印は二つの球とも鉛直下向き。横方向の力の矢印は描かない。
+16. 膵臓の外形図のわきに、臓器内の小さな細胞の島とその周りの毛細血管だけを拡大する。島の細胞から出た小さなホルモンの粒がすぐ横の毛細血管の中に入る向きの矢印を一つだけ描く。
+",data/batches/recovery-20261230-19f9941e-04/crop-evidence.json,AI生成イラスト
+39709,ぶんしけっしょう,分子結晶,分子が分子間力によって規則正しく並んでできた結晶。,recovery-20261230-19f9941e-04-word-39709.png,同じ二原子分子を８組だけ、奥行き２段、高さ２段、横２列の模型に並べる。各組に球２個と組内の結合棒１本。隣の分子までの間隔を組の内部より広くし、組同士を結合棒でつながない。,sheets/recovery-20261230-19f9941e-04.png,4,2026-12-30,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+1. 野球の試合で、打者の打った白球が野手の間に落ち、仲間の走者が先に本塁を踏んで生還する瞬間を、全国共通の無地ユニフォームとグラウンドで示す。
+2. 直径の等しい二つの電子雲が少し重なり、重なった部分の内側に共有電子を小点でちょうど二つ置く。原子核は各円の中心に一つずつ別の形で描き、共有電子と混同しない。共有領域外に電子を描かない。
+3. 正八面体の一例。中央の粒子に、上下の二球と赤道面の四球が接続する。奥の球も見える斜めの視点。直接つながる周囲の球は計六個、棒は中心から六本だけを数えられるように描く。
+4. 同じ二原子分子を８組だけ、奥行き２段、高さ２段、横２列の模型に並べる。各組に球２個と組内の結合棒１本。隣の分子までの間隔を組の内部より広くし、組同士を結合棒でつながない。
+5. ダイヤモンドを一つと、その内部を拡大した炭素だけの立体模型を描く。中央の炭素１個から正四面体方向に伸びる結合棒を４本だけ描き、その四つの先の炭素からさらに外へ結合が続く。孤立した分子や平面の格子は描かない。
+6. 金属陽イオンを表す同じ大きさ・同色の球を奥行きのある規則的な格子に並べる。球より十分小さい別色の自由電子の点を球間の空間に散らし、特定の２球に帰属させない。球間に結合棒を入れない。
+7. 中央の炭素から伸びる結合を必ず４本。平面の通常線を２本、手前に出る太いくさびを１本、奥へ向かう細い破線のくさびを１本。各線の端に他と形も違う置換基の模型を一つずつ置き、重複と五本目を出さない。
+8. 腎臓の一部を拡大した教材断面。原尿を通す尿細管と周囲の毛細血管を離して並べ、水とブドウ糖を示す小粒だけを細管の壁から組織を経て血管へ向かう短い矢印で示す。管は互いに接続させず、血管から細管への矢印を入れない。
+9. 人の頭の正中矢状断。鼻腔、軟口蓋、それらの奥の上咽頭を輪郭で区別する。強調するリンパ組織は軟口蓋より上の上咽頭の天井から後壁の一か所だけ。口の奥にある口蓋扁桃、鼻先の内部、舌の付け根は強調しない。
+10. 奈良時代の架空の田地で、水路を整え新しく耕した区画を同じ農家の大人と子が手入れする場面を描く。開墾前の草地と開墾後の田を土の色と畦で区別し、割当てを受ける場面や史料の文面は描かない。
+11. 江戸時代の架空の大名方から幕府の蔵へ米俵を納める場面を中央に描く。その横に、江戸の滞在を示す同じ幅の二つの無文字の帯を上下に置き、納米後の帯の着色期間を短く示す。
+12. 江戸時代の架空の町内で、普段の町の支出の節約分から取り分けた銭を共同の木箱に積み立て、飢饉のときは同じ木箱の資金で買った米を困窮する町人へ配る。上下二場面で共通の木箱を同じ外観で描く。
+13. 江戸時代の架空の学者が、古い日本の和歌集や古典を模した冊子を二冊机に開き、記述を互いに指し示しながら読み比べる静かな学習風景。冊子は和綴じの冊子形で本文は判読できない。肖像や特定の古書の複製を描かない。
+14. 北宋の架空の農村で、植付け前に種籾の入った小さな袋のそばで役所の係が農民へ銭を渡す場面と、収穫後に同じ農民が稲束を背に係へ返済する場面を左右に描く。顔は無名の人物とし、銭の枚数や利率を文字で示さない。
+15. 同じ低い始点と同じ高い終点を結ぶ、勾配の異なる二本の斜面に、同じ形の球を一つずつ置く。終点には同じ水平の高さ線を引き、重力の矢印は二つの球とも鉛直下向き。横方向の力の矢印は描かない。
+16. 膵臓の外形図のわきに、臓器内の小さな細胞の島とその周りの毛細血管だけを拡大する。島の細胞から出た小さなホルモンの粒がすぐ横の毛細血管の中に入る向きの矢印を一つだけ描く。
+",data/batches/recovery-20261230-19f9941e-04/crop-evidence.json,AI生成イラスト
+39710,きょうゆうけつごうのけっしょう,共有結合の結晶,多数の原子が共有結合でつながってできた結晶。ダイヤモンドなどがある。,recovery-20261230-19f9941e-04-word-39710.png,ダイヤモンドを一つと、その内部を拡大した炭素だけの立体模型を描く。中央の炭素１個から正四面体方向に伸びる結合棒を４本だけ描き、その四つの先の炭素からさらに外へ結合が続く。孤立した分子や平面の格子は描かない。,sheets/recovery-20261230-19f9941e-04.png,5,2026-12-30,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+1. 野球の試合で、打者の打った白球が野手の間に落ち、仲間の走者が先に本塁を踏んで生還する瞬間を、全国共通の無地ユニフォームとグラウンドで示す。
+2. 直径の等しい二つの電子雲が少し重なり、重なった部分の内側に共有電子を小点でちょうど二つ置く。原子核は各円の中心に一つずつ別の形で描き、共有電子と混同しない。共有領域外に電子を描かない。
+3. 正八面体の一例。中央の粒子に、上下の二球と赤道面の四球が接続する。奥の球も見える斜めの視点。直接つながる周囲の球は計六個、棒は中心から六本だけを数えられるように描く。
+4. 同じ二原子分子を８組だけ、奥行き２段、高さ２段、横２列の模型に並べる。各組に球２個と組内の結合棒１本。隣の分子までの間隔を組の内部より広くし、組同士を結合棒でつながない。
+5. ダイヤモンドを一つと、その内部を拡大した炭素だけの立体模型を描く。中央の炭素１個から正四面体方向に伸びる結合棒を４本だけ描き、その四つの先の炭素からさらに外へ結合が続く。孤立した分子や平面の格子は描かない。
+6. 金属陽イオンを表す同じ大きさ・同色の球を奥行きのある規則的な格子に並べる。球より十分小さい別色の自由電子の点を球間の空間に散らし、特定の２球に帰属させない。球間に結合棒を入れない。
+7. 中央の炭素から伸びる結合を必ず４本。平面の通常線を２本、手前に出る太いくさびを１本、奥へ向かう細い破線のくさびを１本。各線の端に他と形も違う置換基の模型を一つずつ置き、重複と五本目を出さない。
+8. 腎臓の一部を拡大した教材断面。原尿を通す尿細管と周囲の毛細血管を離して並べ、水とブドウ糖を示す小粒だけを細管の壁から組織を経て血管へ向かう短い矢印で示す。管は互いに接続させず、血管から細管への矢印を入れない。
+9. 人の頭の正中矢状断。鼻腔、軟口蓋、それらの奥の上咽頭を輪郭で区別する。強調するリンパ組織は軟口蓋より上の上咽頭の天井から後壁の一か所だけ。口の奥にある口蓋扁桃、鼻先の内部、舌の付け根は強調しない。
+10. 奈良時代の架空の田地で、水路を整え新しく耕した区画を同じ農家の大人と子が手入れする場面を描く。開墾前の草地と開墾後の田を土の色と畦で区別し、割当てを受ける場面や史料の文面は描かない。
+11. 江戸時代の架空の大名方から幕府の蔵へ米俵を納める場面を中央に描く。その横に、江戸の滞在を示す同じ幅の二つの無文字の帯を上下に置き、納米後の帯の着色期間を短く示す。
+12. 江戸時代の架空の町内で、普段の町の支出の節約分から取り分けた銭を共同の木箱に積み立て、飢饉のときは同じ木箱の資金で買った米を困窮する町人へ配る。上下二場面で共通の木箱を同じ外観で描く。
+13. 江戸時代の架空の学者が、古い日本の和歌集や古典を模した冊子を二冊机に開き、記述を互いに指し示しながら読み比べる静かな学習風景。冊子は和綴じの冊子形で本文は判読できない。肖像や特定の古書の複製を描かない。
+14. 北宋の架空の農村で、植付け前に種籾の入った小さな袋のそばで役所の係が農民へ銭を渡す場面と、収穫後に同じ農民が稲束を背に係へ返済する場面を左右に描く。顔は無名の人物とし、銭の枚数や利率を文字で示さない。
+15. 同じ低い始点と同じ高い終点を結ぶ、勾配の異なる二本の斜面に、同じ形の球を一つずつ置く。終点には同じ水平の高さ線を引き、重力の矢印は二つの球とも鉛直下向き。横方向の力の矢印は描かない。
+16. 膵臓の外形図のわきに、臓器内の小さな細胞の島とその周りの毛細血管だけを拡大する。島の細胞から出た小さなホルモンの粒がすぐ横の毛細血管の中に入る向きの矢印を一つだけ描く。
+",data/batches/recovery-20261230-19f9941e-04/crop-evidence.json,AI生成イラスト
+39711,きんぞくけっしょう,金属結晶,金属原子に由来する陽イオンと自由電子の間の金属結合でできた結晶。,recovery-20261230-19f9941e-04-word-39711.png,金属陽イオンを表す同じ大きさ・同色の球を奥行きのある規則的な格子に並べる。球より十分小さい別色の自由電子の点を球間の空間に散らし、特定の２球に帰属させない。球間に結合棒を入れない。,sheets/recovery-20261230-19f9941e-04.png,6,2026-12-30,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+1. 野球の試合で、打者の打った白球が野手の間に落ち、仲間の走者が先に本塁を踏んで生還する瞬間を、全国共通の無地ユニフォームとグラウンドで示す。
+2. 直径の等しい二つの電子雲が少し重なり、重なった部分の内側に共有電子を小点でちょうど二つ置く。原子核は各円の中心に一つずつ別の形で描き、共有電子と混同しない。共有領域外に電子を描かない。
+3. 正八面体の一例。中央の粒子に、上下の二球と赤道面の四球が接続する。奥の球も見える斜めの視点。直接つながる周囲の球は計六個、棒は中心から六本だけを数えられるように描く。
+4. 同じ二原子分子を８組だけ、奥行き２段、高さ２段、横２列の模型に並べる。各組に球２個と組内の結合棒１本。隣の分子までの間隔を組の内部より広くし、組同士を結合棒でつながない。
+5. ダイヤモンドを一つと、その内部を拡大した炭素だけの立体模型を描く。中央の炭素１個から正四面体方向に伸びる結合棒を４本だけ描き、その四つの先の炭素からさらに外へ結合が続く。孤立した分子や平面の格子は描かない。
+6. 金属陽イオンを表す同じ大きさ・同色の球を奥行きのある規則的な格子に並べる。球より十分小さい別色の自由電子の点を球間の空間に散らし、特定の２球に帰属させない。球間に結合棒を入れない。
+7. 中央の炭素から伸びる結合を必ず４本。平面の通常線を２本、手前に出る太いくさびを１本、奥へ向かう細い破線のくさびを１本。各線の端に他と形も違う置換基の模型を一つずつ置き、重複と五本目を出さない。
+8. 腎臓の一部を拡大した教材断面。原尿を通す尿細管と周囲の毛細血管を離して並べ、水とブドウ糖を示す小粒だけを細管の壁から組織を経て血管へ向かう短い矢印で示す。管は互いに接続させず、血管から細管への矢印を入れない。
+9. 人の頭の正中矢状断。鼻腔、軟口蓋、それらの奥の上咽頭を輪郭で区別する。強調するリンパ組織は軟口蓋より上の上咽頭の天井から後壁の一か所だけ。口の奥にある口蓋扁桃、鼻先の内部、舌の付け根は強調しない。
+10. 奈良時代の架空の田地で、水路を整え新しく耕した区画を同じ農家の大人と子が手入れする場面を描く。開墾前の草地と開墾後の田を土の色と畦で区別し、割当てを受ける場面や史料の文面は描かない。
+11. 江戸時代の架空の大名方から幕府の蔵へ米俵を納める場面を中央に描く。その横に、江戸の滞在を示す同じ幅の二つの無文字の帯を上下に置き、納米後の帯の着色期間を短く示す。
+12. 江戸時代の架空の町内で、普段の町の支出の節約分から取り分けた銭を共同の木箱に積み立て、飢饉のときは同じ木箱の資金で買った米を困窮する町人へ配る。上下二場面で共通の木箱を同じ外観で描く。
+13. 江戸時代の架空の学者が、古い日本の和歌集や古典を模した冊子を二冊机に開き、記述を互いに指し示しながら読み比べる静かな学習風景。冊子は和綴じの冊子形で本文は判読できない。肖像や特定の古書の複製を描かない。
+14. 北宋の架空の農村で、植付け前に種籾の入った小さな袋のそばで役所の係が農民へ銭を渡す場面と、収穫後に同じ農民が稲束を背に係へ返済する場面を左右に描く。顔は無名の人物とし、銭の枚数や利率を文字で示さない。
+15. 同じ低い始点と同じ高い終点を結ぶ、勾配の異なる二本の斜面に、同じ形の球を一つずつ置く。終点には同じ水平の高さ線を引き、重力の矢印は二つの球とも鉛直下向き。横方向の力の矢印は描かない。
+16. 膵臓の外形図のわきに、臓器内の小さな細胞の島とその周りの毛細血管だけを拡大する。島の細胞から出た小さなホルモンの粒がすぐ横の毛細血管の中に入る向きの矢印を一つだけ描く。
+",data/batches/recovery-20261230-19f9941e-04/crop-evidence.json,AI生成イラスト
+39741,ふせいたんそげんし,不斉炭素原子,四つの異なる原子または原子団が結合している炭素原子。,recovery-20261230-19f9941e-04-word-39741.png,中央の炭素から伸びる結合を必ず４本。平面の通常線を２本、手前に出る太いくさびを１本、奥へ向かう細い破線のくさびを１本。各線の端に他と形も違う置換基の模型を一つずつ置き、重複と五本目を出さない。,sheets/recovery-20261230-19f9941e-04.png,7,2026-12-30,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+1. 野球の試合で、打者の打った白球が野手の間に落ち、仲間の走者が先に本塁を踏んで生還する瞬間を、全国共通の無地ユニフォームとグラウンドで示す。
+2. 直径の等しい二つの電子雲が少し重なり、重なった部分の内側に共有電子を小点でちょうど二つ置く。原子核は各円の中心に一つずつ別の形で描き、共有電子と混同しない。共有領域外に電子を描かない。
+3. 正八面体の一例。中央の粒子に、上下の二球と赤道面の四球が接続する。奥の球も見える斜めの視点。直接つながる周囲の球は計六個、棒は中心から六本だけを数えられるように描く。
+4. 同じ二原子分子を８組だけ、奥行き２段、高さ２段、横２列の模型に並べる。各組に球２個と組内の結合棒１本。隣の分子までの間隔を組の内部より広くし、組同士を結合棒でつながない。
+5. ダイヤモンドを一つと、その内部を拡大した炭素だけの立体模型を描く。中央の炭素１個から正四面体方向に伸びる結合棒を４本だけ描き、その四つの先の炭素からさらに外へ結合が続く。孤立した分子や平面の格子は描かない。
+6. 金属陽イオンを表す同じ大きさ・同色の球を奥行きのある規則的な格子に並べる。球より十分小さい別色の自由電子の点を球間の空間に散らし、特定の２球に帰属させない。球間に結合棒を入れない。
+7. 中央の炭素から伸びる結合を必ず４本。平面の通常線を２本、手前に出る太いくさびを１本、奥へ向かう細い破線のくさびを１本。各線の端に他と形も違う置換基の模型を一つずつ置き、重複と五本目を出さない。
+8. 腎臓の一部を拡大した教材断面。原尿を通す尿細管と周囲の毛細血管を離して並べ、水とブドウ糖を示す小粒だけを細管の壁から組織を経て血管へ向かう短い矢印で示す。管は互いに接続させず、血管から細管への矢印を入れない。
+9. 人の頭の正中矢状断。鼻腔、軟口蓋、それらの奥の上咽頭を輪郭で区別する。強調するリンパ組織は軟口蓋より上の上咽頭の天井から後壁の一か所だけ。口の奥にある口蓋扁桃、鼻先の内部、舌の付け根は強調しない。
+10. 奈良時代の架空の田地で、水路を整え新しく耕した区画を同じ農家の大人と子が手入れする場面を描く。開墾前の草地と開墾後の田を土の色と畦で区別し、割当てを受ける場面や史料の文面は描かない。
+11. 江戸時代の架空の大名方から幕府の蔵へ米俵を納める場面を中央に描く。その横に、江戸の滞在を示す同じ幅の二つの無文字の帯を上下に置き、納米後の帯の着色期間を短く示す。
+12. 江戸時代の架空の町内で、普段の町の支出の節約分から取り分けた銭を共同の木箱に積み立て、飢饉のときは同じ木箱の資金で買った米を困窮する町人へ配る。上下二場面で共通の木箱を同じ外観で描く。
+13. 江戸時代の架空の学者が、古い日本の和歌集や古典を模した冊子を二冊机に開き、記述を互いに指し示しながら読み比べる静かな学習風景。冊子は和綴じの冊子形で本文は判読できない。肖像や特定の古書の複製を描かない。
+14. 北宋の架空の農村で、植付け前に種籾の入った小さな袋のそばで役所の係が農民へ銭を渡す場面と、収穫後に同じ農民が稲束を背に係へ返済する場面を左右に描く。顔は無名の人物とし、銭の枚数や利率を文字で示さない。
+15. 同じ低い始点と同じ高い終点を結ぶ、勾配の異なる二本の斜面に、同じ形の球を一つずつ置く。終点には同じ水平の高さ線を引き、重力の矢印は二つの球とも鉛直下向き。横方向の力の矢印は描かない。
+16. 膵臓の外形図のわきに、臓器内の小さな細胞の島とその周りの毛細血管だけを拡大する。島の細胞から出た小さなホルモンの粒がすぐ横の毛細血管の中に入る向きの矢印を一つだけ描く。
+",data/batches/recovery-20261230-19f9941e-04/crop-evidence.json,AI生成イラスト
+39807,さいきゅうしゅう,再吸収,腎臓で、原尿中の水やグルコースなどを血液側に取り戻すこと。,recovery-20261230-19f9941e-04-word-39807.png,腎臓の一部を拡大した教材断面。原尿を通す尿細管と周囲の毛細血管を離して並べ、水とブドウ糖を示す小粒だけを細管の壁から組織を経て血管へ向かう短い矢印で示す。管は互いに接続させず、血管から細管への矢印を入れない。,sheets/recovery-20261230-19f9941e-04.png,8,2026-12-30,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+1. 野球の試合で、打者の打った白球が野手の間に落ち、仲間の走者が先に本塁を踏んで生還する瞬間を、全国共通の無地ユニフォームとグラウンドで示す。
+2. 直径の等しい二つの電子雲が少し重なり、重なった部分の内側に共有電子を小点でちょうど二つ置く。原子核は各円の中心に一つずつ別の形で描き、共有電子と混同しない。共有領域外に電子を描かない。
+3. 正八面体の一例。中央の粒子に、上下の二球と赤道面の四球が接続する。奥の球も見える斜めの視点。直接つながる周囲の球は計六個、棒は中心から六本だけを数えられるように描く。
+4. 同じ二原子分子を８組だけ、奥行き２段、高さ２段、横２列の模型に並べる。各組に球２個と組内の結合棒１本。隣の分子までの間隔を組の内部より広くし、組同士を結合棒でつながない。
+5. ダイヤモンドを一つと、その内部を拡大した炭素だけの立体模型を描く。中央の炭素１個から正四面体方向に伸びる結合棒を４本だけ描き、その四つの先の炭素からさらに外へ結合が続く。孤立した分子や平面の格子は描かない。
+6. 金属陽イオンを表す同じ大きさ・同色の球を奥行きのある規則的な格子に並べる。球より十分小さい別色の自由電子の点を球間の空間に散らし、特定の２球に帰属させない。球間に結合棒を入れない。
+7. 中央の炭素から伸びる結合を必ず４本。平面の通常線を２本、手前に出る太いくさびを１本、奥へ向かう細い破線のくさびを１本。各線の端に他と形も違う置換基の模型を一つずつ置き、重複と五本目を出さない。
+8. 腎臓の一部を拡大した教材断面。原尿を通す尿細管と周囲の毛細血管を離して並べ、水とブドウ糖を示す小粒だけを細管の壁から組織を経て血管へ向かう短い矢印で示す。管は互いに接続させず、血管から細管への矢印を入れない。
+9. 人の頭の正中矢状断。鼻腔、軟口蓋、それらの奥の上咽頭を輪郭で区別する。強調するリンパ組織は軟口蓋より上の上咽頭の天井から後壁の一か所だけ。口の奥にある口蓋扁桃、鼻先の内部、舌の付け根は強調しない。
+10. 奈良時代の架空の田地で、水路を整え新しく耕した区画を同じ農家の大人と子が手入れする場面を描く。開墾前の草地と開墾後の田を土の色と畦で区別し、割当てを受ける場面や史料の文面は描かない。
+11. 江戸時代の架空の大名方から幕府の蔵へ米俵を納める場面を中央に描く。その横に、江戸の滞在を示す同じ幅の二つの無文字の帯を上下に置き、納米後の帯の着色期間を短く示す。
+12. 江戸時代の架空の町内で、普段の町の支出の節約分から取り分けた銭を共同の木箱に積み立て、飢饉のときは同じ木箱の資金で買った米を困窮する町人へ配る。上下二場面で共通の木箱を同じ外観で描く。
+13. 江戸時代の架空の学者が、古い日本の和歌集や古典を模した冊子を二冊机に開き、記述を互いに指し示しながら読み比べる静かな学習風景。冊子は和綴じの冊子形で本文は判読できない。肖像や特定の古書の複製を描かない。
+14. 北宋の架空の農村で、植付け前に種籾の入った小さな袋のそばで役所の係が農民へ銭を渡す場面と、収穫後に同じ農民が稲束を背に係へ返済する場面を左右に描く。顔は無名の人物とし、銭の枚数や利率を文字で示さない。
+15. 同じ低い始点と同じ高い終点を結ぶ、勾配の異なる二本の斜面に、同じ形の球を一つずつ置く。終点には同じ水平の高さ線を引き、重力の矢印は二つの球とも鉛直下向き。横方向の力の矢印は描かない。
+16. 膵臓の外形図のわきに、臓器内の小さな細胞の島とその周りの毛細血管だけを拡大する。島の細胞から出た小さなホルモンの粒がすぐ横の毛細血管の中に入る向きの矢印を一つだけ描く。
+",data/batches/recovery-20261230-19f9941e-04/crop-evidence.json,AI生成イラスト
+79556,あでのいど,アデノイド,口蓋垂の後ろの咽喉にあるリンパ組織の塊（鼻咽頭の壁の後部とてっぺん）。,recovery-20261230-19f9941e-04-word-79556.png,人の頭の正中矢状断。鼻腔、軟口蓋、それらの奥の上咽頭を輪郭で区別する。強調するリンパ組織は軟口蓋より上の上咽頭の天井から後壁の一か所だけ。口の奥にある口蓋扁桃、鼻先の内部、舌の付け根は強調しない。,sheets/recovery-20261230-19f9941e-04.png,9,2026-12-30,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+1. 野球の試合で、打者の打った白球が野手の間に落ち、仲間の走者が先に本塁を踏んで生還する瞬間を、全国共通の無地ユニフォームとグラウンドで示す。
+2. 直径の等しい二つの電子雲が少し重なり、重なった部分の内側に共有電子を小点でちょうど二つ置く。原子核は各円の中心に一つずつ別の形で描き、共有電子と混同しない。共有領域外に電子を描かない。
+3. 正八面体の一例。中央の粒子に、上下の二球と赤道面の四球が接続する。奥の球も見える斜めの視点。直接つながる周囲の球は計六個、棒は中心から六本だけを数えられるように描く。
+4. 同じ二原子分子を８組だけ、奥行き２段、高さ２段、横２列の模型に並べる。各組に球２個と組内の結合棒１本。隣の分子までの間隔を組の内部より広くし、組同士を結合棒でつながない。
+5. ダイヤモンドを一つと、その内部を拡大した炭素だけの立体模型を描く。中央の炭素１個から正四面体方向に伸びる結合棒を４本だけ描き、その四つの先の炭素からさらに外へ結合が続く。孤立した分子や平面の格子は描かない。
+6. 金属陽イオンを表す同じ大きさ・同色の球を奥行きのある規則的な格子に並べる。球より十分小さい別色の自由電子の点を球間の空間に散らし、特定の２球に帰属させない。球間に結合棒を入れない。
+7. 中央の炭素から伸びる結合を必ず４本。平面の通常線を２本、手前に出る太いくさびを１本、奥へ向かう細い破線のくさびを１本。各線の端に他と形も違う置換基の模型を一つずつ置き、重複と五本目を出さない。
+8. 腎臓の一部を拡大した教材断面。原尿を通す尿細管と周囲の毛細血管を離して並べ、水とブドウ糖を示す小粒だけを細管の壁から組織を経て血管へ向かう短い矢印で示す。管は互いに接続させず、血管から細管への矢印を入れない。
+9. 人の頭の正中矢状断。鼻腔、軟口蓋、それらの奥の上咽頭を輪郭で区別する。強調するリンパ組織は軟口蓋より上の上咽頭の天井から後壁の一か所だけ。口の奥にある口蓋扁桃、鼻先の内部、舌の付け根は強調しない。
+10. 奈良時代の架空の田地で、水路を整え新しく耕した区画を同じ農家の大人と子が手入れする場面を描く。開墾前の草地と開墾後の田を土の色と畦で区別し、割当てを受ける場面や史料の文面は描かない。
+11. 江戸時代の架空の大名方から幕府の蔵へ米俵を納める場面を中央に描く。その横に、江戸の滞在を示す同じ幅の二つの無文字の帯を上下に置き、納米後の帯の着色期間を短く示す。
+12. 江戸時代の架空の町内で、普段の町の支出の節約分から取り分けた銭を共同の木箱に積み立て、飢饉のときは同じ木箱の資金で買った米を困窮する町人へ配る。上下二場面で共通の木箱を同じ外観で描く。
+13. 江戸時代の架空の学者が、古い日本の和歌集や古典を模した冊子を二冊机に開き、記述を互いに指し示しながら読み比べる静かな学習風景。冊子は和綴じの冊子形で本文は判読できない。肖像や特定の古書の複製を描かない。
+14. 北宋の架空の農村で、植付け前に種籾の入った小さな袋のそばで役所の係が農民へ銭を渡す場面と、収穫後に同じ農民が稲束を背に係へ返済する場面を左右に描く。顔は無名の人物とし、銭の枚数や利率を文字で示さない。
+15. 同じ低い始点と同じ高い終点を結ぶ、勾配の異なる二本の斜面に、同じ形の球を一つずつ置く。終点には同じ水平の高さ線を引き、重力の矢印は二つの球とも鉛直下向き。横方向の力の矢印は描かない。
+16. 膵臓の外形図のわきに、臓器内の小さな細胞の島とその周りの毛細血管だけを拡大する。島の細胞から出た小さなホルモンの粒がすぐ横の毛細血管の中に入る向きの矢印を一つだけ描く。
+",data/batches/recovery-20261230-19f9941e-04/crop-evidence.json,AI生成イラスト
+17711,こんでんえいねんしざいほう,墾田永年私財法,743年に出され新しく開いた田の永久私有を認めた法。,recovery-20261230-19f9941e-04-word-17711.png,奈良時代の架空の田地で、水路を整え新しく耕した区画を同じ農家の大人と子が手入れする場面を描く。開墾前の草地と開墾後の田を土の色と畦で区別し、割当てを受ける場面や史料の文面は描かない。,sheets/recovery-20261230-19f9941e-04.png,10,2026-12-30,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+1. 野球の試合で、打者の打った白球が野手の間に落ち、仲間の走者が先に本塁を踏んで生還する瞬間を、全国共通の無地ユニフォームとグラウンドで示す。
+2. 直径の等しい二つの電子雲が少し重なり、重なった部分の内側に共有電子を小点でちょうど二つ置く。原子核は各円の中心に一つずつ別の形で描き、共有電子と混同しない。共有領域外に電子を描かない。
+3. 正八面体の一例。中央の粒子に、上下の二球と赤道面の四球が接続する。奥の球も見える斜めの視点。直接つながる周囲の球は計六個、棒は中心から六本だけを数えられるように描く。
+4. 同じ二原子分子を８組だけ、奥行き２段、高さ２段、横２列の模型に並べる。各組に球２個と組内の結合棒１本。隣の分子までの間隔を組の内部より広くし、組同士を結合棒でつながない。
+5. ダイヤモンドを一つと、その内部を拡大した炭素だけの立体模型を描く。中央の炭素１個から正四面体方向に伸びる結合棒を４本だけ描き、その四つの先の炭素からさらに外へ結合が続く。孤立した分子や平面の格子は描かない。
+6. 金属陽イオンを表す同じ大きさ・同色の球を奥行きのある規則的な格子に並べる。球より十分小さい別色の自由電子の点を球間の空間に散らし、特定の２球に帰属させない。球間に結合棒を入れない。
+7. 中央の炭素から伸びる結合を必ず４本。平面の通常線を２本、手前に出る太いくさびを１本、奥へ向かう細い破線のくさびを１本。各線の端に他と形も違う置換基の模型を一つずつ置き、重複と五本目を出さない。
+8. 腎臓の一部を拡大した教材断面。原尿を通す尿細管と周囲の毛細血管を離して並べ、水とブドウ糖を示す小粒だけを細管の壁から組織を経て血管へ向かう短い矢印で示す。管は互いに接続させず、血管から細管への矢印を入れない。
+9. 人の頭の正中矢状断。鼻腔、軟口蓋、それらの奥の上咽頭を輪郭で区別する。強調するリンパ組織は軟口蓋より上の上咽頭の天井から後壁の一か所だけ。口の奥にある口蓋扁桃、鼻先の内部、舌の付け根は強調しない。
+10. 奈良時代の架空の田地で、水路を整え新しく耕した区画を同じ農家の大人と子が手入れする場面を描く。開墾前の草地と開墾後の田を土の色と畦で区別し、割当てを受ける場面や史料の文面は描かない。
+11. 江戸時代の架空の大名方から幕府の蔵へ米俵を納める場面を中央に描く。その横に、江戸の滞在を示す同じ幅の二つの無文字の帯を上下に置き、納米後の帯の着色期間を短く示す。
+12. 江戸時代の架空の町内で、普段の町の支出の節約分から取り分けた銭を共同の木箱に積み立て、飢饉のときは同じ木箱の資金で買った米を困窮する町人へ配る。上下二場面で共通の木箱を同じ外観で描く。
+13. 江戸時代の架空の学者が、古い日本の和歌集や古典を模した冊子を二冊机に開き、記述を互いに指し示しながら読み比べる静かな学習風景。冊子は和綴じの冊子形で本文は判読できない。肖像や特定の古書の複製を描かない。
+14. 北宋の架空の農村で、植付け前に種籾の入った小さな袋のそばで役所の係が農民へ銭を渡す場面と、収穫後に同じ農民が稲束を背に係へ返済する場面を左右に描く。顔は無名の人物とし、銭の枚数や利率を文字で示さない。
+15. 同じ低い始点と同じ高い終点を結ぶ、勾配の異なる二本の斜面に、同じ形の球を一つずつ置く。終点には同じ水平の高さ線を引き、重力の矢印は二つの球とも鉛直下向き。横方向の力の矢印は描かない。
+16. 膵臓の外形図のわきに、臓器内の小さな細胞の島とその周りの毛細血管だけを拡大する。島の細胞から出た小さなホルモンの粒がすぐ横の毛細血管の中に入る向きの矢印を一つだけ描く。
+",data/batches/recovery-20261230-19f9941e-04/crop-evidence.json,AI生成イラスト
+17926,しちぶつみきん,七分積金,松平定信の改革で江戸の町に積み立てさせた救済用の資金。,recovery-20261230-19f9941e-04-word-17926.png,江戸時代の架空の町内で、普段の町の支出の節約分から取り分けた銭を共同の木箱に積み立て、飢饉のときは同じ木箱の資金で買った米を困窮する町人へ配る。上下二場面で共通の木箱を同じ外観で描く。,sheets/recovery-20261230-19f9941e-04.png,12,2026-12-30,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+1. 野球の試合で、打者の打った白球が野手の間に落ち、仲間の走者が先に本塁を踏んで生還する瞬間を、全国共通の無地ユニフォームとグラウンドで示す。
+2. 直径の等しい二つの電子雲が少し重なり、重なった部分の内側に共有電子を小点でちょうど二つ置く。原子核は各円の中心に一つずつ別の形で描き、共有電子と混同しない。共有領域外に電子を描かない。
+3. 正八面体の一例。中央の粒子に、上下の二球と赤道面の四球が接続する。奥の球も見える斜めの視点。直接つながる周囲の球は計六個、棒は中心から六本だけを数えられるように描く。
+4. 同じ二原子分子を８組だけ、奥行き２段、高さ２段、横２列の模型に並べる。各組に球２個と組内の結合棒１本。隣の分子までの間隔を組の内部より広くし、組同士を結合棒でつながない。
+5. ダイヤモンドを一つと、その内部を拡大した炭素だけの立体模型を描く。中央の炭素１個から正四面体方向に伸びる結合棒を４本だけ描き、その四つの先の炭素からさらに外へ結合が続く。孤立した分子や平面の格子は描かない。
+6. 金属陽イオンを表す同じ大きさ・同色の球を奥行きのある規則的な格子に並べる。球より十分小さい別色の自由電子の点を球間の空間に散らし、特定の２球に帰属させない。球間に結合棒を入れない。
+7. 中央の炭素から伸びる結合を必ず４本。平面の通常線を２本、手前に出る太いくさびを１本、奥へ向かう細い破線のくさびを１本。各線の端に他と形も違う置換基の模型を一つずつ置き、重複と五本目を出さない。
+8. 腎臓の一部を拡大した教材断面。原尿を通す尿細管と周囲の毛細血管を離して並べ、水とブドウ糖を示す小粒だけを細管の壁から組織を経て血管へ向かう短い矢印で示す。管は互いに接続させず、血管から細管への矢印を入れない。
+9. 人の頭の正中矢状断。鼻腔、軟口蓋、それらの奥の上咽頭を輪郭で区別する。強調するリンパ組織は軟口蓋より上の上咽頭の天井から後壁の一か所だけ。口の奥にある口蓋扁桃、鼻先の内部、舌の付け根は強調しない。
+10. 奈良時代の架空の田地で、水路を整え新しく耕した区画を同じ農家の大人と子が手入れする場面を描く。開墾前の草地と開墾後の田を土の色と畦で区別し、割当てを受ける場面や史料の文面は描かない。
+11. 江戸時代の架空の大名方から幕府の蔵へ米俵を納める場面を中央に描く。その横に、江戸の滞在を示す同じ幅の二つの無文字の帯を上下に置き、納米後の帯の着色期間を短く示す。
+12. 江戸時代の架空の町内で、普段の町の支出の節約分から取り分けた銭を共同の木箱に積み立て、飢饉のときは同じ木箱の資金で買った米を困窮する町人へ配る。上下二場面で共通の木箱を同じ外観で描く。
+13. 江戸時代の架空の学者が、古い日本の和歌集や古典を模した冊子を二冊机に開き、記述を互いに指し示しながら読み比べる静かな学習風景。冊子は和綴じの冊子形で本文は判読できない。肖像や特定の古書の複製を描かない。
+14. 北宋の架空の農村で、植付け前に種籾の入った小さな袋のそばで役所の係が農民へ銭を渡す場面と、収穫後に同じ農民が稲束を背に係へ返済する場面を左右に描く。顔は無名の人物とし、銭の枚数や利率を文字で示さない。
+15. 同じ低い始点と同じ高い終点を結ぶ、勾配の異なる二本の斜面に、同じ形の球を一つずつ置く。終点には同じ水平の高さ線を引き、重力の矢印は二つの球とも鉛直下向き。横方向の力の矢印は描かない。
+16. 膵臓の外形図のわきに、臓器内の小さな細胞の島とその周りの毛細血管だけを拡大する。島の細胞から出た小さなホルモンの粒がすぐ横の毛細血管の中に入る向きの矢印を一つだけ描く。
+",data/batches/recovery-20261230-19f9941e-04/crop-evidence.json,AI生成イラスト
+17934,こくがく,国学,日本の古典などを研究して古来の文化や思想を探った学問。,recovery-20261230-19f9941e-04-word-17934.png,江戸時代の架空の学者が、古い日本の和歌集や古典を模した冊子を二冊机に開き、記述を互いに指し示しながら読み比べる静かな学習風景。冊子は和綴じの冊子形で本文は判読できない。肖像や特定の古書の複製を描かない。,sheets/recovery-20261230-19f9941e-04.png,13,2026-12-30,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+1. 野球の試合で、打者の打った白球が野手の間に落ち、仲間の走者が先に本塁を踏んで生還する瞬間を、全国共通の無地ユニフォームとグラウンドで示す。
+2. 直径の等しい二つの電子雲が少し重なり、重なった部分の内側に共有電子を小点でちょうど二つ置く。原子核は各円の中心に一つずつ別の形で描き、共有電子と混同しない。共有領域外に電子を描かない。
+3. 正八面体の一例。中央の粒子に、上下の二球と赤道面の四球が接続する。奥の球も見える斜めの視点。直接つながる周囲の球は計六個、棒は中心から六本だけを数えられるように描く。
+4. 同じ二原子分子を８組だけ、奥行き２段、高さ２段、横２列の模型に並べる。各組に球２個と組内の結合棒１本。隣の分子までの間隔を組の内部より広くし、組同士を結合棒でつながない。
+5. ダイヤモンドを一つと、その内部を拡大した炭素だけの立体模型を描く。中央の炭素１個から正四面体方向に伸びる結合棒を４本だけ描き、その四つの先の炭素からさらに外へ結合が続く。孤立した分子や平面の格子は描かない。
+6. 金属陽イオンを表す同じ大きさ・同色の球を奥行きのある規則的な格子に並べる。球より十分小さい別色の自由電子の点を球間の空間に散らし、特定の２球に帰属させない。球間に結合棒を入れない。
+7. 中央の炭素から伸びる結合を必ず４本。平面の通常線を２本、手前に出る太いくさびを１本、奥へ向かう細い破線のくさびを１本。各線の端に他と形も違う置換基の模型を一つずつ置き、重複と五本目を出さない。
+8. 腎臓の一部を拡大した教材断面。原尿を通す尿細管と周囲の毛細血管を離して並べ、水とブドウ糖を示す小粒だけを細管の壁から組織を経て血管へ向かう短い矢印で示す。管は互いに接続させず、血管から細管への矢印を入れない。
+9. 人の頭の正中矢状断。鼻腔、軟口蓋、それらの奥の上咽頭を輪郭で区別する。強調するリンパ組織は軟口蓋より上の上咽頭の天井から後壁の一か所だけ。口の奥にある口蓋扁桃、鼻先の内部、舌の付け根は強調しない。
+10. 奈良時代の架空の田地で、水路を整え新しく耕した区画を同じ農家の大人と子が手入れする場面を描く。開墾前の草地と開墾後の田を土の色と畦で区別し、割当てを受ける場面や史料の文面は描かない。
+11. 江戸時代の架空の大名方から幕府の蔵へ米俵を納める場面を中央に描く。その横に、江戸の滞在を示す同じ幅の二つの無文字の帯を上下に置き、納米後の帯の着色期間を短く示す。
+12. 江戸時代の架空の町内で、普段の町の支出の節約分から取り分けた銭を共同の木箱に積み立て、飢饉のときは同じ木箱の資金で買った米を困窮する町人へ配る。上下二場面で共通の木箱を同じ外観で描く。
+13. 江戸時代の架空の学者が、古い日本の和歌集や古典を模した冊子を二冊机に開き、記述を互いに指し示しながら読み比べる静かな学習風景。冊子は和綴じの冊子形で本文は判読できない。肖像や特定の古書の複製を描かない。
+14. 北宋の架空の農村で、植付け前に種籾の入った小さな袋のそばで役所の係が農民へ銭を渡す場面と、収穫後に同じ農民が稲束を背に係へ返済する場面を左右に描く。顔は無名の人物とし、銭の枚数や利率を文字で示さない。
+15. 同じ低い始点と同じ高い終点を結ぶ、勾配の異なる二本の斜面に、同じ形の球を一つずつ置く。終点には同じ水平の高さ線を引き、重力の矢印は二つの球とも鉛直下向き。横方向の力の矢印は描かない。
+16. 膵臓の外形図のわきに、臓器内の小さな細胞の島とその周りの毛細血管だけを拡大する。島の細胞から出た小さなホルモンの粒がすぐ横の毛細血管の中に入る向きの矢印を一つだけ描く。
+",data/batches/recovery-20261230-19f9941e-04/crop-evidence.json,AI生成イラスト
+25810,せいびょうほう,青苗法,王安石の新法の一つで農民へ低利で資金などを貸し付けた政策。,recovery-20261230-19f9941e-04-word-25810.png,北宋の架空の農村で、植付け前に種籾の入った小さな袋のそばで役所の係が農民へ銭を渡す場面と、収穫後に同じ農民が稲束を背に係へ返済する場面を左右に描く。顔は無名の人物とし、銭の枚数や利率を文字で示さない。,sheets/recovery-20261230-19f9941e-04.png,14,2026-12-30,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+1. 野球の試合で、打者の打った白球が野手の間に落ち、仲間の走者が先に本塁を踏んで生還する瞬間を、全国共通の無地ユニフォームとグラウンドで示す。
+2. 直径の等しい二つの電子雲が少し重なり、重なった部分の内側に共有電子を小点でちょうど二つ置く。原子核は各円の中心に一つずつ別の形で描き、共有電子と混同しない。共有領域外に電子を描かない。
+3. 正八面体の一例。中央の粒子に、上下の二球と赤道面の四球が接続する。奥の球も見える斜めの視点。直接つながる周囲の球は計六個、棒は中心から六本だけを数えられるように描く。
+4. 同じ二原子分子を８組だけ、奥行き２段、高さ２段、横２列の模型に並べる。各組に球２個と組内の結合棒１本。隣の分子までの間隔を組の内部より広くし、組同士を結合棒でつながない。
+5. ダイヤモンドを一つと、その内部を拡大した炭素だけの立体模型を描く。中央の炭素１個から正四面体方向に伸びる結合棒を４本だけ描き、その四つの先の炭素からさらに外へ結合が続く。孤立した分子や平面の格子は描かない。
+6. 金属陽イオンを表す同じ大きさ・同色の球を奥行きのある規則的な格子に並べる。球より十分小さい別色の自由電子の点を球間の空間に散らし、特定の２球に帰属させない。球間に結合棒を入れない。
+7. 中央の炭素から伸びる結合を必ず４本。平面の通常線を２本、手前に出る太いくさびを１本、奥へ向かう細い破線のくさびを１本。各線の端に他と形も違う置換基の模型を一つずつ置き、重複と五本目を出さない。
+8. 腎臓の一部を拡大した教材断面。原尿を通す尿細管と周囲の毛細血管を離して並べ、水とブドウ糖を示す小粒だけを細管の壁から組織を経て血管へ向かう短い矢印で示す。管は互いに接続させず、血管から細管への矢印を入れない。
+9. 人の頭の正中矢状断。鼻腔、軟口蓋、それらの奥の上咽頭を輪郭で区別する。強調するリンパ組織は軟口蓋より上の上咽頭の天井から後壁の一か所だけ。口の奥にある口蓋扁桃、鼻先の内部、舌の付け根は強調しない。
+10. 奈良時代の架空の田地で、水路を整え新しく耕した区画を同じ農家の大人と子が手入れする場面を描く。開墾前の草地と開墾後の田を土の色と畦で区別し、割当てを受ける場面や史料の文面は描かない。
+11. 江戸時代の架空の大名方から幕府の蔵へ米俵を納める場面を中央に描く。その横に、江戸の滞在を示す同じ幅の二つの無文字の帯を上下に置き、納米後の帯の着色期間を短く示す。
+12. 江戸時代の架空の町内で、普段の町の支出の節約分から取り分けた銭を共同の木箱に積み立て、飢饉のときは同じ木箱の資金で買った米を困窮する町人へ配る。上下二場面で共通の木箱を同じ外観で描く。
+13. 江戸時代の架空の学者が、古い日本の和歌集や古典を模した冊子を二冊机に開き、記述を互いに指し示しながら読み比べる静かな学習風景。冊子は和綴じの冊子形で本文は判読できない。肖像や特定の古書の複製を描かない。
+14. 北宋の架空の農村で、植付け前に種籾の入った小さな袋のそばで役所の係が農民へ銭を渡す場面と、収穫後に同じ農民が稲束を背に係へ返済する場面を左右に描く。顔は無名の人物とし、銭の枚数や利率を文字で示さない。
+15. 同じ低い始点と同じ高い終点を結ぶ、勾配の異なる二本の斜面に、同じ形の球を一つずつ置く。終点には同じ水平の高さ線を引き、重力の矢印は二つの球とも鉛直下向き。横方向の力の矢印は描かない。
+16. 膵臓の外形図のわきに、臓器内の小さな細胞の島とその周りの毛細血管だけを拡大する。島の細胞から出た小さなホルモンの粒がすぐ横の毛細血管の中に入る向きの矢印を一つだけ描く。
+",data/batches/recovery-20261230-19f9941e-04/crop-evidence.json,AI生成イラスト
+38350,すいないぶんぴつ,膵内分泌,膵臓の内部で血液中に直接ホルモンを分泌する機能や組織。,recovery-20261230-19f9941e-04-word-38350.png,膵臓の外形図のわきに、臓器内の小さな細胞の島とその周りの毛細血管だけを拡大する。島の細胞から出た小さなホルモンの粒がすぐ横の毛細血管の中に入る向きの矢印を一つだけ描く。,sheets/recovery-20261230-19f9941e-04.png,16,2026-12-30,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+1. 野球の試合で、打者の打った白球が野手の間に落ち、仲間の走者が先に本塁を踏んで生還する瞬間を、全国共通の無地ユニフォームとグラウンドで示す。
+2. 直径の等しい二つの電子雲が少し重なり、重なった部分の内側に共有電子を小点でちょうど二つ置く。原子核は各円の中心に一つずつ別の形で描き、共有電子と混同しない。共有領域外に電子を描かない。
+3. 正八面体の一例。中央の粒子に、上下の二球と赤道面の四球が接続する。奥の球も見える斜めの視点。直接つながる周囲の球は計六個、棒は中心から六本だけを数えられるように描く。
+4. 同じ二原子分子を８組だけ、奥行き２段、高さ２段、横２列の模型に並べる。各組に球２個と組内の結合棒１本。隣の分子までの間隔を組の内部より広くし、組同士を結合棒でつながない。
+5. ダイヤモンドを一つと、その内部を拡大した炭素だけの立体模型を描く。中央の炭素１個から正四面体方向に伸びる結合棒を４本だけ描き、その四つの先の炭素からさらに外へ結合が続く。孤立した分子や平面の格子は描かない。
+6. 金属陽イオンを表す同じ大きさ・同色の球を奥行きのある規則的な格子に並べる。球より十分小さい別色の自由電子の点を球間の空間に散らし、特定の２球に帰属させない。球間に結合棒を入れない。
+7. 中央の炭素から伸びる結合を必ず４本。平面の通常線を２本、手前に出る太いくさびを１本、奥へ向かう細い破線のくさびを１本。各線の端に他と形も違う置換基の模型を一つずつ置き、重複と五本目を出さない。
+8. 腎臓の一部を拡大した教材断面。原尿を通す尿細管と周囲の毛細血管を離して並べ、水とブドウ糖を示す小粒だけを細管の壁から組織を経て血管へ向かう短い矢印で示す。管は互いに接続させず、血管から細管への矢印を入れない。
+9. 人の頭の正中矢状断。鼻腔、軟口蓋、それらの奥の上咽頭を輪郭で区別する。強調するリンパ組織は軟口蓋より上の上咽頭の天井から後壁の一か所だけ。口の奥にある口蓋扁桃、鼻先の内部、舌の付け根は強調しない。
+10. 奈良時代の架空の田地で、水路を整え新しく耕した区画を同じ農家の大人と子が手入れする場面を描く。開墾前の草地と開墾後の田を土の色と畦で区別し、割当てを受ける場面や史料の文面は描かない。
+11. 江戸時代の架空の大名方から幕府の蔵へ米俵を納める場面を中央に描く。その横に、江戸の滞在を示す同じ幅の二つの無文字の帯を上下に置き、納米後の帯の着色期間を短く示す。
+12. 江戸時代の架空の町内で、普段の町の支出の節約分から取り分けた銭を共同の木箱に積み立て、飢饉のときは同じ木箱の資金で買った米を困窮する町人へ配る。上下二場面で共通の木箱を同じ外観で描く。
+13. 江戸時代の架空の学者が、古い日本の和歌集や古典を模した冊子を二冊机に開き、記述を互いに指し示しながら読み比べる静かな学習風景。冊子は和綴じの冊子形で本文は判読できない。肖像や特定の古書の複製を描かない。
+14. 北宋の架空の農村で、植付け前に種籾の入った小さな袋のそばで役所の係が農民へ銭を渡す場面と、収穫後に同じ農民が稲束を背に係へ返済する場面を左右に描く。顔は無名の人物とし、銭の枚数や利率を文字で示さない。
+15. 同じ低い始点と同じ高い終点を結ぶ、勾配の異なる二本の斜面に、同じ形の球を一つずつ置く。終点には同じ水平の高さ線を引き、重力の矢印は二つの球とも鉛直下向き。横方向の力の矢印は描かない。
+16. 膵臓の外形図のわきに、臓器内の小さな細胞の島とその周りの毛細血管だけを拡大する。島の細胞から出た小さなホルモンの粒がすぐ横の毛細血管の中に入る向きの矢印を一つだけ描く。
+",data/batches/recovery-20261230-19f9941e-04/crop-evidence.json,AI生成イラスト
