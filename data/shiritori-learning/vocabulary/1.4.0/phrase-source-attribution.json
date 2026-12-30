@@ -1,0 +1,4238 @@
+{
+  "formatVersion": "1.0.0",
+  "dictionary": {
+    "revision": "5cff68ce5bbf47e394a64c1fa12fc58da9a3ccc1",
+    "sha256": "8eecdeb7f226fcd99c19cc556668d4e3ac533256e9159a3025838a610c3c00f8"
+  },
+  "sources": {
+    "jmdict": {
+      "label": "JMdict（EDRDG）",
+      "creditLine": "JMdict is used for vocabulary classification, readings and relation references. © James William Breen and the Electronic Dictionary Research and Development Group.",
+      "sourceUrl": "https://www.edrdg.org/jmdict/j_jmdict.html",
+      "termsUrl": "https://www.edrdg.org/edrdg/newlic.html",
+      "licenseId": "CC-BY-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attributionLocations": [
+        "persistent-about-or-sources-screen",
+        "distribution-documentation",
+        "project-or-product-site"
+      ],
+      "attributionOnDedicatedDictionaryScreens": true,
+      "documentationUrl": "https://www.edrdg.org/jmdict/j_jmdict.html",
+      "distributionInstructions": [
+        "Use a persistent About or Sources screen, and acknowledge JMdict on the product site and in distribution documentation.",
+        "Bundle copies of the applicable JMdict documentation and licence terms when the software packaging permits files; keep the official documentation and terms links available.",
+        "When displaying a dedicated JMdict dictionary page on the web, retain the acknowledgement on that page.",
+        "Retain attribution, modification notice and CC BY-SA conditions on distributed JMdict-derived data."
+      ],
+      "modificationNotice": "Selected and combined sense references, classifications, pronunciation checks and relation evidence. JMdict definitions, translations and examples are not included.",
+      "shareAlikeScope": [
+        "jmdict-derived-tag-mappings",
+        "jmdict-derived-relation-mappings",
+        "jmdict-derived-reading-evidence",
+        "jmdict-source-locators"
+      ],
+      "maintainCreditOnRedistribution": true
+    },
+    "reference-only": {
+      "label": "個別辞典・文献の参照",
+      "creditLine": "出典の見出しまたは該当箇所を参照。本文、訳文、用例、画像は転載していない。",
+      "licenseId": null,
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "termsUrl": null,
+      "shareAlikeScope": [],
+      "attributionLocations": [
+        "per-unit-source-link"
+      ],
+      "modificationNotice": "リンクは原資料の転載許諾を示さない。"
+    }
+  },
+  "bySense": {
+    "jmdict:1980910:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1980910:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1980910",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      },
+      {
+        "sourceId": "reference-only",
+        "locator": "https://kotobank.jp/word/気を配る-471906",
+        "role": "reading-and-sense-evidence",
+        "title": "小学館 デジタル大辞泉",
+        "url": "https://kotobank.jp/word/%E6%B0%97%E3%82%92%E9%85%8D%E3%82%8B-471906",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:1329220:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1329220:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1329220",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      },
+      {
+        "sourceId": "reference-only",
+        "locator": "https://kotobank.jp/word/首を傾げる-484719",
+        "role": "reading-and-sense-evidence",
+        "title": "小学館 デジタル大辞泉",
+        "url": "https://kotobank.jp/word/%E9%A6%96%E3%82%92%E5%82%BE%E3%81%92%E3%82%8B-484719",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:2152910:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2152910:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2152910",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1334050:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1334050:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1334050",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1324640:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1324640:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1324640",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "shiritori:study:phrase:000001": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://www.kanjipedia.jp/kotoba/0005487700",
+        "role": "reading-and-sense-evidence",
+        "title": "漢字ペディア",
+        "url": "https://www.kanjipedia.jp/kotoba/0005487700",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:1551520:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1551520:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1551520",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2096390:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2096390:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2096390",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1747070:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1747070:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1747070",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2418790:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2418790:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2418790",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2416830:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2416830:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2416830",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2417780:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2417780:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2417780",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2069580:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2069580:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2069580",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2417070:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2417070:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2417070",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2152710:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2152710:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2152710",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2088230:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2088230:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2088230",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2553380:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2553380:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2553380",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2160250:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2160250:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2160250",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2103200:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2103200:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2103200",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      },
+      {
+        "sourceId": "reference-only",
+        "locator": "https://www.kanjipedia.jp/kotoba/0001414900",
+        "role": "origin",
+        "title": "漢字ペディア",
+        "url": "https://www.kanjipedia.jp/kotoba/0001414900",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:2015880:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2015880:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2015880",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2402770:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2402770:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2402770",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1221590:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1221590:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1221590",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2056660:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2056660:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2056660",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2056630:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2056630:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2056630",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1221740:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1221740:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1221740",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1872140:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1872140:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1872140",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1329250:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1329250:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1329250",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2093080:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2093080:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2093080",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2759410:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2759410:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2759410",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1327220:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1327220:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1327220",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1317190:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1317190:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1317190",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2086710:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2086710:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2086710",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2183030:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2183030:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2183030",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2275540:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2275540:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2275540",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2453230:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2453230:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2453230",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1450720:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1450720:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1450720",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1860380:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1860380:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1860380",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1854840:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1854840:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1854840",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2791610:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2791610:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2791610",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1221620:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1221620:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1221620",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1633050:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1633050:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1633050",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2127660:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2127660:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2127660",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1221850:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1221850:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1221850",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1275760:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1275760:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1275760",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2134550:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2134550:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2134550",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2423680:2": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2423680:2",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2423680",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1420540:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1420540:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1420540",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2125840:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2125840:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2125840",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2603750:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2603750:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2603750",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2400050:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2400050:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2400050",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1895990:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1895990:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1895990",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2117950:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2117950:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2117950",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2117970:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2117970:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2117970",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2068420:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2068420:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2068420",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2066630:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2066630:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2066630",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1845690:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1845690:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1845690",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2028680:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2028680:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2028680",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1486730:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1486730:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1486730",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2028420:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2028420:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2028420",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2786110:2": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2786110:2",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2786110",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2528130:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2528130:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2528130",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1641640:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1641640:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1641640",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2399890:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2399890:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2399890",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2402950:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2402950:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2402950",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1317200:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1317200:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1317200",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1535080:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1535080:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1535080",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "shiritori:study:phrase:000002": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://imidas.jp/idiom/detail/X-05-X-34-2-0013.html",
+        "role": "reading-and-sense-evidence",
+        "title": "イミダス ルーツでなるほど慣用句辞典",
+        "url": "https://imidas.jp/idiom/detail/X-05-X-34-2-0013.html",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:2789690:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2789690:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2789690",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2755550:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2755550:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2755550",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2424390:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2424390:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2424390",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2098490:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2098490:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2098490",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "shiritori:study:phrase:000003": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://kotobank.jp/word/目を見張る-642785",
+        "role": "reading-and-sense-evidence",
+        "title": "小学館 デジタル大辞泉",
+        "url": "https://kotobank.jp/word/%E7%9B%AE%E3%82%92%E8%A6%8B%E5%BC%B5%E3%82%8B-642785",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:2401910:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2401910:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2401910",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2028430:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2028430:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2028430",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2119830:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2119830:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2119830",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1404340:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1404340:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1404340",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1596030:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1596030:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1596030",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2182550:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2182550:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2182550",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1627710:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1627710:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1627710",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1858410:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1858410:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1858410",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2063970:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2063970:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2063970",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2109080:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2109080:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2109080",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2102910:2": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2102910:2",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2102910",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1259050:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1259050:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1259050",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2056670:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2056670:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2056670",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2159180:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2159180:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2159180",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1221720:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1221720:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1221720",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2097260:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2097260:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2097260",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1871830:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1871830:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1871830",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1872200:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1872200:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1872200",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2573190:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2573190:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2573190",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2016320:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2016320:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2016320",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1640180:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1640180:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1640180",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1876650:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1876650:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1876650",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1348240:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1348240:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1348240",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2017050:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2017050:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2017050",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2118320:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2118320:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2118320",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2028410:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2028410:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2028410",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1597510:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1597510:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1597510",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2200440:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2200440:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2200440",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2184570:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2184570:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2184570",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1854560:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1854560:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1854560",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1900730:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1900730:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1900730",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1290070:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1290070:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1290070",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1600060:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1600060:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1600060",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2628280:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2628280:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2628280",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2239210:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2239210:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2239210",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2060860:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2060860:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2060860",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1486790:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1486790:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1486790",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2034310:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2034310:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2034310",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1902290:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1902290:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1902290",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2247100:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2247100:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2247100",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2079440:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2079440:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2079440",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2145230:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2145230:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2145230",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1165720:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1165720:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1165720",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2861571:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2861571:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2861571",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2211580:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2211580:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2211580",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2024480:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2024480:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2024480",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2259680:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2259680:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2259680",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2143090:2": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2143090:2",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2143090",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2625640:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2625640:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2625640",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1535180:2": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1535180:2",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1535180",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1485780:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1485780:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1485780",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2833899:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2833899:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2833899",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2140180:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2140180:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2140180",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2630650:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2630650:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2630650",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2093290:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2093290:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2093290",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "shiritori:study:phrase:000004": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://kotobank.jp/word/耳に胼胝ができる-639627",
+        "role": "reading-and-sense-evidence",
+        "title": "小学館 デジタル大辞泉",
+        "url": "https://kotobank.jp/word/%E8%80%B3%E3%81%AB%E8%83%BC%E8%83%9D%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B-639627",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:1586280:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1586280:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1586280",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "shiritori:study:phrase:000005": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://kotobank.jp/word/大船に乗る-218452",
+        "role": "reading-and-sense-evidence",
+        "title": "精選版 日本国語大辞典",
+        "url": "https://kotobank.jp/word/%E5%A4%A7%E8%88%B9%E3%81%AB%E4%B9%97%E3%82%8B-218452",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:2102010:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2102010:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2102010",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "shiritori:study:phrase:000006": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://kotobank.jp/word/痛くも痒くもない-432859",
+        "role": "reading-and-sense-evidence",
+        "title": "小学館 デジタル大辞泉",
+        "url": "https://kotobank.jp/word/%E7%97%9B%E3%81%8F%E3%82%82%E7%97%92%E3%81%8F%E3%82%82%E3%81%AA%E3%81%84-432859",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:1163610:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1163610:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1163610",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1167010:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1167010:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1167010",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1167000:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1167000:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1167000",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1727900:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1727900:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1727900",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1166190:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1166190:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1166190",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1164870:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1164870:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1164870",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1300130:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1300130:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1300130",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2031760:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2031760:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2031760",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1218460:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1218460:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1218460",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1219430:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1219430:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1219430",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1793810:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1793810:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1793810",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1152160:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1152160:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1152160",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1156510:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1156510:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1156510",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1519420:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1519420:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1519420",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2054520:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2054520:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2054520",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1488420:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1488420:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1488420",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1318770:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1318770:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1318770",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2122880:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2122880:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2122880",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2839755:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2839755:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2839755",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1896010:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1896010:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1896010",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1486770:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1486770:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1486770",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2843740:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2843740:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2843740",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1193670:2": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1193670:2",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1193670",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1906270:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1906270:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1906270",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2402600:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2402600:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2402600",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1735670:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1735670:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1735670",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2089790:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2089790:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2089790",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "shiritori:study:phrase:000007": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://kotobank.jp/word/草の根を分けて捜す-483117",
+        "role": "reading-and-sense-evidence",
+        "title": "精選版 日本国語大辞典",
+        "url": "https://kotobank.jp/word/%E8%8D%89%E3%81%AE%E6%A0%B9%E3%82%92%E5%88%86%E3%81%91%E3%81%A6%E6%8D%9C%E3%81%99-483117",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:2140200:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2140200:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2140200",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "shiritori:study:phrase:000008": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://www.kanjipedia.jp/kotoba/0003936000",
+        "role": "reading-and-sense-evidence",
+        "title": "漢字ペディア",
+        "url": "https://www.kanjipedia.jp/kotoba/0003936000",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:2760050:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2760050:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2760050",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1267530:2": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1267530:2",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1267530",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1856360:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1856360:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1856360",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2102900:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2102900:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2102900",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1164850:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1164850:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1164850",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1163690:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1163690:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1163690",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1495030:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1495030:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1495030",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1492260:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1492260:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1492260",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1477050:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1477050:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1477050",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1274860:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1274860:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1274860",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2031740:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2031740:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2031740",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2033110:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2033110:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2033110",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1581010:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1581010:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1581010",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1388840:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1388840:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1388840",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1417770:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1417770:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1417770",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1481020:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1481020:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1481020",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1327050:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1327050:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1327050",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1562050:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1562050:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1562050",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1511020:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1511020:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1511020",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1414690:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1414690:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1414690",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2027230:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2027230:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2027230",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1439480:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1439480:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1439480",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1507080:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1507080:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1507080",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1587120:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1587120:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1587120",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1310320:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1310320:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1310320",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1723350:2": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1723350:2",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1723350",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1464230:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1464230:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1464230",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1541640:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1541640:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1541640",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1603640:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1603640:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1603640",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1448200:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1448200:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1448200",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1377430:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1377430:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1377430",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2032740:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2032740:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2032740",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1427060:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1427060:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1427060",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1546230:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1546230:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1546230",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1225600:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1225600:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1225600",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1555580:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1555580:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1555580",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1317470:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1317470:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1317470",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1437400:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1437400:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1437400",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1342400:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1342400:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1342400",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2399560:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2399560:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2399560",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1906260:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1906260:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1906260",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2092690:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2092690:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2092690",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2103090:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2103090:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2103090",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1576270:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1576270:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1576270",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1495510:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1495510:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1495510",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1594810:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1594810:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1594810",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1274660:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1274660:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1274660",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1596290:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1596290:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1596290",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2031750:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2031750:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2031750",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1389210:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1389210:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1389210",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1452310:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1452310:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1452310",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1822250:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1822250:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1822250",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1596190:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1596190:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1596190",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1362520:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1362520:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1362520",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1526840:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1526840:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1526840",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1526840:1:figurative": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://www.kanjipedia.jp/kotoba/0006584200",
+        "role": "reading-and-sense-evidence",
+        "title": "漢字ペディア 満身創痍",
+        "url": "https://www.kanjipedia.jp/kotoba/0006584200",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:1795870:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1795870:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1795870",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1245710:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1245710:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1245710",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1698250:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1698250:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1698250",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1335650:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1335650:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1335650",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1696720:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1696720:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1696720",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1477080:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1477080:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1477080",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1687720:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1687720:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1687720",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1331140:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1331140:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1331140",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2061130:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2061130:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2061130",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1165200:2": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1165200:2",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1165200",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1162880:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1162880:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1162880",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1576000:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1576000:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1576000",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1162270:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1162270:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1162270",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1161770:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1161770:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1161770",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2032630:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2032630:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2032630",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1496450:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1496450:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1496450",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2030120:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2030120:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2030120",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "shiritori:study:phrase:000009": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://www.kanjipedia.jp/kotoba/0004139700",
+        "role": "reading-and-sense-evidence",
+        "title": "漢字ペディア 前門の虎後門の狼",
+        "url": "https://www.kanjipedia.jp/kotoba/0004139700",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:1275420:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1275420:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1275420",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2030750:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2030750:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2030750",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1538940:2": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1538940:2",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1538940",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1536070:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1536070:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1536070",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2418830:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2418830:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2418830",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      },
+      {
+        "sourceId": "reference-only",
+        "locator": "https://www.kanjipedia.jp/kotoba/0004400700",
+        "role": "origin",
+        "title": "漢字ペディア 多多ますます弁ず",
+        "url": "https://www.kanjipedia.jp/kotoba/0004400700",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:2031820:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2031820:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2031820",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1537240:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1537240:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1537240",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1637650:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1637650:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1637650",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2040040:2": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2040040:2",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2040040",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2168340:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2168340:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2168340",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2032070:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2032070:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2032070",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2032860:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2032860:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2032860",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      },
+      {
+        "sourceId": "reference-only",
+        "locator": "https://www.kanjipedia.jp/kotoba/0006725900",
+        "role": "origin",
+        "title": "漢字ペディア 孟母三遷",
+        "url": "https://www.kanjipedia.jp/kotoba/0006725900",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:1153900:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1153900:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1153900",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1302890:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1302890:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1302890",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1508120:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1508120:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1508120",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1507460:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1507460:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1507460",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1770380:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1770380:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1770380",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "shiritori:study:phrase:000010": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://kotobank.jp/word/御茶を濁す-452966",
+        "role": "reading-and-sense-evidence",
+        "title": "小学館 デジタル大辞泉 御茶を濁す",
+        "url": "https://kotobank.jp/word/%E5%BE%A1%E8%8C%B6%E3%82%92%E6%BF%81%E3%81%99-452966",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:1200150:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1200150:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1200150",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1183110:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1183110:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1183110",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1540680:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1540680:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1540680",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1895430:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1895430:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1895430",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2040390:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2040390:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2040390",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2237290:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2237290:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2237290",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1173910:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1173910:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1173910",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2046310:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2046310:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2046310",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1591050:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1591050:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1591050",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2119060:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2119060:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2119060",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2838678:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2838678:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2838678",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      },
+      {
+        "sourceId": "reference-only",
+        "locator": "https://www.kanjipedia.jp/kotoba/0001387700",
+        "role": "origin",
+        "title": "漢字ペディア 泣いて馬謖を斬る",
+        "url": "https://www.kanjipedia.jp/kotoba/0001387700",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:1201560:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1201560:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1201560",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2433630:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2433630:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2433630",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2833980:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2833980:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2833980",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1456100:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1456100:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1456100",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1240630:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1240630:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1240630",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2030610:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2030610:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2030610",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1602170:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1602170:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1602170",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1660810:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1660810:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1660810",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1552900:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1552900:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1552900",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2031620:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2031620:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2031620",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1674390:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1674390:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1674390",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1546510:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1546510:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1546510",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1247640:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1247640:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1247640",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2805140:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2805140:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2805140",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2866068:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2866068:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2866068",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1317550:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1317550:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1317550",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1281600:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1281600:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1281600",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1489950:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1489950:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1489950",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1264450:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1264450:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1264450",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1809750:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1809750:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1809750",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1320700:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1320700:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1320700",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1223800:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1223800:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1223800",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      },
+      {
+        "sourceId": "reference-only",
+        "locator": "https://www.kanjipedia.jp/kotoba/0001226900",
+        "role": "reading-and-sense-evidence",
+        "title": "漢字ペディア 起死回生",
+        "url": "https://www.kanjipedia.jp/kotoba/0001226900",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:1429720:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1429720:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1429720",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2032120:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2032120:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2032120",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2030620:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2030620:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2030620",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1242670:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1242670:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1242670",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2054300:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2054300:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2054300",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1202650:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1202650:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1202650",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1206370:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1206370:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1206370",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1821560:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1821560:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1821560",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1460940:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1460940:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1460940",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1173190:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1173190:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1173190",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1381680:2": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1381680:2",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1381680",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2032850:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2032850:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2032850",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2052680:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2052680:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2052680",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1908590:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1908590:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1908590",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2845727:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2845727:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2845727",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2275470:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2275470:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2275470",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:2872457:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2872457:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2872457",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      },
+      {
+        "sourceId": "reference-only",
+        "locator": "https://www.kanjipedia.jp/kotoba/0002899300",
+        "role": "origin",
+        "title": "漢字ペディア 鹿を指して馬と為す",
+        "url": "https://www.kanjipedia.jp/kotoba/0002899300",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:2557760:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2557760:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2557760",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "jmdict:1443270:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1443270:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1443270",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      },
+      {
+        "sourceId": "reference-only",
+        "locator": "https://www.kanjipedia.jp/kotoba/0005095400",
+        "role": "reading-and-sense-evidence",
+        "title": "漢字ペディア 電光石火",
+        "url": "https://www.kanjipedia.jp/kotoba/0005095400",
+        "derivedFields": []
+      }
+    ],
+    "shiritori:study:phrase:000011": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://kotobank.jp/word/乗気-597534",
+        "role": "reading-and-sense-evidence",
+        "title": "小学館 デジタル大辞泉 乗気",
+        "url": "https://kotobank.jp/word/%E4%B9%97%E6%B0%97-597534",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:2051600:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2051600:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2051600",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "shiritori:study:phrase:000012": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://imidas.jp/fourchars/detail/X-01-S-08-2-0002.html",
+        "role": "origin",
+        "title": "イミダス 愚公移山",
+        "url": "https://imidas.jp/fourchars/detail/X-01-S-08-2-0002.html",
+        "derivedFields": []
+      }
+    ],
+    "shiritori:study:phrase:000013": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://www.kanjipedia.jp/kotoba/0000788200",
+        "role": "reading-and-sense-evidence",
+        "title": "漢字ペディア 海闊天空",
+        "url": "https://www.kanjipedia.jp/kotoba/0000788200",
+        "derivedFields": []
+      }
+    ],
+    "shiritori:study:phrase:000013:literal": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://www.kanjipedia.jp/kotoba/0000788200",
+        "role": "reading-and-sense-evidence",
+        "title": "漢字ペディア 海闊天空",
+        "url": "https://www.kanjipedia.jp/kotoba/0000788200",
+        "derivedFields": []
+      }
+    ],
+    "shiritori:study:phrase:000015": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://kotobank.jp/word/無用の長物-642341",
+        "role": "reading-and-sense-evidence",
+        "title": "精選版 日本国語大辞典 無用の長物",
+        "url": "https://kotobank.jp/word/%E7%84%A1%E7%94%A8%E3%81%AE%E9%95%B7%E7%89%A9-642341",
+        "derivedFields": []
+      }
+    ],
+    "shiritori:study:phrase:000016": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://www.kanjipedia.jp/kotoba/0002929000",
+        "role": "origin",
+        "title": "漢字ペディア 疾風勁草",
+        "url": "https://www.kanjipedia.jp/kotoba/0002929000",
+        "derivedFields": []
+      }
+    ],
+    "shiritori:study:phrase:000017": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://kotobank.jp/word/皮肉る-611938",
+        "role": "reading-and-sense-evidence",
+        "title": "小学館 デジタル大辞泉 皮肉る",
+        "url": "https://kotobank.jp/word/%E7%9A%AE%E8%82%89%E3%82%8B-611938",
+        "derivedFields": []
+      }
+    ],
+    "shiritori:study:phrase:000018": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://kotobank.jp/word/肘鉄-609889",
+        "role": "reading-and-sense-evidence",
+        "title": "小学館 デジタル大辞泉 肘鉄",
+        "url": "https://kotobank.jp/word/%E8%82%98%E9%89%84-609889",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:1916040:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1916040:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1916040",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      },
+      {
+        "sourceId": "reference-only",
+        "locator": "https://www.kanjipedia.jp/kotoba/0007186600",
+        "role": "origin",
+        "title": "漢字ペディア 遼東の豕",
+        "url": "https://www.kanjipedia.jp/kotoba/0007186600",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:2030920:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "2030920:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2030920",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      }
+    ],
+    "shiritori:study:phrase:000019": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://kotobank.jp/word/黒白をつける-499746",
+        "role": "reading-and-sense-evidence",
+        "title": "小学館 デジタル大辞泉 黒白をつける",
+        "url": "https://kotobank.jp/word/%E9%BB%92%E7%99%BD%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B-499746",
+        "derivedFields": []
+      }
+    ],
+    "jmdict:1935630:1": [
+      {
+        "sourceId": "jmdict",
+        "locator": "1935630:1",
+        "role": "reading-and-sense-evidence",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1935630",
+        "derivedFields": [
+          "canonicalForm",
+          "reading",
+          "senseReference"
+        ]
+      },
+      {
+        "sourceId": "reference-only",
+        "locator": "https://www.kanjipedia.jp/kotoba/0002374900",
+        "role": "origin",
+        "title": "漢字ペディア 国士無双",
+        "url": "https://www.kanjipedia.jp/kotoba/0002374900",
+        "derivedFields": []
+      }
+    ],
+    "shiritori:study:phrase:000020": [
+      {
+        "sourceId": "reference-only",
+        "locator": "https://kotobank.jp/word/習慣は第二の天性-2236197",
+        "role": "reading-and-sense-evidence",
+        "title": "小学館 故事俗信ことわざ大辞典 習慣は第二の天性",
+        "url": "https://kotobank.jp/word/%E7%BF%92%E6%85%A3%E3%81%AF%E7%AC%AC%E4%BA%8C%E3%81%AE%E5%A4%A9%E6%80%A7-2236197",
+        "derivedFields": []
+      }
+    ]
+  }
+}
