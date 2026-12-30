@@ -1,0 +1,85 @@
+{
+  "formatVersion": "1.0.0",
+  "purpose": "learning-only",
+  "dictionary": {
+    "revision": "e8c16836a7c41b84701ceae06ae9e1ea8c003a5d",
+    "sha256": "3b6aa9e10307d1a8a5729b4f00d4dea2736190fe35f4c98f0771790f23b1d619"
+  },
+  "candidateCount": 1156,
+  "existingSenseCount": 1657,
+  "dictionarySenseCount": 129347,
+  "categoryCounts": {
+    "allusion": 67,
+    "antonym": 145,
+    "homophone": 416,
+    "idiom": 88,
+    "near-synonym": 209,
+    "proverb": 77,
+    "yojijukugo": 154
+  },
+  "artifactFiles": {
+    "LICENSE-WORDNET.txt": {
+      "sha256": "6db402a0e02a4f28313d5e49af791ba1a1a80f70c175ac3310aeefd3c3e8c761",
+      "bytes": 1817
+    },
+    "SOURCE-NOTICES.md": {
+      "sha256": "5c96159180d079533db2173f7c985de599dbec1df460f91cfe6ecdfb280ed48a",
+      "bytes": 2800
+    },
+    "source-attribution.json": {
+      "sha256": "a443f0a4a14ad468640f818039a4011654a0508a73c34c6f24f1e80beb274e62",
+      "bytes": 455594
+    },
+    "vocabulary-sidecar.json": {
+      "sha256": "db16a06e5a2ee9e695dba4f47ea0508d3505166128ea3d555b702053b5614b87",
+      "bytes": 999802
+    }
+  },
+  "policies": {
+    "cpuPoolChange": false,
+    "dictionaryWrites": false,
+    "acceptSearchOnlyForms": false
+  },
+  "releaseVersion": "1.2.0",
+  "changes": {
+    "preserved": 805,
+    "added": 351,
+    "removed": 0
+  },
+  "previousRelease": {
+    "releaseVersion": "1.1.0",
+    "candidateCount": 805,
+    "artifactFiles": {
+      "manifest.json": {
+        "sha256": "2e5e2a338e4b97c1fc128c080cd7bafba26a32743bbadc4ea8a0db56e5cfa870",
+        "bytes": 2051
+      },
+      "LICENSE-WORDNET.txt": {
+        "sha256": "6db402a0e02a4f28313d5e49af791ba1a1a80f70c175ac3310aeefd3c3e8c761",
+        "bytes": 1817
+      },
+      "SOURCE-NOTICES.md": {
+        "sha256": "5c96159180d079533db2173f7c985de599dbec1df460f91cfe6ecdfb280ed48a",
+        "bytes": 2800
+      },
+      "source-attribution.json": {
+        "sha256": "cc71f064de7a76023d40c33e7978832e4167e540b79bc2ddf90dd488d0318c92",
+        "bytes": 329201
+      },
+      "vocabulary-sidecar.json": {
+        "sha256": "271823a0de52f8ce494e610c9f6e4d93cc79def8ff93cc1a8cc1d49a8ec8f21e",
+        "bytes": 702800
+      }
+    }
+  },
+  "editorialBatches": [
+    {
+      "batch": 4,
+      "added": 300
+    },
+    {
+      "batch": 5,
+      "added": 51
+    }
+  ]
+}
