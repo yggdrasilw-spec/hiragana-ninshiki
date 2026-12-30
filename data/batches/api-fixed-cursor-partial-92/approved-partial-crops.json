@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "dictionarySha256": "35b18235d0bf5bd0c5ccd20bc64baef72b237a22180adf417c347c21323e71c7",
+  "approvedCount": 6,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-92.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-92.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-92.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-92-items.json",
+      "localSource": "sheet-92/original.png",
+      "localReport": "sheet-92/partial-proof.json",
+      "localReceivedItems": "sheet-92/received-items.json",
+      "sourceSha256": "907b9fe5c8c44c6c88b11066c2ff145fb6a76f689bbbd1cd13c0e79e917362bc",
+      "receivedItemsSha256": "cbf5ef343f15523d9d033bdaabf017fc38ac2c2615b0ba813d513d44d7b47916",
+      "items": [
+        {
+          "id": 68921,
+          "reading": "よめ",
+          "word": "嫁",
+          "meaning": "あなたの息子の妻。",
+          "tileIndex": 1,
+          "file": "next2048-ordinary92-word-68921.png",
+          "decision": "rescued-pass",
+          "review": "夫婦とその息子の関係を示す家族図で、息子の妻を赤丸で示す。 48px・96pxで確認。隣接コマ混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            9,
+            9,
+            508,
+            508
+          ],
+          "sha256": "350aee73e5045cc94f393a523b8b0a82b9bfb89ac8d4f0faefa3b12b417e5719",
+          "localAsset": "sheet-92/tiles/next2048-ordinary92-word-68921.png"
+        },
+        {
+          "id": 68930,
+          "reading": "りら",
+          "word": "リラ",
+          "meaning": "トルコの通貨の基本単位。",
+          "tileIndex": 2,
+          "file": "next2048-ordinary92-word-68930.png",
+          "decision": "rescued-pass",
+          "review": "財布とトルコ・リラの通貨記号を確認。 48px・96pxで確認。隣接コマ混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            519,
+            9,
+            1019,
+            508
+          ],
+          "sha256": "dbbb72892d57dd84636eeedcba92b50dde57b7b11294faa52d68c559d8d58ca7",
+          "localAsset": "sheet-92/tiles/next2048-ordinary92-word-68930.png"
+        },
+        {
+          "id": 68944,
+          "reading": "あたい",
+          "word": "価",
+          "meaning": "計測されるか、割り当てられるか、計算される数の量。",
+          "tileIndex": 4,
+          "file": "next2048-ordinary92-word-68944.png",
+          "decision": "rescued-pass",
+          "review": "木片を測り、得られた値12cmを記録する。 48px・96pxで確認。隣接コマ混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1540,
+            9,
+            2039,
+            508
+          ],
+          "sha256": "03dc61cb0834abbcfe9aa541a8f174466c32b1c132df8f59f35282c5f8c21d59",
+          "localAsset": "sheet-92/tiles/next2048-ordinary92-word-68944.png"
+        },
+        {
+          "id": 68975,
+          "reading": "うぉん",
+          "word": "ウォン",
+          "meaning": "韓国の通貨の基本単位。",
+          "tileIndex": 5,
+          "file": "next2048-ordinary92-word-68975.png",
+          "decision": "rescued-pass",
+          "review": "財布と韓国ウォンの通貨記号を確認。 48px・96pxで確認。隣接コマ混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            9,
+            518,
+            508,
+            1019
+          ],
+          "sha256": "2c9f73426165ebaf97873de865b70c8727e1051ed264d4710c4811af432572a1",
+          "localAsset": "sheet-92/tiles/next2048-ordinary92-word-68975.png"
+        },
+        {
+          "id": 68982,
+          "reading": "えいと",
+          "word": "エイト",
+          "meaning": "7と1の合計である基数。",
+          "tileIndex": 6,
+          "file": "next2048-ordinary92-word-68982.png",
+          "decision": "rescued-pass",
+          "review": "数字の8と、二列に並ぶ8個のどんぐりを対応させている。 48px・96pxで確認。隣接コマ混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            519,
+            518,
+            1019,
+            1019
+          ],
+          "sha256": "f704445355d6be89ad649b59f91e2a06b18e2919a69a6e51ed22aa6f6dc058da",
+          "localAsset": "sheet-92/tiles/next2048-ordinary92-word-68982.png"
+        },
+        {
+          "id": 69044,
+          "reading": "かたり",
+          "word": "語",
+          "meaning": "事件または事件の経緯について説明する、述べる行為。",
+          "tileIndex": 9,
+          "file": "next2048-ordinary92-word-69044.png",
+          "decision": "rescued-pass",
+          "review": "芽から花、実へと移る過程を絵札の順に聞き手に説明する。 48px・96pxで確認。隣接コマ混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            9,
+            1029,
+            508,
+            1529
+          ],
+          "sha256": "23f83186476ddf5d89cc4cce3b51f381d4ba0964bce5abd6e1e97f5e88e31e6c",
+          "localAsset": "sheet-92/tiles/next2048-ordinary92-word-69044.png"
+        }
+      ],
+      "reportSha256": "49c4dbbe9adf5047ab2e999e6ee187f6c9553be79cdcbc527b7fc675cef449d4"
+    }
+  ]
+}
