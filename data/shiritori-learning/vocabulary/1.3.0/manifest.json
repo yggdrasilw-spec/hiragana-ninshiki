@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.0.0",
+  "purpose": "learning-only",
+  "dictionary": {
+    "revision": "e8c16836a7c41b84701ceae06ae9e1ea8c003a5d",
+    "sha256": "3b6aa9e10307d1a8a5729b4f00d4dea2736190fe35f4c98f0771790f23b1d619"
+  },
+  "candidateCount": 1156,
+  "existingSenseCount": 1657,
+  "dictionarySenseCount": 129347,
+  "categoryCounts": {
+    "allusion": 67,
+    "antonym": 145,
+    "homophone": 416,
+    "idiom": 88,
+    "near-synonym": 209,
+    "proverb": 77,
+    "yojijukugo": 154
+  },
+  "artifactFiles": {
+    "LICENSE-WORDNET.txt": {
+      "sha256": "6db402a0e02a4f28313d5e49af791ba1a1a80f70c175ac3310aeefd3c3e8c761",
+      "bytes": 1817
+    },
+    "PHRASE-NOTICES.md": {
+      "sha256": "29f69cb191a16b241c24006ea67a24166e0f36c704e0fd21e79af0bc2ab5b3a9",
+      "bytes": 998
+    },
+    "SOURCE-NOTICES.md": {
+      "sha256": "5c96159180d079533db2173f7c985de599dbec1df460f91cfe6ecdfb280ed48a",
+      "bytes": 2800
+    },
+    "phrase-source-attribution.json": {
+      "sha256": "0fc394fe77f37ab51cbb78aace37ada9ab28ada25d5733d1e5c5a0340a6d2637",
+      "bytes": 120699
+    },
+    "source-attribution.json": {
+      "sha256": "a443f0a4a14ad468640f818039a4011654a0508a73c34c6f24f1e80beb274e62",
+      "bytes": 455594
+    },
+    "study-phrases.json": {
+      "sha256": "9a8d092fd8fd7d79ef525d4e2d97a4761207ef8375d994027d9b1ddf52238b7c",
+      "bytes": 197144
+    },
+    "vocabulary-sidecar.json": {
+      "sha256": "db16a06e5a2ee9e695dba4f47ea0508d3505166128ea3d555b702053b5614b87",
+      "bytes": 999802
+    }
+  },
+  "policies": {
+    "cpuPoolChange": false,
+    "dictionaryWrites": false,
+    "acceptSearchOnlyForms": false
+  },
+  "releaseVersion": "1.3.0",
+  "changes": {
+    "preserved": 1156,
+    "added": 0,
+    "removed": 0
+  },
+  "previousRelease": {
+    "releaseVersion": "1.2.0",
+    "candidateCount": 1156,
+    "artifactFiles": {
+      "manifest.json": {
+        "sha256": "782593cdb9972a15baccaa0ac3412b441b5c86bfecabc2af827a2bde1133a412",
+        "bytes": 2288
+      },
+      "LICENSE-WORDNET.txt": {
+        "sha256": "6db402a0e02a4f28313d5e49af791ba1a1a80f70c175ac3310aeefd3c3e8c761",
+        "bytes": 1817
+      },
+      "SOURCE-NOTICES.md": {
+        "sha256": "5c96159180d079533db2173f7c985de599dbec1df460f91cfe6ecdfb280ed48a",
+        "bytes": 2800
+      },
+      "source-attribution.json": {
+        "sha256": "a443f0a4a14ad468640f818039a4011654a0508a73c34c6f24f1e80beb274e62",
+        "bytes": 455594
+      },
+      "vocabulary-sidecar.json": {
+        "sha256": "db16a06e5a2ee9e695dba4f47ea0508d3505166128ea3d555b702053b5614b87",
+        "bytes": 999802
+      }
+    }
+  },
+  "studyRegistry": {
+    "file": "study-phrases.json",
+    "sourceFile": "phrase-source-attribution.json",
+    "noticesFile": "PHRASE-NOTICES.md",
+    "formatVersion": "1.0.0",
+    "dictionary": {
+      "revision": "5cff68ce5bbf47e394a64c1fa12fc58da9a3ccc1",
+      "sha256": "8eecdeb7f226fcd99c19cc556668d4e3ac533256e9159a3025838a610c3c00f8"
+    },
+    "proposalsReviewed": 318,
+    "studySenseCount": 320,
+    "existingReferenceCount": 14,
+    "excludedProposals": 0,
+    "ordinaryMatchEligible": false
+  }
+}
