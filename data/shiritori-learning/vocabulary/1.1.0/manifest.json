@@ -1,0 +1,70 @@
+{
+  "formatVersion": "1.0.0",
+  "purpose": "learning-only",
+  "dictionary": {
+    "revision": "e8c16836a7c41b84701ceae06ae9e1ea8c003a5d",
+    "sha256": "3b6aa9e10307d1a8a5729b4f00d4dea2736190fe35f4c98f0771790f23b1d619"
+  },
+  "candidateCount": 805,
+  "existingSenseCount": 1176,
+  "dictionarySenseCount": 129347,
+  "categoryCounts": {
+    "allusion": 60,
+    "antonym": 138,
+    "homophone": 210,
+    "idiom": 56,
+    "near-synonym": 150,
+    "proverb": 74,
+    "yojijukugo": 117
+  },
+  "artifactFiles": {
+    "LICENSE-WORDNET.txt": {
+      "sha256": "6db402a0e02a4f28313d5e49af791ba1a1a80f70c175ac3310aeefd3c3e8c761",
+      "bytes": 1817
+    },
+    "SOURCE-NOTICES.md": {
+      "sha256": "5c96159180d079533db2173f7c985de599dbec1df460f91cfe6ecdfb280ed48a",
+      "bytes": 2800
+    },
+    "source-attribution.json": {
+      "sha256": "cc71f064de7a76023d40c33e7978832e4167e540b79bc2ddf90dd488d0318c92",
+      "bytes": 329201
+    },
+    "vocabulary-sidecar.json": {
+      "sha256": "271823a0de52f8ce494e610c9f6e4d93cc79def8ff93cc1a8cc1d49a8ec8f21e",
+      "bytes": 702800
+    }
+  },
+  "policies": {
+    "cpuPoolChange": false,
+    "dictionaryWrites": false,
+    "acceptSearchOnlyForms": false
+  },
+  "releaseVersion": "1.1.0",
+  "changes": {
+    "preserved": 505,
+    "added": 300,
+    "removed": 0
+  },
+  "previousRelease": {
+    "candidateCount": 505,
+    "artifactFiles": {
+      "manifest.json": {
+        "sha256": "a5f421dff261f1d93562f0c6e911b92d4aa5aac74808c92921bc545588fd10ea",
+        "bytes": 1090
+      },
+      "source-attribution.json": {
+        "sha256": "79fba1cc294b0c35dfffe732477964c81d96b37fe511f6eddbfb62a49dca11d6",
+        "bytes": 198632
+      },
+      "SOURCE-NOTICES.md": {
+        "sha256": "20330e72b895cf15f782ffb76198af292e03c73dc01946dad39ba1542fc64b25",
+        "bytes": 2251
+      },
+      "vocabulary-sidecar.json": {
+        "sha256": "cfc803d3e63e932cac666744d3bc65ac56c86a7788b241f26dbe54707c35e345",
+        "bytes": 429596
+      }
+    }
+  }
+}
