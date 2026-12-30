@@ -1,6 +1,8 @@
 /* Reviewed images shared by the same sense in the detail card. */
 (function(root){
   const imageComparisons = [
+  {"id":82025,"reading":"りゅうしゃ","word":"流砂","meaning":"粘着性のない濡れた砂が詰まった穴で、物が下に吸い込まれる。","expectedAsset":null,"asset":"assets/shiritori/general1111-word-79388.png","assetCredit":"AI生成イラスト"},
+  {"id":84146,"reading":"ようすいいけ","word":"用水池","meaning":"共同で使うために水を貯めておく池。","expectedAsset":null,"asset":"assets/shiritori/general1219x-word-81954.png","assetCredit":"AI生成イラスト"},
   {"id":70273,"reading":"しゃどー","word":"シャドー","meaning":"明確な境界内の陰。","expectedAsset":null,"asset":"assets/shiritori/shadow.png","assetCredit":"AI生成イラスト"},
   {"id":22712,"reading":"ゆさい","word":"油彩","meaning":"乾性油を媒材とする絵具である、油絵具を用いた絵画の制作手法、またこれで描かれた作品のことである。","expectedAsset":null,"asset":"assets/shiritori/expansion1024g-word-11349.png","assetCredit":"AI生成イラスト"},
   {"id":41241,"reading":"めでぃあ","word":"メディア","meaning":"情報を記録したり伝えたりする媒体や手段。","expectedAsset":null,"asset":"assets/shiritori/wave9-word-4529.png","assetCredit":"AI生成イラスト"},
