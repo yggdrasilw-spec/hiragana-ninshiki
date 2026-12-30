@@ -1,0 +1,577 @@
+{
+  "version": 1,
+  "dictionarySha256": "f7270040ea4a2d480d6a366e76b01c0b49c166a589209da5d544c3a3dde9fead",
+  "approvedCount": 25,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-66.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-66.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-66.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-66-items.json",
+      "localSource": "sheet-66/original.png",
+      "localReport": "sheet-66/partial-proof.json",
+      "localReceivedItems": "sheet-66/received-items.json",
+      "sourceSha256": "ec7eb509fb2ba7488e464da9f354dd1b72abc460ba73168b873d856126c86db8",
+      "receivedItemsSha256": "c795b4cd7e5856a88956192d7c3ac07c039eda6609c78b0e2e1a1c4979eb4719",
+      "items": [
+        {
+          "id": 68178,
+          "reading": "さんかく",
+          "word": "参画",
+          "meaning": "グループの活動に参加する行為。",
+          "tileIndex": 5,
+          "file": "next1248-ordinary66-word-68178.png",
+          "decision": "rescued-pass",
+          "review": "仲間と花壇の計画に加わり、一緒に植える二場面。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            7,
+            317,
+            309,
+            619
+          ],
+          "sha256": "de3ca205f747d4947e04ddcdff34962045d93a13cc6b0ea19c7340a8b5eefb83",
+          "localAsset": "sheet-66/tiles/next1248-ordinary66-word-68178.png"
+        },
+        {
+          "id": 68266,
+          "reading": "とうせい",
+          "word": "統制",
+          "meaning": "1つの存在（物、人または集合体）が別の存在に制約される関係。",
+          "tileIndex": 7,
+          "file": "next1248-ordinary66-word-68266.png",
+          "decision": "rescued-pass",
+          "review": "誘導役とコーンの境界によって集団の動きが制約されている。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            628,
+            317,
+            929,
+            620
+          ],
+          "sha256": "824e9b8a2cdf9225cc1562dbe8816323fe342b39567101800a591f74f95c7242",
+          "localAsset": "sheet-66/tiles/next1248-ordinary66-word-68266.png"
+        },
+        {
+          "id": 68431,
+          "reading": "しょうこう",
+          "word": "小康",
+          "meaning": "（一時的な）害や不快なことからの救済。",
+          "tileIndex": 9,
+          "file": "next1248-ordinary66-word-68431.png",
+          "decision": "rescued-pass",
+          "review": "荒天のあと一時的に雲が切れ、窓辺の二人の表情が和らぐ。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            7,
+            628,
+            309,
+            931
+          ],
+          "sha256": "f930fcafc814a8353ac39a12e26da72b0a6c5da1747c9e10677182c0cbccf9a6",
+          "localAsset": "sheet-66/tiles/next1248-ordinary66-word-68431.png"
+        },
+        {
+          "id": 68718,
+          "reading": "けい",
+          "word": "計",
+          "meaning": "実行するための一連の段階あるいは達成するべきゴール。",
+          "tileIndex": 13,
+          "file": "next1248-ordinary66-word-68718.png",
+          "decision": "rescued-pass",
+          "review": "材料から完成まで、実行順をカードで計画している。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            7,
+            940,
+            309,
+            1241
+          ],
+          "sha256": "6add8c56e135351082403b8d8e598611b2ea5e45c12ad6964e6de0f87a0402f9",
+          "localAsset": "sheet-66/tiles/next1248-ordinary66-word-68718.png"
+        },
+        {
+          "id": 68759,
+          "reading": "じふ",
+          "word": "自負",
+          "meaning": "あなたの（または、他人の）業績に対する満足。",
+          "tileIndex": 14,
+          "file": "next1248-ordinary66-word-68759.png",
+          "decision": "rescued-pass",
+          "review": "自作の城を見せる子の満足した表情と周囲の反応。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            318,
+            940,
+            619,
+            1240
+          ],
+          "sha256": "6a824b8529c1157de0857a72658b2d474ce0f3738219fd2e63c3b264954f5310",
+          "localAsset": "sheet-66/tiles/next1248-ordinary66-word-68759.png"
+        },
+        {
+          "id": 69063,
+          "reading": "かんぱ",
+          "word": "カンパ",
+          "meaning": "寄付される金額。",
+          "tileIndex": 16,
+          "file": "next1248-ordinary66-word-69063.png",
+          "decision": "rescued-pass",
+          "review": "数人が同じ募金箱に硬貨を入れる場面。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            939,
+            940,
+            1240,
+            1241
+          ],
+          "sha256": "582c1a4e1c164db315d481da7b9846e635dbab0bc78835cd87057dee537b7c26",
+          "localAsset": "sheet-66/tiles/next1248-ordinary66-word-69063.png"
+        }
+      ],
+      "reportSha256": "13d0b48151f72651383e791e0f70dcb4e661980ac27989b232206e8c70347791"
+    },
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-67.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-67.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-67.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-67-items.json",
+      "localSource": "sheet-67/original.png",
+      "localReport": "sheet-67/partial-proof.json",
+      "localReceivedItems": "sheet-67/received-items.json",
+      "sourceSha256": "d04c5a2222cd084f803c8a3aead6de5115187393bf85ea78538836b29a9adaad",
+      "receivedItemsSha256": "2009780cc1f67d46cdfcf481b8962e28a99c6b5bfc1ead6021dd0fa62e60b2fc",
+      "items": [
+        {
+          "id": 69146,
+          "reading": "こうき",
+          "word": "香気",
+          "meaning": "はっきりとした快いにおい。",
+          "tileIndex": 1,
+          "file": "next1248-ordinary67-word-69146.png",
+          "decision": "rescued-pass",
+          "review": "花に鼻を寄せて快い香りを楽しむ人物。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            7,
+            7,
+            411,
+            307
+          ],
+          "sha256": "bf68cf9e630f0974e2a379ef61077d8871154d2a9f1a94676fae79f94aa930b0",
+          "localAsset": "sheet-67/tiles/next1248-ordinary67-word-69146.png"
+        },
+        {
+          "id": 69203,
+          "reading": "しこう",
+          "word": "嗜好",
+          "meaning": "何かを支持する傾向。",
+          "tileIndex": 2,
+          "file": "next1248-ordinary67-word-69203.png",
+          "decision": "rescued-pass",
+          "review": "複数の画材の中から繰り返し同じ筆を選ぶ場面。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            420,
+            7,
+            826,
+            306
+          ],
+          "sha256": "e884790a1ec12119c566b045cd8def1fdd87ae6a028af7ee992882e4041fedf9",
+          "localAsset": "sheet-67/tiles/next1248-ordinary67-word-69203.png"
+        },
+        {
+          "id": 69633,
+          "reading": "ほそく",
+          "word": "補足",
+          "meaning": "完全なものにするために加えられる何か。",
+          "tileIndex": 6,
+          "file": "next1248-ordinary67-word-69633.png",
+          "decision": "rescued-pass",
+          "review": "地図に足りない箇所を小さな補助資料で補っている。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            318,
+            315,
+            619,
+            618
+          ],
+          "sha256": "2b8d3bee11970f747b5cd7fd5fee57131c07c23a66769831e05195e841a3e0b9",
+          "localAsset": "sheet-67/tiles/next1248-ordinary67-word-69633.png"
+        },
+        {
+          "id": 69769,
+          "reading": "よわみ",
+          "word": "弱み",
+          "meaning": "肉体的な、または精神的な強さを欠いた特性; 圧力やストレスや緊張のもとで失敗しやすいこと。",
+          "tileIndex": 7,
+          "file": "next1248-ordinary67-word-69769.png",
+          "decision": "rescued-pass",
+          "review": "荷重で同じ橋の弱い箇所がたわみ、弱点を視認できる。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            628,
+            315,
+            929,
+            618
+          ],
+          "sha256": "c87985991223460c8574f7ab1681d3b455cce980827ad4fcdb3e21020b14ce9f",
+          "localAsset": "sheet-67/tiles/next1248-ordinary67-word-69769.png"
+        },
+        {
+          "id": 69782,
+          "reading": "りはん",
+          "word": "離反",
+          "meaning": "敵意から生じる分離。",
+          "tileIndex": 8,
+          "file": "next1248-ordinary67-word-69782.png",
+          "decision": "rescued-pass",
+          "review": "口論の後、仲間の集団から一人が離れる二場面。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            938,
+            315,
+            1240,
+            618
+          ],
+          "sha256": "9eadad9e9eab9bddbc26306c6f2f6b26ce5c5bfc3a21541e7109a9b591c45409",
+          "localAsset": "sheet-67/tiles/next1248-ordinary67-word-69782.png"
+        },
+        {
+          "id": 69801,
+          "reading": "れーと",
+          "word": "レート",
+          "meaning": "ある基準に基づく料金ないしは支払いの金額。",
+          "tileIndex": 9,
+          "file": "next1248-ordinary67-word-69801.png",
+          "decision": "rescued-pass",
+          "review": "同じバスの区間数に応じ、支払う硬貨が増える図。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            7,
+            627,
+            309,
+            930
+          ],
+          "sha256": "606dde8ce83b555282c3a747c43e51e029635c5f1fe36d50ae03a4bb2f09c050",
+          "localAsset": "sheet-67/tiles/next1248-ordinary67-word-69801.png"
+        },
+        {
+          "id": 69816,
+          "reading": "わたり",
+          "word": "渡り",
+          "meaning": "人々のある国や地域から別の国への移動。",
+          "tileIndex": 10,
+          "file": "next1248-ordinary67-word-69816.png",
+          "decision": "rescued-pass",
+          "review": "家族が荷物を持ち、検問を経て別の地域に移り住む。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            318,
+            627,
+            620,
+            930
+          ],
+          "sha256": "f751bc66c0e91916f1d40b3123799b1607bfe0d591613c70d0fbfd44d1749ddf",
+          "localAsset": "sheet-67/tiles/next1248-ordinary67-word-69816.png"
+        },
+        {
+          "id": 69868,
+          "reading": "いれぶん",
+          "word": "イレブン",
+          "meaning": "サッカーをするチーム。",
+          "tileIndex": 12,
+          "file": "next1248-ordinary67-word-69868.png",
+          "decision": "rescued-pass",
+          "review": "同色のユニフォームを着たサッカーチームの布陣。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            938,
+            627,
+            1240,
+            930
+          ],
+          "sha256": "b708d223ba3bb5f8a01e75aaed044246355de79166f2d9b041040ca23d942861",
+          "localAsset": "sheet-67/tiles/next1248-ordinary67-word-69868.png"
+        },
+        {
+          "id": 69873,
+          "reading": "いんふら",
+          "word": "インフラ",
+          "meaning": "国か地域の機能のために必要とされる、基礎的な設備および資本的設備の蓄積。",
+          "tileIndex": 13,
+          "file": "next1248-ordinary67-word-69873.png",
+          "decision": "rescued-pass",
+          "review": "街を支える導水管・送電設備・道路・橋を一つの景観で示す。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            7,
+            938,
+            309,
+            1240
+          ],
+          "sha256": "54407f9e993fcd7f3b20f74dd3b6dace082090c85f818a087d067526b32bb299",
+          "localAsset": "sheet-67/tiles/next1248-ordinary67-word-69873.png"
+        },
+        {
+          "id": 69969,
+          "reading": "かぎょう",
+          "word": "稼業",
+          "meaning": "実用的な仕事の熟練した実践。",
+          "tileIndex": 16,
+          "file": "next1248-ordinary67-word-69969.png",
+          "decision": "rescued-pass",
+          "review": "靴職人が靴を受け取り、修理し、客に返す様子。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            938,
+            938,
+            1240,
+            1240
+          ],
+          "sha256": "665bda00973879c84223152502da463c74bc406eaff16b716c1c9266cf767cae",
+          "localAsset": "sheet-67/tiles/next1248-ordinary67-word-69969.png"
+        }
+      ],
+      "reportSha256": "11a6707d52512015580f8905ea353a4c936044e0eddb0d99247998fe83a10542"
+    },
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-68.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-68.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-68.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-68-items.json",
+      "localSource": "sheet-68/original.png",
+      "localReport": "sheet-68/partial-proof.json",
+      "localReceivedItems": "sheet-68/received-items.json",
+      "sourceSha256": "3f5673c5ae7c4890c554f848218fd0d5bfcbbebfaa607b3c0397ca8c7eaf3206",
+      "receivedItemsSha256": "1810d29a0cf2f1139e360c9c4ba5de7c686c3061dae189de6784a70a4bce8972",
+      "items": [
+        {
+          "id": 70004,
+          "reading": "かんせつ",
+          "word": "間接",
+          "meaning": "間接的な方法や行為。",
+          "tileIndex": 1,
+          "file": "next1248-ordinary68-word-70004.png",
+          "decision": "rescued-pass",
+          "review": "差出人から受取人へ、配達員を介して手紙を届ける。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            8,
+            8,
+            410,
+            308
+          ],
+          "sha256": "78b9e7d97369f7ca8484187380ce1392ee96028577cee76732f268ab0ce63749",
+          "localAsset": "sheet-68/tiles/next1248-ordinary68-word-70004.png"
+        },
+        {
+          "id": 70107,
+          "reading": "けいほう",
+          "word": "警報",
+          "meaning": "危険を知らせるメッセージ。",
+          "tileIndex": 5,
+          "file": "next1248-ordinary68-word-70107.png",
+          "decision": "rescued-pass",
+          "review": "荒天時、屋外の拡声器から警報が鳴り、人々が気付く。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            8,
+            317,
+            308,
+            618
+          ],
+          "sha256": "f087774eef74b3473189ab0bf07b9640a2754d03903605c8e31d8549b87102a2",
+          "localAsset": "sheet-68/tiles/next1248-ordinary68-word-70107.png"
+        },
+        {
+          "id": 70122,
+          "reading": "けんぶん",
+          "word": "見聞",
+          "meaning": "研究や経験や指導によって得た知識。",
+          "tileIndex": 6,
+          "file": "next1248-ordinary68-word-70122.png",
+          "decision": "rescued-pass",
+          "review": "野外観察と資料で得た知識を書き留める。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            318,
+            317,
+            619,
+            618
+          ],
+          "sha256": "8f7239b74f09e9352a7c729d750849757bea7a9f13aa4e7b816d4feda698c9b1",
+          "localAsset": "sheet-68/tiles/next1248-ordinary68-word-70122.png"
+        },
+        {
+          "id": 70141,
+          "reading": "こういん",
+          "word": "行員",
+          "meaning": "お金を受け取ったり払ったりする銀行職員。",
+          "tileIndex": 7,
+          "file": "next1248-ordinary68-word-70141.png",
+          "decision": "rescued-pass",
+          "review": "窓口の銀行職員が客に紙幣を渡し、周囲に帳簿と硬貨がある。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            628,
+            317,
+            930,
+            618
+          ],
+          "sha256": "f474af25d97a612808f6af313718f2d9845549e4fcd70ba66fce82a4c8a8a5bd",
+          "localAsset": "sheet-68/tiles/next1248-ordinary68-word-70141.png"
+        },
+        {
+          "id": 70142,
+          "reading": "こうえき",
+          "word": "交易",
+          "meaning": "財貨とサービスの商業上の交易（国内もしくは国際市場での売買）。",
+          "tileIndex": 8,
+          "file": "next1248-ordinary68-word-70142.png",
+          "decision": "rescued-pass",
+          "review": "対岸の市場同士が船を使い、異なる商品を交換する。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            939,
+            317,
+            1240,
+            618
+          ],
+          "sha256": "7c9a693fed663b85a107aafc40683b5f7e88ce3281474ff036b939e20fee3640",
+          "localAsset": "sheet-68/tiles/next1248-ordinary68-word-70142.png"
+        },
+        {
+          "id": 70152,
+          "reading": "こうげん",
+          "word": "公言",
+          "meaning": "ある信念または意見の公然の（真または偽の）言明。",
+          "tileIndex": 10,
+          "file": "next1248-ordinary68-word-70152.png",
+          "decision": "rescued-pass",
+          "review": "演台に立ち、聴衆の前で遊具について意見を発表する。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            318,
+            627,
+            620,
+            929
+          ],
+          "sha256": "3a140d1093a2e58929d0b6e318970bec6ee43d9be4e1b52eaab58714a6bbc5d8",
+          "localAsset": "sheet-68/tiles/next1248-ordinary68-word-70152.png"
+        },
+        {
+          "id": 70214,
+          "reading": "さいげん",
+          "word": "再現",
+          "meaning": "再び創造する行為。",
+          "tileIndex": 11,
+          "file": "next1248-ordinary68-word-70214.png",
+          "decision": "rescued-pass",
+          "review": "鳥の巣箱の図をもとに、同じ形の巣箱を作り直す。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            628,
+            628,
+            930,
+            929
+          ],
+          "sha256": "e654c09c6fe972f6951b3490aa68e85193b17017aec8d4347bc13b28e2b2cd0f",
+          "localAsset": "sheet-68/tiles/next1248-ordinary68-word-70214.png"
+        },
+        {
+          "id": 70285,
+          "reading": "しゅっし",
+          "word": "出資",
+          "meaning": "資金を調達する行為。",
+          "tileIndex": 12,
+          "file": "next1248-ordinary68-word-70285.png",
+          "decision": "rescued-pass",
+          "review": "仲間が工具をそろえる費用を共同の箱に出し合う。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            939,
+            628,
+            1240,
+            929
+          ],
+          "sha256": "37e1c439c5e9d716943415c847a8de6630f588aff526404862dd59002f29db16",
+          "localAsset": "sheet-68/tiles/next1248-ordinary68-word-70285.png"
+        },
+        {
+          "id": 70419,
+          "reading": "せいたい",
+          "word": "生態",
+          "meaning": "生きている有機物と関連しているような環境。",
+          "tileIndex": 16,
+          "file": "next1248-ordinary68-word-70419.png",
+          "decision": "rescued-pass",
+          "review": "水辺と水中の生物を合わせ、同じ環境での暮らしを示す。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            939,
+            938,
+            1240,
+            1240
+          ],
+          "sha256": "86bdb6aac9d3afe85516ae97c715b8d9c156491ec3e07f5e597d6579ff89913c",
+          "localAsset": "sheet-68/tiles/next1248-ordinary68-word-70419.png"
+        }
+      ],
+      "reportSha256": "eed5336f3a104c4e74df0933c4eeddb708b7ff3deaa9ed7e5808fd1f947c1ebd"
+    }
+  ]
+}
