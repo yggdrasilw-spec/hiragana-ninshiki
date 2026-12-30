@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "dictionarySha256": "45d8eb21c11d777a228f91caba38f0e062c4273a5896e7172bf8979bfb06e28c",
+  "approvedCount": 6,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-147.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-147.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-147.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-147-items.json",
+      "localSource": "sheet-147/original.png",
+      "localReport": "sheet-147/partial-proof.json",
+      "localReceivedItems": "sheet-147/received-items.json",
+      "sourceSha256": "0eccb1d25741aa38d75c9ddea5c7cbd019829590f4100268240bae2e586db1fe",
+      "receivedItemsSha256": "8baedaf92be9193fa4de454bb2f03128af378086a155eccbc697e3d5c2483727",
+      "items": [
+        {
+          "id": 79565,
+          "reading": "あにみずむ",
+          "word": "アニミズム",
+          "meaning": "すべての自然の物と宇宙そのものが魂を持つ考え。",
+          "tileIndex": 1,
+          "file": "next2048-ordinary147-word-79565.png",
+          "decision": "rescued-pass",
+          "review": "山や川、木に宿る魂を顔を持つ姿で描いている。 48px・96pxで確認。隣接コマの混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            7,
+            8,
+            510,
+            510
+          ],
+          "sha256": "77cddd6051c728f6aa4e0d2fcf0dc39431e3278a42b27f95e5b4cc86e360b79a",
+          "localAsset": "sheet-147/tiles/next2048-ordinary147-word-79565.png"
+        },
+        {
+          "id": 79678,
+          "reading": "いんしゅう",
+          "word": "因習",
+          "meaning": "慣例的である結果としての正統派的慣行。",
+          "tileIndex": 7,
+          "file": "next2048-ordinary147-word-79678.png",
+          "decision": "rescued-pass",
+          "review": "三世代が同じ伝統の作業を一緒に行い、受け継ぐ慣行を示している。 48px・96pxで確認。隣接コマの混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1030,
+            519,
+            1528,
+            1018
+          ],
+          "sha256": "7388e50f0892d6bf206bd17fb489acdf5f742ecf4c7c1d3a916bd54a5ad2899d",
+          "localAsset": "sheet-147/tiles/next2048-ordinary147-word-79678.png"
+        },
+        {
+          "id": 79688,
+          "reading": "うぃにんぐ",
+          "word": "ウィニング",
+          "meaning": "大きな困難を経て成功する。",
+          "tileIndex": 8,
+          "file": "next2048-ordinary147-word-79688.png",
+          "decision": "rescued-pass",
+          "review": "困難な道を越えてゴールに着き、達成を喜ぶ人物が見える。 48px・96pxで確認。隣接コマの混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1539,
+            519,
+            2039,
+            1018
+          ],
+          "sha256": "61dfbae6f1841b7bacbcbc63966c5ac6e1bfae6e3c84e90c2d2fcce7e967a9c8",
+          "localAsset": "sheet-147/tiles/next2048-ordinary147-word-79688.png"
+        },
+        {
+          "id": 79753,
+          "reading": "えしっくす",
+          "word": "エシックス",
+          "meaning": "倫理的価値と規定の哲学的研究。",
+          "tileIndex": 11,
+          "file": "next2048-ordinary147-word-79753.png",
+          "decision": "rescued-pass",
+          "review": "天秤と正誤の印を囲み、善悪の基準を話し合っている。 48px・96pxで確認。隣接コマの混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1030,
+            1029,
+            1529,
+            1529
+          ],
+          "sha256": "e8cf1edf1e0e278299761dc341111e2abac90c7cfdc68a941aad7c3e1dd41f63",
+          "localAsset": "sheet-147/tiles/next2048-ordinary147-word-79753.png"
+        },
+        {
+          "id": 79781,
+          "reading": "えんぱいあ",
+          "word": "エンパイア",
+          "meaning": "国家の長として皇帝を戴く君主国。",
+          "tileIndex": 12,
+          "file": "next2048-ordinary147-word-79781.png",
+          "decision": "rescued-pass",
+          "review": "冠を戴く皇帝と、その下に広がる領土が見える。 48px・96pxで確認。隣接コマの混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1540,
+            1029,
+            2039,
+            1529
+          ],
+          "sha256": "2cff60d05719ac82b71956e2600aec881d618ca9d85dbbdaada965a007205b6b",
+          "localAsset": "sheet-147/tiles/next2048-ordinary147-word-79781.png"
+        },
+        {
+          "id": 79811,
+          "reading": "おちゃのこ",
+          "word": "御茶の子",
+          "meaning": "するのが簡単である仕事のいずれか。",
+          "tileIndex": 14,
+          "file": "next2048-ordinary147-word-79811.png",
+          "decision": "rescued-pass",
+          "review": "スイッチ一つで明かりがともる、ごく簡単な作業を示す。 48px・96pxで確認。隣接コマの混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            520,
+            1540,
+            1018,
+            2038
+          ],
+          "sha256": "2cc172a6b98267b436101b2d8d0d02f1152970ed31b582e71560bcd7f60e7b81",
+          "localAsset": "sheet-147/tiles/next2048-ordinary147-word-79811.png"
+        }
+      ],
+      "reportSha256": "987e50a95833c0136d9571991a2ee8aad1444172b7faf31c8f29f4614594b9c0"
+    }
+  ]
+}

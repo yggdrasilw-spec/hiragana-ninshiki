@@ -9,6 +9,10 @@ from PIL import Image, ImageOps
 METHOD = 'magenta-grid-partial-measured-v1'
 # Original PNG SHA, received items SHA and physical cell -> planned tile index.
 SOURCES = {
+    '0eccb1d25741aa38d75c9ddea5c7cbd019829590f4100268240bae2e586db1fe': (
+        '8baedaf92be9193fa4de454bb2f03128af378086a155eccbc697e3d5c2483727',
+        ((1, 2, 3, 4), (5, 6, 7, 8), (9, 10, 11, 12), (13, 14, 15, 16)),
+    ),
     'ddd430245c6127cf7ea9dee4fac24849fcfa7ff8a19277805ba67b8275459285': (
         '06e4bebbe18c071c4f3dc129402db4ab4f052f6a0ca2dc414b296cecb095d7a6',
         ((1, 2, 3, 4), (5, 6, 7, 8), (9, 10, 11, 12), (13, 14, 15, 16)),
@@ -89,6 +93,7 @@ SOURCES = {
 }
 # Non-default dimensions are pinned to specific original PNG hashes.
 SOURCE_SIZES = {
+    '0eccb1d25741aa38d75c9ddea5c7cbd019829590f4100268240bae2e586db1fe': (2048, 2048),
     'ddd430245c6127cf7ea9dee4fac24849fcfa7ff8a19277805ba67b8275459285': (2048, 2048),
     'd151846c3ac04d52e1f387d4aabc2ca6994adcce0ea927d0ed50539c77c7b703': (2048, 2048),
     '9760c33463710f739d4489c3b0745bcc6f7564a66636237a72a57a16d0d065fd': (2048, 2048),
