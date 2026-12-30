@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "dictionarySha256": "95aaf9d5a66da1d7ac2b43564664bf78c266f1118e82d2523b8e51d9b5c2544c",
+  "approvedCount": 9,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-154.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-154.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-154.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-154-items.json",
+      "localSource": "sheet-154/original.png",
+      "localReport": "sheet-154/partial-proof.json",
+      "localReceivedItems": "sheet-154/received-items.json",
+      "sourceSha256": "cdc520cf814a3d23f4781c6166769085b20ad822cad294f2df2fa08aae336cb2",
+      "receivedItemsSha256": "21e400dfce0390d6c371e0f937ea2d5014a5675b98d0d53f238eab0108508726",
+      "items": [
+        {
+          "id": 81453,
+          "reading": "ひょうごう",
+          "word": "表号",
+          "meaning": "慣習的な意味を獲得した任意の（書かれたまたは印刷された）記号。",
+          "tileIndex": 1,
+          "file": "next2048-ordinary154-word-81453.png",
+          "decision": "rescued-pass",
+          "review": "二人が自転車を降り、同じ標識を見て行動する。慣習的な記号の用途が伝わる。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            7,
+            7,
+            510,
+            509
+          ],
+          "sha256": "d9bdd560f4318248dea0639c1b932c4a17fd726e6a3ffa8d96f0a02f5cf505e4",
+          "localAsset": "sheet-154/tiles/next2048-ordinary154-word-81453.png"
+        },
+        {
+          "id": 81496,
+          "reading": "びょうたい",
+          "word": "病態",
+          "meaning": "健康あるいは正常な状態から逸脱した状況の総称。",
+          "tileIndex": 2,
+          "file": "next2048-ordinary154-word-81496.png",
+          "decision": "rescued-pass",
+          "review": "同じ人物の正常な腕と赤く腫れた腕を対比。正常から外れた状態の例が見える。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            518,
+            7,
+            1020,
+            509
+          ],
+          "sha256": "257bbdc18e23950b2e5077633b33d230fefa4169bc13da1a733cac9cd58c3b64",
+          "localAsset": "sheet-154/tiles/next2048-ordinary154-word-81496.png"
+        },
+        {
+          "id": 81587,
+          "reading": "ぶぎーまん",
+          "word": "ブギーマン",
+          "meaning": "子供をおどかすときに用いる想像上の怪物。",
+          "tileIndex": 5,
+          "file": "next2048-ordinary154-word-81587.png",
+          "decision": "rescued-pass",
+          "review": "語り手と子供の頭上の想像の中だけに怪物が現れる。既存キャラクターと見分けがつき、怖がらせる話の文脈がある。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            7,
+            517,
+            510,
+            1019
+          ],
+          "sha256": "6e3040144df13d980c411a8a9249371cd7716283cbfd91481c983b697e021424",
+          "localAsset": "sheet-154/tiles/next2048-ordinary154-word-81587.png"
+        },
+        {
+          "id": 81598,
+          "reading": "ぶらすりー",
+          "word": "ブラスリー",
+          "meaning": "食事と同様ビールやワインを出す小さなレストラン; 通例低価格。",
+          "tileIndex": 6,
+          "file": "next2048-ordinary154-word-81598.png",
+          "decision": "rescued-pass",
+          "review": "小規模な食堂で客に食事を出し、ワインも置く。皿とグラスの両方を確認。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            518,
+            517,
+            1020,
+            1019
+          ],
+          "sha256": "7831d44b8efde6c46e6f2fb3938630171ad784aecac1a80eb49016dd08a44f38",
+          "localAsset": "sheet-154/tiles/next2048-ordinary154-word-81598.png"
+        },
+        {
+          "id": 81687,
+          "reading": "ほうむかん",
+          "word": "法務官",
+          "meaning": "軍の司令官の法律顧問として仕える参謀将校。",
+          "tileIndex": 7,
+          "file": "next2048-ordinary154-word-81687.png",
+          "decision": "rescued-pass",
+          "review": "書類を手にした法律顧問が制服姿の司令官に説明する。規則の本と二者の関係が見える。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1028,
+            517,
+            1530,
+            1019
+          ],
+          "sha256": "f86372a5c18082d5fd5b725bac02663fda2d8fc5f6438f3872917ff525389277",
+          "localAsset": "sheet-154/tiles/next2048-ordinary154-word-81687.png"
+        },
+        {
+          "id": 81689,
+          "reading": "ほうりつか",
+          "word": "法律家",
+          "meaning": "民法または国際法に精通した法学者。",
+          "tileIndex": 9,
+          "file": "next2048-ordinary154-word-81689.png",
+          "decision": "rescued-pass",
+          "review": "書斎で法学者が大きな法規の本の二つの条文を比較する。法学の題材が場面中央にある。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            7,
+            1027,
+            510,
+            1529
+          ],
+          "sha256": "f41b03cece85eca83d74ffdca6f74f95b634407873629646b50f9bcddb69cb50",
+          "localAsset": "sheet-154/tiles/next2048-ordinary154-word-81689.png"
+        },
+        {
+          "id": 81719,
+          "reading": "ぼうじょう",
+          "word": "亡状",
+          "meaning": "礼儀正しさの欠如; 他への尊敬をしめすことができないこと; 他人に対するいたわりを示さないこと。",
+          "tileIndex": 11,
+          "file": "next2048-ordinary154-word-81719.png",
+          "decision": "rescued-pass",
+          "review": "列の前に割り入る人物に並んだ人たちが驚き、非礼が伝わる。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1028,
+            1027,
+            1530,
+            1529
+          ],
+          "sha256": "3e1e88522f7113c4d81ddb85f507214f176dbe5976a65efd13d802baed0a2352",
+          "localAsset": "sheet-154/tiles/next2048-ordinary154-word-81719.png"
+        },
+        {
+          "id": 81740,
+          "reading": "まあじゃん",
+          "word": "麻雀",
+          "meaning": "4人で144のパイを使って行う中国のゲーム。",
+          "tileIndex": 14,
+          "file": "next2048-ordinary154-word-81740.png",
+          "decision": "rescued-pass",
+          "review": "四人が牌を載せた緑の卓を囲む。牌と麻雀の卓が分かる。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            518,
+            1538,
+            1020,
+            2040
+          ],
+          "sha256": "ced9b1c7b6094a4b6489071902bd0510bab614c768b1e77ce0965d9d5d77eb56",
+          "localAsset": "sheet-154/tiles/next2048-ordinary154-word-81740.png"
+        },
+        {
+          "id": 81759,
+          "reading": "またどーる",
+          "word": "マタドール",
+          "meaning": "最後のパセを行い、雄牛を殺すことを任ぜられる、主役の闘牛士。",
+          "tileIndex": 15,
+          "file": "next2048-ordinary154-word-81759.png",
+          "decision": "rescued-pass",
+          "review": "闘牛場に立つ闘牛士が特徴的な衣装と赤い布を身につける。肩書きの札は補助。攻撃や手順の描写はない。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1028,
+            1538,
+            1530,
+            2040
+          ],
+          "sha256": "834b209b2ddd91b8d13180192787943b025365709efbca8c1ebd9ff9b6cfa836",
+          "localAsset": "sheet-154/tiles/next2048-ordinary154-word-81759.png"
+        }
+      ],
+      "reportSha256": "8e470216f0316b9b4a67806d8e6656e8681050876a840236cc169cf2d5b43ad2"
+    }
+  ]
+}
