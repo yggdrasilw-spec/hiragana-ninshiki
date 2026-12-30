@@ -1,4 +1,4 @@
-"""Replay explicitly approved partial crops from two enrolled source sheets."""
+"""Replay explicitly approved partial crops from enrolled source sheets."""
 
 import io
 import re
@@ -34,6 +34,19 @@ SOURCES = {
         '97c9f7106bd78033af292c56b18a69dc7a63ba8987235352e0f8561753dd2581',
         ((None, None, 4), (5, 6, 7, 8), (9, 10, 11, 12), (13, 14, 15, 16)),
     ),
+    'b13ce56523969022ee22e2a7d1811c408f8c4da91f3c76b772d6685827c24e78': (
+        '928c04d54021caf06b61f155b0bfda3e29ea2346e84966d10e35f9a6c3f12d33',
+        ((1, 2, 3, 4), (5, 6, 7, 8), (9, 10, 11, 12), (13, 14, 15, 16)),
+    ),
+    'ad794158eb08d107f9161155d3c36db2446ed542ac46b726c71aad69ecb94cd6': (
+        '3d7d070e4f3faf51b145161cbd923ad278e0812b41023adcd5de57cdc55a6cea',
+        ((1, 2, 3, 4), (5, 6, 7, 8), (9, 10, 11, 12), (13, 14, 15, 16)),
+    ),
+}
+# Non-default dimensions are pinned to specific original PNG hashes.
+SOURCE_SIZES = {
+    'b13ce56523969022ee22e2a7d1811c408f8c4da91f3c76b772d6685827c24e78': (2048, 2048),
+    'ad794158eb08d107f9161155d3c36db2446ed542ac46b726c71aad69ecb94cd6': (2048, 2048),
 }
 ORDER = ('top', 'bottom', 'left', 'right')
 
@@ -68,9 +81,9 @@ def measure_side(strip):
     return {'spanPixels': int(support.size), 'supportedPixels': count, 'maxGapPixels': gap}
 
 
-def replay(grid, image, layout, index, bands):
+def replay(grid, image, layout, index, bands, expected_size=(1248, 1248)):
     row, col = tile_position(layout, index)
-    require(image.size == (1248, 1248) and set(bands) == set(ORDER),
+    require(image.size == expected_size and set(bands) == set(ORDER),
             'Unexpected partial source geometry')
     require(all(isinstance(v, list) and len(v) == 2 and
                 all(type(p) is int for p in v) for v in bands.values()),
@@ -164,7 +177,8 @@ def verify_sheet(grid, entry, directory, local):
                     approval.get('noAdjacentContent') is True and
                     approval.get('noCriticalClipping') is True,
                     'Partial tile lacks explicit visual approval')
-            crop, evidence = replay(grid, image, layout, index, row['separatorBands'])
+            crop, evidence = replay(grid, image, layout, index, row['separatorBands'],
+                                    expected_size=SOURCE_SIZES.get(source_sha, (1248, 1248)))
             png = proof.png_bytes(crop)
             require(evidence == row['evidence'] and evidence['cropBox'] == approval['cropBox'] and
                     proof.digest(png) == row['sha256'] == approval['sha256'],
