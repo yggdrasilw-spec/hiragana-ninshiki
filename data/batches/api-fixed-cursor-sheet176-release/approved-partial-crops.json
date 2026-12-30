@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "dictionarySha256": "cf6af2172b418b77c9beb935be81e3032255d9afc09986f2a05d6d75ee327ea6",
+  "approvedCount": 1,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-176.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-176.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-176.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-176-items.json",
+      "localSource": "sheet-176/original.png",
+      "localReport": "sheet-176/partial-proof.json",
+      "localReceivedItems": "sheet-176/received-items.json",
+      "sourceSha256": "3a3fcc5831681c8ecd57b106836fa5cc06062e9fc7f038f49c43fe0947318771",
+      "receivedItemsSha256": "fe2696130e70eb19a60786aaf4ca899de93f16ca647df2d373c134dac623d9fd",
+      "reportSha256": "49c5c398c4002c82fdbd7b35207da6a1beef98e8846576ebbd0b8137b46cdc4b",
+      "items": [
+        {
+          "id": 92213,
+          "word": "じわる",
+          "reading": "じわる",
+          "meaning": "あとから少しずつ面白さなどが伝わり、笑いがこみ上げることをいう俗語。",
+          "tileIndex": 4,
+          "file": "next2048-followup176-word-92213.png",
+          "sha256": "b57f5da503ec1b38dd1202db5e932b9b8806bc47950d443775d264d90f88f28a",
+          "localAsset": "sheet-176/tiles/next2048-followup176-word-92213.png",
+          "cropBox": [
+            1538,
+            7,
+            2041,
+            511
+          ],
+          "decision": "rescued-pass",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "review": "同じ犬の絵を先に普通に見た子が、後から笑いをこらえる。48/96pxで絵・人物・反応の順が分かる。原本から再現し境界・隣接・欠けを確認。"
+        }
+      ]
+    }
+  ]
+}
