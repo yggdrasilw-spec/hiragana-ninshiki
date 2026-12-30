@@ -1,0 +1,202 @@
+{
+  "formatVersion": "1.0.0",
+  "purpose": "learning-only",
+  "dictionary": {
+    "revision": "e752984e7516a3b071d9f52d22369e4f777d18cd",
+    "sha256": "4826ee0c178b81aca651141c95282d1645b5177318009cb262291cd5746aa00b"
+  },
+  "candidateCount": 1394,
+  "existingSenseCount": 2030,
+  "dictionarySenseCount": 129535,
+  "categoryCounts": {
+    "allusion": 70,
+    "antonym": 222,
+    "homophone": 459,
+    "idiom": 89,
+    "near-synonym": 320,
+    "proverb": 78,
+    "yojijukugo": 156
+  },
+  "artifactFiles": {
+    "LICENSE-WORDNET.txt": {
+      "sha256": "6db402a0e02a4f28313d5e49af791ba1a1a80f70c175ac3310aeefd3c3e8c761",
+      "bytes": 1817
+    },
+    "PHRASE-NOTICES.md": {
+      "sha256": "5a475c39dc62f4ae2b1bf6b22ac14874186e21bef5c3e698669a47fc3ee4c3cb",
+      "bytes": 1277
+    },
+    "SOURCE-NOTICES.md": {
+      "sha256": "8994397a7f814bc1b9169cdebe84e933bd0192fb7c5b955dd9a6e4f7f06bd941",
+      "bytes": 3428
+    },
+    "legacy-idiom-example-additions.json": {
+      "sha256": "90db6a89d13ca015342f7429d8b306fe23a2ada43ddd46fcfcdad8227f97500e",
+      "bytes": 17697
+    },
+    "low-grade-source-attribution.json": {
+      "sha256": "efa4e6ed292fa88e70b8f99de62fa6f24112af8650873991b86b4a0fdfc0305e",
+      "bytes": 8156
+    },
+    "low-grade-study-senses.json": {
+      "sha256": "58792cb32cfe4b33e89f219c2afe44008ed2279da1de3a6c2dd5d6f8f18239bb",
+      "bytes": 23544
+    },
+    "phrase-source-attribution.json": {
+      "sha256": "0fc394fe77f37ab51cbb78aace37ada9ab28ada25d5733d1e5c5a0340a6d2637",
+      "bytes": 120699
+    },
+    "source-attribution.json": {
+      "sha256": "d9ba715d9ed143b3c3c83ff956cadc6240376a8bf48273432021747cb1a0862b",
+      "bytes": 568527
+    },
+    "study-phrases.json": {
+      "sha256": "9568730c4b40934e7ad21e650614b1916fd92adb37172fbe42315fd3a11ad419",
+      "bytes": 321076
+    },
+    "vocabulary-sidecar.json": {
+      "sha256": "757afcd5c9e8dd8b7e031a879f2d8964c9ec0e57901033036424b770429622fa",
+      "bytes": 1326947
+    }
+  },
+  "policies": {
+    "cpuPoolChange": false,
+    "dictionaryWrites": false,
+    "acceptSearchOnlyForms": false
+  },
+  "releaseVersion": "1.5.0",
+  "changes": {
+    "preserved": 1348,
+    "added": 46,
+    "removed": 0
+  },
+  "previousRelease": {
+    "releaseVersion": "1.4.0",
+    "candidateCount": 1348,
+    "artifactFiles": {
+      "manifest.json": {
+        "sha256": "febaa95ba04dc145734430d8791bc8027352540c39a939709d8121f33897be74",
+        "bytes": 5044
+      },
+      "LICENSE-WORDNET.txt": {
+        "sha256": "6db402a0e02a4f28313d5e49af791ba1a1a80f70c175ac3310aeefd3c3e8c761",
+        "bytes": 1817
+      },
+      "PHRASE-NOTICES.md": {
+        "sha256": "29f69cb191a16b241c24006ea67a24166e0f36c704e0fd21e79af0bc2ab5b3a9",
+        "bytes": 998
+      },
+      "SOURCE-NOTICES.md": {
+        "sha256": "8994397a7f814bc1b9169cdebe84e933bd0192fb7c5b955dd9a6e4f7f06bd941",
+        "bytes": 3428
+      },
+      "low-grade-source-attribution.json": {
+        "sha256": "efa4e6ed292fa88e70b8f99de62fa6f24112af8650873991b86b4a0fdfc0305e",
+        "bytes": 8156
+      },
+      "low-grade-study-senses.json": {
+        "sha256": "58792cb32cfe4b33e89f219c2afe44008ed2279da1de3a6c2dd5d6f8f18239bb",
+        "bytes": 23544
+      },
+      "phrase-source-attribution.json": {
+        "sha256": "0fc394fe77f37ab51cbb78aace37ada9ab28ada25d5733d1e5c5a0340a6d2637",
+        "bytes": 120699
+      },
+      "source-attribution.json": {
+        "sha256": "d83956a84590720a15f8e04ce21747f7336a19beff0dd98d1ee3787bab3fc8af",
+        "bytes": 545441
+      },
+      "study-phrases.json": {
+        "sha256": "9a8d092fd8fd7d79ef525d4e2d97a4761207ef8375d994027d9b1ddf52238b7c",
+        "bytes": 197144
+      },
+      "vocabulary-sidecar.json": {
+        "sha256": "9b431e9bc311b3170eda4b8003a896e0b7e2da03a703ba26b407f4f039d0387d",
+        "bytes": 1242831
+      }
+    }
+  },
+  "studyRegistry": {
+    "file": "study-phrases.json",
+    "sourceFile": "phrase-source-attribution.json",
+    "noticesFile": "PHRASE-NOTICES.md",
+    "formatVersion": "1.0.0",
+    "dictionary": {
+      "revision": "5cff68ce5bbf47e394a64c1fa12fc58da9a3ccc1",
+      "sha256": "8eecdeb7f226fcd99c19cc556668d4e3ac533256e9159a3025838a610c3c00f8"
+    },
+    "proposalsReviewed": 318,
+    "studySenseCount": 320,
+    "existingReferenceCount": 14,
+    "excludedProposals": 0,
+    "ordinaryMatchEligible": false
+  },
+  "editorialBatches": [
+    {
+      "batch": 9,
+      "added": 46,
+      "studySenses": 63,
+      "examples": 126
+    },
+    {
+      "batch": 10,
+      "added": 0,
+      "studySenses": 142,
+      "examples": 142
+    },
+    {
+      "batch": 11,
+      "added": 0,
+      "studySenses": 122,
+      "examples": 122
+    }
+  ],
+  "lowGradeReadingDisplay": {
+    "cards": 70,
+    "kanaFirstRecommendedCards": 57,
+    "oralGradeIsEditorial": true,
+    "wholeWordReadingGradeInferred": false
+  },
+  "lowGradeRegistry": {
+    "file": "low-grade-study-senses.json",
+    "sourceFile": "low-grade-source-attribution.json",
+    "proposalsReviewed": 23,
+    "studySenseCount": 18,
+    "existingSenseConnectionCount": 5,
+    "referenceRegistries": {
+      "data/shiritori-learning/vocabulary/study-idioms-1.0.0.json": {
+        "sha256": "3d90913ee6adfd93141fa5b397c23d4d5d9f7ec3779c2bc7fa8c62181d713e20",
+        "bytes": 12400
+      },
+      "data/shiritori-learning/vocabulary/1.3.0/study-phrases.json": {
+        "sha256": "9a8d092fd8fd7d79ef525d4e2d97a4761207ef8375d994027d9b1ddf52238b7c",
+        "bytes": 197144
+      },
+      "data/shiritori-learning/kanken-10-5.json": {
+        "sha256": "b05a82334c8a6ce11207c23beee13ba869105c0a734b91211d095e0da77acaed",
+        "bytes": 322484
+      }
+    },
+    "ordinaryMatchEligible": false
+  },
+  "addedCardReadingDisplay": {
+    "cards": 46,
+    "kanaFirstRecommendedCards": 33,
+    "wholeWordReadingGradeInferred": false
+  },
+  "studyExampleUpdates": {
+    "existingSenses": 327,
+    "addedExamples": 390,
+    "newStudySenseIds": 0,
+    "ordinaryMatchEligible": false,
+    "phraseRegistry": {
+      "file": "study-phrases.json",
+      "field": "additionalExamples",
+      "existingSenses": 312
+    },
+    "legacyRegistryAdditions": {
+      "file": "legacy-idiom-example-additions.json",
+      "existingSenses": 15
+    }
+  }
+}
