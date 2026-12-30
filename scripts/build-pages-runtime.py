@@ -32,6 +32,8 @@ if manifest.get('manifestVersion') == 2:
 runtime.update({
     'data/kana-feedback-reference.json',
     'data/shiritori-speech-readings.json',
+    'data/shiritori-learning/kanken-10-5.json',
+    'data/shiritori-learning/README.md',
     'data/image-coverage/review-2026-10-10.json',
     'data/image-coverage/review-updates.json',
     'data/batches/2026-10-11-jmdict.csv',
