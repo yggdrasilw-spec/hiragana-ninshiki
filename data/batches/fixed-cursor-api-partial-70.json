@@ -1,0 +1,489 @@
+{
+  "version": 1,
+  "method": "magenta-grid-partial-measured-v1",
+  "sourceSha256": "dc34161fe3a11c79d2eae5198ab30da4b2d56053c50ae1d5c7c8d9b541868ec9",
+  "receivedItemsSha256": "97c9f7106bd78033af292c56b18a69dc7a63ba8987235352e0f8561753dd2581",
+  "physicalRows": [
+    [
+      null,
+      null,
+      4
+    ],
+    [
+      5,
+      6,
+      7,
+      8
+    ],
+    [
+      9,
+      10,
+      11,
+      12
+    ],
+    [
+      13,
+      14,
+      15,
+      16
+    ]
+  ],
+  "tiles": [
+    {
+      "file": "next1248-ordinary70-word-68470.png",
+      "tileIndex": 6,
+      "separatorBands": {
+        "left": [
+          309,
+          316
+        ],
+        "right": [
+          620,
+          628
+        ],
+        "top": [
+          309,
+          317
+        ],
+        "bottom": [
+          620,
+          628
+        ]
+      },
+      "sha256": "cea0100509256082671371f338458e158915ff2899f2ccc59ff9828cb8590d34",
+      "evidence": {
+        "cropBox": [
+          316,
+          317,
+          620,
+          620
+        ],
+        "physicalRow": 2,
+        "physicalColumn": 2,
+        "boundaries": {
+          "top": {
+            "spanPixels": 319,
+            "supportedPixels": 319,
+            "maxGapPixels": 0
+          },
+          "bottom": {
+            "spanPixels": 319,
+            "supportedPixels": 319,
+            "maxGapPixels": 0
+          },
+          "left": {
+            "spanPixels": 319,
+            "supportedPixels": 317,
+            "maxGapPixels": 2
+          },
+          "right": {
+            "spanPixels": 319,
+            "supportedPixels": 317,
+            "maxGapPixels": 2
+          }
+        },
+        "edgeMagentaPixels": 0,
+        "edgeMagentaStatus": "clear"
+      }
+    },
+    {
+      "file": "next1248-ordinary70-word-68593.png",
+      "tileIndex": 7,
+      "separatorBands": {
+        "left": [
+          620,
+          628
+        ],
+        "right": [
+          932,
+          939
+        ],
+        "top": [
+          309,
+          317
+        ],
+        "bottom": [
+          620,
+          628
+        ]
+      },
+      "sha256": "f7ac5d86287f4903699144d3bfdee7e2536238f4397193c9f1d7eb67786f9cd7",
+      "evidence": {
+        "cropBox": [
+          628,
+          317,
+          932,
+          620
+        ],
+        "physicalRow": 2,
+        "physicalColumn": 3,
+        "boundaries": {
+          "top": {
+            "spanPixels": 319,
+            "supportedPixels": 319,
+            "maxGapPixels": 0
+          },
+          "bottom": {
+            "spanPixels": 319,
+            "supportedPixels": 319,
+            "maxGapPixels": 0
+          },
+          "left": {
+            "spanPixels": 319,
+            "supportedPixels": 317,
+            "maxGapPixels": 2
+          },
+          "right": {
+            "spanPixels": 319,
+            "supportedPixels": 317,
+            "maxGapPixels": 2
+          }
+        },
+        "edgeMagentaPixels": 0,
+        "edgeMagentaStatus": "clear"
+      }
+    },
+    {
+      "file": "next1248-ordinary70-word-68871.png",
+      "tileIndex": 8,
+      "separatorBands": {
+        "left": [
+          932,
+          939
+        ],
+        "right": [
+          1242,
+          1248
+        ],
+        "top": [
+          309,
+          317
+        ],
+        "bottom": [
+          620,
+          628
+        ]
+      },
+      "sha256": "dadeff05a38aa46744f0ee56cc842348f04339c4037def360c0dd7b9211b7412",
+      "evidence": {
+        "cropBox": [
+          939,
+          317,
+          1242,
+          620
+        ],
+        "physicalRow": 2,
+        "physicalColumn": 4,
+        "boundaries": {
+          "top": {
+            "spanPixels": 316,
+            "supportedPixels": 316,
+            "maxGapPixels": 0
+          },
+          "bottom": {
+            "spanPixels": 316,
+            "supportedPixels": 316,
+            "maxGapPixels": 0
+          },
+          "left": {
+            "spanPixels": 319,
+            "supportedPixels": 317,
+            "maxGapPixels": 2
+          },
+          "right": {
+            "spanPixels": 319,
+            "supportedPixels": 319,
+            "maxGapPixels": 0
+          }
+        },
+        "edgeMagentaPixels": 0,
+        "edgeMagentaStatus": "clear"
+      }
+    },
+    {
+      "file": "next1248-ordinary70-word-69121.png",
+      "tileIndex": 9,
+      "separatorBands": {
+        "left": [
+          0,
+          6
+        ],
+        "right": [
+          309,
+          316
+        ],
+        "top": [
+          620,
+          628
+        ],
+        "bottom": [
+          931,
+          939
+        ]
+      },
+      "sha256": "10d0a1c1d479831332543a44f18278ea8d3a21b2deaa14060f58b168fdf191af",
+      "evidence": {
+        "cropBox": [
+          6,
+          628,
+          309,
+          931
+        ],
+        "physicalRow": 3,
+        "physicalColumn": 1,
+        "boundaries": {
+          "top": {
+            "spanPixels": 316,
+            "supportedPixels": 316,
+            "maxGapPixels": 0
+          },
+          "bottom": {
+            "spanPixels": 316,
+            "supportedPixels": 316,
+            "maxGapPixels": 0
+          },
+          "left": {
+            "spanPixels": 319,
+            "supportedPixels": 319,
+            "maxGapPixels": 0
+          },
+          "right": {
+            "spanPixels": 319,
+            "supportedPixels": 319,
+            "maxGapPixels": 0
+          }
+        },
+        "edgeMagentaPixels": 0,
+        "edgeMagentaStatus": "clear"
+      }
+    },
+    {
+      "file": "next1248-ordinary70-word-69141.png",
+      "tileIndex": 10,
+      "separatorBands": {
+        "left": [
+          309,
+          316
+        ],
+        "right": [
+          620,
+          628
+        ],
+        "top": [
+          620,
+          628
+        ],
+        "bottom": [
+          931,
+          939
+        ]
+      },
+      "sha256": "149ee81e19a1042ef33bb0656b6541a93af3740143810a30a51af6b5e48fb6b9",
+      "evidence": {
+        "cropBox": [
+          316,
+          628,
+          620,
+          931
+        ],
+        "physicalRow": 3,
+        "physicalColumn": 2,
+        "boundaries": {
+          "top": {
+            "spanPixels": 319,
+            "supportedPixels": 319,
+            "maxGapPixels": 0
+          },
+          "bottom": {
+            "spanPixels": 319,
+            "supportedPixels": 319,
+            "maxGapPixels": 0
+          },
+          "left": {
+            "spanPixels": 319,
+            "supportedPixels": 319,
+            "maxGapPixels": 0
+          },
+          "right": {
+            "spanPixels": 319,
+            "supportedPixels": 319,
+            "maxGapPixels": 0
+          }
+        },
+        "edgeMagentaPixels": 0,
+        "edgeMagentaStatus": "clear"
+      }
+    },
+    {
+      "file": "next1248-ordinary70-word-69180.png",
+      "tileIndex": 11,
+      "separatorBands": {
+        "left": [
+          620,
+          628
+        ],
+        "right": [
+          932,
+          939
+        ],
+        "top": [
+          620,
+          628
+        ],
+        "bottom": [
+          931,
+          939
+        ]
+      },
+      "sha256": "e0a226e56ab9111863d21d2e0cb2e747ebd773cb27d159c4d8908f21b4484b3c",
+      "evidence": {
+        "cropBox": [
+          628,
+          628,
+          932,
+          931
+        ],
+        "physicalRow": 3,
+        "physicalColumn": 3,
+        "boundaries": {
+          "top": {
+            "spanPixels": 319,
+            "supportedPixels": 319,
+            "maxGapPixels": 0
+          },
+          "bottom": {
+            "spanPixels": 319,
+            "supportedPixels": 319,
+            "maxGapPixels": 0
+          },
+          "left": {
+            "spanPixels": 319,
+            "supportedPixels": 319,
+            "maxGapPixels": 0
+          },
+          "right": {
+            "spanPixels": 319,
+            "supportedPixels": 319,
+            "maxGapPixels": 0
+          }
+        },
+        "edgeMagentaPixels": 0,
+        "edgeMagentaStatus": "clear"
+      }
+    },
+    {
+      "file": "next1248-ordinary70-word-69240.png",
+      "tileIndex": 13,
+      "separatorBands": {
+        "left": [
+          0,
+          6
+        ],
+        "right": [
+          309,
+          316
+        ],
+        "top": [
+          931,
+          939
+        ],
+        "bottom": [
+          1242,
+          1248
+        ]
+      },
+      "sha256": "d2b919362b257cbc82f83408e37eb72216cb06dc859e19ba81e0d39f53cde6f7",
+      "evidence": {
+        "cropBox": [
+          6,
+          939,
+          309,
+          1242
+        ],
+        "physicalRow": 4,
+        "physicalColumn": 1,
+        "boundaries": {
+          "top": {
+            "spanPixels": 316,
+            "supportedPixels": 316,
+            "maxGapPixels": 0
+          },
+          "bottom": {
+            "spanPixels": 316,
+            "supportedPixels": 316,
+            "maxGapPixels": 0
+          },
+          "left": {
+            "spanPixels": 317,
+            "supportedPixels": 317,
+            "maxGapPixels": 0
+          },
+          "right": {
+            "spanPixels": 317,
+            "supportedPixels": 317,
+            "maxGapPixels": 0
+          }
+        },
+        "edgeMagentaPixels": 0,
+        "edgeMagentaStatus": "clear"
+      }
+    },
+    {
+      "file": "next1248-ordinary70-word-69443.png",
+      "tileIndex": 16,
+      "separatorBands": {
+        "left": [
+          932,
+          939
+        ],
+        "right": [
+          1242,
+          1248
+        ],
+        "top": [
+          931,
+          939
+        ],
+        "bottom": [
+          1242,
+          1248
+        ]
+      },
+      "sha256": "e7299ec52efa55dbd262f64ec84d8aa88a7d3fe0d890fbc895acbd1202c3d288",
+      "evidence": {
+        "cropBox": [
+          939,
+          939,
+          1242,
+          1242
+        ],
+        "physicalRow": 4,
+        "physicalColumn": 4,
+        "boundaries": {
+          "top": {
+            "spanPixels": 316,
+            "supportedPixels": 316,
+            "maxGapPixels": 0
+          },
+          "bottom": {
+            "spanPixels": 316,
+            "supportedPixels": 316,
+            "maxGapPixels": 0
+          },
+          "left": {
+            "spanPixels": 317,
+            "supportedPixels": 317,
+            "maxGapPixels": 0
+          },
+          "right": {
+            "spanPixels": 317,
+            "supportedPixels": 317,
+            "maxGapPixels": 0
+          }
+        },
+        "edgeMagentaPixels": 0,
+        "edgeMagentaStatus": "clear"
+      }
+    }
+  ]
+}

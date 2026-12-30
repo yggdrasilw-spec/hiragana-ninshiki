@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "dictionarySha256": "f1173932d3d51a3d12a4681e946e1698c63a5b852de903a3c540faf92e941d08",
+  "approvedCount": 8,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-70.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-70.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-70.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-70-items.json",
+      "localSource": "sheet-70/original.png",
+      "localReport": "sheet-70/partial-proof.json",
+      "localReceivedItems": "sheet-70/received-items.json",
+      "sourceSha256": "dc34161fe3a11c79d2eae5198ab30da4b2d56053c50ae1d5c7c8d9b541868ec9",
+      "receivedItemsSha256": "97c9f7106bd78033af292c56b18a69dc7a63ba8987235352e0f8561753dd2581",
+      "items": [
+        {
+          "id": 68470,
+          "reading": "ちんじゅつ",
+          "word": "陳述",
+          "meaning": "述べられたまたは言い切られたメッセージ; 詳細や事実などについて述べる（口頭、または書面の）コミュニケーション。",
+          "tileIndex": 6,
+          "file": "next1248-ordinary70-word-68470.png",
+          "decision": "rescued-pass",
+          "review": "証拠にあたる絵札を順に示し、会合で出来事を説明する。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            316,
+            317,
+            620,
+            620
+          ],
+          "sha256": "cea0100509256082671371f338458e158915ff2899f2ccc59ff9828cb8590d34",
+          "localAsset": "sheet-70/tiles/next1248-ordinary70-word-68470.png"
+        },
+        {
+          "id": 68593,
+          "reading": "すぽーくすまん",
+          "word": "スポークスマン",
+          "meaning": "男性の代弁者。",
+          "tileIndex": 7,
+          "file": "next1248-ordinary70-word-68593.png",
+          "decision": "rescued-pass",
+          "review": "集団の意見を示す付箋の前で、男性が集団を代表して話す。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            628,
+            317,
+            932,
+            620
+          ],
+          "sha256": "f7ac5d86287f4903699144d3bfdee7e2536238f4397193c9f1d7eb67786f9cd7",
+          "localAsset": "sheet-70/tiles/next1248-ordinary70-word-68593.png"
+        },
+        {
+          "id": 68871,
+          "reading": "ふか",
+          "word": "負荷",
+          "meaning": "発電機または発電所の出力。",
+          "tileIndex": 8,
+          "file": "next1248-ordinary70-word-68871.png",
+          "decision": "rescued-pass",
+          "review": "同じ発電所から一灯と三灯に給電し、供給する電力の違いを図示。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            939,
+            317,
+            1242,
+            620
+          ],
+          "sha256": "dadeff05a38aa46744f0ee56cc842348f04339c4037def360c0dd7b9211b7412",
+          "localAsset": "sheet-70/tiles/next1248-ordinary70-word-68871.png"
+        },
+        {
+          "id": 69121,
+          "reading": "くらべ",
+          "word": "競べ",
+          "meaning": "比較できる性質。",
+          "tileIndex": 9,
+          "file": "next1248-ordinary70-word-69121.png",
+          "decision": "rescued-pass",
+          "review": "横に並べた二つの木の実を一人が観察して比較する。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            6,
+            628,
+            309,
+            931
+          ],
+          "sha256": "10d0a1c1d479831332543a44f18278ea8d3a21b2deaa14060f58b168fdf191af",
+          "localAsset": "sheet-70/tiles/next1248-ordinary70-word-69121.png"
+        },
+        {
+          "id": 69141,
+          "reading": "こうい",
+          "word": "高位",
+          "meaning": "高位の官職、階級、地位。",
+          "tileIndex": 10,
+          "file": "next1248-ordinary70-word-69141.png",
+          "decision": "rescued-pass",
+          "review": "役職の上段に座った人物が、下段の各係から報告を受ける。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            316,
+            628,
+            620,
+            931
+          ],
+          "sha256": "149ee81e19a1042ef33bb0656b6541a93af3740143810a30a51af6b5e48fb6b9",
+          "localAsset": "sheet-70/tiles/next1248-ordinary70-word-69141.png"
+        },
+        {
+          "id": 69180,
+          "reading": "さがり",
+          "word": "下がり",
+          "meaning": "何かがより小さく、低くなっていく変化。",
+          "tileIndex": 11,
+          "file": "next1248-ordinary70-word-69180.png",
+          "decision": "rescued-pass",
+          "review": "同じ容器で内容物の上端が下がることを赤線と矢印で示す。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            628,
+            628,
+            932,
+            931
+          ],
+          "sha256": "e0a226e56ab9111863d21d2e0cb2e747ebd773cb27d159c4d8908f21b4484b3c",
+          "localAsset": "sheet-70/tiles/next1248-ordinary70-word-69180.png"
+        },
+        {
+          "id": 69240,
+          "reading": "しれん",
+          "word": "試練",
+          "meaning": "厳しく辛い経験。",
+          "tileIndex": 13,
+          "file": "next1248-ordinary70-word-69240.png",
+          "decision": "rescued-pass",
+          "review": "難しい橋の工作に失敗し、何度も組み直して完成させる。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            6,
+            939,
+            309,
+            1242
+          ],
+          "sha256": "d2b919362b257cbc82f83408e37eb72216cb06dc859e19ba81e0d39f53cde6f7",
+          "localAsset": "sheet-70/tiles/next1248-ordinary70-word-69240.png"
+        },
+        {
+          "id": 69443,
+          "reading": "なげき",
+          "word": "嘆き",
+          "meaning": "悲しみと悲哀の叫び。",
+          "tileIndex": 16,
+          "file": "next1248-ordinary70-word-69443.png",
+          "decision": "rescued-pass",
+          "review": "模型が見当たらない机の前で大きく口を開けて泣き、友人がそばで見守る。 48px・96pxで主要部を確認。隣セルの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            939,
+            939,
+            1242,
+            1242
+          ],
+          "sha256": "e7299ec52efa55dbd262f64ec84d8aa88a7d3fe0d890fbc895acbd1202c3d288",
+          "localAsset": "sheet-70/tiles/next1248-ordinary70-word-69443.png"
+        }
+      ],
+      "reportSha256": "7f76d09575090ce3890f0e8604aa10349f9b7b9f1a86ebd1ae7f23dd28a500dd"
+    }
+  ]
+}
