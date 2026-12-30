@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "source": "OpenAI Image API partial crop",
+  "tiles": [
+    {
+      "id": 80482,
+      "file": "next2048-ordinary150-word-80482.png",
+      "tileIndex": 7,
+      "cropBox": [
+        1028,
+        518,
+        1531,
+        1020
+      ],
+      "sha256": "a10ebab795c03fe28ee7ae5ca3495a76314aa1d1066f1cb52be1ea498ed0a459",
+      "sourceSha256": "fe864d5021f45354dbee92bed58cc5cd05fe6f2db54b72d5c6358c63e21050b9",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-150.png",
+      "method": "magenta-grid-partial-measured-v1"
+    },
+    {
+      "id": 80556,
+      "file": "next2048-ordinary150-word-80556.png",
+      "tileIndex": 13,
+      "cropBox": [
+        8,
+        1537,
+        509,
+        2040
+      ],
+      "sha256": "363d6a09c708259eb03b3436da2a91ef0dd08a610cfc1493fe65fabc5ce2f420",
+      "sourceSha256": "fe864d5021f45354dbee92bed58cc5cd05fe6f2db54b72d5c6358c63e21050b9",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-150.png",
+      "method": "magenta-grid-partial-measured-v1"
+    },
+    {
+      "id": 80560,
+      "file": "next2048-ordinary150-word-80560.png",
+      "tileIndex": 16,
+      "cropBox": [
+        1538,
+        1537,
+        2040,
+        2040
+      ],
+      "sha256": "2cd88ff8201f69e62ace6a2c2028f7906c5dbbcc66aa98998c907cbe2860237c",
+      "sourceSha256": "fe864d5021f45354dbee92bed58cc5cd05fe6f2db54b72d5c6358c63e21050b9",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-150.png",
+      "method": "magenta-grid-partial-measured-v1"
+    }
+  ]
+}

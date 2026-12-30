@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "dictionarySha256": "501d7bd50e15b543c4447ddd634e18d31abbc83ad59cae59926024fe2a2e556c",
+  "approvedCount": 3,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-150.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-150.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-150.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-150-items.json",
+      "localSource": "sheet-150/original.png",
+      "localReport": "sheet-150/partial-proof.json",
+      "localReceivedItems": "sheet-150/received-items.json",
+      "sourceSha256": "fe864d5021f45354dbee92bed58cc5cd05fe6f2db54b72d5c6358c63e21050b9",
+      "receivedItemsSha256": "6b606f02faee0219820b1c7ea542cf123833f2faf0c4f653715b49609f763230",
+      "items": [
+        {
+          "id": 80482,
+          "reading": "しはんぶん",
+          "word": "四半分",
+          "meaning": "4等分の1つ。",
+          "tileIndex": 7,
+          "file": "next2048-ordinary150-word-80482.png",
+          "decision": "rescued-pass",
+          "review": "円を4等分し、そのうちの1区画を着色している。 48px・96pxで判別でき、隣接混入と重要部の欠けがない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1028,
+            518,
+            1531,
+            1020
+          ],
+          "sha256": "a10ebab795c03fe28ee7ae5ca3495a76314aa1d1066f1cb52be1ea498ed0a459",
+          "localAsset": "sheet-150/tiles/next2048-ordinary150-word-80482.png"
+        },
+        {
+          "id": 80556,
+          "reading": "しょうおう",
+          "word": "照応",
+          "meaning": "交換による同位性。",
+          "tileIndex": 13,
+          "file": "next2048-ordinary150-word-80556.png",
+          "decision": "rescued-pass",
+          "review": "同じ種類の物を左右に並べ、双方向の矢印で交換しても対応することを示す。 48px・96pxで判別でき、隣接混入と重要部の欠けがない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            8,
+            1537,
+            509,
+            2040
+          ],
+          "sha256": "363d6a09c708259eb03b3436da2a91ef0dd08a610cfc1493fe65fabc5ce2f420",
+          "localAsset": "sheet-150/tiles/next2048-ordinary150-word-80556.png"
+        },
+        {
+          "id": 80560,
+          "reading": "しょうきん",
+          "word": "奨金",
+          "meaning": "公的に有益な会社に政府によって支払われる援助。",
+          "tileIndex": 16,
+          "file": "next2048-ordinary150-word-80560.png",
+          "decision": "rescued-pass",
+          "review": "公的機関が公益のあるエネルギー事業への助成を承認する。 48px・96pxで判別でき、隣接混入と重要部の欠けがない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1538,
+            1537,
+            2040,
+            2040
+          ],
+          "sha256": "2cd88ff8201f69e62ace6a2c2028f7906c5dbbcc66aa98998c907cbe2860237c",
+          "localAsset": "sheet-150/tiles/next2048-ordinary150-word-80560.png"
+        }
+      ],
+      "reportSha256": "9ceecb57e689f6d7fbe2bb0ad85c7ced3ec51a2ff003afebed25d2dcba243308"
+    }
+  ]
+}
