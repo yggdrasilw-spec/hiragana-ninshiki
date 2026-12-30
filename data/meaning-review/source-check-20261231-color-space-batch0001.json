@@ -1,0 +1,56 @@
+{
+  "base": "4c9323a42c1494ed49b509782e1d004c0ebd3569",
+  "sourceRows": 129535,
+  "changes": [
+    {
+      "id": 23252,
+      "reading": "いろくうかん",
+      "word": "色空間",
+      "meaning": "色を、決まったルールに従って座標（数の組）で表すしくみ。図は、赤・緑・青の強さで色を表すRGBの例です。",
+      "beforeMeaning": "色を規則的に並べ、一つ一つの色を座標で示せるようにした空間。",
+      "effectiveLevel": 5,
+      "status": "source-checked",
+      "checkedAt": "2026-12-31",
+      "expressionReview": "checked",
+      "senseCoverageReview": "checked",
+      "senseCoverageNote": "漢字形とかな形は一般概念の同義表記。RGBは一例。色域は表現可能な色の範囲を指す別義。",
+      "sources": [
+        "https://www.w3.org/TR/css-color-4/#interpolation-space",
+        "https://www.w3.org/TR/css-color-4/#predefined",
+        "https://ja.wikipedia.org/w/index.php?oldid=110673231"
+      ],
+      "sourceTitles": [
+        "W3C CSS Color Module Level 4: Color Space for Interpolation",
+        "W3C CSS Color Module Level 4: Predefined Color Spaces",
+        "日本語版Wikipedia「色空間」の執筆者（CC BY-SA 4.0、導入部の要約）"
+      ],
+      "evidence": "W3C仕様は色空間に直交座標と極座標を区別しており、RGBの例は赤・緑・青の成分で表す。",
+      "reason": "図版の立方体を色空間全体の性質と誤解させない。"
+    },
+    {
+      "id": 108807,
+      "reading": "いろくうかん",
+      "word": "いろくうかん",
+      "meaning": "色を、決まったルールに従って座標（数の組）で表すしくみ。図は、赤・緑・青の強さで色を表すRGBの例です。",
+      "beforeMeaning": "立方的に記述される色の空間である。",
+      "effectiveLevel": 4,
+      "status": "source-checked",
+      "checkedAt": "2026-12-31",
+      "expressionReview": "checked",
+      "senseCoverageReview": "checked",
+      "senseCoverageNote": "漢字形とかな形は一般概念の同義表記。RGBは一例。色域は表現可能な色の範囲を指す別義。",
+      "sources": [
+        "https://www.w3.org/TR/css-color-4/#interpolation-space",
+        "https://www.w3.org/TR/css-color-4/#predefined",
+        "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2366450"
+      ],
+      "sourceTitles": [
+        "W3C CSS Color Module Level 4: Color Space for Interpolation",
+        "W3C CSS Color Module Level 4: Predefined Color Spaces",
+        "JMdict / EDRDG・関連語の説明"
+      ],
+      "evidence": "W3C仕様は色空間に直交座標と極座標を区別しており、RGBの例は赤・緑・青の成分で表す。",
+      "reason": "図版の立方体を色空間全体の性質と誤解させない。"
+    }
+  ]
+}
