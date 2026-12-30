@@ -1,0 +1,160 @@
+"""Replay explicitly approved partial crops from two enrolled source sheets."""
+
+import io
+import re
+
+import numpy as np
+from PIL import Image, ImageOps
+
+METHOD = 'magenta-grid-partial-measured-v1'
+# Original PNG SHA, received items SHA and physical cell -> planned tile index.
+SOURCES = {
+    '7232c0ba433e7cb1f63204de167df40d8eb2af18ebed02830c1ef85c52b94d14': ('93d28ef1067581e20ec6b3140aa2d28f7da6a0986b4f0cc3fab72f63ba2e5c56', ((1, 2, 3, 4), (5, 6, 7, 8), (9, 10, 11, 12), (13, 14, 15, 16))),
+    'b683e6a5043d2daddc3b29c366bdf292893d9348f6adb4c828866a5934958832': (
+        '9c7f6db5c62498717ca74651195290897af6fb6ca43035ebe6fbe2282e347bf0',
+        ((1, 2, 3), (5, 6, 7, 8), (9, 10, 11, 12), (13, 14, 15, 16)),
+    ),
+    '9b3312e5f47dabc7a2a1cb601350fa72a9628435409631f375a51be6d1d49839': (
+        '8a3fb71b034363d5e5584ebcd81d85695865d817b59703518493e31cc97c3bfb',
+        ((1, 2, 3, 4), (5, 6, 7, 8), (9, 10, 11, 12), (13, 14, 15, 16)),
+    ),
+}
+ORDER = ('top', 'bottom', 'left', 'right')
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def tile_position(layout, index):
+    for row, order in enumerate(layout):
+        if index in order:
+            return row, order.index(index)
+    raise ValueError('Missing planned tile in partial source')
+
+
+def boundary(signal, band, expected):
+    lo, hi = band
+    require(0 <= lo < hi <= len(signal) and 2 <= hi - lo <= 13,
+            'Invalid partial divider extent')
+    require(abs((lo + hi - 1) / 2 - expected) <= 12,
+            'Partial divider displaced from observed row layout')
+
+
+def measure_side(strip):
+    support = strip.any(axis=0)
+    count = int(support.sum())
+    edges = np.flatnonzero(np.diff(np.r_[False, ~support, False]))
+    gap = max((int(y - x) for x, y in zip(edges[::2], edges[1::2])), default=0)
+    require(support.size and count * 100 >= support.size * 94 and gap <= 4,
+            'Partial divider has an unverified gap')
+    return {'spanPixels': int(support.size), 'supportedPixels': count, 'maxGapPixels': gap}
+
+
+def replay(grid, image, layout, index, bands):
+    row, col = tile_position(layout, index)
+    require(image.size == (1248, 1248) and set(bands) == set(ORDER),
+            'Unexpected partial source geometry')
+    require(all(isinstance(v, list) and len(v) == 2 and
+                all(type(p) is int for p in v) for v in bands.values()),
+            'Invalid divider coordinates')
+    top, bottom, left, right = (bands[key] for key in ORDER)
+    width, height = image.size
+    pixels = np.asarray(image)
+    broad = grid.legacy.marker_mask(pixels)
+    for band, expected in ((top, row * (height - 1) / 4),
+                           (bottom, (row + 1) * (height - 1) / 4)):
+        boundary(broad, band, expected)
+    for band, expected in ((left, col * (width - 1) / len(layout[row])),
+                           (right, (col + 1) * (width - 1) / len(layout[row]))):
+        boundary(broad.T, band, expected)
+    x, y, X, Y = box = [left[1], top[1], right[0], bottom[0]]
+    require(X - x >= 250 and Y - y >= 250, 'Partially measured cell is too small')
+    # Check entire sides, including their overlap with the neighboring divider.
+    strips = (
+        broad[top[0]:top[1], left[0]:right[1]],
+        broad[bottom[0]:bottom[1], left[0]:right[1]],
+        broad[top[0]:bottom[1], left[0]:left[1]].T,
+        broad[top[0]:bottom[1], right[0]:right[1]].T,
+    )
+    measured = {k: measure_side(strip) for k, strip in zip(ORDER, strips, strict=True)}
+    for y_band in (top, bottom):
+        for x_band in (left, right):
+            require(broad[y_band[0]:y_band[1], x_band[0]:x_band[1]].any(),
+                    'Partial dividers do not meet at a measured corner')
+    tile = pixels[y:Y, x:X]
+    require(not grid.marker_mask(tile).any(), 'Magenta divider inside partial crop')
+    ink = tile.min(axis=2) < 225
+    require(float(ink.mean()) >= 0.01, 'Partial crop is empty')
+    result = ImageOps.pad(image.crop(box), (256, 256),
+                          method=Image.Resampling.LANCZOS, color='white')
+    mild = grid.legacy.marker_mask(np.asarray(result))
+    perimeter = np.zeros_like(mild)
+    perimeter[[0, -1], :] = True
+    perimeter[:, [0, -1]] = True
+    count = int((mild & perimeter).sum())
+    sides = (mild[0], mild[-1], mild[:, 0], mild[:, -1])
+    excessive = count > mild.size * 0.0012 or any(side.mean() > 1 / 3 for side in sides)
+    edge = {'edgeMagentaPixels': count,
+            'edgeMagentaStatus': 'hold' if excessive else ('review-faint-edge' if count else 'clear')}
+    require(edge['edgeMagentaStatus'] != 'hold', 'Residual edge color exceeds the partial-crop limit')
+    return result, dict(cropBox=box, physicalRow=row + 1, physicalColumn=col + 1,
+                        boundaries=measured, **edge)
+
+
+def verify_sheet(grid, entry, directory, local):
+    import shiritori_margin_proof as proof
+    source_key = 'localSource' if local else 'source'
+    report_key = 'localReport' if local else 'cropValidation'
+    items_key = 'localReceivedItems' if local else 'receivedItems'
+    source = proof.checked_file(directory, entry[source_key]).read_bytes()
+    source_sha = proof.digest(source)
+    require(source_sha in SOURCES and source_sha == entry['sourceSha256'],
+            'Partial source is not enrolled')
+    items_sha, layout = SOURCES[source_sha]
+    require(entry['receivedItemsSha256'] == items_sha, 'Partial received items hash differs')
+    items = proof.read_json(proof.checked_file(directory, entry[items_key]), items_sha)
+    require(len(items) == 16 and [x['tileIndex'] for x in items] == list(range(1, 17)) and
+            len({x['id'] for x in items}) == 16, 'Invalid original tile mapping')
+    report = proof.read_json(proof.checked_file(directory, entry[report_key]), entry['reportSha256'])
+    require(report['version'] == 1 and report['method'] == METHOD and
+            report['sourceSha256'] == source_sha and report['receivedItemsSha256'] == items_sha and
+            report['physicalRows'] == [list(row) for row in layout] and
+            'passed' not in report, 'Invalid measured-partial report')
+    accepted = {row['file']: row for row in entry['items']}
+    require(len(accepted) == len(entry['items']) == len(report['tiles']) and
+            set(accepted) == {row['file'] for row in report['tiles']},
+            'Partial report and approvals differ')
+    verified = {}
+    with Image.open(io.BytesIO(source), formats=['PNG']) as opened:
+        image = opened.convert('RGB')
+        seen = set()
+        for row in report['tiles']:
+            name = row['file']
+            approval = accepted[name]
+            index = row['tileIndex']
+            require(type(index) is int and 1 <= index <= 16 and index not in seen,
+                    'Duplicate or invalid partial tile index')
+            seen.add(index)
+            item = items[index - 1]
+            require(index == approval['tileIndex'] and name == item['filename'] and
+                    re.fullmatch(r'[A-Za-z0-9_-]+\.png', name) and
+                    name.endswith(f"-word-{item['id']}.png") and
+                    all(approval[key] == item[key] for key in ('id', 'word', 'reading', 'meaning')),
+                    'Partial tile does not match original vocabulary and position')
+            require(approval['decision'] == 'rescued-pass' and approval['review'].strip() and
+                    approval.get('visibleAt48And96') is True and
+                    approval.get('noAdjacentContent') is True and
+                    approval.get('noCriticalClipping') is True,
+                    'Partial tile lacks explicit visual approval')
+            crop, evidence = replay(grid, image, layout, index, row['separatorBands'])
+            png = proof.png_bytes(crop)
+            require(evidence == row['evidence'] and evidence['cropBox'] == approval['cropBox'] and
+                    proof.digest(png) == row['sha256'] == approval['sha256'],
+                    'Partial crop geometry or image hash differs')
+            tile_path = approval['localAsset'] if local else f'assets/shiritori/{name}'
+            require(proof.checked_file(directory, tile_path).read_bytes() == png,
+                    'Partial PNG differs from original-source replay')
+            verified[name] = dict(evidence, tileIndex=index, sha256=row['sha256'])
+    return verified

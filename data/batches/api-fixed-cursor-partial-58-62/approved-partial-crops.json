@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "dictionarySha256": "4dae36ae73ac77284ea733f3bdbcf094f9b2941d108328a0b9bbfe9452929b20",
+  "approvedCount": 6,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-58.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-58.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-58.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-58-items.json",
+      "localSource": "sheet-58/original.png",
+      "localReport": "sheet-58/partial-proof.json",
+      "localReceivedItems": "sheet-58/received-items.json",
+      "sourceSha256": "b683e6a5043d2daddc3b29c366bdf292893d9348f6adb4c828866a5934958832",
+      "receivedItemsSha256": "9c7f6db5c62498717ca74651195290897af6fb6ca43035ebe6fbe2282e347bf0",
+      "items": [
+        {
+          "id": 68094,
+          "reading": "りさん",
+          "word": "離散",
+          "meaning": "範囲、面積または容積に点在する空間的または地理的な特性。",
+          "file": "next1248-ordinary58-api-revised-word-68094.png",
+          "tileIndex": 5,
+          "decision": "rescued-pass",
+          "review": "まとまった木の実と点在した木の実が対比される。 48px・96pxで意味を判別できる。隣接混入と重要部欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            7,
+            317,
+            308,
+            620
+          ],
+          "sha256": "b6e3530a1ad227093e719bbf4c8fb8d5a6b0106a7b3ed3b8ccde5de424152d82",
+          "localAsset": "sheet-58/next1248-ordinary58-api-revised-word-68094.png"
+        },
+        {
+          "id": 125892,
+          "reading": "やっきょく",
+          "word": "薬局",
+          "meaning": "病院で、患者に出す薬を用意するところ。",
+          "file": "next1248-ordinary58-word-125892.png",
+          "tileIndex": 8,
+          "decision": "rescued-pass",
+          "review": "病院内で患者向けの薬を処方と照合している。 48px・96pxで意味を判別できる。隣接混入と重要部欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            939,
+            317,
+            1241,
+            620
+          ],
+          "sha256": "75dce750243182227888058efffa27ac9063a55d30d65813cfe625d8f43367a3",
+          "localAsset": "sheet-58/next1248-ordinary58-word-125892.png"
+        },
+        {
+          "id": 126713,
+          "reading": "いえろー",
+          "word": "イエロー",
+          "meaning": "スポーツで、きまりに反した選手への注意を表す黄色いカード。",
+          "file": "next1248-ordinary58-word-126713.png",
+          "tileIndex": 13,
+          "decision": "rescued-pass",
+          "review": "審判が黄色の無地カードを提示する。 48px・96pxで意味を判別できる。隣接混入と重要部欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            7,
+            940,
+            308,
+            1241
+          ],
+          "sha256": "fe3994d442c6beb494a80051a9828741911804e9ac06115375841f1d08a36f1a",
+          "localAsset": "sheet-58/next1248-ordinary58-word-126713.png"
+        }
+      ],
+      "reportSha256": "42c07c709b5657dc6a9f4978e008eea51d15866fdf424ba917e4295792826444"
+    },
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-60.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-60.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-60.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-60-items.json",
+      "localSource": "sheet-60/original.png",
+      "localReport": "sheet-60/partial-proof.json",
+      "localReceivedItems": "sheet-60/received-items.json",
+      "sourceSha256": "9b3312e5f47dabc7a2a1cb601350fa72a9628435409631f375a51be6d1d49839",
+      "receivedItemsSha256": "8a3fb71b034363d5e5584ebcd81d85695865d817b59703518493e31cc97c3bfb",
+      "items": [
+        {
+          "id": 68329,
+          "reading": "ぶんけん",
+          "word": "文献",
+          "meaning": "特定の主題について特定のスタイルで書かれた出版された文書。",
+          "file": "next1248-ordinary60-word-68329.png",
+          "tileIndex": 12,
+          "decision": "rescued-pass",
+          "review": "天気を主題とする複数の本を開いて調べている。 48px・96pxで意味を判別できる。隣接混入と重要部欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            939,
+            627,
+            1242,
+            931
+          ],
+          "sha256": "b330c8e778ae7b475c8e4d8593989fea34726d298cd2ed5db2d9b66e09595587",
+          "localAsset": "sheet-60/next1248-ordinary60-word-68329.png"
+        }
+      ],
+      "reportSha256": "03fdb17e2204ddbd045343f68a4108c9c2f3cab289ead2d882582e620be6c1f0"
+    },
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-62.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-62.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-62.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-62-items.json",
+      "localSource": "original.png",
+      "localReport": "partial-proof.json",
+      "localReceivedItems": "received-items.json",
+      "sourceSha256": "7232c0ba433e7cb1f63204de167df40d8eb2af18ebed02830c1ef85c52b94d14",
+      "receivedItemsSha256": "93d28ef1067581e20ec6b3140aa2d28f7da6a0986b4f0cc3fab72f63ba2e5c56",
+      "items": [
+        {
+          "id": 68138,
+          "reading": "かんけつ",
+          "word": "完結",
+          "meaning": "何かを終える行為。",
+          "file": "next1248-ordinary62-word-68138.png",
+          "tileIndex": 4,
+          "decision": "rescued-pass",
+          "review": "48px・96pxでうさぎの最後の絵と、同じ絵ばなしが一冊にまとまった姿を判別できる。隣接コマの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            939,
+            6,
+            1242,
+            309
+          ],
+          "sha256": "1181a91f1335af65ae5019e40f1aafcdac7a54aaf56781f1127e5356dbc61498",
+          "localAsset": "tiles/next1248-ordinary62-word-68138.png"
+        },
+        {
+          "id": 68176,
+          "reading": "さいこう",
+          "word": "再考",
+          "meaning": "以前の決定を変える話題（ミーティングのように）の考慮。",
+          "file": "next1248-ordinary62-word-68176.png",
+          "tileIndex": 7,
+          "decision": "rescued-pass",
+          "review": "48px・96pxで天候で最初の案を取り消し、別の行き先を子どもたちが話し合う流れが判別できる。隣接コマの混入・重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            628,
+            317,
+            930,
+            620
+          ],
+          "sha256": "fa2b98c7526a8d677d81199b1a9dc9f1e6a938afbe53e98f8c0484f3a188a212",
+          "localAsset": "tiles/next1248-ordinary62-word-68176.png"
+        }
+      ],
+      "reportSha256": "eb529133ea19d0d7d224826843eefe858390704bcdf38879426fd041cbb6e951"
+    }
+  ]
+}

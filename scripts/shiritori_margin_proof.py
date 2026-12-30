@@ -4,6 +4,7 @@ from io import BytesIO
 import json
 from pathlib import Path
 import re
+import shiritori_partial_crop_proof as partial
 
 import numpy as np
 from PIL import Image, ImageOps
@@ -116,6 +117,8 @@ def margin_trim(pixels, box):
 
 
 def verify_sheet(grid, entry, directory, local):
+    if entry.get('method') == partial.METHOD:
+        return partial.verify_sheet(grid, entry, directory, local)
     source_key = 'localSource' if local else 'source'
     report_key = 'localReport' if local else 'cropValidation'
     original_key = 'localOriginalReport' if local else 'originalReport'

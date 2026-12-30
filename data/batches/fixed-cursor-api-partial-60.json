@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "method": "magenta-grid-partial-measured-v1",
+  "sourceSha256": "9b3312e5f47dabc7a2a1cb601350fa72a9628435409631f375a51be6d1d49839",
+  "receivedItemsSha256": "8a3fb71b034363d5e5584ebcd81d85695865d817b59703518493e31cc97c3bfb",
+  "physicalRows": [
+    [
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      5,
+      6,
+      7,
+      8
+    ],
+    [
+      9,
+      10,
+      11,
+      12
+    ],
+    [
+      13,
+      14,
+      15,
+      16
+    ]
+  ],
+  "tiles": [
+    {
+      "file": "next1248-ordinary60-word-68329.png",
+      "tileIndex": 12,
+      "separatorBands": {
+        "top": [
+          619,
+          627
+        ],
+        "bottom": [
+          931,
+          939
+        ],
+        "left": [
+          930,
+          939
+        ],
+        "right": [
+          1242,
+          1248
+        ]
+      },
+      "sha256": "b330c8e778ae7b475c8e4d8593989fea34726d298cd2ed5db2d9b66e09595587",
+      "evidence": {
+        "cropBox": [
+          939,
+          627,
+          1242,
+          931
+        ],
+        "physicalRow": 3,
+        "physicalColumn": 4,
+        "boundaries": {
+          "top": {
+            "spanPixels": 318,
+            "supportedPixels": 318,
+            "maxGapPixels": 0
+          },
+          "bottom": {
+            "spanPixels": 318,
+            "supportedPixels": 315,
+            "maxGapPixels": 3
+          },
+          "left": {
+            "spanPixels": 320,
+            "supportedPixels": 320,
+            "maxGapPixels": 0
+          },
+          "right": {
+            "spanPixels": 320,
+            "supportedPixels": 320,
+            "maxGapPixels": 0
+          }
+        },
+        "edgeMagentaPixels": 0,
+        "edgeMagentaStatus": "clear"
+      }
+    }
+  ]
+}

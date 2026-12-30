@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "source": "OpenAI Image API partial crop",
+  "tiles": [
+    {
+      "id": 68094,
+      "file": "next1248-ordinary58-api-revised-word-68094.png",
+      "tileIndex": 5,
+      "cropBox": [
+        7,
+        317,
+        308,
+        620
+      ],
+      "sha256": "b6e3530a1ad227093e719bbf4c8fb8d5a6b0106a7b3ed3b8ccde5de424152d82",
+      "sourceSha256": "b683e6a5043d2daddc3b29c366bdf292893d9348f6adb4c828866a5934958832",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-58.png",
+      "method": "magenta-grid-partial-measured-v1"
+    },
+    {
+      "id": 125892,
+      "file": "next1248-ordinary58-word-125892.png",
+      "tileIndex": 8,
+      "cropBox": [
+        939,
+        317,
+        1241,
+        620
+      ],
+      "sha256": "75dce750243182227888058efffa27ac9063a55d30d65813cfe625d8f43367a3",
+      "sourceSha256": "b683e6a5043d2daddc3b29c366bdf292893d9348f6adb4c828866a5934958832",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-58.png",
+      "method": "magenta-grid-partial-measured-v1"
+    },
+    {
+      "id": 126713,
+      "file": "next1248-ordinary58-word-126713.png",
+      "tileIndex": 13,
+      "cropBox": [
+        7,
+        940,
+        308,
+        1241
+      ],
+      "sha256": "fe3994d442c6beb494a80051a9828741911804e9ac06115375841f1d08a36f1a",
+      "sourceSha256": "b683e6a5043d2daddc3b29c366bdf292893d9348f6adb4c828866a5934958832",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-58.png",
+      "method": "magenta-grid-partial-measured-v1"
+    },
+    {
+      "id": 68329,
+      "file": "next1248-ordinary60-word-68329.png",
+      "tileIndex": 12,
+      "cropBox": [
+        939,
+        627,
+        1242,
+        931
+      ],
+      "sha256": "b330c8e778ae7b475c8e4d8593989fea34726d298cd2ed5db2d9b66e09595587",
+      "sourceSha256": "9b3312e5f47dabc7a2a1cb601350fa72a9628435409631f375a51be6d1d49839",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-60.png",
+      "method": "magenta-grid-partial-measured-v1"
+    },
+    {
+      "id": 68138,
+      "file": "next1248-ordinary62-word-68138.png",
+      "tileIndex": 4,
+      "cropBox": [
+        939,
+        6,
+        1242,
+        309
+      ],
+      "sha256": "1181a91f1335af65ae5019e40f1aafcdac7a54aaf56781f1127e5356dbc61498",
+      "sourceSha256": "7232c0ba433e7cb1f63204de167df40d8eb2af18ebed02830c1ef85c52b94d14",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-62.png",
+      "method": "magenta-grid-partial-measured-v1"
+    },
+    {
+      "id": 68176,
+      "file": "next1248-ordinary62-word-68176.png",
+      "tileIndex": 7,
+      "cropBox": [
+        628,
+        317,
+        930,
+        620
+      ],
+      "sha256": "fa2b98c7526a8d677d81199b1a9dc9f1e6a938afbe53e98f8c0484f3a188a212",
+      "sourceSha256": "7232c0ba433e7cb1f63204de167df40d8eb2af18ebed02830c1ef85c52b94d14",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-62.png",
+      "method": "magenta-grid-partial-measured-v1"
+    }
+  ]
+}

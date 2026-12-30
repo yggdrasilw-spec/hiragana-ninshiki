@@ -18,6 +18,7 @@ from pathlib import Path
 from shiritori_history import write_history
 from shiritori_image_variants import ImagePlan, sense_key
 from shiritori_margin_proof import ApprovedCrops, METHOD as MARGIN_METHOD
+from shiritori_partial_crop_proof import METHOD as PARTIAL_METHOD
 from shiritori_manifest import read_manifest, write_manifest
 
 from PIL import Image
@@ -198,7 +199,8 @@ for batch_path in args.batches:
             crop_method = None
             if approval is not None:
                 evidence, approved_review = approval.verify(grid, item, row_id, filename)
-                crop_method = MARGIN_METHOD
+                method = approval.by_file[filename][0].get("method")
+                crop_method = PARTIAL_METHOD if method == PARTIAL_METHOD else MARGIN_METHOD
             elif evidence_path:
                 report_path = (root / evidence_path).resolve()
                 if not report_path.is_relative_to(root) or not report_path.is_file():
