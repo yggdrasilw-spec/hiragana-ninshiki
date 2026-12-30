@@ -1226,7 +1226,7 @@ body.speech-input #linkDraftInput,body.speech-input #btnOk,body.speech-input #bt
 <div id="titleScreen">
   <img id="titleImg" src="https://shiritori-images.yggdrasil-learning.workers.dev/shiritori_title.png" alt="しりとり" draggable="false"/>
   <div id="titleTap">タップしてスタート ▶</div>
-<span data-edu-feedback="edu-app-27" data-edu-title="しりとりアプリ" data-edu-version="75eec86" data-edu-compact="" data-edu-icon-only=""></span>
+<span data-edu-feedback="edu-app-27" data-edu-title="しりとりアプリ" data-edu-version="portfolio-review2-04b395a96" data-edu-teacher-review="portfolio-27" data-edu-compact="" data-edu-icon-only=""></span>
 
   <div id="titleLoading">よみこみちゅう…</div>
   <button id="titleModeBtn" onclick="toggleCharModeFromTitle(event)" onpointerdown="event.stopPropagation()"></button>
@@ -4545,6 +4545,15 @@ async function boot(){
   ShiritoriSpeech.init();
 }
 boot();
+</script>
+<script data-edu-teacher-adapter>
+// edu-teacher-adapter:begin
+window.eduTeacherContext = () => {
+  const unit = 'title';
+  const unitId = ["title"].includes(unit) ? unit : undefined;
+  return {state: "entry", unit: unitId};
+};
+// edu-teacher-adapter:end
 </script>
 <script type="module" data-edu-feedback-loader src="https://yggdrasilw-spec.github.io/sonohoka/edu-feedback/v1/feedback.mjs"></script>
 </body>
