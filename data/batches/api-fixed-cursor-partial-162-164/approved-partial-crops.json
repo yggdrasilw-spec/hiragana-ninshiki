@@ -1,0 +1,331 @@
+{
+  "version": 1,
+  "dictionarySha256": "e8efddca2dd2b932820ecd8741987634246744291309bcc383ed4d7954b2c47f",
+  "approvedCount": 14,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-162.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-162.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-162.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-162-items.json",
+      "localSource": "sheet-162/original.png",
+      "localReport": "sheet-162/partial-proof.json",
+      "localReceivedItems": "sheet-162/received-items.json",
+      "sourceSha256": "9192c516d86a07f707a937f63e73eb5da6e285a581107e740b9f0d0dbdeb8776",
+      "receivedItemsSha256": "aca154076c9931113f641d3e3f0d9c54ffc27feb31b7c32f8c7640a679ab75a5",
+      "items": [
+        {
+          "id": 84303,
+          "reading": "あじてーしょん",
+          "word": "アジテーション",
+          "meaning": "大抵は抗議での騒動。",
+          "tileIndex": 2,
+          "file": "next2048-ordinary162-word-84303.png",
+          "decision": "rescued-pass",
+          "review": "掲示板を背にした集団の前で声を上げる人と、反応する群衆から、抗議の騒動が読み取れる。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            686,
+            8,
+            1362,
+            507
+          ],
+          "sha256": "4a139d74b47ed1865595d99dd26c7a8a7abf184ee9534412907d406beea23aa3",
+          "localAsset": "sheet-162/tiles/next2048-ordinary162-word-84303.png"
+        },
+        {
+          "id": 84348,
+          "reading": "いしきのながれ",
+          "word": "意識の流れ",
+          "meaning": "個人の意識的経験を構成する思考と感情の連続的な流れ。",
+          "tileIndex": 4,
+          "file": "next2048-ordinary162-word-84348.png",
+          "decision": "rescued-pass",
+          "review": "人物の周りを連続した雲状の帯が巡り、風景・記憶・感情が次々と浮かぶ場面。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1370,
+            8,
+            2039,
+            507
+          ],
+          "sha256": "6cbd5d2db586888591bd88c975b5617d6efab01400b1620af15cb33a93b4510c",
+          "localAsset": "sheet-162/tiles/next2048-ordinary162-word-84348.png"
+        },
+        {
+          "id": 84376,
+          "reading": "いんふるえんす",
+          "word": "インフルエンス",
+          "meaning": "他に対する物（あるいは人）の影響。",
+          "tileIndex": 5,
+          "file": "next2048-ordinary162-word-84376.png",
+          "decision": "rescued-pass",
+          "review": "一人の紙の風車に視線が集まり、ほかの二人も似た風車を手にして真似る。物と人物の対応を追える。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            8,
+            515,
+            509,
+            1018
+          ],
+          "sha256": "165d5252cf2b58e34fff6391d2c2e04fdbbe89820afc11bc00ea7556603a07d8",
+          "localAsset": "sheet-162/tiles/next2048-ordinary162-word-84376.png"
+        },
+        {
+          "id": 84377,
+          "reading": "いんべんしょん",
+          "word": "インベンション",
+          "meaning": "発明する行為。",
+          "tileIndex": 6,
+          "file": "next2048-ordinary162-word-84377.png",
+          "decision": "rescued-pass",
+          "review": "困りごとを思い浮かべながら、新しい道具を試作している。元の課題と発案が絵で結びつく。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            518,
+            515,
+            1019,
+            1018
+          ],
+          "sha256": "d9cd470eee18a2ac7aac637b6a72ac1de64b06ca203082dea92ae07040b874f1",
+          "localAsset": "sheet-162/tiles/next2048-ordinary162-word-84377.png"
+        },
+        {
+          "id": 84411,
+          "reading": "えくりちゅーる",
+          "word": "エクリチュール",
+          "meaning": "芸術的価値を認められた創作文書。",
+          "tileIndex": 7,
+          "file": "next2048-ordinary162-word-84411.png",
+          "decision": "rescued-pass",
+          "review": "物語世界のイメージから手書き原稿、装丁本へつながり、創作文学の形が見える。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1028,
+            515,
+            1529,
+            1018
+          ],
+          "sha256": "73dda688fba4f322d5b4cdd8b920c9924ab52ebbd60e6723b3b8b000e3fd420c",
+          "localAsset": "sheet-162/tiles/next2048-ordinary162-word-84411.png"
+        },
+        {
+          "id": 84463,
+          "reading": "おんなしゅじん",
+          "word": "女主人",
+          "meaning": "人に仕事を指図する女性あるじ。",
+          "tileIndex": 9,
+          "file": "next2048-ordinary162-word-84463.png",
+          "decision": "rescued-pass",
+          "review": "店の中央の女性が品物や仕事の位置を身振りで指し示し、周囲の従業者が受け取って動く。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            8,
+            1027,
+            509,
+            1529
+          ],
+          "sha256": "70c731eac16e002d5c790d62bcc900bb4749181c482342cb88f0578aa9a5d8dc",
+          "localAsset": "sheet-162/tiles/next2048-ordinary162-word-84463.png"
+        },
+        {
+          "id": 84467,
+          "reading": "おーそりてぃー",
+          "word": "オーソリティー",
+          "meaning": "その意見が権威あるとみなされる専門家。",
+          "tileIndex": 10,
+          "file": "next2048-ordinary162-word-84467.png",
+          "decision": "rescued-pass",
+          "review": "標本前で専門家が指して説明し、周りの人が注目する。標本と説明者の関係が明瞭。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            518,
+            1027,
+            1019,
+            1529
+          ],
+          "sha256": "2f787393583eb3dc401c33ffe853b50d6d9ab5bd2ea1d0562efcd65b4ba44a10",
+          "localAsset": "sheet-162/tiles/next2048-ordinary162-word-84467.png"
+        },
+        {
+          "id": 84486,
+          "reading": "かがくぶんせき",
+          "word": "化学分析",
+          "meaning": "物質を構成元素に分解する行為。",
+          "tileIndex": 12,
+          "file": "next2048-ordinary162-word-84486.png",
+          "decision": "rescued-pass",
+          "review": "試料を測る装置と、二つの試料の組成の違いを示す分割図を同じ画面に置いている。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1538,
+            1027,
+            2040,
+            1529
+          ],
+          "sha256": "d7232a06a1ed176d434011df618a27dca836e0b9557bd1197d8a42d4734d7790",
+          "localAsset": "sheet-162/tiles/next2048-ordinary162-word-84486.png"
+        },
+        {
+          "id": 84501,
+          "reading": "かつどうりょく",
+          "word": "活動力",
+          "meaning": "進取的または野心的な意欲。",
+          "tileIndex": 13,
+          "file": "next2048-ordinary162-word-84501.png",
+          "decision": "rescued-pass",
+          "review": "道具を広げて作業を始めた子が仲間にも声をかける。自発的に動く人物がはっきり見える。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            8,
+            1537,
+            509,
+            2040
+          ],
+          "sha256": "cea3a90196f0f0ef32de692e02f5835481981fb15552f48ae9b426f23d6ed04a",
+          "localAsset": "sheet-162/tiles/next2048-ordinary162-word-84501.png"
+        },
+        {
+          "id": 84550,
+          "reading": "きゃくあしらい",
+          "word": "客あしらい",
+          "meaning": "ウエイターや使用人による義務の行使。",
+          "tileIndex": 14,
+          "file": "next2048-ordinary162-word-84550.png",
+          "decision": "rescued-pass",
+          "review": "給仕役が席に飲み物とメニューを持ち、客に直接応対する。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            518,
+            1537,
+            1019,
+            2040
+          ],
+          "sha256": "f007de652b05532816625307922aacbb977094a9b6a7b101b66d4a84dac29cf3",
+          "localAsset": "sheet-162/tiles/next2048-ordinary162-word-84550.png"
+        },
+        {
+          "id": 84606,
+          "reading": "くぉんてぃてぃ",
+          "word": "クォンティティ",
+          "meaning": "定量化できるものがいくらあるか、またはいくつあるか。",
+          "tileIndex": 15,
+          "file": "next2048-ordinary162-word-84606.png",
+          "decision": "rescued-pass",
+          "review": "同じ大きさの品を入れた二つの容器で、個数の多寡が明瞭。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1028,
+            1537,
+            1529,
+            2040
+          ],
+          "sha256": "a0d2b47acddeac1c2a7da04f349bb4e7c75d55049713a8a9c63b525e115fed4e",
+          "localAsset": "sheet-162/tiles/next2048-ordinary162-word-84606.png"
+        }
+      ],
+      "reportSha256": "06991f0060026197fafc5b28a797d94edc3d4cb925074e8fb9492b63b32ccb21"
+    },
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-164.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-164.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-164.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-164-items.json",
+      "localSource": "sheet-164/original.png",
+      "localReport": "sheet-164/partial-proof.json",
+      "localReceivedItems": "sheet-164/received-items.json",
+      "sourceSha256": "440a1d2d23d4023de04514326834aafda11e88d6b0e82b1ada41fa1e887bfc34",
+      "receivedItemsSha256": "8087c12577b845a77859efaf750d404a166bdd8f435665c57ed16e4523315abd",
+      "items": [
+        {
+          "id": 85282,
+          "reading": "ねんきんききん",
+          "word": "年金基金",
+          "meaning": "従業員に退職年金を与えるために、雇用者から一定の分担金を集める金融機関。",
+          "tileIndex": 7,
+          "file": "next2048-ordinary164-word-85282.png",
+          "decision": "rescued-pass",
+          "review": "複数の職場から中央の資金に集まり、そこから退職後の人へ配分される関係が矢印で分かる。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1028,
+            517,
+            1531,
+            1020
+          ],
+          "sha256": "a517eb0a86d493b65a2385226142627755b6f252312ed8d9bab32897a07edfff",
+          "localAsset": "sheet-164/tiles/next2048-ordinary164-word-85282.png"
+        },
+        {
+          "id": 85334,
+          "reading": "ばんどりーだー",
+          "word": "バンドリーダー",
+          "meaning": "ダンスバンドのリーダー。",
+          "tileIndex": 8,
+          "file": "next2048-ordinary164-word-85334.png",
+          "decision": "rescued-pass",
+          "review": "中央の指揮者が楽団を率い、手前で人々が踊っている。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1538,
+            517,
+            2041,
+            1020
+          ],
+          "sha256": "e83d2d45e0e1fb2e5347388933c3777b754e6c5883b5fcc5d2a08a51d3a32a03",
+          "localAsset": "sheet-164/tiles/next2048-ordinary164-word-85334.png"
+        },
+        {
+          "id": 85416,
+          "reading": "ふぃろそふぃー",
+          "word": "フィロソフィー",
+          "meaning": "存在と知識と倫理についての問題の合理的探求。",
+          "tileIndex": 11,
+          "file": "next2048-ordinary164-word-85416.png",
+          "decision": "rescued-pass",
+          "review": "対話する人物と、存在・知識・倫理を表す木・書物・天秤を組み合わせ、単なる会話より主題が伝わる。 48px・96pxで判別でき、隣接混入と重要部の欠けはない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1028,
+            1028,
+            1531,
+            1531
+          ],
+          "sha256": "a9baae5efb22f3910db7152e6d8e4c9ba763493162b06cb856602b1c7e6d310d",
+          "localAsset": "sheet-164/tiles/next2048-ordinary164-word-85416.png"
+        }
+      ],
+      "reportSha256": "3309bcee83617a845f0b351d840a9bc2d7c136b2eb59c1794f9acb3a1e37fa73"
+    }
+  ]
+}
