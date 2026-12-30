@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "dictionarySha256": "082100eedbe45863642ebcf5f8ef51b024de7487ad5908cf6af86962d91dbb48",
+  "approvedCount": 11,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-136.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-136.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-136.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-136-items.json",
+      "localSource": "sheet-136/original.png",
+      "localReport": "sheet-136/partial-proof.json",
+      "localReceivedItems": "sheet-136/received-items.json",
+      "sourceSha256": "ddd430245c6127cf7ea9dee4fac24849fcfa7ff8a19277805ba67b8275459285",
+      "receivedItemsSha256": "06e4bebbe18c071c4f3dc129402db4ab4f052f6a0ca2dc414b296cecb095d7a6",
+      "items": [
+        {
+          "id": 77021,
+          "reading": "けんぺい",
+          "word": "兼併",
+          "meaning": "1つに統合されている性質。",
+          "tileIndex": 1,
+          "file": "next2048-ordinary136-word-77021.png",
+          "decision": "rescued-pass",
+          "review": "二つの集団が一つになることが矢印で明確。 原本から再切り出した画像を48px・96pxで確認し、隣接コマの混入と重要部の欠けがないことを確認。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            5,
+            7,
+            510,
+            510
+          ],
+          "sha256": "58e6d81c45ce099ab792392faa636e9c4dbe8c628f1a84e41e9c42f02bd46de3",
+          "localAsset": "sheet-136/tiles/next2048-ordinary136-word-77021.png"
+        },
+        {
+          "id": 77022,
+          "reading": "けんぼう",
+          "word": "健忘",
+          "meaning": "忘れやすい傾向。",
+          "tileIndex": 2,
+          "file": "next2048-ordinary136-word-77022.png",
+          "decision": "rescued-pass",
+          "review": "チェック表とやかんを思い出せない様子が結び付く。 原本から再切り出した画像を48px・96pxで確認し、隣接コマの混入と重要部の欠けがないことを確認。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            517,
+            7,
+            1021,
+            510
+          ],
+          "sha256": "ee32aede9eb70b3e7509e4a55c8b493e83f82ba0546fb4f6d143dfa24de292ce",
+          "localAsset": "sheet-136/tiles/next2048-ordinary136-word-77022.png"
+        },
+        {
+          "id": 77026,
+          "reading": "けんめい",
+          "word": "件名",
+          "meaning": "記述された物のセクションへの一般的または詳述した表題。",
+          "tileIndex": 3,
+          "file": "next2048-ordinary136-word-77026.png",
+          "decision": "rescued-pass",
+          "review": "文書の冒頭の表題が目立ち、本文と区別できる。 原本から再切り出した画像を48px・96pxで確認し、隣接コマの混入と重要部の欠けがないことを確認。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1027,
+            7,
+            1532,
+            510
+          ],
+          "sha256": "edfbdf202a4d81fef5d4951ec18130241e499d706fc49f4880ef32daffb126f5",
+          "localAsset": "sheet-136/tiles/next2048-ordinary136-word-77026.png"
+        },
+        {
+          "id": 77029,
+          "reading": "げいとう",
+          "word": "芸当",
+          "meaning": "難しい、異常な、あるいは危険な妙技; 通常、注意を引くために行われる。",
+          "tileIndex": 4,
+          "file": "next2048-ordinary136-word-77029.png",
+          "decision": "rescued-pass",
+          "review": "玉乗りの曲芸で難しい妙技を示す。 原本から再切り出した画像を48px・96pxで確認し、隣接コマの混入と重要部の欠けがないことを確認。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1538,
+            7,
+            2042,
+            510
+          ],
+          "sha256": "7a490fe6d3877df48e411aba60b88e8143a069f5555f50fe369afd2de5be01c5",
+          "localAsset": "sheet-136/tiles/next2048-ordinary136-word-77029.png"
+        },
+        {
+          "id": 77077,
+          "reading": "こうせい",
+          "word": "向性",
+          "meaning": "不随意の定位反応; 刺激原に対する正または負の反応。",
+          "tileIndex": 7,
+          "file": "next2048-ordinary136-word-77077.png",
+          "decision": "rescued-pass",
+          "review": "茎が日光へ曲がり、刺激に対する向きを示す。 原本から再切り出した画像を48px・96pxで確認し、隣接コマの混入と重要部の欠けがないことを確認。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1027,
+            516,
+            1532,
+            1020
+          ],
+          "sha256": "b304ee7e27fd8d4dd83d936294a4bab8bd958e2ab10f56c091233b84804efd40",
+          "localAsset": "sheet-136/tiles/next2048-ordinary136-word-77077.png"
+        },
+        {
+          "id": 77086,
+          "reading": "こうだい",
+          "word": "後代",
+          "meaning": "すべての未来の世代。",
+          "tileIndex": 8,
+          "file": "next2048-ordinary136-word-77086.png",
+          "decision": "rescued-pass",
+          "review": "世代を前へたどる列と矢印で後の世代を表す。 原本から再切り出した画像を48px・96pxで確認し、隣接コマの混入と重要部の欠けがないことを確認。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1538,
+            516,
+            2042,
+            1021
+          ],
+          "sha256": "b1a8ca80015cb63e130ca969c037dbbf934f1a7fcc234b599e6cdb3b6a98a310",
+          "localAsset": "sheet-136/tiles/next2048-ordinary136-word-77086.png"
+        },
+        {
+          "id": 77091,
+          "reading": "こうとう",
+          "word": "叩頭",
+          "meaning": "尊敬あるいは恭順の合図として額を地面にこすりつける中国の昔の慣習。",
+          "tileIndex": 10,
+          "file": "next2048-ordinary136-word-77091.png",
+          "decision": "rescued-pass",
+          "review": "額を地面に付ける動作が見える。 原本から再切り出した画像を48px・96pxで確認し、隣接コマの混入と重要部の欠けがないことを確認。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            516,
+            1027,
+            1021,
+            1531
+          ],
+          "sha256": "93d0dac93870be9feb0b67047fbbbff73bda282c7374aa4909d000dc28d575f0",
+          "localAsset": "sheet-136/tiles/next2048-ordinary136-word-77091.png"
+        },
+        {
+          "id": 77112,
+          "reading": "こくしゅ",
+          "word": "国主",
+          "meaning": "国家の支配者、または、国家元首で、たいていは世襲の権利による。",
+          "tileIndex": 11,
+          "file": "next2048-ordinary136-word-77112.png",
+          "decision": "rescued-pass",
+          "review": "玉座と臣下で支配者を示す。微細な外縁にじみは意味に影響しない。 原本から再切り出した画像を48px・96pxで確認し、隣接コマの混入と重要部の欠けがないことを確認。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1027,
+            1026,
+            1532,
+            1531
+          ],
+          "sha256": "618d255357d1db3dffb99c93ecc06d8c748416e31442182f104fec425e386e15",
+          "localAsset": "sheet-136/tiles/next2048-ordinary136-word-77112.png"
+        },
+        {
+          "id": 77125,
+          "reading": "こちゃく",
+          "word": "固着",
+          "meaning": "発育が早い段階で止まっている異常な状態。",
+          "tileIndex": 14,
+          "file": "next2048-ordinary136-word-77125.png",
+          "decision": "rescued-pass",
+          "review": "発育の時系列と停止点が対応する。 原本から再切り出した画像を48px・96pxで確認し、隣接コマの混入と重要部の欠けがないことを確認。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            517,
+            1537,
+            1021,
+            2041
+          ],
+          "sha256": "21d1928e16dc954b14139c57f85eac03e0a1bce1d708d03296625ec285481ef5",
+          "localAsset": "sheet-136/tiles/next2048-ordinary136-word-77125.png"
+        },
+        {
+          "id": 77128,
+          "reading": "こっかい",
+          "word": "告解",
+          "meaning": "赦免を願い償いの象徴で聖職者の前に彼の罪深さを明らかにしている悔悛者の行為。",
+          "tileIndex": 16,
+          "file": "next2048-ordinary136-word-77128.png",
+          "decision": "rescued-pass",
+          "review": "聖職者への告解が読み取れる。微細な外縁にじみは意味に影響しない。 原本から再切り出した画像を48px・96pxで確認し、隣接コマの混入と重要部の欠けがないことを確認。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1538,
+            1537,
+            2042,
+            2042
+          ],
+          "sha256": "245789e82f4c2f9a58f941693ebe4b1c036eb5431df0d71f53ffca88543792f7",
+          "localAsset": "sheet-136/tiles/next2048-ordinary136-word-77128.png"
+        }
+      ],
+      "reportSha256": "0c2bbfdce2e5ab3ce0057ddc687259647d6795d4e3f13839730aa1e8bc071c7f"
+    },
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-137.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-137.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-137.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-137-items.json",
+      "localSource": "sheet-137/original.png",
+      "localReport": "sheet-137/partial-proof.json",
+      "localReceivedItems": "sheet-137/received-items.json",
+      "sourceSha256": "d151846c3ac04d52e1f387d4aabc2ca6994adcce0ea927d0ed50539c77c7b703",
+      "receivedItemsSha256": "bd2c402dc61643d81e2d23cf731400c5568255b1f6efde70dedaff2e3576c9ff",
+      "items": [
+        {
+          "id": 77166,
+          "reading": "こーぱる",
+          "word": "コーパル",
+          "meaning": "ワニスで使われるもろい芳香性の樹脂。",
+          "tileIndex": 3,
+          "file": "next2048-ordinary137-word-77166.png",
+          "decision": "rescued-pass",
+          "review": "樹木から出る樹脂と樹脂片が描かれ、名称札は補助。 原本から再切り出した画像を48px・96pxで確認し、隣接コマの混入と重要部の欠けがないことを確認。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1028,
+            8,
+            1531,
+            509
+          ],
+          "sha256": "d93c5b654328207836c43385c86e1fee391b3ada9a93e155a120b0e898485ba1",
+          "localAsset": "sheet-137/tiles/next2048-ordinary137-word-77166.png"
+        }
+      ],
+      "reportSha256": "23af47517c1d2b15ebfc1a7bc65d289efacdf03df8ad3f22585f3fd270160a6c"
+    }
+  ]
+}
