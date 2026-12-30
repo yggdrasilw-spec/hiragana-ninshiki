@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "dictionarySha256": "a6039a91591a4d45441a7781624712cea14b1fb4ced2bd1a33b72b6ac48b321d",
+  "approvedCount": 10,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-126.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-126.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-126.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-126-items.json",
+      "localSource": "sheet-126/original.png",
+      "localReport": "sheet-126/partial-proof.json",
+      "localReceivedItems": "sheet-126/received-items.json",
+      "sourceSha256": "9760c33463710f739d4489c3b0745bcc6f7564a66636237a72a57a16d0d065fd",
+      "receivedItemsSha256": "35d4bc3742149f3f598b5fe358ed82232c151da1279a9d60b376d16a70307af0",
+      "items": [
+        {
+          "id": 75025,
+          "reading": "じゅそ",
+          "word": "呪咀",
+          "meaning": "ある人または集団に不幸を与えるために、ある超能力に訴えること。",
+          "tileIndex": 1,
+          "file": "next2048-ordinary126-word-75025.png",
+          "decision": "rescued-pass",
+          "review": "人物が魔術を使い、暗い雲と不吉な幻影を呼び出す。 48px・96pxで確認。隣接コマの混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            8,
+            8,
+            511,
+            510
+          ],
+          "sha256": "05b4c8af625feaef5cee1a9ec4f68c9ffe9d36cd79ef883e7a3c561015b0b32a",
+          "localAsset": "sheet-126/tiles/next2048-ordinary126-word-75025.png"
+        },
+        {
+          "id": 75030,
+          "reading": "じょし",
+          "word": "序詞",
+          "meaning": "本の本文の前にある短い導入的なエッセイ。",
+          "tileIndex": 2,
+          "file": "next2048-ordinary126-word-75030.png",
+          "decision": "rescued-pass",
+          "review": "見開きで導入のページと第1章を並べ、本文の前に置く文章を示す。 48px・96pxで確認。隣接コマの混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            521,
+            10,
+            1019,
+            508
+          ],
+          "sha256": "c369765cdb3da06c72cae7299dd0c5ecb33ec0d9089abd4fd6972215cc8d8856",
+          "localAsset": "sheet-126/tiles/next2048-ordinary126-word-75030.png"
+        },
+        {
+          "id": 75078,
+          "reading": "せつじ",
+          "word": "説示",
+          "meaning": "解説すること; 何かを、平易かまたは理解でるようにする。",
+          "tileIndex": 5,
+          "file": "next2048-ordinary126-word-75078.png",
+          "decision": "rescued-pass",
+          "review": "複雑な図を簡単な図に置き換えながら教師が説明する。 48px・96pxで確認。隣接コマの混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            10,
+            519,
+            509,
+            1017
+          ],
+          "sha256": "ba89d4fe94be6583a4e349365dc735345df3c0b5b7d664171577c92106005415",
+          "localAsset": "sheet-126/tiles/next2048-ordinary126-word-75078.png"
+        },
+        {
+          "id": 75100,
+          "reading": "ぜんび",
+          "word": "全備",
+          "meaning": "不具合や欠陥がない状態。",
+          "tileIndex": 6,
+          "file": "next2048-ordinary126-word-75100.png",
+          "decision": "rescued-pass",
+          "review": "工具箱に必要な工具が種類ごとにそろっている。 48px・96pxで確認。隣接コマの混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            521,
+            519,
+            1018,
+            1017
+          ],
+          "sha256": "8c2c9027a3d03cbb46f8108bf447d350e081148b5b82161a382b17879f173c91",
+          "localAsset": "sheet-126/tiles/next2048-ordinary126-word-75100.png"
+        },
+        {
+          "id": 75104,
+          "reading": "そうが",
+          "word": "爪牙",
+          "meaning": "目的を達成するために他人に使われる人物。",
+          "tileIndex": 7,
+          "file": "next2048-ordinary126-word-75104.png",
+          "decision": "rescued-pass",
+          "review": "支配者が盤上の人を駒のように動かし、他人に使われる人物を表す。 48px・96pxで確認。隣接コマの混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1030,
+            520,
+            1527,
+            1017
+          ],
+          "sha256": "0133777036732d5816f465f5fc1a3b1f36dec48ab94d119df1fc27d5b91afc82",
+          "localAsset": "sheet-126/tiles/next2048-ordinary126-word-75104.png"
+        },
+        {
+          "id": 75118,
+          "reading": "そせい",
+          "word": "塑性",
+          "meaning": "力を加えて形を変えると、力を取り去っても変形が残る性質。",
+          "tileIndex": 8,
+          "file": "next2048-ordinary126-word-75118.png",
+          "decision": "rescued-pass",
+          "review": "粘土を押した手が離れても、押し跡が残る。 48px・96pxで確認。隣接コマの混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1538,
+            520,
+            2038,
+            1017
+          ],
+          "sha256": "a47994da439d4294cc2846900a28863bde4e7dbf05f25bb15469bcbbcf42ec8e",
+          "localAsset": "sheet-126/tiles/next2048-ordinary126-word-75118.png"
+        },
+        {
+          "id": 75137,
+          "reading": "ぞっか",
+          "word": "俗化",
+          "meaning": "教会から市民所有への資産の移動。",
+          "tileIndex": 9,
+          "file": "next2048-ordinary126-word-75137.png",
+          "decision": "rescued-pass",
+          "review": "教会の聖職者が文書と鍵を市民側の代表に渡す。 48px・96pxで確認。隣接コマの混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            10,
+            1029,
+            509,
+            1527
+          ],
+          "sha256": "804a6fc957a28d03442d29fd2b47a1deea1a9bca4284a531d8df079380711bb6",
+          "localAsset": "sheet-126/tiles/next2048-ordinary126-word-75137.png"
+        },
+        {
+          "id": 75146,
+          "reading": "たいこ",
+          "word": "大呼",
+          "meaning": "けたたましい発言; しばしば抗議か反対で。",
+          "tileIndex": 10,
+          "file": "next2048-ordinary126-word-75146.png",
+          "decision": "rescued-pass",
+          "review": "人々が集まる前で、人物が身ぶりを交えて大声を上げる。 48px・96pxで確認。隣接コマの混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            521,
+            1029,
+            1019,
+            1527
+          ],
+          "sha256": "7256844c16c9af242ad07a4d777a2f8d34ff493ee7d2bd6b62d047772660f3f8",
+          "localAsset": "sheet-126/tiles/next2048-ordinary126-word-75146.png"
+        },
+        {
+          "id": 75211,
+          "reading": "ちかい",
+          "word": "地界",
+          "meaning": "ものの限界または範囲を示す線あるいは面。",
+          "tileIndex": 14,
+          "file": "next2048-ordinary126-word-75211.png",
+          "decision": "rescued-pass",
+          "review": "地図上の赤い線で一つの地域の範囲を囲む。 48px・96pxで確認。隣接コマの混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            521,
+            1539,
+            1018,
+            2038
+          ],
+          "sha256": "06ca57eb7f6bb4668b105d952229ceb6c27d665bb42d584bc7c9d7f1b855c8a6",
+          "localAsset": "sheet-126/tiles/next2048-ordinary126-word-75211.png"
+        },
+        {
+          "id": 75250,
+          "reading": "つがい",
+          "word": "番",
+          "meaning": "一緒に住んでいるペア。",
+          "tileIndex": 15,
+          "file": "next2048-ordinary126-word-75250.png",
+          "decision": "rescued-pass",
+          "review": "一組の鳥が同じ巣に寄り添っている。 48px・96pxで確認。隣接コマの混入と重要部の欠けなし。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            1030,
+            1538,
+            1527,
+            2037
+          ],
+          "sha256": "18b91bd66622d8aa3c07c8a50eb48c519cc2751511e089a6b8aea5cf389ece8d",
+          "localAsset": "sheet-126/tiles/next2048-ordinary126-word-75250.png"
+        }
+      ],
+      "reportSha256": "335d35fb8c5ccc4429da3ad5e5e2b33ece75675d7aa41da65e0faa4eb38cc66a"
+    }
+  ]
+}
