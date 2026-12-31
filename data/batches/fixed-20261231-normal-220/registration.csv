@@ -1,0 +1,616 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+94465,こぎって,こぎって,金額などを書いた書面を銀行に提示し、支払いを受けるための証券。,normal-fixed220-word-94465.png,銀行の窓口を横から見る。客があらかじめ作成された横長の支払証書一枚を係員に差し出し、係員が受け取って現金を用意する。証書は罫線と署名欄だけの架空様式。,sheets/fixed-20261231-normal-220.png,1,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 銀行の窓口を横から見る。客があらかじめ作成された横長の支払証書一枚を係員に差し出し、係員が受け取って現金を用意する。証書は罫線と署名欄だけの架空様式。 紙の支払証書を銀行へ出して支払いを受ける姿。紙幣そのもの、カード、通帳との取り違えがない。
+2. 市の屋台を営む人と農家が、左で収穫前の小さな苗と並んで、引き渡し用の箱と代金を一緒に示した約束を交わす。右は季節が進んで同じ二人が熟した作物の箱を渡し、約束時と同じ色と個数の代金の印を渡す二場面。 値段と引き渡しを先に決め、後日引き渡す取引が読める。数字、実在価格、投資助言は不要。
+3. 知っていると得意げだった人が、子どもに見せられた不思議な現象をよく観察して、自分には答えが分からないと気づき、子どもと同じ目線になって一緒に調べ始める。原理やソクラテスの肖像は描かない。 単なる困惑より、自分は本当は知らなかったと気づいて学び始める表情を明確に。
+4. 宗教上の相談のため落ち着いた部屋に来た人が、反省した表情で、小さな鐘の置かれた机をはさんで聖職者に自分の行いを打ち明ける。聖職者は静かに聞く。行為自体、拘束、特定の実在人物は描かない。 宗教者に自らの過ちを認めて話す場面。警察の聴取や恋愛の告白と取り違えない。
+5. 学校の新しい花壇の形を相談中で、最初は丸と長方形の二つの図案を向かい合わせて置く。次の場面ではみんなが選んだ丸い花壇を実際に整え始め、残った図案は後ろに伏せてある。 二つの案のうち実際の結果が一方に落ち着く。人が転倒したり、ただ選ぶ途中だけの絵にしない。
+6. 商店のカウンター内で、エプロンを着けた店主が、同じ無地の封をした瓶を並べ、箱から取り出して陳列する。瓶は酒屋で見かける形を複数種類にし、客の飲酒や宣伝は描かない。 店そのものより、酒を売る仕事をしている人が主役。ラベルや商標に頼らない。
+7. 二人が学校新聞の下書きを見比べる。主役の見開きには飾り枠と飾り見出しが立派なのに、本文を表す線が二本しかなく、読み手が説明の少なさを指さす。比較側は派手な飾りがなく本文の線が適切にある。 体裁だけ整い、中身が乏しい文章を表す。読める生成文字を使わない。
+8. 同じ家系の簡潔な枝分かれ図を横に見る。中央の子と兄弟をひとつの太い短い枝の先に横並びに置き、遠い親戚は何段かを経た別枝に小さく示す。強調は中央と兄弟だけ。 物理的な距離や仲のよさだけでなく、家族としてのつながりが近い図。枝は交差させない。
+9. 同じ大人が同じ話題を二通りの雰囲気で伝える。左は穏やかな表情で角の丸い小さな無字吹き出し、右は緊張した表情で角張った吹き出し。聞き手の受け取る雰囲気にも差をつける。 指している対象より、同じ話題でも話し方から伝わる雰囲気の差が明瞭。
+10. 最初の人が空想上の大きな魚の目撃談を魚だけの吹き出しで話し、同じ魚の小さな吹き出しが次の人、さらに次の人へ伝わる。最初の話し手と出発点を大きくする。 話の内容より、うわさを最初に話した人が他の伝聞者から区別できる。
+11. 数百枚の小さな紙片を机に広げ、手で一枚ずつ絵合わせして、大きな無地のパズルをほぼ完成させた人。間近に未整理の山と、力を使って疲れた表情も見せる。 多くの手順と手間がかかって大変な仕事。骨やけがは描かない。
+12. 枯れたと思われた鉢をそっとのぞく人の視線の先に、乾いた茎の根元から小さな緑の芽が一本だけ出ている。鉢と芽は真横より少し上から見せ、世話する人のほっとした表情を置く。 成功そのものではなく回復できそうな小さな兆し。血管や脈拍を描かない。
+13. 同じ子どもが、教室と公園という二つの場面で、小さな子が困ったときに一貫して落ち着いてそっと手を貸す。二場面で服の色と顔は同じ。 場所が変わっても表れるその人の気性。天気の記号や一時的な機嫌の変化は不要。
+14. 会場で発表会をする予定だった人たちが、急に起きた停電で舞台も廊下も暗くなり、係員の案内で入口の明るい広場に集まる。人と止まった会場の範囲を一枚に収める。 一人の小さな失敗より、みんなに影響する重大な出来事。不穏な暴力表現なし。
+15. 架空の公開イベントについて、ある出演者の不適切な発言を受け、住民が主催者へ取りやめを求める無字の要望書を手渡す。出演者の顔や発言の内容は示さない。 問題とされた言動を理由に出演の取りやめを要求すること。交通の取消、実在の人物への攻撃、脅迫なし。
+16. 架空の青果市場の二時点。遠方の畑に強い雨があった知らせを店の人が受け、その後に運ばれる作物が少なくなり、無地の小さな価格目印が変わった場面を並べる。 値段を動かすニュースや事情という語義。実際の価格、先読みや売買の助言なし。
+",data/batches/fixed-20261231-normal-220/crop-evidence.json,AI生成イラスト
+94541,さきもの,さきもの,将来の決められた時期に、あらかじめ決めた価格で売買する取引。,normal-fixed220-word-94541.png,市の屋台を営む人と農家が、左で収穫前の小さな苗と並んで、引き渡し用の箱と代金を一緒に示した約束を交わす。右は季節が進んで同じ二人が熟した作物の箱を渡し、約束時と同じ色と個数の代金の印を渡す二場面。,sheets/fixed-20261231-normal-220.png,2,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 銀行の窓口を横から見る。客があらかじめ作成された横長の支払証書一枚を係員に差し出し、係員が受け取って現金を用意する。証書は罫線と署名欄だけの架空様式。 紙の支払証書を銀行へ出して支払いを受ける姿。紙幣そのもの、カード、通帳との取り違えがない。
+2. 市の屋台を営む人と農家が、左で収穫前の小さな苗と並んで、引き渡し用の箱と代金を一緒に示した約束を交わす。右は季節が進んで同じ二人が熟した作物の箱を渡し、約束時と同じ色と個数の代金の印を渡す二場面。 値段と引き渡しを先に決め、後日引き渡す取引が読める。数字、実在価格、投資助言は不要。
+3. 知っていると得意げだった人が、子どもに見せられた不思議な現象をよく観察して、自分には答えが分からないと気づき、子どもと同じ目線になって一緒に調べ始める。原理やソクラテスの肖像は描かない。 単なる困惑より、自分は本当は知らなかったと気づいて学び始める表情を明確に。
+4. 宗教上の相談のため落ち着いた部屋に来た人が、反省した表情で、小さな鐘の置かれた机をはさんで聖職者に自分の行いを打ち明ける。聖職者は静かに聞く。行為自体、拘束、特定の実在人物は描かない。 宗教者に自らの過ちを認めて話す場面。警察の聴取や恋愛の告白と取り違えない。
+5. 学校の新しい花壇の形を相談中で、最初は丸と長方形の二つの図案を向かい合わせて置く。次の場面ではみんなが選んだ丸い花壇を実際に整え始め、残った図案は後ろに伏せてある。 二つの案のうち実際の結果が一方に落ち着く。人が転倒したり、ただ選ぶ途中だけの絵にしない。
+6. 商店のカウンター内で、エプロンを着けた店主が、同じ無地の封をした瓶を並べ、箱から取り出して陳列する。瓶は酒屋で見かける形を複数種類にし、客の飲酒や宣伝は描かない。 店そのものより、酒を売る仕事をしている人が主役。ラベルや商標に頼らない。
+7. 二人が学校新聞の下書きを見比べる。主役の見開きには飾り枠と飾り見出しが立派なのに、本文を表す線が二本しかなく、読み手が説明の少なさを指さす。比較側は派手な飾りがなく本文の線が適切にある。 体裁だけ整い、中身が乏しい文章を表す。読める生成文字を使わない。
+8. 同じ家系の簡潔な枝分かれ図を横に見る。中央の子と兄弟をひとつの太い短い枝の先に横並びに置き、遠い親戚は何段かを経た別枝に小さく示す。強調は中央と兄弟だけ。 物理的な距離や仲のよさだけでなく、家族としてのつながりが近い図。枝は交差させない。
+9. 同じ大人が同じ話題を二通りの雰囲気で伝える。左は穏やかな表情で角の丸い小さな無字吹き出し、右は緊張した表情で角張った吹き出し。聞き手の受け取る雰囲気にも差をつける。 指している対象より、同じ話題でも話し方から伝わる雰囲気の差が明瞭。
+10. 最初の人が空想上の大きな魚の目撃談を魚だけの吹き出しで話し、同じ魚の小さな吹き出しが次の人、さらに次の人へ伝わる。最初の話し手と出発点を大きくする。 話の内容より、うわさを最初に話した人が他の伝聞者から区別できる。
+11. 数百枚の小さな紙片を机に広げ、手で一枚ずつ絵合わせして、大きな無地のパズルをほぼ完成させた人。間近に未整理の山と、力を使って疲れた表情も見せる。 多くの手順と手間がかかって大変な仕事。骨やけがは描かない。
+12. 枯れたと思われた鉢をそっとのぞく人の視線の先に、乾いた茎の根元から小さな緑の芽が一本だけ出ている。鉢と芽は真横より少し上から見せ、世話する人のほっとした表情を置く。 成功そのものではなく回復できそうな小さな兆し。血管や脈拍を描かない。
+13. 同じ子どもが、教室と公園という二つの場面で、小さな子が困ったときに一貫して落ち着いてそっと手を貸す。二場面で服の色と顔は同じ。 場所が変わっても表れるその人の気性。天気の記号や一時的な機嫌の変化は不要。
+14. 会場で発表会をする予定だった人たちが、急に起きた停電で舞台も廊下も暗くなり、係員の案内で入口の明るい広場に集まる。人と止まった会場の範囲を一枚に収める。 一人の小さな失敗より、みんなに影響する重大な出来事。不穏な暴力表現なし。
+15. 架空の公開イベントについて、ある出演者の不適切な発言を受け、住民が主催者へ取りやめを求める無字の要望書を手渡す。出演者の顔や発言の内容は示さない。 問題とされた言動を理由に出演の取りやめを要求すること。交通の取消、実在の人物への攻撃、脅迫なし。
+16. 架空の青果市場の二時点。遠方の畑に強い雨があった知らせを店の人が受け、その後に運ばれる作物が少なくなり、無地の小さな価格目印が変わった場面を並べる。 値段を動かすニュースや事情という語義。実際の価格、先読みや売買の助言なし。
+",data/batches/fixed-20261231-normal-220/crop-evidence.json,AI生成イラスト
+105958,むちのち,むちのち,自分が本当には知らないと自覚すること。ソクラテスの思想を表す言葉。,normal-fixed220-word-105958.png,知っていると得意げだった人が、子どもに見せられた不思議な現象をよく観察して、自分には答えが分からないと気づき、子どもと同じ目線になって一緒に調べ始める。原理やソクラテスの肖像は描かない。,sheets/fixed-20261231-normal-220.png,3,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 銀行の窓口を横から見る。客があらかじめ作成された横長の支払証書一枚を係員に差し出し、係員が受け取って現金を用意する。証書は罫線と署名欄だけの架空様式。 紙の支払証書を銀行へ出して支払いを受ける姿。紙幣そのもの、カード、通帳との取り違えがない。
+2. 市の屋台を営む人と農家が、左で収穫前の小さな苗と並んで、引き渡し用の箱と代金を一緒に示した約束を交わす。右は季節が進んで同じ二人が熟した作物の箱を渡し、約束時と同じ色と個数の代金の印を渡す二場面。 値段と引き渡しを先に決め、後日引き渡す取引が読める。数字、実在価格、投資助言は不要。
+3. 知っていると得意げだった人が、子どもに見せられた不思議な現象をよく観察して、自分には答えが分からないと気づき、子どもと同じ目線になって一緒に調べ始める。原理やソクラテスの肖像は描かない。 単なる困惑より、自分は本当は知らなかったと気づいて学び始める表情を明確に。
+4. 宗教上の相談のため落ち着いた部屋に来た人が、反省した表情で、小さな鐘の置かれた机をはさんで聖職者に自分の行いを打ち明ける。聖職者は静かに聞く。行為自体、拘束、特定の実在人物は描かない。 宗教者に自らの過ちを認めて話す場面。警察の聴取や恋愛の告白と取り違えない。
+5. 学校の新しい花壇の形を相談中で、最初は丸と長方形の二つの図案を向かい合わせて置く。次の場面ではみんなが選んだ丸い花壇を実際に整え始め、残った図案は後ろに伏せてある。 二つの案のうち実際の結果が一方に落ち着く。人が転倒したり、ただ選ぶ途中だけの絵にしない。
+6. 商店のカウンター内で、エプロンを着けた店主が、同じ無地の封をした瓶を並べ、箱から取り出して陳列する。瓶は酒屋で見かける形を複数種類にし、客の飲酒や宣伝は描かない。 店そのものより、酒を売る仕事をしている人が主役。ラベルや商標に頼らない。
+7. 二人が学校新聞の下書きを見比べる。主役の見開きには飾り枠と飾り見出しが立派なのに、本文を表す線が二本しかなく、読み手が説明の少なさを指さす。比較側は派手な飾りがなく本文の線が適切にある。 体裁だけ整い、中身が乏しい文章を表す。読める生成文字を使わない。
+8. 同じ家系の簡潔な枝分かれ図を横に見る。中央の子と兄弟をひとつの太い短い枝の先に横並びに置き、遠い親戚は何段かを経た別枝に小さく示す。強調は中央と兄弟だけ。 物理的な距離や仲のよさだけでなく、家族としてのつながりが近い図。枝は交差させない。
+9. 同じ大人が同じ話題を二通りの雰囲気で伝える。左は穏やかな表情で角の丸い小さな無字吹き出し、右は緊張した表情で角張った吹き出し。聞き手の受け取る雰囲気にも差をつける。 指している対象より、同じ話題でも話し方から伝わる雰囲気の差が明瞭。
+10. 最初の人が空想上の大きな魚の目撃談を魚だけの吹き出しで話し、同じ魚の小さな吹き出しが次の人、さらに次の人へ伝わる。最初の話し手と出発点を大きくする。 話の内容より、うわさを最初に話した人が他の伝聞者から区別できる。
+11. 数百枚の小さな紙片を机に広げ、手で一枚ずつ絵合わせして、大きな無地のパズルをほぼ完成させた人。間近に未整理の山と、力を使って疲れた表情も見せる。 多くの手順と手間がかかって大変な仕事。骨やけがは描かない。
+12. 枯れたと思われた鉢をそっとのぞく人の視線の先に、乾いた茎の根元から小さな緑の芽が一本だけ出ている。鉢と芽は真横より少し上から見せ、世話する人のほっとした表情を置く。 成功そのものではなく回復できそうな小さな兆し。血管や脈拍を描かない。
+13. 同じ子どもが、教室と公園という二つの場面で、小さな子が困ったときに一貫して落ち着いてそっと手を貸す。二場面で服の色と顔は同じ。 場所が変わっても表れるその人の気性。天気の記号や一時的な機嫌の変化は不要。
+14. 会場で発表会をする予定だった人たちが、急に起きた停電で舞台も廊下も暗くなり、係員の案内で入口の明るい広場に集まる。人と止まった会場の範囲を一枚に収める。 一人の小さな失敗より、みんなに影響する重大な出来事。不穏な暴力表現なし。
+15. 架空の公開イベントについて、ある出演者の不適切な発言を受け、住民が主催者へ取りやめを求める無字の要望書を手渡す。出演者の顔や発言の内容は示さない。 問題とされた言動を理由に出演の取りやめを要求すること。交通の取消、実在の人物への攻撃、脅迫なし。
+16. 架空の青果市場の二時点。遠方の畑に強い雨があった知らせを店の人が受け、その後に運ばれる作物が少なくなり、無地の小さな価格目印が変わった場面を並べる。 値段を動かすニュースや事情という語義。実際の価格、先読みや売買の助言なし。
+",data/batches/fixed-20261231-normal-220/crop-evidence.json,AI生成イラスト
+124043,こくはく,告白,宗教で、自分が犯した罪を認めて告げること。,normal-fixed220-word-124043.png,宗教上の相談のため落ち着いた部屋に来た人が、反省した表情で、小さな鐘の置かれた机をはさんで聖職者に自分の行いを打ち明ける。聖職者は静かに聞く。行為自体、拘束、特定の実在人物は描かない。,sheets/fixed-20261231-normal-220.png,4,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 銀行の窓口を横から見る。客があらかじめ作成された横長の支払証書一枚を係員に差し出し、係員が受け取って現金を用意する。証書は罫線と署名欄だけの架空様式。 紙の支払証書を銀行へ出して支払いを受ける姿。紙幣そのもの、カード、通帳との取り違えがない。
+2. 市の屋台を営む人と農家が、左で収穫前の小さな苗と並んで、引き渡し用の箱と代金を一緒に示した約束を交わす。右は季節が進んで同じ二人が熟した作物の箱を渡し、約束時と同じ色と個数の代金の印を渡す二場面。 値段と引き渡しを先に決め、後日引き渡す取引が読める。数字、実在価格、投資助言は不要。
+3. 知っていると得意げだった人が、子どもに見せられた不思議な現象をよく観察して、自分には答えが分からないと気づき、子どもと同じ目線になって一緒に調べ始める。原理やソクラテスの肖像は描かない。 単なる困惑より、自分は本当は知らなかったと気づいて学び始める表情を明確に。
+4. 宗教上の相談のため落ち着いた部屋に来た人が、反省した表情で、小さな鐘の置かれた机をはさんで聖職者に自分の行いを打ち明ける。聖職者は静かに聞く。行為自体、拘束、特定の実在人物は描かない。 宗教者に自らの過ちを認めて話す場面。警察の聴取や恋愛の告白と取り違えない。
+5. 学校の新しい花壇の形を相談中で、最初は丸と長方形の二つの図案を向かい合わせて置く。次の場面ではみんなが選んだ丸い花壇を実際に整え始め、残った図案は後ろに伏せてある。 二つの案のうち実際の結果が一方に落ち着く。人が転倒したり、ただ選ぶ途中だけの絵にしない。
+6. 商店のカウンター内で、エプロンを着けた店主が、同じ無地の封をした瓶を並べ、箱から取り出して陳列する。瓶は酒屋で見かける形を複数種類にし、客の飲酒や宣伝は描かない。 店そのものより、酒を売る仕事をしている人が主役。ラベルや商標に頼らない。
+7. 二人が学校新聞の下書きを見比べる。主役の見開きには飾り枠と飾り見出しが立派なのに、本文を表す線が二本しかなく、読み手が説明の少なさを指さす。比較側は派手な飾りがなく本文の線が適切にある。 体裁だけ整い、中身が乏しい文章を表す。読める生成文字を使わない。
+8. 同じ家系の簡潔な枝分かれ図を横に見る。中央の子と兄弟をひとつの太い短い枝の先に横並びに置き、遠い親戚は何段かを経た別枝に小さく示す。強調は中央と兄弟だけ。 物理的な距離や仲のよさだけでなく、家族としてのつながりが近い図。枝は交差させない。
+9. 同じ大人が同じ話題を二通りの雰囲気で伝える。左は穏やかな表情で角の丸い小さな無字吹き出し、右は緊張した表情で角張った吹き出し。聞き手の受け取る雰囲気にも差をつける。 指している対象より、同じ話題でも話し方から伝わる雰囲気の差が明瞭。
+10. 最初の人が空想上の大きな魚の目撃談を魚だけの吹き出しで話し、同じ魚の小さな吹き出しが次の人、さらに次の人へ伝わる。最初の話し手と出発点を大きくする。 話の内容より、うわさを最初に話した人が他の伝聞者から区別できる。
+11. 数百枚の小さな紙片を机に広げ、手で一枚ずつ絵合わせして、大きな無地のパズルをほぼ完成させた人。間近に未整理の山と、力を使って疲れた表情も見せる。 多くの手順と手間がかかって大変な仕事。骨やけがは描かない。
+12. 枯れたと思われた鉢をそっとのぞく人の視線の先に、乾いた茎の根元から小さな緑の芽が一本だけ出ている。鉢と芽は真横より少し上から見せ、世話する人のほっとした表情を置く。 成功そのものではなく回復できそうな小さな兆し。血管や脈拍を描かない。
+13. 同じ子どもが、教室と公園という二つの場面で、小さな子が困ったときに一貫して落ち着いてそっと手を貸す。二場面で服の色と顔は同じ。 場所が変わっても表れるその人の気性。天気の記号や一時的な機嫌の変化は不要。
+14. 会場で発表会をする予定だった人たちが、急に起きた停電で舞台も廊下も暗くなり、係員の案内で入口の明るい広場に集まる。人と止まった会場の範囲を一枚に収める。 一人の小さな失敗より、みんなに影響する重大な出来事。不穏な暴力表現なし。
+15. 架空の公開イベントについて、ある出演者の不適切な発言を受け、住民が主催者へ取りやめを求める無字の要望書を手渡す。出演者の顔や発言の内容は示さない。 問題とされた言動を理由に出演の取りやめを要求すること。交通の取消、実在の人物への攻撃、脅迫なし。
+16. 架空の青果市場の二時点。遠方の畑に強い雨があった知らせを店の人が受け、その後に運ばれる作物が少なくなり、無地の小さな価格目印が変わった場面を並べる。 値段を動かすニュースや事情という語義。実際の価格、先読みや売買の助言なし。
+",data/batches/fixed-20261231-normal-220/crop-evidence.json,AI生成イラスト
+124114,ころぶ,転ぶ,ものごとの結果がある方向に落ち着くこと。「どちらに転んでも」などと使う。,normal-fixed220-word-124114.png,学校の新しい花壇の形を相談中で、最初は丸と長方形の二つの図案を向かい合わせて置く。次の場面ではみんなが選んだ丸い花壇を実際に整え始め、残った図案は後ろに伏せてある。,sheets/fixed-20261231-normal-220.png,5,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 銀行の窓口を横から見る。客があらかじめ作成された横長の支払証書一枚を係員に差し出し、係員が受け取って現金を用意する。証書は罫線と署名欄だけの架空様式。 紙の支払証書を銀行へ出して支払いを受ける姿。紙幣そのもの、カード、通帳との取り違えがない。
+2. 市の屋台を営む人と農家が、左で収穫前の小さな苗と並んで、引き渡し用の箱と代金を一緒に示した約束を交わす。右は季節が進んで同じ二人が熟した作物の箱を渡し、約束時と同じ色と個数の代金の印を渡す二場面。 値段と引き渡しを先に決め、後日引き渡す取引が読める。数字、実在価格、投資助言は不要。
+3. 知っていると得意げだった人が、子どもに見せられた不思議な現象をよく観察して、自分には答えが分からないと気づき、子どもと同じ目線になって一緒に調べ始める。原理やソクラテスの肖像は描かない。 単なる困惑より、自分は本当は知らなかったと気づいて学び始める表情を明確に。
+4. 宗教上の相談のため落ち着いた部屋に来た人が、反省した表情で、小さな鐘の置かれた机をはさんで聖職者に自分の行いを打ち明ける。聖職者は静かに聞く。行為自体、拘束、特定の実在人物は描かない。 宗教者に自らの過ちを認めて話す場面。警察の聴取や恋愛の告白と取り違えない。
+5. 学校の新しい花壇の形を相談中で、最初は丸と長方形の二つの図案を向かい合わせて置く。次の場面ではみんなが選んだ丸い花壇を実際に整え始め、残った図案は後ろに伏せてある。 二つの案のうち実際の結果が一方に落ち着く。人が転倒したり、ただ選ぶ途中だけの絵にしない。
+6. 商店のカウンター内で、エプロンを着けた店主が、同じ無地の封をした瓶を並べ、箱から取り出して陳列する。瓶は酒屋で見かける形を複数種類にし、客の飲酒や宣伝は描かない。 店そのものより、酒を売る仕事をしている人が主役。ラベルや商標に頼らない。
+7. 二人が学校新聞の下書きを見比べる。主役の見開きには飾り枠と飾り見出しが立派なのに、本文を表す線が二本しかなく、読み手が説明の少なさを指さす。比較側は派手な飾りがなく本文の線が適切にある。 体裁だけ整い、中身が乏しい文章を表す。読める生成文字を使わない。
+8. 同じ家系の簡潔な枝分かれ図を横に見る。中央の子と兄弟をひとつの太い短い枝の先に横並びに置き、遠い親戚は何段かを経た別枝に小さく示す。強調は中央と兄弟だけ。 物理的な距離や仲のよさだけでなく、家族としてのつながりが近い図。枝は交差させない。
+9. 同じ大人が同じ話題を二通りの雰囲気で伝える。左は穏やかな表情で角の丸い小さな無字吹き出し、右は緊張した表情で角張った吹き出し。聞き手の受け取る雰囲気にも差をつける。 指している対象より、同じ話題でも話し方から伝わる雰囲気の差が明瞭。
+10. 最初の人が空想上の大きな魚の目撃談を魚だけの吹き出しで話し、同じ魚の小さな吹き出しが次の人、さらに次の人へ伝わる。最初の話し手と出発点を大きくする。 話の内容より、うわさを最初に話した人が他の伝聞者から区別できる。
+11. 数百枚の小さな紙片を机に広げ、手で一枚ずつ絵合わせして、大きな無地のパズルをほぼ完成させた人。間近に未整理の山と、力を使って疲れた表情も見せる。 多くの手順と手間がかかって大変な仕事。骨やけがは描かない。
+12. 枯れたと思われた鉢をそっとのぞく人の視線の先に、乾いた茎の根元から小さな緑の芽が一本だけ出ている。鉢と芽は真横より少し上から見せ、世話する人のほっとした表情を置く。 成功そのものではなく回復できそうな小さな兆し。血管や脈拍を描かない。
+13. 同じ子どもが、教室と公園という二つの場面で、小さな子が困ったときに一貫して落ち着いてそっと手を貸す。二場面で服の色と顔は同じ。 場所が変わっても表れるその人の気性。天気の記号や一時的な機嫌の変化は不要。
+14. 会場で発表会をする予定だった人たちが、急に起きた停電で舞台も廊下も暗くなり、係員の案内で入口の明るい広場に集まる。人と止まった会場の範囲を一枚に収める。 一人の小さな失敗より、みんなに影響する重大な出来事。不穏な暴力表現なし。
+15. 架空の公開イベントについて、ある出演者の不適切な発言を受け、住民が主催者へ取りやめを求める無字の要望書を手渡す。出演者の顔や発言の内容は示さない。 問題とされた言動を理由に出演の取りやめを要求すること。交通の取消、実在の人物への攻撃、脅迫なし。
+16. 架空の青果市場の二時点。遠方の畑に強い雨があった知らせを店の人が受け、その後に運ばれる作物が少なくなり、無地の小さな価格目印が変わった場面を並べる。 値段を動かすニュースや事情という語義。実際の価格、先読みや売買の助言なし。
+",data/batches/fixed-20261231-normal-220/crop-evidence.json,AI生成イラスト
+124176,さかや,酒屋,酒を売ることを仕事にする人。また、酒を造る業者を指すこともある。,normal-fixed220-word-124176.png,商店のカウンター内で、エプロンを着けた店主が、同じ無地の封をした瓶を並べ、箱から取り出して陳列する。瓶は酒屋で見かける形を複数種類にし、客の飲酒や宣伝は描かない。,sheets/fixed-20261231-normal-220.png,6,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 銀行の窓口を横から見る。客があらかじめ作成された横長の支払証書一枚を係員に差し出し、係員が受け取って現金を用意する。証書は罫線と署名欄だけの架空様式。 紙の支払証書を銀行へ出して支払いを受ける姿。紙幣そのもの、カード、通帳との取り違えがない。
+2. 市の屋台を営む人と農家が、左で収穫前の小さな苗と並んで、引き渡し用の箱と代金を一緒に示した約束を交わす。右は季節が進んで同じ二人が熟した作物の箱を渡し、約束時と同じ色と個数の代金の印を渡す二場面。 値段と引き渡しを先に決め、後日引き渡す取引が読める。数字、実在価格、投資助言は不要。
+3. 知っていると得意げだった人が、子どもに見せられた不思議な現象をよく観察して、自分には答えが分からないと気づき、子どもと同じ目線になって一緒に調べ始める。原理やソクラテスの肖像は描かない。 単なる困惑より、自分は本当は知らなかったと気づいて学び始める表情を明確に。
+4. 宗教上の相談のため落ち着いた部屋に来た人が、反省した表情で、小さな鐘の置かれた机をはさんで聖職者に自分の行いを打ち明ける。聖職者は静かに聞く。行為自体、拘束、特定の実在人物は描かない。 宗教者に自らの過ちを認めて話す場面。警察の聴取や恋愛の告白と取り違えない。
+5. 学校の新しい花壇の形を相談中で、最初は丸と長方形の二つの図案を向かい合わせて置く。次の場面ではみんなが選んだ丸い花壇を実際に整え始め、残った図案は後ろに伏せてある。 二つの案のうち実際の結果が一方に落ち着く。人が転倒したり、ただ選ぶ途中だけの絵にしない。
+6. 商店のカウンター内で、エプロンを着けた店主が、同じ無地の封をした瓶を並べ、箱から取り出して陳列する。瓶は酒屋で見かける形を複数種類にし、客の飲酒や宣伝は描かない。 店そのものより、酒を売る仕事をしている人が主役。ラベルや商標に頼らない。
+7. 二人が学校新聞の下書きを見比べる。主役の見開きには飾り枠と飾り見出しが立派なのに、本文を表す線が二本しかなく、読み手が説明の少なさを指さす。比較側は派手な飾りがなく本文の線が適切にある。 体裁だけ整い、中身が乏しい文章を表す。読める生成文字を使わない。
+8. 同じ家系の簡潔な枝分かれ図を横に見る。中央の子と兄弟をひとつの太い短い枝の先に横並びに置き、遠い親戚は何段かを経た別枝に小さく示す。強調は中央と兄弟だけ。 物理的な距離や仲のよさだけでなく、家族としてのつながりが近い図。枝は交差させない。
+9. 同じ大人が同じ話題を二通りの雰囲気で伝える。左は穏やかな表情で角の丸い小さな無字吹き出し、右は緊張した表情で角張った吹き出し。聞き手の受け取る雰囲気にも差をつける。 指している対象より、同じ話題でも話し方から伝わる雰囲気の差が明瞭。
+10. 最初の人が空想上の大きな魚の目撃談を魚だけの吹き出しで話し、同じ魚の小さな吹き出しが次の人、さらに次の人へ伝わる。最初の話し手と出発点を大きくする。 話の内容より、うわさを最初に話した人が他の伝聞者から区別できる。
+11. 数百枚の小さな紙片を机に広げ、手で一枚ずつ絵合わせして、大きな無地のパズルをほぼ完成させた人。間近に未整理の山と、力を使って疲れた表情も見せる。 多くの手順と手間がかかって大変な仕事。骨やけがは描かない。
+12. 枯れたと思われた鉢をそっとのぞく人の視線の先に、乾いた茎の根元から小さな緑の芽が一本だけ出ている。鉢と芽は真横より少し上から見せ、世話する人のほっとした表情を置く。 成功そのものではなく回復できそうな小さな兆し。血管や脈拍を描かない。
+13. 同じ子どもが、教室と公園という二つの場面で、小さな子が困ったときに一貫して落ち着いてそっと手を貸す。二場面で服の色と顔は同じ。 場所が変わっても表れるその人の気性。天気の記号や一時的な機嫌の変化は不要。
+14. 会場で発表会をする予定だった人たちが、急に起きた停電で舞台も廊下も暗くなり、係員の案内で入口の明るい広場に集まる。人と止まった会場の範囲を一枚に収める。 一人の小さな失敗より、みんなに影響する重大な出来事。不穏な暴力表現なし。
+15. 架空の公開イベントについて、ある出演者の不適切な発言を受け、住民が主催者へ取りやめを求める無字の要望書を手渡す。出演者の顔や発言の内容は示さない。 問題とされた言動を理由に出演の取りやめを要求すること。交通の取消、実在の人物への攻撃、脅迫なし。
+16. 架空の青果市場の二時点。遠方の畑に強い雨があった知らせを店の人が受け、その後に運ばれる作物が少なくなり、無地の小さな価格目印が変わった場面を並べる。 値段を動かすニュースや事情という語義。実際の価格、先読みや売買の助言なし。
+",data/batches/fixed-20261231-normal-220/crop-evidence.json,AI生成イラスト
+124233,さくぶん,作文,中身の乏しい文章を、形式だけ整えて書いたもの。,normal-fixed220-word-124233.png,二人が学校新聞の下書きを見比べる。主役の見開きには飾り枠と飾り見出しが立派なのに、本文を表す線が二本しかなく、読み手が説明の少なさを指さす。比較側は派手な飾りがなく本文の線が適切にある。,sheets/fixed-20261231-normal-220.png,7,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 銀行の窓口を横から見る。客があらかじめ作成された横長の支払証書一枚を係員に差し出し、係員が受け取って現金を用意する。証書は罫線と署名欄だけの架空様式。 紙の支払証書を銀行へ出して支払いを受ける姿。紙幣そのもの、カード、通帳との取り違えがない。
+2. 市の屋台を営む人と農家が、左で収穫前の小さな苗と並んで、引き渡し用の箱と代金を一緒に示した約束を交わす。右は季節が進んで同じ二人が熟した作物の箱を渡し、約束時と同じ色と個数の代金の印を渡す二場面。 値段と引き渡しを先に決め、後日引き渡す取引が読める。数字、実在価格、投資助言は不要。
+3. 知っていると得意げだった人が、子どもに見せられた不思議な現象をよく観察して、自分には答えが分からないと気づき、子どもと同じ目線になって一緒に調べ始める。原理やソクラテスの肖像は描かない。 単なる困惑より、自分は本当は知らなかったと気づいて学び始める表情を明確に。
+4. 宗教上の相談のため落ち着いた部屋に来た人が、反省した表情で、小さな鐘の置かれた机をはさんで聖職者に自分の行いを打ち明ける。聖職者は静かに聞く。行為自体、拘束、特定の実在人物は描かない。 宗教者に自らの過ちを認めて話す場面。警察の聴取や恋愛の告白と取り違えない。
+5. 学校の新しい花壇の形を相談中で、最初は丸と長方形の二つの図案を向かい合わせて置く。次の場面ではみんなが選んだ丸い花壇を実際に整え始め、残った図案は後ろに伏せてある。 二つの案のうち実際の結果が一方に落ち着く。人が転倒したり、ただ選ぶ途中だけの絵にしない。
+6. 商店のカウンター内で、エプロンを着けた店主が、同じ無地の封をした瓶を並べ、箱から取り出して陳列する。瓶は酒屋で見かける形を複数種類にし、客の飲酒や宣伝は描かない。 店そのものより、酒を売る仕事をしている人が主役。ラベルや商標に頼らない。
+7. 二人が学校新聞の下書きを見比べる。主役の見開きには飾り枠と飾り見出しが立派なのに、本文を表す線が二本しかなく、読み手が説明の少なさを指さす。比較側は派手な飾りがなく本文の線が適切にある。 体裁だけ整い、中身が乏しい文章を表す。読める生成文字を使わない。
+8. 同じ家系の簡潔な枝分かれ図を横に見る。中央の子と兄弟をひとつの太い短い枝の先に横並びに置き、遠い親戚は何段かを経た別枝に小さく示す。強調は中央と兄弟だけ。 物理的な距離や仲のよさだけでなく、家族としてのつながりが近い図。枝は交差させない。
+9. 同じ大人が同じ話題を二通りの雰囲気で伝える。左は穏やかな表情で角の丸い小さな無字吹き出し、右は緊張した表情で角張った吹き出し。聞き手の受け取る雰囲気にも差をつける。 指している対象より、同じ話題でも話し方から伝わる雰囲気の差が明瞭。
+10. 最初の人が空想上の大きな魚の目撃談を魚だけの吹き出しで話し、同じ魚の小さな吹き出しが次の人、さらに次の人へ伝わる。最初の話し手と出発点を大きくする。 話の内容より、うわさを最初に話した人が他の伝聞者から区別できる。
+11. 数百枚の小さな紙片を机に広げ、手で一枚ずつ絵合わせして、大きな無地のパズルをほぼ完成させた人。間近に未整理の山と、力を使って疲れた表情も見せる。 多くの手順と手間がかかって大変な仕事。骨やけがは描かない。
+12. 枯れたと思われた鉢をそっとのぞく人の視線の先に、乾いた茎の根元から小さな緑の芽が一本だけ出ている。鉢と芽は真横より少し上から見せ、世話する人のほっとした表情を置く。 成功そのものではなく回復できそうな小さな兆し。血管や脈拍を描かない。
+13. 同じ子どもが、教室と公園という二つの場面で、小さな子が困ったときに一貫して落ち着いてそっと手を貸す。二場面で服の色と顔は同じ。 場所が変わっても表れるその人の気性。天気の記号や一時的な機嫌の変化は不要。
+14. 会場で発表会をする予定だった人たちが、急に起きた停電で舞台も廊下も暗くなり、係員の案内で入口の明るい広場に集まる。人と止まった会場の範囲を一枚に収める。 一人の小さな失敗より、みんなに影響する重大な出来事。不穏な暴力表現なし。
+15. 架空の公開イベントについて、ある出演者の不適切な発言を受け、住民が主催者へ取りやめを求める無字の要望書を手渡す。出演者の顔や発言の内容は示さない。 問題とされた言動を理由に出演の取りやめを要求すること。交通の取消、実在の人物への攻撃、脅迫なし。
+16. 架空の青果市場の二時点。遠方の畑に強い雨があった知らせを店の人が受け、その後に運ばれる作物が少なくなり、無地の小さな価格目印が変わった場面を並べる。 値段を動かすニュースや事情という語義。実際の価格、先読みや売買の助言なし。
+",data/batches/fixed-20261231-normal-220/crop-evidence.json,AI生成イラスト
+124666,ちかい,近い,かぞくの つながりが ふかい。「近い しんせき」など。,normal-fixed220-word-124666.png,同じ家系の簡潔な枝分かれ図を横に見る。中央の子と兄弟をひとつの太い短い枝の先に横並びに置き、遠い親戚は何段かを経た別枝に小さく示す。強調は中央と兄弟だけ。,sheets/fixed-20261231-normal-220.png,8,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 銀行の窓口を横から見る。客があらかじめ作成された横長の支払証書一枚を係員に差し出し、係員が受け取って現金を用意する。証書は罫線と署名欄だけの架空様式。 紙の支払証書を銀行へ出して支払いを受ける姿。紙幣そのもの、カード、通帳との取り違えがない。
+2. 市の屋台を営む人と農家が、左で収穫前の小さな苗と並んで、引き渡し用の箱と代金を一緒に示した約束を交わす。右は季節が進んで同じ二人が熟した作物の箱を渡し、約束時と同じ色と個数の代金の印を渡す二場面。 値段と引き渡しを先に決め、後日引き渡す取引が読める。数字、実在価格、投資助言は不要。
+3. 知っていると得意げだった人が、子どもに見せられた不思議な現象をよく観察して、自分には答えが分からないと気づき、子どもと同じ目線になって一緒に調べ始める。原理やソクラテスの肖像は描かない。 単なる困惑より、自分は本当は知らなかったと気づいて学び始める表情を明確に。
+4. 宗教上の相談のため落ち着いた部屋に来た人が、反省した表情で、小さな鐘の置かれた机をはさんで聖職者に自分の行いを打ち明ける。聖職者は静かに聞く。行為自体、拘束、特定の実在人物は描かない。 宗教者に自らの過ちを認めて話す場面。警察の聴取や恋愛の告白と取り違えない。
+5. 学校の新しい花壇の形を相談中で、最初は丸と長方形の二つの図案を向かい合わせて置く。次の場面ではみんなが選んだ丸い花壇を実際に整え始め、残った図案は後ろに伏せてある。 二つの案のうち実際の結果が一方に落ち着く。人が転倒したり、ただ選ぶ途中だけの絵にしない。
+6. 商店のカウンター内で、エプロンを着けた店主が、同じ無地の封をした瓶を並べ、箱から取り出して陳列する。瓶は酒屋で見かける形を複数種類にし、客の飲酒や宣伝は描かない。 店そのものより、酒を売る仕事をしている人が主役。ラベルや商標に頼らない。
+7. 二人が学校新聞の下書きを見比べる。主役の見開きには飾り枠と飾り見出しが立派なのに、本文を表す線が二本しかなく、読み手が説明の少なさを指さす。比較側は派手な飾りがなく本文の線が適切にある。 体裁だけ整い、中身が乏しい文章を表す。読める生成文字を使わない。
+8. 同じ家系の簡潔な枝分かれ図を横に見る。中央の子と兄弟をひとつの太い短い枝の先に横並びに置き、遠い親戚は何段かを経た別枝に小さく示す。強調は中央と兄弟だけ。 物理的な距離や仲のよさだけでなく、家族としてのつながりが近い図。枝は交差させない。
+9. 同じ大人が同じ話題を二通りの雰囲気で伝える。左は穏やかな表情で角の丸い小さな無字吹き出し、右は緊張した表情で角張った吹き出し。聞き手の受け取る雰囲気にも差をつける。 指している対象より、同じ話題でも話し方から伝わる雰囲気の差が明瞭。
+10. 最初の人が空想上の大きな魚の目撃談を魚だけの吹き出しで話し、同じ魚の小さな吹き出しが次の人、さらに次の人へ伝わる。最初の話し手と出発点を大きくする。 話の内容より、うわさを最初に話した人が他の伝聞者から区別できる。
+11. 数百枚の小さな紙片を机に広げ、手で一枚ずつ絵合わせして、大きな無地のパズルをほぼ完成させた人。間近に未整理の山と、力を使って疲れた表情も見せる。 多くの手順と手間がかかって大変な仕事。骨やけがは描かない。
+12. 枯れたと思われた鉢をそっとのぞく人の視線の先に、乾いた茎の根元から小さな緑の芽が一本だけ出ている。鉢と芽は真横より少し上から見せ、世話する人のほっとした表情を置く。 成功そのものではなく回復できそうな小さな兆し。血管や脈拍を描かない。
+13. 同じ子どもが、教室と公園という二つの場面で、小さな子が困ったときに一貫して落ち着いてそっと手を貸す。二場面で服の色と顔は同じ。 場所が変わっても表れるその人の気性。天気の記号や一時的な機嫌の変化は不要。
+14. 会場で発表会をする予定だった人たちが、急に起きた停電で舞台も廊下も暗くなり、係員の案内で入口の明るい広場に集まる。人と止まった会場の範囲を一枚に収める。 一人の小さな失敗より、みんなに影響する重大な出来事。不穏な暴力表現なし。
+15. 架空の公開イベントについて、ある出演者の不適切な発言を受け、住民が主催者へ取りやめを求める無字の要望書を手渡す。出演者の顔や発言の内容は示さない。 問題とされた言動を理由に出演の取りやめを要求すること。交通の取消、実在の人物への攻撃、脅迫なし。
+16. 架空の青果市場の二時点。遠方の畑に強い雨があった知らせを店の人が受け、その後に運ばれる作物が少なくなり、無地の小さな価格目印が変わった場面を並べる。 値段を動かすニュースや事情という語義。実際の価格、先読みや売買の助言なし。
+",data/batches/fixed-20261231-normal-220/crop-evidence.json,AI生成イラスト
+124711,ちょうし,調子,話し方や 文から つたわる ふんいき。,normal-fixed220-word-124711.png,同じ大人が同じ話題を二通りの雰囲気で伝える。左は穏やかな表情で角の丸い小さな無字吹き出し、右は緊張した表情で角張った吹き出し。聞き手の受け取る雰囲気にも差をつける。,sheets/fixed-20261231-normal-220.png,9,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 銀行の窓口を横から見る。客があらかじめ作成された横長の支払証書一枚を係員に差し出し、係員が受け取って現金を用意する。証書は罫線と署名欄だけの架空様式。 紙の支払証書を銀行へ出して支払いを受ける姿。紙幣そのもの、カード、通帳との取り違えがない。
+2. 市の屋台を営む人と農家が、左で収穫前の小さな苗と並んで、引き渡し用の箱と代金を一緒に示した約束を交わす。右は季節が進んで同じ二人が熟した作物の箱を渡し、約束時と同じ色と個数の代金の印を渡す二場面。 値段と引き渡しを先に決め、後日引き渡す取引が読める。数字、実在価格、投資助言は不要。
+3. 知っていると得意げだった人が、子どもに見せられた不思議な現象をよく観察して、自分には答えが分からないと気づき、子どもと同じ目線になって一緒に調べ始める。原理やソクラテスの肖像は描かない。 単なる困惑より、自分は本当は知らなかったと気づいて学び始める表情を明確に。
+4. 宗教上の相談のため落ち着いた部屋に来た人が、反省した表情で、小さな鐘の置かれた机をはさんで聖職者に自分の行いを打ち明ける。聖職者は静かに聞く。行為自体、拘束、特定の実在人物は描かない。 宗教者に自らの過ちを認めて話す場面。警察の聴取や恋愛の告白と取り違えない。
+5. 学校の新しい花壇の形を相談中で、最初は丸と長方形の二つの図案を向かい合わせて置く。次の場面ではみんなが選んだ丸い花壇を実際に整え始め、残った図案は後ろに伏せてある。 二つの案のうち実際の結果が一方に落ち着く。人が転倒したり、ただ選ぶ途中だけの絵にしない。
+6. 商店のカウンター内で、エプロンを着けた店主が、同じ無地の封をした瓶を並べ、箱から取り出して陳列する。瓶は酒屋で見かける形を複数種類にし、客の飲酒や宣伝は描かない。 店そのものより、酒を売る仕事をしている人が主役。ラベルや商標に頼らない。
+7. 二人が学校新聞の下書きを見比べる。主役の見開きには飾り枠と飾り見出しが立派なのに、本文を表す線が二本しかなく、読み手が説明の少なさを指さす。比較側は派手な飾りがなく本文の線が適切にある。 体裁だけ整い、中身が乏しい文章を表す。読める生成文字を使わない。
+8. 同じ家系の簡潔な枝分かれ図を横に見る。中央の子と兄弟をひとつの太い短い枝の先に横並びに置き、遠い親戚は何段かを経た別枝に小さく示す。強調は中央と兄弟だけ。 物理的な距離や仲のよさだけでなく、家族としてのつながりが近い図。枝は交差させない。
+9. 同じ大人が同じ話題を二通りの雰囲気で伝える。左は穏やかな表情で角の丸い小さな無字吹き出し、右は緊張した表情で角張った吹き出し。聞き手の受け取る雰囲気にも差をつける。 指している対象より、同じ話題でも話し方から伝わる雰囲気の差が明瞭。
+10. 最初の人が空想上の大きな魚の目撃談を魚だけの吹き出しで話し、同じ魚の小さな吹き出しが次の人、さらに次の人へ伝わる。最初の話し手と出発点を大きくする。 話の内容より、うわさを最初に話した人が他の伝聞者から区別できる。
+11. 数百枚の小さな紙片を机に広げ、手で一枚ずつ絵合わせして、大きな無地のパズルをほぼ完成させた人。間近に未整理の山と、力を使って疲れた表情も見せる。 多くの手順と手間がかかって大変な仕事。骨やけがは描かない。
+12. 枯れたと思われた鉢をそっとのぞく人の視線の先に、乾いた茎の根元から小さな緑の芽が一本だけ出ている。鉢と芽は真横より少し上から見せ、世話する人のほっとした表情を置く。 成功そのものではなく回復できそうな小さな兆し。血管や脈拍を描かない。
+13. 同じ子どもが、教室と公園という二つの場面で、小さな子が困ったときに一貫して落ち着いてそっと手を貸す。二場面で服の色と顔は同じ。 場所が変わっても表れるその人の気性。天気の記号や一時的な機嫌の変化は不要。
+14. 会場で発表会をする予定だった人たちが、急に起きた停電で舞台も廊下も暗くなり、係員の案内で入口の明るい広場に集まる。人と止まった会場の範囲を一枚に収める。 一人の小さな失敗より、みんなに影響する重大な出来事。不穏な暴力表現なし。
+15. 架空の公開イベントについて、ある出演者の不適切な発言を受け、住民が主催者へ取りやめを求める無字の要望書を手渡す。出演者の顔や発言の内容は示さない。 問題とされた言動を理由に出演の取りやめを要求すること。交通の取消、実在の人物への攻撃、脅迫なし。
+16. 架空の青果市場の二時点。遠方の畑に強い雨があった知らせを店の人が受け、その後に運ばれる作物が少なくなり、無地の小さな価格目印が変わった場面を並べる。 値段を動かすニュースや事情という語義。実際の価格、先読みや売買の助言なし。
+",data/batches/fixed-20261231-normal-220/crop-evidence.json,AI生成イラスト
+125119,ぬし,主,うわさや話のもとになった人。,normal-fixed220-word-125119.png,最初の人が空想上の大きな魚の目撃談を魚だけの吹き出しで話し、同じ魚の小さな吹き出しが次の人、さらに次の人へ伝わる。最初の話し手と出発点を大きくする。,sheets/fixed-20261231-normal-220.png,10,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 銀行の窓口を横から見る。客があらかじめ作成された横長の支払証書一枚を係員に差し出し、係員が受け取って現金を用意する。証書は罫線と署名欄だけの架空様式。 紙の支払証書を銀行へ出して支払いを受ける姿。紙幣そのもの、カード、通帳との取り違えがない。
+2. 市の屋台を営む人と農家が、左で収穫前の小さな苗と並んで、引き渡し用の箱と代金を一緒に示した約束を交わす。右は季節が進んで同じ二人が熟した作物の箱を渡し、約束時と同じ色と個数の代金の印を渡す二場面。 値段と引き渡しを先に決め、後日引き渡す取引が読める。数字、実在価格、投資助言は不要。
+3. 知っていると得意げだった人が、子どもに見せられた不思議な現象をよく観察して、自分には答えが分からないと気づき、子どもと同じ目線になって一緒に調べ始める。原理やソクラテスの肖像は描かない。 単なる困惑より、自分は本当は知らなかったと気づいて学び始める表情を明確に。
+4. 宗教上の相談のため落ち着いた部屋に来た人が、反省した表情で、小さな鐘の置かれた机をはさんで聖職者に自分の行いを打ち明ける。聖職者は静かに聞く。行為自体、拘束、特定の実在人物は描かない。 宗教者に自らの過ちを認めて話す場面。警察の聴取や恋愛の告白と取り違えない。
+5. 学校の新しい花壇の形を相談中で、最初は丸と長方形の二つの図案を向かい合わせて置く。次の場面ではみんなが選んだ丸い花壇を実際に整え始め、残った図案は後ろに伏せてある。 二つの案のうち実際の結果が一方に落ち着く。人が転倒したり、ただ選ぶ途中だけの絵にしない。
+6. 商店のカウンター内で、エプロンを着けた店主が、同じ無地の封をした瓶を並べ、箱から取り出して陳列する。瓶は酒屋で見かける形を複数種類にし、客の飲酒や宣伝は描かない。 店そのものより、酒を売る仕事をしている人が主役。ラベルや商標に頼らない。
+7. 二人が学校新聞の下書きを見比べる。主役の見開きには飾り枠と飾り見出しが立派なのに、本文を表す線が二本しかなく、読み手が説明の少なさを指さす。比較側は派手な飾りがなく本文の線が適切にある。 体裁だけ整い、中身が乏しい文章を表す。読める生成文字を使わない。
+8. 同じ家系の簡潔な枝分かれ図を横に見る。中央の子と兄弟をひとつの太い短い枝の先に横並びに置き、遠い親戚は何段かを経た別枝に小さく示す。強調は中央と兄弟だけ。 物理的な距離や仲のよさだけでなく、家族としてのつながりが近い図。枝は交差させない。
+9. 同じ大人が同じ話題を二通りの雰囲気で伝える。左は穏やかな表情で角の丸い小さな無字吹き出し、右は緊張した表情で角張った吹き出し。聞き手の受け取る雰囲気にも差をつける。 指している対象より、同じ話題でも話し方から伝わる雰囲気の差が明瞭。
+10. 最初の人が空想上の大きな魚の目撃談を魚だけの吹き出しで話し、同じ魚の小さな吹き出しが次の人、さらに次の人へ伝わる。最初の話し手と出発点を大きくする。 話の内容より、うわさを最初に話した人が他の伝聞者から区別できる。
+11. 数百枚の小さな紙片を机に広げ、手で一枚ずつ絵合わせして、大きな無地のパズルをほぼ完成させた人。間近に未整理の山と、力を使って疲れた表情も見せる。 多くの手順と手間がかかって大変な仕事。骨やけがは描かない。
+12. 枯れたと思われた鉢をそっとのぞく人の視線の先に、乾いた茎の根元から小さな緑の芽が一本だけ出ている。鉢と芽は真横より少し上から見せ、世話する人のほっとした表情を置く。 成功そのものではなく回復できそうな小さな兆し。血管や脈拍を描かない。
+13. 同じ子どもが、教室と公園という二つの場面で、小さな子が困ったときに一貫して落ち着いてそっと手を貸す。二場面で服の色と顔は同じ。 場所が変わっても表れるその人の気性。天気の記号や一時的な機嫌の変化は不要。
+14. 会場で発表会をする予定だった人たちが、急に起きた停電で舞台も廊下も暗くなり、係員の案内で入口の明るい広場に集まる。人と止まった会場の範囲を一枚に収める。 一人の小さな失敗より、みんなに影響する重大な出来事。不穏な暴力表現なし。
+15. 架空の公開イベントについて、ある出演者の不適切な発言を受け、住民が主催者へ取りやめを求める無字の要望書を手渡す。出演者の顔や発言の内容は示さない。 問題とされた言動を理由に出演の取りやめを要求すること。交通の取消、実在の人物への攻撃、脅迫なし。
+16. 架空の青果市場の二時点。遠方の畑に強い雨があった知らせを店の人が受け、その後に運ばれる作物が少なくなり、無地の小さな価格目印が変わった場面を並べる。 値段を動かすニュースや事情という語義。実際の価格、先読みや売買の助言なし。
+",data/batches/fixed-20261231-normal-220/crop-evidence.json,AI生成イラスト
+125459,ほね,骨,手間がかかって大変なこと。「骨が折れる」と言うときに使う。,normal-fixed220-word-125459.png,数百枚の小さな紙片を机に広げ、手で一枚ずつ絵合わせして、大きな無地のパズルをほぼ完成させた人。間近に未整理の山と、力を使って疲れた表情も見せる。,sheets/fixed-20261231-normal-220.png,11,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 銀行の窓口を横から見る。客があらかじめ作成された横長の支払証書一枚を係員に差し出し、係員が受け取って現金を用意する。証書は罫線と署名欄だけの架空様式。 紙の支払証書を銀行へ出して支払いを受ける姿。紙幣そのもの、カード、通帳との取り違えがない。
+2. 市の屋台を営む人と農家が、左で収穫前の小さな苗と並んで、引き渡し用の箱と代金を一緒に示した約束を交わす。右は季節が進んで同じ二人が熟した作物の箱を渡し、約束時と同じ色と個数の代金の印を渡す二場面。 値段と引き渡しを先に決め、後日引き渡す取引が読める。数字、実在価格、投資助言は不要。
+3. 知っていると得意げだった人が、子どもに見せられた不思議な現象をよく観察して、自分には答えが分からないと気づき、子どもと同じ目線になって一緒に調べ始める。原理やソクラテスの肖像は描かない。 単なる困惑より、自分は本当は知らなかったと気づいて学び始める表情を明確に。
+4. 宗教上の相談のため落ち着いた部屋に来た人が、反省した表情で、小さな鐘の置かれた机をはさんで聖職者に自分の行いを打ち明ける。聖職者は静かに聞く。行為自体、拘束、特定の実在人物は描かない。 宗教者に自らの過ちを認めて話す場面。警察の聴取や恋愛の告白と取り違えない。
+5. 学校の新しい花壇の形を相談中で、最初は丸と長方形の二つの図案を向かい合わせて置く。次の場面ではみんなが選んだ丸い花壇を実際に整え始め、残った図案は後ろに伏せてある。 二つの案のうち実際の結果が一方に落ち着く。人が転倒したり、ただ選ぶ途中だけの絵にしない。
+6. 商店のカウンター内で、エプロンを着けた店主が、同じ無地の封をした瓶を並べ、箱から取り出して陳列する。瓶は酒屋で見かける形を複数種類にし、客の飲酒や宣伝は描かない。 店そのものより、酒を売る仕事をしている人が主役。ラベルや商標に頼らない。
+7. 二人が学校新聞の下書きを見比べる。主役の見開きには飾り枠と飾り見出しが立派なのに、本文を表す線が二本しかなく、読み手が説明の少なさを指さす。比較側は派手な飾りがなく本文の線が適切にある。 体裁だけ整い、中身が乏しい文章を表す。読める生成文字を使わない。
+8. 同じ家系の簡潔な枝分かれ図を横に見る。中央の子と兄弟をひとつの太い短い枝の先に横並びに置き、遠い親戚は何段かを経た別枝に小さく示す。強調は中央と兄弟だけ。 物理的な距離や仲のよさだけでなく、家族としてのつながりが近い図。枝は交差させない。
+9. 同じ大人が同じ話題を二通りの雰囲気で伝える。左は穏やかな表情で角の丸い小さな無字吹き出し、右は緊張した表情で角張った吹き出し。聞き手の受け取る雰囲気にも差をつける。 指している対象より、同じ話題でも話し方から伝わる雰囲気の差が明瞭。
+10. 最初の人が空想上の大きな魚の目撃談を魚だけの吹き出しで話し、同じ魚の小さな吹き出しが次の人、さらに次の人へ伝わる。最初の話し手と出発点を大きくする。 話の内容より、うわさを最初に話した人が他の伝聞者から区別できる。
+11. 数百枚の小さな紙片を机に広げ、手で一枚ずつ絵合わせして、大きな無地のパズルをほぼ完成させた人。間近に未整理の山と、力を使って疲れた表情も見せる。 多くの手順と手間がかかって大変な仕事。骨やけがは描かない。
+12. 枯れたと思われた鉢をそっとのぞく人の視線の先に、乾いた茎の根元から小さな緑の芽が一本だけ出ている。鉢と芽は真横より少し上から見せ、世話する人のほっとした表情を置く。 成功そのものではなく回復できそうな小さな兆し。血管や脈拍を描かない。
+13. 同じ子どもが、教室と公園という二つの場面で、小さな子が困ったときに一貫して落ち着いてそっと手を貸す。二場面で服の色と顔は同じ。 場所が変わっても表れるその人の気性。天気の記号や一時的な機嫌の変化は不要。
+14. 会場で発表会をする予定だった人たちが、急に起きた停電で舞台も廊下も暗くなり、係員の案内で入口の明るい広場に集まる。人と止まった会場の範囲を一枚に収める。 一人の小さな失敗より、みんなに影響する重大な出来事。不穏な暴力表現なし。
+15. 架空の公開イベントについて、ある出演者の不適切な発言を受け、住民が主催者へ取りやめを求める無字の要望書を手渡す。出演者の顔や発言の内容は示さない。 問題とされた言動を理由に出演の取りやめを要求すること。交通の取消、実在の人物への攻撃、脅迫なし。
+16. 架空の青果市場の二時点。遠方の畑に強い雨があった知らせを店の人が受け、その後に運ばれる作物が少なくなり、無地の小さな価格目印が変わった場面を並べる。 値段を動かすニュースや事情という語義。実際の価格、先読みや売買の助言なし。
+",data/batches/fixed-20261231-normal-220/crop-evidence.json,AI生成イラスト
+125822,みゃく,脈,うまくいきそうな見込み。「まだ脈がある」など。,normal-fixed220-word-125822.png,枯れたと思われた鉢をそっとのぞく人の視線の先に、乾いた茎の根元から小さな緑の芽が一本だけ出ている。鉢と芽は真横より少し上から見せ、世話する人のほっとした表情を置く。,sheets/fixed-20261231-normal-220.png,12,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 銀行の窓口を横から見る。客があらかじめ作成された横長の支払証書一枚を係員に差し出し、係員が受け取って現金を用意する。証書は罫線と署名欄だけの架空様式。 紙の支払証書を銀行へ出して支払いを受ける姿。紙幣そのもの、カード、通帳との取り違えがない。
+2. 市の屋台を営む人と農家が、左で収穫前の小さな苗と並んで、引き渡し用の箱と代金を一緒に示した約束を交わす。右は季節が進んで同じ二人が熟した作物の箱を渡し、約束時と同じ色と個数の代金の印を渡す二場面。 値段と引き渡しを先に決め、後日引き渡す取引が読める。数字、実在価格、投資助言は不要。
+3. 知っていると得意げだった人が、子どもに見せられた不思議な現象をよく観察して、自分には答えが分からないと気づき、子どもと同じ目線になって一緒に調べ始める。原理やソクラテスの肖像は描かない。 単なる困惑より、自分は本当は知らなかったと気づいて学び始める表情を明確に。
+4. 宗教上の相談のため落ち着いた部屋に来た人が、反省した表情で、小さな鐘の置かれた机をはさんで聖職者に自分の行いを打ち明ける。聖職者は静かに聞く。行為自体、拘束、特定の実在人物は描かない。 宗教者に自らの過ちを認めて話す場面。警察の聴取や恋愛の告白と取り違えない。
+5. 学校の新しい花壇の形を相談中で、最初は丸と長方形の二つの図案を向かい合わせて置く。次の場面ではみんなが選んだ丸い花壇を実際に整え始め、残った図案は後ろに伏せてある。 二つの案のうち実際の結果が一方に落ち着く。人が転倒したり、ただ選ぶ途中だけの絵にしない。
+6. 商店のカウンター内で、エプロンを着けた店主が、同じ無地の封をした瓶を並べ、箱から取り出して陳列する。瓶は酒屋で見かける形を複数種類にし、客の飲酒や宣伝は描かない。 店そのものより、酒を売る仕事をしている人が主役。ラベルや商標に頼らない。
+7. 二人が学校新聞の下書きを見比べる。主役の見開きには飾り枠と飾り見出しが立派なのに、本文を表す線が二本しかなく、読み手が説明の少なさを指さす。比較側は派手な飾りがなく本文の線が適切にある。 体裁だけ整い、中身が乏しい文章を表す。読める生成文字を使わない。
+8. 同じ家系の簡潔な枝分かれ図を横に見る。中央の子と兄弟をひとつの太い短い枝の先に横並びに置き、遠い親戚は何段かを経た別枝に小さく示す。強調は中央と兄弟だけ。 物理的な距離や仲のよさだけでなく、家族としてのつながりが近い図。枝は交差させない。
+9. 同じ大人が同じ話題を二通りの雰囲気で伝える。左は穏やかな表情で角の丸い小さな無字吹き出し、右は緊張した表情で角張った吹き出し。聞き手の受け取る雰囲気にも差をつける。 指している対象より、同じ話題でも話し方から伝わる雰囲気の差が明瞭。
+10. 最初の人が空想上の大きな魚の目撃談を魚だけの吹き出しで話し、同じ魚の小さな吹き出しが次の人、さらに次の人へ伝わる。最初の話し手と出発点を大きくする。 話の内容より、うわさを最初に話した人が他の伝聞者から区別できる。
+11. 数百枚の小さな紙片を机に広げ、手で一枚ずつ絵合わせして、大きな無地のパズルをほぼ完成させた人。間近に未整理の山と、力を使って疲れた表情も見せる。 多くの手順と手間がかかって大変な仕事。骨やけがは描かない。
+12. 枯れたと思われた鉢をそっとのぞく人の視線の先に、乾いた茎の根元から小さな緑の芽が一本だけ出ている。鉢と芽は真横より少し上から見せ、世話する人のほっとした表情を置く。 成功そのものではなく回復できそうな小さな兆し。血管や脈拍を描かない。
+13. 同じ子どもが、教室と公園という二つの場面で、小さな子が困ったときに一貫して落ち着いてそっと手を貸す。二場面で服の色と顔は同じ。 場所が変わっても表れるその人の気性。天気の記号や一時的な機嫌の変化は不要。
+14. 会場で発表会をする予定だった人たちが、急に起きた停電で舞台も廊下も暗くなり、係員の案内で入口の明るい広場に集まる。人と止まった会場の範囲を一枚に収める。 一人の小さな失敗より、みんなに影響する重大な出来事。不穏な暴力表現なし。
+15. 架空の公開イベントについて、ある出演者の不適切な発言を受け、住民が主催者へ取りやめを求める無字の要望書を手渡す。出演者の顔や発言の内容は示さない。 問題とされた言動を理由に出演の取りやめを要求すること。交通の取消、実在の人物への攻撃、脅迫なし。
+16. 架空の青果市場の二時点。遠方の畑に強い雨があった知らせを店の人が受け、その後に運ばれる作物が少なくなり、無地の小さな価格目印が変わった場面を並べる。 値段を動かすニュースや事情という語義。実際の価格、先読みや売買の助言なし。
+",data/batches/fixed-20261231-normal-220/crop-evidence.json,AI生成イラスト
+125825,きしょう,気象,人が生まれつきもつ性質や気性を指す古い用法。,normal-fixed220-word-125825.png,同じ子どもが、教室と公園という二つの場面で、小さな子が困ったときに一貫して落ち着いてそっと手を貸す。二場面で服の色と顔は同じ。,sheets/fixed-20261231-normal-220.png,13,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 銀行の窓口を横から見る。客があらかじめ作成された横長の支払証書一枚を係員に差し出し、係員が受け取って現金を用意する。証書は罫線と署名欄だけの架空様式。 紙の支払証書を銀行へ出して支払いを受ける姿。紙幣そのもの、カード、通帳との取り違えがない。
+2. 市の屋台を営む人と農家が、左で収穫前の小さな苗と並んで、引き渡し用の箱と代金を一緒に示した約束を交わす。右は季節が進んで同じ二人が熟した作物の箱を渡し、約束時と同じ色と個数の代金の印を渡す二場面。 値段と引き渡しを先に決め、後日引き渡す取引が読める。数字、実在価格、投資助言は不要。
+3. 知っていると得意げだった人が、子どもに見せられた不思議な現象をよく観察して、自分には答えが分からないと気づき、子どもと同じ目線になって一緒に調べ始める。原理やソクラテスの肖像は描かない。 単なる困惑より、自分は本当は知らなかったと気づいて学び始める表情を明確に。
+4. 宗教上の相談のため落ち着いた部屋に来た人が、反省した表情で、小さな鐘の置かれた机をはさんで聖職者に自分の行いを打ち明ける。聖職者は静かに聞く。行為自体、拘束、特定の実在人物は描かない。 宗教者に自らの過ちを認めて話す場面。警察の聴取や恋愛の告白と取り違えない。
+5. 学校の新しい花壇の形を相談中で、最初は丸と長方形の二つの図案を向かい合わせて置く。次の場面ではみんなが選んだ丸い花壇を実際に整え始め、残った図案は後ろに伏せてある。 二つの案のうち実際の結果が一方に落ち着く。人が転倒したり、ただ選ぶ途中だけの絵にしない。
+6. 商店のカウンター内で、エプロンを着けた店主が、同じ無地の封をした瓶を並べ、箱から取り出して陳列する。瓶は酒屋で見かける形を複数種類にし、客の飲酒や宣伝は描かない。 店そのものより、酒を売る仕事をしている人が主役。ラベルや商標に頼らない。
+7. 二人が学校新聞の下書きを見比べる。主役の見開きには飾り枠と飾り見出しが立派なのに、本文を表す線が二本しかなく、読み手が説明の少なさを指さす。比較側は派手な飾りがなく本文の線が適切にある。 体裁だけ整い、中身が乏しい文章を表す。読める生成文字を使わない。
+8. 同じ家系の簡潔な枝分かれ図を横に見る。中央の子と兄弟をひとつの太い短い枝の先に横並びに置き、遠い親戚は何段かを経た別枝に小さく示す。強調は中央と兄弟だけ。 物理的な距離や仲のよさだけでなく、家族としてのつながりが近い図。枝は交差させない。
+9. 同じ大人が同じ話題を二通りの雰囲気で伝える。左は穏やかな表情で角の丸い小さな無字吹き出し、右は緊張した表情で角張った吹き出し。聞き手の受け取る雰囲気にも差をつける。 指している対象より、同じ話題でも話し方から伝わる雰囲気の差が明瞭。
+10. 最初の人が空想上の大きな魚の目撃談を魚だけの吹き出しで話し、同じ魚の小さな吹き出しが次の人、さらに次の人へ伝わる。最初の話し手と出発点を大きくする。 話の内容より、うわさを最初に話した人が他の伝聞者から区別できる。
+11. 数百枚の小さな紙片を机に広げ、手で一枚ずつ絵合わせして、大きな無地のパズルをほぼ完成させた人。間近に未整理の山と、力を使って疲れた表情も見せる。 多くの手順と手間がかかって大変な仕事。骨やけがは描かない。
+12. 枯れたと思われた鉢をそっとのぞく人の視線の先に、乾いた茎の根元から小さな緑の芽が一本だけ出ている。鉢と芽は真横より少し上から見せ、世話する人のほっとした表情を置く。 成功そのものではなく回復できそうな小さな兆し。血管や脈拍を描かない。
+13. 同じ子どもが、教室と公園という二つの場面で、小さな子が困ったときに一貫して落ち着いてそっと手を貸す。二場面で服の色と顔は同じ。 場所が変わっても表れるその人の気性。天気の記号や一時的な機嫌の変化は不要。
+14. 会場で発表会をする予定だった人たちが、急に起きた停電で舞台も廊下も暗くなり、係員の案内で入口の明るい広場に集まる。人と止まった会場の範囲を一枚に収める。 一人の小さな失敗より、みんなに影響する重大な出来事。不穏な暴力表現なし。
+15. 架空の公開イベントについて、ある出演者の不適切な発言を受け、住民が主催者へ取りやめを求める無字の要望書を手渡す。出演者の顔や発言の内容は示さない。 問題とされた言動を理由に出演の取りやめを要求すること。交通の取消、実在の人物への攻撃、脅迫なし。
+16. 架空の青果市場の二時点。遠方の畑に強い雨があった知らせを店の人が受け、その後に運ばれる作物が少なくなり、無地の小さな価格目印が変わった場面を並べる。 値段を動かすニュースや事情という語義。実際の価格、先読みや売買の助言なし。
+",data/batches/fixed-20261231-normal-220/crop-evidence.json,AI生成イラスト
+126163,だいじ,大事,大きなさわぎや、重大なできごと。,normal-fixed220-word-126163.png,会場で発表会をする予定だった人たちが、急に起きた停電で舞台も廊下も暗くなり、係員の案内で入口の明るい広場に集まる。人と止まった会場の範囲を一枚に収める。,sheets/fixed-20261231-normal-220.png,14,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 銀行の窓口を横から見る。客があらかじめ作成された横長の支払証書一枚を係員に差し出し、係員が受け取って現金を用意する。証書は罫線と署名欄だけの架空様式。 紙の支払証書を銀行へ出して支払いを受ける姿。紙幣そのもの、カード、通帳との取り違えがない。
+2. 市の屋台を営む人と農家が、左で収穫前の小さな苗と並んで、引き渡し用の箱と代金を一緒に示した約束を交わす。右は季節が進んで同じ二人が熟した作物の箱を渡し、約束時と同じ色と個数の代金の印を渡す二場面。 値段と引き渡しを先に決め、後日引き渡す取引が読める。数字、実在価格、投資助言は不要。
+3. 知っていると得意げだった人が、子どもに見せられた不思議な現象をよく観察して、自分には答えが分からないと気づき、子どもと同じ目線になって一緒に調べ始める。原理やソクラテスの肖像は描かない。 単なる困惑より、自分は本当は知らなかったと気づいて学び始める表情を明確に。
+4. 宗教上の相談のため落ち着いた部屋に来た人が、反省した表情で、小さな鐘の置かれた机をはさんで聖職者に自分の行いを打ち明ける。聖職者は静かに聞く。行為自体、拘束、特定の実在人物は描かない。 宗教者に自らの過ちを認めて話す場面。警察の聴取や恋愛の告白と取り違えない。
+5. 学校の新しい花壇の形を相談中で、最初は丸と長方形の二つの図案を向かい合わせて置く。次の場面ではみんなが選んだ丸い花壇を実際に整え始め、残った図案は後ろに伏せてある。 二つの案のうち実際の結果が一方に落ち着く。人が転倒したり、ただ選ぶ途中だけの絵にしない。
+6. 商店のカウンター内で、エプロンを着けた店主が、同じ無地の封をした瓶を並べ、箱から取り出して陳列する。瓶は酒屋で見かける形を複数種類にし、客の飲酒や宣伝は描かない。 店そのものより、酒を売る仕事をしている人が主役。ラベルや商標に頼らない。
+7. 二人が学校新聞の下書きを見比べる。主役の見開きには飾り枠と飾り見出しが立派なのに、本文を表す線が二本しかなく、読み手が説明の少なさを指さす。比較側は派手な飾りがなく本文の線が適切にある。 体裁だけ整い、中身が乏しい文章を表す。読める生成文字を使わない。
+8. 同じ家系の簡潔な枝分かれ図を横に見る。中央の子と兄弟をひとつの太い短い枝の先に横並びに置き、遠い親戚は何段かを経た別枝に小さく示す。強調は中央と兄弟だけ。 物理的な距離や仲のよさだけでなく、家族としてのつながりが近い図。枝は交差させない。
+9. 同じ大人が同じ話題を二通りの雰囲気で伝える。左は穏やかな表情で角の丸い小さな無字吹き出し、右は緊張した表情で角張った吹き出し。聞き手の受け取る雰囲気にも差をつける。 指している対象より、同じ話題でも話し方から伝わる雰囲気の差が明瞭。
+10. 最初の人が空想上の大きな魚の目撃談を魚だけの吹き出しで話し、同じ魚の小さな吹き出しが次の人、さらに次の人へ伝わる。最初の話し手と出発点を大きくする。 話の内容より、うわさを最初に話した人が他の伝聞者から区別できる。
+11. 数百枚の小さな紙片を机に広げ、手で一枚ずつ絵合わせして、大きな無地のパズルをほぼ完成させた人。間近に未整理の山と、力を使って疲れた表情も見せる。 多くの手順と手間がかかって大変な仕事。骨やけがは描かない。
+12. 枯れたと思われた鉢をそっとのぞく人の視線の先に、乾いた茎の根元から小さな緑の芽が一本だけ出ている。鉢と芽は真横より少し上から見せ、世話する人のほっとした表情を置く。 成功そのものではなく回復できそうな小さな兆し。血管や脈拍を描かない。
+13. 同じ子どもが、教室と公園という二つの場面で、小さな子が困ったときに一貫して落ち着いてそっと手を貸す。二場面で服の色と顔は同じ。 場所が変わっても表れるその人の気性。天気の記号や一時的な機嫌の変化は不要。
+14. 会場で発表会をする予定だった人たちが、急に起きた停電で舞台も廊下も暗くなり、係員の案内で入口の明るい広場に集まる。人と止まった会場の範囲を一枚に収める。 一人の小さな失敗より、みんなに影響する重大な出来事。不穏な暴力表現なし。
+15. 架空の公開イベントについて、ある出演者の不適切な発言を受け、住民が主催者へ取りやめを求める無字の要望書を手渡す。出演者の顔や発言の内容は示さない。 問題とされた言動を理由に出演の取りやめを要求すること。交通の取消、実在の人物への攻撃、脅迫なし。
+16. 架空の青果市場の二時点。遠方の畑に強い雨があった知らせを店の人が受け、その後に運ばれる作物が少なくなり、無地の小さな価格目印が変わった場面を並べる。 値段を動かすニュースや事情という語義。実際の価格、先読みや売買の助言なし。
+",data/batches/fixed-20261231-normal-220/crop-evidence.json,AI生成イラスト
+127986,ざいりょう,材料,相場の値段に影響を与えるニュースや事情。,normal-fixed220-word-127986.png,架空の青果市場の二時点。遠方の畑に強い雨があった知らせを店の人が受け、その後に運ばれる作物が少なくなり、無地の小さな価格目印が変わった場面を並べる。,sheets/fixed-20261231-normal-220.png,16,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 銀行の窓口を横から見る。客があらかじめ作成された横長の支払証書一枚を係員に差し出し、係員が受け取って現金を用意する。証書は罫線と署名欄だけの架空様式。 紙の支払証書を銀行へ出して支払いを受ける姿。紙幣そのもの、カード、通帳との取り違えがない。
+2. 市の屋台を営む人と農家が、左で収穫前の小さな苗と並んで、引き渡し用の箱と代金を一緒に示した約束を交わす。右は季節が進んで同じ二人が熟した作物の箱を渡し、約束時と同じ色と個数の代金の印を渡す二場面。 値段と引き渡しを先に決め、後日引き渡す取引が読める。数字、実在価格、投資助言は不要。
+3. 知っていると得意げだった人が、子どもに見せられた不思議な現象をよく観察して、自分には答えが分からないと気づき、子どもと同じ目線になって一緒に調べ始める。原理やソクラテスの肖像は描かない。 単なる困惑より、自分は本当は知らなかったと気づいて学び始める表情を明確に。
+4. 宗教上の相談のため落ち着いた部屋に来た人が、反省した表情で、小さな鐘の置かれた机をはさんで聖職者に自分の行いを打ち明ける。聖職者は静かに聞く。行為自体、拘束、特定の実在人物は描かない。 宗教者に自らの過ちを認めて話す場面。警察の聴取や恋愛の告白と取り違えない。
+5. 学校の新しい花壇の形を相談中で、最初は丸と長方形の二つの図案を向かい合わせて置く。次の場面ではみんなが選んだ丸い花壇を実際に整え始め、残った図案は後ろに伏せてある。 二つの案のうち実際の結果が一方に落ち着く。人が転倒したり、ただ選ぶ途中だけの絵にしない。
+6. 商店のカウンター内で、エプロンを着けた店主が、同じ無地の封をした瓶を並べ、箱から取り出して陳列する。瓶は酒屋で見かける形を複数種類にし、客の飲酒や宣伝は描かない。 店そのものより、酒を売る仕事をしている人が主役。ラベルや商標に頼らない。
+7. 二人が学校新聞の下書きを見比べる。主役の見開きには飾り枠と飾り見出しが立派なのに、本文を表す線が二本しかなく、読み手が説明の少なさを指さす。比較側は派手な飾りがなく本文の線が適切にある。 体裁だけ整い、中身が乏しい文章を表す。読める生成文字を使わない。
+8. 同じ家系の簡潔な枝分かれ図を横に見る。中央の子と兄弟をひとつの太い短い枝の先に横並びに置き、遠い親戚は何段かを経た別枝に小さく示す。強調は中央と兄弟だけ。 物理的な距離や仲のよさだけでなく、家族としてのつながりが近い図。枝は交差させない。
+9. 同じ大人が同じ話題を二通りの雰囲気で伝える。左は穏やかな表情で角の丸い小さな無字吹き出し、右は緊張した表情で角張った吹き出し。聞き手の受け取る雰囲気にも差をつける。 指している対象より、同じ話題でも話し方から伝わる雰囲気の差が明瞭。
+10. 最初の人が空想上の大きな魚の目撃談を魚だけの吹き出しで話し、同じ魚の小さな吹き出しが次の人、さらに次の人へ伝わる。最初の話し手と出発点を大きくする。 話の内容より、うわさを最初に話した人が他の伝聞者から区別できる。
+11. 数百枚の小さな紙片を机に広げ、手で一枚ずつ絵合わせして、大きな無地のパズルをほぼ完成させた人。間近に未整理の山と、力を使って疲れた表情も見せる。 多くの手順と手間がかかって大変な仕事。骨やけがは描かない。
+12. 枯れたと思われた鉢をそっとのぞく人の視線の先に、乾いた茎の根元から小さな緑の芽が一本だけ出ている。鉢と芽は真横より少し上から見せ、世話する人のほっとした表情を置く。 成功そのものではなく回復できそうな小さな兆し。血管や脈拍を描かない。
+13. 同じ子どもが、教室と公園という二つの場面で、小さな子が困ったときに一貫して落ち着いてそっと手を貸す。二場面で服の色と顔は同じ。 場所が変わっても表れるその人の気性。天気の記号や一時的な機嫌の変化は不要。
+14. 会場で発表会をする予定だった人たちが、急に起きた停電で舞台も廊下も暗くなり、係員の案内で入口の明るい広場に集まる。人と止まった会場の範囲を一枚に収める。 一人の小さな失敗より、みんなに影響する重大な出来事。不穏な暴力表現なし。
+15. 架空の公開イベントについて、ある出演者の不適切な発言を受け、住民が主催者へ取りやめを求める無字の要望書を手渡す。出演者の顔や発言の内容は示さない。 問題とされた言動を理由に出演の取りやめを要求すること。交通の取消、実在の人物への攻撃、脅迫なし。
+16. 架空の青果市場の二時点。遠方の畑に強い雨があった知らせを店の人が受け、その後に運ばれる作物が少なくなり、無地の小さな価格目印が変わった場面を並べる。 値段を動かすニュースや事情という語義。実際の価格、先読みや売買の助言なし。
+",data/batches/fixed-20261231-normal-220/crop-evidence.json,AI生成イラスト
