@@ -1,0 +1,575 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+125239,はかせ,博士,律令制の時代に、朝廷で学問を教えた役人。,normal-fixed218-word-125239.png,日本の古い朝廷に仕える学問の役人の代表イメージ。木造の学習の場で、巻いた資料を机にひろげ、正式な場で複数の学ぶ人へ教える。簡素な古い衣装。,sheets/fixed-20261231-normal-218.png,1,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 日本の古い朝廷に仕える学問の役人の代表イメージ。木造の学習の場で、巻いた資料を机にひろげ、正式な場で複数の学ぶ人へ教える。簡素な古い衣装。 律令期の教授を担う役人の語義。現代の学位授与式・白衣、特定の学者や官服の考証と断定しない。
+2. 西洋ワサビの根の外側は淡い褐色、切り口は白く、粗くおろした明るい薬味を無地の小皿へ添える。右奥に淡い緑に混ぜた別のひと盛りを小さく置く。 西洋ワサビやそれを使った薬味という用法。日本ワサビの緑の根茎との混同、配合・産地・効能の断定なし。
+3. 架空の地域集会で同じ提案を見て、いくつかの人が同じ形の賛成札を持って一つの小さな集団になる。逆の意見は少し離れた位置に別の形で示す。 共通の意見を持つ人々をまとめる語義。方角の矢印・実際の政党や政治運動なし。
+4. 自分と配偶者を中央の二人として横に置き、二人の結びつきを小さな二つの輪で示す。配偶者の反対側に若い成人の兄弟を一人だけ、同じ世代の線で結ぶ。自分の位置からその兄弟へ淡い点線。 配偶者の弟を一例として示す。実の弟、子ども同士、再婚関係や実在家族を推測させない。
+5. 日常の共同作業のあいさつで二人が短く手を合わせる。肌の触れる二つの手を近く、身体は普通の長袖の服で、穏やかな表情を小さく示す。 体が触れ合う意味。皮膚診断、性的な接触、けがの表現なし。
+6. 小さな展示活動を始める前に、道具、助けてくれる担当者、使う会場を先にそろえる。同じ部屋の奥にまだ空の展示台を置き、活動への準備を手前で見せる。 先に整える活動の基盤の比喩。人の足や建物の基礎工事だけではない。
+7. 同じ子が、先ほど隠していた割れた無地の工作品の断片を、持ち主の前で自分から取り出して話し、相手が受け止める。大げさな罰や暴力を描かない。 隠していた事実を自分から明かす意味。単に話す、口から物を出す用法ではない。
+8. 小さな共同作業の相談で、初めは手伝う側にいた友人が、一方的な提案に納得せず反対の案の側へ移る。二場面とも友人の服と板の位置を変えない。 自分の行動で別の人を反対する立場にしてしまった関係。力ずく、戦闘、回転する物なし。
+9. 図書室の数か所で、一人の子が同じ紙を持って探し物をしている三つの時点を、奥から手前へ同じ服のまま描く。棚ごとに同じ探す動作を繰り返す。 同じ動作をあちこちでする用法。物を回転する意味や、誰かにつきまとう場面なし。
+10. 架空の地域で広い公園を作り直す大事業。整地した遠景、木を植える中景、遊びの場所を相談する手前の集まりを、日程を感じさせる順に一景へ入れる。 多くの人と時間を要する大きな仕事。災害や事件で騒ぎになる用法と区別。
+11. 丸い開口に明らかに大きすぎる四角の無地の箱を入れられると思った人が、短い距離から見て首をかしげる。両方の寸法関係を真上から明瞭に。 物事の道理に合わない例。力の強さ不足や人を責める場面にしない。
+12. 三つの素材のサンプルを作業台の真上から。片側で同じ量の滑らかな素材と粗い素材を比べ、もう片側で同じ素材の少量と多量を比べる。各比較の向きをそろえる。 物の性質と量の両方を示す語義。物理の質量や重さの計測図にしない。
+13. 散歩中の成人が自分の身体の違和感に気づいて立ち止まり、その場で無理をせず自分の足に手を当てる。同行者は少し離れ、本人が先に異変に気づく。 本人が自分の感覚として気づく例。診断、薬、処置やけがの強調なし。
+14. 左右に候補が並ぶ図形パズル。中央の課題は赤い丸の形と色の二条件を絵で示す。赤い四角と青い丸は合わず、赤い丸だけが指定の枠にきちんとはまる。 条件に合うという語義の具体例。感情が満足した表情、判読不能な数式なし。
+15. 暑い日、明るい道から日陰に入った成人が、暑さのために気分が悪くなったと同行者に知らせ、静かに座る。晴れた道と日陰を簡潔に明示。 暑さで調子を崩す意味。診断、危険な場面、予防や手当ての手順なし。
+16. 年下の子のなくし物を見つけた人が、得をすることなく丁寧に本人へ返し、見返りを求めず立ち去る温かい場面。装飾や服を白く統一しない。 心に悪意がなく素直な行いの例。衛生の清潔さや、見た目に基づく人格評価と区別。
+",data/batches/fixed-20261231-normal-218/crop-evidence.json,AI生成イラスト
+125782,むき,向き,ある意見を持つ人などをまとめて指す言い方。「反対する向きもある」など。,normal-fixed218-word-125782.png,架空の地域集会で同じ提案を見て、いくつかの人が同じ形の賛成札を持って一つの小さな集団になる。逆の意見は少し離れた位置に別の形で示す。,sheets/fixed-20261231-normal-218.png,3,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 日本の古い朝廷に仕える学問の役人の代表イメージ。木造の学習の場で、巻いた資料を机にひろげ、正式な場で複数の学ぶ人へ教える。簡素な古い衣装。 律令期の教授を担う役人の語義。現代の学位授与式・白衣、特定の学者や官服の考証と断定しない。
+2. 西洋ワサビの根の外側は淡い褐色、切り口は白く、粗くおろした明るい薬味を無地の小皿へ添える。右奥に淡い緑に混ぜた別のひと盛りを小さく置く。 西洋ワサビやそれを使った薬味という用法。日本ワサビの緑の根茎との混同、配合・産地・効能の断定なし。
+3. 架空の地域集会で同じ提案を見て、いくつかの人が同じ形の賛成札を持って一つの小さな集団になる。逆の意見は少し離れた位置に別の形で示す。 共通の意見を持つ人々をまとめる語義。方角の矢印・実際の政党や政治運動なし。
+4. 自分と配偶者を中央の二人として横に置き、二人の結びつきを小さな二つの輪で示す。配偶者の反対側に若い成人の兄弟を一人だけ、同じ世代の線で結ぶ。自分の位置からその兄弟へ淡い点線。 配偶者の弟を一例として示す。実の弟、子ども同士、再婚関係や実在家族を推測させない。
+5. 日常の共同作業のあいさつで二人が短く手を合わせる。肌の触れる二つの手を近く、身体は普通の長袖の服で、穏やかな表情を小さく示す。 体が触れ合う意味。皮膚診断、性的な接触、けがの表現なし。
+6. 小さな展示活動を始める前に、道具、助けてくれる担当者、使う会場を先にそろえる。同じ部屋の奥にまだ空の展示台を置き、活動への準備を手前で見せる。 先に整える活動の基盤の比喩。人の足や建物の基礎工事だけではない。
+7. 同じ子が、先ほど隠していた割れた無地の工作品の断片を、持ち主の前で自分から取り出して話し、相手が受け止める。大げさな罰や暴力を描かない。 隠していた事実を自分から明かす意味。単に話す、口から物を出す用法ではない。
+8. 小さな共同作業の相談で、初めは手伝う側にいた友人が、一方的な提案に納得せず反対の案の側へ移る。二場面とも友人の服と板の位置を変えない。 自分の行動で別の人を反対する立場にしてしまった関係。力ずく、戦闘、回転する物なし。
+9. 図書室の数か所で、一人の子が同じ紙を持って探し物をしている三つの時点を、奥から手前へ同じ服のまま描く。棚ごとに同じ探す動作を繰り返す。 同じ動作をあちこちでする用法。物を回転する意味や、誰かにつきまとう場面なし。
+10. 架空の地域で広い公園を作り直す大事業。整地した遠景、木を植える中景、遊びの場所を相談する手前の集まりを、日程を感じさせる順に一景へ入れる。 多くの人と時間を要する大きな仕事。災害や事件で騒ぎになる用法と区別。
+11. 丸い開口に明らかに大きすぎる四角の無地の箱を入れられると思った人が、短い距離から見て首をかしげる。両方の寸法関係を真上から明瞭に。 物事の道理に合わない例。力の強さ不足や人を責める場面にしない。
+12. 三つの素材のサンプルを作業台の真上から。片側で同じ量の滑らかな素材と粗い素材を比べ、もう片側で同じ素材の少量と多量を比べる。各比較の向きをそろえる。 物の性質と量の両方を示す語義。物理の質量や重さの計測図にしない。
+13. 散歩中の成人が自分の身体の違和感に気づいて立ち止まり、その場で無理をせず自分の足に手を当てる。同行者は少し離れ、本人が先に異変に気づく。 本人が自分の感覚として気づく例。診断、薬、処置やけがの強調なし。
+14. 左右に候補が並ぶ図形パズル。中央の課題は赤い丸の形と色の二条件を絵で示す。赤い四角と青い丸は合わず、赤い丸だけが指定の枠にきちんとはまる。 条件に合うという語義の具体例。感情が満足した表情、判読不能な数式なし。
+15. 暑い日、明るい道から日陰に入った成人が、暑さのために気分が悪くなったと同行者に知らせ、静かに座る。晴れた道と日陰を簡潔に明示。 暑さで調子を崩す意味。診断、危険な場面、予防や手当ての手順なし。
+16. 年下の子のなくし物を見つけた人が、得をすることなく丁寧に本人へ返し、見返りを求めず立ち去る温かい場面。装飾や服を白く統一しない。 心に悪意がなく素直な行いの例。衛生の清潔さや、見た目に基づく人格評価と区別。
+",data/batches/fixed-20261231-normal-218/crop-evidence.json,AI生成イラスト
+125843,おとうと,弟,結婚した相手の弟や、妹の夫など。義理の弟。,normal-fixed218-word-125843.png,自分と配偶者を中央の二人として横に置き、二人の結びつきを小さな二つの輪で示す。配偶者の反対側に若い成人の兄弟を一人だけ、同じ世代の線で結ぶ。自分の位置からその兄弟へ淡い点線。,sheets/fixed-20261231-normal-218.png,4,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 日本の古い朝廷に仕える学問の役人の代表イメージ。木造の学習の場で、巻いた資料を机にひろげ、正式な場で複数の学ぶ人へ教える。簡素な古い衣装。 律令期の教授を担う役人の語義。現代の学位授与式・白衣、特定の学者や官服の考証と断定しない。
+2. 西洋ワサビの根の外側は淡い褐色、切り口は白く、粗くおろした明るい薬味を無地の小皿へ添える。右奥に淡い緑に混ぜた別のひと盛りを小さく置く。 西洋ワサビやそれを使った薬味という用法。日本ワサビの緑の根茎との混同、配合・産地・効能の断定なし。
+3. 架空の地域集会で同じ提案を見て、いくつかの人が同じ形の賛成札を持って一つの小さな集団になる。逆の意見は少し離れた位置に別の形で示す。 共通の意見を持つ人々をまとめる語義。方角の矢印・実際の政党や政治運動なし。
+4. 自分と配偶者を中央の二人として横に置き、二人の結びつきを小さな二つの輪で示す。配偶者の反対側に若い成人の兄弟を一人だけ、同じ世代の線で結ぶ。自分の位置からその兄弟へ淡い点線。 配偶者の弟を一例として示す。実の弟、子ども同士、再婚関係や実在家族を推測させない。
+5. 日常の共同作業のあいさつで二人が短く手を合わせる。肌の触れる二つの手を近く、身体は普通の長袖の服で、穏やかな表情を小さく示す。 体が触れ合う意味。皮膚診断、性的な接触、けがの表現なし。
+6. 小さな展示活動を始める前に、道具、助けてくれる担当者、使う会場を先にそろえる。同じ部屋の奥にまだ空の展示台を置き、活動への準備を手前で見せる。 先に整える活動の基盤の比喩。人の足や建物の基礎工事だけではない。
+7. 同じ子が、先ほど隠していた割れた無地の工作品の断片を、持ち主の前で自分から取り出して話し、相手が受け止める。大げさな罰や暴力を描かない。 隠していた事実を自分から明かす意味。単に話す、口から物を出す用法ではない。
+8. 小さな共同作業の相談で、初めは手伝う側にいた友人が、一方的な提案に納得せず反対の案の側へ移る。二場面とも友人の服と板の位置を変えない。 自分の行動で別の人を反対する立場にしてしまった関係。力ずく、戦闘、回転する物なし。
+9. 図書室の数か所で、一人の子が同じ紙を持って探し物をしている三つの時点を、奥から手前へ同じ服のまま描く。棚ごとに同じ探す動作を繰り返す。 同じ動作をあちこちでする用法。物を回転する意味や、誰かにつきまとう場面なし。
+10. 架空の地域で広い公園を作り直す大事業。整地した遠景、木を植える中景、遊びの場所を相談する手前の集まりを、日程を感じさせる順に一景へ入れる。 多くの人と時間を要する大きな仕事。災害や事件で騒ぎになる用法と区別。
+11. 丸い開口に明らかに大きすぎる四角の無地の箱を入れられると思った人が、短い距離から見て首をかしげる。両方の寸法関係を真上から明瞭に。 物事の道理に合わない例。力の強さ不足や人を責める場面にしない。
+12. 三つの素材のサンプルを作業台の真上から。片側で同じ量の滑らかな素材と粗い素材を比べ、もう片側で同じ素材の少量と多量を比べる。各比較の向きをそろえる。 物の性質と量の両方を示す語義。物理の質量や重さの計測図にしない。
+13. 散歩中の成人が自分の身体の違和感に気づいて立ち止まり、その場で無理をせず自分の足に手を当てる。同行者は少し離れ、本人が先に異変に気づく。 本人が自分の感覚として気づく例。診断、薬、処置やけがの強調なし。
+14. 左右に候補が並ぶ図形パズル。中央の課題は赤い丸の形と色の二条件を絵で示す。赤い四角と青い丸は合わず、赤い丸だけが指定の枠にきちんとはまる。 条件に合うという語義の具体例。感情が満足した表情、判読不能な数式なし。
+15. 暑い日、明るい道から日陰に入った成人が、暑さのために気分が悪くなったと同行者に知らせ、静かに座る。晴れた道と日陰を簡潔に明示。 暑さで調子を崩す意味。診断、危険な場面、予防や手当ての手順なし。
+16. 年下の子のなくし物を見つけた人が、得をすることなく丁寧に本人へ返し、見返りを求めず立ち去る温かい場面。装飾や服を白く統一しない。 心に悪意がなく素直な行いの例。衛生の清潔さや、見た目に基づく人格評価と区別。
+",data/batches/fixed-20261231-normal-218/crop-evidence.json,AI生成イラスト
+125866,はだ,肌,人の体を指す言い方。「肌が触れ合う」など。,normal-fixed218-word-125866.png,日常の共同作業のあいさつで二人が短く手を合わせる。肌の触れる二つの手を近く、身体は普通の長袖の服で、穏やかな表情を小さく示す。,sheets/fixed-20261231-normal-218.png,5,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 日本の古い朝廷に仕える学問の役人の代表イメージ。木造の学習の場で、巻いた資料を机にひろげ、正式な場で複数の学ぶ人へ教える。簡素な古い衣装。 律令期の教授を担う役人の語義。現代の学位授与式・白衣、特定の学者や官服の考証と断定しない。
+2. 西洋ワサビの根の外側は淡い褐色、切り口は白く、粗くおろした明るい薬味を無地の小皿へ添える。右奥に淡い緑に混ぜた別のひと盛りを小さく置く。 西洋ワサビやそれを使った薬味という用法。日本ワサビの緑の根茎との混同、配合・産地・効能の断定なし。
+3. 架空の地域集会で同じ提案を見て、いくつかの人が同じ形の賛成札を持って一つの小さな集団になる。逆の意見は少し離れた位置に別の形で示す。 共通の意見を持つ人々をまとめる語義。方角の矢印・実際の政党や政治運動なし。
+4. 自分と配偶者を中央の二人として横に置き、二人の結びつきを小さな二つの輪で示す。配偶者の反対側に若い成人の兄弟を一人だけ、同じ世代の線で結ぶ。自分の位置からその兄弟へ淡い点線。 配偶者の弟を一例として示す。実の弟、子ども同士、再婚関係や実在家族を推測させない。
+5. 日常の共同作業のあいさつで二人が短く手を合わせる。肌の触れる二つの手を近く、身体は普通の長袖の服で、穏やかな表情を小さく示す。 体が触れ合う意味。皮膚診断、性的な接触、けがの表現なし。
+6. 小さな展示活動を始める前に、道具、助けてくれる担当者、使う会場を先にそろえる。同じ部屋の奥にまだ空の展示台を置き、活動への準備を手前で見せる。 先に整える活動の基盤の比喩。人の足や建物の基礎工事だけではない。
+7. 同じ子が、先ほど隠していた割れた無地の工作品の断片を、持ち主の前で自分から取り出して話し、相手が受け止める。大げさな罰や暴力を描かない。 隠していた事実を自分から明かす意味。単に話す、口から物を出す用法ではない。
+8. 小さな共同作業の相談で、初めは手伝う側にいた友人が、一方的な提案に納得せず反対の案の側へ移る。二場面とも友人の服と板の位置を変えない。 自分の行動で別の人を反対する立場にしてしまった関係。力ずく、戦闘、回転する物なし。
+9. 図書室の数か所で、一人の子が同じ紙を持って探し物をしている三つの時点を、奥から手前へ同じ服のまま描く。棚ごとに同じ探す動作を繰り返す。 同じ動作をあちこちでする用法。物を回転する意味や、誰かにつきまとう場面なし。
+10. 架空の地域で広い公園を作り直す大事業。整地した遠景、木を植える中景、遊びの場所を相談する手前の集まりを、日程を感じさせる順に一景へ入れる。 多くの人と時間を要する大きな仕事。災害や事件で騒ぎになる用法と区別。
+11. 丸い開口に明らかに大きすぎる四角の無地の箱を入れられると思った人が、短い距離から見て首をかしげる。両方の寸法関係を真上から明瞭に。 物事の道理に合わない例。力の強さ不足や人を責める場面にしない。
+12. 三つの素材のサンプルを作業台の真上から。片側で同じ量の滑らかな素材と粗い素材を比べ、もう片側で同じ素材の少量と多量を比べる。各比較の向きをそろえる。 物の性質と量の両方を示す語義。物理の質量や重さの計測図にしない。
+13. 散歩中の成人が自分の身体の違和感に気づいて立ち止まり、その場で無理をせず自分の足に手を当てる。同行者は少し離れ、本人が先に異変に気づく。 本人が自分の感覚として気づく例。診断、薬、処置やけがの強調なし。
+14. 左右に候補が並ぶ図形パズル。中央の課題は赤い丸の形と色の二条件を絵で示す。赤い四角と青い丸は合わず、赤い丸だけが指定の枠にきちんとはまる。 条件に合うという語義の具体例。感情が満足した表情、判読不能な数式なし。
+15. 暑い日、明るい道から日陰に入った成人が、暑さのために気分が悪くなったと同行者に知らせ、静かに座る。晴れた道と日陰を簡潔に明示。 暑さで調子を崩す意味。診断、危険な場面、予防や手当ての手順なし。
+16. 年下の子のなくし物を見つけた人が、得をすることなく丁寧に本人へ返し、見返りを求めず立ち去る温かい場面。装飾や服を白く統一しない。 心に悪意がなく素直な行いの例。衛生の清潔さや、見た目に基づく人格評価と区別。
+",data/batches/fixed-20261231-normal-218/crop-evidence.json,AI生成イラスト
+125949,あしもと,足元,物事を進めるうえでの土台。「活動の足元を固める」など。,normal-fixed218-word-125949.png,小さな展示活動を始める前に、道具、助けてくれる担当者、使う会場を先にそろえる。同じ部屋の奥にまだ空の展示台を置き、活動への準備を手前で見せる。,sheets/fixed-20261231-normal-218.png,6,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 日本の古い朝廷に仕える学問の役人の代表イメージ。木造の学習の場で、巻いた資料を机にひろげ、正式な場で複数の学ぶ人へ教える。簡素な古い衣装。 律令期の教授を担う役人の語義。現代の学位授与式・白衣、特定の学者や官服の考証と断定しない。
+2. 西洋ワサビの根の外側は淡い褐色、切り口は白く、粗くおろした明るい薬味を無地の小皿へ添える。右奥に淡い緑に混ぜた別のひと盛りを小さく置く。 西洋ワサビやそれを使った薬味という用法。日本ワサビの緑の根茎との混同、配合・産地・効能の断定なし。
+3. 架空の地域集会で同じ提案を見て、いくつかの人が同じ形の賛成札を持って一つの小さな集団になる。逆の意見は少し離れた位置に別の形で示す。 共通の意見を持つ人々をまとめる語義。方角の矢印・実際の政党や政治運動なし。
+4. 自分と配偶者を中央の二人として横に置き、二人の結びつきを小さな二つの輪で示す。配偶者の反対側に若い成人の兄弟を一人だけ、同じ世代の線で結ぶ。自分の位置からその兄弟へ淡い点線。 配偶者の弟を一例として示す。実の弟、子ども同士、再婚関係や実在家族を推測させない。
+5. 日常の共同作業のあいさつで二人が短く手を合わせる。肌の触れる二つの手を近く、身体は普通の長袖の服で、穏やかな表情を小さく示す。 体が触れ合う意味。皮膚診断、性的な接触、けがの表現なし。
+6. 小さな展示活動を始める前に、道具、助けてくれる担当者、使う会場を先にそろえる。同じ部屋の奥にまだ空の展示台を置き、活動への準備を手前で見せる。 先に整える活動の基盤の比喩。人の足や建物の基礎工事だけではない。
+7. 同じ子が、先ほど隠していた割れた無地の工作品の断片を、持ち主の前で自分から取り出して話し、相手が受け止める。大げさな罰や暴力を描かない。 隠していた事実を自分から明かす意味。単に話す、口から物を出す用法ではない。
+8. 小さな共同作業の相談で、初めは手伝う側にいた友人が、一方的な提案に納得せず反対の案の側へ移る。二場面とも友人の服と板の位置を変えない。 自分の行動で別の人を反対する立場にしてしまった関係。力ずく、戦闘、回転する物なし。
+9. 図書室の数か所で、一人の子が同じ紙を持って探し物をしている三つの時点を、奥から手前へ同じ服のまま描く。棚ごとに同じ探す動作を繰り返す。 同じ動作をあちこちでする用法。物を回転する意味や、誰かにつきまとう場面なし。
+10. 架空の地域で広い公園を作り直す大事業。整地した遠景、木を植える中景、遊びの場所を相談する手前の集まりを、日程を感じさせる順に一景へ入れる。 多くの人と時間を要する大きな仕事。災害や事件で騒ぎになる用法と区別。
+11. 丸い開口に明らかに大きすぎる四角の無地の箱を入れられると思った人が、短い距離から見て首をかしげる。両方の寸法関係を真上から明瞭に。 物事の道理に合わない例。力の強さ不足や人を責める場面にしない。
+12. 三つの素材のサンプルを作業台の真上から。片側で同じ量の滑らかな素材と粗い素材を比べ、もう片側で同じ素材の少量と多量を比べる。各比較の向きをそろえる。 物の性質と量の両方を示す語義。物理の質量や重さの計測図にしない。
+13. 散歩中の成人が自分の身体の違和感に気づいて立ち止まり、その場で無理をせず自分の足に手を当てる。同行者は少し離れ、本人が先に異変に気づく。 本人が自分の感覚として気づく例。診断、薬、処置やけがの強調なし。
+14. 左右に候補が並ぶ図形パズル。中央の課題は赤い丸の形と色の二条件を絵で示す。赤い四角と青い丸は合わず、赤い丸だけが指定の枠にきちんとはまる。 条件に合うという語義の具体例。感情が満足した表情、判読不能な数式なし。
+15. 暑い日、明るい道から日陰に入った成人が、暑さのために気分が悪くなったと同行者に知らせ、静かに座る。晴れた道と日陰を簡潔に明示。 暑さで調子を崩す意味。診断、危険な場面、予防や手当ての手順なし。
+16. 年下の子のなくし物を見つけた人が、得をすることなく丁寧に本人へ返し、見返りを求めず立ち去る温かい場面。装飾や服を白く統一しない。 心に悪意がなく素直な行いの例。衛生の清潔さや、見た目に基づく人格評価と区別。
+",data/batches/fixed-20261231-normal-218/crop-evidence.json,AI生成イラスト
+126060,はく,吐く,隠していた事実を打ち明けること。,normal-fixed218-word-126060.png,同じ子が、先ほど隠していた割れた無地の工作品の断片を、持ち主の前で自分から取り出して話し、相手が受け止める。大げさな罰や暴力を描かない。,sheets/fixed-20261231-normal-218.png,7,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 日本の古い朝廷に仕える学問の役人の代表イメージ。木造の学習の場で、巻いた資料を机にひろげ、正式な場で複数の学ぶ人へ教える。簡素な古い衣装。 律令期の教授を担う役人の語義。現代の学位授与式・白衣、特定の学者や官服の考証と断定しない。
+2. 西洋ワサビの根の外側は淡い褐色、切り口は白く、粗くおろした明るい薬味を無地の小皿へ添える。右奥に淡い緑に混ぜた別のひと盛りを小さく置く。 西洋ワサビやそれを使った薬味という用法。日本ワサビの緑の根茎との混同、配合・産地・効能の断定なし。
+3. 架空の地域集会で同じ提案を見て、いくつかの人が同じ形の賛成札を持って一つの小さな集団になる。逆の意見は少し離れた位置に別の形で示す。 共通の意見を持つ人々をまとめる語義。方角の矢印・実際の政党や政治運動なし。
+4. 自分と配偶者を中央の二人として横に置き、二人の結びつきを小さな二つの輪で示す。配偶者の反対側に若い成人の兄弟を一人だけ、同じ世代の線で結ぶ。自分の位置からその兄弟へ淡い点線。 配偶者の弟を一例として示す。実の弟、子ども同士、再婚関係や実在家族を推測させない。
+5. 日常の共同作業のあいさつで二人が短く手を合わせる。肌の触れる二つの手を近く、身体は普通の長袖の服で、穏やかな表情を小さく示す。 体が触れ合う意味。皮膚診断、性的な接触、けがの表現なし。
+6. 小さな展示活動を始める前に、道具、助けてくれる担当者、使う会場を先にそろえる。同じ部屋の奥にまだ空の展示台を置き、活動への準備を手前で見せる。 先に整える活動の基盤の比喩。人の足や建物の基礎工事だけではない。
+7. 同じ子が、先ほど隠していた割れた無地の工作品の断片を、持ち主の前で自分から取り出して話し、相手が受け止める。大げさな罰や暴力を描かない。 隠していた事実を自分から明かす意味。単に話す、口から物を出す用法ではない。
+8. 小さな共同作業の相談で、初めは手伝う側にいた友人が、一方的な提案に納得せず反対の案の側へ移る。二場面とも友人の服と板の位置を変えない。 自分の行動で別の人を反対する立場にしてしまった関係。力ずく、戦闘、回転する物なし。
+9. 図書室の数か所で、一人の子が同じ紙を持って探し物をしている三つの時点を、奥から手前へ同じ服のまま描く。棚ごとに同じ探す動作を繰り返す。 同じ動作をあちこちでする用法。物を回転する意味や、誰かにつきまとう場面なし。
+10. 架空の地域で広い公園を作り直す大事業。整地した遠景、木を植える中景、遊びの場所を相談する手前の集まりを、日程を感じさせる順に一景へ入れる。 多くの人と時間を要する大きな仕事。災害や事件で騒ぎになる用法と区別。
+11. 丸い開口に明らかに大きすぎる四角の無地の箱を入れられると思った人が、短い距離から見て首をかしげる。両方の寸法関係を真上から明瞭に。 物事の道理に合わない例。力の強さ不足や人を責める場面にしない。
+12. 三つの素材のサンプルを作業台の真上から。片側で同じ量の滑らかな素材と粗い素材を比べ、もう片側で同じ素材の少量と多量を比べる。各比較の向きをそろえる。 物の性質と量の両方を示す語義。物理の質量や重さの計測図にしない。
+13. 散歩中の成人が自分の身体の違和感に気づいて立ち止まり、その場で無理をせず自分の足に手を当てる。同行者は少し離れ、本人が先に異変に気づく。 本人が自分の感覚として気づく例。診断、薬、処置やけがの強調なし。
+14. 左右に候補が並ぶ図形パズル。中央の課題は赤い丸の形と色の二条件を絵で示す。赤い四角と青い丸は合わず、赤い丸だけが指定の枠にきちんとはまる。 条件に合うという語義の具体例。感情が満足した表情、判読不能な数式なし。
+15. 暑い日、明るい道から日陰に入った成人が、暑さのために気分が悪くなったと同行者に知らせ、静かに座る。晴れた道と日陰を簡潔に明示。 暑さで調子を崩す意味。診断、危険な場面、予防や手当ての手順なし。
+16. 年下の子のなくし物を見つけた人が、得をすることなく丁寧に本人へ返し、見返りを求めず立ち去る温かい場面。装飾や服を白く統一しない。 心に悪意がなく素直な行いの例。衛生の清潔さや、見た目に基づく人格評価と区別。
+",data/batches/fixed-20261231-normal-218/crop-evidence.json,AI生成イラスト
+126093,まわす,回す,同じ動きをあちこちにしたり、強く続けたりすること。「追い回す」など。,normal-fixed218-word-126093.png,図書室の数か所で、一人の子が同じ紙を持って探し物をしている三つの時点を、奥から手前へ同じ服のまま描く。棚ごとに同じ探す動作を繰り返す。,sheets/fixed-20261231-normal-218.png,9,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 日本の古い朝廷に仕える学問の役人の代表イメージ。木造の学習の場で、巻いた資料を机にひろげ、正式な場で複数の学ぶ人へ教える。簡素な古い衣装。 律令期の教授を担う役人の語義。現代の学位授与式・白衣、特定の学者や官服の考証と断定しない。
+2. 西洋ワサビの根の外側は淡い褐色、切り口は白く、粗くおろした明るい薬味を無地の小皿へ添える。右奥に淡い緑に混ぜた別のひと盛りを小さく置く。 西洋ワサビやそれを使った薬味という用法。日本ワサビの緑の根茎との混同、配合・産地・効能の断定なし。
+3. 架空の地域集会で同じ提案を見て、いくつかの人が同じ形の賛成札を持って一つの小さな集団になる。逆の意見は少し離れた位置に別の形で示す。 共通の意見を持つ人々をまとめる語義。方角の矢印・実際の政党や政治運動なし。
+4. 自分と配偶者を中央の二人として横に置き、二人の結びつきを小さな二つの輪で示す。配偶者の反対側に若い成人の兄弟を一人だけ、同じ世代の線で結ぶ。自分の位置からその兄弟へ淡い点線。 配偶者の弟を一例として示す。実の弟、子ども同士、再婚関係や実在家族を推測させない。
+5. 日常の共同作業のあいさつで二人が短く手を合わせる。肌の触れる二つの手を近く、身体は普通の長袖の服で、穏やかな表情を小さく示す。 体が触れ合う意味。皮膚診断、性的な接触、けがの表現なし。
+6. 小さな展示活動を始める前に、道具、助けてくれる担当者、使う会場を先にそろえる。同じ部屋の奥にまだ空の展示台を置き、活動への準備を手前で見せる。 先に整える活動の基盤の比喩。人の足や建物の基礎工事だけではない。
+7. 同じ子が、先ほど隠していた割れた無地の工作品の断片を、持ち主の前で自分から取り出して話し、相手が受け止める。大げさな罰や暴力を描かない。 隠していた事実を自分から明かす意味。単に話す、口から物を出す用法ではない。
+8. 小さな共同作業の相談で、初めは手伝う側にいた友人が、一方的な提案に納得せず反対の案の側へ移る。二場面とも友人の服と板の位置を変えない。 自分の行動で別の人を反対する立場にしてしまった関係。力ずく、戦闘、回転する物なし。
+9. 図書室の数か所で、一人の子が同じ紙を持って探し物をしている三つの時点を、奥から手前へ同じ服のまま描く。棚ごとに同じ探す動作を繰り返す。 同じ動作をあちこちでする用法。物を回転する意味や、誰かにつきまとう場面なし。
+10. 架空の地域で広い公園を作り直す大事業。整地した遠景、木を植える中景、遊びの場所を相談する手前の集まりを、日程を感じさせる順に一景へ入れる。 多くの人と時間を要する大きな仕事。災害や事件で騒ぎになる用法と区別。
+11. 丸い開口に明らかに大きすぎる四角の無地の箱を入れられると思った人が、短い距離から見て首をかしげる。両方の寸法関係を真上から明瞭に。 物事の道理に合わない例。力の強さ不足や人を責める場面にしない。
+12. 三つの素材のサンプルを作業台の真上から。片側で同じ量の滑らかな素材と粗い素材を比べ、もう片側で同じ素材の少量と多量を比べる。各比較の向きをそろえる。 物の性質と量の両方を示す語義。物理の質量や重さの計測図にしない。
+13. 散歩中の成人が自分の身体の違和感に気づいて立ち止まり、その場で無理をせず自分の足に手を当てる。同行者は少し離れ、本人が先に異変に気づく。 本人が自分の感覚として気づく例。診断、薬、処置やけがの強調なし。
+14. 左右に候補が並ぶ図形パズル。中央の課題は赤い丸の形と色の二条件を絵で示す。赤い四角と青い丸は合わず、赤い丸だけが指定の枠にきちんとはまる。 条件に合うという語義の具体例。感情が満足した表情、判読不能な数式なし。
+15. 暑い日、明るい道から日陰に入った成人が、暑さのために気分が悪くなったと同行者に知らせ、静かに座る。晴れた道と日陰を簡潔に明示。 暑さで調子を崩す意味。診断、危険な場面、予防や手当ての手順なし。
+16. 年下の子のなくし物を見つけた人が、得をすることなく丁寧に本人へ返し、見返りを求めず立ち去る温かい場面。装飾や服を白く統一しない。 心に悪意がなく素直な行いの例。衛生の清潔さや、見た目に基づく人格評価と区別。
+",data/batches/fixed-20261231-normal-218/crop-evidence.json,AI生成イラスト
+126164,だいじ,大事,とても大きく、成しとげるのがむずかしい仕事。,normal-fixed218-word-126164.png,架空の地域で広い公園を作り直す大事業。整地した遠景、木を植える中景、遊びの場所を相談する手前の集まりを、日程を感じさせる順に一景へ入れる。,sheets/fixed-20261231-normal-218.png,10,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 日本の古い朝廷に仕える学問の役人の代表イメージ。木造の学習の場で、巻いた資料を机にひろげ、正式な場で複数の学ぶ人へ教える。簡素な古い衣装。 律令期の教授を担う役人の語義。現代の学位授与式・白衣、特定の学者や官服の考証と断定しない。
+2. 西洋ワサビの根の外側は淡い褐色、切り口は白く、粗くおろした明るい薬味を無地の小皿へ添える。右奥に淡い緑に混ぜた別のひと盛りを小さく置く。 西洋ワサビやそれを使った薬味という用法。日本ワサビの緑の根茎との混同、配合・産地・効能の断定なし。
+3. 架空の地域集会で同じ提案を見て、いくつかの人が同じ形の賛成札を持って一つの小さな集団になる。逆の意見は少し離れた位置に別の形で示す。 共通の意見を持つ人々をまとめる語義。方角の矢印・実際の政党や政治運動なし。
+4. 自分と配偶者を中央の二人として横に置き、二人の結びつきを小さな二つの輪で示す。配偶者の反対側に若い成人の兄弟を一人だけ、同じ世代の線で結ぶ。自分の位置からその兄弟へ淡い点線。 配偶者の弟を一例として示す。実の弟、子ども同士、再婚関係や実在家族を推測させない。
+5. 日常の共同作業のあいさつで二人が短く手を合わせる。肌の触れる二つの手を近く、身体は普通の長袖の服で、穏やかな表情を小さく示す。 体が触れ合う意味。皮膚診断、性的な接触、けがの表現なし。
+6. 小さな展示活動を始める前に、道具、助けてくれる担当者、使う会場を先にそろえる。同じ部屋の奥にまだ空の展示台を置き、活動への準備を手前で見せる。 先に整える活動の基盤の比喩。人の足や建物の基礎工事だけではない。
+7. 同じ子が、先ほど隠していた割れた無地の工作品の断片を、持ち主の前で自分から取り出して話し、相手が受け止める。大げさな罰や暴力を描かない。 隠していた事実を自分から明かす意味。単に話す、口から物を出す用法ではない。
+8. 小さな共同作業の相談で、初めは手伝う側にいた友人が、一方的な提案に納得せず反対の案の側へ移る。二場面とも友人の服と板の位置を変えない。 自分の行動で別の人を反対する立場にしてしまった関係。力ずく、戦闘、回転する物なし。
+9. 図書室の数か所で、一人の子が同じ紙を持って探し物をしている三つの時点を、奥から手前へ同じ服のまま描く。棚ごとに同じ探す動作を繰り返す。 同じ動作をあちこちでする用法。物を回転する意味や、誰かにつきまとう場面なし。
+10. 架空の地域で広い公園を作り直す大事業。整地した遠景、木を植える中景、遊びの場所を相談する手前の集まりを、日程を感じさせる順に一景へ入れる。 多くの人と時間を要する大きな仕事。災害や事件で騒ぎになる用法と区別。
+11. 丸い開口に明らかに大きすぎる四角の無地の箱を入れられると思った人が、短い距離から見て首をかしげる。両方の寸法関係を真上から明瞭に。 物事の道理に合わない例。力の強さ不足や人を責める場面にしない。
+12. 三つの素材のサンプルを作業台の真上から。片側で同じ量の滑らかな素材と粗い素材を比べ、もう片側で同じ素材の少量と多量を比べる。各比較の向きをそろえる。 物の性質と量の両方を示す語義。物理の質量や重さの計測図にしない。
+13. 散歩中の成人が自分の身体の違和感に気づいて立ち止まり、その場で無理をせず自分の足に手を当てる。同行者は少し離れ、本人が先に異変に気づく。 本人が自分の感覚として気づく例。診断、薬、処置やけがの強調なし。
+14. 左右に候補が並ぶ図形パズル。中央の課題は赤い丸の形と色の二条件を絵で示す。赤い四角と青い丸は合わず、赤い丸だけが指定の枠にきちんとはまる。 条件に合うという語義の具体例。感情が満足した表情、判読不能な数式なし。
+15. 暑い日、明るい道から日陰に入った成人が、暑さのために気分が悪くなったと同行者に知らせ、静かに座る。晴れた道と日陰を簡潔に明示。 暑さで調子を崩す意味。診断、危険な場面、予防や手当ての手順なし。
+16. 年下の子のなくし物を見つけた人が、得をすることなく丁寧に本人へ返し、見返りを求めず立ち去る温かい場面。装飾や服を白く統一しない。 心に悪意がなく素直な行いの例。衛生の清潔さや、見た目に基づく人格評価と区別。
+",data/batches/fixed-20261231-normal-218/crop-evidence.json,AI生成イラスト
+126191,むり,無理,ものごとの道理に合わないこと。,normal-fixed218-word-126191.png,丸い開口に明らかに大きすぎる四角の無地の箱を入れられると思った人が、短い距離から見て首をかしげる。両方の寸法関係を真上から明瞭に。,sheets/fixed-20261231-normal-218.png,11,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 日本の古い朝廷に仕える学問の役人の代表イメージ。木造の学習の場で、巻いた資料を机にひろげ、正式な場で複数の学ぶ人へ教える。簡素な古い衣装。 律令期の教授を担う役人の語義。現代の学位授与式・白衣、特定の学者や官服の考証と断定しない。
+2. 西洋ワサビの根の外側は淡い褐色、切り口は白く、粗くおろした明るい薬味を無地の小皿へ添える。右奥に淡い緑に混ぜた別のひと盛りを小さく置く。 西洋ワサビやそれを使った薬味という用法。日本ワサビの緑の根茎との混同、配合・産地・効能の断定なし。
+3. 架空の地域集会で同じ提案を見て、いくつかの人が同じ形の賛成札を持って一つの小さな集団になる。逆の意見は少し離れた位置に別の形で示す。 共通の意見を持つ人々をまとめる語義。方角の矢印・実際の政党や政治運動なし。
+4. 自分と配偶者を中央の二人として横に置き、二人の結びつきを小さな二つの輪で示す。配偶者の反対側に若い成人の兄弟を一人だけ、同じ世代の線で結ぶ。自分の位置からその兄弟へ淡い点線。 配偶者の弟を一例として示す。実の弟、子ども同士、再婚関係や実在家族を推測させない。
+5. 日常の共同作業のあいさつで二人が短く手を合わせる。肌の触れる二つの手を近く、身体は普通の長袖の服で、穏やかな表情を小さく示す。 体が触れ合う意味。皮膚診断、性的な接触、けがの表現なし。
+6. 小さな展示活動を始める前に、道具、助けてくれる担当者、使う会場を先にそろえる。同じ部屋の奥にまだ空の展示台を置き、活動への準備を手前で見せる。 先に整える活動の基盤の比喩。人の足や建物の基礎工事だけではない。
+7. 同じ子が、先ほど隠していた割れた無地の工作品の断片を、持ち主の前で自分から取り出して話し、相手が受け止める。大げさな罰や暴力を描かない。 隠していた事実を自分から明かす意味。単に話す、口から物を出す用法ではない。
+8. 小さな共同作業の相談で、初めは手伝う側にいた友人が、一方的な提案に納得せず反対の案の側へ移る。二場面とも友人の服と板の位置を変えない。 自分の行動で別の人を反対する立場にしてしまった関係。力ずく、戦闘、回転する物なし。
+9. 図書室の数か所で、一人の子が同じ紙を持って探し物をしている三つの時点を、奥から手前へ同じ服のまま描く。棚ごとに同じ探す動作を繰り返す。 同じ動作をあちこちでする用法。物を回転する意味や、誰かにつきまとう場面なし。
+10. 架空の地域で広い公園を作り直す大事業。整地した遠景、木を植える中景、遊びの場所を相談する手前の集まりを、日程を感じさせる順に一景へ入れる。 多くの人と時間を要する大きな仕事。災害や事件で騒ぎになる用法と区別。
+11. 丸い開口に明らかに大きすぎる四角の無地の箱を入れられると思った人が、短い距離から見て首をかしげる。両方の寸法関係を真上から明瞭に。 物事の道理に合わない例。力の強さ不足や人を責める場面にしない。
+12. 三つの素材のサンプルを作業台の真上から。片側で同じ量の滑らかな素材と粗い素材を比べ、もう片側で同じ素材の少量と多量を比べる。各比較の向きをそろえる。 物の性質と量の両方を示す語義。物理の質量や重さの計測図にしない。
+13. 散歩中の成人が自分の身体の違和感に気づいて立ち止まり、その場で無理をせず自分の足に手を当てる。同行者は少し離れ、本人が先に異変に気づく。 本人が自分の感覚として気づく例。診断、薬、処置やけがの強調なし。
+14. 左右に候補が並ぶ図形パズル。中央の課題は赤い丸の形と色の二条件を絵で示す。赤い四角と青い丸は合わず、赤い丸だけが指定の枠にきちんとはまる。 条件に合うという語義の具体例。感情が満足した表情、判読不能な数式なし。
+15. 暑い日、明るい道から日陰に入った成人が、暑さのために気分が悪くなったと同行者に知らせ、静かに座る。晴れた道と日陰を簡潔に明示。 暑さで調子を崩す意味。診断、危険な場面、予防や手当ての手順なし。
+16. 年下の子のなくし物を見つけた人が、得をすることなく丁寧に本人へ返し、見返りを求めず立ち去る温かい場面。装飾や服を白く統一しない。 心に悪意がなく素直な行いの例。衛生の清潔さや、見た目に基づく人格評価と区別。
+",data/batches/fixed-20261231-normal-218/crop-evidence.json,AI生成イラスト
+126211,しつりょう,質量,物の質と量。,normal-fixed218-word-126211.png,三つの素材のサンプルを作業台の真上から。片側で同じ量の滑らかな素材と粗い素材を比べ、もう片側で同じ素材の少量と多量を比べる。各比較の向きをそろえる。,sheets/fixed-20261231-normal-218.png,12,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 日本の古い朝廷に仕える学問の役人の代表イメージ。木造の学習の場で、巻いた資料を机にひろげ、正式な場で複数の学ぶ人へ教える。簡素な古い衣装。 律令期の教授を担う役人の語義。現代の学位授与式・白衣、特定の学者や官服の考証と断定しない。
+2. 西洋ワサビの根の外側は淡い褐色、切り口は白く、粗くおろした明るい薬味を無地の小皿へ添える。右奥に淡い緑に混ぜた別のひと盛りを小さく置く。 西洋ワサビやそれを使った薬味という用法。日本ワサビの緑の根茎との混同、配合・産地・効能の断定なし。
+3. 架空の地域集会で同じ提案を見て、いくつかの人が同じ形の賛成札を持って一つの小さな集団になる。逆の意見は少し離れた位置に別の形で示す。 共通の意見を持つ人々をまとめる語義。方角の矢印・実際の政党や政治運動なし。
+4. 自分と配偶者を中央の二人として横に置き、二人の結びつきを小さな二つの輪で示す。配偶者の反対側に若い成人の兄弟を一人だけ、同じ世代の線で結ぶ。自分の位置からその兄弟へ淡い点線。 配偶者の弟を一例として示す。実の弟、子ども同士、再婚関係や実在家族を推測させない。
+5. 日常の共同作業のあいさつで二人が短く手を合わせる。肌の触れる二つの手を近く、身体は普通の長袖の服で、穏やかな表情を小さく示す。 体が触れ合う意味。皮膚診断、性的な接触、けがの表現なし。
+6. 小さな展示活動を始める前に、道具、助けてくれる担当者、使う会場を先にそろえる。同じ部屋の奥にまだ空の展示台を置き、活動への準備を手前で見せる。 先に整える活動の基盤の比喩。人の足や建物の基礎工事だけではない。
+7. 同じ子が、先ほど隠していた割れた無地の工作品の断片を、持ち主の前で自分から取り出して話し、相手が受け止める。大げさな罰や暴力を描かない。 隠していた事実を自分から明かす意味。単に話す、口から物を出す用法ではない。
+8. 小さな共同作業の相談で、初めは手伝う側にいた友人が、一方的な提案に納得せず反対の案の側へ移る。二場面とも友人の服と板の位置を変えない。 自分の行動で別の人を反対する立場にしてしまった関係。力ずく、戦闘、回転する物なし。
+9. 図書室の数か所で、一人の子が同じ紙を持って探し物をしている三つの時点を、奥から手前へ同じ服のまま描く。棚ごとに同じ探す動作を繰り返す。 同じ動作をあちこちでする用法。物を回転する意味や、誰かにつきまとう場面なし。
+10. 架空の地域で広い公園を作り直す大事業。整地した遠景、木を植える中景、遊びの場所を相談する手前の集まりを、日程を感じさせる順に一景へ入れる。 多くの人と時間を要する大きな仕事。災害や事件で騒ぎになる用法と区別。
+11. 丸い開口に明らかに大きすぎる四角の無地の箱を入れられると思った人が、短い距離から見て首をかしげる。両方の寸法関係を真上から明瞭に。 物事の道理に合わない例。力の強さ不足や人を責める場面にしない。
+12. 三つの素材のサンプルを作業台の真上から。片側で同じ量の滑らかな素材と粗い素材を比べ、もう片側で同じ素材の少量と多量を比べる。各比較の向きをそろえる。 物の性質と量の両方を示す語義。物理の質量や重さの計測図にしない。
+13. 散歩中の成人が自分の身体の違和感に気づいて立ち止まり、その場で無理をせず自分の足に手を当てる。同行者は少し離れ、本人が先に異変に気づく。 本人が自分の感覚として気づく例。診断、薬、処置やけがの強調なし。
+14. 左右に候補が並ぶ図形パズル。中央の課題は赤い丸の形と色の二条件を絵で示す。赤い四角と青い丸は合わず、赤い丸だけが指定の枠にきちんとはまる。 条件に合うという語義の具体例。感情が満足した表情、判読不能な数式なし。
+15. 暑い日、明るい道から日陰に入った成人が、暑さのために気分が悪くなったと同行者に知らせ、静かに座る。晴れた道と日陰を簡潔に明示。 暑さで調子を崩す意味。診断、危険な場面、予防や手当ての手順なし。
+16. 年下の子のなくし物を見つけた人が、得をすることなく丁寧に本人へ返し、見返りを求めず立ち去る温かい場面。装飾や服を白く統一しない。 心に悪意がなく素直な行いの例。衛生の清潔さや、見た目に基づく人格評価と区別。
+",data/batches/fixed-20261231-normal-218/crop-evidence.json,AI生成イラスト
+126229,じかく,自覚,からだの痛みなどを、自分で感じ取ること。,normal-fixed218-word-126229.png,散歩中の成人が自分の身体の違和感に気づいて立ち止まり、その場で無理をせず自分の足に手を当てる。同行者は少し離れ、本人が先に異変に気づく。,sheets/fixed-20261231-normal-218.png,13,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 日本の古い朝廷に仕える学問の役人の代表イメージ。木造の学習の場で、巻いた資料を机にひろげ、正式な場で複数の学ぶ人へ教える。簡素な古い衣装。 律令期の教授を担う役人の語義。現代の学位授与式・白衣、特定の学者や官服の考証と断定しない。
+2. 西洋ワサビの根の外側は淡い褐色、切り口は白く、粗くおろした明るい薬味を無地の小皿へ添える。右奥に淡い緑に混ぜた別のひと盛りを小さく置く。 西洋ワサビやそれを使った薬味という用法。日本ワサビの緑の根茎との混同、配合・産地・効能の断定なし。
+3. 架空の地域集会で同じ提案を見て、いくつかの人が同じ形の賛成札を持って一つの小さな集団になる。逆の意見は少し離れた位置に別の形で示す。 共通の意見を持つ人々をまとめる語義。方角の矢印・実際の政党や政治運動なし。
+4. 自分と配偶者を中央の二人として横に置き、二人の結びつきを小さな二つの輪で示す。配偶者の反対側に若い成人の兄弟を一人だけ、同じ世代の線で結ぶ。自分の位置からその兄弟へ淡い点線。 配偶者の弟を一例として示す。実の弟、子ども同士、再婚関係や実在家族を推測させない。
+5. 日常の共同作業のあいさつで二人が短く手を合わせる。肌の触れる二つの手を近く、身体は普通の長袖の服で、穏やかな表情を小さく示す。 体が触れ合う意味。皮膚診断、性的な接触、けがの表現なし。
+6. 小さな展示活動を始める前に、道具、助けてくれる担当者、使う会場を先にそろえる。同じ部屋の奥にまだ空の展示台を置き、活動への準備を手前で見せる。 先に整える活動の基盤の比喩。人の足や建物の基礎工事だけではない。
+7. 同じ子が、先ほど隠していた割れた無地の工作品の断片を、持ち主の前で自分から取り出して話し、相手が受け止める。大げさな罰や暴力を描かない。 隠していた事実を自分から明かす意味。単に話す、口から物を出す用法ではない。
+8. 小さな共同作業の相談で、初めは手伝う側にいた友人が、一方的な提案に納得せず反対の案の側へ移る。二場面とも友人の服と板の位置を変えない。 自分の行動で別の人を反対する立場にしてしまった関係。力ずく、戦闘、回転する物なし。
+9. 図書室の数か所で、一人の子が同じ紙を持って探し物をしている三つの時点を、奥から手前へ同じ服のまま描く。棚ごとに同じ探す動作を繰り返す。 同じ動作をあちこちでする用法。物を回転する意味や、誰かにつきまとう場面なし。
+10. 架空の地域で広い公園を作り直す大事業。整地した遠景、木を植える中景、遊びの場所を相談する手前の集まりを、日程を感じさせる順に一景へ入れる。 多くの人と時間を要する大きな仕事。災害や事件で騒ぎになる用法と区別。
+11. 丸い開口に明らかに大きすぎる四角の無地の箱を入れられると思った人が、短い距離から見て首をかしげる。両方の寸法関係を真上から明瞭に。 物事の道理に合わない例。力の強さ不足や人を責める場面にしない。
+12. 三つの素材のサンプルを作業台の真上から。片側で同じ量の滑らかな素材と粗い素材を比べ、もう片側で同じ素材の少量と多量を比べる。各比較の向きをそろえる。 物の性質と量の両方を示す語義。物理の質量や重さの計測図にしない。
+13. 散歩中の成人が自分の身体の違和感に気づいて立ち止まり、その場で無理をせず自分の足に手を当てる。同行者は少し離れ、本人が先に異変に気づく。 本人が自分の感覚として気づく例。診断、薬、処置やけがの強調なし。
+14. 左右に候補が並ぶ図形パズル。中央の課題は赤い丸の形と色の二条件を絵で示す。赤い四角と青い丸は合わず、赤い丸だけが指定の枠にきちんとはまる。 条件に合うという語義の具体例。感情が満足した表情、判読不能な数式なし。
+15. 暑い日、明るい道から日陰に入った成人が、暑さのために気分が悪くなったと同行者に知らせ、静かに座る。晴れた道と日陰を簡潔に明示。 暑さで調子を崩す意味。診断、危険な場面、予防や手当ての手順なし。
+16. 年下の子のなくし物を見つけた人が、得をすることなく丁寧に本人へ返し、見返りを求めず立ち去る温かい場面。装飾や服を白く統一しない。 心に悪意がなく素直な行いの例。衛生の清潔さや、見た目に基づく人格評価と区別。
+",data/batches/fixed-20261231-normal-218/crop-evidence.json,AI生成イラスト
+126234,まんぞく,満足,数や式が、示された条件に合うこと。,normal-fixed218-word-126234.png,左右に候補が並ぶ図形パズル。中央の課題は赤い丸の形と色の二条件を絵で示す。赤い四角と青い丸は合わず、赤い丸だけが指定の枠にきちんとはまる。,sheets/fixed-20261231-normal-218.png,14,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 日本の古い朝廷に仕える学問の役人の代表イメージ。木造の学習の場で、巻いた資料を机にひろげ、正式な場で複数の学ぶ人へ教える。簡素な古い衣装。 律令期の教授を担う役人の語義。現代の学位授与式・白衣、特定の学者や官服の考証と断定しない。
+2. 西洋ワサビの根の外側は淡い褐色、切り口は白く、粗くおろした明るい薬味を無地の小皿へ添える。右奥に淡い緑に混ぜた別のひと盛りを小さく置く。 西洋ワサビやそれを使った薬味という用法。日本ワサビの緑の根茎との混同、配合・産地・効能の断定なし。
+3. 架空の地域集会で同じ提案を見て、いくつかの人が同じ形の賛成札を持って一つの小さな集団になる。逆の意見は少し離れた位置に別の形で示す。 共通の意見を持つ人々をまとめる語義。方角の矢印・実際の政党や政治運動なし。
+4. 自分と配偶者を中央の二人として横に置き、二人の結びつきを小さな二つの輪で示す。配偶者の反対側に若い成人の兄弟を一人だけ、同じ世代の線で結ぶ。自分の位置からその兄弟へ淡い点線。 配偶者の弟を一例として示す。実の弟、子ども同士、再婚関係や実在家族を推測させない。
+5. 日常の共同作業のあいさつで二人が短く手を合わせる。肌の触れる二つの手を近く、身体は普通の長袖の服で、穏やかな表情を小さく示す。 体が触れ合う意味。皮膚診断、性的な接触、けがの表現なし。
+6. 小さな展示活動を始める前に、道具、助けてくれる担当者、使う会場を先にそろえる。同じ部屋の奥にまだ空の展示台を置き、活動への準備を手前で見せる。 先に整える活動の基盤の比喩。人の足や建物の基礎工事だけではない。
+7. 同じ子が、先ほど隠していた割れた無地の工作品の断片を、持ち主の前で自分から取り出して話し、相手が受け止める。大げさな罰や暴力を描かない。 隠していた事実を自分から明かす意味。単に話す、口から物を出す用法ではない。
+8. 小さな共同作業の相談で、初めは手伝う側にいた友人が、一方的な提案に納得せず反対の案の側へ移る。二場面とも友人の服と板の位置を変えない。 自分の行動で別の人を反対する立場にしてしまった関係。力ずく、戦闘、回転する物なし。
+9. 図書室の数か所で、一人の子が同じ紙を持って探し物をしている三つの時点を、奥から手前へ同じ服のまま描く。棚ごとに同じ探す動作を繰り返す。 同じ動作をあちこちでする用法。物を回転する意味や、誰かにつきまとう場面なし。
+10. 架空の地域で広い公園を作り直す大事業。整地した遠景、木を植える中景、遊びの場所を相談する手前の集まりを、日程を感じさせる順に一景へ入れる。 多くの人と時間を要する大きな仕事。災害や事件で騒ぎになる用法と区別。
+11. 丸い開口に明らかに大きすぎる四角の無地の箱を入れられると思った人が、短い距離から見て首をかしげる。両方の寸法関係を真上から明瞭に。 物事の道理に合わない例。力の強さ不足や人を責める場面にしない。
+12. 三つの素材のサンプルを作業台の真上から。片側で同じ量の滑らかな素材と粗い素材を比べ、もう片側で同じ素材の少量と多量を比べる。各比較の向きをそろえる。 物の性質と量の両方を示す語義。物理の質量や重さの計測図にしない。
+13. 散歩中の成人が自分の身体の違和感に気づいて立ち止まり、その場で無理をせず自分の足に手を当てる。同行者は少し離れ、本人が先に異変に気づく。 本人が自分の感覚として気づく例。診断、薬、処置やけがの強調なし。
+14. 左右に候補が並ぶ図形パズル。中央の課題は赤い丸の形と色の二条件を絵で示す。赤い四角と青い丸は合わず、赤い丸だけが指定の枠にきちんとはまる。 条件に合うという語義の具体例。感情が満足した表情、判読不能な数式なし。
+15. 暑い日、明るい道から日陰に入った成人が、暑さのために気分が悪くなったと同行者に知らせ、静かに座る。晴れた道と日陰を簡潔に明示。 暑さで調子を崩す意味。診断、危険な場面、予防や手当ての手順なし。
+16. 年下の子のなくし物を見つけた人が、得をすることなく丁寧に本人へ返し、見返りを求めず立ち去る温かい場面。装飾や服を白く統一しない。 心に悪意がなく素直な行いの例。衛生の清潔さや、見た目に基づく人格評価と区別。
+",data/batches/fixed-20261231-normal-218/crop-evidence.json,AI生成イラスト
+126286,あたる,当たる,食べものや暑さなどのために、体の調子が悪くなること。,normal-fixed218-word-126286.png,暑い日、明るい道から日陰に入った成人が、暑さのために気分が悪くなったと同行者に知らせ、静かに座る。晴れた道と日陰を簡潔に明示。,sheets/fixed-20261231-normal-218.png,15,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 日本の古い朝廷に仕える学問の役人の代表イメージ。木造の学習の場で、巻いた資料を机にひろげ、正式な場で複数の学ぶ人へ教える。簡素な古い衣装。 律令期の教授を担う役人の語義。現代の学位授与式・白衣、特定の学者や官服の考証と断定しない。
+2. 西洋ワサビの根の外側は淡い褐色、切り口は白く、粗くおろした明るい薬味を無地の小皿へ添える。右奥に淡い緑に混ぜた別のひと盛りを小さく置く。 西洋ワサビやそれを使った薬味という用法。日本ワサビの緑の根茎との混同、配合・産地・効能の断定なし。
+3. 架空の地域集会で同じ提案を見て、いくつかの人が同じ形の賛成札を持って一つの小さな集団になる。逆の意見は少し離れた位置に別の形で示す。 共通の意見を持つ人々をまとめる語義。方角の矢印・実際の政党や政治運動なし。
+4. 自分と配偶者を中央の二人として横に置き、二人の結びつきを小さな二つの輪で示す。配偶者の反対側に若い成人の兄弟を一人だけ、同じ世代の線で結ぶ。自分の位置からその兄弟へ淡い点線。 配偶者の弟を一例として示す。実の弟、子ども同士、再婚関係や実在家族を推測させない。
+5. 日常の共同作業のあいさつで二人が短く手を合わせる。肌の触れる二つの手を近く、身体は普通の長袖の服で、穏やかな表情を小さく示す。 体が触れ合う意味。皮膚診断、性的な接触、けがの表現なし。
+6. 小さな展示活動を始める前に、道具、助けてくれる担当者、使う会場を先にそろえる。同じ部屋の奥にまだ空の展示台を置き、活動への準備を手前で見せる。 先に整える活動の基盤の比喩。人の足や建物の基礎工事だけではない。
+7. 同じ子が、先ほど隠していた割れた無地の工作品の断片を、持ち主の前で自分から取り出して話し、相手が受け止める。大げさな罰や暴力を描かない。 隠していた事実を自分から明かす意味。単に話す、口から物を出す用法ではない。
+8. 小さな共同作業の相談で、初めは手伝う側にいた友人が、一方的な提案に納得せず反対の案の側へ移る。二場面とも友人の服と板の位置を変えない。 自分の行動で別の人を反対する立場にしてしまった関係。力ずく、戦闘、回転する物なし。
+9. 図書室の数か所で、一人の子が同じ紙を持って探し物をしている三つの時点を、奥から手前へ同じ服のまま描く。棚ごとに同じ探す動作を繰り返す。 同じ動作をあちこちでする用法。物を回転する意味や、誰かにつきまとう場面なし。
+10. 架空の地域で広い公園を作り直す大事業。整地した遠景、木を植える中景、遊びの場所を相談する手前の集まりを、日程を感じさせる順に一景へ入れる。 多くの人と時間を要する大きな仕事。災害や事件で騒ぎになる用法と区別。
+11. 丸い開口に明らかに大きすぎる四角の無地の箱を入れられると思った人が、短い距離から見て首をかしげる。両方の寸法関係を真上から明瞭に。 物事の道理に合わない例。力の強さ不足や人を責める場面にしない。
+12. 三つの素材のサンプルを作業台の真上から。片側で同じ量の滑らかな素材と粗い素材を比べ、もう片側で同じ素材の少量と多量を比べる。各比較の向きをそろえる。 物の性質と量の両方を示す語義。物理の質量や重さの計測図にしない。
+13. 散歩中の成人が自分の身体の違和感に気づいて立ち止まり、その場で無理をせず自分の足に手を当てる。同行者は少し離れ、本人が先に異変に気づく。 本人が自分の感覚として気づく例。診断、薬、処置やけがの強調なし。
+14. 左右に候補が並ぶ図形パズル。中央の課題は赤い丸の形と色の二条件を絵で示す。赤い四角と青い丸は合わず、赤い丸だけが指定の枠にきちんとはまる。 条件に合うという語義の具体例。感情が満足した表情、判読不能な数式なし。
+15. 暑い日、明るい道から日陰に入った成人が、暑さのために気分が悪くなったと同行者に知らせ、静かに座る。晴れた道と日陰を簡潔に明示。 暑さで調子を崩す意味。診断、危険な場面、予防や手当ての手順なし。
+16. 年下の子のなくし物を見つけた人が、得をすることなく丁寧に本人へ返し、見返りを求めず立ち去る温かい場面。装飾や服を白く統一しない。 心に悪意がなく素直な行いの例。衛生の清潔さや、見た目に基づく人格評価と区別。
+",data/batches/fixed-20261231-normal-218/crop-evidence.json,AI生成イラスト
+126510,きよらか,清らか,心に悪いところがなく、すなおでけがれのないようす。,normal-fixed218-word-126510.png,年下の子のなくし物を見つけた人が、得をすることなく丁寧に本人へ返し、見返りを求めず立ち去る温かい場面。装飾や服を白く統一しない。,sheets/fixed-20261231-normal-218.png,16,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 日本の古い朝廷に仕える学問の役人の代表イメージ。木造の学習の場で、巻いた資料を机にひろげ、正式な場で複数の学ぶ人へ教える。簡素な古い衣装。 律令期の教授を担う役人の語義。現代の学位授与式・白衣、特定の学者や官服の考証と断定しない。
+2. 西洋ワサビの根の外側は淡い褐色、切り口は白く、粗くおろした明るい薬味を無地の小皿へ添える。右奥に淡い緑に混ぜた別のひと盛りを小さく置く。 西洋ワサビやそれを使った薬味という用法。日本ワサビの緑の根茎との混同、配合・産地・効能の断定なし。
+3. 架空の地域集会で同じ提案を見て、いくつかの人が同じ形の賛成札を持って一つの小さな集団になる。逆の意見は少し離れた位置に別の形で示す。 共通の意見を持つ人々をまとめる語義。方角の矢印・実際の政党や政治運動なし。
+4. 自分と配偶者を中央の二人として横に置き、二人の結びつきを小さな二つの輪で示す。配偶者の反対側に若い成人の兄弟を一人だけ、同じ世代の線で結ぶ。自分の位置からその兄弟へ淡い点線。 配偶者の弟を一例として示す。実の弟、子ども同士、再婚関係や実在家族を推測させない。
+5. 日常の共同作業のあいさつで二人が短く手を合わせる。肌の触れる二つの手を近く、身体は普通の長袖の服で、穏やかな表情を小さく示す。 体が触れ合う意味。皮膚診断、性的な接触、けがの表現なし。
+6. 小さな展示活動を始める前に、道具、助けてくれる担当者、使う会場を先にそろえる。同じ部屋の奥にまだ空の展示台を置き、活動への準備を手前で見せる。 先に整える活動の基盤の比喩。人の足や建物の基礎工事だけではない。
+7. 同じ子が、先ほど隠していた割れた無地の工作品の断片を、持ち主の前で自分から取り出して話し、相手が受け止める。大げさな罰や暴力を描かない。 隠していた事実を自分から明かす意味。単に話す、口から物を出す用法ではない。
+8. 小さな共同作業の相談で、初めは手伝う側にいた友人が、一方的な提案に納得せず反対の案の側へ移る。二場面とも友人の服と板の位置を変えない。 自分の行動で別の人を反対する立場にしてしまった関係。力ずく、戦闘、回転する物なし。
+9. 図書室の数か所で、一人の子が同じ紙を持って探し物をしている三つの時点を、奥から手前へ同じ服のまま描く。棚ごとに同じ探す動作を繰り返す。 同じ動作をあちこちでする用法。物を回転する意味や、誰かにつきまとう場面なし。
+10. 架空の地域で広い公園を作り直す大事業。整地した遠景、木を植える中景、遊びの場所を相談する手前の集まりを、日程を感じさせる順に一景へ入れる。 多くの人と時間を要する大きな仕事。災害や事件で騒ぎになる用法と区別。
+11. 丸い開口に明らかに大きすぎる四角の無地の箱を入れられると思った人が、短い距離から見て首をかしげる。両方の寸法関係を真上から明瞭に。 物事の道理に合わない例。力の強さ不足や人を責める場面にしない。
+12. 三つの素材のサンプルを作業台の真上から。片側で同じ量の滑らかな素材と粗い素材を比べ、もう片側で同じ素材の少量と多量を比べる。各比較の向きをそろえる。 物の性質と量の両方を示す語義。物理の質量や重さの計測図にしない。
+13. 散歩中の成人が自分の身体の違和感に気づいて立ち止まり、その場で無理をせず自分の足に手を当てる。同行者は少し離れ、本人が先に異変に気づく。 本人が自分の感覚として気づく例。診断、薬、処置やけがの強調なし。
+14. 左右に候補が並ぶ図形パズル。中央の課題は赤い丸の形と色の二条件を絵で示す。赤い四角と青い丸は合わず、赤い丸だけが指定の枠にきちんとはまる。 条件に合うという語義の具体例。感情が満足した表情、判読不能な数式なし。
+15. 暑い日、明るい道から日陰に入った成人が、暑さのために気分が悪くなったと同行者に知らせ、静かに座る。晴れた道と日陰を簡潔に明示。 暑さで調子を崩す意味。診断、危険な場面、予防や手当ての手順なし。
+16. 年下の子のなくし物を見つけた人が、得をすることなく丁寧に本人へ返し、見返りを求めず立ち去る温かい場面。装飾や服を白く統一しない。 心に悪意がなく素直な行いの例。衛生の清潔さや、見た目に基づく人格評価と区別。
+",data/batches/fixed-20261231-normal-218/crop-evidence.json,AI生成イラスト

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "dictionarySha256": "eb0ea06cee2c8dedebbcc9a43de7ff06fe2e52cde5c1211d1d9c6234e6023ef2",
+  "approvedCount": 2,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-20261231-normal-partial-214.png",
+      "sourceSheet": "sheets/fixed-20261231-normal-partial-214.png",
+      "cropValidation": "data/batches/fixed-20261231-normal-partial-214.json",
+      "receivedItems": "data/batches/fixed-20261231-normal-partial-214-items.json",
+      "sourceSha256": "32f3d5abc81b230703196577ee0b3b9e975cc7affae9278401f8224654ee63a2",
+      "receivedItemsSha256": "04cf2d35b48e08e1b685449338e838aa6c6f77cc9b53a559e9b82db86b8fe7df",
+      "reportSha256": "79d80fba67ce5c309054e1ca990e74a94f92f30e2dbb846fe3b845fc722280dd",
+      "items": [
+        {
+          "id": 89001,
+          "word": "ふがふが",
+          "reading": "ふがふが",
+          "meaning": "息が漏れて言葉がはっきりしない話し方。",
+          "file": "normal-fixed214-word-89001.png",
+          "tileIndex": 4,
+          "decision": "rescued-pass",
+          "review": "途切れる息と聞き返す相手が見え、言葉の不明瞭な話し方の例として読める。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            943,
+            6,
+            1250,
+            317
+          ],
+          "sha256": "6dc326f311b2d57f8483b3b4b90f55c850d7df0447c6838e834dc38f0cee5407"
+        },
+        {
+          "id": 98246,
+          "word": "イースポーツ",
+          "reading": "いーすぽーつ",
+          "meaning": "ビデオゲームを、ルールのあるきょうぎとしてたのしむこと。",
+          "file": "normal-fixed214-word-98246.png",
+          "tileIndex": 8,
+          "decision": "rescued-pass",
+          "review": "左右の参加者が同じデジタル競技を対戦し、中央に進行係がいる。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "cropBox": [
+            943,
+            322,
+            1250,
+            622
+          ],
+          "sha256": "24a1f8937a7ce65891350231731b6bb77d561756545ed1e1dca0a415c1f87bda"
+        }
+      ]
+    }
+  ]
+}

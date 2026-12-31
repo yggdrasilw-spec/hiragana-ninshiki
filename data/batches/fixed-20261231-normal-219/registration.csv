@@ -1,0 +1,657 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+126552,るーず,ルーズ,音楽の調子などが、力が抜けてゆったりしたようす。,normal-fixed219-word-126552.png,架空の小さな音楽練習。無地の衣服の演奏者が力を抜いてゆったり座り、比較的間を空けた演奏の拍を手元の近くに点の列で示す。演奏者の表情も落ち着いている。,sheets/fixed-20261231-normal-219.png,1,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の小さな音楽練習。無地の衣服の演奏者が力を抜いてゆったり座り、比較的間を空けた演奏の拍を手元の近くに点の列で示す。演奏者の表情も落ち着いている。 音楽の力を抜いたゆったりした調子。実在の曲・譜面・演奏者を再現せず、服の大きさの意味ではない。
+2. 好みや性質の違う二人が、架空の催しで役割を選ぶ場面。大勢の前で話す役より静かな制作を好む人は、用意した材料の机を選び、隣の人は進行役を自ら選ぶ。 性質や身の丈に合う役の対比。容姿・性別で役割を決めず、道具の取っ手の柄と混同しない。
+3. 仏教の考え方の一例を図解。静かに座る人を中心に、耳元の音を示す淡い波と目の前の花から短い線を引き、受け取った内容を考える様子を無地の小さなイメージで表す。 正視・聴覚で受け取ったものを考える働きという整理。解剖学的な部位の断定、宗派固有の意匠なし。
+4. 架空の国を説明する簡単な模式地図。いくつかの町から線が集まる大きい町に公的な議場と行政の建物を二つだけ置く。地理的な中央と決めつけず、線が集まる政治の中心を示す。 政治が行われる中心地の意味。現在の地名・本当の国境線、国旗や実在建築の模造なし。
+5. 同じ展示場所の二案を、一貫して車いすで通りやすいかという視点で見比べる。左右に同じ通行者を配し、一方は広い通路、もう一方は障害物との間が狭い。 一つの見方を両案に通して考える場面。通り抜けたことだけ、障害のある人をからかう表現なし。
+6. 無地の公園を真横から。立入り禁止を示す簡素な普遍的記号の向こうで、一人が閉じた区画に入ってしまい、係が外側から穏やかに止める。 定められた決まりに反する場面。閉鎖を突破する手順や人物への暴力は描かない。
+7. 明るい葉の上に一匹のクツワムシを真横に大きく。緑色の幅広い葉に似た翅、体よりも長い細い触角、跳ね足を描く。そばにごく小さい連続する音の線を置く。 キリギリスの仲間の虫と分かり、鳴き声の別名の意味。玩具、バッタの短い触角、推測した脚や体の斑紋なし。
+8. 植物を見守る教材で、土が湿った鉢と乾いた鉢を横に並べ、その違いの目印になる札の色だけが異なる概念図。札の色と観察した状態を細い線で対応させる。 調べたい状態を見分ける手掛かりという意味。薬剤・診断・センサー製造手順、具体の性能の断定なし。
+9. 白い背景に三重水素の原子核だけを大きく描く。陽子を表す朱色の球を上に一個、中性子を表す同色の青い球を下に左と右一個ずつ。三球全部が接して見えるが隠さない。 陽子一つと中性子二つが数えられ、計三つである。電子軌道、装置、実験手順、生成文字なし。
+10. 同じ地域の集まりの席で、無地の人物が二つの異なる案のそばにいて、ほかの人がどちらを考えているのか分からず首をかしげる。人物の表情を落ち着かせ、顔を隠して悪者に見せない。 考えや正体が読み取れない人のたとえ。妖怪の姿、実在人物、妄想的な恐怖演出なし。
+11. 架空の祭りの町並みで、小柄な成人と並んで歩く、体格が大きく頭をそった成人を穏やかな表情で描く。全身を普通の現代の衣服で見せる。 体の大きな坊主頭の男性を指す比喩。僧侶の衣装や妖怪の姿、人を笑いものにする表現なし。
+12. 学校の作品会で、一人が人を傷つける言い方をして、聞いた友人の表情が曇る。その言い方を短いとげのある無字の吹き出し一つで示し、話す人と聞く人の位置を明瞭に。 伝わる悪意や言葉の痛みの比喩。毒物、刃物、具体的な侮辱文言なし。
+13. 昔話の金太郎を題材にした、架空の素朴な木彫り人形。低い無印の台に、赤い腹掛けと丸い頬の子どもの人形、並べて小さな玩具の熊一つ。木の継ぎ目を控えめに入れる。 本物の人物ではなく人形。既製品や特定の挿絵・版画、武具や文字札を写さない。
+14. 架空のボクシング競技場で、ダウン直後の成人選手が座って様子を見ている手前に、審判が時間を指で示す身ぶりをしている。別の選手は後方で静かに待つ。 ダウン後に審判が秒を数える場面。何秒で勝敗となるかのルール断定、打撃、出血、けがの強調なし。
+15. 架空の音楽クラブ二組を別々に見せる。一組は和やかに円になって静かに相談し、別の一組は身振り大きく新しい表現を試す。同じような服の色で、行動と空気の違いに焦点。 集団それぞれの持ち味の比喩。色見本や服の色だけで区別しない。
+16. 架空の一つの国を輪郭だけで表し、上に無字の方位矢印を置く。その国の北寄りの領域だけを淡色で示し、小さな町の印を添える。現実の領土に似せない。 同じ国の北の方を指す意味。現実の国境や、国内の北側が必ず雪国という断定を描かない。
+",data/batches/fixed-20261231-normal-219/crop-evidence.json,AI生成イラスト
+126602,がら,柄,その人の性質や身分。「柄に合わない」などと使う。,normal-fixed219-word-126602.png,好みや性質の違う二人が、架空の催しで役割を選ぶ場面。大勢の前で話す役より静かな制作を好む人は、用意した材料の机を選び、隣の人は進行役を自ら選ぶ。,sheets/fixed-20261231-normal-219.png,2,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の小さな音楽練習。無地の衣服の演奏者が力を抜いてゆったり座り、比較的間を空けた演奏の拍を手元の近くに点の列で示す。演奏者の表情も落ち着いている。 音楽の力を抜いたゆったりした調子。実在の曲・譜面・演奏者を再現せず、服の大きさの意味ではない。
+2. 好みや性質の違う二人が、架空の催しで役割を選ぶ場面。大勢の前で話す役より静かな制作を好む人は、用意した材料の机を選び、隣の人は進行役を自ら選ぶ。 性質や身の丈に合う役の対比。容姿・性別で役割を決めず、道具の取っ手の柄と混同しない。
+3. 仏教の考え方の一例を図解。静かに座る人を中心に、耳元の音を示す淡い波と目の前の花から短い線を引き、受け取った内容を考える様子を無地の小さなイメージで表す。 正視・聴覚で受け取ったものを考える働きという整理。解剖学的な部位の断定、宗派固有の意匠なし。
+4. 架空の国を説明する簡単な模式地図。いくつかの町から線が集まる大きい町に公的な議場と行政の建物を二つだけ置く。地理的な中央と決めつけず、線が集まる政治の中心を示す。 政治が行われる中心地の意味。現在の地名・本当の国境線、国旗や実在建築の模造なし。
+5. 同じ展示場所の二案を、一貫して車いすで通りやすいかという視点で見比べる。左右に同じ通行者を配し、一方は広い通路、もう一方は障害物との間が狭い。 一つの見方を両案に通して考える場面。通り抜けたことだけ、障害のある人をからかう表現なし。
+6. 無地の公園を真横から。立入り禁止を示す簡素な普遍的記号の向こうで、一人が閉じた区画に入ってしまい、係が外側から穏やかに止める。 定められた決まりに反する場面。閉鎖を突破する手順や人物への暴力は描かない。
+7. 明るい葉の上に一匹のクツワムシを真横に大きく。緑色の幅広い葉に似た翅、体よりも長い細い触角、跳ね足を描く。そばにごく小さい連続する音の線を置く。 キリギリスの仲間の虫と分かり、鳴き声の別名の意味。玩具、バッタの短い触角、推測した脚や体の斑紋なし。
+8. 植物を見守る教材で、土が湿った鉢と乾いた鉢を横に並べ、その違いの目印になる札の色だけが異なる概念図。札の色と観察した状態を細い線で対応させる。 調べたい状態を見分ける手掛かりという意味。薬剤・診断・センサー製造手順、具体の性能の断定なし。
+9. 白い背景に三重水素の原子核だけを大きく描く。陽子を表す朱色の球を上に一個、中性子を表す同色の青い球を下に左と右一個ずつ。三球全部が接して見えるが隠さない。 陽子一つと中性子二つが数えられ、計三つである。電子軌道、装置、実験手順、生成文字なし。
+10. 同じ地域の集まりの席で、無地の人物が二つの異なる案のそばにいて、ほかの人がどちらを考えているのか分からず首をかしげる。人物の表情を落ち着かせ、顔を隠して悪者に見せない。 考えや正体が読み取れない人のたとえ。妖怪の姿、実在人物、妄想的な恐怖演出なし。
+11. 架空の祭りの町並みで、小柄な成人と並んで歩く、体格が大きく頭をそった成人を穏やかな表情で描く。全身を普通の現代の衣服で見せる。 体の大きな坊主頭の男性を指す比喩。僧侶の衣装や妖怪の姿、人を笑いものにする表現なし。
+12. 学校の作品会で、一人が人を傷つける言い方をして、聞いた友人の表情が曇る。その言い方を短いとげのある無字の吹き出し一つで示し、話す人と聞く人の位置を明瞭に。 伝わる悪意や言葉の痛みの比喩。毒物、刃物、具体的な侮辱文言なし。
+13. 昔話の金太郎を題材にした、架空の素朴な木彫り人形。低い無印の台に、赤い腹掛けと丸い頬の子どもの人形、並べて小さな玩具の熊一つ。木の継ぎ目を控えめに入れる。 本物の人物ではなく人形。既製品や特定の挿絵・版画、武具や文字札を写さない。
+14. 架空のボクシング競技場で、ダウン直後の成人選手が座って様子を見ている手前に、審判が時間を指で示す身ぶりをしている。別の選手は後方で静かに待つ。 ダウン後に審判が秒を数える場面。何秒で勝敗となるかのルール断定、打撃、出血、けがの強調なし。
+15. 架空の音楽クラブ二組を別々に見せる。一組は和やかに円になって静かに相談し、別の一組は身振り大きく新しい表現を試す。同じような服の色で、行動と空気の違いに焦点。 集団それぞれの持ち味の比喩。色見本や服の色だけで区別しない。
+16. 架空の一つの国を輪郭だけで表し、上に無字の方位矢印を置く。その国の北寄りの領域だけを淡色で示し、小さな町の印を添える。現実の領土に似せない。 同じ国の北の方を指す意味。現実の国境や、国内の北側が必ず雪国という断定を描かない。
+",data/batches/fixed-20261231-normal-219/crop-evidence.json,AI生成イラスト
+126643,いしき,意識,仏教で、見聞きしたことなどを受け取り、考える心の働き。,normal-fixed219-word-126643.png,仏教の考え方の一例を図解。静かに座る人を中心に、耳元の音を示す淡い波と目の前の花から短い線を引き、受け取った内容を考える様子を無地の小さなイメージで表す。,sheets/fixed-20261231-normal-219.png,3,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の小さな音楽練習。無地の衣服の演奏者が力を抜いてゆったり座り、比較的間を空けた演奏の拍を手元の近くに点の列で示す。演奏者の表情も落ち着いている。 音楽の力を抜いたゆったりした調子。実在の曲・譜面・演奏者を再現せず、服の大きさの意味ではない。
+2. 好みや性質の違う二人が、架空の催しで役割を選ぶ場面。大勢の前で話す役より静かな制作を好む人は、用意した材料の机を選び、隣の人は進行役を自ら選ぶ。 性質や身の丈に合う役の対比。容姿・性別で役割を決めず、道具の取っ手の柄と混同しない。
+3. 仏教の考え方の一例を図解。静かに座る人を中心に、耳元の音を示す淡い波と目の前の花から短い線を引き、受け取った内容を考える様子を無地の小さなイメージで表す。 正視・聴覚で受け取ったものを考える働きという整理。解剖学的な部位の断定、宗派固有の意匠なし。
+4. 架空の国を説明する簡単な模式地図。いくつかの町から線が集まる大きい町に公的な議場と行政の建物を二つだけ置く。地理的な中央と決めつけず、線が集まる政治の中心を示す。 政治が行われる中心地の意味。現在の地名・本当の国境線、国旗や実在建築の模造なし。
+5. 同じ展示場所の二案を、一貫して車いすで通りやすいかという視点で見比べる。左右に同じ通行者を配し、一方は広い通路、もう一方は障害物との間が狭い。 一つの見方を両案に通して考える場面。通り抜けたことだけ、障害のある人をからかう表現なし。
+6. 無地の公園を真横から。立入り禁止を示す簡素な普遍的記号の向こうで、一人が閉じた区画に入ってしまい、係が外側から穏やかに止める。 定められた決まりに反する場面。閉鎖を突破する手順や人物への暴力は描かない。
+7. 明るい葉の上に一匹のクツワムシを真横に大きく。緑色の幅広い葉に似た翅、体よりも長い細い触角、跳ね足を描く。そばにごく小さい連続する音の線を置く。 キリギリスの仲間の虫と分かり、鳴き声の別名の意味。玩具、バッタの短い触角、推測した脚や体の斑紋なし。
+8. 植物を見守る教材で、土が湿った鉢と乾いた鉢を横に並べ、その違いの目印になる札の色だけが異なる概念図。札の色と観察した状態を細い線で対応させる。 調べたい状態を見分ける手掛かりという意味。薬剤・診断・センサー製造手順、具体の性能の断定なし。
+9. 白い背景に三重水素の原子核だけを大きく描く。陽子を表す朱色の球を上に一個、中性子を表す同色の青い球を下に左と右一個ずつ。三球全部が接して見えるが隠さない。 陽子一つと中性子二つが数えられ、計三つである。電子軌道、装置、実験手順、生成文字なし。
+10. 同じ地域の集まりの席で、無地の人物が二つの異なる案のそばにいて、ほかの人がどちらを考えているのか分からず首をかしげる。人物の表情を落ち着かせ、顔を隠して悪者に見せない。 考えや正体が読み取れない人のたとえ。妖怪の姿、実在人物、妄想的な恐怖演出なし。
+11. 架空の祭りの町並みで、小柄な成人と並んで歩く、体格が大きく頭をそった成人を穏やかな表情で描く。全身を普通の現代の衣服で見せる。 体の大きな坊主頭の男性を指す比喩。僧侶の衣装や妖怪の姿、人を笑いものにする表現なし。
+12. 学校の作品会で、一人が人を傷つける言い方をして、聞いた友人の表情が曇る。その言い方を短いとげのある無字の吹き出し一つで示し、話す人と聞く人の位置を明瞭に。 伝わる悪意や言葉の痛みの比喩。毒物、刃物、具体的な侮辱文言なし。
+13. 昔話の金太郎を題材にした、架空の素朴な木彫り人形。低い無印の台に、赤い腹掛けと丸い頬の子どもの人形、並べて小さな玩具の熊一つ。木の継ぎ目を控えめに入れる。 本物の人物ではなく人形。既製品や特定の挿絵・版画、武具や文字札を写さない。
+14. 架空のボクシング競技場で、ダウン直後の成人選手が座って様子を見ている手前に、審判が時間を指で示す身ぶりをしている。別の選手は後方で静かに待つ。 ダウン後に審判が秒を数える場面。何秒で勝敗となるかのルール断定、打撃、出血、けがの強調なし。
+15. 架空の音楽クラブ二組を別々に見せる。一組は和やかに円になって静かに相談し、別の一組は身振り大きく新しい表現を試す。同じような服の色で、行動と空気の違いに焦点。 集団それぞれの持ち味の比喩。色見本や服の色だけで区別しない。
+16. 架空の一つの国を輪郭だけで表し、上に無字の方位矢印を置く。その国の北寄りの領域だけを淡色で示し、小さな町の印を添える。現実の領土に似せない。 同じ国の北の方を指す意味。現実の国境や、国内の北側が必ず雪国という断定を描かない。
+",data/batches/fixed-20261231-normal-219/crop-evidence.json,AI生成イラスト
+127028,ちゅうおう,中央,国などの政治が行われる中心地。,normal-fixed219-word-127028.png,架空の国を説明する簡単な模式地図。いくつかの町から線が集まる大きい町に公的な議場と行政の建物を二つだけ置く。地理的な中央と決めつけず、線が集まる政治の中心を示す。,sheets/fixed-20261231-normal-219.png,4,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の小さな音楽練習。無地の衣服の演奏者が力を抜いてゆったり座り、比較的間を空けた演奏の拍を手元の近くに点の列で示す。演奏者の表情も落ち着いている。 音楽の力を抜いたゆったりした調子。実在の曲・譜面・演奏者を再現せず、服の大きさの意味ではない。
+2. 好みや性質の違う二人が、架空の催しで役割を選ぶ場面。大勢の前で話す役より静かな制作を好む人は、用意した材料の机を選び、隣の人は進行役を自ら選ぶ。 性質や身の丈に合う役の対比。容姿・性別で役割を決めず、道具の取っ手の柄と混同しない。
+3. 仏教の考え方の一例を図解。静かに座る人を中心に、耳元の音を示す淡い波と目の前の花から短い線を引き、受け取った内容を考える様子を無地の小さなイメージで表す。 正視・聴覚で受け取ったものを考える働きという整理。解剖学的な部位の断定、宗派固有の意匠なし。
+4. 架空の国を説明する簡単な模式地図。いくつかの町から線が集まる大きい町に公的な議場と行政の建物を二つだけ置く。地理的な中央と決めつけず、線が集まる政治の中心を示す。 政治が行われる中心地の意味。現在の地名・本当の国境線、国旗や実在建築の模造なし。
+5. 同じ展示場所の二案を、一貫して車いすで通りやすいかという視点で見比べる。左右に同じ通行者を配し、一方は広い通路、もう一方は障害物との間が狭い。 一つの見方を両案に通して考える場面。通り抜けたことだけ、障害のある人をからかう表現なし。
+6. 無地の公園を真横から。立入り禁止を示す簡素な普遍的記号の向こうで、一人が閉じた区画に入ってしまい、係が外側から穏やかに止める。 定められた決まりに反する場面。閉鎖を突破する手順や人物への暴力は描かない。
+7. 明るい葉の上に一匹のクツワムシを真横に大きく。緑色の幅広い葉に似た翅、体よりも長い細い触角、跳ね足を描く。そばにごく小さい連続する音の線を置く。 キリギリスの仲間の虫と分かり、鳴き声の別名の意味。玩具、バッタの短い触角、推測した脚や体の斑紋なし。
+8. 植物を見守る教材で、土が湿った鉢と乾いた鉢を横に並べ、その違いの目印になる札の色だけが異なる概念図。札の色と観察した状態を細い線で対応させる。 調べたい状態を見分ける手掛かりという意味。薬剤・診断・センサー製造手順、具体の性能の断定なし。
+9. 白い背景に三重水素の原子核だけを大きく描く。陽子を表す朱色の球を上に一個、中性子を表す同色の青い球を下に左と右一個ずつ。三球全部が接して見えるが隠さない。 陽子一つと中性子二つが数えられ、計三つである。電子軌道、装置、実験手順、生成文字なし。
+10. 同じ地域の集まりの席で、無地の人物が二つの異なる案のそばにいて、ほかの人がどちらを考えているのか分からず首をかしげる。人物の表情を落ち着かせ、顔を隠して悪者に見せない。 考えや正体が読み取れない人のたとえ。妖怪の姿、実在人物、妄想的な恐怖演出なし。
+11. 架空の祭りの町並みで、小柄な成人と並んで歩く、体格が大きく頭をそった成人を穏やかな表情で描く。全身を普通の現代の衣服で見せる。 体の大きな坊主頭の男性を指す比喩。僧侶の衣装や妖怪の姿、人を笑いものにする表現なし。
+12. 学校の作品会で、一人が人を傷つける言い方をして、聞いた友人の表情が曇る。その言い方を短いとげのある無字の吹き出し一つで示し、話す人と聞く人の位置を明瞭に。 伝わる悪意や言葉の痛みの比喩。毒物、刃物、具体的な侮辱文言なし。
+13. 昔話の金太郎を題材にした、架空の素朴な木彫り人形。低い無印の台に、赤い腹掛けと丸い頬の子どもの人形、並べて小さな玩具の熊一つ。木の継ぎ目を控えめに入れる。 本物の人物ではなく人形。既製品や特定の挿絵・版画、武具や文字札を写さない。
+14. 架空のボクシング競技場で、ダウン直後の成人選手が座って様子を見ている手前に、審判が時間を指で示す身ぶりをしている。別の選手は後方で静かに待つ。 ダウン後に審判が秒を数える場面。何秒で勝敗となるかのルール断定、打撃、出血、けがの強調なし。
+15. 架空の音楽クラブ二組を別々に見せる。一組は和やかに円になって静かに相談し、別の一組は身振り大きく新しい表現を試す。同じような服の色で、行動と空気の違いに焦点。 集団それぞれの持ち味の比喩。色見本や服の色だけで区別しない。
+16. 架空の一つの国を輪郭だけで表し、上に無字の方位矢印を置く。その国の北寄りの領域だけを淡色で示し、小さな町の印を添える。現実の領土に似せない。 同じ国の北の方を指す意味。現実の国境や、国内の北側が必ず雪国という断定を描かない。
+",data/batches/fixed-20261231-normal-219/crop-evidence.json,AI生成イラスト
+127094,とおす,通す,ある見方に沿って、物事を考える。,normal-fixed219-word-127094.png,同じ展示場所の二案を、一貫して車いすで通りやすいかという視点で見比べる。左右に同じ通行者を配し、一方は広い通路、もう一方は障害物との間が狭い。,sheets/fixed-20261231-normal-219.png,5,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の小さな音楽練習。無地の衣服の演奏者が力を抜いてゆったり座り、比較的間を空けた演奏の拍を手元の近くに点の列で示す。演奏者の表情も落ち着いている。 音楽の力を抜いたゆったりした調子。実在の曲・譜面・演奏者を再現せず、服の大きさの意味ではない。
+2. 好みや性質の違う二人が、架空の催しで役割を選ぶ場面。大勢の前で話す役より静かな制作を好む人は、用意した材料の机を選び、隣の人は進行役を自ら選ぶ。 性質や身の丈に合う役の対比。容姿・性別で役割を決めず、道具の取っ手の柄と混同しない。
+3. 仏教の考え方の一例を図解。静かに座る人を中心に、耳元の音を示す淡い波と目の前の花から短い線を引き、受け取った内容を考える様子を無地の小さなイメージで表す。 正視・聴覚で受け取ったものを考える働きという整理。解剖学的な部位の断定、宗派固有の意匠なし。
+4. 架空の国を説明する簡単な模式地図。いくつかの町から線が集まる大きい町に公的な議場と行政の建物を二つだけ置く。地理的な中央と決めつけず、線が集まる政治の中心を示す。 政治が行われる中心地の意味。現在の地名・本当の国境線、国旗や実在建築の模造なし。
+5. 同じ展示場所の二案を、一貫して車いすで通りやすいかという視点で見比べる。左右に同じ通行者を配し、一方は広い通路、もう一方は障害物との間が狭い。 一つの見方を両案に通して考える場面。通り抜けたことだけ、障害のある人をからかう表現なし。
+6. 無地の公園を真横から。立入り禁止を示す簡素な普遍的記号の向こうで、一人が閉じた区画に入ってしまい、係が外側から穏やかに止める。 定められた決まりに反する場面。閉鎖を突破する手順や人物への暴力は描かない。
+7. 明るい葉の上に一匹のクツワムシを真横に大きく。緑色の幅広い葉に似た翅、体よりも長い細い触角、跳ね足を描く。そばにごく小さい連続する音の線を置く。 キリギリスの仲間の虫と分かり、鳴き声の別名の意味。玩具、バッタの短い触角、推測した脚や体の斑紋なし。
+8. 植物を見守る教材で、土が湿った鉢と乾いた鉢を横に並べ、その違いの目印になる札の色だけが異なる概念図。札の色と観察した状態を細い線で対応させる。 調べたい状態を見分ける手掛かりという意味。薬剤・診断・センサー製造手順、具体の性能の断定なし。
+9. 白い背景に三重水素の原子核だけを大きく描く。陽子を表す朱色の球を上に一個、中性子を表す同色の青い球を下に左と右一個ずつ。三球全部が接して見えるが隠さない。 陽子一つと中性子二つが数えられ、計三つである。電子軌道、装置、実験手順、生成文字なし。
+10. 同じ地域の集まりの席で、無地の人物が二つの異なる案のそばにいて、ほかの人がどちらを考えているのか分からず首をかしげる。人物の表情を落ち着かせ、顔を隠して悪者に見せない。 考えや正体が読み取れない人のたとえ。妖怪の姿、実在人物、妄想的な恐怖演出なし。
+11. 架空の祭りの町並みで、小柄な成人と並んで歩く、体格が大きく頭をそった成人を穏やかな表情で描く。全身を普通の現代の衣服で見せる。 体の大きな坊主頭の男性を指す比喩。僧侶の衣装や妖怪の姿、人を笑いものにする表現なし。
+12. 学校の作品会で、一人が人を傷つける言い方をして、聞いた友人の表情が曇る。その言い方を短いとげのある無字の吹き出し一つで示し、話す人と聞く人の位置を明瞭に。 伝わる悪意や言葉の痛みの比喩。毒物、刃物、具体的な侮辱文言なし。
+13. 昔話の金太郎を題材にした、架空の素朴な木彫り人形。低い無印の台に、赤い腹掛けと丸い頬の子どもの人形、並べて小さな玩具の熊一つ。木の継ぎ目を控えめに入れる。 本物の人物ではなく人形。既製品や特定の挿絵・版画、武具や文字札を写さない。
+14. 架空のボクシング競技場で、ダウン直後の成人選手が座って様子を見ている手前に、審判が時間を指で示す身ぶりをしている。別の選手は後方で静かに待つ。 ダウン後に審判が秒を数える場面。何秒で勝敗となるかのルール断定、打撃、出血、けがの強調なし。
+15. 架空の音楽クラブ二組を別々に見せる。一組は和やかに円になって静かに相談し、別の一組は身振り大きく新しい表現を試す。同じような服の色で、行動と空気の違いに焦点。 集団それぞれの持ち味の比喩。色見本や服の色だけで区別しない。
+16. 架空の一つの国を輪郭だけで表し、上に無字の方位矢印を置く。その国の北寄りの領域だけを淡色で示し、小さな町の印を添える。現実の領土に似せない。 同じ国の北の方を指す意味。現実の国境や、国内の北側が必ず雪国という断定を描かない。
+",data/batches/fixed-20261231-normal-219/crop-evidence.json,AI生成イラスト
+127210,ふれる,触れる,法律や決まりに反する。,normal-fixed219-word-127210.png,無地の公園を真横から。立入り禁止を示す簡素な普遍的記号の向こうで、一人が閉じた区画に入ってしまい、係が外側から穏やかに止める。,sheets/fixed-20261231-normal-219.png,6,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の小さな音楽練習。無地の衣服の演奏者が力を抜いてゆったり座り、比較的間を空けた演奏の拍を手元の近くに点の列で示す。演奏者の表情も落ち着いている。 音楽の力を抜いたゆったりした調子。実在の曲・譜面・演奏者を再現せず、服の大きさの意味ではない。
+2. 好みや性質の違う二人が、架空の催しで役割を選ぶ場面。大勢の前で話す役より静かな制作を好む人は、用意した材料の机を選び、隣の人は進行役を自ら選ぶ。 性質や身の丈に合う役の対比。容姿・性別で役割を決めず、道具の取っ手の柄と混同しない。
+3. 仏教の考え方の一例を図解。静かに座る人を中心に、耳元の音を示す淡い波と目の前の花から短い線を引き、受け取った内容を考える様子を無地の小さなイメージで表す。 正視・聴覚で受け取ったものを考える働きという整理。解剖学的な部位の断定、宗派固有の意匠なし。
+4. 架空の国を説明する簡単な模式地図。いくつかの町から線が集まる大きい町に公的な議場と行政の建物を二つだけ置く。地理的な中央と決めつけず、線が集まる政治の中心を示す。 政治が行われる中心地の意味。現在の地名・本当の国境線、国旗や実在建築の模造なし。
+5. 同じ展示場所の二案を、一貫して車いすで通りやすいかという視点で見比べる。左右に同じ通行者を配し、一方は広い通路、もう一方は障害物との間が狭い。 一つの見方を両案に通して考える場面。通り抜けたことだけ、障害のある人をからかう表現なし。
+6. 無地の公園を真横から。立入り禁止を示す簡素な普遍的記号の向こうで、一人が閉じた区画に入ってしまい、係が外側から穏やかに止める。 定められた決まりに反する場面。閉鎖を突破する手順や人物への暴力は描かない。
+7. 明るい葉の上に一匹のクツワムシを真横に大きく。緑色の幅広い葉に似た翅、体よりも長い細い触角、跳ね足を描く。そばにごく小さい連続する音の線を置く。 キリギリスの仲間の虫と分かり、鳴き声の別名の意味。玩具、バッタの短い触角、推測した脚や体の斑紋なし。
+8. 植物を見守る教材で、土が湿った鉢と乾いた鉢を横に並べ、その違いの目印になる札の色だけが異なる概念図。札の色と観察した状態を細い線で対応させる。 調べたい状態を見分ける手掛かりという意味。薬剤・診断・センサー製造手順、具体の性能の断定なし。
+9. 白い背景に三重水素の原子核だけを大きく描く。陽子を表す朱色の球を上に一個、中性子を表す同色の青い球を下に左と右一個ずつ。三球全部が接して見えるが隠さない。 陽子一つと中性子二つが数えられ、計三つである。電子軌道、装置、実験手順、生成文字なし。
+10. 同じ地域の集まりの席で、無地の人物が二つの異なる案のそばにいて、ほかの人がどちらを考えているのか分からず首をかしげる。人物の表情を落ち着かせ、顔を隠して悪者に見せない。 考えや正体が読み取れない人のたとえ。妖怪の姿、実在人物、妄想的な恐怖演出なし。
+11. 架空の祭りの町並みで、小柄な成人と並んで歩く、体格が大きく頭をそった成人を穏やかな表情で描く。全身を普通の現代の衣服で見せる。 体の大きな坊主頭の男性を指す比喩。僧侶の衣装や妖怪の姿、人を笑いものにする表現なし。
+12. 学校の作品会で、一人が人を傷つける言い方をして、聞いた友人の表情が曇る。その言い方を短いとげのある無字の吹き出し一つで示し、話す人と聞く人の位置を明瞭に。 伝わる悪意や言葉の痛みの比喩。毒物、刃物、具体的な侮辱文言なし。
+13. 昔話の金太郎を題材にした、架空の素朴な木彫り人形。低い無印の台に、赤い腹掛けと丸い頬の子どもの人形、並べて小さな玩具の熊一つ。木の継ぎ目を控えめに入れる。 本物の人物ではなく人形。既製品や特定の挿絵・版画、武具や文字札を写さない。
+14. 架空のボクシング競技場で、ダウン直後の成人選手が座って様子を見ている手前に、審判が時間を指で示す身ぶりをしている。別の選手は後方で静かに待つ。 ダウン後に審判が秒を数える場面。何秒で勝敗となるかのルール断定、打撃、出血、けがの強調なし。
+15. 架空の音楽クラブ二組を別々に見せる。一組は和やかに円になって静かに相談し、別の一組は身振り大きく新しい表現を試す。同じような服の色で、行動と空気の違いに焦点。 集団それぞれの持ち味の比喩。色見本や服の色だけで区別しない。
+16. 架空の一つの国を輪郭だけで表し、上に無字の方位矢印を置く。その国の北寄りの領域だけを淡色で示し、小さな町の印を添える。現実の領土に似せない。 同じ国の北の方を指す意味。現実の国境や、国内の北側が必ず雪国という断定を描かない。
+",data/batches/fixed-20261231-normal-219/crop-evidence.json,AI生成イラスト
+127373,がちゃがちゃ,ガチャガチャ,鳴き声がにぎやかな、キリギリスの仲間のクツワムシの別の名前。,normal-fixed219-word-127373.png,明るい葉の上に一匹のクツワムシを真横に大きく。緑色の幅広い葉に似た翅、体よりも長い細い触角、跳ね足を描く。そばにごく小さい連続する音の線を置く。,sheets/fixed-20261231-normal-219.png,7,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の小さな音楽練習。無地の衣服の演奏者が力を抜いてゆったり座り、比較的間を空けた演奏の拍を手元の近くに点の列で示す。演奏者の表情も落ち着いている。 音楽の力を抜いたゆったりした調子。実在の曲・譜面・演奏者を再現せず、服の大きさの意味ではない。
+2. 好みや性質の違う二人が、架空の催しで役割を選ぶ場面。大勢の前で話す役より静かな制作を好む人は、用意した材料の机を選び、隣の人は進行役を自ら選ぶ。 性質や身の丈に合う役の対比。容姿・性別で役割を決めず、道具の取っ手の柄と混同しない。
+3. 仏教の考え方の一例を図解。静かに座る人を中心に、耳元の音を示す淡い波と目の前の花から短い線を引き、受け取った内容を考える様子を無地の小さなイメージで表す。 正視・聴覚で受け取ったものを考える働きという整理。解剖学的な部位の断定、宗派固有の意匠なし。
+4. 架空の国を説明する簡単な模式地図。いくつかの町から線が集まる大きい町に公的な議場と行政の建物を二つだけ置く。地理的な中央と決めつけず、線が集まる政治の中心を示す。 政治が行われる中心地の意味。現在の地名・本当の国境線、国旗や実在建築の模造なし。
+5. 同じ展示場所の二案を、一貫して車いすで通りやすいかという視点で見比べる。左右に同じ通行者を配し、一方は広い通路、もう一方は障害物との間が狭い。 一つの見方を両案に通して考える場面。通り抜けたことだけ、障害のある人をからかう表現なし。
+6. 無地の公園を真横から。立入り禁止を示す簡素な普遍的記号の向こうで、一人が閉じた区画に入ってしまい、係が外側から穏やかに止める。 定められた決まりに反する場面。閉鎖を突破する手順や人物への暴力は描かない。
+7. 明るい葉の上に一匹のクツワムシを真横に大きく。緑色の幅広い葉に似た翅、体よりも長い細い触角、跳ね足を描く。そばにごく小さい連続する音の線を置く。 キリギリスの仲間の虫と分かり、鳴き声の別名の意味。玩具、バッタの短い触角、推測した脚や体の斑紋なし。
+8. 植物を見守る教材で、土が湿った鉢と乾いた鉢を横に並べ、その違いの目印になる札の色だけが異なる概念図。札の色と観察した状態を細い線で対応させる。 調べたい状態を見分ける手掛かりという意味。薬剤・診断・センサー製造手順、具体の性能の断定なし。
+9. 白い背景に三重水素の原子核だけを大きく描く。陽子を表す朱色の球を上に一個、中性子を表す同色の青い球を下に左と右一個ずつ。三球全部が接して見えるが隠さない。 陽子一つと中性子二つが数えられ、計三つである。電子軌道、装置、実験手順、生成文字なし。
+10. 同じ地域の集まりの席で、無地の人物が二つの異なる案のそばにいて、ほかの人がどちらを考えているのか分からず首をかしげる。人物の表情を落ち着かせ、顔を隠して悪者に見せない。 考えや正体が読み取れない人のたとえ。妖怪の姿、実在人物、妄想的な恐怖演出なし。
+11. 架空の祭りの町並みで、小柄な成人と並んで歩く、体格が大きく頭をそった成人を穏やかな表情で描く。全身を普通の現代の衣服で見せる。 体の大きな坊主頭の男性を指す比喩。僧侶の衣装や妖怪の姿、人を笑いものにする表現なし。
+12. 学校の作品会で、一人が人を傷つける言い方をして、聞いた友人の表情が曇る。その言い方を短いとげのある無字の吹き出し一つで示し、話す人と聞く人の位置を明瞭に。 伝わる悪意や言葉の痛みの比喩。毒物、刃物、具体的な侮辱文言なし。
+13. 昔話の金太郎を題材にした、架空の素朴な木彫り人形。低い無印の台に、赤い腹掛けと丸い頬の子どもの人形、並べて小さな玩具の熊一つ。木の継ぎ目を控えめに入れる。 本物の人物ではなく人形。既製品や特定の挿絵・版画、武具や文字札を写さない。
+14. 架空のボクシング競技場で、ダウン直後の成人選手が座って様子を見ている手前に、審判が時間を指で示す身ぶりをしている。別の選手は後方で静かに待つ。 ダウン後に審判が秒を数える場面。何秒で勝敗となるかのルール断定、打撃、出血、けがの強調なし。
+15. 架空の音楽クラブ二組を別々に見せる。一組は和やかに円になって静かに相談し、別の一組は身振り大きく新しい表現を試す。同じような服の色で、行動と空気の違いに焦点。 集団それぞれの持ち味の比喩。色見本や服の色だけで区別しない。
+16. 架空の一つの国を輪郭だけで表し、上に無字の方位矢印を置く。その国の北寄りの領域だけを淡色で示し、小さな町の印を添える。現実の領土に似せない。 同じ国の北の方を指す意味。現実の国境や、国内の北側が必ず雪国という断定を描かない。
+",data/batches/fixed-20261231-normal-219/crop-evidence.json,AI生成イラスト
+127382,まーかー,マーカー,調べたい状態を見分ける手がかりになるもの。たとえば体の変化を調べるために測る成分。,normal-fixed219-word-127382.png,植物を見守る教材で、土が湿った鉢と乾いた鉢を横に並べ、その違いの目印になる札の色だけが異なる概念図。札の色と観察した状態を細い線で対応させる。,sheets/fixed-20261231-normal-219.png,8,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の小さな音楽練習。無地の衣服の演奏者が力を抜いてゆったり座り、比較的間を空けた演奏の拍を手元の近くに点の列で示す。演奏者の表情も落ち着いている。 音楽の力を抜いたゆったりした調子。実在の曲・譜面・演奏者を再現せず、服の大きさの意味ではない。
+2. 好みや性質の違う二人が、架空の催しで役割を選ぶ場面。大勢の前で話す役より静かな制作を好む人は、用意した材料の机を選び、隣の人は進行役を自ら選ぶ。 性質や身の丈に合う役の対比。容姿・性別で役割を決めず、道具の取っ手の柄と混同しない。
+3. 仏教の考え方の一例を図解。静かに座る人を中心に、耳元の音を示す淡い波と目の前の花から短い線を引き、受け取った内容を考える様子を無地の小さなイメージで表す。 正視・聴覚で受け取ったものを考える働きという整理。解剖学的な部位の断定、宗派固有の意匠なし。
+4. 架空の国を説明する簡単な模式地図。いくつかの町から線が集まる大きい町に公的な議場と行政の建物を二つだけ置く。地理的な中央と決めつけず、線が集まる政治の中心を示す。 政治が行われる中心地の意味。現在の地名・本当の国境線、国旗や実在建築の模造なし。
+5. 同じ展示場所の二案を、一貫して車いすで通りやすいかという視点で見比べる。左右に同じ通行者を配し、一方は広い通路、もう一方は障害物との間が狭い。 一つの見方を両案に通して考える場面。通り抜けたことだけ、障害のある人をからかう表現なし。
+6. 無地の公園を真横から。立入り禁止を示す簡素な普遍的記号の向こうで、一人が閉じた区画に入ってしまい、係が外側から穏やかに止める。 定められた決まりに反する場面。閉鎖を突破する手順や人物への暴力は描かない。
+7. 明るい葉の上に一匹のクツワムシを真横に大きく。緑色の幅広い葉に似た翅、体よりも長い細い触角、跳ね足を描く。そばにごく小さい連続する音の線を置く。 キリギリスの仲間の虫と分かり、鳴き声の別名の意味。玩具、バッタの短い触角、推測した脚や体の斑紋なし。
+8. 植物を見守る教材で、土が湿った鉢と乾いた鉢を横に並べ、その違いの目印になる札の色だけが異なる概念図。札の色と観察した状態を細い線で対応させる。 調べたい状態を見分ける手掛かりという意味。薬剤・診断・センサー製造手順、具体の性能の断定なし。
+9. 白い背景に三重水素の原子核だけを大きく描く。陽子を表す朱色の球を上に一個、中性子を表す同色の青い球を下に左と右一個ずつ。三球全部が接して見えるが隠さない。 陽子一つと中性子二つが数えられ、計三つである。電子軌道、装置、実験手順、生成文字なし。
+10. 同じ地域の集まりの席で、無地の人物が二つの異なる案のそばにいて、ほかの人がどちらを考えているのか分からず首をかしげる。人物の表情を落ち着かせ、顔を隠して悪者に見せない。 考えや正体が読み取れない人のたとえ。妖怪の姿、実在人物、妄想的な恐怖演出なし。
+11. 架空の祭りの町並みで、小柄な成人と並んで歩く、体格が大きく頭をそった成人を穏やかな表情で描く。全身を普通の現代の衣服で見せる。 体の大きな坊主頭の男性を指す比喩。僧侶の衣装や妖怪の姿、人を笑いものにする表現なし。
+12. 学校の作品会で、一人が人を傷つける言い方をして、聞いた友人の表情が曇る。その言い方を短いとげのある無字の吹き出し一つで示し、話す人と聞く人の位置を明瞭に。 伝わる悪意や言葉の痛みの比喩。毒物、刃物、具体的な侮辱文言なし。
+13. 昔話の金太郎を題材にした、架空の素朴な木彫り人形。低い無印の台に、赤い腹掛けと丸い頬の子どもの人形、並べて小さな玩具の熊一つ。木の継ぎ目を控えめに入れる。 本物の人物ではなく人形。既製品や特定の挿絵・版画、武具や文字札を写さない。
+14. 架空のボクシング競技場で、ダウン直後の成人選手が座って様子を見ている手前に、審判が時間を指で示す身ぶりをしている。別の選手は後方で静かに待つ。 ダウン後に審判が秒を数える場面。何秒で勝敗となるかのルール断定、打撃、出血、けがの強調なし。
+15. 架空の音楽クラブ二組を別々に見せる。一組は和やかに円になって静かに相談し、別の一組は身振り大きく新しい表現を試す。同じような服の色で、行動と空気の違いに焦点。 集団それぞれの持ち味の比喩。色見本や服の色だけで区別しない。
+16. 架空の一つの国を輪郭だけで表し、上に無字の方位矢印を置く。その国の北寄りの領域だけを淡色で示し、小さな町の印を添える。現実の領土に似せない。 同じ国の北の方を指す意味。現実の国境や、国内の北側が必ず雪国という断定を描かない。
+",data/batches/fixed-20261231-normal-219/crop-evidence.json,AI生成イラスト
+127556,とりとん,トリトン,水素の同位体である三重水素の原子核。陽子一つと中性子二つからなる。,normal-fixed219-word-127556.png,白い背景に三重水素の原子核だけを大きく描く。陽子を表す朱色の球を上に一個、中性子を表す同色の青い球を下に左と右一個ずつ。三球全部が接して見えるが隠さない。,sheets/fixed-20261231-normal-219.png,9,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の小さな音楽練習。無地の衣服の演奏者が力を抜いてゆったり座り、比較的間を空けた演奏の拍を手元の近くに点の列で示す。演奏者の表情も落ち着いている。 音楽の力を抜いたゆったりした調子。実在の曲・譜面・演奏者を再現せず、服の大きさの意味ではない。
+2. 好みや性質の違う二人が、架空の催しで役割を選ぶ場面。大勢の前で話す役より静かな制作を好む人は、用意した材料の机を選び、隣の人は進行役を自ら選ぶ。 性質や身の丈に合う役の対比。容姿・性別で役割を決めず、道具の取っ手の柄と混同しない。
+3. 仏教の考え方の一例を図解。静かに座る人を中心に、耳元の音を示す淡い波と目の前の花から短い線を引き、受け取った内容を考える様子を無地の小さなイメージで表す。 正視・聴覚で受け取ったものを考える働きという整理。解剖学的な部位の断定、宗派固有の意匠なし。
+4. 架空の国を説明する簡単な模式地図。いくつかの町から線が集まる大きい町に公的な議場と行政の建物を二つだけ置く。地理的な中央と決めつけず、線が集まる政治の中心を示す。 政治が行われる中心地の意味。現在の地名・本当の国境線、国旗や実在建築の模造なし。
+5. 同じ展示場所の二案を、一貫して車いすで通りやすいかという視点で見比べる。左右に同じ通行者を配し、一方は広い通路、もう一方は障害物との間が狭い。 一つの見方を両案に通して考える場面。通り抜けたことだけ、障害のある人をからかう表現なし。
+6. 無地の公園を真横から。立入り禁止を示す簡素な普遍的記号の向こうで、一人が閉じた区画に入ってしまい、係が外側から穏やかに止める。 定められた決まりに反する場面。閉鎖を突破する手順や人物への暴力は描かない。
+7. 明るい葉の上に一匹のクツワムシを真横に大きく。緑色の幅広い葉に似た翅、体よりも長い細い触角、跳ね足を描く。そばにごく小さい連続する音の線を置く。 キリギリスの仲間の虫と分かり、鳴き声の別名の意味。玩具、バッタの短い触角、推測した脚や体の斑紋なし。
+8. 植物を見守る教材で、土が湿った鉢と乾いた鉢を横に並べ、その違いの目印になる札の色だけが異なる概念図。札の色と観察した状態を細い線で対応させる。 調べたい状態を見分ける手掛かりという意味。薬剤・診断・センサー製造手順、具体の性能の断定なし。
+9. 白い背景に三重水素の原子核だけを大きく描く。陽子を表す朱色の球を上に一個、中性子を表す同色の青い球を下に左と右一個ずつ。三球全部が接して見えるが隠さない。 陽子一つと中性子二つが数えられ、計三つである。電子軌道、装置、実験手順、生成文字なし。
+10. 同じ地域の集まりの席で、無地の人物が二つの異なる案のそばにいて、ほかの人がどちらを考えているのか分からず首をかしげる。人物の表情を落ち着かせ、顔を隠して悪者に見せない。 考えや正体が読み取れない人のたとえ。妖怪の姿、実在人物、妄想的な恐怖演出なし。
+11. 架空の祭りの町並みで、小柄な成人と並んで歩く、体格が大きく頭をそった成人を穏やかな表情で描く。全身を普通の現代の衣服で見せる。 体の大きな坊主頭の男性を指す比喩。僧侶の衣装や妖怪の姿、人を笑いものにする表現なし。
+12. 学校の作品会で、一人が人を傷つける言い方をして、聞いた友人の表情が曇る。その言い方を短いとげのある無字の吹き出し一つで示し、話す人と聞く人の位置を明瞭に。 伝わる悪意や言葉の痛みの比喩。毒物、刃物、具体的な侮辱文言なし。
+13. 昔話の金太郎を題材にした、架空の素朴な木彫り人形。低い無印の台に、赤い腹掛けと丸い頬の子どもの人形、並べて小さな玩具の熊一つ。木の継ぎ目を控えめに入れる。 本物の人物ではなく人形。既製品や特定の挿絵・版画、武具や文字札を写さない。
+14. 架空のボクシング競技場で、ダウン直後の成人選手が座って様子を見ている手前に、審判が時間を指で示す身ぶりをしている。別の選手は後方で静かに待つ。 ダウン後に審判が秒を数える場面。何秒で勝敗となるかのルール断定、打撃、出血、けがの強調なし。
+15. 架空の音楽クラブ二組を別々に見せる。一組は和やかに円になって静かに相談し、別の一組は身振り大きく新しい表現を試す。同じような服の色で、行動と空気の違いに焦点。 集団それぞれの持ち味の比喩。色見本や服の色だけで区別しない。
+16. 架空の一つの国を輪郭だけで表し、上に無字の方位矢印を置く。その国の北寄りの領域だけを淡色で示し、小さな町の印を添える。現実の領土に似せない。 同じ国の北の方を指す意味。現実の国境や、国内の北側が必ず雪国という断定を描かない。
+",data/batches/fixed-20261231-normal-219/crop-evidence.json,AI生成イラスト
+127602,ぬえ,鵺,正体や考えがよく分からない人やものをたとえていう語。,normal-fixed219-word-127602.png,同じ地域の集まりの席で、無地の人物が二つの異なる案のそばにいて、ほかの人がどちらを考えているのか分からず首をかしげる。人物の表情を落ち着かせ、顔を隠して悪者に見せない。,sheets/fixed-20261231-normal-219.png,10,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の小さな音楽練習。無地の衣服の演奏者が力を抜いてゆったり座り、比較的間を空けた演奏の拍を手元の近くに点の列で示す。演奏者の表情も落ち着いている。 音楽の力を抜いたゆったりした調子。実在の曲・譜面・演奏者を再現せず、服の大きさの意味ではない。
+2. 好みや性質の違う二人が、架空の催しで役割を選ぶ場面。大勢の前で話す役より静かな制作を好む人は、用意した材料の机を選び、隣の人は進行役を自ら選ぶ。 性質や身の丈に合う役の対比。容姿・性別で役割を決めず、道具の取っ手の柄と混同しない。
+3. 仏教の考え方の一例を図解。静かに座る人を中心に、耳元の音を示す淡い波と目の前の花から短い線を引き、受け取った内容を考える様子を無地の小さなイメージで表す。 正視・聴覚で受け取ったものを考える働きという整理。解剖学的な部位の断定、宗派固有の意匠なし。
+4. 架空の国を説明する簡単な模式地図。いくつかの町から線が集まる大きい町に公的な議場と行政の建物を二つだけ置く。地理的な中央と決めつけず、線が集まる政治の中心を示す。 政治が行われる中心地の意味。現在の地名・本当の国境線、国旗や実在建築の模造なし。
+5. 同じ展示場所の二案を、一貫して車いすで通りやすいかという視点で見比べる。左右に同じ通行者を配し、一方は広い通路、もう一方は障害物との間が狭い。 一つの見方を両案に通して考える場面。通り抜けたことだけ、障害のある人をからかう表現なし。
+6. 無地の公園を真横から。立入り禁止を示す簡素な普遍的記号の向こうで、一人が閉じた区画に入ってしまい、係が外側から穏やかに止める。 定められた決まりに反する場面。閉鎖を突破する手順や人物への暴力は描かない。
+7. 明るい葉の上に一匹のクツワムシを真横に大きく。緑色の幅広い葉に似た翅、体よりも長い細い触角、跳ね足を描く。そばにごく小さい連続する音の線を置く。 キリギリスの仲間の虫と分かり、鳴き声の別名の意味。玩具、バッタの短い触角、推測した脚や体の斑紋なし。
+8. 植物を見守る教材で、土が湿った鉢と乾いた鉢を横に並べ、その違いの目印になる札の色だけが異なる概念図。札の色と観察した状態を細い線で対応させる。 調べたい状態を見分ける手掛かりという意味。薬剤・診断・センサー製造手順、具体の性能の断定なし。
+9. 白い背景に三重水素の原子核だけを大きく描く。陽子を表す朱色の球を上に一個、中性子を表す同色の青い球を下に左と右一個ずつ。三球全部が接して見えるが隠さない。 陽子一つと中性子二つが数えられ、計三つである。電子軌道、装置、実験手順、生成文字なし。
+10. 同じ地域の集まりの席で、無地の人物が二つの異なる案のそばにいて、ほかの人がどちらを考えているのか分からず首をかしげる。人物の表情を落ち着かせ、顔を隠して悪者に見せない。 考えや正体が読み取れない人のたとえ。妖怪の姿、実在人物、妄想的な恐怖演出なし。
+11. 架空の祭りの町並みで、小柄な成人と並んで歩く、体格が大きく頭をそった成人を穏やかな表情で描く。全身を普通の現代の衣服で見せる。 体の大きな坊主頭の男性を指す比喩。僧侶の衣装や妖怪の姿、人を笑いものにする表現なし。
+12. 学校の作品会で、一人が人を傷つける言い方をして、聞いた友人の表情が曇る。その言い方を短いとげのある無字の吹き出し一つで示し、話す人と聞く人の位置を明瞭に。 伝わる悪意や言葉の痛みの比喩。毒物、刃物、具体的な侮辱文言なし。
+13. 昔話の金太郎を題材にした、架空の素朴な木彫り人形。低い無印の台に、赤い腹掛けと丸い頬の子どもの人形、並べて小さな玩具の熊一つ。木の継ぎ目を控えめに入れる。 本物の人物ではなく人形。既製品や特定の挿絵・版画、武具や文字札を写さない。
+14. 架空のボクシング競技場で、ダウン直後の成人選手が座って様子を見ている手前に、審判が時間を指で示す身ぶりをしている。別の選手は後方で静かに待つ。 ダウン後に審判が秒を数える場面。何秒で勝敗となるかのルール断定、打撃、出血、けがの強調なし。
+15. 架空の音楽クラブ二組を別々に見せる。一組は和やかに円になって静かに相談し、別の一組は身振り大きく新しい表現を試す。同じような服の色で、行動と空気の違いに焦点。 集団それぞれの持ち味の比喩。色見本や服の色だけで区別しない。
+16. 架空の一つの国を輪郭だけで表し、上に無字の方位矢印を置く。その国の北寄りの領域だけを淡色で示し、小さな町の印を添える。現実の領土に似せない。 同じ国の北の方を指す意味。現実の国境や、国内の北側が必ず雪国という断定を描かない。
+",data/batches/fixed-20261231-normal-219/crop-evidence.json,AI生成イラスト
+127607,おおにゅうどう,大入道,体が大きく、頭をそった男性をたとえていう言葉。,normal-fixed219-word-127607.png,架空の祭りの町並みで、小柄な成人と並んで歩く、体格が大きく頭をそった成人を穏やかな表情で描く。全身を普通の現代の衣服で見せる。,sheets/fixed-20261231-normal-219.png,11,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の小さな音楽練習。無地の衣服の演奏者が力を抜いてゆったり座り、比較的間を空けた演奏の拍を手元の近くに点の列で示す。演奏者の表情も落ち着いている。 音楽の力を抜いたゆったりした調子。実在の曲・譜面・演奏者を再現せず、服の大きさの意味ではない。
+2. 好みや性質の違う二人が、架空の催しで役割を選ぶ場面。大勢の前で話す役より静かな制作を好む人は、用意した材料の机を選び、隣の人は進行役を自ら選ぶ。 性質や身の丈に合う役の対比。容姿・性別で役割を決めず、道具の取っ手の柄と混同しない。
+3. 仏教の考え方の一例を図解。静かに座る人を中心に、耳元の音を示す淡い波と目の前の花から短い線を引き、受け取った内容を考える様子を無地の小さなイメージで表す。 正視・聴覚で受け取ったものを考える働きという整理。解剖学的な部位の断定、宗派固有の意匠なし。
+4. 架空の国を説明する簡単な模式地図。いくつかの町から線が集まる大きい町に公的な議場と行政の建物を二つだけ置く。地理的な中央と決めつけず、線が集まる政治の中心を示す。 政治が行われる中心地の意味。現在の地名・本当の国境線、国旗や実在建築の模造なし。
+5. 同じ展示場所の二案を、一貫して車いすで通りやすいかという視点で見比べる。左右に同じ通行者を配し、一方は広い通路、もう一方は障害物との間が狭い。 一つの見方を両案に通して考える場面。通り抜けたことだけ、障害のある人をからかう表現なし。
+6. 無地の公園を真横から。立入り禁止を示す簡素な普遍的記号の向こうで、一人が閉じた区画に入ってしまい、係が外側から穏やかに止める。 定められた決まりに反する場面。閉鎖を突破する手順や人物への暴力は描かない。
+7. 明るい葉の上に一匹のクツワムシを真横に大きく。緑色の幅広い葉に似た翅、体よりも長い細い触角、跳ね足を描く。そばにごく小さい連続する音の線を置く。 キリギリスの仲間の虫と分かり、鳴き声の別名の意味。玩具、バッタの短い触角、推測した脚や体の斑紋なし。
+8. 植物を見守る教材で、土が湿った鉢と乾いた鉢を横に並べ、その違いの目印になる札の色だけが異なる概念図。札の色と観察した状態を細い線で対応させる。 調べたい状態を見分ける手掛かりという意味。薬剤・診断・センサー製造手順、具体の性能の断定なし。
+9. 白い背景に三重水素の原子核だけを大きく描く。陽子を表す朱色の球を上に一個、中性子を表す同色の青い球を下に左と右一個ずつ。三球全部が接して見えるが隠さない。 陽子一つと中性子二つが数えられ、計三つである。電子軌道、装置、実験手順、生成文字なし。
+10. 同じ地域の集まりの席で、無地の人物が二つの異なる案のそばにいて、ほかの人がどちらを考えているのか分からず首をかしげる。人物の表情を落ち着かせ、顔を隠して悪者に見せない。 考えや正体が読み取れない人のたとえ。妖怪の姿、実在人物、妄想的な恐怖演出なし。
+11. 架空の祭りの町並みで、小柄な成人と並んで歩く、体格が大きく頭をそった成人を穏やかな表情で描く。全身を普通の現代の衣服で見せる。 体の大きな坊主頭の男性を指す比喩。僧侶の衣装や妖怪の姿、人を笑いものにする表現なし。
+12. 学校の作品会で、一人が人を傷つける言い方をして、聞いた友人の表情が曇る。その言い方を短いとげのある無字の吹き出し一つで示し、話す人と聞く人の位置を明瞭に。 伝わる悪意や言葉の痛みの比喩。毒物、刃物、具体的な侮辱文言なし。
+13. 昔話の金太郎を題材にした、架空の素朴な木彫り人形。低い無印の台に、赤い腹掛けと丸い頬の子どもの人形、並べて小さな玩具の熊一つ。木の継ぎ目を控えめに入れる。 本物の人物ではなく人形。既製品や特定の挿絵・版画、武具や文字札を写さない。
+14. 架空のボクシング競技場で、ダウン直後の成人選手が座って様子を見ている手前に、審判が時間を指で示す身ぶりをしている。別の選手は後方で静かに待つ。 ダウン後に審判が秒を数える場面。何秒で勝敗となるかのルール断定、打撃、出血、けがの強調なし。
+15. 架空の音楽クラブ二組を別々に見せる。一組は和やかに円になって静かに相談し、別の一組は身振り大きく新しい表現を試す。同じような服の色で、行動と空気の違いに焦点。 集団それぞれの持ち味の比喩。色見本や服の色だけで区別しない。
+16. 架空の一つの国を輪郭だけで表し、上に無字の方位矢印を置く。その国の北寄りの領域だけを淡色で示し、小さな町の印を添える。現実の領土に似せない。 同じ国の北の方を指す意味。現実の国境や、国内の北側が必ず雪国という断定を描かない。
+",data/batches/fixed-20261231-normal-219/crop-evidence.json,AI生成イラスト
+127614,どく,毒,人を傷つける悪意や、それが伝わる言い方や態度。「毒のあることば」のように使う。,normal-fixed219-word-127614.png,学校の作品会で、一人が人を傷つける言い方をして、聞いた友人の表情が曇る。その言い方を短いとげのある無字の吹き出し一つで示し、話す人と聞く人の位置を明瞭に。,sheets/fixed-20261231-normal-219.png,12,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の小さな音楽練習。無地の衣服の演奏者が力を抜いてゆったり座り、比較的間を空けた演奏の拍を手元の近くに点の列で示す。演奏者の表情も落ち着いている。 音楽の力を抜いたゆったりした調子。実在の曲・譜面・演奏者を再現せず、服の大きさの意味ではない。
+2. 好みや性質の違う二人が、架空の催しで役割を選ぶ場面。大勢の前で話す役より静かな制作を好む人は、用意した材料の机を選び、隣の人は進行役を自ら選ぶ。 性質や身の丈に合う役の対比。容姿・性別で役割を決めず、道具の取っ手の柄と混同しない。
+3. 仏教の考え方の一例を図解。静かに座る人を中心に、耳元の音を示す淡い波と目の前の花から短い線を引き、受け取った内容を考える様子を無地の小さなイメージで表す。 正視・聴覚で受け取ったものを考える働きという整理。解剖学的な部位の断定、宗派固有の意匠なし。
+4. 架空の国を説明する簡単な模式地図。いくつかの町から線が集まる大きい町に公的な議場と行政の建物を二つだけ置く。地理的な中央と決めつけず、線が集まる政治の中心を示す。 政治が行われる中心地の意味。現在の地名・本当の国境線、国旗や実在建築の模造なし。
+5. 同じ展示場所の二案を、一貫して車いすで通りやすいかという視点で見比べる。左右に同じ通行者を配し、一方は広い通路、もう一方は障害物との間が狭い。 一つの見方を両案に通して考える場面。通り抜けたことだけ、障害のある人をからかう表現なし。
+6. 無地の公園を真横から。立入り禁止を示す簡素な普遍的記号の向こうで、一人が閉じた区画に入ってしまい、係が外側から穏やかに止める。 定められた決まりに反する場面。閉鎖を突破する手順や人物への暴力は描かない。
+7. 明るい葉の上に一匹のクツワムシを真横に大きく。緑色の幅広い葉に似た翅、体よりも長い細い触角、跳ね足を描く。そばにごく小さい連続する音の線を置く。 キリギリスの仲間の虫と分かり、鳴き声の別名の意味。玩具、バッタの短い触角、推測した脚や体の斑紋なし。
+8. 植物を見守る教材で、土が湿った鉢と乾いた鉢を横に並べ、その違いの目印になる札の色だけが異なる概念図。札の色と観察した状態を細い線で対応させる。 調べたい状態を見分ける手掛かりという意味。薬剤・診断・センサー製造手順、具体の性能の断定なし。
+9. 白い背景に三重水素の原子核だけを大きく描く。陽子を表す朱色の球を上に一個、中性子を表す同色の青い球を下に左と右一個ずつ。三球全部が接して見えるが隠さない。 陽子一つと中性子二つが数えられ、計三つである。電子軌道、装置、実験手順、生成文字なし。
+10. 同じ地域の集まりの席で、無地の人物が二つの異なる案のそばにいて、ほかの人がどちらを考えているのか分からず首をかしげる。人物の表情を落ち着かせ、顔を隠して悪者に見せない。 考えや正体が読み取れない人のたとえ。妖怪の姿、実在人物、妄想的な恐怖演出なし。
+11. 架空の祭りの町並みで、小柄な成人と並んで歩く、体格が大きく頭をそった成人を穏やかな表情で描く。全身を普通の現代の衣服で見せる。 体の大きな坊主頭の男性を指す比喩。僧侶の衣装や妖怪の姿、人を笑いものにする表現なし。
+12. 学校の作品会で、一人が人を傷つける言い方をして、聞いた友人の表情が曇る。その言い方を短いとげのある無字の吹き出し一つで示し、話す人と聞く人の位置を明瞭に。 伝わる悪意や言葉の痛みの比喩。毒物、刃物、具体的な侮辱文言なし。
+13. 昔話の金太郎を題材にした、架空の素朴な木彫り人形。低い無印の台に、赤い腹掛けと丸い頬の子どもの人形、並べて小さな玩具の熊一つ。木の継ぎ目を控えめに入れる。 本物の人物ではなく人形。既製品や特定の挿絵・版画、武具や文字札を写さない。
+14. 架空のボクシング競技場で、ダウン直後の成人選手が座って様子を見ている手前に、審判が時間を指で示す身ぶりをしている。別の選手は後方で静かに待つ。 ダウン後に審判が秒を数える場面。何秒で勝敗となるかのルール断定、打撃、出血、けがの強調なし。
+15. 架空の音楽クラブ二組を別々に見せる。一組は和やかに円になって静かに相談し、別の一組は身振り大きく新しい表現を試す。同じような服の色で、行動と空気の違いに焦点。 集団それぞれの持ち味の比喩。色見本や服の色だけで区別しない。
+16. 架空の一つの国を輪郭だけで表し、上に無字の方位矢印を置く。その国の北寄りの領域だけを淡色で示し、小さな町の印を添える。現実の領土に似せない。 同じ国の北の方を指す意味。現実の国境や、国内の北側が必ず雪国という断定を描かない。
+",data/batches/fixed-20261231-normal-219/crop-evidence.json,AI生成イラスト
+127684,きんたろう,金太郎,昔話の金太郎の姿をかたどった人形。,normal-fixed219-word-127684.png,昔話の金太郎を題材にした、架空の素朴な木彫り人形。低い無印の台に、赤い腹掛けと丸い頬の子どもの人形、並べて小さな玩具の熊一つ。木の継ぎ目を控えめに入れる。,sheets/fixed-20261231-normal-219.png,13,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の小さな音楽練習。無地の衣服の演奏者が力を抜いてゆったり座り、比較的間を空けた演奏の拍を手元の近くに点の列で示す。演奏者の表情も落ち着いている。 音楽の力を抜いたゆったりした調子。実在の曲・譜面・演奏者を再現せず、服の大きさの意味ではない。
+2. 好みや性質の違う二人が、架空の催しで役割を選ぶ場面。大勢の前で話す役より静かな制作を好む人は、用意した材料の机を選び、隣の人は進行役を自ら選ぶ。 性質や身の丈に合う役の対比。容姿・性別で役割を決めず、道具の取っ手の柄と混同しない。
+3. 仏教の考え方の一例を図解。静かに座る人を中心に、耳元の音を示す淡い波と目の前の花から短い線を引き、受け取った内容を考える様子を無地の小さなイメージで表す。 正視・聴覚で受け取ったものを考える働きという整理。解剖学的な部位の断定、宗派固有の意匠なし。
+4. 架空の国を説明する簡単な模式地図。いくつかの町から線が集まる大きい町に公的な議場と行政の建物を二つだけ置く。地理的な中央と決めつけず、線が集まる政治の中心を示す。 政治が行われる中心地の意味。現在の地名・本当の国境線、国旗や実在建築の模造なし。
+5. 同じ展示場所の二案を、一貫して車いすで通りやすいかという視点で見比べる。左右に同じ通行者を配し、一方は広い通路、もう一方は障害物との間が狭い。 一つの見方を両案に通して考える場面。通り抜けたことだけ、障害のある人をからかう表現なし。
+6. 無地の公園を真横から。立入り禁止を示す簡素な普遍的記号の向こうで、一人が閉じた区画に入ってしまい、係が外側から穏やかに止める。 定められた決まりに反する場面。閉鎖を突破する手順や人物への暴力は描かない。
+7. 明るい葉の上に一匹のクツワムシを真横に大きく。緑色の幅広い葉に似た翅、体よりも長い細い触角、跳ね足を描く。そばにごく小さい連続する音の線を置く。 キリギリスの仲間の虫と分かり、鳴き声の別名の意味。玩具、バッタの短い触角、推測した脚や体の斑紋なし。
+8. 植物を見守る教材で、土が湿った鉢と乾いた鉢を横に並べ、その違いの目印になる札の色だけが異なる概念図。札の色と観察した状態を細い線で対応させる。 調べたい状態を見分ける手掛かりという意味。薬剤・診断・センサー製造手順、具体の性能の断定なし。
+9. 白い背景に三重水素の原子核だけを大きく描く。陽子を表す朱色の球を上に一個、中性子を表す同色の青い球を下に左と右一個ずつ。三球全部が接して見えるが隠さない。 陽子一つと中性子二つが数えられ、計三つである。電子軌道、装置、実験手順、生成文字なし。
+10. 同じ地域の集まりの席で、無地の人物が二つの異なる案のそばにいて、ほかの人がどちらを考えているのか分からず首をかしげる。人物の表情を落ち着かせ、顔を隠して悪者に見せない。 考えや正体が読み取れない人のたとえ。妖怪の姿、実在人物、妄想的な恐怖演出なし。
+11. 架空の祭りの町並みで、小柄な成人と並んで歩く、体格が大きく頭をそった成人を穏やかな表情で描く。全身を普通の現代の衣服で見せる。 体の大きな坊主頭の男性を指す比喩。僧侶の衣装や妖怪の姿、人を笑いものにする表現なし。
+12. 学校の作品会で、一人が人を傷つける言い方をして、聞いた友人の表情が曇る。その言い方を短いとげのある無字の吹き出し一つで示し、話す人と聞く人の位置を明瞭に。 伝わる悪意や言葉の痛みの比喩。毒物、刃物、具体的な侮辱文言なし。
+13. 昔話の金太郎を題材にした、架空の素朴な木彫り人形。低い無印の台に、赤い腹掛けと丸い頬の子どもの人形、並べて小さな玩具の熊一つ。木の継ぎ目を控えめに入れる。 本物の人物ではなく人形。既製品や特定の挿絵・版画、武具や文字札を写さない。
+14. 架空のボクシング競技場で、ダウン直後の成人選手が座って様子を見ている手前に、審判が時間を指で示す身ぶりをしている。別の選手は後方で静かに待つ。 ダウン後に審判が秒を数える場面。何秒で勝敗となるかのルール断定、打撃、出血、けがの強調なし。
+15. 架空の音楽クラブ二組を別々に見せる。一組は和やかに円になって静かに相談し、別の一組は身振り大きく新しい表現を試す。同じような服の色で、行動と空気の違いに焦点。 集団それぞれの持ち味の比喩。色見本や服の色だけで区別しない。
+16. 架空の一つの国を輪郭だけで表し、上に無字の方位矢印を置く。その国の北寄りの領域だけを淡色で示し、小さな町の印を添える。現実の領土に似せない。 同じ国の北の方を指す意味。現実の国境や、国内の北側が必ず雪国という断定を描かない。
+",data/batches/fixed-20261231-normal-219/crop-evidence.json,AI生成イラスト
+127789,かうんと,カウント,ボクシングなどで、選手が倒れてから審判が数える秒数。,normal-fixed219-word-127789.png,架空のボクシング競技場で、ダウン直後の成人選手が座って様子を見ている手前に、審判が時間を指で示す身ぶりをしている。別の選手は後方で静かに待つ。,sheets/fixed-20261231-normal-219.png,14,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の小さな音楽練習。無地の衣服の演奏者が力を抜いてゆったり座り、比較的間を空けた演奏の拍を手元の近くに点の列で示す。演奏者の表情も落ち着いている。 音楽の力を抜いたゆったりした調子。実在の曲・譜面・演奏者を再現せず、服の大きさの意味ではない。
+2. 好みや性質の違う二人が、架空の催しで役割を選ぶ場面。大勢の前で話す役より静かな制作を好む人は、用意した材料の机を選び、隣の人は進行役を自ら選ぶ。 性質や身の丈に合う役の対比。容姿・性別で役割を決めず、道具の取っ手の柄と混同しない。
+3. 仏教の考え方の一例を図解。静かに座る人を中心に、耳元の音を示す淡い波と目の前の花から短い線を引き、受け取った内容を考える様子を無地の小さなイメージで表す。 正視・聴覚で受け取ったものを考える働きという整理。解剖学的な部位の断定、宗派固有の意匠なし。
+4. 架空の国を説明する簡単な模式地図。いくつかの町から線が集まる大きい町に公的な議場と行政の建物を二つだけ置く。地理的な中央と決めつけず、線が集まる政治の中心を示す。 政治が行われる中心地の意味。現在の地名・本当の国境線、国旗や実在建築の模造なし。
+5. 同じ展示場所の二案を、一貫して車いすで通りやすいかという視点で見比べる。左右に同じ通行者を配し、一方は広い通路、もう一方は障害物との間が狭い。 一つの見方を両案に通して考える場面。通り抜けたことだけ、障害のある人をからかう表現なし。
+6. 無地の公園を真横から。立入り禁止を示す簡素な普遍的記号の向こうで、一人が閉じた区画に入ってしまい、係が外側から穏やかに止める。 定められた決まりに反する場面。閉鎖を突破する手順や人物への暴力は描かない。
+7. 明るい葉の上に一匹のクツワムシを真横に大きく。緑色の幅広い葉に似た翅、体よりも長い細い触角、跳ね足を描く。そばにごく小さい連続する音の線を置く。 キリギリスの仲間の虫と分かり、鳴き声の別名の意味。玩具、バッタの短い触角、推測した脚や体の斑紋なし。
+8. 植物を見守る教材で、土が湿った鉢と乾いた鉢を横に並べ、その違いの目印になる札の色だけが異なる概念図。札の色と観察した状態を細い線で対応させる。 調べたい状態を見分ける手掛かりという意味。薬剤・診断・センサー製造手順、具体の性能の断定なし。
+9. 白い背景に三重水素の原子核だけを大きく描く。陽子を表す朱色の球を上に一個、中性子を表す同色の青い球を下に左と右一個ずつ。三球全部が接して見えるが隠さない。 陽子一つと中性子二つが数えられ、計三つである。電子軌道、装置、実験手順、生成文字なし。
+10. 同じ地域の集まりの席で、無地の人物が二つの異なる案のそばにいて、ほかの人がどちらを考えているのか分からず首をかしげる。人物の表情を落ち着かせ、顔を隠して悪者に見せない。 考えや正体が読み取れない人のたとえ。妖怪の姿、実在人物、妄想的な恐怖演出なし。
+11. 架空の祭りの町並みで、小柄な成人と並んで歩く、体格が大きく頭をそった成人を穏やかな表情で描く。全身を普通の現代の衣服で見せる。 体の大きな坊主頭の男性を指す比喩。僧侶の衣装や妖怪の姿、人を笑いものにする表現なし。
+12. 学校の作品会で、一人が人を傷つける言い方をして、聞いた友人の表情が曇る。その言い方を短いとげのある無字の吹き出し一つで示し、話す人と聞く人の位置を明瞭に。 伝わる悪意や言葉の痛みの比喩。毒物、刃物、具体的な侮辱文言なし。
+13. 昔話の金太郎を題材にした、架空の素朴な木彫り人形。低い無印の台に、赤い腹掛けと丸い頬の子どもの人形、並べて小さな玩具の熊一つ。木の継ぎ目を控えめに入れる。 本物の人物ではなく人形。既製品や特定の挿絵・版画、武具や文字札を写さない。
+14. 架空のボクシング競技場で、ダウン直後の成人選手が座って様子を見ている手前に、審判が時間を指で示す身ぶりをしている。別の選手は後方で静かに待つ。 ダウン後に審判が秒を数える場面。何秒で勝敗となるかのルール断定、打撃、出血、けがの強調なし。
+15. 架空の音楽クラブ二組を別々に見せる。一組は和やかに円になって静かに相談し、別の一組は身振り大きく新しい表現を試す。同じような服の色で、行動と空気の違いに焦点。 集団それぞれの持ち味の比喩。色見本や服の色だけで区別しない。
+16. 架空の一つの国を輪郭だけで表し、上に無字の方位矢印を置く。その国の北寄りの領域だけを淡色で示し、小さな町の印を添える。現実の領土に似せない。 同じ国の北の方を指す意味。現実の国境や、国内の北側が必ず雪国という断定を描かない。
+",data/batches/fixed-20261231-normal-219/crop-evidence.json,AI生成イラスト
+127829,からー,カラー,人や集団などに特有の雰囲気や持ち味。,normal-fixed219-word-127829.png,架空の音楽クラブ二組を別々に見せる。一組は和やかに円になって静かに相談し、別の一組は身振り大きく新しい表現を試す。同じような服の色で、行動と空気の違いに焦点。,sheets/fixed-20261231-normal-219.png,15,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の小さな音楽練習。無地の衣服の演奏者が力を抜いてゆったり座り、比較的間を空けた演奏の拍を手元の近くに点の列で示す。演奏者の表情も落ち着いている。 音楽の力を抜いたゆったりした調子。実在の曲・譜面・演奏者を再現せず、服の大きさの意味ではない。
+2. 好みや性質の違う二人が、架空の催しで役割を選ぶ場面。大勢の前で話す役より静かな制作を好む人は、用意した材料の机を選び、隣の人は進行役を自ら選ぶ。 性質や身の丈に合う役の対比。容姿・性別で役割を決めず、道具の取っ手の柄と混同しない。
+3. 仏教の考え方の一例を図解。静かに座る人を中心に、耳元の音を示す淡い波と目の前の花から短い線を引き、受け取った内容を考える様子を無地の小さなイメージで表す。 正視・聴覚で受け取ったものを考える働きという整理。解剖学的な部位の断定、宗派固有の意匠なし。
+4. 架空の国を説明する簡単な模式地図。いくつかの町から線が集まる大きい町に公的な議場と行政の建物を二つだけ置く。地理的な中央と決めつけず、線が集まる政治の中心を示す。 政治が行われる中心地の意味。現在の地名・本当の国境線、国旗や実在建築の模造なし。
+5. 同じ展示場所の二案を、一貫して車いすで通りやすいかという視点で見比べる。左右に同じ通行者を配し、一方は広い通路、もう一方は障害物との間が狭い。 一つの見方を両案に通して考える場面。通り抜けたことだけ、障害のある人をからかう表現なし。
+6. 無地の公園を真横から。立入り禁止を示す簡素な普遍的記号の向こうで、一人が閉じた区画に入ってしまい、係が外側から穏やかに止める。 定められた決まりに反する場面。閉鎖を突破する手順や人物への暴力は描かない。
+7. 明るい葉の上に一匹のクツワムシを真横に大きく。緑色の幅広い葉に似た翅、体よりも長い細い触角、跳ね足を描く。そばにごく小さい連続する音の線を置く。 キリギリスの仲間の虫と分かり、鳴き声の別名の意味。玩具、バッタの短い触角、推測した脚や体の斑紋なし。
+8. 植物を見守る教材で、土が湿った鉢と乾いた鉢を横に並べ、その違いの目印になる札の色だけが異なる概念図。札の色と観察した状態を細い線で対応させる。 調べたい状態を見分ける手掛かりという意味。薬剤・診断・センサー製造手順、具体の性能の断定なし。
+9. 白い背景に三重水素の原子核だけを大きく描く。陽子を表す朱色の球を上に一個、中性子を表す同色の青い球を下に左と右一個ずつ。三球全部が接して見えるが隠さない。 陽子一つと中性子二つが数えられ、計三つである。電子軌道、装置、実験手順、生成文字なし。
+10. 同じ地域の集まりの席で、無地の人物が二つの異なる案のそばにいて、ほかの人がどちらを考えているのか分からず首をかしげる。人物の表情を落ち着かせ、顔を隠して悪者に見せない。 考えや正体が読み取れない人のたとえ。妖怪の姿、実在人物、妄想的な恐怖演出なし。
+11. 架空の祭りの町並みで、小柄な成人と並んで歩く、体格が大きく頭をそった成人を穏やかな表情で描く。全身を普通の現代の衣服で見せる。 体の大きな坊主頭の男性を指す比喩。僧侶の衣装や妖怪の姿、人を笑いものにする表現なし。
+12. 学校の作品会で、一人が人を傷つける言い方をして、聞いた友人の表情が曇る。その言い方を短いとげのある無字の吹き出し一つで示し、話す人と聞く人の位置を明瞭に。 伝わる悪意や言葉の痛みの比喩。毒物、刃物、具体的な侮辱文言なし。
+13. 昔話の金太郎を題材にした、架空の素朴な木彫り人形。低い無印の台に、赤い腹掛けと丸い頬の子どもの人形、並べて小さな玩具の熊一つ。木の継ぎ目を控えめに入れる。 本物の人物ではなく人形。既製品や特定の挿絵・版画、武具や文字札を写さない。
+14. 架空のボクシング競技場で、ダウン直後の成人選手が座って様子を見ている手前に、審判が時間を指で示す身ぶりをしている。別の選手は後方で静かに待つ。 ダウン後に審判が秒を数える場面。何秒で勝敗となるかのルール断定、打撃、出血、けがの強調なし。
+15. 架空の音楽クラブ二組を別々に見せる。一組は和やかに円になって静かに相談し、別の一組は身振り大きく新しい表現を試す。同じような服の色で、行動と空気の違いに焦点。 集団それぞれの持ち味の比喩。色見本や服の色だけで区別しない。
+16. 架空の一つの国を輪郭だけで表し、上に無字の方位矢印を置く。その国の北寄りの領域だけを淡色で示し、小さな町の印を添える。現実の領土に似せない。 同じ国の北の方を指す意味。現実の国境や、国内の北側が必ず雪国という断定を描かない。
+",data/batches/fixed-20261231-normal-219/crop-evidence.json,AI生成イラスト
+127859,きたぐに,北国,国内で北の方にある地域。,normal-fixed219-word-127859.png,架空の一つの国を輪郭だけで表し、上に無字の方位矢印を置く。その国の北寄りの領域だけを淡色で示し、小さな町の印を添える。現実の領土に似せない。,sheets/fixed-20261231-normal-219.png,16,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の小さな音楽練習。無地の衣服の演奏者が力を抜いてゆったり座り、比較的間を空けた演奏の拍を手元の近くに点の列で示す。演奏者の表情も落ち着いている。 音楽の力を抜いたゆったりした調子。実在の曲・譜面・演奏者を再現せず、服の大きさの意味ではない。
+2. 好みや性質の違う二人が、架空の催しで役割を選ぶ場面。大勢の前で話す役より静かな制作を好む人は、用意した材料の机を選び、隣の人は進行役を自ら選ぶ。 性質や身の丈に合う役の対比。容姿・性別で役割を決めず、道具の取っ手の柄と混同しない。
+3. 仏教の考え方の一例を図解。静かに座る人を中心に、耳元の音を示す淡い波と目の前の花から短い線を引き、受け取った内容を考える様子を無地の小さなイメージで表す。 正視・聴覚で受け取ったものを考える働きという整理。解剖学的な部位の断定、宗派固有の意匠なし。
+4. 架空の国を説明する簡単な模式地図。いくつかの町から線が集まる大きい町に公的な議場と行政の建物を二つだけ置く。地理的な中央と決めつけず、線が集まる政治の中心を示す。 政治が行われる中心地の意味。現在の地名・本当の国境線、国旗や実在建築の模造なし。
+5. 同じ展示場所の二案を、一貫して車いすで通りやすいかという視点で見比べる。左右に同じ通行者を配し、一方は広い通路、もう一方は障害物との間が狭い。 一つの見方を両案に通して考える場面。通り抜けたことだけ、障害のある人をからかう表現なし。
+6. 無地の公園を真横から。立入り禁止を示す簡素な普遍的記号の向こうで、一人が閉じた区画に入ってしまい、係が外側から穏やかに止める。 定められた決まりに反する場面。閉鎖を突破する手順や人物への暴力は描かない。
+7. 明るい葉の上に一匹のクツワムシを真横に大きく。緑色の幅広い葉に似た翅、体よりも長い細い触角、跳ね足を描く。そばにごく小さい連続する音の線を置く。 キリギリスの仲間の虫と分かり、鳴き声の別名の意味。玩具、バッタの短い触角、推測した脚や体の斑紋なし。
+8. 植物を見守る教材で、土が湿った鉢と乾いた鉢を横に並べ、その違いの目印になる札の色だけが異なる概念図。札の色と観察した状態を細い線で対応させる。 調べたい状態を見分ける手掛かりという意味。薬剤・診断・センサー製造手順、具体の性能の断定なし。
+9. 白い背景に三重水素の原子核だけを大きく描く。陽子を表す朱色の球を上に一個、中性子を表す同色の青い球を下に左と右一個ずつ。三球全部が接して見えるが隠さない。 陽子一つと中性子二つが数えられ、計三つである。電子軌道、装置、実験手順、生成文字なし。
+10. 同じ地域の集まりの席で、無地の人物が二つの異なる案のそばにいて、ほかの人がどちらを考えているのか分からず首をかしげる。人物の表情を落ち着かせ、顔を隠して悪者に見せない。 考えや正体が読み取れない人のたとえ。妖怪の姿、実在人物、妄想的な恐怖演出なし。
+11. 架空の祭りの町並みで、小柄な成人と並んで歩く、体格が大きく頭をそった成人を穏やかな表情で描く。全身を普通の現代の衣服で見せる。 体の大きな坊主頭の男性を指す比喩。僧侶の衣装や妖怪の姿、人を笑いものにする表現なし。
+12. 学校の作品会で、一人が人を傷つける言い方をして、聞いた友人の表情が曇る。その言い方を短いとげのある無字の吹き出し一つで示し、話す人と聞く人の位置を明瞭に。 伝わる悪意や言葉の痛みの比喩。毒物、刃物、具体的な侮辱文言なし。
+13. 昔話の金太郎を題材にした、架空の素朴な木彫り人形。低い無印の台に、赤い腹掛けと丸い頬の子どもの人形、並べて小さな玩具の熊一つ。木の継ぎ目を控えめに入れる。 本物の人物ではなく人形。既製品や特定の挿絵・版画、武具や文字札を写さない。
+14. 架空のボクシング競技場で、ダウン直後の成人選手が座って様子を見ている手前に、審判が時間を指で示す身ぶりをしている。別の選手は後方で静かに待つ。 ダウン後に審判が秒を数える場面。何秒で勝敗となるかのルール断定、打撃、出血、けがの強調なし。
+15. 架空の音楽クラブ二組を別々に見せる。一組は和やかに円になって静かに相談し、別の一組は身振り大きく新しい表現を試す。同じような服の色で、行動と空気の違いに焦点。 集団それぞれの持ち味の比喩。色見本や服の色だけで区別しない。
+16. 架空の一つの国を輪郭だけで表し、上に無字の方位矢印を置く。その国の北寄りの領域だけを淡色で示し、小さな町の印を添える。現実の領土に似せない。 同じ国の北の方を指す意味。現実の国境や、国内の北側が必ず雪国という断定を描かない。
+",data/batches/fixed-20261231-normal-219/crop-evidence.json,AI生成イラスト

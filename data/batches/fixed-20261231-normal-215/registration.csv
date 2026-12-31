@@ -1,0 +1,657 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+124032,こくおう,国王,王個人を越えて、王位に伴う権限や国家の機関を指す言い方。,normal-fixed215-word-124032.png,架空の議場で、空の王座と無印の王冠が見える奥の棚。手前では公務担当者が保存された記録から業務を継続し、人物ではなく制度が続く様子を見せる。,sheets/fixed-20261231-normal-215.png,1,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の議場で、空の王座と無印の王冠が見える奥の棚。手前では公務担当者が保存された記録から業務を継続し、人物ではなく制度が続く様子を見せる。 王個人を越えて役割と権限が続く考え方。実在王室の紋章、王の肖像、軍事行為なし。
+2. 独自の無字掲示板を縦に三段、他の投稿者は毎回見出しの形が違うが、一人だけ三つの別の時点でも同じ小さい葉の印を署名位置に使う。 匿名の場でも継続する投稿名を、同じ印の位置で示す。実在サイト、サインイン画面や個人データなし。
+3. 架空の工作会の屋外。材料を運ぶ最初の場面から、雨に気づいて机を移動し、作業が室内に続くまでを、同じ青い材料箱の位置を目印に一つの絵の中で見せる。 人や場所の様子が時間とともに変わる成り行き。結末の一点だけ、天気の図鑑にしない。
+4. 過ぎた場面、これからの場面を薄く置き、中央には同じ子が今手に取っている工作材料だけを自然な色ではっきり描く。横の時系列は無地の小枠で示し、現在の枠を太く。 手元の現在時点を指す用法。物だけを指さす代名詞、実在時刻や文字は描かない。
+5. 友だち同士の架空の約束。左で一人が笑顔で席に座って参加する予定をしぐさで示すが、右では同じ席だけが空いたまま、待っていた二人があきれつつ笑う。 するつもりと言ったのに結局しない、軽いからかいの用法。犯罪や金銭被害なし。
+6. 架空の計画を話し合う机。最初は三枚の案のカードが同じ一列にあるが、協議の後で一枚を白い無地カバーに入れ、残った二枚だけを計画に含めて扱うことを小さな二場面で示す。 実物を捨てず、いったん無かったものとして数えない扱いを表す。消しゴムや廃棄だけの場面にしない。
+7. 片方の子が無地の短い橋を同じ部品で作るのを見て、もう一人の子も自分の机に同じ種類の橋を完成させ、笑顔で見せる。双方の橋は同程度の形。 自分もほかの人と同じようにできると示す。競技で勝つこと、完璧な才能の比較にしない。
+8. 友人たちの活動を見て静かにしていた子の気持ちが高まり、胸に手を置いてから自分も参加しようと立ち上がる。前後の表情を並べ、奥で同じ活動が続く。 「血が騒ぐ」の高ぶる気持ち。血液、傷や医療的な身体図なし。
+9. 同じ公園の木をどうするかという架空の相談。左の案の人は木を残した庭の案を、右の案の人は同じ場所を明るい広場にした案を出す。論点を共有する二つの正反対の案を左右に。 共通の問題に対する対立した考えを示す。相手への暴力や、どちらかを正解扱いしない。
+10. 色紙の大きな模様を作る人を手元から。右半分は貼り終え、左半分の空白に次の一枚をいま貼っている指が大きく見える。 何かをしている最中の意味。始める寸前や完成した後の場面と区別。
+11. 架空の質屋で、約束の日を過ぎた預け物が元の持ち主へ返る棚から店の売り場側へ移ったという説明図。左に元の預け札と品、右に同じ品と無字の売り場、間に時の経過だけ。 期限切れで預かり品が戻らなくなる用法。具体的な利率、契約実務や実在店は描かない。
+12. 二人の会話のあと、別の人が同じ話を次の人に伝える。二回目の吹き出しの中に同じ話題の小さな絵を薄く点線で描き、まだ現実は見ていないことを示す。 聞いた話を確実でないものとして伝える意味。確定したニュースの放送や事実の断定なし。
+13. 無名の会社が物を作る資金を借りる場面の模式図。貸す人から会社へ硬貨の入った袋、会社から貸す人へ期限のある無字の証書。別の時点で返済の向きを控えめに示す。 国や会社が資金を借りるための証券という関係。株主になる、現物を担保に預ける、利益保証や投資勧誘は描かない。
+14. 架空の会合で、予定の資料が足りないと分かった人が、持っていた同じ内容の見本をとっさに取り出して全員が見られるように置く。周囲はその機転に気づく。 その場で機転を利かせてことを進める人のたとえ。舞台の演技、詐欺、他人を陥れる行為なし。
+15. 小さな地域の花のつぼみを見た子が、次にどの花が咲くかを、違う大きさのつぼみ二つのうち一つを選んで予想する。答えはまだ出ていない。 どうなるかを事前に見当をつける用法。山の景色、賭け、未来を確実に言い当てる表現なし。
+16. 山野の無名の斜面に自生するナシの仲間を、枝先の自然観察の視点で。枝に小さい丸い黄褐色の実が少数つき、広めの葉と小さな果梗が見える。果樹園の巨大な栽培果は置かない。 野生のナシの仲間を表す。特定の品種名・産地の断定や、他の果物、県の地図なし。
+",data/batches/fixed-20261231-normal-215/crop-evidence.json,AI生成イラスト
+124070,こて,コテ,匿名が普通の掲示板などで、書き込む人が使う固定の名前。「固定ハンドル」の略。,normal-fixed215-word-124070.png,独自の無字掲示板を縦に三段、他の投稿者は毎回見出しの形が違うが、一人だけ三つの別の時点でも同じ小さい葉の印を署名位置に使う。,sheets/fixed-20261231-normal-215.png,2,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の議場で、空の王座と無印の王冠が見える奥の棚。手前では公務担当者が保存された記録から業務を継続し、人物ではなく制度が続く様子を見せる。 王個人を越えて役割と権限が続く考え方。実在王室の紋章、王の肖像、軍事行為なし。
+2. 独自の無字掲示板を縦に三段、他の投稿者は毎回見出しの形が違うが、一人だけ三つの別の時点でも同じ小さい葉の印を署名位置に使う。 匿名の場でも継続する投稿名を、同じ印の位置で示す。実在サイト、サインイン画面や個人データなし。
+3. 架空の工作会の屋外。材料を運ぶ最初の場面から、雨に気づいて机を移動し、作業が室内に続くまでを、同じ青い材料箱の位置を目印に一つの絵の中で見せる。 人や場所の様子が時間とともに変わる成り行き。結末の一点だけ、天気の図鑑にしない。
+4. 過ぎた場面、これからの場面を薄く置き、中央には同じ子が今手に取っている工作材料だけを自然な色ではっきり描く。横の時系列は無地の小枠で示し、現在の枠を太く。 手元の現在時点を指す用法。物だけを指さす代名詞、実在時刻や文字は描かない。
+5. 友だち同士の架空の約束。左で一人が笑顔で席に座って参加する予定をしぐさで示すが、右では同じ席だけが空いたまま、待っていた二人があきれつつ笑う。 するつもりと言ったのに結局しない、軽いからかいの用法。犯罪や金銭被害なし。
+6. 架空の計画を話し合う机。最初は三枚の案のカードが同じ一列にあるが、協議の後で一枚を白い無地カバーに入れ、残った二枚だけを計画に含めて扱うことを小さな二場面で示す。 実物を捨てず、いったん無かったものとして数えない扱いを表す。消しゴムや廃棄だけの場面にしない。
+7. 片方の子が無地の短い橋を同じ部品で作るのを見て、もう一人の子も自分の机に同じ種類の橋を完成させ、笑顔で見せる。双方の橋は同程度の形。 自分もほかの人と同じようにできると示す。競技で勝つこと、完璧な才能の比較にしない。
+8. 友人たちの活動を見て静かにしていた子の気持ちが高まり、胸に手を置いてから自分も参加しようと立ち上がる。前後の表情を並べ、奥で同じ活動が続く。 「血が騒ぐ」の高ぶる気持ち。血液、傷や医療的な身体図なし。
+9. 同じ公園の木をどうするかという架空の相談。左の案の人は木を残した庭の案を、右の案の人は同じ場所を明るい広場にした案を出す。論点を共有する二つの正反対の案を左右に。 共通の問題に対する対立した考えを示す。相手への暴力や、どちらかを正解扱いしない。
+10. 色紙の大きな模様を作る人を手元から。右半分は貼り終え、左半分の空白に次の一枚をいま貼っている指が大きく見える。 何かをしている最中の意味。始める寸前や完成した後の場面と区別。
+11. 架空の質屋で、約束の日を過ぎた預け物が元の持ち主へ返る棚から店の売り場側へ移ったという説明図。左に元の預け札と品、右に同じ品と無字の売り場、間に時の経過だけ。 期限切れで預かり品が戻らなくなる用法。具体的な利率、契約実務や実在店は描かない。
+12. 二人の会話のあと、別の人が同じ話を次の人に伝える。二回目の吹き出しの中に同じ話題の小さな絵を薄く点線で描き、まだ現実は見ていないことを示す。 聞いた話を確実でないものとして伝える意味。確定したニュースの放送や事実の断定なし。
+13. 無名の会社が物を作る資金を借りる場面の模式図。貸す人から会社へ硬貨の入った袋、会社から貸す人へ期限のある無字の証書。別の時点で返済の向きを控えめに示す。 国や会社が資金を借りるための証券という関係。株主になる、現物を担保に預ける、利益保証や投資勧誘は描かない。
+14. 架空の会合で、予定の資料が足りないと分かった人が、持っていた同じ内容の見本をとっさに取り出して全員が見られるように置く。周囲はその機転に気づく。 その場で機転を利かせてことを進める人のたとえ。舞台の演技、詐欺、他人を陥れる行為なし。
+15. 小さな地域の花のつぼみを見た子が、次にどの花が咲くかを、違う大きさのつぼみ二つのうち一つを選んで予想する。答えはまだ出ていない。 どうなるかを事前に見当をつける用法。山の景色、賭け、未来を確実に言い当てる表現なし。
+16. 山野の無名の斜面に自生するナシの仲間を、枝先の自然観察の視点で。枝に小さい丸い黄褐色の実が少数つき、広めの葉と小さな果梗が見える。果樹園の巨大な栽培果は置かない。 野生のナシの仲間を表す。特定の品種名・産地の断定や、他の果物、県の地図なし。
+",data/batches/fixed-20261231-normal-215/crop-evidence.json,AI生成イラスト
+124077,こと,事,あたりの様子や、ものごとの成り行き。,normal-fixed215-word-124077.png,架空の工作会の屋外。材料を運ぶ最初の場面から、雨に気づいて机を移動し、作業が室内に続くまでを、同じ青い材料箱の位置を目印に一つの絵の中で見せる。,sheets/fixed-20261231-normal-215.png,3,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の議場で、空の王座と無印の王冠が見える奥の棚。手前では公務担当者が保存された記録から業務を継続し、人物ではなく制度が続く様子を見せる。 王個人を越えて役割と権限が続く考え方。実在王室の紋章、王の肖像、軍事行為なし。
+2. 独自の無字掲示板を縦に三段、他の投稿者は毎回見出しの形が違うが、一人だけ三つの別の時点でも同じ小さい葉の印を署名位置に使う。 匿名の場でも継続する投稿名を、同じ印の位置で示す。実在サイト、サインイン画面や個人データなし。
+3. 架空の工作会の屋外。材料を運ぶ最初の場面から、雨に気づいて机を移動し、作業が室内に続くまでを、同じ青い材料箱の位置を目印に一つの絵の中で見せる。 人や場所の様子が時間とともに変わる成り行き。結末の一点だけ、天気の図鑑にしない。
+4. 過ぎた場面、これからの場面を薄く置き、中央には同じ子が今手に取っている工作材料だけを自然な色ではっきり描く。横の時系列は無地の小枠で示し、現在の枠を太く。 手元の現在時点を指す用法。物だけを指さす代名詞、実在時刻や文字は描かない。
+5. 友だち同士の架空の約束。左で一人が笑顔で席に座って参加する予定をしぐさで示すが、右では同じ席だけが空いたまま、待っていた二人があきれつつ笑う。 するつもりと言ったのに結局しない、軽いからかいの用法。犯罪や金銭被害なし。
+6. 架空の計画を話し合う机。最初は三枚の案のカードが同じ一列にあるが、協議の後で一枚を白い無地カバーに入れ、残った二枚だけを計画に含めて扱うことを小さな二場面で示す。 実物を捨てず、いったん無かったものとして数えない扱いを表す。消しゴムや廃棄だけの場面にしない。
+7. 片方の子が無地の短い橋を同じ部品で作るのを見て、もう一人の子も自分の机に同じ種類の橋を完成させ、笑顔で見せる。双方の橋は同程度の形。 自分もほかの人と同じようにできると示す。競技で勝つこと、完璧な才能の比較にしない。
+8. 友人たちの活動を見て静かにしていた子の気持ちが高まり、胸に手を置いてから自分も参加しようと立ち上がる。前後の表情を並べ、奥で同じ活動が続く。 「血が騒ぐ」の高ぶる気持ち。血液、傷や医療的な身体図なし。
+9. 同じ公園の木をどうするかという架空の相談。左の案の人は木を残した庭の案を、右の案の人は同じ場所を明るい広場にした案を出す。論点を共有する二つの正反対の案を左右に。 共通の問題に対する対立した考えを示す。相手への暴力や、どちらかを正解扱いしない。
+10. 色紙の大きな模様を作る人を手元から。右半分は貼り終え、左半分の空白に次の一枚をいま貼っている指が大きく見える。 何かをしている最中の意味。始める寸前や完成した後の場面と区別。
+11. 架空の質屋で、約束の日を過ぎた預け物が元の持ち主へ返る棚から店の売り場側へ移ったという説明図。左に元の預け札と品、右に同じ品と無字の売り場、間に時の経過だけ。 期限切れで預かり品が戻らなくなる用法。具体的な利率、契約実務や実在店は描かない。
+12. 二人の会話のあと、別の人が同じ話を次の人に伝える。二回目の吹き出しの中に同じ話題の小さな絵を薄く点線で描き、まだ現実は見ていないことを示す。 聞いた話を確実でないものとして伝える意味。確定したニュースの放送や事実の断定なし。
+13. 無名の会社が物を作る資金を借りる場面の模式図。貸す人から会社へ硬貨の入った袋、会社から貸す人へ期限のある無字の証書。別の時点で返済の向きを控えめに示す。 国や会社が資金を借りるための証券という関係。株主になる、現物を担保に預ける、利益保証や投資勧誘は描かない。
+14. 架空の会合で、予定の資料が足りないと分かった人が、持っていた同じ内容の見本をとっさに取り出して全員が見られるように置く。周囲はその機転に気づく。 その場で機転を利かせてことを進める人のたとえ。舞台の演技、詐欺、他人を陥れる行為なし。
+15. 小さな地域の花のつぼみを見た子が、次にどの花が咲くかを、違う大きさのつぼみ二つのうち一つを選んで予想する。答えはまだ出ていない。 どうなるかを事前に見当をつける用法。山の景色、賭け、未来を確実に言い当てる表現なし。
+16. 山野の無名の斜面に自生するナシの仲間を、枝先の自然観察の視点で。枝に小さい丸い黄褐色の実が少数つき、広めの葉と小さな果梗が見える。果樹園の巨大な栽培果は置かない。 野生のナシの仲間を表す。特定の品種名・産地の断定や、他の果物、県の地図なし。
+",data/batches/fixed-20261231-normal-215/crop-evidence.json,AI生成イラスト
+124113,これ,これ,今の時点を指す言葉。「これから」「これまで」などに使う。,normal-fixed215-word-124113.png,過ぎた場面、これからの場面を薄く置き、中央には同じ子が今手に取っている工作材料だけを自然な色ではっきり描く。横の時系列は無地の小枠で示し、現在の枠を太く。,sheets/fixed-20261231-normal-215.png,4,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の議場で、空の王座と無印の王冠が見える奥の棚。手前では公務担当者が保存された記録から業務を継続し、人物ではなく制度が続く様子を見せる。 王個人を越えて役割と権限が続く考え方。実在王室の紋章、王の肖像、軍事行為なし。
+2. 独自の無字掲示板を縦に三段、他の投稿者は毎回見出しの形が違うが、一人だけ三つの別の時点でも同じ小さい葉の印を署名位置に使う。 匿名の場でも継続する投稿名を、同じ印の位置で示す。実在サイト、サインイン画面や個人データなし。
+3. 架空の工作会の屋外。材料を運ぶ最初の場面から、雨に気づいて机を移動し、作業が室内に続くまでを、同じ青い材料箱の位置を目印に一つの絵の中で見せる。 人や場所の様子が時間とともに変わる成り行き。結末の一点だけ、天気の図鑑にしない。
+4. 過ぎた場面、これからの場面を薄く置き、中央には同じ子が今手に取っている工作材料だけを自然な色ではっきり描く。横の時系列は無地の小枠で示し、現在の枠を太く。 手元の現在時点を指す用法。物だけを指さす代名詞、実在時刻や文字は描かない。
+5. 友だち同士の架空の約束。左で一人が笑顔で席に座って参加する予定をしぐさで示すが、右では同じ席だけが空いたまま、待っていた二人があきれつつ笑う。 するつもりと言ったのに結局しない、軽いからかいの用法。犯罪や金銭被害なし。
+6. 架空の計画を話し合う机。最初は三枚の案のカードが同じ一列にあるが、協議の後で一枚を白い無地カバーに入れ、残った二枚だけを計画に含めて扱うことを小さな二場面で示す。 実物を捨てず、いったん無かったものとして数えない扱いを表す。消しゴムや廃棄だけの場面にしない。
+7. 片方の子が無地の短い橋を同じ部品で作るのを見て、もう一人の子も自分の机に同じ種類の橋を完成させ、笑顔で見せる。双方の橋は同程度の形。 自分もほかの人と同じようにできると示す。競技で勝つこと、完璧な才能の比較にしない。
+8. 友人たちの活動を見て静かにしていた子の気持ちが高まり、胸に手を置いてから自分も参加しようと立ち上がる。前後の表情を並べ、奥で同じ活動が続く。 「血が騒ぐ」の高ぶる気持ち。血液、傷や医療的な身体図なし。
+9. 同じ公園の木をどうするかという架空の相談。左の案の人は木を残した庭の案を、右の案の人は同じ場所を明るい広場にした案を出す。論点を共有する二つの正反対の案を左右に。 共通の問題に対する対立した考えを示す。相手への暴力や、どちらかを正解扱いしない。
+10. 色紙の大きな模様を作る人を手元から。右半分は貼り終え、左半分の空白に次の一枚をいま貼っている指が大きく見える。 何かをしている最中の意味。始める寸前や完成した後の場面と区別。
+11. 架空の質屋で、約束の日を過ぎた預け物が元の持ち主へ返る棚から店の売り場側へ移ったという説明図。左に元の預け札と品、右に同じ品と無字の売り場、間に時の経過だけ。 期限切れで預かり品が戻らなくなる用法。具体的な利率、契約実務や実在店は描かない。
+12. 二人の会話のあと、別の人が同じ話を次の人に伝える。二回目の吹き出しの中に同じ話題の小さな絵を薄く点線で描き、まだ現実は見ていないことを示す。 聞いた話を確実でないものとして伝える意味。確定したニュースの放送や事実の断定なし。
+13. 無名の会社が物を作る資金を借りる場面の模式図。貸す人から会社へ硬貨の入った袋、会社から貸す人へ期限のある無字の証書。別の時点で返済の向きを控えめに示す。 国や会社が資金を借りるための証券という関係。株主になる、現物を担保に預ける、利益保証や投資勧誘は描かない。
+14. 架空の会合で、予定の資料が足りないと分かった人が、持っていた同じ内容の見本をとっさに取り出して全員が見られるように置く。周囲はその機転に気づく。 その場で機転を利かせてことを進める人のたとえ。舞台の演技、詐欺、他人を陥れる行為なし。
+15. 小さな地域の花のつぼみを見た子が、次にどの花が咲くかを、違う大きさのつぼみ二つのうち一つを選んで予想する。答えはまだ出ていない。 どうなるかを事前に見当をつける用法。山の景色、賭け、未来を確実に言い当てる表現なし。
+16. 山野の無名の斜面に自生するナシの仲間を、枝先の自然観察の視点で。枝に小さい丸い黄褐色の実が少数つき、広めの葉と小さな果梗が見える。果樹園の巨大な栽培果は置かない。 野生のナシの仲間を表す。特定の品種名・産地の断定や、他の果物、県の地図なし。
+",data/batches/fixed-20261231-normal-215/crop-evidence.json,AI生成イラスト
+124200,さぎ,詐欺,するつもりだと言いながら、結局しないことをからかう言い方。「行く行く詐欺」など。,normal-fixed215-word-124200.png,友だち同士の架空の約束。左で一人が笑顔で席に座って参加する予定をしぐさで示すが、右では同じ席だけが空いたまま、待っていた二人があきれつつ笑う。,sheets/fixed-20261231-normal-215.png,5,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の議場で、空の王座と無印の王冠が見える奥の棚。手前では公務担当者が保存された記録から業務を継続し、人物ではなく制度が続く様子を見せる。 王個人を越えて役割と権限が続く考え方。実在王室の紋章、王の肖像、軍事行為なし。
+2. 独自の無字掲示板を縦に三段、他の投稿者は毎回見出しの形が違うが、一人だけ三つの別の時点でも同じ小さい葉の印を署名位置に使う。 匿名の場でも継続する投稿名を、同じ印の位置で示す。実在サイト、サインイン画面や個人データなし。
+3. 架空の工作会の屋外。材料を運ぶ最初の場面から、雨に気づいて机を移動し、作業が室内に続くまでを、同じ青い材料箱の位置を目印に一つの絵の中で見せる。 人や場所の様子が時間とともに変わる成り行き。結末の一点だけ、天気の図鑑にしない。
+4. 過ぎた場面、これからの場面を薄く置き、中央には同じ子が今手に取っている工作材料だけを自然な色ではっきり描く。横の時系列は無地の小枠で示し、現在の枠を太く。 手元の現在時点を指す用法。物だけを指さす代名詞、実在時刻や文字は描かない。
+5. 友だち同士の架空の約束。左で一人が笑顔で席に座って参加する予定をしぐさで示すが、右では同じ席だけが空いたまま、待っていた二人があきれつつ笑う。 するつもりと言ったのに結局しない、軽いからかいの用法。犯罪や金銭被害なし。
+6. 架空の計画を話し合う机。最初は三枚の案のカードが同じ一列にあるが、協議の後で一枚を白い無地カバーに入れ、残った二枚だけを計画に含めて扱うことを小さな二場面で示す。 実物を捨てず、いったん無かったものとして数えない扱いを表す。消しゴムや廃棄だけの場面にしない。
+7. 片方の子が無地の短い橋を同じ部品で作るのを見て、もう一人の子も自分の机に同じ種類の橋を完成させ、笑顔で見せる。双方の橋は同程度の形。 自分もほかの人と同じようにできると示す。競技で勝つこと、完璧な才能の比較にしない。
+8. 友人たちの活動を見て静かにしていた子の気持ちが高まり、胸に手を置いてから自分も参加しようと立ち上がる。前後の表情を並べ、奥で同じ活動が続く。 「血が騒ぐ」の高ぶる気持ち。血液、傷や医療的な身体図なし。
+9. 同じ公園の木をどうするかという架空の相談。左の案の人は木を残した庭の案を、右の案の人は同じ場所を明るい広場にした案を出す。論点を共有する二つの正反対の案を左右に。 共通の問題に対する対立した考えを示す。相手への暴力や、どちらかを正解扱いしない。
+10. 色紙の大きな模様を作る人を手元から。右半分は貼り終え、左半分の空白に次の一枚をいま貼っている指が大きく見える。 何かをしている最中の意味。始める寸前や完成した後の場面と区別。
+11. 架空の質屋で、約束の日を過ぎた預け物が元の持ち主へ返る棚から店の売り場側へ移ったという説明図。左に元の預け札と品、右に同じ品と無字の売り場、間に時の経過だけ。 期限切れで預かり品が戻らなくなる用法。具体的な利率、契約実務や実在店は描かない。
+12. 二人の会話のあと、別の人が同じ話を次の人に伝える。二回目の吹き出しの中に同じ話題の小さな絵を薄く点線で描き、まだ現実は見ていないことを示す。 聞いた話を確実でないものとして伝える意味。確定したニュースの放送や事実の断定なし。
+13. 無名の会社が物を作る資金を借りる場面の模式図。貸す人から会社へ硬貨の入った袋、会社から貸す人へ期限のある無字の証書。別の時点で返済の向きを控えめに示す。 国や会社が資金を借りるための証券という関係。株主になる、現物を担保に預ける、利益保証や投資勧誘は描かない。
+14. 架空の会合で、予定の資料が足りないと分かった人が、持っていた同じ内容の見本をとっさに取り出して全員が見られるように置く。周囲はその機転に気づく。 その場で機転を利かせてことを進める人のたとえ。舞台の演技、詐欺、他人を陥れる行為なし。
+15. 小さな地域の花のつぼみを見た子が、次にどの花が咲くかを、違う大きさのつぼみ二つのうち一つを選んで予想する。答えはまだ出ていない。 どうなるかを事前に見当をつける用法。山の景色、賭け、未来を確実に言い当てる表現なし。
+16. 山野の無名の斜面に自生するナシの仲間を、枝先の自然観察の視点で。枝に小さい丸い黄褐色の実が少数つき、広めの葉と小さな果梗が見える。果樹園の巨大な栽培果は置かない。 野生のナシの仲間を表す。特定の品種名・産地の断定や、他の果物、県の地図なし。
+",data/batches/fixed-20261231-normal-215/crop-evidence.json,AI生成イラスト
+124432,する,する,あるものとして扱う。「なかったことにする」など。,normal-fixed215-word-124432.png,架空の計画を話し合う机。最初は三枚の案のカードが同じ一列にあるが、協議の後で一枚を白い無地カバーに入れ、残った二枚だけを計画に含めて扱うことを小さな二場面で示す。,sheets/fixed-20261231-normal-215.png,6,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の議場で、空の王座と無印の王冠が見える奥の棚。手前では公務担当者が保存された記録から業務を継続し、人物ではなく制度が続く様子を見せる。 王個人を越えて役割と権限が続く考え方。実在王室の紋章、王の肖像、軍事行為なし。
+2. 独自の無字掲示板を縦に三段、他の投稿者は毎回見出しの形が違うが、一人だけ三つの別の時点でも同じ小さい葉の印を署名位置に使う。 匿名の場でも継続する投稿名を、同じ印の位置で示す。実在サイト、サインイン画面や個人データなし。
+3. 架空の工作会の屋外。材料を運ぶ最初の場面から、雨に気づいて机を移動し、作業が室内に続くまでを、同じ青い材料箱の位置を目印に一つの絵の中で見せる。 人や場所の様子が時間とともに変わる成り行き。結末の一点だけ、天気の図鑑にしない。
+4. 過ぎた場面、これからの場面を薄く置き、中央には同じ子が今手に取っている工作材料だけを自然な色ではっきり描く。横の時系列は無地の小枠で示し、現在の枠を太く。 手元の現在時点を指す用法。物だけを指さす代名詞、実在時刻や文字は描かない。
+5. 友だち同士の架空の約束。左で一人が笑顔で席に座って参加する予定をしぐさで示すが、右では同じ席だけが空いたまま、待っていた二人があきれつつ笑う。 するつもりと言ったのに結局しない、軽いからかいの用法。犯罪や金銭被害なし。
+6. 架空の計画を話し合う机。最初は三枚の案のカードが同じ一列にあるが、協議の後で一枚を白い無地カバーに入れ、残った二枚だけを計画に含めて扱うことを小さな二場面で示す。 実物を捨てず、いったん無かったものとして数えない扱いを表す。消しゴムや廃棄だけの場面にしない。
+7. 片方の子が無地の短い橋を同じ部品で作るのを見て、もう一人の子も自分の机に同じ種類の橋を完成させ、笑顔で見せる。双方の橋は同程度の形。 自分もほかの人と同じようにできると示す。競技で勝つこと、完璧な才能の比較にしない。
+8. 友人たちの活動を見て静かにしていた子の気持ちが高まり、胸に手を置いてから自分も参加しようと立ち上がる。前後の表情を並べ、奥で同じ活動が続く。 「血が騒ぐ」の高ぶる気持ち。血液、傷や医療的な身体図なし。
+9. 同じ公園の木をどうするかという架空の相談。左の案の人は木を残した庭の案を、右の案の人は同じ場所を明るい広場にした案を出す。論点を共有する二つの正反対の案を左右に。 共通の問題に対する対立した考えを示す。相手への暴力や、どちらかを正解扱いしない。
+10. 色紙の大きな模様を作る人を手元から。右半分は貼り終え、左半分の空白に次の一枚をいま貼っている指が大きく見える。 何かをしている最中の意味。始める寸前や完成した後の場面と区別。
+11. 架空の質屋で、約束の日を過ぎた預け物が元の持ち主へ返る棚から店の売り場側へ移ったという説明図。左に元の預け札と品、右に同じ品と無字の売り場、間に時の経過だけ。 期限切れで預かり品が戻らなくなる用法。具体的な利率、契約実務や実在店は描かない。
+12. 二人の会話のあと、別の人が同じ話を次の人に伝える。二回目の吹き出しの中に同じ話題の小さな絵を薄く点線で描き、まだ現実は見ていないことを示す。 聞いた話を確実でないものとして伝える意味。確定したニュースの放送や事実の断定なし。
+13. 無名の会社が物を作る資金を借りる場面の模式図。貸す人から会社へ硬貨の入った袋、会社から貸す人へ期限のある無字の証書。別の時点で返済の向きを控えめに示す。 国や会社が資金を借りるための証券という関係。株主になる、現物を担保に預ける、利益保証や投資勧誘は描かない。
+14. 架空の会合で、予定の資料が足りないと分かった人が、持っていた同じ内容の見本をとっさに取り出して全員が見られるように置く。周囲はその機転に気づく。 その場で機転を利かせてことを進める人のたとえ。舞台の演技、詐欺、他人を陥れる行為なし。
+15. 小さな地域の花のつぼみを見た子が、次にどの花が咲くかを、違う大きさのつぼみ二つのうち一つを選んで予想する。答えはまだ出ていない。 どうなるかを事前に見当をつける用法。山の景色、賭け、未来を確実に言い当てる表現なし。
+16. 山野の無名の斜面に自生するナシの仲間を、枝先の自然観察の視点で。枝に小さい丸い黄褐色の実が少数つき、広めの葉と小さな果梗が見える。果樹園の巨大な栽培果は置かない。 野生のナシの仲間を表す。特定の品種名・産地の断定や、他の果物、県の地図なし。
+",data/batches/fixed-20261231-normal-215/crop-evidence.json,AI生成イラスト
+124651,だって,だって,ほかと おなじだ と つたえる ことば。「わたしだって できる」など。,normal-fixed215-word-124651.png,片方の子が無地の短い橋を同じ部品で作るのを見て、もう一人の子も自分の机に同じ種類の橋を完成させ、笑顔で見せる。双方の橋は同程度の形。,sheets/fixed-20261231-normal-215.png,7,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の議場で、空の王座と無印の王冠が見える奥の棚。手前では公務担当者が保存された記録から業務を継続し、人物ではなく制度が続く様子を見せる。 王個人を越えて役割と権限が続く考え方。実在王室の紋章、王の肖像、軍事行為なし。
+2. 独自の無字掲示板を縦に三段、他の投稿者は毎回見出しの形が違うが、一人だけ三つの別の時点でも同じ小さい葉の印を署名位置に使う。 匿名の場でも継続する投稿名を、同じ印の位置で示す。実在サイト、サインイン画面や個人データなし。
+3. 架空の工作会の屋外。材料を運ぶ最初の場面から、雨に気づいて机を移動し、作業が室内に続くまでを、同じ青い材料箱の位置を目印に一つの絵の中で見せる。 人や場所の様子が時間とともに変わる成り行き。結末の一点だけ、天気の図鑑にしない。
+4. 過ぎた場面、これからの場面を薄く置き、中央には同じ子が今手に取っている工作材料だけを自然な色ではっきり描く。横の時系列は無地の小枠で示し、現在の枠を太く。 手元の現在時点を指す用法。物だけを指さす代名詞、実在時刻や文字は描かない。
+5. 友だち同士の架空の約束。左で一人が笑顔で席に座って参加する予定をしぐさで示すが、右では同じ席だけが空いたまま、待っていた二人があきれつつ笑う。 するつもりと言ったのに結局しない、軽いからかいの用法。犯罪や金銭被害なし。
+6. 架空の計画を話し合う机。最初は三枚の案のカードが同じ一列にあるが、協議の後で一枚を白い無地カバーに入れ、残った二枚だけを計画に含めて扱うことを小さな二場面で示す。 実物を捨てず、いったん無かったものとして数えない扱いを表す。消しゴムや廃棄だけの場面にしない。
+7. 片方の子が無地の短い橋を同じ部品で作るのを見て、もう一人の子も自分の机に同じ種類の橋を完成させ、笑顔で見せる。双方の橋は同程度の形。 自分もほかの人と同じようにできると示す。競技で勝つこと、完璧な才能の比較にしない。
+8. 友人たちの活動を見て静かにしていた子の気持ちが高まり、胸に手を置いてから自分も参加しようと立ち上がる。前後の表情を並べ、奥で同じ活動が続く。 「血が騒ぐ」の高ぶる気持ち。血液、傷や医療的な身体図なし。
+9. 同じ公園の木をどうするかという架空の相談。左の案の人は木を残した庭の案を、右の案の人は同じ場所を明るい広場にした案を出す。論点を共有する二つの正反対の案を左右に。 共通の問題に対する対立した考えを示す。相手への暴力や、どちらかを正解扱いしない。
+10. 色紙の大きな模様を作る人を手元から。右半分は貼り終え、左半分の空白に次の一枚をいま貼っている指が大きく見える。 何かをしている最中の意味。始める寸前や完成した後の場面と区別。
+11. 架空の質屋で、約束の日を過ぎた預け物が元の持ち主へ返る棚から店の売り場側へ移ったという説明図。左に元の預け札と品、右に同じ品と無字の売り場、間に時の経過だけ。 期限切れで預かり品が戻らなくなる用法。具体的な利率、契約実務や実在店は描かない。
+12. 二人の会話のあと、別の人が同じ話を次の人に伝える。二回目の吹き出しの中に同じ話題の小さな絵を薄く点線で描き、まだ現実は見ていないことを示す。 聞いた話を確実でないものとして伝える意味。確定したニュースの放送や事実の断定なし。
+13. 無名の会社が物を作る資金を借りる場面の模式図。貸す人から会社へ硬貨の入った袋、会社から貸す人へ期限のある無字の証書。別の時点で返済の向きを控えめに示す。 国や会社が資金を借りるための証券という関係。株主になる、現物を担保に預ける、利益保証や投資勧誘は描かない。
+14. 架空の会合で、予定の資料が足りないと分かった人が、持っていた同じ内容の見本をとっさに取り出して全員が見られるように置く。周囲はその機転に気づく。 その場で機転を利かせてことを進める人のたとえ。舞台の演技、詐欺、他人を陥れる行為なし。
+15. 小さな地域の花のつぼみを見た子が、次にどの花が咲くかを、違う大きさのつぼみ二つのうち一つを選んで予想する。答えはまだ出ていない。 どうなるかを事前に見当をつける用法。山の景色、賭け、未来を確実に言い当てる表現なし。
+16. 山野の無名の斜面に自生するナシの仲間を、枝先の自然観察の視点で。枝に小さい丸い黄褐色の実が少数つき、広めの葉と小さな果梗が見える。果樹園の巨大な栽培果は置かない。 野生のナシの仲間を表す。特定の品種名・産地の断定や、他の果物、県の地図なし。
+",data/batches/fixed-20261231-normal-215/crop-evidence.json,AI生成イラスト
+124659,ち,血,気持ちや性分。たとえば「血が騒ぐ」といえば、気持ちが高ぶること。,normal-fixed215-word-124659.png,友人たちの活動を見て静かにしていた子の気持ちが高まり、胸に手を置いてから自分も参加しようと立ち上がる。前後の表情を並べ、奥で同じ活動が続く。,sheets/fixed-20261231-normal-215.png,8,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の議場で、空の王座と無印の王冠が見える奥の棚。手前では公務担当者が保存された記録から業務を継続し、人物ではなく制度が続く様子を見せる。 王個人を越えて役割と権限が続く考え方。実在王室の紋章、王の肖像、軍事行為なし。
+2. 独自の無字掲示板を縦に三段、他の投稿者は毎回見出しの形が違うが、一人だけ三つの別の時点でも同じ小さい葉の印を署名位置に使う。 匿名の場でも継続する投稿名を、同じ印の位置で示す。実在サイト、サインイン画面や個人データなし。
+3. 架空の工作会の屋外。材料を運ぶ最初の場面から、雨に気づいて机を移動し、作業が室内に続くまでを、同じ青い材料箱の位置を目印に一つの絵の中で見せる。 人や場所の様子が時間とともに変わる成り行き。結末の一点だけ、天気の図鑑にしない。
+4. 過ぎた場面、これからの場面を薄く置き、中央には同じ子が今手に取っている工作材料だけを自然な色ではっきり描く。横の時系列は無地の小枠で示し、現在の枠を太く。 手元の現在時点を指す用法。物だけを指さす代名詞、実在時刻や文字は描かない。
+5. 友だち同士の架空の約束。左で一人が笑顔で席に座って参加する予定をしぐさで示すが、右では同じ席だけが空いたまま、待っていた二人があきれつつ笑う。 するつもりと言ったのに結局しない、軽いからかいの用法。犯罪や金銭被害なし。
+6. 架空の計画を話し合う机。最初は三枚の案のカードが同じ一列にあるが、協議の後で一枚を白い無地カバーに入れ、残った二枚だけを計画に含めて扱うことを小さな二場面で示す。 実物を捨てず、いったん無かったものとして数えない扱いを表す。消しゴムや廃棄だけの場面にしない。
+7. 片方の子が無地の短い橋を同じ部品で作るのを見て、もう一人の子も自分の机に同じ種類の橋を完成させ、笑顔で見せる。双方の橋は同程度の形。 自分もほかの人と同じようにできると示す。競技で勝つこと、完璧な才能の比較にしない。
+8. 友人たちの活動を見て静かにしていた子の気持ちが高まり、胸に手を置いてから自分も参加しようと立ち上がる。前後の表情を並べ、奥で同じ活動が続く。 「血が騒ぐ」の高ぶる気持ち。血液、傷や医療的な身体図なし。
+9. 同じ公園の木をどうするかという架空の相談。左の案の人は木を残した庭の案を、右の案の人は同じ場所を明るい広場にした案を出す。論点を共有する二つの正反対の案を左右に。 共通の問題に対する対立した考えを示す。相手への暴力や、どちらかを正解扱いしない。
+10. 色紙の大きな模様を作る人を手元から。右半分は貼り終え、左半分の空白に次の一枚をいま貼っている指が大きく見える。 何かをしている最中の意味。始める寸前や完成した後の場面と区別。
+11. 架空の質屋で、約束の日を過ぎた預け物が元の持ち主へ返る棚から店の売り場側へ移ったという説明図。左に元の預け札と品、右に同じ品と無字の売り場、間に時の経過だけ。 期限切れで預かり品が戻らなくなる用法。具体的な利率、契約実務や実在店は描かない。
+12. 二人の会話のあと、別の人が同じ話を次の人に伝える。二回目の吹き出しの中に同じ話題の小さな絵を薄く点線で描き、まだ現実は見ていないことを示す。 聞いた話を確実でないものとして伝える意味。確定したニュースの放送や事実の断定なし。
+13. 無名の会社が物を作る資金を借りる場面の模式図。貸す人から会社へ硬貨の入った袋、会社から貸す人へ期限のある無字の証書。別の時点で返済の向きを控えめに示す。 国や会社が資金を借りるための証券という関係。株主になる、現物を担保に預ける、利益保証や投資勧誘は描かない。
+14. 架空の会合で、予定の資料が足りないと分かった人が、持っていた同じ内容の見本をとっさに取り出して全員が見られるように置く。周囲はその機転に気づく。 その場で機転を利かせてことを進める人のたとえ。舞台の演技、詐欺、他人を陥れる行為なし。
+15. 小さな地域の花のつぼみを見た子が、次にどの花が咲くかを、違う大きさのつぼみ二つのうち一つを選んで予想する。答えはまだ出ていない。 どうなるかを事前に見当をつける用法。山の景色、賭け、未来を確実に言い当てる表現なし。
+16. 山野の無名の斜面に自生するナシの仲間を、枝先の自然観察の視点で。枝に小さい丸い黄褐色の実が少数つき、広めの葉と小さな果梗が見える。果樹園の巨大な栽培果は置かない。 野生のナシの仲間を表す。特定の品種名・産地の断定や、他の果物、県の地図なし。
+",data/batches/fixed-20261231-normal-215/crop-evidence.json,AI生成イラスト
+124727,つい,対,対立する考えを表す命題。正・反・合の「反」に当たるもの。,normal-fixed215-word-124727.png,同じ公園の木をどうするかという架空の相談。左の案の人は木を残した庭の案を、右の案の人は同じ場所を明るい広場にした案を出す。論点を共有する二つの正反対の案を左右に。,sheets/fixed-20261231-normal-215.png,9,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の議場で、空の王座と無印の王冠が見える奥の棚。手前では公務担当者が保存された記録から業務を継続し、人物ではなく制度が続く様子を見せる。 王個人を越えて役割と権限が続く考え方。実在王室の紋章、王の肖像、軍事行為なし。
+2. 独自の無字掲示板を縦に三段、他の投稿者は毎回見出しの形が違うが、一人だけ三つの別の時点でも同じ小さい葉の印を署名位置に使う。 匿名の場でも継続する投稿名を、同じ印の位置で示す。実在サイト、サインイン画面や個人データなし。
+3. 架空の工作会の屋外。材料を運ぶ最初の場面から、雨に気づいて机を移動し、作業が室内に続くまでを、同じ青い材料箱の位置を目印に一つの絵の中で見せる。 人や場所の様子が時間とともに変わる成り行き。結末の一点だけ、天気の図鑑にしない。
+4. 過ぎた場面、これからの場面を薄く置き、中央には同じ子が今手に取っている工作材料だけを自然な色ではっきり描く。横の時系列は無地の小枠で示し、現在の枠を太く。 手元の現在時点を指す用法。物だけを指さす代名詞、実在時刻や文字は描かない。
+5. 友だち同士の架空の約束。左で一人が笑顔で席に座って参加する予定をしぐさで示すが、右では同じ席だけが空いたまま、待っていた二人があきれつつ笑う。 するつもりと言ったのに結局しない、軽いからかいの用法。犯罪や金銭被害なし。
+6. 架空の計画を話し合う机。最初は三枚の案のカードが同じ一列にあるが、協議の後で一枚を白い無地カバーに入れ、残った二枚だけを計画に含めて扱うことを小さな二場面で示す。 実物を捨てず、いったん無かったものとして数えない扱いを表す。消しゴムや廃棄だけの場面にしない。
+7. 片方の子が無地の短い橋を同じ部品で作るのを見て、もう一人の子も自分の机に同じ種類の橋を完成させ、笑顔で見せる。双方の橋は同程度の形。 自分もほかの人と同じようにできると示す。競技で勝つこと、完璧な才能の比較にしない。
+8. 友人たちの活動を見て静かにしていた子の気持ちが高まり、胸に手を置いてから自分も参加しようと立ち上がる。前後の表情を並べ、奥で同じ活動が続く。 「血が騒ぐ」の高ぶる気持ち。血液、傷や医療的な身体図なし。
+9. 同じ公園の木をどうするかという架空の相談。左の案の人は木を残した庭の案を、右の案の人は同じ場所を明るい広場にした案を出す。論点を共有する二つの正反対の案を左右に。 共通の問題に対する対立した考えを示す。相手への暴力や、どちらかを正解扱いしない。
+10. 色紙の大きな模様を作る人を手元から。右半分は貼り終え、左半分の空白に次の一枚をいま貼っている指が大きく見える。 何かをしている最中の意味。始める寸前や完成した後の場面と区別。
+11. 架空の質屋で、約束の日を過ぎた預け物が元の持ち主へ返る棚から店の売り場側へ移ったという説明図。左に元の預け札と品、右に同じ品と無字の売り場、間に時の経過だけ。 期限切れで預かり品が戻らなくなる用法。具体的な利率、契約実務や実在店は描かない。
+12. 二人の会話のあと、別の人が同じ話を次の人に伝える。二回目の吹き出しの中に同じ話題の小さな絵を薄く点線で描き、まだ現実は見ていないことを示す。 聞いた話を確実でないものとして伝える意味。確定したニュースの放送や事実の断定なし。
+13. 無名の会社が物を作る資金を借りる場面の模式図。貸す人から会社へ硬貨の入った袋、会社から貸す人へ期限のある無字の証書。別の時点で返済の向きを控えめに示す。 国や会社が資金を借りるための証券という関係。株主になる、現物を担保に預ける、利益保証や投資勧誘は描かない。
+14. 架空の会合で、予定の資料が足りないと分かった人が、持っていた同じ内容の見本をとっさに取り出して全員が見られるように置く。周囲はその機転に気づく。 その場で機転を利かせてことを進める人のたとえ。舞台の演技、詐欺、他人を陥れる行為なし。
+15. 小さな地域の花のつぼみを見た子が、次にどの花が咲くかを、違う大きさのつぼみ二つのうち一つを選んで予想する。答えはまだ出ていない。 どうなるかを事前に見当をつける用法。山の景色、賭け、未来を確実に言い当てる表現なし。
+16. 山野の無名の斜面に自生するナシの仲間を、枝先の自然観察の視点で。枝に小さい丸い黄褐色の実が少数つき、広めの葉と小さな果梗が見える。果樹園の巨大な栽培果は置かない。 野生のナシの仲間を表す。特定の品種名・産地の断定や、他の果物、県の地図なし。
+",data/batches/fixed-20261231-normal-215/crop-evidence.json,AI生成イラスト
+124939,ところ,所,何かを して いる まっさい中 や、した ばかり。,normal-fixed215-word-124939.png,色紙の大きな模様を作る人を手元から。右半分は貼り終え、左半分の空白に次の一枚をいま貼っている指が大きく見える。,sheets/fixed-20261231-normal-215.png,10,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の議場で、空の王座と無印の王冠が見える奥の棚。手前では公務担当者が保存された記録から業務を継続し、人物ではなく制度が続く様子を見せる。 王個人を越えて役割と権限が続く考え方。実在王室の紋章、王の肖像、軍事行為なし。
+2. 独自の無字掲示板を縦に三段、他の投稿者は毎回見出しの形が違うが、一人だけ三つの別の時点でも同じ小さい葉の印を署名位置に使う。 匿名の場でも継続する投稿名を、同じ印の位置で示す。実在サイト、サインイン画面や個人データなし。
+3. 架空の工作会の屋外。材料を運ぶ最初の場面から、雨に気づいて机を移動し、作業が室内に続くまでを、同じ青い材料箱の位置を目印に一つの絵の中で見せる。 人や場所の様子が時間とともに変わる成り行き。結末の一点だけ、天気の図鑑にしない。
+4. 過ぎた場面、これからの場面を薄く置き、中央には同じ子が今手に取っている工作材料だけを自然な色ではっきり描く。横の時系列は無地の小枠で示し、現在の枠を太く。 手元の現在時点を指す用法。物だけを指さす代名詞、実在時刻や文字は描かない。
+5. 友だち同士の架空の約束。左で一人が笑顔で席に座って参加する予定をしぐさで示すが、右では同じ席だけが空いたまま、待っていた二人があきれつつ笑う。 するつもりと言ったのに結局しない、軽いからかいの用法。犯罪や金銭被害なし。
+6. 架空の計画を話し合う机。最初は三枚の案のカードが同じ一列にあるが、協議の後で一枚を白い無地カバーに入れ、残った二枚だけを計画に含めて扱うことを小さな二場面で示す。 実物を捨てず、いったん無かったものとして数えない扱いを表す。消しゴムや廃棄だけの場面にしない。
+7. 片方の子が無地の短い橋を同じ部品で作るのを見て、もう一人の子も自分の机に同じ種類の橋を完成させ、笑顔で見せる。双方の橋は同程度の形。 自分もほかの人と同じようにできると示す。競技で勝つこと、完璧な才能の比較にしない。
+8. 友人たちの活動を見て静かにしていた子の気持ちが高まり、胸に手を置いてから自分も参加しようと立ち上がる。前後の表情を並べ、奥で同じ活動が続く。 「血が騒ぐ」の高ぶる気持ち。血液、傷や医療的な身体図なし。
+9. 同じ公園の木をどうするかという架空の相談。左の案の人は木を残した庭の案を、右の案の人は同じ場所を明るい広場にした案を出す。論点を共有する二つの正反対の案を左右に。 共通の問題に対する対立した考えを示す。相手への暴力や、どちらかを正解扱いしない。
+10. 色紙の大きな模様を作る人を手元から。右半分は貼り終え、左半分の空白に次の一枚をいま貼っている指が大きく見える。 何かをしている最中の意味。始める寸前や完成した後の場面と区別。
+11. 架空の質屋で、約束の日を過ぎた預け物が元の持ち主へ返る棚から店の売り場側へ移ったという説明図。左に元の預け札と品、右に同じ品と無字の売り場、間に時の経過だけ。 期限切れで預かり品が戻らなくなる用法。具体的な利率、契約実務や実在店は描かない。
+12. 二人の会話のあと、別の人が同じ話を次の人に伝える。二回目の吹き出しの中に同じ話題の小さな絵を薄く点線で描き、まだ現実は見ていないことを示す。 聞いた話を確実でないものとして伝える意味。確定したニュースの放送や事実の断定なし。
+13. 無名の会社が物を作る資金を借りる場面の模式図。貸す人から会社へ硬貨の入った袋、会社から貸す人へ期限のある無字の証書。別の時点で返済の向きを控えめに示す。 国や会社が資金を借りるための証券という関係。株主になる、現物を担保に預ける、利益保証や投資勧誘は描かない。
+14. 架空の会合で、予定の資料が足りないと分かった人が、持っていた同じ内容の見本をとっさに取り出して全員が見られるように置く。周囲はその機転に気づく。 その場で機転を利かせてことを進める人のたとえ。舞台の演技、詐欺、他人を陥れる行為なし。
+15. 小さな地域の花のつぼみを見た子が、次にどの花が咲くかを、違う大きさのつぼみ二つのうち一つを選んで予想する。答えはまだ出ていない。 どうなるかを事前に見当をつける用法。山の景色、賭け、未来を確実に言い当てる表現なし。
+16. 山野の無名の斜面に自生するナシの仲間を、枝先の自然観察の視点で。枝に小さい丸い黄褐色の実が少数つき、広めの葉と小さな果梗が見える。果樹園の巨大な栽培果は置かない。 野生のナシの仲間を表す。特定の品種名・産地の断定や、他の果物、県の地図なし。
+",data/batches/fixed-20261231-normal-215/crop-evidence.json,AI生成イラスト
+125021,ながす,流す,質屋の預かり品が期限切れで持ち主に戻らなくなるようにする。,normal-fixed215-word-125021.png,架空の質屋で、約束の日を過ぎた預け物が元の持ち主へ返る棚から店の売り場側へ移ったという説明図。左に元の預け札と品、右に同じ品と無字の売り場、間に時の経過だけ。,sheets/fixed-20261231-normal-215.png,11,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の議場で、空の王座と無印の王冠が見える奥の棚。手前では公務担当者が保存された記録から業務を継続し、人物ではなく制度が続く様子を見せる。 王個人を越えて役割と権限が続く考え方。実在王室の紋章、王の肖像、軍事行為なし。
+2. 独自の無字掲示板を縦に三段、他の投稿者は毎回見出しの形が違うが、一人だけ三つの別の時点でも同じ小さい葉の印を署名位置に使う。 匿名の場でも継続する投稿名を、同じ印の位置で示す。実在サイト、サインイン画面や個人データなし。
+3. 架空の工作会の屋外。材料を運ぶ最初の場面から、雨に気づいて机を移動し、作業が室内に続くまでを、同じ青い材料箱の位置を目印に一つの絵の中で見せる。 人や場所の様子が時間とともに変わる成り行き。結末の一点だけ、天気の図鑑にしない。
+4. 過ぎた場面、これからの場面を薄く置き、中央には同じ子が今手に取っている工作材料だけを自然な色ではっきり描く。横の時系列は無地の小枠で示し、現在の枠を太く。 手元の現在時点を指す用法。物だけを指さす代名詞、実在時刻や文字は描かない。
+5. 友だち同士の架空の約束。左で一人が笑顔で席に座って参加する予定をしぐさで示すが、右では同じ席だけが空いたまま、待っていた二人があきれつつ笑う。 するつもりと言ったのに結局しない、軽いからかいの用法。犯罪や金銭被害なし。
+6. 架空の計画を話し合う机。最初は三枚の案のカードが同じ一列にあるが、協議の後で一枚を白い無地カバーに入れ、残った二枚だけを計画に含めて扱うことを小さな二場面で示す。 実物を捨てず、いったん無かったものとして数えない扱いを表す。消しゴムや廃棄だけの場面にしない。
+7. 片方の子が無地の短い橋を同じ部品で作るのを見て、もう一人の子も自分の机に同じ種類の橋を完成させ、笑顔で見せる。双方の橋は同程度の形。 自分もほかの人と同じようにできると示す。競技で勝つこと、完璧な才能の比較にしない。
+8. 友人たちの活動を見て静かにしていた子の気持ちが高まり、胸に手を置いてから自分も参加しようと立ち上がる。前後の表情を並べ、奥で同じ活動が続く。 「血が騒ぐ」の高ぶる気持ち。血液、傷や医療的な身体図なし。
+9. 同じ公園の木をどうするかという架空の相談。左の案の人は木を残した庭の案を、右の案の人は同じ場所を明るい広場にした案を出す。論点を共有する二つの正反対の案を左右に。 共通の問題に対する対立した考えを示す。相手への暴力や、どちらかを正解扱いしない。
+10. 色紙の大きな模様を作る人を手元から。右半分は貼り終え、左半分の空白に次の一枚をいま貼っている指が大きく見える。 何かをしている最中の意味。始める寸前や完成した後の場面と区別。
+11. 架空の質屋で、約束の日を過ぎた預け物が元の持ち主へ返る棚から店の売り場側へ移ったという説明図。左に元の預け札と品、右に同じ品と無字の売り場、間に時の経過だけ。 期限切れで預かり品が戻らなくなる用法。具体的な利率、契約実務や実在店は描かない。
+12. 二人の会話のあと、別の人が同じ話を次の人に伝える。二回目の吹き出しの中に同じ話題の小さな絵を薄く点線で描き、まだ現実は見ていないことを示す。 聞いた話を確実でないものとして伝える意味。確定したニュースの放送や事実の断定なし。
+13. 無名の会社が物を作る資金を借りる場面の模式図。貸す人から会社へ硬貨の入った袋、会社から貸す人へ期限のある無字の証書。別の時点で返済の向きを控えめに示す。 国や会社が資金を借りるための証券という関係。株主になる、現物を担保に預ける、利益保証や投資勧誘は描かない。
+14. 架空の会合で、予定の資料が足りないと分かった人が、持っていた同じ内容の見本をとっさに取り出して全員が見られるように置く。周囲はその機転に気づく。 その場で機転を利かせてことを進める人のたとえ。舞台の演技、詐欺、他人を陥れる行為なし。
+15. 小さな地域の花のつぼみを見た子が、次にどの花が咲くかを、違う大きさのつぼみ二つのうち一つを選んで予想する。答えはまだ出ていない。 どうなるかを事前に見当をつける用法。山の景色、賭け、未来を確実に言い当てる表現なし。
+16. 山野の無名の斜面に自生するナシの仲間を、枝先の自然観察の視点で。枝に小さい丸い黄褐色の実が少数つき、広めの葉と小さな果梗が見える。果樹園の巨大な栽培果は置かない。 野生のナシの仲間を表す。特定の品種名・産地の断定や、他の果物、県の地図なし。
+",data/batches/fixed-20261231-normal-215/crop-evidence.json,AI生成イラスト
+125071,なんでも,何でも,人から聞いた話を、確かではないものとして伝えるときに使う言葉。,normal-fixed215-word-125071.png,二人の会話のあと、別の人が同じ話を次の人に伝える。二回目の吹き出しの中に同じ話題の小さな絵を薄く点線で描き、まだ現実は見ていないことを示す。,sheets/fixed-20261231-normal-215.png,12,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の議場で、空の王座と無印の王冠が見える奥の棚。手前では公務担当者が保存された記録から業務を継続し、人物ではなく制度が続く様子を見せる。 王個人を越えて役割と権限が続く考え方。実在王室の紋章、王の肖像、軍事行為なし。
+2. 独自の無字掲示板を縦に三段、他の投稿者は毎回見出しの形が違うが、一人だけ三つの別の時点でも同じ小さい葉の印を署名位置に使う。 匿名の場でも継続する投稿名を、同じ印の位置で示す。実在サイト、サインイン画面や個人データなし。
+3. 架空の工作会の屋外。材料を運ぶ最初の場面から、雨に気づいて机を移動し、作業が室内に続くまでを、同じ青い材料箱の位置を目印に一つの絵の中で見せる。 人や場所の様子が時間とともに変わる成り行き。結末の一点だけ、天気の図鑑にしない。
+4. 過ぎた場面、これからの場面を薄く置き、中央には同じ子が今手に取っている工作材料だけを自然な色ではっきり描く。横の時系列は無地の小枠で示し、現在の枠を太く。 手元の現在時点を指す用法。物だけを指さす代名詞、実在時刻や文字は描かない。
+5. 友だち同士の架空の約束。左で一人が笑顔で席に座って参加する予定をしぐさで示すが、右では同じ席だけが空いたまま、待っていた二人があきれつつ笑う。 するつもりと言ったのに結局しない、軽いからかいの用法。犯罪や金銭被害なし。
+6. 架空の計画を話し合う机。最初は三枚の案のカードが同じ一列にあるが、協議の後で一枚を白い無地カバーに入れ、残った二枚だけを計画に含めて扱うことを小さな二場面で示す。 実物を捨てず、いったん無かったものとして数えない扱いを表す。消しゴムや廃棄だけの場面にしない。
+7. 片方の子が無地の短い橋を同じ部品で作るのを見て、もう一人の子も自分の机に同じ種類の橋を完成させ、笑顔で見せる。双方の橋は同程度の形。 自分もほかの人と同じようにできると示す。競技で勝つこと、完璧な才能の比較にしない。
+8. 友人たちの活動を見て静かにしていた子の気持ちが高まり、胸に手を置いてから自分も参加しようと立ち上がる。前後の表情を並べ、奥で同じ活動が続く。 「血が騒ぐ」の高ぶる気持ち。血液、傷や医療的な身体図なし。
+9. 同じ公園の木をどうするかという架空の相談。左の案の人は木を残した庭の案を、右の案の人は同じ場所を明るい広場にした案を出す。論点を共有する二つの正反対の案を左右に。 共通の問題に対する対立した考えを示す。相手への暴力や、どちらかを正解扱いしない。
+10. 色紙の大きな模様を作る人を手元から。右半分は貼り終え、左半分の空白に次の一枚をいま貼っている指が大きく見える。 何かをしている最中の意味。始める寸前や完成した後の場面と区別。
+11. 架空の質屋で、約束の日を過ぎた預け物が元の持ち主へ返る棚から店の売り場側へ移ったという説明図。左に元の預け札と品、右に同じ品と無字の売り場、間に時の経過だけ。 期限切れで預かり品が戻らなくなる用法。具体的な利率、契約実務や実在店は描かない。
+12. 二人の会話のあと、別の人が同じ話を次の人に伝える。二回目の吹き出しの中に同じ話題の小さな絵を薄く点線で描き、まだ現実は見ていないことを示す。 聞いた話を確実でないものとして伝える意味。確定したニュースの放送や事実の断定なし。
+13. 無名の会社が物を作る資金を借りる場面の模式図。貸す人から会社へ硬貨の入った袋、会社から貸す人へ期限のある無字の証書。別の時点で返済の向きを控えめに示す。 国や会社が資金を借りるための証券という関係。株主になる、現物を担保に預ける、利益保証や投資勧誘は描かない。
+14. 架空の会合で、予定の資料が足りないと分かった人が、持っていた同じ内容の見本をとっさに取り出して全員が見られるように置く。周囲はその機転に気づく。 その場で機転を利かせてことを進める人のたとえ。舞台の演技、詐欺、他人を陥れる行為なし。
+15. 小さな地域の花のつぼみを見た子が、次にどの花が咲くかを、違う大きさのつぼみ二つのうち一つを選んで予想する。答えはまだ出ていない。 どうなるかを事前に見当をつける用法。山の景色、賭け、未来を確実に言い当てる表現なし。
+16. 山野の無名の斜面に自生するナシの仲間を、枝先の自然観察の視点で。枝に小さい丸い黄褐色の実が少数つき、広めの葉と小さな果梗が見える。果樹園の巨大な栽培果は置かない。 野生のナシの仲間を表す。特定の品種名・産地の断定や、他の果物、県の地図なし。
+",data/batches/fixed-20261231-normal-215/crop-evidence.json,AI生成イラスト
+125476,ぼんど,ボンド,債券のこと。国や会社などが、お金を借りるときに発行する証券。,normal-fixed215-word-125476.png,無名の会社が物を作る資金を借りる場面の模式図。貸す人から会社へ硬貨の入った袋、会社から貸す人へ期限のある無字の証書。別の時点で返済の向きを控えめに示す。,sheets/fixed-20261231-normal-215.png,13,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の議場で、空の王座と無印の王冠が見える奥の棚。手前では公務担当者が保存された記録から業務を継続し、人物ではなく制度が続く様子を見せる。 王個人を越えて役割と権限が続く考え方。実在王室の紋章、王の肖像、軍事行為なし。
+2. 独自の無字掲示板を縦に三段、他の投稿者は毎回見出しの形が違うが、一人だけ三つの別の時点でも同じ小さい葉の印を署名位置に使う。 匿名の場でも継続する投稿名を、同じ印の位置で示す。実在サイト、サインイン画面や個人データなし。
+3. 架空の工作会の屋外。材料を運ぶ最初の場面から、雨に気づいて机を移動し、作業が室内に続くまでを、同じ青い材料箱の位置を目印に一つの絵の中で見せる。 人や場所の様子が時間とともに変わる成り行き。結末の一点だけ、天気の図鑑にしない。
+4. 過ぎた場面、これからの場面を薄く置き、中央には同じ子が今手に取っている工作材料だけを自然な色ではっきり描く。横の時系列は無地の小枠で示し、現在の枠を太く。 手元の現在時点を指す用法。物だけを指さす代名詞、実在時刻や文字は描かない。
+5. 友だち同士の架空の約束。左で一人が笑顔で席に座って参加する予定をしぐさで示すが、右では同じ席だけが空いたまま、待っていた二人があきれつつ笑う。 するつもりと言ったのに結局しない、軽いからかいの用法。犯罪や金銭被害なし。
+6. 架空の計画を話し合う机。最初は三枚の案のカードが同じ一列にあるが、協議の後で一枚を白い無地カバーに入れ、残った二枚だけを計画に含めて扱うことを小さな二場面で示す。 実物を捨てず、いったん無かったものとして数えない扱いを表す。消しゴムや廃棄だけの場面にしない。
+7. 片方の子が無地の短い橋を同じ部品で作るのを見て、もう一人の子も自分の机に同じ種類の橋を完成させ、笑顔で見せる。双方の橋は同程度の形。 自分もほかの人と同じようにできると示す。競技で勝つこと、完璧な才能の比較にしない。
+8. 友人たちの活動を見て静かにしていた子の気持ちが高まり、胸に手を置いてから自分も参加しようと立ち上がる。前後の表情を並べ、奥で同じ活動が続く。 「血が騒ぐ」の高ぶる気持ち。血液、傷や医療的な身体図なし。
+9. 同じ公園の木をどうするかという架空の相談。左の案の人は木を残した庭の案を、右の案の人は同じ場所を明るい広場にした案を出す。論点を共有する二つの正反対の案を左右に。 共通の問題に対する対立した考えを示す。相手への暴力や、どちらかを正解扱いしない。
+10. 色紙の大きな模様を作る人を手元から。右半分は貼り終え、左半分の空白に次の一枚をいま貼っている指が大きく見える。 何かをしている最中の意味。始める寸前や完成した後の場面と区別。
+11. 架空の質屋で、約束の日を過ぎた預け物が元の持ち主へ返る棚から店の売り場側へ移ったという説明図。左に元の預け札と品、右に同じ品と無字の売り場、間に時の経過だけ。 期限切れで預かり品が戻らなくなる用法。具体的な利率、契約実務や実在店は描かない。
+12. 二人の会話のあと、別の人が同じ話を次の人に伝える。二回目の吹き出しの中に同じ話題の小さな絵を薄く点線で描き、まだ現実は見ていないことを示す。 聞いた話を確実でないものとして伝える意味。確定したニュースの放送や事実の断定なし。
+13. 無名の会社が物を作る資金を借りる場面の模式図。貸す人から会社へ硬貨の入った袋、会社から貸す人へ期限のある無字の証書。別の時点で返済の向きを控えめに示す。 国や会社が資金を借りるための証券という関係。株主になる、現物を担保に預ける、利益保証や投資勧誘は描かない。
+14. 架空の会合で、予定の資料が足りないと分かった人が、持っていた同じ内容の見本をとっさに取り出して全員が見られるように置く。周囲はその機転に気づく。 その場で機転を利かせてことを進める人のたとえ。舞台の演技、詐欺、他人を陥れる行為なし。
+15. 小さな地域の花のつぼみを見た子が、次にどの花が咲くかを、違う大きさのつぼみ二つのうち一つを選んで予想する。答えはまだ出ていない。 どうなるかを事前に見当をつける用法。山の景色、賭け、未来を確実に言い当てる表現なし。
+16. 山野の無名の斜面に自生するナシの仲間を、枝先の自然観察の視点で。枝に小さい丸い黄褐色の実が少数つき、広めの葉と小さな果梗が見える。果樹園の巨大な栽培果は置かない。 野生のナシの仲間を表す。特定の品種名・産地の断定や、他の果物、県の地図なし。
+",data/batches/fixed-20261231-normal-215/crop-evidence.json,AI生成イラスト
+125592,やくしゃ,役者,機転が利き、したたかに立ち回る人をたとえた言い方。,normal-fixed215-word-125592.png,架空の会合で、予定の資料が足りないと分かった人が、持っていた同じ内容の見本をとっさに取り出して全員が見られるように置く。周囲はその機転に気づく。,sheets/fixed-20261231-normal-215.png,14,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の議場で、空の王座と無印の王冠が見える奥の棚。手前では公務担当者が保存された記録から業務を継続し、人物ではなく制度が続く様子を見せる。 王個人を越えて役割と権限が続く考え方。実在王室の紋章、王の肖像、軍事行為なし。
+2. 独自の無字掲示板を縦に三段、他の投稿者は毎回見出しの形が違うが、一人だけ三つの別の時点でも同じ小さい葉の印を署名位置に使う。 匿名の場でも継続する投稿名を、同じ印の位置で示す。実在サイト、サインイン画面や個人データなし。
+3. 架空の工作会の屋外。材料を運ぶ最初の場面から、雨に気づいて机を移動し、作業が室内に続くまでを、同じ青い材料箱の位置を目印に一つの絵の中で見せる。 人や場所の様子が時間とともに変わる成り行き。結末の一点だけ、天気の図鑑にしない。
+4. 過ぎた場面、これからの場面を薄く置き、中央には同じ子が今手に取っている工作材料だけを自然な色ではっきり描く。横の時系列は無地の小枠で示し、現在の枠を太く。 手元の現在時点を指す用法。物だけを指さす代名詞、実在時刻や文字は描かない。
+5. 友だち同士の架空の約束。左で一人が笑顔で席に座って参加する予定をしぐさで示すが、右では同じ席だけが空いたまま、待っていた二人があきれつつ笑う。 するつもりと言ったのに結局しない、軽いからかいの用法。犯罪や金銭被害なし。
+6. 架空の計画を話し合う机。最初は三枚の案のカードが同じ一列にあるが、協議の後で一枚を白い無地カバーに入れ、残った二枚だけを計画に含めて扱うことを小さな二場面で示す。 実物を捨てず、いったん無かったものとして数えない扱いを表す。消しゴムや廃棄だけの場面にしない。
+7. 片方の子が無地の短い橋を同じ部品で作るのを見て、もう一人の子も自分の机に同じ種類の橋を完成させ、笑顔で見せる。双方の橋は同程度の形。 自分もほかの人と同じようにできると示す。競技で勝つこと、完璧な才能の比較にしない。
+8. 友人たちの活動を見て静かにしていた子の気持ちが高まり、胸に手を置いてから自分も参加しようと立ち上がる。前後の表情を並べ、奥で同じ活動が続く。 「血が騒ぐ」の高ぶる気持ち。血液、傷や医療的な身体図なし。
+9. 同じ公園の木をどうするかという架空の相談。左の案の人は木を残した庭の案を、右の案の人は同じ場所を明るい広場にした案を出す。論点を共有する二つの正反対の案を左右に。 共通の問題に対する対立した考えを示す。相手への暴力や、どちらかを正解扱いしない。
+10. 色紙の大きな模様を作る人を手元から。右半分は貼り終え、左半分の空白に次の一枚をいま貼っている指が大きく見える。 何かをしている最中の意味。始める寸前や完成した後の場面と区別。
+11. 架空の質屋で、約束の日を過ぎた預け物が元の持ち主へ返る棚から店の売り場側へ移ったという説明図。左に元の預け札と品、右に同じ品と無字の売り場、間に時の経過だけ。 期限切れで預かり品が戻らなくなる用法。具体的な利率、契約実務や実在店は描かない。
+12. 二人の会話のあと、別の人が同じ話を次の人に伝える。二回目の吹き出しの中に同じ話題の小さな絵を薄く点線で描き、まだ現実は見ていないことを示す。 聞いた話を確実でないものとして伝える意味。確定したニュースの放送や事実の断定なし。
+13. 無名の会社が物を作る資金を借りる場面の模式図。貸す人から会社へ硬貨の入った袋、会社から貸す人へ期限のある無字の証書。別の時点で返済の向きを控えめに示す。 国や会社が資金を借りるための証券という関係。株主になる、現物を担保に預ける、利益保証や投資勧誘は描かない。
+14. 架空の会合で、予定の資料が足りないと分かった人が、持っていた同じ内容の見本をとっさに取り出して全員が見られるように置く。周囲はその機転に気づく。 その場で機転を利かせてことを進める人のたとえ。舞台の演技、詐欺、他人を陥れる行為なし。
+15. 小さな地域の花のつぼみを見た子が、次にどの花が咲くかを、違う大きさのつぼみ二つのうち一つを選んで予想する。答えはまだ出ていない。 どうなるかを事前に見当をつける用法。山の景色、賭け、未来を確実に言い当てる表現なし。
+16. 山野の無名の斜面に自生するナシの仲間を、枝先の自然観察の視点で。枝に小さい丸い黄褐色の実が少数つき、広めの葉と小さな果梗が見える。果樹園の巨大な栽培果は置かない。 野生のナシの仲間を表す。特定の品種名・産地の断定や、他の果物、県の地図なし。
+",data/batches/fixed-20261231-normal-215/crop-evidence.json,AI生成イラスト
+125604,やま,山,どうなるかを 予そう すること。「山を かける」など。,normal-fixed215-word-125604.png,小さな地域の花のつぼみを見た子が、次にどの花が咲くかを、違う大きさのつぼみ二つのうち一つを選んで予想する。答えはまだ出ていない。,sheets/fixed-20261231-normal-215.png,15,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の議場で、空の王座と無印の王冠が見える奥の棚。手前では公務担当者が保存された記録から業務を継続し、人物ではなく制度が続く様子を見せる。 王個人を越えて役割と権限が続く考え方。実在王室の紋章、王の肖像、軍事行為なし。
+2. 独自の無字掲示板を縦に三段、他の投稿者は毎回見出しの形が違うが、一人だけ三つの別の時点でも同じ小さい葉の印を署名位置に使う。 匿名の場でも継続する投稿名を、同じ印の位置で示す。実在サイト、サインイン画面や個人データなし。
+3. 架空の工作会の屋外。材料を運ぶ最初の場面から、雨に気づいて机を移動し、作業が室内に続くまでを、同じ青い材料箱の位置を目印に一つの絵の中で見せる。 人や場所の様子が時間とともに変わる成り行き。結末の一点だけ、天気の図鑑にしない。
+4. 過ぎた場面、これからの場面を薄く置き、中央には同じ子が今手に取っている工作材料だけを自然な色ではっきり描く。横の時系列は無地の小枠で示し、現在の枠を太く。 手元の現在時点を指す用法。物だけを指さす代名詞、実在時刻や文字は描かない。
+5. 友だち同士の架空の約束。左で一人が笑顔で席に座って参加する予定をしぐさで示すが、右では同じ席だけが空いたまま、待っていた二人があきれつつ笑う。 するつもりと言ったのに結局しない、軽いからかいの用法。犯罪や金銭被害なし。
+6. 架空の計画を話し合う机。最初は三枚の案のカードが同じ一列にあるが、協議の後で一枚を白い無地カバーに入れ、残った二枚だけを計画に含めて扱うことを小さな二場面で示す。 実物を捨てず、いったん無かったものとして数えない扱いを表す。消しゴムや廃棄だけの場面にしない。
+7. 片方の子が無地の短い橋を同じ部品で作るのを見て、もう一人の子も自分の机に同じ種類の橋を完成させ、笑顔で見せる。双方の橋は同程度の形。 自分もほかの人と同じようにできると示す。競技で勝つこと、完璧な才能の比較にしない。
+8. 友人たちの活動を見て静かにしていた子の気持ちが高まり、胸に手を置いてから自分も参加しようと立ち上がる。前後の表情を並べ、奥で同じ活動が続く。 「血が騒ぐ」の高ぶる気持ち。血液、傷や医療的な身体図なし。
+9. 同じ公園の木をどうするかという架空の相談。左の案の人は木を残した庭の案を、右の案の人は同じ場所を明るい広場にした案を出す。論点を共有する二つの正反対の案を左右に。 共通の問題に対する対立した考えを示す。相手への暴力や、どちらかを正解扱いしない。
+10. 色紙の大きな模様を作る人を手元から。右半分は貼り終え、左半分の空白に次の一枚をいま貼っている指が大きく見える。 何かをしている最中の意味。始める寸前や完成した後の場面と区別。
+11. 架空の質屋で、約束の日を過ぎた預け物が元の持ち主へ返る棚から店の売り場側へ移ったという説明図。左に元の預け札と品、右に同じ品と無字の売り場、間に時の経過だけ。 期限切れで預かり品が戻らなくなる用法。具体的な利率、契約実務や実在店は描かない。
+12. 二人の会話のあと、別の人が同じ話を次の人に伝える。二回目の吹き出しの中に同じ話題の小さな絵を薄く点線で描き、まだ現実は見ていないことを示す。 聞いた話を確実でないものとして伝える意味。確定したニュースの放送や事実の断定なし。
+13. 無名の会社が物を作る資金を借りる場面の模式図。貸す人から会社へ硬貨の入った袋、会社から貸す人へ期限のある無字の証書。別の時点で返済の向きを控えめに示す。 国や会社が資金を借りるための証券という関係。株主になる、現物を担保に預ける、利益保証や投資勧誘は描かない。
+14. 架空の会合で、予定の資料が足りないと分かった人が、持っていた同じ内容の見本をとっさに取り出して全員が見られるように置く。周囲はその機転に気づく。 その場で機転を利かせてことを進める人のたとえ。舞台の演技、詐欺、他人を陥れる行為なし。
+15. 小さな地域の花のつぼみを見た子が、次にどの花が咲くかを、違う大きさのつぼみ二つのうち一つを選んで予想する。答えはまだ出ていない。 どうなるかを事前に見当をつける用法。山の景色、賭け、未来を確実に言い当てる表現なし。
+16. 山野の無名の斜面に自生するナシの仲間を、枝先の自然観察の視点で。枝に小さい丸い黄褐色の実が少数つき、広めの葉と小さな果梗が見える。果樹園の巨大な栽培果は置かない。 野生のナシの仲間を表す。特定の品種名・産地の断定や、他の果物、県の地図なし。
+",data/batches/fixed-20261231-normal-215/crop-evidence.json,AI生成イラスト
+125608,やまなし,山梨,山野に育つナシの仲間。,normal-fixed215-word-125608.png,山野の無名の斜面に自生するナシの仲間を、枝先の自然観察の視点で。枝に小さい丸い黄褐色の実が少数つき、広めの葉と小さな果梗が見える。果樹園の巨大な栽培果は置かない。,sheets/fixed-20261231-normal-215.png,16,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の議場で、空の王座と無印の王冠が見える奥の棚。手前では公務担当者が保存された記録から業務を継続し、人物ではなく制度が続く様子を見せる。 王個人を越えて役割と権限が続く考え方。実在王室の紋章、王の肖像、軍事行為なし。
+2. 独自の無字掲示板を縦に三段、他の投稿者は毎回見出しの形が違うが、一人だけ三つの別の時点でも同じ小さい葉の印を署名位置に使う。 匿名の場でも継続する投稿名を、同じ印の位置で示す。実在サイト、サインイン画面や個人データなし。
+3. 架空の工作会の屋外。材料を運ぶ最初の場面から、雨に気づいて机を移動し、作業が室内に続くまでを、同じ青い材料箱の位置を目印に一つの絵の中で見せる。 人や場所の様子が時間とともに変わる成り行き。結末の一点だけ、天気の図鑑にしない。
+4. 過ぎた場面、これからの場面を薄く置き、中央には同じ子が今手に取っている工作材料だけを自然な色ではっきり描く。横の時系列は無地の小枠で示し、現在の枠を太く。 手元の現在時点を指す用法。物だけを指さす代名詞、実在時刻や文字は描かない。
+5. 友だち同士の架空の約束。左で一人が笑顔で席に座って参加する予定をしぐさで示すが、右では同じ席だけが空いたまま、待っていた二人があきれつつ笑う。 するつもりと言ったのに結局しない、軽いからかいの用法。犯罪や金銭被害なし。
+6. 架空の計画を話し合う机。最初は三枚の案のカードが同じ一列にあるが、協議の後で一枚を白い無地カバーに入れ、残った二枚だけを計画に含めて扱うことを小さな二場面で示す。 実物を捨てず、いったん無かったものとして数えない扱いを表す。消しゴムや廃棄だけの場面にしない。
+7. 片方の子が無地の短い橋を同じ部品で作るのを見て、もう一人の子も自分の机に同じ種類の橋を完成させ、笑顔で見せる。双方の橋は同程度の形。 自分もほかの人と同じようにできると示す。競技で勝つこと、完璧な才能の比較にしない。
+8. 友人たちの活動を見て静かにしていた子の気持ちが高まり、胸に手を置いてから自分も参加しようと立ち上がる。前後の表情を並べ、奥で同じ活動が続く。 「血が騒ぐ」の高ぶる気持ち。血液、傷や医療的な身体図なし。
+9. 同じ公園の木をどうするかという架空の相談。左の案の人は木を残した庭の案を、右の案の人は同じ場所を明るい広場にした案を出す。論点を共有する二つの正反対の案を左右に。 共通の問題に対する対立した考えを示す。相手への暴力や、どちらかを正解扱いしない。
+10. 色紙の大きな模様を作る人を手元から。右半分は貼り終え、左半分の空白に次の一枚をいま貼っている指が大きく見える。 何かをしている最中の意味。始める寸前や完成した後の場面と区別。
+11. 架空の質屋で、約束の日を過ぎた預け物が元の持ち主へ返る棚から店の売り場側へ移ったという説明図。左に元の預け札と品、右に同じ品と無字の売り場、間に時の経過だけ。 期限切れで預かり品が戻らなくなる用法。具体的な利率、契約実務や実在店は描かない。
+12. 二人の会話のあと、別の人が同じ話を次の人に伝える。二回目の吹き出しの中に同じ話題の小さな絵を薄く点線で描き、まだ現実は見ていないことを示す。 聞いた話を確実でないものとして伝える意味。確定したニュースの放送や事実の断定なし。
+13. 無名の会社が物を作る資金を借りる場面の模式図。貸す人から会社へ硬貨の入った袋、会社から貸す人へ期限のある無字の証書。別の時点で返済の向きを控えめに示す。 国や会社が資金を借りるための証券という関係。株主になる、現物を担保に預ける、利益保証や投資勧誘は描かない。
+14. 架空の会合で、予定の資料が足りないと分かった人が、持っていた同じ内容の見本をとっさに取り出して全員が見られるように置く。周囲はその機転に気づく。 その場で機転を利かせてことを進める人のたとえ。舞台の演技、詐欺、他人を陥れる行為なし。
+15. 小さな地域の花のつぼみを見た子が、次にどの花が咲くかを、違う大きさのつぼみ二つのうち一つを選んで予想する。答えはまだ出ていない。 どうなるかを事前に見当をつける用法。山の景色、賭け、未来を確実に言い当てる表現なし。
+16. 山野の無名の斜面に自生するナシの仲間を、枝先の自然観察の視点で。枝に小さい丸い黄褐色の実が少数つき、広めの葉と小さな果梗が見える。果樹園の巨大な栽培果は置かない。 野生のナシの仲間を表す。特定の品種名・産地の断定や、他の果物、県の地図なし。
+",data/batches/fixed-20261231-normal-215/crop-evidence.json,AI生成イラスト

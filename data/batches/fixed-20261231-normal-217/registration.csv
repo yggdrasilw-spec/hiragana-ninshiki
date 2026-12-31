@@ -1,0 +1,616 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+85413,ふぃこしあにん,フィコシアニン,藻の青い色素。,normal-fixed217-word-85413.png,顕微鏡の模式拡大で藍藻の短い糸状細胞を左に、同じ由来の青い色素を表す無地の小さな青い色見本を右に、一方向の細線でつなぐ。細胞そのものは青緑色、色見本は青色。,sheets/fixed-20261231-normal-217.png,1,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 顕微鏡の模式拡大で藍藻の短い糸状細胞を左に、同じ由来の青い色素を表す無地の小さな青い色見本を右に、一方向の細線でつなぐ。細胞そのものは青緑色、色見本は青色。 藍藻そのものと藍藻に含まれる青い色素を区別。培養・抽出手順や実験値は描かない。
+2. 赤い海藻の枝状の小片を海中の背景に置き、その組織から引いた細い線の先に、含まれる色素を代表する均一な赤い小さな色見本を置く。 紅藻と、その中の赤い色素を別々に示す。実在の種名、抽出方法や濃度の断定なし。
+3. 長く使った携帯用の冷却材の前後を同じ机で比較する。左は冷えていて飲料に結露が生じ、右は時間が経つと中の氷が融けて全体が室温に近づき、冷やす働きがなくなる様子。 効き目が途中でなくなる例。電気のスイッチ、刃物で切ることや薬の効き方の助言にしない。
+4. 平安期の朝廷の政務の代表場面として、古い木造の広間で複数の役人が正面から巻いた文書を差し出し、中央の席の担当者がそれを順に受ける。装束と人物は控えめな概略。 朝廷の公的な政務であることが読める。特定の儀式名・人物・建物・装束の細部を確定した復元図にしない。
+5. 作業を進める木工の人たちが、道具はすべてそろっているのに、棚の木材だけ切れていて始められない。いつも使う同じ木材の端材一つを、道具より見やすく前景に置く。 この仕事を支える不可欠な材料のたとえ。食事や米穀そのものに見せない。
+6. 古い物語を聞く子の視点で、左に一人の歩んだ長い生活を小さく描き、淡い光の途切れを挟んで右に新しい命が誕生した場面を置く。主景全体は額縁のない物語風の想像図。 別の生として生まれ変わるという宗教的な考えを示す。死の直接描写や、科学的に確認された現象かのような表示なし。
+7. 丁寧に共同制作した紙の塔を別の人が粗雑に扱い、周囲の子が作品の状態を見て、眉をひそめて強く残念だと示す。壊れは軽く、傷つく人はいない。 非常に悪いという強い評価の例。高さの最低点や人物への属性攻撃を描かない。
+8. 短い物語を書く人の机。出来事の順序を示す三枚の無字の下絵、余白を残した下書き、整理された一枚の原稿を、左から右へ一続きの作業の順に並べる。 文章や詩の作り方の例。礼儀の動作、既存作品の書き写し、読めない生成文字にしない。
+9. 架空の実行委員会。長机の中央の席に座った新しい担当者に、前任から無地の進行簿が渡され、ほかの人が新担当へ報告する。椅子は他と同じ形にする。 組織で引き受ける役目や地位。家具として特別な椅子を描くことが主題ではない。
+10. 小さな架空の舞台稽古。人物が普通の会話場面を不用意に大げさな全身演技で表し、相手役と演出係が困って稽古を止める。無地の衣服と何も書いていない台本。 演技がうまくいかない役者の例。人相や体型で判断せず、野菜のダイコン・実在俳優なし。
+11. 暗い小部屋の扉。無地の照明ボタンを押すと、期待どおり同じ部屋が点灯する前後を同じ視点で。人物の手だけを目立たせ、器具の内部は描かない。 働くはずの仕組みが期待どおり働く具体例。通り抜ける動作、薬の使い方、配線作業なし。
+12. 何度か崩れた小さな紙の塔の部品を、子がひとつずつ落ち着いて並べ直す。横に座る仲間が休憩を勧めても、自分で決めた作業を再び始める。 容易に変わらない固い意志を示す。鉄製の物、強制、無理を美化する場面にしない。
+13. 架空の展示の相談。相手の配置案を聞いた人が最初にうなずき、続けて同じ案の一部を指しながら、別の配置を描いた無字の小カードを隣へ出す。 相手の意見を一度認めてから別意見を言う用法。即座の全面否定や単なる同意に見せない。
+14. 作業の次の一件を待つわずかな休憩中。人物が机の予定封筒の合間に無地の小さな本を一頁だけ読み、すぐそばに次の予定の仕事が残る。 活動の間に短いひまを見つける用法。物を盗む・隠す動作、長い休暇なし。
+15. 変化の少ない居心地のよい作業部屋で、毎日同じ簡単な箱だけを整理する人。安心して座る様子と、挑戦できる新しい材料が未使用で残る対比。 刺激や緊張の少ない環境の比喩。湯、温度、入浴を描かない。
+16. 無名の家族の思い出の写真と封を開けた書類を机に置き、亡くなった人が残した小さな木箱などを別の家族が大切に受け取る。穏やかな日常の手元だけ。 持ち主の死後に財産などが移る意味。葬儀の作法、相続手続や税の助言、財産額の断定なし。
+",data/batches/fixed-20261231-normal-217/crop-evidence.json,AI生成イラスト
+86402,ふぃこえりとりん,フィコエリトリン,紅藻の赤い色素。,normal-fixed217-word-86402.png,赤い海藻の枝状の小片を海中の背景に置き、その組織から引いた細い線の先に、含まれる色素を代表する均一な赤い小さな色見本を置く。,sheets/fixed-20261231-normal-217.png,2,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 顕微鏡の模式拡大で藍藻の短い糸状細胞を左に、同じ由来の青い色素を表す無地の小さな青い色見本を右に、一方向の細線でつなぐ。細胞そのものは青緑色、色見本は青色。 藍藻そのものと藍藻に含まれる青い色素を区別。培養・抽出手順や実験値は描かない。
+2. 赤い海藻の枝状の小片を海中の背景に置き、その組織から引いた細い線の先に、含まれる色素を代表する均一な赤い小さな色見本を置く。 紅藻と、その中の赤い色素を別々に示す。実在の種名、抽出方法や濃度の断定なし。
+3. 長く使った携帯用の冷却材の前後を同じ机で比較する。左は冷えていて飲料に結露が生じ、右は時間が経つと中の氷が融けて全体が室温に近づき、冷やす働きがなくなる様子。 効き目が途中でなくなる例。電気のスイッチ、刃物で切ることや薬の効き方の助言にしない。
+4. 平安期の朝廷の政務の代表場面として、古い木造の広間で複数の役人が正面から巻いた文書を差し出し、中央の席の担当者がそれを順に受ける。装束と人物は控えめな概略。 朝廷の公的な政務であることが読める。特定の儀式名・人物・建物・装束の細部を確定した復元図にしない。
+5. 作業を進める木工の人たちが、道具はすべてそろっているのに、棚の木材だけ切れていて始められない。いつも使う同じ木材の端材一つを、道具より見やすく前景に置く。 この仕事を支える不可欠な材料のたとえ。食事や米穀そのものに見せない。
+6. 古い物語を聞く子の視点で、左に一人の歩んだ長い生活を小さく描き、淡い光の途切れを挟んで右に新しい命が誕生した場面を置く。主景全体は額縁のない物語風の想像図。 別の生として生まれ変わるという宗教的な考えを示す。死の直接描写や、科学的に確認された現象かのような表示なし。
+7. 丁寧に共同制作した紙の塔を別の人が粗雑に扱い、周囲の子が作品の状態を見て、眉をひそめて強く残念だと示す。壊れは軽く、傷つく人はいない。 非常に悪いという強い評価の例。高さの最低点や人物への属性攻撃を描かない。
+8. 短い物語を書く人の机。出来事の順序を示す三枚の無字の下絵、余白を残した下書き、整理された一枚の原稿を、左から右へ一続きの作業の順に並べる。 文章や詩の作り方の例。礼儀の動作、既存作品の書き写し、読めない生成文字にしない。
+9. 架空の実行委員会。長机の中央の席に座った新しい担当者に、前任から無地の進行簿が渡され、ほかの人が新担当へ報告する。椅子は他と同じ形にする。 組織で引き受ける役目や地位。家具として特別な椅子を描くことが主題ではない。
+10. 小さな架空の舞台稽古。人物が普通の会話場面を不用意に大げさな全身演技で表し、相手役と演出係が困って稽古を止める。無地の衣服と何も書いていない台本。 演技がうまくいかない役者の例。人相や体型で判断せず、野菜のダイコン・実在俳優なし。
+11. 暗い小部屋の扉。無地の照明ボタンを押すと、期待どおり同じ部屋が点灯する前後を同じ視点で。人物の手だけを目立たせ、器具の内部は描かない。 働くはずの仕組みが期待どおり働く具体例。通り抜ける動作、薬の使い方、配線作業なし。
+12. 何度か崩れた小さな紙の塔の部品を、子がひとつずつ落ち着いて並べ直す。横に座る仲間が休憩を勧めても、自分で決めた作業を再び始める。 容易に変わらない固い意志を示す。鉄製の物、強制、無理を美化する場面にしない。
+13. 架空の展示の相談。相手の配置案を聞いた人が最初にうなずき、続けて同じ案の一部を指しながら、別の配置を描いた無字の小カードを隣へ出す。 相手の意見を一度認めてから別意見を言う用法。即座の全面否定や単なる同意に見せない。
+14. 作業の次の一件を待つわずかな休憩中。人物が机の予定封筒の合間に無地の小さな本を一頁だけ読み、すぐそばに次の予定の仕事が残る。 活動の間に短いひまを見つける用法。物を盗む・隠す動作、長い休暇なし。
+15. 変化の少ない居心地のよい作業部屋で、毎日同じ簡単な箱だけを整理する人。安心して座る様子と、挑戦できる新しい材料が未使用で残る対比。 刺激や緊張の少ない環境の比喩。湯、温度、入浴を描かない。
+16. 無名の家族の思い出の写真と封を開けた書類を机に置き、亡くなった人が残した小さな木箱などを別の家族が大切に受け取る。穏やかな日常の手元だけ。 持ち主の死後に財産などが移る意味。葬儀の作法、相続手続や税の助言、財産額の断定なし。
+",data/batches/fixed-20261231-normal-217/crop-evidence.json,AI生成イラスト
+123867,きれる,切れる,きき目が なくなる。「薬が 切れる」など。,normal-fixed217-word-123867.png,長く使った携帯用の冷却材の前後を同じ机で比較する。左は冷えていて飲料に結露が生じ、右は時間が経つと中の氷が融けて全体が室温に近づき、冷やす働きがなくなる様子。,sheets/fixed-20261231-normal-217.png,3,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 顕微鏡の模式拡大で藍藻の短い糸状細胞を左に、同じ由来の青い色素を表す無地の小さな青い色見本を右に、一方向の細線でつなぐ。細胞そのものは青緑色、色見本は青色。 藍藻そのものと藍藻に含まれる青い色素を区別。培養・抽出手順や実験値は描かない。
+2. 赤い海藻の枝状の小片を海中の背景に置き、その組織から引いた細い線の先に、含まれる色素を代表する均一な赤い小さな色見本を置く。 紅藻と、その中の赤い色素を別々に示す。実在の種名、抽出方法や濃度の断定なし。
+3. 長く使った携帯用の冷却材の前後を同じ机で比較する。左は冷えていて飲料に結露が生じ、右は時間が経つと中の氷が融けて全体が室温に近づき、冷やす働きがなくなる様子。 効き目が途中でなくなる例。電気のスイッチ、刃物で切ることや薬の効き方の助言にしない。
+4. 平安期の朝廷の政務の代表場面として、古い木造の広間で複数の役人が正面から巻いた文書を差し出し、中央の席の担当者がそれを順に受ける。装束と人物は控えめな概略。 朝廷の公的な政務であることが読める。特定の儀式名・人物・建物・装束の細部を確定した復元図にしない。
+5. 作業を進める木工の人たちが、道具はすべてそろっているのに、棚の木材だけ切れていて始められない。いつも使う同じ木材の端材一つを、道具より見やすく前景に置く。 この仕事を支える不可欠な材料のたとえ。食事や米穀そのものに見せない。
+6. 古い物語を聞く子の視点で、左に一人の歩んだ長い生活を小さく描き、淡い光の途切れを挟んで右に新しい命が誕生した場面を置く。主景全体は額縁のない物語風の想像図。 別の生として生まれ変わるという宗教的な考えを示す。死の直接描写や、科学的に確認された現象かのような表示なし。
+7. 丁寧に共同制作した紙の塔を別の人が粗雑に扱い、周囲の子が作品の状態を見て、眉をひそめて強く残念だと示す。壊れは軽く、傷つく人はいない。 非常に悪いという強い評価の例。高さの最低点や人物への属性攻撃を描かない。
+8. 短い物語を書く人の机。出来事の順序を示す三枚の無字の下絵、余白を残した下書き、整理された一枚の原稿を、左から右へ一続きの作業の順に並べる。 文章や詩の作り方の例。礼儀の動作、既存作品の書き写し、読めない生成文字にしない。
+9. 架空の実行委員会。長机の中央の席に座った新しい担当者に、前任から無地の進行簿が渡され、ほかの人が新担当へ報告する。椅子は他と同じ形にする。 組織で引き受ける役目や地位。家具として特別な椅子を描くことが主題ではない。
+10. 小さな架空の舞台稽古。人物が普通の会話場面を不用意に大げさな全身演技で表し、相手役と演出係が困って稽古を止める。無地の衣服と何も書いていない台本。 演技がうまくいかない役者の例。人相や体型で判断せず、野菜のダイコン・実在俳優なし。
+11. 暗い小部屋の扉。無地の照明ボタンを押すと、期待どおり同じ部屋が点灯する前後を同じ視点で。人物の手だけを目立たせ、器具の内部は描かない。 働くはずの仕組みが期待どおり働く具体例。通り抜ける動作、薬の使い方、配線作業なし。
+12. 何度か崩れた小さな紙の塔の部品を、子がひとつずつ落ち着いて並べ直す。横に座る仲間が休憩を勧めても、自分で決めた作業を再び始める。 容易に変わらない固い意志を示す。鉄製の物、強制、無理を美化する場面にしない。
+13. 架空の展示の相談。相手の配置案を聞いた人が最初にうなずき、続けて同じ案の一部を指しながら、別の配置を描いた無字の小カードを隣へ出す。 相手の意見を一度認めてから別意見を言う用法。即座の全面否定や単なる同意に見せない。
+14. 作業の次の一件を待つわずかな休憩中。人物が机の予定封筒の合間に無地の小さな本を一頁だけ読み、すぐそばに次の予定の仕事が残る。 活動の間に短いひまを見つける用法。物を盗む・隠す動作、長い休暇なし。
+15. 変化の少ない居心地のよい作業部屋で、毎日同じ簡単な箱だけを整理する人。安心して座る様子と、挑戦できる新しい材料が未使用で残る対比。 刺激や緊張の少ない環境の比喩。湯、温度、入浴を描かない。
+16. 無名の家族の思い出の写真と封を開けた書類を机に置き、亡くなった人が残した小さな木箱などを別の家族が大切に受け取る。穏やかな日常の手元だけ。 持ち主の死後に財産などが移る意味。葬儀の作法、相続手続や税の助言、財産額の断定なし。
+",data/batches/fixed-20261231-normal-217/crop-evidence.json,AI生成イラスト
+123886,くじ,公事,平安時代などに、朝廷が行った政務や儀式。,normal-fixed217-word-123886.png,平安期の朝廷の政務の代表場面として、古い木造の広間で複数の役人が正面から巻いた文書を差し出し、中央の席の担当者がそれを順に受ける。装束と人物は控えめな概略。,sheets/fixed-20261231-normal-217.png,4,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 顕微鏡の模式拡大で藍藻の短い糸状細胞を左に、同じ由来の青い色素を表す無地の小さな青い色見本を右に、一方向の細線でつなぐ。細胞そのものは青緑色、色見本は青色。 藍藻そのものと藍藻に含まれる青い色素を区別。培養・抽出手順や実験値は描かない。
+2. 赤い海藻の枝状の小片を海中の背景に置き、その組織から引いた細い線の先に、含まれる色素を代表する均一な赤い小さな色見本を置く。 紅藻と、その中の赤い色素を別々に示す。実在の種名、抽出方法や濃度の断定なし。
+3. 長く使った携帯用の冷却材の前後を同じ机で比較する。左は冷えていて飲料に結露が生じ、右は時間が経つと中の氷が融けて全体が室温に近づき、冷やす働きがなくなる様子。 効き目が途中でなくなる例。電気のスイッチ、刃物で切ることや薬の効き方の助言にしない。
+4. 平安期の朝廷の政務の代表場面として、古い木造の広間で複数の役人が正面から巻いた文書を差し出し、中央の席の担当者がそれを順に受ける。装束と人物は控えめな概略。 朝廷の公的な政務であることが読める。特定の儀式名・人物・建物・装束の細部を確定した復元図にしない。
+5. 作業を進める木工の人たちが、道具はすべてそろっているのに、棚の木材だけ切れていて始められない。いつも使う同じ木材の端材一つを、道具より見やすく前景に置く。 この仕事を支える不可欠な材料のたとえ。食事や米穀そのものに見せない。
+6. 古い物語を聞く子の視点で、左に一人の歩んだ長い生活を小さく描き、淡い光の途切れを挟んで右に新しい命が誕生した場面を置く。主景全体は額縁のない物語風の想像図。 別の生として生まれ変わるという宗教的な考えを示す。死の直接描写や、科学的に確認された現象かのような表示なし。
+7. 丁寧に共同制作した紙の塔を別の人が粗雑に扱い、周囲の子が作品の状態を見て、眉をひそめて強く残念だと示す。壊れは軽く、傷つく人はいない。 非常に悪いという強い評価の例。高さの最低点や人物への属性攻撃を描かない。
+8. 短い物語を書く人の机。出来事の順序を示す三枚の無字の下絵、余白を残した下書き、整理された一枚の原稿を、左から右へ一続きの作業の順に並べる。 文章や詩の作り方の例。礼儀の動作、既存作品の書き写し、読めない生成文字にしない。
+9. 架空の実行委員会。長机の中央の席に座った新しい担当者に、前任から無地の進行簿が渡され、ほかの人が新担当へ報告する。椅子は他と同じ形にする。 組織で引き受ける役目や地位。家具として特別な椅子を描くことが主題ではない。
+10. 小さな架空の舞台稽古。人物が普通の会話場面を不用意に大げさな全身演技で表し、相手役と演出係が困って稽古を止める。無地の衣服と何も書いていない台本。 演技がうまくいかない役者の例。人相や体型で判断せず、野菜のダイコン・実在俳優なし。
+11. 暗い小部屋の扉。無地の照明ボタンを押すと、期待どおり同じ部屋が点灯する前後を同じ視点で。人物の手だけを目立たせ、器具の内部は描かない。 働くはずの仕組みが期待どおり働く具体例。通り抜ける動作、薬の使い方、配線作業なし。
+12. 何度か崩れた小さな紙の塔の部品を、子がひとつずつ落ち着いて並べ直す。横に座る仲間が休憩を勧めても、自分で決めた作業を再び始める。 容易に変わらない固い意志を示す。鉄製の物、強制、無理を美化する場面にしない。
+13. 架空の展示の相談。相手の配置案を聞いた人が最初にうなずき、続けて同じ案の一部を指しながら、別の配置を描いた無字の小カードを隣へ出す。 相手の意見を一度認めてから別意見を言う用法。即座の全面否定や単なる同意に見せない。
+14. 作業の次の一件を待つわずかな休憩中。人物が机の予定封筒の合間に無地の小さな本を一頁だけ読み、すぐそばに次の予定の仕事が残る。 活動の間に短いひまを見つける用法。物を盗む・隠す動作、長い休暇なし。
+15. 変化の少ない居心地のよい作業部屋で、毎日同じ簡単な箱だけを整理する人。安心して座る様子と、挑戦できる新しい材料が未使用で残る対比。 刺激や緊張の少ない環境の比喩。湯、温度、入浴を描かない。
+16. 無名の家族の思い出の写真と封を開けた書類を机に置き、亡くなった人が残した小さな木箱などを別の家族が大切に受け取る。穏やかな日常の手元だけ。 持ち主の死後に財産などが移る意味。葬儀の作法、相続手続や税の助言、財産額の断定なし。
+",data/batches/fixed-20261231-normal-217/crop-evidence.json,AI生成イラスト
+124109,こめ,米,その暮らしや活動に欠かせない品を、主食の米になぞらえていう言葉。,normal-fixed217-word-124109.png,作業を進める木工の人たちが、道具はすべてそろっているのに、棚の木材だけ切れていて始められない。いつも使う同じ木材の端材一つを、道具より見やすく前景に置く。,sheets/fixed-20261231-normal-217.png,5,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 顕微鏡の模式拡大で藍藻の短い糸状細胞を左に、同じ由来の青い色素を表す無地の小さな青い色見本を右に、一方向の細線でつなぐ。細胞そのものは青緑色、色見本は青色。 藍藻そのものと藍藻に含まれる青い色素を区別。培養・抽出手順や実験値は描かない。
+2. 赤い海藻の枝状の小片を海中の背景に置き、その組織から引いた細い線の先に、含まれる色素を代表する均一な赤い小さな色見本を置く。 紅藻と、その中の赤い色素を別々に示す。実在の種名、抽出方法や濃度の断定なし。
+3. 長く使った携帯用の冷却材の前後を同じ机で比較する。左は冷えていて飲料に結露が生じ、右は時間が経つと中の氷が融けて全体が室温に近づき、冷やす働きがなくなる様子。 効き目が途中でなくなる例。電気のスイッチ、刃物で切ることや薬の効き方の助言にしない。
+4. 平安期の朝廷の政務の代表場面として、古い木造の広間で複数の役人が正面から巻いた文書を差し出し、中央の席の担当者がそれを順に受ける。装束と人物は控えめな概略。 朝廷の公的な政務であることが読める。特定の儀式名・人物・建物・装束の細部を確定した復元図にしない。
+5. 作業を進める木工の人たちが、道具はすべてそろっているのに、棚の木材だけ切れていて始められない。いつも使う同じ木材の端材一つを、道具より見やすく前景に置く。 この仕事を支える不可欠な材料のたとえ。食事や米穀そのものに見せない。
+6. 古い物語を聞く子の視点で、左に一人の歩んだ長い生活を小さく描き、淡い光の途切れを挟んで右に新しい命が誕生した場面を置く。主景全体は額縁のない物語風の想像図。 別の生として生まれ変わるという宗教的な考えを示す。死の直接描写や、科学的に確認された現象かのような表示なし。
+7. 丁寧に共同制作した紙の塔を別の人が粗雑に扱い、周囲の子が作品の状態を見て、眉をひそめて強く残念だと示す。壊れは軽く、傷つく人はいない。 非常に悪いという強い評価の例。高さの最低点や人物への属性攻撃を描かない。
+8. 短い物語を書く人の机。出来事の順序を示す三枚の無字の下絵、余白を残した下書き、整理された一枚の原稿を、左から右へ一続きの作業の順に並べる。 文章や詩の作り方の例。礼儀の動作、既存作品の書き写し、読めない生成文字にしない。
+9. 架空の実行委員会。長机の中央の席に座った新しい担当者に、前任から無地の進行簿が渡され、ほかの人が新担当へ報告する。椅子は他と同じ形にする。 組織で引き受ける役目や地位。家具として特別な椅子を描くことが主題ではない。
+10. 小さな架空の舞台稽古。人物が普通の会話場面を不用意に大げさな全身演技で表し、相手役と演出係が困って稽古を止める。無地の衣服と何も書いていない台本。 演技がうまくいかない役者の例。人相や体型で判断せず、野菜のダイコン・実在俳優なし。
+11. 暗い小部屋の扉。無地の照明ボタンを押すと、期待どおり同じ部屋が点灯する前後を同じ視点で。人物の手だけを目立たせ、器具の内部は描かない。 働くはずの仕組みが期待どおり働く具体例。通り抜ける動作、薬の使い方、配線作業なし。
+12. 何度か崩れた小さな紙の塔の部品を、子がひとつずつ落ち着いて並べ直す。横に座る仲間が休憩を勧めても、自分で決めた作業を再び始める。 容易に変わらない固い意志を示す。鉄製の物、強制、無理を美化する場面にしない。
+13. 架空の展示の相談。相手の配置案を聞いた人が最初にうなずき、続けて同じ案の一部を指しながら、別の配置を描いた無字の小カードを隣へ出す。 相手の意見を一度認めてから別意見を言う用法。即座の全面否定や単なる同意に見せない。
+14. 作業の次の一件を待つわずかな休憩中。人物が机の予定封筒の合間に無地の小さな本を一頁だけ読み、すぐそばに次の予定の仕事が残る。 活動の間に短いひまを見つける用法。物を盗む・隠す動作、長い休暇なし。
+15. 変化の少ない居心地のよい作業部屋で、毎日同じ簡単な箱だけを整理する人。安心して座る様子と、挑戦できる新しい材料が未使用で残る対比。 刺激や緊張の少ない環境の比喩。湯、温度、入浴を描かない。
+16. 無名の家族の思い出の写真と封を開けた書類を机に置き、亡くなった人が残した小さな木箱などを別の家族が大切に受け取る。穏やかな日常の手元だけ。 持ち主の死後に財産などが移る意味。葬儀の作法、相続手続や税の助言、財産額の断定なし。
+",data/batches/fixed-20261231-normal-217/crop-evidence.json,AI生成イラスト
+124154,さいせい,再生,宗教などで、死んだあとに別の生として生まれ変わること。,normal-fixed217-word-124154.png,古い物語を聞く子の視点で、左に一人の歩んだ長い生活を小さく描き、淡い光の途切れを挟んで右に新しい命が誕生した場面を置く。主景全体は額縁のない物語風の想像図。,sheets/fixed-20261231-normal-217.png,6,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 顕微鏡の模式拡大で藍藻の短い糸状細胞を左に、同じ由来の青い色素を表す無地の小さな青い色見本を右に、一方向の細線でつなぐ。細胞そのものは青緑色、色見本は青色。 藍藻そのものと藍藻に含まれる青い色素を区別。培養・抽出手順や実験値は描かない。
+2. 赤い海藻の枝状の小片を海中の背景に置き、その組織から引いた細い線の先に、含まれる色素を代表する均一な赤い小さな色見本を置く。 紅藻と、その中の赤い色素を別々に示す。実在の種名、抽出方法や濃度の断定なし。
+3. 長く使った携帯用の冷却材の前後を同じ机で比較する。左は冷えていて飲料に結露が生じ、右は時間が経つと中の氷が融けて全体が室温に近づき、冷やす働きがなくなる様子。 効き目が途中でなくなる例。電気のスイッチ、刃物で切ることや薬の効き方の助言にしない。
+4. 平安期の朝廷の政務の代表場面として、古い木造の広間で複数の役人が正面から巻いた文書を差し出し、中央の席の担当者がそれを順に受ける。装束と人物は控えめな概略。 朝廷の公的な政務であることが読める。特定の儀式名・人物・建物・装束の細部を確定した復元図にしない。
+5. 作業を進める木工の人たちが、道具はすべてそろっているのに、棚の木材だけ切れていて始められない。いつも使う同じ木材の端材一つを、道具より見やすく前景に置く。 この仕事を支える不可欠な材料のたとえ。食事や米穀そのものに見せない。
+6. 古い物語を聞く子の視点で、左に一人の歩んだ長い生活を小さく描き、淡い光の途切れを挟んで右に新しい命が誕生した場面を置く。主景全体は額縁のない物語風の想像図。 別の生として生まれ変わるという宗教的な考えを示す。死の直接描写や、科学的に確認された現象かのような表示なし。
+7. 丁寧に共同制作した紙の塔を別の人が粗雑に扱い、周囲の子が作品の状態を見て、眉をひそめて強く残念だと示す。壊れは軽く、傷つく人はいない。 非常に悪いという強い評価の例。高さの最低点や人物への属性攻撃を描かない。
+8. 短い物語を書く人の机。出来事の順序を示す三枚の無字の下絵、余白を残した下書き、整理された一枚の原稿を、左から右へ一続きの作業の順に並べる。 文章や詩の作り方の例。礼儀の動作、既存作品の書き写し、読めない生成文字にしない。
+9. 架空の実行委員会。長机の中央の席に座った新しい担当者に、前任から無地の進行簿が渡され、ほかの人が新担当へ報告する。椅子は他と同じ形にする。 組織で引き受ける役目や地位。家具として特別な椅子を描くことが主題ではない。
+10. 小さな架空の舞台稽古。人物が普通の会話場面を不用意に大げさな全身演技で表し、相手役と演出係が困って稽古を止める。無地の衣服と何も書いていない台本。 演技がうまくいかない役者の例。人相や体型で判断せず、野菜のダイコン・実在俳優なし。
+11. 暗い小部屋の扉。無地の照明ボタンを押すと、期待どおり同じ部屋が点灯する前後を同じ視点で。人物の手だけを目立たせ、器具の内部は描かない。 働くはずの仕組みが期待どおり働く具体例。通り抜ける動作、薬の使い方、配線作業なし。
+12. 何度か崩れた小さな紙の塔の部品を、子がひとつずつ落ち着いて並べ直す。横に座る仲間が休憩を勧めても、自分で決めた作業を再び始める。 容易に変わらない固い意志を示す。鉄製の物、強制、無理を美化する場面にしない。
+13. 架空の展示の相談。相手の配置案を聞いた人が最初にうなずき、続けて同じ案の一部を指しながら、別の配置を描いた無字の小カードを隣へ出す。 相手の意見を一度認めてから別意見を言う用法。即座の全面否定や単なる同意に見せない。
+14. 作業の次の一件を待つわずかな休憩中。人物が机の予定封筒の合間に無地の小さな本を一頁だけ読み、すぐそばに次の予定の仕事が残る。 活動の間に短いひまを見つける用法。物を盗む・隠す動作、長い休暇なし。
+15. 変化の少ない居心地のよい作業部屋で、毎日同じ簡単な箱だけを整理する人。安心して座る様子と、挑戦できる新しい材料が未使用で残る対比。 刺激や緊張の少ない環境の比喩。湯、温度、入浴を描かない。
+16. 無名の家族の思い出の写真と封を開けた書類を机に置き、亡くなった人が残した小さな木箱などを別の家族が大切に受け取る。穏やかな日常の手元だけ。 持ち主の死後に財産などが移る意味。葬儀の作法、相続手続や税の助言、財産額の断定なし。
+",data/batches/fixed-20261231-normal-217/crop-evidence.json,AI生成イラスト
+124157,さいてい,最低,とても悪いと思った気持ちを強く表す言い方。,normal-fixed217-word-124157.png,丁寧に共同制作した紙の塔を別の人が粗雑に扱い、周囲の子が作品の状態を見て、眉をひそめて強く残念だと示す。壊れは軽く、傷つく人はいない。,sheets/fixed-20261231-normal-217.png,7,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 顕微鏡の模式拡大で藍藻の短い糸状細胞を左に、同じ由来の青い色素を表す無地の小さな青い色見本を右に、一方向の細線でつなぐ。細胞そのものは青緑色、色見本は青色。 藍藻そのものと藍藻に含まれる青い色素を区別。培養・抽出手順や実験値は描かない。
+2. 赤い海藻の枝状の小片を海中の背景に置き、その組織から引いた細い線の先に、含まれる色素を代表する均一な赤い小さな色見本を置く。 紅藻と、その中の赤い色素を別々に示す。実在の種名、抽出方法や濃度の断定なし。
+3. 長く使った携帯用の冷却材の前後を同じ机で比較する。左は冷えていて飲料に結露が生じ、右は時間が経つと中の氷が融けて全体が室温に近づき、冷やす働きがなくなる様子。 効き目が途中でなくなる例。電気のスイッチ、刃物で切ることや薬の効き方の助言にしない。
+4. 平安期の朝廷の政務の代表場面として、古い木造の広間で複数の役人が正面から巻いた文書を差し出し、中央の席の担当者がそれを順に受ける。装束と人物は控えめな概略。 朝廷の公的な政務であることが読める。特定の儀式名・人物・建物・装束の細部を確定した復元図にしない。
+5. 作業を進める木工の人たちが、道具はすべてそろっているのに、棚の木材だけ切れていて始められない。いつも使う同じ木材の端材一つを、道具より見やすく前景に置く。 この仕事を支える不可欠な材料のたとえ。食事や米穀そのものに見せない。
+6. 古い物語を聞く子の視点で、左に一人の歩んだ長い生活を小さく描き、淡い光の途切れを挟んで右に新しい命が誕生した場面を置く。主景全体は額縁のない物語風の想像図。 別の生として生まれ変わるという宗教的な考えを示す。死の直接描写や、科学的に確認された現象かのような表示なし。
+7. 丁寧に共同制作した紙の塔を別の人が粗雑に扱い、周囲の子が作品の状態を見て、眉をひそめて強く残念だと示す。壊れは軽く、傷つく人はいない。 非常に悪いという強い評価の例。高さの最低点や人物への属性攻撃を描かない。
+8. 短い物語を書く人の机。出来事の順序を示す三枚の無字の下絵、余白を残した下書き、整理された一枚の原稿を、左から右へ一続きの作業の順に並べる。 文章や詩の作り方の例。礼儀の動作、既存作品の書き写し、読めない生成文字にしない。
+9. 架空の実行委員会。長机の中央の席に座った新しい担当者に、前任から無地の進行簿が渡され、ほかの人が新担当へ報告する。椅子は他と同じ形にする。 組織で引き受ける役目や地位。家具として特別な椅子を描くことが主題ではない。
+10. 小さな架空の舞台稽古。人物が普通の会話場面を不用意に大げさな全身演技で表し、相手役と演出係が困って稽古を止める。無地の衣服と何も書いていない台本。 演技がうまくいかない役者の例。人相や体型で判断せず、野菜のダイコン・実在俳優なし。
+11. 暗い小部屋の扉。無地の照明ボタンを押すと、期待どおり同じ部屋が点灯する前後を同じ視点で。人物の手だけを目立たせ、器具の内部は描かない。 働くはずの仕組みが期待どおり働く具体例。通り抜ける動作、薬の使い方、配線作業なし。
+12. 何度か崩れた小さな紙の塔の部品を、子がひとつずつ落ち着いて並べ直す。横に座る仲間が休憩を勧めても、自分で決めた作業を再び始める。 容易に変わらない固い意志を示す。鉄製の物、強制、無理を美化する場面にしない。
+13. 架空の展示の相談。相手の配置案を聞いた人が最初にうなずき、続けて同じ案の一部を指しながら、別の配置を描いた無字の小カードを隣へ出す。 相手の意見を一度認めてから別意見を言う用法。即座の全面否定や単なる同意に見せない。
+14. 作業の次の一件を待つわずかな休憩中。人物が机の予定封筒の合間に無地の小さな本を一頁だけ読み、すぐそばに次の予定の仕事が残る。 活動の間に短いひまを見つける用法。物を盗む・隠す動作、長い休暇なし。
+15. 変化の少ない居心地のよい作業部屋で、毎日同じ簡単な箱だけを整理する人。安心して座る様子と、挑戦できる新しい材料が未使用で残る対比。 刺激や緊張の少ない環境の比喩。湯、温度、入浴を描かない。
+16. 無名の家族の思い出の写真と封を開けた書類を机に置き、亡くなった人が残した小さな木箱などを別の家族が大切に受け取る。穏やかな日常の手元だけ。 持ち主の死後に財産などが移る意味。葬儀の作法、相続手続や税の助言、財産額の断定なし。
+",data/batches/fixed-20261231-normal-217/crop-evidence.json,AI生成イラスト
+124284,さほう,作法,文章や詩などの作り方。,normal-fixed217-word-124284.png,短い物語を書く人の机。出来事の順序を示す三枚の無字の下絵、余白を残した下書き、整理された一枚の原稿を、左から右へ一続きの作業の順に並べる。,sheets/fixed-20261231-normal-217.png,8,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 顕微鏡の模式拡大で藍藻の短い糸状細胞を左に、同じ由来の青い色素を表す無地の小さな青い色見本を右に、一方向の細線でつなぐ。細胞そのものは青緑色、色見本は青色。 藍藻そのものと藍藻に含まれる青い色素を区別。培養・抽出手順や実験値は描かない。
+2. 赤い海藻の枝状の小片を海中の背景に置き、その組織から引いた細い線の先に、含まれる色素を代表する均一な赤い小さな色見本を置く。 紅藻と、その中の赤い色素を別々に示す。実在の種名、抽出方法や濃度の断定なし。
+3. 長く使った携帯用の冷却材の前後を同じ机で比較する。左は冷えていて飲料に結露が生じ、右は時間が経つと中の氷が融けて全体が室温に近づき、冷やす働きがなくなる様子。 効き目が途中でなくなる例。電気のスイッチ、刃物で切ることや薬の効き方の助言にしない。
+4. 平安期の朝廷の政務の代表場面として、古い木造の広間で複数の役人が正面から巻いた文書を差し出し、中央の席の担当者がそれを順に受ける。装束と人物は控えめな概略。 朝廷の公的な政務であることが読める。特定の儀式名・人物・建物・装束の細部を確定した復元図にしない。
+5. 作業を進める木工の人たちが、道具はすべてそろっているのに、棚の木材だけ切れていて始められない。いつも使う同じ木材の端材一つを、道具より見やすく前景に置く。 この仕事を支える不可欠な材料のたとえ。食事や米穀そのものに見せない。
+6. 古い物語を聞く子の視点で、左に一人の歩んだ長い生活を小さく描き、淡い光の途切れを挟んで右に新しい命が誕生した場面を置く。主景全体は額縁のない物語風の想像図。 別の生として生まれ変わるという宗教的な考えを示す。死の直接描写や、科学的に確認された現象かのような表示なし。
+7. 丁寧に共同制作した紙の塔を別の人が粗雑に扱い、周囲の子が作品の状態を見て、眉をひそめて強く残念だと示す。壊れは軽く、傷つく人はいない。 非常に悪いという強い評価の例。高さの最低点や人物への属性攻撃を描かない。
+8. 短い物語を書く人の机。出来事の順序を示す三枚の無字の下絵、余白を残した下書き、整理された一枚の原稿を、左から右へ一続きの作業の順に並べる。 文章や詩の作り方の例。礼儀の動作、既存作品の書き写し、読めない生成文字にしない。
+9. 架空の実行委員会。長机の中央の席に座った新しい担当者に、前任から無地の進行簿が渡され、ほかの人が新担当へ報告する。椅子は他と同じ形にする。 組織で引き受ける役目や地位。家具として特別な椅子を描くことが主題ではない。
+10. 小さな架空の舞台稽古。人物が普通の会話場面を不用意に大げさな全身演技で表し、相手役と演出係が困って稽古を止める。無地の衣服と何も書いていない台本。 演技がうまくいかない役者の例。人相や体型で判断せず、野菜のダイコン・実在俳優なし。
+11. 暗い小部屋の扉。無地の照明ボタンを押すと、期待どおり同じ部屋が点灯する前後を同じ視点で。人物の手だけを目立たせ、器具の内部は描かない。 働くはずの仕組みが期待どおり働く具体例。通り抜ける動作、薬の使い方、配線作業なし。
+12. 何度か崩れた小さな紙の塔の部品を、子がひとつずつ落ち着いて並べ直す。横に座る仲間が休憩を勧めても、自分で決めた作業を再び始める。 容易に変わらない固い意志を示す。鉄製の物、強制、無理を美化する場面にしない。
+13. 架空の展示の相談。相手の配置案を聞いた人が最初にうなずき、続けて同じ案の一部を指しながら、別の配置を描いた無字の小カードを隣へ出す。 相手の意見を一度認めてから別意見を言う用法。即座の全面否定や単なる同意に見せない。
+14. 作業の次の一件を待つわずかな休憩中。人物が机の予定封筒の合間に無地の小さな本を一頁だけ読み、すぐそばに次の予定の仕事が残る。 活動の間に短いひまを見つける用法。物を盗む・隠す動作、長い休暇なし。
+15. 変化の少ない居心地のよい作業部屋で、毎日同じ簡単な箱だけを整理する人。安心して座る様子と、挑戦できる新しい材料が未使用で残る対比。 刺激や緊張の少ない環境の比喩。湯、温度、入浴を描かない。
+16. 無名の家族の思い出の写真と封を開けた書類を机に置き、亡くなった人が残した小さな木箱などを別の家族が大切に受け取る。穏やかな日常の手元だけ。 持ち主の死後に財産などが移る意味。葬儀の作法、相続手続や税の助言、財産額の断定なし。
+",data/batches/fixed-20261231-normal-217/crop-evidence.json,AI生成イラスト
+124462,せき,席,仕事や組織での地位や役目。「部長の席」など。,normal-fixed217-word-124462.png,架空の実行委員会。長机の中央の席に座った新しい担当者に、前任から無地の進行簿が渡され、ほかの人が新担当へ報告する。椅子は他と同じ形にする。,sheets/fixed-20261231-normal-217.png,9,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 顕微鏡の模式拡大で藍藻の短い糸状細胞を左に、同じ由来の青い色素を表す無地の小さな青い色見本を右に、一方向の細線でつなぐ。細胞そのものは青緑色、色見本は青色。 藍藻そのものと藍藻に含まれる青い色素を区別。培養・抽出手順や実験値は描かない。
+2. 赤い海藻の枝状の小片を海中の背景に置き、その組織から引いた細い線の先に、含まれる色素を代表する均一な赤い小さな色見本を置く。 紅藻と、その中の赤い色素を別々に示す。実在の種名、抽出方法や濃度の断定なし。
+3. 長く使った携帯用の冷却材の前後を同じ机で比較する。左は冷えていて飲料に結露が生じ、右は時間が経つと中の氷が融けて全体が室温に近づき、冷やす働きがなくなる様子。 効き目が途中でなくなる例。電気のスイッチ、刃物で切ることや薬の効き方の助言にしない。
+4. 平安期の朝廷の政務の代表場面として、古い木造の広間で複数の役人が正面から巻いた文書を差し出し、中央の席の担当者がそれを順に受ける。装束と人物は控えめな概略。 朝廷の公的な政務であることが読める。特定の儀式名・人物・建物・装束の細部を確定した復元図にしない。
+5. 作業を進める木工の人たちが、道具はすべてそろっているのに、棚の木材だけ切れていて始められない。いつも使う同じ木材の端材一つを、道具より見やすく前景に置く。 この仕事を支える不可欠な材料のたとえ。食事や米穀そのものに見せない。
+6. 古い物語を聞く子の視点で、左に一人の歩んだ長い生活を小さく描き、淡い光の途切れを挟んで右に新しい命が誕生した場面を置く。主景全体は額縁のない物語風の想像図。 別の生として生まれ変わるという宗教的な考えを示す。死の直接描写や、科学的に確認された現象かのような表示なし。
+7. 丁寧に共同制作した紙の塔を別の人が粗雑に扱い、周囲の子が作品の状態を見て、眉をひそめて強く残念だと示す。壊れは軽く、傷つく人はいない。 非常に悪いという強い評価の例。高さの最低点や人物への属性攻撃を描かない。
+8. 短い物語を書く人の机。出来事の順序を示す三枚の無字の下絵、余白を残した下書き、整理された一枚の原稿を、左から右へ一続きの作業の順に並べる。 文章や詩の作り方の例。礼儀の動作、既存作品の書き写し、読めない生成文字にしない。
+9. 架空の実行委員会。長机の中央の席に座った新しい担当者に、前任から無地の進行簿が渡され、ほかの人が新担当へ報告する。椅子は他と同じ形にする。 組織で引き受ける役目や地位。家具として特別な椅子を描くことが主題ではない。
+10. 小さな架空の舞台稽古。人物が普通の会話場面を不用意に大げさな全身演技で表し、相手役と演出係が困って稽古を止める。無地の衣服と何も書いていない台本。 演技がうまくいかない役者の例。人相や体型で判断せず、野菜のダイコン・実在俳優なし。
+11. 暗い小部屋の扉。無地の照明ボタンを押すと、期待どおり同じ部屋が点灯する前後を同じ視点で。人物の手だけを目立たせ、器具の内部は描かない。 働くはずの仕組みが期待どおり働く具体例。通り抜ける動作、薬の使い方、配線作業なし。
+12. 何度か崩れた小さな紙の塔の部品を、子がひとつずつ落ち着いて並べ直す。横に座る仲間が休憩を勧めても、自分で決めた作業を再び始める。 容易に変わらない固い意志を示す。鉄製の物、強制、無理を美化する場面にしない。
+13. 架空の展示の相談。相手の配置案を聞いた人が最初にうなずき、続けて同じ案の一部を指しながら、別の配置を描いた無字の小カードを隣へ出す。 相手の意見を一度認めてから別意見を言う用法。即座の全面否定や単なる同意に見せない。
+14. 作業の次の一件を待つわずかな休憩中。人物が机の予定封筒の合間に無地の小さな本を一頁だけ読み、すぐそばに次の予定の仕事が残る。 活動の間に短いひまを見つける用法。物を盗む・隠す動作、長い休暇なし。
+15. 変化の少ない居心地のよい作業部屋で、毎日同じ簡単な箱だけを整理する人。安心して座る様子と、挑戦できる新しい材料が未使用で残る対比。 刺激や緊張の少ない環境の比喩。湯、温度、入浴を描かない。
+16. 無名の家族の思い出の写真と封を開けた書類を机に置き、亡くなった人が残した小さな木箱などを別の家族が大切に受け取る。穏やかな日常の手元だけ。 持ち主の死後に財産などが移る意味。葬儀の作法、相続手続や税の助言、財産額の断定なし。
+",data/batches/fixed-20261231-normal-217/crop-evidence.json,AI生成イラスト
+124637,だいこん,ダイコン,演技が下手な役者を指す、からかいの言い方。,normal-fixed217-word-124637.png,小さな架空の舞台稽古。人物が普通の会話場面を不用意に大げさな全身演技で表し、相手役と演出係が困って稽古を止める。無地の衣服と何も書いていない台本。,sheets/fixed-20261231-normal-217.png,10,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 顕微鏡の模式拡大で藍藻の短い糸状細胞を左に、同じ由来の青い色素を表す無地の小さな青い色見本を右に、一方向の細線でつなぐ。細胞そのものは青緑色、色見本は青色。 藍藻そのものと藍藻に含まれる青い色素を区別。培養・抽出手順や実験値は描かない。
+2. 赤い海藻の枝状の小片を海中の背景に置き、その組織から引いた細い線の先に、含まれる色素を代表する均一な赤い小さな色見本を置く。 紅藻と、その中の赤い色素を別々に示す。実在の種名、抽出方法や濃度の断定なし。
+3. 長く使った携帯用の冷却材の前後を同じ机で比較する。左は冷えていて飲料に結露が生じ、右は時間が経つと中の氷が融けて全体が室温に近づき、冷やす働きがなくなる様子。 効き目が途中でなくなる例。電気のスイッチ、刃物で切ることや薬の効き方の助言にしない。
+4. 平安期の朝廷の政務の代表場面として、古い木造の広間で複数の役人が正面から巻いた文書を差し出し、中央の席の担当者がそれを順に受ける。装束と人物は控えめな概略。 朝廷の公的な政務であることが読める。特定の儀式名・人物・建物・装束の細部を確定した復元図にしない。
+5. 作業を進める木工の人たちが、道具はすべてそろっているのに、棚の木材だけ切れていて始められない。いつも使う同じ木材の端材一つを、道具より見やすく前景に置く。 この仕事を支える不可欠な材料のたとえ。食事や米穀そのものに見せない。
+6. 古い物語を聞く子の視点で、左に一人の歩んだ長い生活を小さく描き、淡い光の途切れを挟んで右に新しい命が誕生した場面を置く。主景全体は額縁のない物語風の想像図。 別の生として生まれ変わるという宗教的な考えを示す。死の直接描写や、科学的に確認された現象かのような表示なし。
+7. 丁寧に共同制作した紙の塔を別の人が粗雑に扱い、周囲の子が作品の状態を見て、眉をひそめて強く残念だと示す。壊れは軽く、傷つく人はいない。 非常に悪いという強い評価の例。高さの最低点や人物への属性攻撃を描かない。
+8. 短い物語を書く人の机。出来事の順序を示す三枚の無字の下絵、余白を残した下書き、整理された一枚の原稿を、左から右へ一続きの作業の順に並べる。 文章や詩の作り方の例。礼儀の動作、既存作品の書き写し、読めない生成文字にしない。
+9. 架空の実行委員会。長机の中央の席に座った新しい担当者に、前任から無地の進行簿が渡され、ほかの人が新担当へ報告する。椅子は他と同じ形にする。 組織で引き受ける役目や地位。家具として特別な椅子を描くことが主題ではない。
+10. 小さな架空の舞台稽古。人物が普通の会話場面を不用意に大げさな全身演技で表し、相手役と演出係が困って稽古を止める。無地の衣服と何も書いていない台本。 演技がうまくいかない役者の例。人相や体型で判断せず、野菜のダイコン・実在俳優なし。
+11. 暗い小部屋の扉。無地の照明ボタンを押すと、期待どおり同じ部屋が点灯する前後を同じ視点で。人物の手だけを目立たせ、器具の内部は描かない。 働くはずの仕組みが期待どおり働く具体例。通り抜ける動作、薬の使い方、配線作業なし。
+12. 何度か崩れた小さな紙の塔の部品を、子がひとつずつ落ち着いて並べ直す。横に座る仲間が休憩を勧めても、自分で決めた作業を再び始める。 容易に変わらない固い意志を示す。鉄製の物、強制、無理を美化する場面にしない。
+13. 架空の展示の相談。相手の配置案を聞いた人が最初にうなずき、続けて同じ案の一部を指しながら、別の配置を描いた無字の小カードを隣へ出す。 相手の意見を一度認めてから別意見を言う用法。即座の全面否定や単なる同意に見せない。
+14. 作業の次の一件を待つわずかな休憩中。人物が机の予定封筒の合間に無地の小さな本を一頁だけ読み、すぐそばに次の予定の仕事が残る。 活動の間に短いひまを見つける用法。物を盗む・隠す動作、長い休暇なし。
+15. 変化の少ない居心地のよい作業部屋で、毎日同じ簡単な箱だけを整理する人。安心して座る様子と、挑戦できる新しい材料が未使用で残る対比。 刺激や緊張の少ない環境の比喩。湯、温度、入浴を描かない。
+16. 無名の家族の思い出の写真と封を開けた書類を机に置き、亡くなった人が残した小さな木箱などを別の家族が大切に受け取る。穏やかな日常の手元だけ。 持ち主の死後に財産などが移る意味。葬儀の作法、相続手続や税の助言、財産額の断定なし。
+",data/batches/fixed-20261231-normal-217/crop-evidence.json,AI生成イラスト
+124733,つうじる,通じる,期待したとおりに働く。「薬が通じる」など。,normal-fixed217-word-124733.png,暗い小部屋の扉。無地の照明ボタンを押すと、期待どおり同じ部屋が点灯する前後を同じ視点で。人物の手だけを目立たせ、器具の内部は描かない。,sheets/fixed-20261231-normal-217.png,11,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 顕微鏡の模式拡大で藍藻の短い糸状細胞を左に、同じ由来の青い色素を表す無地の小さな青い色見本を右に、一方向の細線でつなぐ。細胞そのものは青緑色、色見本は青色。 藍藻そのものと藍藻に含まれる青い色素を区別。培養・抽出手順や実験値は描かない。
+2. 赤い海藻の枝状の小片を海中の背景に置き、その組織から引いた細い線の先に、含まれる色素を代表する均一な赤い小さな色見本を置く。 紅藻と、その中の赤い色素を別々に示す。実在の種名、抽出方法や濃度の断定なし。
+3. 長く使った携帯用の冷却材の前後を同じ机で比較する。左は冷えていて飲料に結露が生じ、右は時間が経つと中の氷が融けて全体が室温に近づき、冷やす働きがなくなる様子。 効き目が途中でなくなる例。電気のスイッチ、刃物で切ることや薬の効き方の助言にしない。
+4. 平安期の朝廷の政務の代表場面として、古い木造の広間で複数の役人が正面から巻いた文書を差し出し、中央の席の担当者がそれを順に受ける。装束と人物は控えめな概略。 朝廷の公的な政務であることが読める。特定の儀式名・人物・建物・装束の細部を確定した復元図にしない。
+5. 作業を進める木工の人たちが、道具はすべてそろっているのに、棚の木材だけ切れていて始められない。いつも使う同じ木材の端材一つを、道具より見やすく前景に置く。 この仕事を支える不可欠な材料のたとえ。食事や米穀そのものに見せない。
+6. 古い物語を聞く子の視点で、左に一人の歩んだ長い生活を小さく描き、淡い光の途切れを挟んで右に新しい命が誕生した場面を置く。主景全体は額縁のない物語風の想像図。 別の生として生まれ変わるという宗教的な考えを示す。死の直接描写や、科学的に確認された現象かのような表示なし。
+7. 丁寧に共同制作した紙の塔を別の人が粗雑に扱い、周囲の子が作品の状態を見て、眉をひそめて強く残念だと示す。壊れは軽く、傷つく人はいない。 非常に悪いという強い評価の例。高さの最低点や人物への属性攻撃を描かない。
+8. 短い物語を書く人の机。出来事の順序を示す三枚の無字の下絵、余白を残した下書き、整理された一枚の原稿を、左から右へ一続きの作業の順に並べる。 文章や詩の作り方の例。礼儀の動作、既存作品の書き写し、読めない生成文字にしない。
+9. 架空の実行委員会。長机の中央の席に座った新しい担当者に、前任から無地の進行簿が渡され、ほかの人が新担当へ報告する。椅子は他と同じ形にする。 組織で引き受ける役目や地位。家具として特別な椅子を描くことが主題ではない。
+10. 小さな架空の舞台稽古。人物が普通の会話場面を不用意に大げさな全身演技で表し、相手役と演出係が困って稽古を止める。無地の衣服と何も書いていない台本。 演技がうまくいかない役者の例。人相や体型で判断せず、野菜のダイコン・実在俳優なし。
+11. 暗い小部屋の扉。無地の照明ボタンを押すと、期待どおり同じ部屋が点灯する前後を同じ視点で。人物の手だけを目立たせ、器具の内部は描かない。 働くはずの仕組みが期待どおり働く具体例。通り抜ける動作、薬の使い方、配線作業なし。
+12. 何度か崩れた小さな紙の塔の部品を、子がひとつずつ落ち着いて並べ直す。横に座る仲間が休憩を勧めても、自分で決めた作業を再び始める。 容易に変わらない固い意志を示す。鉄製の物、強制、無理を美化する場面にしない。
+13. 架空の展示の相談。相手の配置案を聞いた人が最初にうなずき、続けて同じ案の一部を指しながら、別の配置を描いた無字の小カードを隣へ出す。 相手の意見を一度認めてから別意見を言う用法。即座の全面否定や単なる同意に見せない。
+14. 作業の次の一件を待つわずかな休憩中。人物が机の予定封筒の合間に無地の小さな本を一頁だけ読み、すぐそばに次の予定の仕事が残る。 活動の間に短いひまを見つける用法。物を盗む・隠す動作、長い休暇なし。
+15. 変化の少ない居心地のよい作業部屋で、毎日同じ簡単な箱だけを整理する人。安心して座る様子と、挑戦できる新しい材料が未使用で残る対比。 刺激や緊張の少ない環境の比喩。湯、温度、入浴を描かない。
+16. 無名の家族の思い出の写真と封を開けた書類を机に置き、亡くなった人が残した小さな木箱などを別の家族が大切に受け取る。穏やかな日常の手元だけ。 持ち主の死後に財産などが移る意味。葬儀の作法、相続手続や税の助言、財産額の断定なし。
+",data/batches/fixed-20261231-normal-217/crop-evidence.json,AI生成イラスト
+124853,てつ,鉄,かたくゆるがないもののたとえ。「鉄の意志」など。,normal-fixed217-word-124853.png,何度か崩れた小さな紙の塔の部品を、子がひとつずつ落ち着いて並べ直す。横に座る仲間が休憩を勧めても、自分で決めた作業を再び始める。,sheets/fixed-20261231-normal-217.png,12,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 顕微鏡の模式拡大で藍藻の短い糸状細胞を左に、同じ由来の青い色素を表す無地の小さな青い色見本を右に、一方向の細線でつなぐ。細胞そのものは青緑色、色見本は青色。 藍藻そのものと藍藻に含まれる青い色素を区別。培養・抽出手順や実験値は描かない。
+2. 赤い海藻の枝状の小片を海中の背景に置き、その組織から引いた細い線の先に、含まれる色素を代表する均一な赤い小さな色見本を置く。 紅藻と、その中の赤い色素を別々に示す。実在の種名、抽出方法や濃度の断定なし。
+3. 長く使った携帯用の冷却材の前後を同じ机で比較する。左は冷えていて飲料に結露が生じ、右は時間が経つと中の氷が融けて全体が室温に近づき、冷やす働きがなくなる様子。 効き目が途中でなくなる例。電気のスイッチ、刃物で切ることや薬の効き方の助言にしない。
+4. 平安期の朝廷の政務の代表場面として、古い木造の広間で複数の役人が正面から巻いた文書を差し出し、中央の席の担当者がそれを順に受ける。装束と人物は控えめな概略。 朝廷の公的な政務であることが読める。特定の儀式名・人物・建物・装束の細部を確定した復元図にしない。
+5. 作業を進める木工の人たちが、道具はすべてそろっているのに、棚の木材だけ切れていて始められない。いつも使う同じ木材の端材一つを、道具より見やすく前景に置く。 この仕事を支える不可欠な材料のたとえ。食事や米穀そのものに見せない。
+6. 古い物語を聞く子の視点で、左に一人の歩んだ長い生活を小さく描き、淡い光の途切れを挟んで右に新しい命が誕生した場面を置く。主景全体は額縁のない物語風の想像図。 別の生として生まれ変わるという宗教的な考えを示す。死の直接描写や、科学的に確認された現象かのような表示なし。
+7. 丁寧に共同制作した紙の塔を別の人が粗雑に扱い、周囲の子が作品の状態を見て、眉をひそめて強く残念だと示す。壊れは軽く、傷つく人はいない。 非常に悪いという強い評価の例。高さの最低点や人物への属性攻撃を描かない。
+8. 短い物語を書く人の机。出来事の順序を示す三枚の無字の下絵、余白を残した下書き、整理された一枚の原稿を、左から右へ一続きの作業の順に並べる。 文章や詩の作り方の例。礼儀の動作、既存作品の書き写し、読めない生成文字にしない。
+9. 架空の実行委員会。長机の中央の席に座った新しい担当者に、前任から無地の進行簿が渡され、ほかの人が新担当へ報告する。椅子は他と同じ形にする。 組織で引き受ける役目や地位。家具として特別な椅子を描くことが主題ではない。
+10. 小さな架空の舞台稽古。人物が普通の会話場面を不用意に大げさな全身演技で表し、相手役と演出係が困って稽古を止める。無地の衣服と何も書いていない台本。 演技がうまくいかない役者の例。人相や体型で判断せず、野菜のダイコン・実在俳優なし。
+11. 暗い小部屋の扉。無地の照明ボタンを押すと、期待どおり同じ部屋が点灯する前後を同じ視点で。人物の手だけを目立たせ、器具の内部は描かない。 働くはずの仕組みが期待どおり働く具体例。通り抜ける動作、薬の使い方、配線作業なし。
+12. 何度か崩れた小さな紙の塔の部品を、子がひとつずつ落ち着いて並べ直す。横に座る仲間が休憩を勧めても、自分で決めた作業を再び始める。 容易に変わらない固い意志を示す。鉄製の物、強制、無理を美化する場面にしない。
+13. 架空の展示の相談。相手の配置案を聞いた人が最初にうなずき、続けて同じ案の一部を指しながら、別の配置を描いた無字の小カードを隣へ出す。 相手の意見を一度認めてから別意見を言う用法。即座の全面否定や単なる同意に見せない。
+14. 作業の次の一件を待つわずかな休憩中。人物が机の予定封筒の合間に無地の小さな本を一頁だけ読み、すぐそばに次の予定の仕事が残る。 活動の間に短いひまを見つける用法。物を盗む・隠す動作、長い休暇なし。
+15. 変化の少ない居心地のよい作業部屋で、毎日同じ簡単な箱だけを整理する人。安心して座る様子と、挑戦できる新しい材料が未使用で残る対比。 刺激や緊張の少ない環境の比喩。湯、温度、入浴を描かない。
+16. 無名の家族の思い出の写真と封を開けた書類を机に置き、亡くなった人が残した小さな木箱などを別の家族が大切に受け取る。穏やかな日常の手元だけ。 持ち主の死後に財産などが移る意味。葬儀の作法、相続手続や税の助言、財産額の断定なし。
+",data/batches/fixed-20261231-normal-217/crop-evidence.json,AI生成イラスト
+125064,なるほど,なるほど,相手の意見を一度認めてから、別の意見を述べるときに使う言葉。,normal-fixed217-word-125064.png,架空の展示の相談。相手の配置案を聞いた人が最初にうなずき、続けて同じ案の一部を指しながら、別の配置を描いた無字の小カードを隣へ出す。,sheets/fixed-20261231-normal-217.png,13,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 顕微鏡の模式拡大で藍藻の短い糸状細胞を左に、同じ由来の青い色素を表す無地の小さな青い色見本を右に、一方向の細線でつなぐ。細胞そのものは青緑色、色見本は青色。 藍藻そのものと藍藻に含まれる青い色素を区別。培養・抽出手順や実験値は描かない。
+2. 赤い海藻の枝状の小片を海中の背景に置き、その組織から引いた細い線の先に、含まれる色素を代表する均一な赤い小さな色見本を置く。 紅藻と、その中の赤い色素を別々に示す。実在の種名、抽出方法や濃度の断定なし。
+3. 長く使った携帯用の冷却材の前後を同じ机で比較する。左は冷えていて飲料に結露が生じ、右は時間が経つと中の氷が融けて全体が室温に近づき、冷やす働きがなくなる様子。 効き目が途中でなくなる例。電気のスイッチ、刃物で切ることや薬の効き方の助言にしない。
+4. 平安期の朝廷の政務の代表場面として、古い木造の広間で複数の役人が正面から巻いた文書を差し出し、中央の席の担当者がそれを順に受ける。装束と人物は控えめな概略。 朝廷の公的な政務であることが読める。特定の儀式名・人物・建物・装束の細部を確定した復元図にしない。
+5. 作業を進める木工の人たちが、道具はすべてそろっているのに、棚の木材だけ切れていて始められない。いつも使う同じ木材の端材一つを、道具より見やすく前景に置く。 この仕事を支える不可欠な材料のたとえ。食事や米穀そのものに見せない。
+6. 古い物語を聞く子の視点で、左に一人の歩んだ長い生活を小さく描き、淡い光の途切れを挟んで右に新しい命が誕生した場面を置く。主景全体は額縁のない物語風の想像図。 別の生として生まれ変わるという宗教的な考えを示す。死の直接描写や、科学的に確認された現象かのような表示なし。
+7. 丁寧に共同制作した紙の塔を別の人が粗雑に扱い、周囲の子が作品の状態を見て、眉をひそめて強く残念だと示す。壊れは軽く、傷つく人はいない。 非常に悪いという強い評価の例。高さの最低点や人物への属性攻撃を描かない。
+8. 短い物語を書く人の机。出来事の順序を示す三枚の無字の下絵、余白を残した下書き、整理された一枚の原稿を、左から右へ一続きの作業の順に並べる。 文章や詩の作り方の例。礼儀の動作、既存作品の書き写し、読めない生成文字にしない。
+9. 架空の実行委員会。長机の中央の席に座った新しい担当者に、前任から無地の進行簿が渡され、ほかの人が新担当へ報告する。椅子は他と同じ形にする。 組織で引き受ける役目や地位。家具として特別な椅子を描くことが主題ではない。
+10. 小さな架空の舞台稽古。人物が普通の会話場面を不用意に大げさな全身演技で表し、相手役と演出係が困って稽古を止める。無地の衣服と何も書いていない台本。 演技がうまくいかない役者の例。人相や体型で判断せず、野菜のダイコン・実在俳優なし。
+11. 暗い小部屋の扉。無地の照明ボタンを押すと、期待どおり同じ部屋が点灯する前後を同じ視点で。人物の手だけを目立たせ、器具の内部は描かない。 働くはずの仕組みが期待どおり働く具体例。通り抜ける動作、薬の使い方、配線作業なし。
+12. 何度か崩れた小さな紙の塔の部品を、子がひとつずつ落ち着いて並べ直す。横に座る仲間が休憩を勧めても、自分で決めた作業を再び始める。 容易に変わらない固い意志を示す。鉄製の物、強制、無理を美化する場面にしない。
+13. 架空の展示の相談。相手の配置案を聞いた人が最初にうなずき、続けて同じ案の一部を指しながら、別の配置を描いた無字の小カードを隣へ出す。 相手の意見を一度認めてから別意見を言う用法。即座の全面否定や単なる同意に見せない。
+14. 作業の次の一件を待つわずかな休憩中。人物が机の予定封筒の合間に無地の小さな本を一頁だけ読み、すぐそばに次の予定の仕事が残る。 活動の間に短いひまを見つける用法。物を盗む・隠す動作、長い休暇なし。
+15. 変化の少ない居心地のよい作業部屋で、毎日同じ簡単な箱だけを整理する人。安心して座る様子と、挑戦できる新しい材料が未使用で残る対比。 刺激や緊張の少ない環境の比喩。湯、温度、入浴を描かない。
+16. 無名の家族の思い出の写真と封を開けた書類を机に置き、亡くなった人が残した小さな木箱などを別の家族が大切に受け取る。穏やかな日常の手元だけ。 持ち主の死後に財産などが移る意味。葬儀の作法、相続手続や税の助言、財産額の断定なし。
+",data/batches/fixed-20261231-normal-217/crop-evidence.json,AI生成イラスト
+125125,ぬすむ,盗む,わずかなひまを見つけて、何かをする。,normal-fixed217-word-125125.png,作業の次の一件を待つわずかな休憩中。人物が机の予定封筒の合間に無地の小さな本を一頁だけ読み、すぐそばに次の予定の仕事が残る。,sheets/fixed-20261231-normal-217.png,14,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 顕微鏡の模式拡大で藍藻の短い糸状細胞を左に、同じ由来の青い色素を表す無地の小さな青い色見本を右に、一方向の細線でつなぐ。細胞そのものは青緑色、色見本は青色。 藍藻そのものと藍藻に含まれる青い色素を区別。培養・抽出手順や実験値は描かない。
+2. 赤い海藻の枝状の小片を海中の背景に置き、その組織から引いた細い線の先に、含まれる色素を代表する均一な赤い小さな色見本を置く。 紅藻と、その中の赤い色素を別々に示す。実在の種名、抽出方法や濃度の断定なし。
+3. 長く使った携帯用の冷却材の前後を同じ机で比較する。左は冷えていて飲料に結露が生じ、右は時間が経つと中の氷が融けて全体が室温に近づき、冷やす働きがなくなる様子。 効き目が途中でなくなる例。電気のスイッチ、刃物で切ることや薬の効き方の助言にしない。
+4. 平安期の朝廷の政務の代表場面として、古い木造の広間で複数の役人が正面から巻いた文書を差し出し、中央の席の担当者がそれを順に受ける。装束と人物は控えめな概略。 朝廷の公的な政務であることが読める。特定の儀式名・人物・建物・装束の細部を確定した復元図にしない。
+5. 作業を進める木工の人たちが、道具はすべてそろっているのに、棚の木材だけ切れていて始められない。いつも使う同じ木材の端材一つを、道具より見やすく前景に置く。 この仕事を支える不可欠な材料のたとえ。食事や米穀そのものに見せない。
+6. 古い物語を聞く子の視点で、左に一人の歩んだ長い生活を小さく描き、淡い光の途切れを挟んで右に新しい命が誕生した場面を置く。主景全体は額縁のない物語風の想像図。 別の生として生まれ変わるという宗教的な考えを示す。死の直接描写や、科学的に確認された現象かのような表示なし。
+7. 丁寧に共同制作した紙の塔を別の人が粗雑に扱い、周囲の子が作品の状態を見て、眉をひそめて強く残念だと示す。壊れは軽く、傷つく人はいない。 非常に悪いという強い評価の例。高さの最低点や人物への属性攻撃を描かない。
+8. 短い物語を書く人の机。出来事の順序を示す三枚の無字の下絵、余白を残した下書き、整理された一枚の原稿を、左から右へ一続きの作業の順に並べる。 文章や詩の作り方の例。礼儀の動作、既存作品の書き写し、読めない生成文字にしない。
+9. 架空の実行委員会。長机の中央の席に座った新しい担当者に、前任から無地の進行簿が渡され、ほかの人が新担当へ報告する。椅子は他と同じ形にする。 組織で引き受ける役目や地位。家具として特別な椅子を描くことが主題ではない。
+10. 小さな架空の舞台稽古。人物が普通の会話場面を不用意に大げさな全身演技で表し、相手役と演出係が困って稽古を止める。無地の衣服と何も書いていない台本。 演技がうまくいかない役者の例。人相や体型で判断せず、野菜のダイコン・実在俳優なし。
+11. 暗い小部屋の扉。無地の照明ボタンを押すと、期待どおり同じ部屋が点灯する前後を同じ視点で。人物の手だけを目立たせ、器具の内部は描かない。 働くはずの仕組みが期待どおり働く具体例。通り抜ける動作、薬の使い方、配線作業なし。
+12. 何度か崩れた小さな紙の塔の部品を、子がひとつずつ落ち着いて並べ直す。横に座る仲間が休憩を勧めても、自分で決めた作業を再び始める。 容易に変わらない固い意志を示す。鉄製の物、強制、無理を美化する場面にしない。
+13. 架空の展示の相談。相手の配置案を聞いた人が最初にうなずき、続けて同じ案の一部を指しながら、別の配置を描いた無字の小カードを隣へ出す。 相手の意見を一度認めてから別意見を言う用法。即座の全面否定や単なる同意に見せない。
+14. 作業の次の一件を待つわずかな休憩中。人物が机の予定封筒の合間に無地の小さな本を一頁だけ読み、すぐそばに次の予定の仕事が残る。 活動の間に短いひまを見つける用法。物を盗む・隠す動作、長い休暇なし。
+15. 変化の少ない居心地のよい作業部屋で、毎日同じ簡単な箱だけを整理する人。安心して座る様子と、挑戦できる新しい材料が未使用で残る対比。 刺激や緊張の少ない環境の比喩。湯、温度、入浴を描かない。
+16. 無名の家族の思い出の写真と封を開けた書類を机に置き、亡くなった人が残した小さな木箱などを別の家族が大切に受け取る。穏やかな日常の手元だけ。 持ち主の死後に財産などが移る意味。葬儀の作法、相続手続や税の助言、財産額の断定なし。
+",data/batches/fixed-20261231-normal-217/crop-evidence.json,AI生成イラスト
+125129,ぬるまゆ,ぬるま湯,楽に過ごせるが、緊張や刺激が少ない環境のたとえ。,normal-fixed217-word-125129.png,変化の少ない居心地のよい作業部屋で、毎日同じ簡単な箱だけを整理する人。安心して座る様子と、挑戦できる新しい材料が未使用で残る対比。,sheets/fixed-20261231-normal-217.png,15,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 顕微鏡の模式拡大で藍藻の短い糸状細胞を左に、同じ由来の青い色素を表す無地の小さな青い色見本を右に、一方向の細線でつなぐ。細胞そのものは青緑色、色見本は青色。 藍藻そのものと藍藻に含まれる青い色素を区別。培養・抽出手順や実験値は描かない。
+2. 赤い海藻の枝状の小片を海中の背景に置き、その組織から引いた細い線の先に、含まれる色素を代表する均一な赤い小さな色見本を置く。 紅藻と、その中の赤い色素を別々に示す。実在の種名、抽出方法や濃度の断定なし。
+3. 長く使った携帯用の冷却材の前後を同じ机で比較する。左は冷えていて飲料に結露が生じ、右は時間が経つと中の氷が融けて全体が室温に近づき、冷やす働きがなくなる様子。 効き目が途中でなくなる例。電気のスイッチ、刃物で切ることや薬の効き方の助言にしない。
+4. 平安期の朝廷の政務の代表場面として、古い木造の広間で複数の役人が正面から巻いた文書を差し出し、中央の席の担当者がそれを順に受ける。装束と人物は控えめな概略。 朝廷の公的な政務であることが読める。特定の儀式名・人物・建物・装束の細部を確定した復元図にしない。
+5. 作業を進める木工の人たちが、道具はすべてそろっているのに、棚の木材だけ切れていて始められない。いつも使う同じ木材の端材一つを、道具より見やすく前景に置く。 この仕事を支える不可欠な材料のたとえ。食事や米穀そのものに見せない。
+6. 古い物語を聞く子の視点で、左に一人の歩んだ長い生活を小さく描き、淡い光の途切れを挟んで右に新しい命が誕生した場面を置く。主景全体は額縁のない物語風の想像図。 別の生として生まれ変わるという宗教的な考えを示す。死の直接描写や、科学的に確認された現象かのような表示なし。
+7. 丁寧に共同制作した紙の塔を別の人が粗雑に扱い、周囲の子が作品の状態を見て、眉をひそめて強く残念だと示す。壊れは軽く、傷つく人はいない。 非常に悪いという強い評価の例。高さの最低点や人物への属性攻撃を描かない。
+8. 短い物語を書く人の机。出来事の順序を示す三枚の無字の下絵、余白を残した下書き、整理された一枚の原稿を、左から右へ一続きの作業の順に並べる。 文章や詩の作り方の例。礼儀の動作、既存作品の書き写し、読めない生成文字にしない。
+9. 架空の実行委員会。長机の中央の席に座った新しい担当者に、前任から無地の進行簿が渡され、ほかの人が新担当へ報告する。椅子は他と同じ形にする。 組織で引き受ける役目や地位。家具として特別な椅子を描くことが主題ではない。
+10. 小さな架空の舞台稽古。人物が普通の会話場面を不用意に大げさな全身演技で表し、相手役と演出係が困って稽古を止める。無地の衣服と何も書いていない台本。 演技がうまくいかない役者の例。人相や体型で判断せず、野菜のダイコン・実在俳優なし。
+11. 暗い小部屋の扉。無地の照明ボタンを押すと、期待どおり同じ部屋が点灯する前後を同じ視点で。人物の手だけを目立たせ、器具の内部は描かない。 働くはずの仕組みが期待どおり働く具体例。通り抜ける動作、薬の使い方、配線作業なし。
+12. 何度か崩れた小さな紙の塔の部品を、子がひとつずつ落ち着いて並べ直す。横に座る仲間が休憩を勧めても、自分で決めた作業を再び始める。 容易に変わらない固い意志を示す。鉄製の物、強制、無理を美化する場面にしない。
+13. 架空の展示の相談。相手の配置案を聞いた人が最初にうなずき、続けて同じ案の一部を指しながら、別の配置を描いた無字の小カードを隣へ出す。 相手の意見を一度認めてから別意見を言う用法。即座の全面否定や単なる同意に見せない。
+14. 作業の次の一件を待つわずかな休憩中。人物が机の予定封筒の合間に無地の小さな本を一頁だけ読み、すぐそばに次の予定の仕事が残る。 活動の間に短いひまを見つける用法。物を盗む・隠す動作、長い休暇なし。
+15. 変化の少ない居心地のよい作業部屋で、毎日同じ簡単な箱だけを整理する人。安心して座る様子と、挑戦できる新しい材料が未使用で残る対比。 刺激や緊張の少ない環境の比喩。湯、温度、入浴を描かない。
+16. 無名の家族の思い出の写真と封を開けた書類を机に置き、亡くなった人が残した小さな木箱などを別の家族が大切に受け取る。穏やかな日常の手元だけ。 持ち主の死後に財産などが移る意味。葬儀の作法、相続手続や税の助言、財産額の断定なし。
+",data/batches/fixed-20261231-normal-217/crop-evidence.json,AI生成イラスト

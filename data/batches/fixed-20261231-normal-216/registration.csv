@@ -1,0 +1,616 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+125767,わりあい,割合,「その割合に」の形で、前に出た事柄から予想する程度と比べる言い方。,normal-fixed216-word-125767.png,小さな苗と、育てた日数の割に大きくなった同じ苗を比べる。左に目安と思っていた小さめの高さの薄い輪郭、右に同じ時点で実際に育った少し高い苗。,sheets/fixed-20261231-normal-216.png,1,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 小さな苗と、育てた日数の割に大きくなった同じ苗を比べる。左に目安と思っていた小さめの高さの薄い輪郭、右に同じ時点で実際に育った少し高い苗。 前提から予想した程度と実際を対比する。「割合」を百分率や単なる大小の計算にしない。
+2. 無名の校庭で、子どもたちが同じ遊びを次々にまねて楽しみ、大人は離れた場所でその様子を見守る。遊びの手振りだけを集団内で繰り返す。 ある仲間の中に広まる例。二人の物理的な隙間や時間待ちにしない。
+3. 同じ話題を三つの小さな絵で進めていたが、一人の別の話で主要な話の線から横へ伸びる短い枝が出る。元の話題を示す同じ無地の道具を主線上に保つ。 話の本筋から外れるという比喩。身体の脇の絵や本線が終わった図とは区別。
+4. 架空の共同企画で難しい役を任せる場面。相談を聞き、複数の人に仕事を分け、困った担当に落ち着いて手を貸せる人を仲間が頼る。 役割を担う力量や度量が見える。器の大小、肩書の札、性別による適性の決めつけなし。
+5. 皮膚の浅い小さな擦り傷が出血を止める様子の教育用断面。片方にわずかに流れる赤い点、もう片方にその場所でまとまって表面をふさぐ小さな赤褐色のかたまり。 血液がまとまり固まることが分かる。大量の血、傷口の接写、処置手順や診断なし。
+6. 地域の人が遠くの話題だけでなく、家の隣の道と、すぐ近くに暮らす仲間の要望を見直す風景。視点は住所が読めない架空の街の一区画の見下ろし。 身近なところや人たちという用法。足元の靴や建物の土台にしない。
+7. 新しい工作の見本を手にした子が、形はほぼ整っているが一か所の仕上げが惜しく、笑顔のまま少し首をかしげて返事を迷う。良い点と惜しい点をカメラで同じ大きさに。 完全な賛成でも酷評でもない評価。人の容姿や個性を批判する場面にしない。
+8. 共同作業で小さな間違いをした人が、自分から係に伝えて訂正を申し出る。間違って置いた無地の品と本来の位置を、指と目線で分かりやすく示す。 隠さず誠実に向き合う用法。怒鳴られる人や堅苦しい服だけで真面目を表さない。
+9. 架空の交換会。正面で、同じ種類と形の果物を一つ渡せば二つの同じ果物を受け取れる案と、一つ同士の案を左右に並べ、一人が前者へ目を向ける。 一方の取引が利益を得やすい例。特定の金融商品や将来の利益の保証なし。
+10. 一人が学校の新しい係を引き受けるように提案され、提案カードを見ながら少し体を引き、まだ受け取りたくないと手で示す。相手は距離を保つ。 気持ちとして受け入れにくい用法。物理的に押し合う力や電気抵抗に見せない。
+11. 顔見知りの店で、客が品物を自分の袋へ入れ、店主は代わりに無地の一枚の支払メモを控える。横の小さな後日の場面で同じ人が支払う。 品物の受取が先、支払が後であることが明瞭。無料配布・割引・契約条件の指示なし。
+12. 架空の工作会で他の二案を出された人が、最初の自分の無地の設計を示して説明を続け、最後に仲間がうなずいてその案を選ぶ二場面。 反対があっても当初の希望が採用される。通り道を進む用法、威圧の身ぶりなし。
+13. 架空野球の試合終盤。リードする青のチームの救援投手が、別の青い投手とマウンドを交代する左場面、同じ救援投手と捕手が試合終了後に手を合わせる右場面。表示は青が先行し続けたことを示す単純な色枠。 終盤の交代後もリードを守った投手という要素がそろう。勝ち投手や守備のアウト一つだけで表さない。
+14. 架空のゲーム画面で、基本の画面から追加の無地の衣装を一つ選び、硬貨を表す簡単な印が追加品の方へ移る。現実のアプリ画面・キャラクター・ブランドなし。 ゲーム内で追加品に代金を払う意味。買い方、具体の価格、確率や射幸性を強調しない。
+15. 同じ形の封筒が伏せて並ぶ、無料の班決め。子はどれを選んだかだけ分かり、開くまで中の色は見えず、開いた一枚の色で班が決まる。 自分の好みで結果を選べず運にまかせる比喩。硬貨や賭け、既存のガチャ機の外観なし。
+16. 同じ卓にいる一人が、気に入らないことを何度も繰り返して述べる。口元から同じ短い波線が重なり、そばの二人が少し困っている。 同じような文句が何度も続く用法。機械のガタつき、カプセル玩具、暴言の文字なし。
+",data/batches/fixed-20261231-normal-216/crop-evidence.json,AI生成イラスト
+125839,あいだ,間,ある仲間の中。「子どもの間で人気」など。,normal-fixed216-word-125839.png,無名の校庭で、子どもたちが同じ遊びを次々にまねて楽しみ、大人は離れた場所でその様子を見守る。遊びの手振りだけを集団内で繰り返す。,sheets/fixed-20261231-normal-216.png,2,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 小さな苗と、育てた日数の割に大きくなった同じ苗を比べる。左に目安と思っていた小さめの高さの薄い輪郭、右に同じ時点で実際に育った少し高い苗。 前提から予想した程度と実際を対比する。「割合」を百分率や単なる大小の計算にしない。
+2. 無名の校庭で、子どもたちが同じ遊びを次々にまねて楽しみ、大人は離れた場所でその様子を見守る。遊びの手振りだけを集団内で繰り返す。 ある仲間の中に広まる例。二人の物理的な隙間や時間待ちにしない。
+3. 同じ話題を三つの小さな絵で進めていたが、一人の別の話で主要な話の線から横へ伸びる短い枝が出る。元の話題を示す同じ無地の道具を主線上に保つ。 話の本筋から外れるという比喩。身体の脇の絵や本線が終わった図とは区別。
+4. 架空の共同企画で難しい役を任せる場面。相談を聞き、複数の人に仕事を分け、困った担当に落ち着いて手を貸せる人を仲間が頼る。 役割を担う力量や度量が見える。器の大小、肩書の札、性別による適性の決めつけなし。
+5. 皮膚の浅い小さな擦り傷が出血を止める様子の教育用断面。片方にわずかに流れる赤い点、もう片方にその場所でまとまって表面をふさぐ小さな赤褐色のかたまり。 血液がまとまり固まることが分かる。大量の血、傷口の接写、処置手順や診断なし。
+6. 地域の人が遠くの話題だけでなく、家の隣の道と、すぐ近くに暮らす仲間の要望を見直す風景。視点は住所が読めない架空の街の一区画の見下ろし。 身近なところや人たちという用法。足元の靴や建物の土台にしない。
+7. 新しい工作の見本を手にした子が、形はほぼ整っているが一か所の仕上げが惜しく、笑顔のまま少し首をかしげて返事を迷う。良い点と惜しい点をカメラで同じ大きさに。 完全な賛成でも酷評でもない評価。人の容姿や個性を批判する場面にしない。
+8. 共同作業で小さな間違いをした人が、自分から係に伝えて訂正を申し出る。間違って置いた無地の品と本来の位置を、指と目線で分かりやすく示す。 隠さず誠実に向き合う用法。怒鳴られる人や堅苦しい服だけで真面目を表さない。
+9. 架空の交換会。正面で、同じ種類と形の果物を一つ渡せば二つの同じ果物を受け取れる案と、一つ同士の案を左右に並べ、一人が前者へ目を向ける。 一方の取引が利益を得やすい例。特定の金融商品や将来の利益の保証なし。
+10. 一人が学校の新しい係を引き受けるように提案され、提案カードを見ながら少し体を引き、まだ受け取りたくないと手で示す。相手は距離を保つ。 気持ちとして受け入れにくい用法。物理的に押し合う力や電気抵抗に見せない。
+11. 顔見知りの店で、客が品物を自分の袋へ入れ、店主は代わりに無地の一枚の支払メモを控える。横の小さな後日の場面で同じ人が支払う。 品物の受取が先、支払が後であることが明瞭。無料配布・割引・契約条件の指示なし。
+12. 架空の工作会で他の二案を出された人が、最初の自分の無地の設計を示して説明を続け、最後に仲間がうなずいてその案を選ぶ二場面。 反対があっても当初の希望が採用される。通り道を進む用法、威圧の身ぶりなし。
+13. 架空野球の試合終盤。リードする青のチームの救援投手が、別の青い投手とマウンドを交代する左場面、同じ救援投手と捕手が試合終了後に手を合わせる右場面。表示は青が先行し続けたことを示す単純な色枠。 終盤の交代後もリードを守った投手という要素がそろう。勝ち投手や守備のアウト一つだけで表さない。
+14. 架空のゲーム画面で、基本の画面から追加の無地の衣装を一つ選び、硬貨を表す簡単な印が追加品の方へ移る。現実のアプリ画面・キャラクター・ブランドなし。 ゲーム内で追加品に代金を払う意味。買い方、具体の価格、確率や射幸性を強調しない。
+15. 同じ形の封筒が伏せて並ぶ、無料の班決め。子はどれを選んだかだけ分かり、開くまで中の色は見えず、開いた一枚の色で班が決まる。 自分の好みで結果を選べず運にまかせる比喩。硬貨や賭け、既存のガチャ機の外観なし。
+16. 同じ卓にいる一人が、気に入らないことを何度も繰り返して述べる。口元から同じ短い波線が重なり、そばの二人が少し困っている。 同じような文句が何度も続く用法。機械のガタつき、カプセル玩具、暴言の文字なし。
+",data/batches/fixed-20261231-normal-216/crop-evidence.json,AI生成イラスト
+125871,わき,脇,話の筋や、本当の目的から外れた方。,normal-fixed216-word-125871.png,同じ話題を三つの小さな絵で進めていたが、一人の別の話で主要な話の線から横へ伸びる短い枝が出る。元の話題を示す同じ無地の道具を主線上に保つ。,sheets/fixed-20261231-normal-216.png,3,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 小さな苗と、育てた日数の割に大きくなった同じ苗を比べる。左に目安と思っていた小さめの高さの薄い輪郭、右に同じ時点で実際に育った少し高い苗。 前提から予想した程度と実際を対比する。「割合」を百分率や単なる大小の計算にしない。
+2. 無名の校庭で、子どもたちが同じ遊びを次々にまねて楽しみ、大人は離れた場所でその様子を見守る。遊びの手振りだけを集団内で繰り返す。 ある仲間の中に広まる例。二人の物理的な隙間や時間待ちにしない。
+3. 同じ話題を三つの小さな絵で進めていたが、一人の別の話で主要な話の線から横へ伸びる短い枝が出る。元の話題を示す同じ無地の道具を主線上に保つ。 話の本筋から外れるという比喩。身体の脇の絵や本線が終わった図とは区別。
+4. 架空の共同企画で難しい役を任せる場面。相談を聞き、複数の人に仕事を分け、困った担当に落ち着いて手を貸せる人を仲間が頼る。 役割を担う力量や度量が見える。器の大小、肩書の札、性別による適性の決めつけなし。
+5. 皮膚の浅い小さな擦り傷が出血を止める様子の教育用断面。片方にわずかに流れる赤い点、もう片方にその場所でまとまって表面をふさぐ小さな赤褐色のかたまり。 血液がまとまり固まることが分かる。大量の血、傷口の接写、処置手順や診断なし。
+6. 地域の人が遠くの話題だけでなく、家の隣の道と、すぐ近くに暮らす仲間の要望を見直す風景。視点は住所が読めない架空の街の一区画の見下ろし。 身近なところや人たちという用法。足元の靴や建物の土台にしない。
+7. 新しい工作の見本を手にした子が、形はほぼ整っているが一か所の仕上げが惜しく、笑顔のまま少し首をかしげて返事を迷う。良い点と惜しい点をカメラで同じ大きさに。 完全な賛成でも酷評でもない評価。人の容姿や個性を批判する場面にしない。
+8. 共同作業で小さな間違いをした人が、自分から係に伝えて訂正を申し出る。間違って置いた無地の品と本来の位置を、指と目線で分かりやすく示す。 隠さず誠実に向き合う用法。怒鳴られる人や堅苦しい服だけで真面目を表さない。
+9. 架空の交換会。正面で、同じ種類と形の果物を一つ渡せば二つの同じ果物を受け取れる案と、一つ同士の案を左右に並べ、一人が前者へ目を向ける。 一方の取引が利益を得やすい例。特定の金融商品や将来の利益の保証なし。
+10. 一人が学校の新しい係を引き受けるように提案され、提案カードを見ながら少し体を引き、まだ受け取りたくないと手で示す。相手は距離を保つ。 気持ちとして受け入れにくい用法。物理的に押し合う力や電気抵抗に見せない。
+11. 顔見知りの店で、客が品物を自分の袋へ入れ、店主は代わりに無地の一枚の支払メモを控える。横の小さな後日の場面で同じ人が支払う。 品物の受取が先、支払が後であることが明瞭。無料配布・割引・契約条件の指示なし。
+12. 架空の工作会で他の二案を出された人が、最初の自分の無地の設計を示して説明を続け、最後に仲間がうなずいてその案を選ぶ二場面。 反対があっても当初の希望が採用される。通り道を進む用法、威圧の身ぶりなし。
+13. 架空野球の試合終盤。リードする青のチームの救援投手が、別の青い投手とマウンドを交代する左場面、同じ救援投手と捕手が試合終了後に手を合わせる右場面。表示は青が先行し続けたことを示す単純な色枠。 終盤の交代後もリードを守った投手という要素がそろう。勝ち投手や守備のアウト一つだけで表さない。
+14. 架空のゲーム画面で、基本の画面から追加の無地の衣装を一つ選び、硬貨を表す簡単な印が追加品の方へ移る。現実のアプリ画面・キャラクター・ブランドなし。 ゲーム内で追加品に代金を払う意味。買い方、具体の価格、確率や射幸性を強調しない。
+15. 同じ形の封筒が伏せて並ぶ、無料の班決め。子はどれを選んだかだけ分かり、開くまで中の色は見えず、開いた一枚の色で班が決まる。 自分の好みで結果を選べず運にまかせる比喩。硬貨や賭け、既存のガチャ機の外観なし。
+16. 同じ卓にいる一人が、気に入らないことを何度も繰り返して述べる。口元から同じ短い波線が重なり、そばの二人が少し困っている。 同じような文句が何度も続く用法。機械のガタつき、カプセル玩具、暴言の文字なし。
+",data/batches/fixed-20261231-normal-216/crop-evidence.json,AI生成イラスト
+125884,うつわ,器,ある仕事を引き受けられるだけの能力や度量。「リーダーの器」など。,normal-fixed216-word-125884.png,架空の共同企画で難しい役を任せる場面。相談を聞き、複数の人に仕事を分け、困った担当に落ち着いて手を貸せる人を仲間が頼る。,sheets/fixed-20261231-normal-216.png,4,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 小さな苗と、育てた日数の割に大きくなった同じ苗を比べる。左に目安と思っていた小さめの高さの薄い輪郭、右に同じ時点で実際に育った少し高い苗。 前提から予想した程度と実際を対比する。「割合」を百分率や単なる大小の計算にしない。
+2. 無名の校庭で、子どもたちが同じ遊びを次々にまねて楽しみ、大人は離れた場所でその様子を見守る。遊びの手振りだけを集団内で繰り返す。 ある仲間の中に広まる例。二人の物理的な隙間や時間待ちにしない。
+3. 同じ話題を三つの小さな絵で進めていたが、一人の別の話で主要な話の線から横へ伸びる短い枝が出る。元の話題を示す同じ無地の道具を主線上に保つ。 話の本筋から外れるという比喩。身体の脇の絵や本線が終わった図とは区別。
+4. 架空の共同企画で難しい役を任せる場面。相談を聞き、複数の人に仕事を分け、困った担当に落ち着いて手を貸せる人を仲間が頼る。 役割を担う力量や度量が見える。器の大小、肩書の札、性別による適性の決めつけなし。
+5. 皮膚の浅い小さな擦り傷が出血を止める様子の教育用断面。片方にわずかに流れる赤い点、もう片方にその場所でまとまって表面をふさぐ小さな赤褐色のかたまり。 血液がまとまり固まることが分かる。大量の血、傷口の接写、処置手順や診断なし。
+6. 地域の人が遠くの話題だけでなく、家の隣の道と、すぐ近くに暮らす仲間の要望を見直す風景。視点は住所が読めない架空の街の一区画の見下ろし。 身近なところや人たちという用法。足元の靴や建物の土台にしない。
+7. 新しい工作の見本を手にした子が、形はほぼ整っているが一か所の仕上げが惜しく、笑顔のまま少し首をかしげて返事を迷う。良い点と惜しい点をカメラで同じ大きさに。 完全な賛成でも酷評でもない評価。人の容姿や個性を批判する場面にしない。
+8. 共同作業で小さな間違いをした人が、自分から係に伝えて訂正を申し出る。間違って置いた無地の品と本来の位置を、指と目線で分かりやすく示す。 隠さず誠実に向き合う用法。怒鳴られる人や堅苦しい服だけで真面目を表さない。
+9. 架空の交換会。正面で、同じ種類と形の果物を一つ渡せば二つの同じ果物を受け取れる案と、一つ同士の案を左右に並べ、一人が前者へ目を向ける。 一方の取引が利益を得やすい例。特定の金融商品や将来の利益の保証なし。
+10. 一人が学校の新しい係を引き受けるように提案され、提案カードを見ながら少し体を引き、まだ受け取りたくないと手で示す。相手は距離を保つ。 気持ちとして受け入れにくい用法。物理的に押し合う力や電気抵抗に見せない。
+11. 顔見知りの店で、客が品物を自分の袋へ入れ、店主は代わりに無地の一枚の支払メモを控える。横の小さな後日の場面で同じ人が支払う。 品物の受取が先、支払が後であることが明瞭。無料配布・割引・契約条件の指示なし。
+12. 架空の工作会で他の二案を出された人が、最初の自分の無地の設計を示して説明を続け、最後に仲間がうなずいてその案を選ぶ二場面。 反対があっても当初の希望が採用される。通り道を進む用法、威圧の身ぶりなし。
+13. 架空野球の試合終盤。リードする青のチームの救援投手が、別の青い投手とマウンドを交代する左場面、同じ救援投手と捕手が試合終了後に手を合わせる右場面。表示は青が先行し続けたことを示す単純な色枠。 終盤の交代後もリードを守った投手という要素がそろう。勝ち投手や守備のアウト一つだけで表さない。
+14. 架空のゲーム画面で、基本の画面から追加の無地の衣装を一つ選び、硬貨を表す簡単な印が追加品の方へ移る。現実のアプリ画面・キャラクター・ブランドなし。 ゲーム内で追加品に代金を払う意味。買い方、具体の価格、確率や射幸性を強調しない。
+15. 同じ形の封筒が伏せて並ぶ、無料の班決め。子はどれを選んだかだけ分かり、開くまで中の色は見えず、開いた一枚の色で班が決まる。 自分の好みで結果を選べず運にまかせる比喩。硬貨や賭け、既存のガチャ機の外観なし。
+16. 同じ卓にいる一人が、気に入らないことを何度も繰り返して述べる。口元から同じ短い波線が重なり、そばの二人が少し困っている。 同じような文句が何度も続く用法。機械のガタつき、カプセル玩具、暴言の文字なし。
+",data/batches/fixed-20261231-normal-216/crop-evidence.json,AI生成イラスト
+125924,ぎょうこ,凝固,血液などが固まりを作ること。,normal-fixed216-word-125924.png,皮膚の浅い小さな擦り傷が出血を止める様子の教育用断面。片方にわずかに流れる赤い点、もう片方にその場所でまとまって表面をふさぐ小さな赤褐色のかたまり。,sheets/fixed-20261231-normal-216.png,5,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 小さな苗と、育てた日数の割に大きくなった同じ苗を比べる。左に目安と思っていた小さめの高さの薄い輪郭、右に同じ時点で実際に育った少し高い苗。 前提から予想した程度と実際を対比する。「割合」を百分率や単なる大小の計算にしない。
+2. 無名の校庭で、子どもたちが同じ遊びを次々にまねて楽しみ、大人は離れた場所でその様子を見守る。遊びの手振りだけを集団内で繰り返す。 ある仲間の中に広まる例。二人の物理的な隙間や時間待ちにしない。
+3. 同じ話題を三つの小さな絵で進めていたが、一人の別の話で主要な話の線から横へ伸びる短い枝が出る。元の話題を示す同じ無地の道具を主線上に保つ。 話の本筋から外れるという比喩。身体の脇の絵や本線が終わった図とは区別。
+4. 架空の共同企画で難しい役を任せる場面。相談を聞き、複数の人に仕事を分け、困った担当に落ち着いて手を貸せる人を仲間が頼る。 役割を担う力量や度量が見える。器の大小、肩書の札、性別による適性の決めつけなし。
+5. 皮膚の浅い小さな擦り傷が出血を止める様子の教育用断面。片方にわずかに流れる赤い点、もう片方にその場所でまとまって表面をふさぐ小さな赤褐色のかたまり。 血液がまとまり固まることが分かる。大量の血、傷口の接写、処置手順や診断なし。
+6. 地域の人が遠くの話題だけでなく、家の隣の道と、すぐ近くに暮らす仲間の要望を見直す風景。視点は住所が読めない架空の街の一区画の見下ろし。 身近なところや人たちという用法。足元の靴や建物の土台にしない。
+7. 新しい工作の見本を手にした子が、形はほぼ整っているが一か所の仕上げが惜しく、笑顔のまま少し首をかしげて返事を迷う。良い点と惜しい点をカメラで同じ大きさに。 完全な賛成でも酷評でもない評価。人の容姿や個性を批判する場面にしない。
+8. 共同作業で小さな間違いをした人が、自分から係に伝えて訂正を申し出る。間違って置いた無地の品と本来の位置を、指と目線で分かりやすく示す。 隠さず誠実に向き合う用法。怒鳴られる人や堅苦しい服だけで真面目を表さない。
+9. 架空の交換会。正面で、同じ種類と形の果物を一つ渡せば二つの同じ果物を受け取れる案と、一つ同士の案を左右に並べ、一人が前者へ目を向ける。 一方の取引が利益を得やすい例。特定の金融商品や将来の利益の保証なし。
+10. 一人が学校の新しい係を引き受けるように提案され、提案カードを見ながら少し体を引き、まだ受け取りたくないと手で示す。相手は距離を保つ。 気持ちとして受け入れにくい用法。物理的に押し合う力や電気抵抗に見せない。
+11. 顔見知りの店で、客が品物を自分の袋へ入れ、店主は代わりに無地の一枚の支払メモを控える。横の小さな後日の場面で同じ人が支払う。 品物の受取が先、支払が後であることが明瞭。無料配布・割引・契約条件の指示なし。
+12. 架空の工作会で他の二案を出された人が、最初の自分の無地の設計を示して説明を続け、最後に仲間がうなずいてその案を選ぶ二場面。 反対があっても当初の希望が採用される。通り道を進む用法、威圧の身ぶりなし。
+13. 架空野球の試合終盤。リードする青のチームの救援投手が、別の青い投手とマウンドを交代する左場面、同じ救援投手と捕手が試合終了後に手を合わせる右場面。表示は青が先行し続けたことを示す単純な色枠。 終盤の交代後もリードを守った投手という要素がそろう。勝ち投手や守備のアウト一つだけで表さない。
+14. 架空のゲーム画面で、基本の画面から追加の無地の衣装を一つ選び、硬貨を表す簡単な印が追加品の方へ移る。現実のアプリ画面・キャラクター・ブランドなし。 ゲーム内で追加品に代金を払う意味。買い方、具体の価格、確率や射幸性を強調しない。
+15. 同じ形の封筒が伏せて並ぶ、無料の班決め。子はどれを選んだかだけ分かり、開くまで中の色は見えず、開いた一枚の色で班が決まる。 自分の好みで結果を選べず運にまかせる比喩。硬貨や賭け、既存のガチャ機の外観なし。
+16. 同じ卓にいる一人が、気に入らないことを何度も繰り返して述べる。口元から同じ短い波線が重なり、そばの二人が少し困っている。 同じような文句が何度も続く用法。機械のガタつき、カプセル玩具、暴言の文字なし。
+",data/batches/fixed-20261231-normal-216/crop-evidence.json,AI生成イラスト
+125947,あしもと,足元,自分のごく身近なところや人たち。「足元を見直す」など。,normal-fixed216-word-125947.png,地域の人が遠くの話題だけでなく、家の隣の道と、すぐ近くに暮らす仲間の要望を見直す風景。視点は住所が読めない架空の街の一区画の見下ろし。,sheets/fixed-20261231-normal-216.png,6,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 小さな苗と、育てた日数の割に大きくなった同じ苗を比べる。左に目安と思っていた小さめの高さの薄い輪郭、右に同じ時点で実際に育った少し高い苗。 前提から予想した程度と実際を対比する。「割合」を百分率や単なる大小の計算にしない。
+2. 無名の校庭で、子どもたちが同じ遊びを次々にまねて楽しみ、大人は離れた場所でその様子を見守る。遊びの手振りだけを集団内で繰り返す。 ある仲間の中に広まる例。二人の物理的な隙間や時間待ちにしない。
+3. 同じ話題を三つの小さな絵で進めていたが、一人の別の話で主要な話の線から横へ伸びる短い枝が出る。元の話題を示す同じ無地の道具を主線上に保つ。 話の本筋から外れるという比喩。身体の脇の絵や本線が終わった図とは区別。
+4. 架空の共同企画で難しい役を任せる場面。相談を聞き、複数の人に仕事を分け、困った担当に落ち着いて手を貸せる人を仲間が頼る。 役割を担う力量や度量が見える。器の大小、肩書の札、性別による適性の決めつけなし。
+5. 皮膚の浅い小さな擦り傷が出血を止める様子の教育用断面。片方にわずかに流れる赤い点、もう片方にその場所でまとまって表面をふさぐ小さな赤褐色のかたまり。 血液がまとまり固まることが分かる。大量の血、傷口の接写、処置手順や診断なし。
+6. 地域の人が遠くの話題だけでなく、家の隣の道と、すぐ近くに暮らす仲間の要望を見直す風景。視点は住所が読めない架空の街の一区画の見下ろし。 身近なところや人たちという用法。足元の靴や建物の土台にしない。
+7. 新しい工作の見本を手にした子が、形はほぼ整っているが一か所の仕上げが惜しく、笑顔のまま少し首をかしげて返事を迷う。良い点と惜しい点をカメラで同じ大きさに。 完全な賛成でも酷評でもない評価。人の容姿や個性を批判する場面にしない。
+8. 共同作業で小さな間違いをした人が、自分から係に伝えて訂正を申し出る。間違って置いた無地の品と本来の位置を、指と目線で分かりやすく示す。 隠さず誠実に向き合う用法。怒鳴られる人や堅苦しい服だけで真面目を表さない。
+9. 架空の交換会。正面で、同じ種類と形の果物を一つ渡せば二つの同じ果物を受け取れる案と、一つ同士の案を左右に並べ、一人が前者へ目を向ける。 一方の取引が利益を得やすい例。特定の金融商品や将来の利益の保証なし。
+10. 一人が学校の新しい係を引き受けるように提案され、提案カードを見ながら少し体を引き、まだ受け取りたくないと手で示す。相手は距離を保つ。 気持ちとして受け入れにくい用法。物理的に押し合う力や電気抵抗に見せない。
+11. 顔見知りの店で、客が品物を自分の袋へ入れ、店主は代わりに無地の一枚の支払メモを控える。横の小さな後日の場面で同じ人が支払う。 品物の受取が先、支払が後であることが明瞭。無料配布・割引・契約条件の指示なし。
+12. 架空の工作会で他の二案を出された人が、最初の自分の無地の設計を示して説明を続け、最後に仲間がうなずいてその案を選ぶ二場面。 反対があっても当初の希望が採用される。通り道を進む用法、威圧の身ぶりなし。
+13. 架空野球の試合終盤。リードする青のチームの救援投手が、別の青い投手とマウンドを交代する左場面、同じ救援投手と捕手が試合終了後に手を合わせる右場面。表示は青が先行し続けたことを示す単純な色枠。 終盤の交代後もリードを守った投手という要素がそろう。勝ち投手や守備のアウト一つだけで表さない。
+14. 架空のゲーム画面で、基本の画面から追加の無地の衣装を一つ選び、硬貨を表す簡単な印が追加品の方へ移る。現実のアプリ画面・キャラクター・ブランドなし。 ゲーム内で追加品に代金を払う意味。買い方、具体の価格、確率や射幸性を強調しない。
+15. 同じ形の封筒が伏せて並ぶ、無料の班決め。子はどれを選んだかだけ分かり、開くまで中の色は見えず、開いた一枚の色で班が決まる。 自分の好みで結果を選べず運にまかせる比喩。硬貨や賭け、既存のガチャ機の外観なし。
+16. 同じ卓にいる一人が、気に入らないことを何度も繰り返して述べる。口元から同じ短い波線が重なり、そばの二人が少し困っている。 同じような文句が何度も続く用法。機械のガタつき、カプセル玩具、暴言の文字なし。
+",data/batches/fixed-20261231-normal-216/crop-evidence.json,AI生成イラスト
+126176,びみょう,微妙,よいと言うには少し物足りないという、話しことばの言い方。,normal-fixed216-word-126176.png,新しい工作の見本を手にした子が、形はほぼ整っているが一か所の仕上げが惜しく、笑顔のまま少し首をかしげて返事を迷う。良い点と惜しい点をカメラで同じ大きさに。,sheets/fixed-20261231-normal-216.png,7,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 小さな苗と、育てた日数の割に大きくなった同じ苗を比べる。左に目安と思っていた小さめの高さの薄い輪郭、右に同じ時点で実際に育った少し高い苗。 前提から予想した程度と実際を対比する。「割合」を百分率や単なる大小の計算にしない。
+2. 無名の校庭で、子どもたちが同じ遊びを次々にまねて楽しみ、大人は離れた場所でその様子を見守る。遊びの手振りだけを集団内で繰り返す。 ある仲間の中に広まる例。二人の物理的な隙間や時間待ちにしない。
+3. 同じ話題を三つの小さな絵で進めていたが、一人の別の話で主要な話の線から横へ伸びる短い枝が出る。元の話題を示す同じ無地の道具を主線上に保つ。 話の本筋から外れるという比喩。身体の脇の絵や本線が終わった図とは区別。
+4. 架空の共同企画で難しい役を任せる場面。相談を聞き、複数の人に仕事を分け、困った担当に落ち着いて手を貸せる人を仲間が頼る。 役割を担う力量や度量が見える。器の大小、肩書の札、性別による適性の決めつけなし。
+5. 皮膚の浅い小さな擦り傷が出血を止める様子の教育用断面。片方にわずかに流れる赤い点、もう片方にその場所でまとまって表面をふさぐ小さな赤褐色のかたまり。 血液がまとまり固まることが分かる。大量の血、傷口の接写、処置手順や診断なし。
+6. 地域の人が遠くの話題だけでなく、家の隣の道と、すぐ近くに暮らす仲間の要望を見直す風景。視点は住所が読めない架空の街の一区画の見下ろし。 身近なところや人たちという用法。足元の靴や建物の土台にしない。
+7. 新しい工作の見本を手にした子が、形はほぼ整っているが一か所の仕上げが惜しく、笑顔のまま少し首をかしげて返事を迷う。良い点と惜しい点をカメラで同じ大きさに。 完全な賛成でも酷評でもない評価。人の容姿や個性を批判する場面にしない。
+8. 共同作業で小さな間違いをした人が、自分から係に伝えて訂正を申し出る。間違って置いた無地の品と本来の位置を、指と目線で分かりやすく示す。 隠さず誠実に向き合う用法。怒鳴られる人や堅苦しい服だけで真面目を表さない。
+9. 架空の交換会。正面で、同じ種類と形の果物を一つ渡せば二つの同じ果物を受け取れる案と、一つ同士の案を左右に並べ、一人が前者へ目を向ける。 一方の取引が利益を得やすい例。特定の金融商品や将来の利益の保証なし。
+10. 一人が学校の新しい係を引き受けるように提案され、提案カードを見ながら少し体を引き、まだ受け取りたくないと手で示す。相手は距離を保つ。 気持ちとして受け入れにくい用法。物理的に押し合う力や電気抵抗に見せない。
+11. 顔見知りの店で、客が品物を自分の袋へ入れ、店主は代わりに無地の一枚の支払メモを控える。横の小さな後日の場面で同じ人が支払う。 品物の受取が先、支払が後であることが明瞭。無料配布・割引・契約条件の指示なし。
+12. 架空の工作会で他の二案を出された人が、最初の自分の無地の設計を示して説明を続け、最後に仲間がうなずいてその案を選ぶ二場面。 反対があっても当初の希望が採用される。通り道を進む用法、威圧の身ぶりなし。
+13. 架空野球の試合終盤。リードする青のチームの救援投手が、別の青い投手とマウンドを交代する左場面、同じ救援投手と捕手が試合終了後に手を合わせる右場面。表示は青が先行し続けたことを示す単純な色枠。 終盤の交代後もリードを守った投手という要素がそろう。勝ち投手や守備のアウト一つだけで表さない。
+14. 架空のゲーム画面で、基本の画面から追加の無地の衣装を一つ選び、硬貨を表す簡単な印が追加品の方へ移る。現実のアプリ画面・キャラクター・ブランドなし。 ゲーム内で追加品に代金を払う意味。買い方、具体の価格、確率や射幸性を強調しない。
+15. 同じ形の封筒が伏せて並ぶ、無料の班決め。子はどれを選んだかだけ分かり、開くまで中の色は見えず、開いた一枚の色で班が決まる。 自分の好みで結果を選べず運にまかせる比喩。硬貨や賭け、既存のガチャ機の外観なし。
+16. 同じ卓にいる一人が、気に入らないことを何度も繰り返して述べる。口元から同じ短い波線が重なり、そばの二人が少し困っている。 同じような文句が何度も続く用法。機械のガタつき、カプセル玩具、暴言の文字なし。
+",data/batches/fixed-20261231-normal-216/crop-evidence.json,AI生成イラスト
+126186,まじめ,真面目,うそを ついたり せず、ひとに まっすぐ むきあう ようす。,normal-fixed216-word-126186.png,共同作業で小さな間違いをした人が、自分から係に伝えて訂正を申し出る。間違って置いた無地の品と本来の位置を、指と目線で分かりやすく示す。,sheets/fixed-20261231-normal-216.png,8,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 小さな苗と、育てた日数の割に大きくなった同じ苗を比べる。左に目安と思っていた小さめの高さの薄い輪郭、右に同じ時点で実際に育った少し高い苗。 前提から予想した程度と実際を対比する。「割合」を百分率や単なる大小の計算にしない。
+2. 無名の校庭で、子どもたちが同じ遊びを次々にまねて楽しみ、大人は離れた場所でその様子を見守る。遊びの手振りだけを集団内で繰り返す。 ある仲間の中に広まる例。二人の物理的な隙間や時間待ちにしない。
+3. 同じ話題を三つの小さな絵で進めていたが、一人の別の話で主要な話の線から横へ伸びる短い枝が出る。元の話題を示す同じ無地の道具を主線上に保つ。 話の本筋から外れるという比喩。身体の脇の絵や本線が終わった図とは区別。
+4. 架空の共同企画で難しい役を任せる場面。相談を聞き、複数の人に仕事を分け、困った担当に落ち着いて手を貸せる人を仲間が頼る。 役割を担う力量や度量が見える。器の大小、肩書の札、性別による適性の決めつけなし。
+5. 皮膚の浅い小さな擦り傷が出血を止める様子の教育用断面。片方にわずかに流れる赤い点、もう片方にその場所でまとまって表面をふさぐ小さな赤褐色のかたまり。 血液がまとまり固まることが分かる。大量の血、傷口の接写、処置手順や診断なし。
+6. 地域の人が遠くの話題だけでなく、家の隣の道と、すぐ近くに暮らす仲間の要望を見直す風景。視点は住所が読めない架空の街の一区画の見下ろし。 身近なところや人たちという用法。足元の靴や建物の土台にしない。
+7. 新しい工作の見本を手にした子が、形はほぼ整っているが一か所の仕上げが惜しく、笑顔のまま少し首をかしげて返事を迷う。良い点と惜しい点をカメラで同じ大きさに。 完全な賛成でも酷評でもない評価。人の容姿や個性を批判する場面にしない。
+8. 共同作業で小さな間違いをした人が、自分から係に伝えて訂正を申し出る。間違って置いた無地の品と本来の位置を、指と目線で分かりやすく示す。 隠さず誠実に向き合う用法。怒鳴られる人や堅苦しい服だけで真面目を表さない。
+9. 架空の交換会。正面で、同じ種類と形の果物を一つ渡せば二つの同じ果物を受け取れる案と、一つ同士の案を左右に並べ、一人が前者へ目を向ける。 一方の取引が利益を得やすい例。特定の金融商品や将来の利益の保証なし。
+10. 一人が学校の新しい係を引き受けるように提案され、提案カードを見ながら少し体を引き、まだ受け取りたくないと手で示す。相手は距離を保つ。 気持ちとして受け入れにくい用法。物理的に押し合う力や電気抵抗に見せない。
+11. 顔見知りの店で、客が品物を自分の袋へ入れ、店主は代わりに無地の一枚の支払メモを控える。横の小さな後日の場面で同じ人が支払う。 品物の受取が先、支払が後であることが明瞭。無料配布・割引・契約条件の指示なし。
+12. 架空の工作会で他の二案を出された人が、最初の自分の無地の設計を示して説明を続け、最後に仲間がうなずいてその案を選ぶ二場面。 反対があっても当初の希望が採用される。通り道を進む用法、威圧の身ぶりなし。
+13. 架空野球の試合終盤。リードする青のチームの救援投手が、別の青い投手とマウンドを交代する左場面、同じ救援投手と捕手が試合終了後に手を合わせる右場面。表示は青が先行し続けたことを示す単純な色枠。 終盤の交代後もリードを守った投手という要素がそろう。勝ち投手や守備のアウト一つだけで表さない。
+14. 架空のゲーム画面で、基本の画面から追加の無地の衣装を一つ選び、硬貨を表す簡単な印が追加品の方へ移る。現実のアプリ画面・キャラクター・ブランドなし。 ゲーム内で追加品に代金を払う意味。買い方、具体の価格、確率や射幸性を強調しない。
+15. 同じ形の封筒が伏せて並ぶ、無料の班決め。子はどれを選んだかだけ分かり、開くまで中の色は見えず、開いた一枚の色で班が決まる。 自分の好みで結果を選べず運にまかせる比喩。硬貨や賭け、既存のガチャ機の外観なし。
+16. 同じ卓にいる一人が、気に入らないことを何度も繰り返して述べる。口元から同じ短い波線が重なり、そばの二人が少し困っている。 同じような文句が何度も続く用法。機械のガタつき、カプセル玩具、暴言の文字なし。
+",data/batches/fixed-20261231-normal-216/crop-evidence.json,AI生成イラスト
+126199,ゆうり,有利,取引などで利益を得やすいこと。,normal-fixed216-word-126199.png,架空の交換会。正面で、同じ種類と形の果物を一つ渡せば二つの同じ果物を受け取れる案と、一つ同士の案を左右に並べ、一人が前者へ目を向ける。,sheets/fixed-20261231-normal-216.png,9,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 小さな苗と、育てた日数の割に大きくなった同じ苗を比べる。左に目安と思っていた小さめの高さの薄い輪郭、右に同じ時点で実際に育った少し高い苗。 前提から予想した程度と実際を対比する。「割合」を百分率や単なる大小の計算にしない。
+2. 無名の校庭で、子どもたちが同じ遊びを次々にまねて楽しみ、大人は離れた場所でその様子を見守る。遊びの手振りだけを集団内で繰り返す。 ある仲間の中に広まる例。二人の物理的な隙間や時間待ちにしない。
+3. 同じ話題を三つの小さな絵で進めていたが、一人の別の話で主要な話の線から横へ伸びる短い枝が出る。元の話題を示す同じ無地の道具を主線上に保つ。 話の本筋から外れるという比喩。身体の脇の絵や本線が終わった図とは区別。
+4. 架空の共同企画で難しい役を任せる場面。相談を聞き、複数の人に仕事を分け、困った担当に落ち着いて手を貸せる人を仲間が頼る。 役割を担う力量や度量が見える。器の大小、肩書の札、性別による適性の決めつけなし。
+5. 皮膚の浅い小さな擦り傷が出血を止める様子の教育用断面。片方にわずかに流れる赤い点、もう片方にその場所でまとまって表面をふさぐ小さな赤褐色のかたまり。 血液がまとまり固まることが分かる。大量の血、傷口の接写、処置手順や診断なし。
+6. 地域の人が遠くの話題だけでなく、家の隣の道と、すぐ近くに暮らす仲間の要望を見直す風景。視点は住所が読めない架空の街の一区画の見下ろし。 身近なところや人たちという用法。足元の靴や建物の土台にしない。
+7. 新しい工作の見本を手にした子が、形はほぼ整っているが一か所の仕上げが惜しく、笑顔のまま少し首をかしげて返事を迷う。良い点と惜しい点をカメラで同じ大きさに。 完全な賛成でも酷評でもない評価。人の容姿や個性を批判する場面にしない。
+8. 共同作業で小さな間違いをした人が、自分から係に伝えて訂正を申し出る。間違って置いた無地の品と本来の位置を、指と目線で分かりやすく示す。 隠さず誠実に向き合う用法。怒鳴られる人や堅苦しい服だけで真面目を表さない。
+9. 架空の交換会。正面で、同じ種類と形の果物を一つ渡せば二つの同じ果物を受け取れる案と、一つ同士の案を左右に並べ、一人が前者へ目を向ける。 一方の取引が利益を得やすい例。特定の金融商品や将来の利益の保証なし。
+10. 一人が学校の新しい係を引き受けるように提案され、提案カードを見ながら少し体を引き、まだ受け取りたくないと手で示す。相手は距離を保つ。 気持ちとして受け入れにくい用法。物理的に押し合う力や電気抵抗に見せない。
+11. 顔見知りの店で、客が品物を自分の袋へ入れ、店主は代わりに無地の一枚の支払メモを控える。横の小さな後日の場面で同じ人が支払う。 品物の受取が先、支払が後であることが明瞭。無料配布・割引・契約条件の指示なし。
+12. 架空の工作会で他の二案を出された人が、最初の自分の無地の設計を示して説明を続け、最後に仲間がうなずいてその案を選ぶ二場面。 反対があっても当初の希望が採用される。通り道を進む用法、威圧の身ぶりなし。
+13. 架空野球の試合終盤。リードする青のチームの救援投手が、別の青い投手とマウンドを交代する左場面、同じ救援投手と捕手が試合終了後に手を合わせる右場面。表示は青が先行し続けたことを示す単純な色枠。 終盤の交代後もリードを守った投手という要素がそろう。勝ち投手や守備のアウト一つだけで表さない。
+14. 架空のゲーム画面で、基本の画面から追加の無地の衣装を一つ選び、硬貨を表す簡単な印が追加品の方へ移る。現実のアプリ画面・キャラクター・ブランドなし。 ゲーム内で追加品に代金を払う意味。買い方、具体の価格、確率や射幸性を強調しない。
+15. 同じ形の封筒が伏せて並ぶ、無料の班決め。子はどれを選んだかだけ分かり、開くまで中の色は見えず、開いた一枚の色で班が決まる。 自分の好みで結果を選べず運にまかせる比喩。硬貨や賭け、既存のガチャ機の外観なし。
+16. 同じ卓にいる一人が、気に入らないことを何度も繰り返して述べる。口元から同じ短い波線が重なり、そばの二人が少し困っている。 同じような文句が何度も続く用法。機械のガタつき、カプセル玩具、暴言の文字なし。
+",data/batches/fixed-20261231-normal-216/crop-evidence.json,AI生成イラスト
+126217,ていこう,抵抗,いやだと感じて、受け入れにくく思う気持ち。,normal-fixed216-word-126217.png,一人が学校の新しい係を引き受けるように提案され、提案カードを見ながら少し体を引き、まだ受け取りたくないと手で示す。相手は距離を保つ。,sheets/fixed-20261231-normal-216.png,10,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 小さな苗と、育てた日数の割に大きくなった同じ苗を比べる。左に目安と思っていた小さめの高さの薄い輪郭、右に同じ時点で実際に育った少し高い苗。 前提から予想した程度と実際を対比する。「割合」を百分率や単なる大小の計算にしない。
+2. 無名の校庭で、子どもたちが同じ遊びを次々にまねて楽しみ、大人は離れた場所でその様子を見守る。遊びの手振りだけを集団内で繰り返す。 ある仲間の中に広まる例。二人の物理的な隙間や時間待ちにしない。
+3. 同じ話題を三つの小さな絵で進めていたが、一人の別の話で主要な話の線から横へ伸びる短い枝が出る。元の話題を示す同じ無地の道具を主線上に保つ。 話の本筋から外れるという比喩。身体の脇の絵や本線が終わった図とは区別。
+4. 架空の共同企画で難しい役を任せる場面。相談を聞き、複数の人に仕事を分け、困った担当に落ち着いて手を貸せる人を仲間が頼る。 役割を担う力量や度量が見える。器の大小、肩書の札、性別による適性の決めつけなし。
+5. 皮膚の浅い小さな擦り傷が出血を止める様子の教育用断面。片方にわずかに流れる赤い点、もう片方にその場所でまとまって表面をふさぐ小さな赤褐色のかたまり。 血液がまとまり固まることが分かる。大量の血、傷口の接写、処置手順や診断なし。
+6. 地域の人が遠くの話題だけでなく、家の隣の道と、すぐ近くに暮らす仲間の要望を見直す風景。視点は住所が読めない架空の街の一区画の見下ろし。 身近なところや人たちという用法。足元の靴や建物の土台にしない。
+7. 新しい工作の見本を手にした子が、形はほぼ整っているが一か所の仕上げが惜しく、笑顔のまま少し首をかしげて返事を迷う。良い点と惜しい点をカメラで同じ大きさに。 完全な賛成でも酷評でもない評価。人の容姿や個性を批判する場面にしない。
+8. 共同作業で小さな間違いをした人が、自分から係に伝えて訂正を申し出る。間違って置いた無地の品と本来の位置を、指と目線で分かりやすく示す。 隠さず誠実に向き合う用法。怒鳴られる人や堅苦しい服だけで真面目を表さない。
+9. 架空の交換会。正面で、同じ種類と形の果物を一つ渡せば二つの同じ果物を受け取れる案と、一つ同士の案を左右に並べ、一人が前者へ目を向ける。 一方の取引が利益を得やすい例。特定の金融商品や将来の利益の保証なし。
+10. 一人が学校の新しい係を引き受けるように提案され、提案カードを見ながら少し体を引き、まだ受け取りたくないと手で示す。相手は距離を保つ。 気持ちとして受け入れにくい用法。物理的に押し合う力や電気抵抗に見せない。
+11. 顔見知りの店で、客が品物を自分の袋へ入れ、店主は代わりに無地の一枚の支払メモを控える。横の小さな後日の場面で同じ人が支払う。 品物の受取が先、支払が後であることが明瞭。無料配布・割引・契約条件の指示なし。
+12. 架空の工作会で他の二案を出された人が、最初の自分の無地の設計を示して説明を続け、最後に仲間がうなずいてその案を選ぶ二場面。 反対があっても当初の希望が採用される。通り道を進む用法、威圧の身ぶりなし。
+13. 架空野球の試合終盤。リードする青のチームの救援投手が、別の青い投手とマウンドを交代する左場面、同じ救援投手と捕手が試合終了後に手を合わせる右場面。表示は青が先行し続けたことを示す単純な色枠。 終盤の交代後もリードを守った投手という要素がそろう。勝ち投手や守備のアウト一つだけで表さない。
+14. 架空のゲーム画面で、基本の画面から追加の無地の衣装を一つ選び、硬貨を表す簡単な印が追加品の方へ移る。現実のアプリ画面・キャラクター・ブランドなし。 ゲーム内で追加品に代金を払う意味。買い方、具体の価格、確率や射幸性を強調しない。
+15. 同じ形の封筒が伏せて並ぶ、無料の班決め。子はどれを選んだかだけ分かり、開くまで中の色は見えず、開いた一枚の色で班が決まる。 自分の好みで結果を選べず運にまかせる比喩。硬貨や賭け、既存のガチャ機の外観なし。
+16. 同じ卓にいる一人が、気に入らないことを何度も繰り返して述べる。口元から同じ短い波線が重なり、そばの二人が少し困っている。 同じような文句が何度も続く用法。機械のガタつき、カプセル玩具、暴言の文字なし。
+",data/batches/fixed-20261231-normal-216/crop-evidence.json,AI生成イラスト
+126227,しんよう,信用,後で代金を払う取り決めで、品物を受け取ったり、お金を借りたりできること。,normal-fixed216-word-126227.png,顔見知りの店で、客が品物を自分の袋へ入れ、店主は代わりに無地の一枚の支払メモを控える。横の小さな後日の場面で同じ人が支払う。,sheets/fixed-20261231-normal-216.png,11,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 小さな苗と、育てた日数の割に大きくなった同じ苗を比べる。左に目安と思っていた小さめの高さの薄い輪郭、右に同じ時点で実際に育った少し高い苗。 前提から予想した程度と実際を対比する。「割合」を百分率や単なる大小の計算にしない。
+2. 無名の校庭で、子どもたちが同じ遊びを次々にまねて楽しみ、大人は離れた場所でその様子を見守る。遊びの手振りだけを集団内で繰り返す。 ある仲間の中に広まる例。二人の物理的な隙間や時間待ちにしない。
+3. 同じ話題を三つの小さな絵で進めていたが、一人の別の話で主要な話の線から横へ伸びる短い枝が出る。元の話題を示す同じ無地の道具を主線上に保つ。 話の本筋から外れるという比喩。身体の脇の絵や本線が終わった図とは区別。
+4. 架空の共同企画で難しい役を任せる場面。相談を聞き、複数の人に仕事を分け、困った担当に落ち着いて手を貸せる人を仲間が頼る。 役割を担う力量や度量が見える。器の大小、肩書の札、性別による適性の決めつけなし。
+5. 皮膚の浅い小さな擦り傷が出血を止める様子の教育用断面。片方にわずかに流れる赤い点、もう片方にその場所でまとまって表面をふさぐ小さな赤褐色のかたまり。 血液がまとまり固まることが分かる。大量の血、傷口の接写、処置手順や診断なし。
+6. 地域の人が遠くの話題だけでなく、家の隣の道と、すぐ近くに暮らす仲間の要望を見直す風景。視点は住所が読めない架空の街の一区画の見下ろし。 身近なところや人たちという用法。足元の靴や建物の土台にしない。
+7. 新しい工作の見本を手にした子が、形はほぼ整っているが一か所の仕上げが惜しく、笑顔のまま少し首をかしげて返事を迷う。良い点と惜しい点をカメラで同じ大きさに。 完全な賛成でも酷評でもない評価。人の容姿や個性を批判する場面にしない。
+8. 共同作業で小さな間違いをした人が、自分から係に伝えて訂正を申し出る。間違って置いた無地の品と本来の位置を、指と目線で分かりやすく示す。 隠さず誠実に向き合う用法。怒鳴られる人や堅苦しい服だけで真面目を表さない。
+9. 架空の交換会。正面で、同じ種類と形の果物を一つ渡せば二つの同じ果物を受け取れる案と、一つ同士の案を左右に並べ、一人が前者へ目を向ける。 一方の取引が利益を得やすい例。特定の金融商品や将来の利益の保証なし。
+10. 一人が学校の新しい係を引き受けるように提案され、提案カードを見ながら少し体を引き、まだ受け取りたくないと手で示す。相手は距離を保つ。 気持ちとして受け入れにくい用法。物理的に押し合う力や電気抵抗に見せない。
+11. 顔見知りの店で、客が品物を自分の袋へ入れ、店主は代わりに無地の一枚の支払メモを控える。横の小さな後日の場面で同じ人が支払う。 品物の受取が先、支払が後であることが明瞭。無料配布・割引・契約条件の指示なし。
+12. 架空の工作会で他の二案を出された人が、最初の自分の無地の設計を示して説明を続け、最後に仲間がうなずいてその案を選ぶ二場面。 反対があっても当初の希望が採用される。通り道を進む用法、威圧の身ぶりなし。
+13. 架空野球の試合終盤。リードする青のチームの救援投手が、別の青い投手とマウンドを交代する左場面、同じ救援投手と捕手が試合終了後に手を合わせる右場面。表示は青が先行し続けたことを示す単純な色枠。 終盤の交代後もリードを守った投手という要素がそろう。勝ち投手や守備のアウト一つだけで表さない。
+14. 架空のゲーム画面で、基本の画面から追加の無地の衣装を一つ選び、硬貨を表す簡単な印が追加品の方へ移る。現実のアプリ画面・キャラクター・ブランドなし。 ゲーム内で追加品に代金を払う意味。買い方、具体の価格、確率や射幸性を強調しない。
+15. 同じ形の封筒が伏せて並ぶ、無料の班決め。子はどれを選んだかだけ分かり、開くまで中の色は見えず、開いた一枚の色で班が決まる。 自分の好みで結果を選べず運にまかせる比喩。硬貨や賭け、既存のガチャ機の外観なし。
+16. 同じ卓にいる一人が、気に入らないことを何度も繰り返して述べる。口元から同じ短い波線が重なり、そばの二人が少し困っている。 同じような文句が何度も続く用法。機械のガタつき、カプセル玩具、暴言の文字なし。
+",data/batches/fixed-20261231-normal-216/crop-evidence.json,AI生成イラスト
+127087,とおす,通す,反対があっても、自分の考えや希望を認めさせる。,normal-fixed216-word-127087.png,架空の工作会で他の二案を出された人が、最初の自分の無地の設計を示して説明を続け、最後に仲間がうなずいてその案を選ぶ二場面。,sheets/fixed-20261231-normal-216.png,12,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 小さな苗と、育てた日数の割に大きくなった同じ苗を比べる。左に目安と思っていた小さめの高さの薄い輪郭、右に同じ時点で実際に育った少し高い苗。 前提から予想した程度と実際を対比する。「割合」を百分率や単なる大小の計算にしない。
+2. 無名の校庭で、子どもたちが同じ遊びを次々にまねて楽しみ、大人は離れた場所でその様子を見守る。遊びの手振りだけを集団内で繰り返す。 ある仲間の中に広まる例。二人の物理的な隙間や時間待ちにしない。
+3. 同じ話題を三つの小さな絵で進めていたが、一人の別の話で主要な話の線から横へ伸びる短い枝が出る。元の話題を示す同じ無地の道具を主線上に保つ。 話の本筋から外れるという比喩。身体の脇の絵や本線が終わった図とは区別。
+4. 架空の共同企画で難しい役を任せる場面。相談を聞き、複数の人に仕事を分け、困った担当に落ち着いて手を貸せる人を仲間が頼る。 役割を担う力量や度量が見える。器の大小、肩書の札、性別による適性の決めつけなし。
+5. 皮膚の浅い小さな擦り傷が出血を止める様子の教育用断面。片方にわずかに流れる赤い点、もう片方にその場所でまとまって表面をふさぐ小さな赤褐色のかたまり。 血液がまとまり固まることが分かる。大量の血、傷口の接写、処置手順や診断なし。
+6. 地域の人が遠くの話題だけでなく、家の隣の道と、すぐ近くに暮らす仲間の要望を見直す風景。視点は住所が読めない架空の街の一区画の見下ろし。 身近なところや人たちという用法。足元の靴や建物の土台にしない。
+7. 新しい工作の見本を手にした子が、形はほぼ整っているが一か所の仕上げが惜しく、笑顔のまま少し首をかしげて返事を迷う。良い点と惜しい点をカメラで同じ大きさに。 完全な賛成でも酷評でもない評価。人の容姿や個性を批判する場面にしない。
+8. 共同作業で小さな間違いをした人が、自分から係に伝えて訂正を申し出る。間違って置いた無地の品と本来の位置を、指と目線で分かりやすく示す。 隠さず誠実に向き合う用法。怒鳴られる人や堅苦しい服だけで真面目を表さない。
+9. 架空の交換会。正面で、同じ種類と形の果物を一つ渡せば二つの同じ果物を受け取れる案と、一つ同士の案を左右に並べ、一人が前者へ目を向ける。 一方の取引が利益を得やすい例。特定の金融商品や将来の利益の保証なし。
+10. 一人が学校の新しい係を引き受けるように提案され、提案カードを見ながら少し体を引き、まだ受け取りたくないと手で示す。相手は距離を保つ。 気持ちとして受け入れにくい用法。物理的に押し合う力や電気抵抗に見せない。
+11. 顔見知りの店で、客が品物を自分の袋へ入れ、店主は代わりに無地の一枚の支払メモを控える。横の小さな後日の場面で同じ人が支払う。 品物の受取が先、支払が後であることが明瞭。無料配布・割引・契約条件の指示なし。
+12. 架空の工作会で他の二案を出された人が、最初の自分の無地の設計を示して説明を続け、最後に仲間がうなずいてその案を選ぶ二場面。 反対があっても当初の希望が採用される。通り道を進む用法、威圧の身ぶりなし。
+13. 架空野球の試合終盤。リードする青のチームの救援投手が、別の青い投手とマウンドを交代する左場面、同じ救援投手と捕手が試合終了後に手を合わせる右場面。表示は青が先行し続けたことを示す単純な色枠。 終盤の交代後もリードを守った投手という要素がそろう。勝ち投手や守備のアウト一つだけで表さない。
+14. 架空のゲーム画面で、基本の画面から追加の無地の衣装を一つ選び、硬貨を表す簡単な印が追加品の方へ移る。現実のアプリ画面・キャラクター・ブランドなし。 ゲーム内で追加品に代金を払う意味。買い方、具体の価格、確率や射幸性を強調しない。
+15. 同じ形の封筒が伏せて並ぶ、無料の班決め。子はどれを選んだかだけ分かり、開くまで中の色は見えず、開いた一枚の色で班が決まる。 自分の好みで結果を選べず運にまかせる比喩。硬貨や賭け、既存のガチャ機の外観なし。
+16. 同じ卓にいる一人が、気に入らないことを何度も繰り返して述べる。口元から同じ短い波線が重なり、そばの二人が少し困っている。 同じような文句が何度も続く用法。機械のガタつき、カプセル玩具、暴言の文字なし。
+",data/batches/fixed-20261231-normal-216/crop-evidence.json,AI生成イラスト
+127319,かきん,課金,ゲームなどで、追加の機能や品物を手に入れるためにお金を払うこと。,normal-fixed216-word-127319.png,架空のゲーム画面で、基本の画面から追加の無地の衣装を一つ選び、硬貨を表す簡単な印が追加品の方へ移る。現実のアプリ画面・キャラクター・ブランドなし。,sheets/fixed-20261231-normal-216.png,14,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 小さな苗と、育てた日数の割に大きくなった同じ苗を比べる。左に目安と思っていた小さめの高さの薄い輪郭、右に同じ時点で実際に育った少し高い苗。 前提から予想した程度と実際を対比する。「割合」を百分率や単なる大小の計算にしない。
+2. 無名の校庭で、子どもたちが同じ遊びを次々にまねて楽しみ、大人は離れた場所でその様子を見守る。遊びの手振りだけを集団内で繰り返す。 ある仲間の中に広まる例。二人の物理的な隙間や時間待ちにしない。
+3. 同じ話題を三つの小さな絵で進めていたが、一人の別の話で主要な話の線から横へ伸びる短い枝が出る。元の話題を示す同じ無地の道具を主線上に保つ。 話の本筋から外れるという比喩。身体の脇の絵や本線が終わった図とは区別。
+4. 架空の共同企画で難しい役を任せる場面。相談を聞き、複数の人に仕事を分け、困った担当に落ち着いて手を貸せる人を仲間が頼る。 役割を担う力量や度量が見える。器の大小、肩書の札、性別による適性の決めつけなし。
+5. 皮膚の浅い小さな擦り傷が出血を止める様子の教育用断面。片方にわずかに流れる赤い点、もう片方にその場所でまとまって表面をふさぐ小さな赤褐色のかたまり。 血液がまとまり固まることが分かる。大量の血、傷口の接写、処置手順や診断なし。
+6. 地域の人が遠くの話題だけでなく、家の隣の道と、すぐ近くに暮らす仲間の要望を見直す風景。視点は住所が読めない架空の街の一区画の見下ろし。 身近なところや人たちという用法。足元の靴や建物の土台にしない。
+7. 新しい工作の見本を手にした子が、形はほぼ整っているが一か所の仕上げが惜しく、笑顔のまま少し首をかしげて返事を迷う。良い点と惜しい点をカメラで同じ大きさに。 完全な賛成でも酷評でもない評価。人の容姿や個性を批判する場面にしない。
+8. 共同作業で小さな間違いをした人が、自分から係に伝えて訂正を申し出る。間違って置いた無地の品と本来の位置を、指と目線で分かりやすく示す。 隠さず誠実に向き合う用法。怒鳴られる人や堅苦しい服だけで真面目を表さない。
+9. 架空の交換会。正面で、同じ種類と形の果物を一つ渡せば二つの同じ果物を受け取れる案と、一つ同士の案を左右に並べ、一人が前者へ目を向ける。 一方の取引が利益を得やすい例。特定の金融商品や将来の利益の保証なし。
+10. 一人が学校の新しい係を引き受けるように提案され、提案カードを見ながら少し体を引き、まだ受け取りたくないと手で示す。相手は距離を保つ。 気持ちとして受け入れにくい用法。物理的に押し合う力や電気抵抗に見せない。
+11. 顔見知りの店で、客が品物を自分の袋へ入れ、店主は代わりに無地の一枚の支払メモを控える。横の小さな後日の場面で同じ人が支払う。 品物の受取が先、支払が後であることが明瞭。無料配布・割引・契約条件の指示なし。
+12. 架空の工作会で他の二案を出された人が、最初の自分の無地の設計を示して説明を続け、最後に仲間がうなずいてその案を選ぶ二場面。 反対があっても当初の希望が採用される。通り道を進む用法、威圧の身ぶりなし。
+13. 架空野球の試合終盤。リードする青のチームの救援投手が、別の青い投手とマウンドを交代する左場面、同じ救援投手と捕手が試合終了後に手を合わせる右場面。表示は青が先行し続けたことを示す単純な色枠。 終盤の交代後もリードを守った投手という要素がそろう。勝ち投手や守備のアウト一つだけで表さない。
+14. 架空のゲーム画面で、基本の画面から追加の無地の衣装を一つ選び、硬貨を表す簡単な印が追加品の方へ移る。現実のアプリ画面・キャラクター・ブランドなし。 ゲーム内で追加品に代金を払う意味。買い方、具体の価格、確率や射幸性を強調しない。
+15. 同じ形の封筒が伏せて並ぶ、無料の班決め。子はどれを選んだかだけ分かり、開くまで中の色は見えず、開いた一枚の色で班が決まる。 自分の好みで結果を選べず運にまかせる比喩。硬貨や賭け、既存のガチャ機の外観なし。
+16. 同じ卓にいる一人が、気に入らないことを何度も繰り返して述べる。口元から同じ短い波線が重なり、そばの二人が少し困っている。 同じような文句が何度も続く用法。機械のガタつき、カプセル玩具、暴言の文字なし。
+",data/batches/fixed-20261231-normal-216/crop-evidence.json,AI生成イラスト
+127369,がちゃ,ガチャ,自分で選べず、何になるかが運に任されていることを、くじにたとえた言い方。,normal-fixed216-word-127369.png,同じ形の封筒が伏せて並ぶ、無料の班決め。子はどれを選んだかだけ分かり、開くまで中の色は見えず、開いた一枚の色で班が決まる。,sheets/fixed-20261231-normal-216.png,15,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 小さな苗と、育てた日数の割に大きくなった同じ苗を比べる。左に目安と思っていた小さめの高さの薄い輪郭、右に同じ時点で実際に育った少し高い苗。 前提から予想した程度と実際を対比する。「割合」を百分率や単なる大小の計算にしない。
+2. 無名の校庭で、子どもたちが同じ遊びを次々にまねて楽しみ、大人は離れた場所でその様子を見守る。遊びの手振りだけを集団内で繰り返す。 ある仲間の中に広まる例。二人の物理的な隙間や時間待ちにしない。
+3. 同じ話題を三つの小さな絵で進めていたが、一人の別の話で主要な話の線から横へ伸びる短い枝が出る。元の話題を示す同じ無地の道具を主線上に保つ。 話の本筋から外れるという比喩。身体の脇の絵や本線が終わった図とは区別。
+4. 架空の共同企画で難しい役を任せる場面。相談を聞き、複数の人に仕事を分け、困った担当に落ち着いて手を貸せる人を仲間が頼る。 役割を担う力量や度量が見える。器の大小、肩書の札、性別による適性の決めつけなし。
+5. 皮膚の浅い小さな擦り傷が出血を止める様子の教育用断面。片方にわずかに流れる赤い点、もう片方にその場所でまとまって表面をふさぐ小さな赤褐色のかたまり。 血液がまとまり固まることが分かる。大量の血、傷口の接写、処置手順や診断なし。
+6. 地域の人が遠くの話題だけでなく、家の隣の道と、すぐ近くに暮らす仲間の要望を見直す風景。視点は住所が読めない架空の街の一区画の見下ろし。 身近なところや人たちという用法。足元の靴や建物の土台にしない。
+7. 新しい工作の見本を手にした子が、形はほぼ整っているが一か所の仕上げが惜しく、笑顔のまま少し首をかしげて返事を迷う。良い点と惜しい点をカメラで同じ大きさに。 完全な賛成でも酷評でもない評価。人の容姿や個性を批判する場面にしない。
+8. 共同作業で小さな間違いをした人が、自分から係に伝えて訂正を申し出る。間違って置いた無地の品と本来の位置を、指と目線で分かりやすく示す。 隠さず誠実に向き合う用法。怒鳴られる人や堅苦しい服だけで真面目を表さない。
+9. 架空の交換会。正面で、同じ種類と形の果物を一つ渡せば二つの同じ果物を受け取れる案と、一つ同士の案を左右に並べ、一人が前者へ目を向ける。 一方の取引が利益を得やすい例。特定の金融商品や将来の利益の保証なし。
+10. 一人が学校の新しい係を引き受けるように提案され、提案カードを見ながら少し体を引き、まだ受け取りたくないと手で示す。相手は距離を保つ。 気持ちとして受け入れにくい用法。物理的に押し合う力や電気抵抗に見せない。
+11. 顔見知りの店で、客が品物を自分の袋へ入れ、店主は代わりに無地の一枚の支払メモを控える。横の小さな後日の場面で同じ人が支払う。 品物の受取が先、支払が後であることが明瞭。無料配布・割引・契約条件の指示なし。
+12. 架空の工作会で他の二案を出された人が、最初の自分の無地の設計を示して説明を続け、最後に仲間がうなずいてその案を選ぶ二場面。 反対があっても当初の希望が採用される。通り道を進む用法、威圧の身ぶりなし。
+13. 架空野球の試合終盤。リードする青のチームの救援投手が、別の青い投手とマウンドを交代する左場面、同じ救援投手と捕手が試合終了後に手を合わせる右場面。表示は青が先行し続けたことを示す単純な色枠。 終盤の交代後もリードを守った投手という要素がそろう。勝ち投手や守備のアウト一つだけで表さない。
+14. 架空のゲーム画面で、基本の画面から追加の無地の衣装を一つ選び、硬貨を表す簡単な印が追加品の方へ移る。現実のアプリ画面・キャラクター・ブランドなし。 ゲーム内で追加品に代金を払う意味。買い方、具体の価格、確率や射幸性を強調しない。
+15. 同じ形の封筒が伏せて並ぶ、無料の班決め。子はどれを選んだかだけ分かり、開くまで中の色は見えず、開いた一枚の色で班が決まる。 自分の好みで結果を選べず運にまかせる比喩。硬貨や賭け、既存のガチャ機の外観なし。
+16. 同じ卓にいる一人が、気に入らないことを何度も繰り返して述べる。口元から同じ短い波線が重なり、そばの二人が少し困っている。 同じような文句が何度も続く用法。機械のガタつき、カプセル玩具、暴言の文字なし。
+",data/batches/fixed-20261231-normal-216/crop-evidence.json,AI生成イラスト
+127371,がちゃがちゃ,ガチャガチャ,文句などを、うるさく何度も言うようす。,normal-fixed216-word-127371.png,同じ卓にいる一人が、気に入らないことを何度も繰り返して述べる。口元から同じ短い波線が重なり、そばの二人が少し困っている。,sheets/fixed-20261231-normal-216.png,16,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 小さな苗と、育てた日数の割に大きくなった同じ苗を比べる。左に目安と思っていた小さめの高さの薄い輪郭、右に同じ時点で実際に育った少し高い苗。 前提から予想した程度と実際を対比する。「割合」を百分率や単なる大小の計算にしない。
+2. 無名の校庭で、子どもたちが同じ遊びを次々にまねて楽しみ、大人は離れた場所でその様子を見守る。遊びの手振りだけを集団内で繰り返す。 ある仲間の中に広まる例。二人の物理的な隙間や時間待ちにしない。
+3. 同じ話題を三つの小さな絵で進めていたが、一人の別の話で主要な話の線から横へ伸びる短い枝が出る。元の話題を示す同じ無地の道具を主線上に保つ。 話の本筋から外れるという比喩。身体の脇の絵や本線が終わった図とは区別。
+4. 架空の共同企画で難しい役を任せる場面。相談を聞き、複数の人に仕事を分け、困った担当に落ち着いて手を貸せる人を仲間が頼る。 役割を担う力量や度量が見える。器の大小、肩書の札、性別による適性の決めつけなし。
+5. 皮膚の浅い小さな擦り傷が出血を止める様子の教育用断面。片方にわずかに流れる赤い点、もう片方にその場所でまとまって表面をふさぐ小さな赤褐色のかたまり。 血液がまとまり固まることが分かる。大量の血、傷口の接写、処置手順や診断なし。
+6. 地域の人が遠くの話題だけでなく、家の隣の道と、すぐ近くに暮らす仲間の要望を見直す風景。視点は住所が読めない架空の街の一区画の見下ろし。 身近なところや人たちという用法。足元の靴や建物の土台にしない。
+7. 新しい工作の見本を手にした子が、形はほぼ整っているが一か所の仕上げが惜しく、笑顔のまま少し首をかしげて返事を迷う。良い点と惜しい点をカメラで同じ大きさに。 完全な賛成でも酷評でもない評価。人の容姿や個性を批判する場面にしない。
+8. 共同作業で小さな間違いをした人が、自分から係に伝えて訂正を申し出る。間違って置いた無地の品と本来の位置を、指と目線で分かりやすく示す。 隠さず誠実に向き合う用法。怒鳴られる人や堅苦しい服だけで真面目を表さない。
+9. 架空の交換会。正面で、同じ種類と形の果物を一つ渡せば二つの同じ果物を受け取れる案と、一つ同士の案を左右に並べ、一人が前者へ目を向ける。 一方の取引が利益を得やすい例。特定の金融商品や将来の利益の保証なし。
+10. 一人が学校の新しい係を引き受けるように提案され、提案カードを見ながら少し体を引き、まだ受け取りたくないと手で示す。相手は距離を保つ。 気持ちとして受け入れにくい用法。物理的に押し合う力や電気抵抗に見せない。
+11. 顔見知りの店で、客が品物を自分の袋へ入れ、店主は代わりに無地の一枚の支払メモを控える。横の小さな後日の場面で同じ人が支払う。 品物の受取が先、支払が後であることが明瞭。無料配布・割引・契約条件の指示なし。
+12. 架空の工作会で他の二案を出された人が、最初の自分の無地の設計を示して説明を続け、最後に仲間がうなずいてその案を選ぶ二場面。 反対があっても当初の希望が採用される。通り道を進む用法、威圧の身ぶりなし。
+13. 架空野球の試合終盤。リードする青のチームの救援投手が、別の青い投手とマウンドを交代する左場面、同じ救援投手と捕手が試合終了後に手を合わせる右場面。表示は青が先行し続けたことを示す単純な色枠。 終盤の交代後もリードを守った投手という要素がそろう。勝ち投手や守備のアウト一つだけで表さない。
+14. 架空のゲーム画面で、基本の画面から追加の無地の衣装を一つ選び、硬貨を表す簡単な印が追加品の方へ移る。現実のアプリ画面・キャラクター・ブランドなし。 ゲーム内で追加品に代金を払う意味。買い方、具体の価格、確率や射幸性を強調しない。
+15. 同じ形の封筒が伏せて並ぶ、無料の班決め。子はどれを選んだかだけ分かり、開くまで中の色は見えず、開いた一枚の色で班が決まる。 自分の好みで結果を選べず運にまかせる比喩。硬貨や賭け、既存のガチャ機の外観なし。
+16. 同じ卓にいる一人が、気に入らないことを何度も繰り返して述べる。口元から同じ短い波線が重なり、そばの二人が少し困っている。 同じような文句が何度も続く用法。機械のガタつき、カプセル玩具、暴言の文字なし。
+",data/batches/fixed-20261231-normal-216/crop-evidence.json,AI生成イラスト
