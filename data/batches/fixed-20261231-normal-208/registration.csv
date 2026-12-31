@@ -1,0 +1,616 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+83149,すきむみるく,スキムミルク,乳脂をすくいとった牛乳。,normal-fixed208-word-83149.png,斜め上から実験展示用の透明な二つの無地の容器。片方は乳脂の層がうっすら浮いた牛乳、もう片方はその層を別の小さな皿に分けた均一な白い牛乳。皿を主役の容器の横に。,sheets/fixed-20261231-normal-208.png,1,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 斜め上から実験展示用の透明な二つの無地の容器。片方は乳脂の層がうっすら浮いた牛乳、もう片方はその層を別の小さな皿に分けた均一な白い牛乳。皿を主役の容器の横に。 脂肪分を除いた牛乳が中心。ヨーグルトや粉ミルクにしない。
+2. 無地のフラットベッドスキャナーに普通の花の写真を置き、隣の画面に同じ角度・同じ形の花の写真が表示される。画面から原稿へ戻す構図にしない。 紙の写真をデジタル画像に変える関係が一目で分かる。印刷機や撮影の場面に見せない。
+3. 十分な食料、家具、予備の生活用品が整った落ち着いた家庭。手前に無地の貯金箱、隣に余裕のある数の硬貨を置き、奥に充足した生活の様子を描く。 お金・物にゆとりがある用法。宝くじや高級ブランドに依存しない。
+4. 子が友人に、空想の巨大な魚を捕まえたような大げさな身ぶりを見せ、そのすぐ後で両手を開いて笑い、友人も安心して笑い返す連続場面。魚は想像の輪郭だけ。 本気の話を訂正して冗談と明かす場面。相手をだます商取引や隠し事にしない。
+5. 修理前の三脚の椅子を比較。左は座れないほど壊れ、右は見た目に傷があっても安定して座れる。子は困り顔が少しほぐれ、右を選ぶ。 どちらも最良ではなく、右が相対的にまし。右だけ新品にしない。
+6. 種の教材。海から河口へ続く模式断面の中で、同じニジマスの生活史を川の小魚と海の成魚で表す。成魚は細長く銀色、尾と背に細かな黒点、淡い側線色。 海へ下るニジマスという関係と海の成魚が中心。鮭の遡上だけの絵や特定海域の推測は不可。
+7. 同じ小さな工作を二つの机で終える。完成した紙飛行機は同等、横の無数字タイマーは片方が短い弧でもう片方が長い弧。短時間側にも同程度の完成品。 得られる結果と時間の両方を比較できる。安さや速いだけの競争にしない。
+8. 明るい家で家族が年配の人の長寿の節目を祝う。中央の本人は赤いちゃんちゃんこと赤い頭巾、花束一つと小さなお祝いの席。 日本の還暦祝いの代表場面。全ての人がこの衣装を着るとの断定や生成数字なし。
+9. 初めて粘土を渡された二人が同じ時間で形を作る。片方が手本なしで立体の形を素早くとらえ、教える人がその成長の見込みに気づく。 上手に行う潜在力を具体的に示す。優劣の札や体格で能力を決めない。
+10. 弥生時代を学ぶ独自復元イラスト。手前に低いあぜで区切る小さな水田と稲、奥に草葺きの竪穴建物と独立した高床倉。緩い平野に集落をまとめる。 水田稲作と集落が共に分かる。近代農機や石垣の城、特定遺跡の復元と断定する要素なし。
+11. 浅い古代の海を横から。くびながりゅう一頭の胴は幅広く、細長い首に小さい頭、前後左右の四つの鰭を遠近を付けて見せる。尾は短めで推進の主役にしない。 長い首と四つの鰭の位置が判別できる。陸上恐竜・魚の尾鰭・現生ウミガメにしない。
+12. 同じ二種類の形の粒が反応して組み合わさる模式図を比較。下段だけに固定した淡色の表面を置き、同じ時点で下段の生成した組を多くする。表面の形と量は前後で全く同じ。 反応の速さが変わるが触媒は消費されない。粒の種類ではなく組が増え、特定の薬品・手順は描かない。
+13. 架空の山と川を描いた一幅の中国山水画の例。淡墨の霧を挟む高峰と谷、小さな岸辺の舟、広い余白の配置。水墨の紙の質感を見せる。 山と水が主役で、中国の山水画の代表的な考え方が伝わる。実在作品・落款・現実の特定名所は模写しない。
+14. 小さな地域の催しが取りやめになった直後、会場で複数の人が驚き、相談し、片付け始める。開いた入口の外は穏やかで晴れている。 実際の天気ではなく、一つの出来事が周囲を大きく揺さぶったたとえ。怒鳴り合いや被害再現なし。
+15. 架空の小さな集会所の机。手前で由来の絵巻を開き、野原で柱を立て始めた初期の一場面が見える。その奥の窓に現在の同じ会所と目印の木が見える。 同じ場所の始まりのいきさつを記したもの。占い、一般の昔話、実在寺院の伝承にしない。
+16. 野球場を斜め上から。無地の色分けで青のチームが最初に打席に立ち、橙のチームは守備位置へ。奥に二段の小さな表示板を置き、上段の青の列だけに順番を示す印。 一回の先攻する側のばん。打者側と表示上段の色を対応させ、実在球団なし。
+",data/batches/fixed-20261231-normal-208/crop-evidence.json,AI生成イラスト
+83150,すきゃにんぐ,スキャニング,写真をコンピュータが認識できるディジタル方式の形に書き換える方式。,normal-fixed208-word-83150.png,無地のフラットベッドスキャナーに普通の花の写真を置き、隣の画面に同じ角度・同じ形の花の写真が表示される。画面から原稿へ戻す構図にしない。,sheets/fixed-20261231-normal-208.png,2,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 斜め上から実験展示用の透明な二つの無地の容器。片方は乳脂の層がうっすら浮いた牛乳、もう片方はその層を別の小さな皿に分けた均一な白い牛乳。皿を主役の容器の横に。 脂肪分を除いた牛乳が中心。ヨーグルトや粉ミルクにしない。
+2. 無地のフラットベッドスキャナーに普通の花の写真を置き、隣の画面に同じ角度・同じ形の花の写真が表示される。画面から原稿へ戻す構図にしない。 紙の写真をデジタル画像に変える関係が一目で分かる。印刷機や撮影の場面に見せない。
+3. 十分な食料、家具、予備の生活用品が整った落ち着いた家庭。手前に無地の貯金箱、隣に余裕のある数の硬貨を置き、奥に充足した生活の様子を描く。 お金・物にゆとりがある用法。宝くじや高級ブランドに依存しない。
+4. 子が友人に、空想の巨大な魚を捕まえたような大げさな身ぶりを見せ、そのすぐ後で両手を開いて笑い、友人も安心して笑い返す連続場面。魚は想像の輪郭だけ。 本気の話を訂正して冗談と明かす場面。相手をだます商取引や隠し事にしない。
+5. 修理前の三脚の椅子を比較。左は座れないほど壊れ、右は見た目に傷があっても安定して座れる。子は困り顔が少しほぐれ、右を選ぶ。 どちらも最良ではなく、右が相対的にまし。右だけ新品にしない。
+6. 種の教材。海から河口へ続く模式断面の中で、同じニジマスの生活史を川の小魚と海の成魚で表す。成魚は細長く銀色、尾と背に細かな黒点、淡い側線色。 海へ下るニジマスという関係と海の成魚が中心。鮭の遡上だけの絵や特定海域の推測は不可。
+7. 同じ小さな工作を二つの机で終える。完成した紙飛行機は同等、横の無数字タイマーは片方が短い弧でもう片方が長い弧。短時間側にも同程度の完成品。 得られる結果と時間の両方を比較できる。安さや速いだけの競争にしない。
+8. 明るい家で家族が年配の人の長寿の節目を祝う。中央の本人は赤いちゃんちゃんこと赤い頭巾、花束一つと小さなお祝いの席。 日本の還暦祝いの代表場面。全ての人がこの衣装を着るとの断定や生成数字なし。
+9. 初めて粘土を渡された二人が同じ時間で形を作る。片方が手本なしで立体の形を素早くとらえ、教える人がその成長の見込みに気づく。 上手に行う潜在力を具体的に示す。優劣の札や体格で能力を決めない。
+10. 弥生時代を学ぶ独自復元イラスト。手前に低いあぜで区切る小さな水田と稲、奥に草葺きの竪穴建物と独立した高床倉。緩い平野に集落をまとめる。 水田稲作と集落が共に分かる。近代農機や石垣の城、特定遺跡の復元と断定する要素なし。
+11. 浅い古代の海を横から。くびながりゅう一頭の胴は幅広く、細長い首に小さい頭、前後左右の四つの鰭を遠近を付けて見せる。尾は短めで推進の主役にしない。 長い首と四つの鰭の位置が判別できる。陸上恐竜・魚の尾鰭・現生ウミガメにしない。
+12. 同じ二種類の形の粒が反応して組み合わさる模式図を比較。下段だけに固定した淡色の表面を置き、同じ時点で下段の生成した組を多くする。表面の形と量は前後で全く同じ。 反応の速さが変わるが触媒は消費されない。粒の種類ではなく組が増え、特定の薬品・手順は描かない。
+13. 架空の山と川を描いた一幅の中国山水画の例。淡墨の霧を挟む高峰と谷、小さな岸辺の舟、広い余白の配置。水墨の紙の質感を見せる。 山と水が主役で、中国の山水画の代表的な考え方が伝わる。実在作品・落款・現実の特定名所は模写しない。
+14. 小さな地域の催しが取りやめになった直後、会場で複数の人が驚き、相談し、片付け始める。開いた入口の外は穏やかで晴れている。 実際の天気ではなく、一つの出来事が周囲を大きく揺さぶったたとえ。怒鳴り合いや被害再現なし。
+15. 架空の小さな集会所の机。手前で由来の絵巻を開き、野原で柱を立て始めた初期の一場面が見える。その奥の窓に現在の同じ会所と目印の木が見える。 同じ場所の始まりのいきさつを記したもの。占い、一般の昔話、実在寺院の伝承にしない。
+16. 野球場を斜め上から。無地の色分けで青のチームが最初に打席に立ち、橙のチームは守備位置へ。奥に二段の小さな表示板を置き、上段の青の列だけに順番を示す印。 一回の先攻する側のばん。打者側と表示上段の色を対応させ、実在球団なし。
+",data/batches/fixed-20261231-normal-208/crop-evidence.json,AI生成イラスト
+87546,りっち,リッチ,お金や物が豊かにあることを表す言葉。,normal-fixed208-word-87546.png,十分な食料、家具、予備の生活用品が整った落ち着いた家庭。手前に無地の貯金箱、隣に余裕のある数の硬貨を置き、奥に充足した生活の様子を描く。,sheets/fixed-20261231-normal-208.png,3,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 斜め上から実験展示用の透明な二つの無地の容器。片方は乳脂の層がうっすら浮いた牛乳、もう片方はその層を別の小さな皿に分けた均一な白い牛乳。皿を主役の容器の横に。 脂肪分を除いた牛乳が中心。ヨーグルトや粉ミルクにしない。
+2. 無地のフラットベッドスキャナーに普通の花の写真を置き、隣の画面に同じ角度・同じ形の花の写真が表示される。画面から原稿へ戻す構図にしない。 紙の写真をデジタル画像に変える関係が一目で分かる。印刷機や撮影の場面に見せない。
+3. 十分な食料、家具、予備の生活用品が整った落ち着いた家庭。手前に無地の貯金箱、隣に余裕のある数の硬貨を置き、奥に充足した生活の様子を描く。 お金・物にゆとりがある用法。宝くじや高級ブランドに依存しない。
+4. 子が友人に、空想の巨大な魚を捕まえたような大げさな身ぶりを見せ、そのすぐ後で両手を開いて笑い、友人も安心して笑い返す連続場面。魚は想像の輪郭だけ。 本気の話を訂正して冗談と明かす場面。相手をだます商取引や隠し事にしない。
+5. 修理前の三脚の椅子を比較。左は座れないほど壊れ、右は見た目に傷があっても安定して座れる。子は困り顔が少しほぐれ、右を選ぶ。 どちらも最良ではなく、右が相対的にまし。右だけ新品にしない。
+6. 種の教材。海から河口へ続く模式断面の中で、同じニジマスの生活史を川の小魚と海の成魚で表す。成魚は細長く銀色、尾と背に細かな黒点、淡い側線色。 海へ下るニジマスという関係と海の成魚が中心。鮭の遡上だけの絵や特定海域の推測は不可。
+7. 同じ小さな工作を二つの机で終える。完成した紙飛行機は同等、横の無数字タイマーは片方が短い弧でもう片方が長い弧。短時間側にも同程度の完成品。 得られる結果と時間の両方を比較できる。安さや速いだけの競争にしない。
+8. 明るい家で家族が年配の人の長寿の節目を祝う。中央の本人は赤いちゃんちゃんこと赤い頭巾、花束一つと小さなお祝いの席。 日本の還暦祝いの代表場面。全ての人がこの衣装を着るとの断定や生成数字なし。
+9. 初めて粘土を渡された二人が同じ時間で形を作る。片方が手本なしで立体の形を素早くとらえ、教える人がその成長の見込みに気づく。 上手に行う潜在力を具体的に示す。優劣の札や体格で能力を決めない。
+10. 弥生時代を学ぶ独自復元イラスト。手前に低いあぜで区切る小さな水田と稲、奥に草葺きの竪穴建物と独立した高床倉。緩い平野に集落をまとめる。 水田稲作と集落が共に分かる。近代農機や石垣の城、特定遺跡の復元と断定する要素なし。
+11. 浅い古代の海を横から。くびながりゅう一頭の胴は幅広く、細長い首に小さい頭、前後左右の四つの鰭を遠近を付けて見せる。尾は短めで推進の主役にしない。 長い首と四つの鰭の位置が判別できる。陸上恐竜・魚の尾鰭・現生ウミガメにしない。
+12. 同じ二種類の形の粒が反応して組み合わさる模式図を比較。下段だけに固定した淡色の表面を置き、同じ時点で下段の生成した組を多くする。表面の形と量は前後で全く同じ。 反応の速さが変わるが触媒は消費されない。粒の種類ではなく組が増え、特定の薬品・手順は描かない。
+13. 架空の山と川を描いた一幅の中国山水画の例。淡墨の霧を挟む高峰と谷、小さな岸辺の舟、広い余白の配置。水墨の紙の質感を見せる。 山と水が主役で、中国の山水画の代表的な考え方が伝わる。実在作品・落款・現実の特定名所は模写しない。
+14. 小さな地域の催しが取りやめになった直後、会場で複数の人が驚き、相談し、片付け始める。開いた入口の外は穏やかで晴れている。 実際の天気ではなく、一つの出来事が周囲を大きく揺さぶったたとえ。怒鳴り合いや被害再現なし。
+15. 架空の小さな集会所の机。手前で由来の絵巻を開き、野原で柱を立て始めた初期の一場面が見える。その奥の窓に現在の同じ会所と目印の木が見える。 同じ場所の始まりのいきさつを記したもの。占い、一般の昔話、実在寺院の伝承にしない。
+16. 野球場を斜め上から。無地の色分けで青のチームが最初に打席に立ち、橙のチームは守備位置へ。奥に二段の小さな表示板を置き、上段の青の列だけに順番を示す印。 一回の先攻する側のばん。打者側と表示上段の色を対応させ、実在球団なし。
+",data/batches/fixed-20261231-normal-208/crop-evidence.json,AI生成イラスト
+87549,なんちゃって,なんちゃって,言ったことが冗談だったと知らせるときなどに使う言葉。,normal-fixed208-word-87549.png,子が友人に、空想の巨大な魚を捕まえたような大げさな身ぶりを見せ、そのすぐ後で両手を開いて笑い、友人も安心して笑い返す連続場面。魚は想像の輪郭だけ。,sheets/fixed-20261231-normal-208.png,4,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 斜め上から実験展示用の透明な二つの無地の容器。片方は乳脂の層がうっすら浮いた牛乳、もう片方はその層を別の小さな皿に分けた均一な白い牛乳。皿を主役の容器の横に。 脂肪分を除いた牛乳が中心。ヨーグルトや粉ミルクにしない。
+2. 無地のフラットベッドスキャナーに普通の花の写真を置き、隣の画面に同じ角度・同じ形の花の写真が表示される。画面から原稿へ戻す構図にしない。 紙の写真をデジタル画像に変える関係が一目で分かる。印刷機や撮影の場面に見せない。
+3. 十分な食料、家具、予備の生活用品が整った落ち着いた家庭。手前に無地の貯金箱、隣に余裕のある数の硬貨を置き、奥に充足した生活の様子を描く。 お金・物にゆとりがある用法。宝くじや高級ブランドに依存しない。
+4. 子が友人に、空想の巨大な魚を捕まえたような大げさな身ぶりを見せ、そのすぐ後で両手を開いて笑い、友人も安心して笑い返す連続場面。魚は想像の輪郭だけ。 本気の話を訂正して冗談と明かす場面。相手をだます商取引や隠し事にしない。
+5. 修理前の三脚の椅子を比較。左は座れないほど壊れ、右は見た目に傷があっても安定して座れる。子は困り顔が少しほぐれ、右を選ぶ。 どちらも最良ではなく、右が相対的にまし。右だけ新品にしない。
+6. 種の教材。海から河口へ続く模式断面の中で、同じニジマスの生活史を川の小魚と海の成魚で表す。成魚は細長く銀色、尾と背に細かな黒点、淡い側線色。 海へ下るニジマスという関係と海の成魚が中心。鮭の遡上だけの絵や特定海域の推測は不可。
+7. 同じ小さな工作を二つの机で終える。完成した紙飛行機は同等、横の無数字タイマーは片方が短い弧でもう片方が長い弧。短時間側にも同程度の完成品。 得られる結果と時間の両方を比較できる。安さや速いだけの競争にしない。
+8. 明るい家で家族が年配の人の長寿の節目を祝う。中央の本人は赤いちゃんちゃんこと赤い頭巾、花束一つと小さなお祝いの席。 日本の還暦祝いの代表場面。全ての人がこの衣装を着るとの断定や生成数字なし。
+9. 初めて粘土を渡された二人が同じ時間で形を作る。片方が手本なしで立体の形を素早くとらえ、教える人がその成長の見込みに気づく。 上手に行う潜在力を具体的に示す。優劣の札や体格で能力を決めない。
+10. 弥生時代を学ぶ独自復元イラスト。手前に低いあぜで区切る小さな水田と稲、奥に草葺きの竪穴建物と独立した高床倉。緩い平野に集落をまとめる。 水田稲作と集落が共に分かる。近代農機や石垣の城、特定遺跡の復元と断定する要素なし。
+11. 浅い古代の海を横から。くびながりゅう一頭の胴は幅広く、細長い首に小さい頭、前後左右の四つの鰭を遠近を付けて見せる。尾は短めで推進の主役にしない。 長い首と四つの鰭の位置が判別できる。陸上恐竜・魚の尾鰭・現生ウミガメにしない。
+12. 同じ二種類の形の粒が反応して組み合わさる模式図を比較。下段だけに固定した淡色の表面を置き、同じ時点で下段の生成した組を多くする。表面の形と量は前後で全く同じ。 反応の速さが変わるが触媒は消費されない。粒の種類ではなく組が増え、特定の薬品・手順は描かない。
+13. 架空の山と川を描いた一幅の中国山水画の例。淡墨の霧を挟む高峰と谷、小さな岸辺の舟、広い余白の配置。水墨の紙の質感を見せる。 山と水が主役で、中国の山水画の代表的な考え方が伝わる。実在作品・落款・現実の特定名所は模写しない。
+14. 小さな地域の催しが取りやめになった直後、会場で複数の人が驚き、相談し、片付け始める。開いた入口の外は穏やかで晴れている。 実際の天気ではなく、一つの出来事が周囲を大きく揺さぶったたとえ。怒鳴り合いや被害再現なし。
+15. 架空の小さな集会所の机。手前で由来の絵巻を開き、野原で柱を立て始めた初期の一場面が見える。その奥の窓に現在の同じ会所と目印の木が見える。 同じ場所の始まりのいきさつを記したもの。占い、一般の昔話、実在寺院の伝承にしない。
+16. 野球場を斜め上から。無地の色分けで青のチームが最初に打席に立ち、橙のチームは守備位置へ。奥に二段の小さな表示板を置き、上段の青の列だけに順番を示す印。 一回の先攻する側のばん。打者側と表示上段の色を対応させ、実在球団なし。
+",data/batches/fixed-20261231-normal-208/crop-evidence.json,AI生成イラスト
+90947,まし,まし,ほかと比べて、よりよいこと。「こちらの方がまし」のように使う。,normal-fixed208-word-90947.png,修理前の三脚の椅子を比較。左は座れないほど壊れ、右は見た目に傷があっても安定して座れる。子は困り顔が少しほぐれ、右を選ぶ。,sheets/fixed-20261231-normal-208.png,5,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 斜め上から実験展示用の透明な二つの無地の容器。片方は乳脂の層がうっすら浮いた牛乳、もう片方はその層を別の小さな皿に分けた均一な白い牛乳。皿を主役の容器の横に。 脂肪分を除いた牛乳が中心。ヨーグルトや粉ミルクにしない。
+2. 無地のフラットベッドスキャナーに普通の花の写真を置き、隣の画面に同じ角度・同じ形の花の写真が表示される。画面から原稿へ戻す構図にしない。 紙の写真をデジタル画像に変える関係が一目で分かる。印刷機や撮影の場面に見せない。
+3. 十分な食料、家具、予備の生活用品が整った落ち着いた家庭。手前に無地の貯金箱、隣に余裕のある数の硬貨を置き、奥に充足した生活の様子を描く。 お金・物にゆとりがある用法。宝くじや高級ブランドに依存しない。
+4. 子が友人に、空想の巨大な魚を捕まえたような大げさな身ぶりを見せ、そのすぐ後で両手を開いて笑い、友人も安心して笑い返す連続場面。魚は想像の輪郭だけ。 本気の話を訂正して冗談と明かす場面。相手をだます商取引や隠し事にしない。
+5. 修理前の三脚の椅子を比較。左は座れないほど壊れ、右は見た目に傷があっても安定して座れる。子は困り顔が少しほぐれ、右を選ぶ。 どちらも最良ではなく、右が相対的にまし。右だけ新品にしない。
+6. 種の教材。海から河口へ続く模式断面の中で、同じニジマスの生活史を川の小魚と海の成魚で表す。成魚は細長く銀色、尾と背に細かな黒点、淡い側線色。 海へ下るニジマスという関係と海の成魚が中心。鮭の遡上だけの絵や特定海域の推測は不可。
+7. 同じ小さな工作を二つの机で終える。完成した紙飛行機は同等、横の無数字タイマーは片方が短い弧でもう片方が長い弧。短時間側にも同程度の完成品。 得られる結果と時間の両方を比較できる。安さや速いだけの競争にしない。
+8. 明るい家で家族が年配の人の長寿の節目を祝う。中央の本人は赤いちゃんちゃんこと赤い頭巾、花束一つと小さなお祝いの席。 日本の還暦祝いの代表場面。全ての人がこの衣装を着るとの断定や生成数字なし。
+9. 初めて粘土を渡された二人が同じ時間で形を作る。片方が手本なしで立体の形を素早くとらえ、教える人がその成長の見込みに気づく。 上手に行う潜在力を具体的に示す。優劣の札や体格で能力を決めない。
+10. 弥生時代を学ぶ独自復元イラスト。手前に低いあぜで区切る小さな水田と稲、奥に草葺きの竪穴建物と独立した高床倉。緩い平野に集落をまとめる。 水田稲作と集落が共に分かる。近代農機や石垣の城、特定遺跡の復元と断定する要素なし。
+11. 浅い古代の海を横から。くびながりゅう一頭の胴は幅広く、細長い首に小さい頭、前後左右の四つの鰭を遠近を付けて見せる。尾は短めで推進の主役にしない。 長い首と四つの鰭の位置が判別できる。陸上恐竜・魚の尾鰭・現生ウミガメにしない。
+12. 同じ二種類の形の粒が反応して組み合わさる模式図を比較。下段だけに固定した淡色の表面を置き、同じ時点で下段の生成した組を多くする。表面の形と量は前後で全く同じ。 反応の速さが変わるが触媒は消費されない。粒の種類ではなく組が増え、特定の薬品・手順は描かない。
+13. 架空の山と川を描いた一幅の中国山水画の例。淡墨の霧を挟む高峰と谷、小さな岸辺の舟、広い余白の配置。水墨の紙の質感を見せる。 山と水が主役で、中国の山水画の代表的な考え方が伝わる。実在作品・落款・現実の特定名所は模写しない。
+14. 小さな地域の催しが取りやめになった直後、会場で複数の人が驚き、相談し、片付け始める。開いた入口の外は穏やかで晴れている。 実際の天気ではなく、一つの出来事が周囲を大きく揺さぶったたとえ。怒鳴り合いや被害再現なし。
+15. 架空の小さな集会所の机。手前で由来の絵巻を開き、野原で柱を立て始めた初期の一場面が見える。その奥の窓に現在の同じ会所と目印の木が見える。 同じ場所の始まりのいきさつを記したもの。占い、一般の昔話、実在寺院の伝承にしない。
+16. 野球場を斜め上から。無地の色分けで青のチームが最初に打席に立ち、橙のチームは守備位置へ。奥に二段の小さな表示板を置き、上段の青の列だけに順番を示す印。 一回の先攻する側のばん。打者側と表示上段の色を対応させ、実在球団なし。
+",data/batches/fixed-20261231-normal-208/crop-evidence.json,AI生成イラスト
+91467,すちーるへっど,スチールヘッド,ニジマスのうち、海へ下って成長するものの呼び名。,normal-fixed208-word-91467.png,種の教材。海から河口へ続く模式断面の中で、同じニジマスの生活史を川の小魚と海の成魚で表す。成魚は細長く銀色、尾と背に細かな黒点、淡い側線色。,sheets/fixed-20261231-normal-208.png,6,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 斜め上から実験展示用の透明な二つの無地の容器。片方は乳脂の層がうっすら浮いた牛乳、もう片方はその層を別の小さな皿に分けた均一な白い牛乳。皿を主役の容器の横に。 脂肪分を除いた牛乳が中心。ヨーグルトや粉ミルクにしない。
+2. 無地のフラットベッドスキャナーに普通の花の写真を置き、隣の画面に同じ角度・同じ形の花の写真が表示される。画面から原稿へ戻す構図にしない。 紙の写真をデジタル画像に変える関係が一目で分かる。印刷機や撮影の場面に見せない。
+3. 十分な食料、家具、予備の生活用品が整った落ち着いた家庭。手前に無地の貯金箱、隣に余裕のある数の硬貨を置き、奥に充足した生活の様子を描く。 お金・物にゆとりがある用法。宝くじや高級ブランドに依存しない。
+4. 子が友人に、空想の巨大な魚を捕まえたような大げさな身ぶりを見せ、そのすぐ後で両手を開いて笑い、友人も安心して笑い返す連続場面。魚は想像の輪郭だけ。 本気の話を訂正して冗談と明かす場面。相手をだます商取引や隠し事にしない。
+5. 修理前の三脚の椅子を比較。左は座れないほど壊れ、右は見た目に傷があっても安定して座れる。子は困り顔が少しほぐれ、右を選ぶ。 どちらも最良ではなく、右が相対的にまし。右だけ新品にしない。
+6. 種の教材。海から河口へ続く模式断面の中で、同じニジマスの生活史を川の小魚と海の成魚で表す。成魚は細長く銀色、尾と背に細かな黒点、淡い側線色。 海へ下るニジマスという関係と海の成魚が中心。鮭の遡上だけの絵や特定海域の推測は不可。
+7. 同じ小さな工作を二つの机で終える。完成した紙飛行機は同等、横の無数字タイマーは片方が短い弧でもう片方が長い弧。短時間側にも同程度の完成品。 得られる結果と時間の両方を比較できる。安さや速いだけの競争にしない。
+8. 明るい家で家族が年配の人の長寿の節目を祝う。中央の本人は赤いちゃんちゃんこと赤い頭巾、花束一つと小さなお祝いの席。 日本の還暦祝いの代表場面。全ての人がこの衣装を着るとの断定や生成数字なし。
+9. 初めて粘土を渡された二人が同じ時間で形を作る。片方が手本なしで立体の形を素早くとらえ、教える人がその成長の見込みに気づく。 上手に行う潜在力を具体的に示す。優劣の札や体格で能力を決めない。
+10. 弥生時代を学ぶ独自復元イラスト。手前に低いあぜで区切る小さな水田と稲、奥に草葺きの竪穴建物と独立した高床倉。緩い平野に集落をまとめる。 水田稲作と集落が共に分かる。近代農機や石垣の城、特定遺跡の復元と断定する要素なし。
+11. 浅い古代の海を横から。くびながりゅう一頭の胴は幅広く、細長い首に小さい頭、前後左右の四つの鰭を遠近を付けて見せる。尾は短めで推進の主役にしない。 長い首と四つの鰭の位置が判別できる。陸上恐竜・魚の尾鰭・現生ウミガメにしない。
+12. 同じ二種類の形の粒が反応して組み合わさる模式図を比較。下段だけに固定した淡色の表面を置き、同じ時点で下段の生成した組を多くする。表面の形と量は前後で全く同じ。 反応の速さが変わるが触媒は消費されない。粒の種類ではなく組が増え、特定の薬品・手順は描かない。
+13. 架空の山と川を描いた一幅の中国山水画の例。淡墨の霧を挟む高峰と谷、小さな岸辺の舟、広い余白の配置。水墨の紙の質感を見せる。 山と水が主役で、中国の山水画の代表的な考え方が伝わる。実在作品・落款・現実の特定名所は模写しない。
+14. 小さな地域の催しが取りやめになった直後、会場で複数の人が驚き、相談し、片付け始める。開いた入口の外は穏やかで晴れている。 実際の天気ではなく、一つの出来事が周囲を大きく揺さぶったたとえ。怒鳴り合いや被害再現なし。
+15. 架空の小さな集会所の机。手前で由来の絵巻を開き、野原で柱を立て始めた初期の一場面が見える。その奥の窓に現在の同じ会所と目印の木が見える。 同じ場所の始まりのいきさつを記したもの。占い、一般の昔話、実在寺院の伝承にしない。
+16. 野球場を斜め上から。無地の色分けで青のチームが最初に打席に立ち、橙のチームは守備位置へ。奥に二段の小さな表示板を置き、上段の青の列だけに順番を示す印。 一回の先攻する側のばん。打者側と表示上段の色を対応させ、実在球団なし。
+",data/batches/fixed-20261231-normal-208/crop-evidence.json,AI生成イラスト
+92003,たいぱ,タイパ,タイムパフォーマンスの略。使った時間に対して、得られる効果や満足の度合い。,normal-fixed208-word-92003.png,同じ小さな工作を二つの机で終える。完成した紙飛行機は同等、横の無数字タイマーは片方が短い弧でもう片方が長い弧。短時間側にも同程度の完成品。,sheets/fixed-20261231-normal-208.png,7,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 斜め上から実験展示用の透明な二つの無地の容器。片方は乳脂の層がうっすら浮いた牛乳、もう片方はその層を別の小さな皿に分けた均一な白い牛乳。皿を主役の容器の横に。 脂肪分を除いた牛乳が中心。ヨーグルトや粉ミルクにしない。
+2. 無地のフラットベッドスキャナーに普通の花の写真を置き、隣の画面に同じ角度・同じ形の花の写真が表示される。画面から原稿へ戻す構図にしない。 紙の写真をデジタル画像に変える関係が一目で分かる。印刷機や撮影の場面に見せない。
+3. 十分な食料、家具、予備の生活用品が整った落ち着いた家庭。手前に無地の貯金箱、隣に余裕のある数の硬貨を置き、奥に充足した生活の様子を描く。 お金・物にゆとりがある用法。宝くじや高級ブランドに依存しない。
+4. 子が友人に、空想の巨大な魚を捕まえたような大げさな身ぶりを見せ、そのすぐ後で両手を開いて笑い、友人も安心して笑い返す連続場面。魚は想像の輪郭だけ。 本気の話を訂正して冗談と明かす場面。相手をだます商取引や隠し事にしない。
+5. 修理前の三脚の椅子を比較。左は座れないほど壊れ、右は見た目に傷があっても安定して座れる。子は困り顔が少しほぐれ、右を選ぶ。 どちらも最良ではなく、右が相対的にまし。右だけ新品にしない。
+6. 種の教材。海から河口へ続く模式断面の中で、同じニジマスの生活史を川の小魚と海の成魚で表す。成魚は細長く銀色、尾と背に細かな黒点、淡い側線色。 海へ下るニジマスという関係と海の成魚が中心。鮭の遡上だけの絵や特定海域の推測は不可。
+7. 同じ小さな工作を二つの机で終える。完成した紙飛行機は同等、横の無数字タイマーは片方が短い弧でもう片方が長い弧。短時間側にも同程度の完成品。 得られる結果と時間の両方を比較できる。安さや速いだけの競争にしない。
+8. 明るい家で家族が年配の人の長寿の節目を祝う。中央の本人は赤いちゃんちゃんこと赤い頭巾、花束一つと小さなお祝いの席。 日本の還暦祝いの代表場面。全ての人がこの衣装を着るとの断定や生成数字なし。
+9. 初めて粘土を渡された二人が同じ時間で形を作る。片方が手本なしで立体の形を素早くとらえ、教える人がその成長の見込みに気づく。 上手に行う潜在力を具体的に示す。優劣の札や体格で能力を決めない。
+10. 弥生時代を学ぶ独自復元イラスト。手前に低いあぜで区切る小さな水田と稲、奥に草葺きの竪穴建物と独立した高床倉。緩い平野に集落をまとめる。 水田稲作と集落が共に分かる。近代農機や石垣の城、特定遺跡の復元と断定する要素なし。
+11. 浅い古代の海を横から。くびながりゅう一頭の胴は幅広く、細長い首に小さい頭、前後左右の四つの鰭を遠近を付けて見せる。尾は短めで推進の主役にしない。 長い首と四つの鰭の位置が判別できる。陸上恐竜・魚の尾鰭・現生ウミガメにしない。
+12. 同じ二種類の形の粒が反応して組み合わさる模式図を比較。下段だけに固定した淡色の表面を置き、同じ時点で下段の生成した組を多くする。表面の形と量は前後で全く同じ。 反応の速さが変わるが触媒は消費されない。粒の種類ではなく組が増え、特定の薬品・手順は描かない。
+13. 架空の山と川を描いた一幅の中国山水画の例。淡墨の霧を挟む高峰と谷、小さな岸辺の舟、広い余白の配置。水墨の紙の質感を見せる。 山と水が主役で、中国の山水画の代表的な考え方が伝わる。実在作品・落款・現実の特定名所は模写しない。
+14. 小さな地域の催しが取りやめになった直後、会場で複数の人が驚き、相談し、片付け始める。開いた入口の外は穏やかで晴れている。 実際の天気ではなく、一つの出来事が周囲を大きく揺さぶったたとえ。怒鳴り合いや被害再現なし。
+15. 架空の小さな集会所の机。手前で由来の絵巻を開き、野原で柱を立て始めた初期の一場面が見える。その奥の窓に現在の同じ会所と目印の木が見える。 同じ場所の始まりのいきさつを記したもの。占い、一般の昔話、実在寺院の伝承にしない。
+16. 野球場を斜め上から。無地の色分けで青のチームが最初に打席に立ち、橙のチームは守備位置へ。奥に二段の小さな表示板を置き、上段の青の列だけに順番を示す印。 一回の先攻する側のばん。打者側と表示上段の色を対応させ、実在球団なし。
+",data/batches/fixed-20261231-normal-208/crop-evidence.json,AI生成イラスト
+94182,かんれき,かんれき,数え年で六十一歳を迎えること。今は満六十歳で祝うことが多いよ。,normal-fixed208-word-94182.png,明るい家で家族が年配の人の長寿の節目を祝う。中央の本人は赤いちゃんちゃんこと赤い頭巾、花束一つと小さなお祝いの席。,sheets/fixed-20261231-normal-208.png,8,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 斜め上から実験展示用の透明な二つの無地の容器。片方は乳脂の層がうっすら浮いた牛乳、もう片方はその層を別の小さな皿に分けた均一な白い牛乳。皿を主役の容器の横に。 脂肪分を除いた牛乳が中心。ヨーグルトや粉ミルクにしない。
+2. 無地のフラットベッドスキャナーに普通の花の写真を置き、隣の画面に同じ角度・同じ形の花の写真が表示される。画面から原稿へ戻す構図にしない。 紙の写真をデジタル画像に変える関係が一目で分かる。印刷機や撮影の場面に見せない。
+3. 十分な食料、家具、予備の生活用品が整った落ち着いた家庭。手前に無地の貯金箱、隣に余裕のある数の硬貨を置き、奥に充足した生活の様子を描く。 お金・物にゆとりがある用法。宝くじや高級ブランドに依存しない。
+4. 子が友人に、空想の巨大な魚を捕まえたような大げさな身ぶりを見せ、そのすぐ後で両手を開いて笑い、友人も安心して笑い返す連続場面。魚は想像の輪郭だけ。 本気の話を訂正して冗談と明かす場面。相手をだます商取引や隠し事にしない。
+5. 修理前の三脚の椅子を比較。左は座れないほど壊れ、右は見た目に傷があっても安定して座れる。子は困り顔が少しほぐれ、右を選ぶ。 どちらも最良ではなく、右が相対的にまし。右だけ新品にしない。
+6. 種の教材。海から河口へ続く模式断面の中で、同じニジマスの生活史を川の小魚と海の成魚で表す。成魚は細長く銀色、尾と背に細かな黒点、淡い側線色。 海へ下るニジマスという関係と海の成魚が中心。鮭の遡上だけの絵や特定海域の推測は不可。
+7. 同じ小さな工作を二つの机で終える。完成した紙飛行機は同等、横の無数字タイマーは片方が短い弧でもう片方が長い弧。短時間側にも同程度の完成品。 得られる結果と時間の両方を比較できる。安さや速いだけの競争にしない。
+8. 明るい家で家族が年配の人の長寿の節目を祝う。中央の本人は赤いちゃんちゃんこと赤い頭巾、花束一つと小さなお祝いの席。 日本の還暦祝いの代表場面。全ての人がこの衣装を着るとの断定や生成数字なし。
+9. 初めて粘土を渡された二人が同じ時間で形を作る。片方が手本なしで立体の形を素早くとらえ、教える人がその成長の見込みに気づく。 上手に行う潜在力を具体的に示す。優劣の札や体格で能力を決めない。
+10. 弥生時代を学ぶ独自復元イラスト。手前に低いあぜで区切る小さな水田と稲、奥に草葺きの竪穴建物と独立した高床倉。緩い平野に集落をまとめる。 水田稲作と集落が共に分かる。近代農機や石垣の城、特定遺跡の復元と断定する要素なし。
+11. 浅い古代の海を横から。くびながりゅう一頭の胴は幅広く、細長い首に小さい頭、前後左右の四つの鰭を遠近を付けて見せる。尾は短めで推進の主役にしない。 長い首と四つの鰭の位置が判別できる。陸上恐竜・魚の尾鰭・現生ウミガメにしない。
+12. 同じ二種類の形の粒が反応して組み合わさる模式図を比較。下段だけに固定した淡色の表面を置き、同じ時点で下段の生成した組を多くする。表面の形と量は前後で全く同じ。 反応の速さが変わるが触媒は消費されない。粒の種類ではなく組が増え、特定の薬品・手順は描かない。
+13. 架空の山と川を描いた一幅の中国山水画の例。淡墨の霧を挟む高峰と谷、小さな岸辺の舟、広い余白の配置。水墨の紙の質感を見せる。 山と水が主役で、中国の山水画の代表的な考え方が伝わる。実在作品・落款・現実の特定名所は模写しない。
+14. 小さな地域の催しが取りやめになった直後、会場で複数の人が驚き、相談し、片付け始める。開いた入口の外は穏やかで晴れている。 実際の天気ではなく、一つの出来事が周囲を大きく揺さぶったたとえ。怒鳴り合いや被害再現なし。
+15. 架空の小さな集会所の机。手前で由来の絵巻を開き、野原で柱を立て始めた初期の一場面が見える。その奥の窓に現在の同じ会所と目印の木が見える。 同じ場所の始まりのいきさつを記したもの。占い、一般の昔話、実在寺院の伝承にしない。
+16. 野球場を斜め上から。無地の色分けで青のチームが最初に打席に立ち、橙のチームは守備位置へ。奥に二段の小さな表示板を置き、上段の青の列だけに順番を示す印。 一回の先攻する側のばん。打者側と表示上段の色を対応させ、実在球団なし。
+",data/batches/fixed-20261231-normal-208/crop-evidence.json,AI生成イラスト
+94529,さいのう,さいのう,物事をうまく行う能力や、将来伸びる可能性。,normal-fixed208-word-94529.png,初めて粘土を渡された二人が同じ時間で形を作る。片方が手本なしで立体の形を素早くとらえ、教える人がその成長の見込みに気づく。,sheets/fixed-20261231-normal-208.png,9,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 斜め上から実験展示用の透明な二つの無地の容器。片方は乳脂の層がうっすら浮いた牛乳、もう片方はその層を別の小さな皿に分けた均一な白い牛乳。皿を主役の容器の横に。 脂肪分を除いた牛乳が中心。ヨーグルトや粉ミルクにしない。
+2. 無地のフラットベッドスキャナーに普通の花の写真を置き、隣の画面に同じ角度・同じ形の花の写真が表示される。画面から原稿へ戻す構図にしない。 紙の写真をデジタル画像に変える関係が一目で分かる。印刷機や撮影の場面に見せない。
+3. 十分な食料、家具、予備の生活用品が整った落ち着いた家庭。手前に無地の貯金箱、隣に余裕のある数の硬貨を置き、奥に充足した生活の様子を描く。 お金・物にゆとりがある用法。宝くじや高級ブランドに依存しない。
+4. 子が友人に、空想の巨大な魚を捕まえたような大げさな身ぶりを見せ、そのすぐ後で両手を開いて笑い、友人も安心して笑い返す連続場面。魚は想像の輪郭だけ。 本気の話を訂正して冗談と明かす場面。相手をだます商取引や隠し事にしない。
+5. 修理前の三脚の椅子を比較。左は座れないほど壊れ、右は見た目に傷があっても安定して座れる。子は困り顔が少しほぐれ、右を選ぶ。 どちらも最良ではなく、右が相対的にまし。右だけ新品にしない。
+6. 種の教材。海から河口へ続く模式断面の中で、同じニジマスの生活史を川の小魚と海の成魚で表す。成魚は細長く銀色、尾と背に細かな黒点、淡い側線色。 海へ下るニジマスという関係と海の成魚が中心。鮭の遡上だけの絵や特定海域の推測は不可。
+7. 同じ小さな工作を二つの机で終える。完成した紙飛行機は同等、横の無数字タイマーは片方が短い弧でもう片方が長い弧。短時間側にも同程度の完成品。 得られる結果と時間の両方を比較できる。安さや速いだけの競争にしない。
+8. 明るい家で家族が年配の人の長寿の節目を祝う。中央の本人は赤いちゃんちゃんこと赤い頭巾、花束一つと小さなお祝いの席。 日本の還暦祝いの代表場面。全ての人がこの衣装を着るとの断定や生成数字なし。
+9. 初めて粘土を渡された二人が同じ時間で形を作る。片方が手本なしで立体の形を素早くとらえ、教える人がその成長の見込みに気づく。 上手に行う潜在力を具体的に示す。優劣の札や体格で能力を決めない。
+10. 弥生時代を学ぶ独自復元イラスト。手前に低いあぜで区切る小さな水田と稲、奥に草葺きの竪穴建物と独立した高床倉。緩い平野に集落をまとめる。 水田稲作と集落が共に分かる。近代農機や石垣の城、特定遺跡の復元と断定する要素なし。
+11. 浅い古代の海を横から。くびながりゅう一頭の胴は幅広く、細長い首に小さい頭、前後左右の四つの鰭を遠近を付けて見せる。尾は短めで推進の主役にしない。 長い首と四つの鰭の位置が判別できる。陸上恐竜・魚の尾鰭・現生ウミガメにしない。
+12. 同じ二種類の形の粒が反応して組み合わさる模式図を比較。下段だけに固定した淡色の表面を置き、同じ時点で下段の生成した組を多くする。表面の形と量は前後で全く同じ。 反応の速さが変わるが触媒は消費されない。粒の種類ではなく組が増え、特定の薬品・手順は描かない。
+13. 架空の山と川を描いた一幅の中国山水画の例。淡墨の霧を挟む高峰と谷、小さな岸辺の舟、広い余白の配置。水墨の紙の質感を見せる。 山と水が主役で、中国の山水画の代表的な考え方が伝わる。実在作品・落款・現実の特定名所は模写しない。
+14. 小さな地域の催しが取りやめになった直後、会場で複数の人が驚き、相談し、片付け始める。開いた入口の外は穏やかで晴れている。 実際の天気ではなく、一つの出来事が周囲を大きく揺さぶったたとえ。怒鳴り合いや被害再現なし。
+15. 架空の小さな集会所の机。手前で由来の絵巻を開き、野原で柱を立て始めた初期の一場面が見える。その奥の窓に現在の同じ会所と目印の木が見える。 同じ場所の始まりのいきさつを記したもの。占い、一般の昔話、実在寺院の伝承にしない。
+16. 野球場を斜め上から。無地の色分けで青のチームが最初に打席に立ち、橙のチームは守備位置へ。奥に二段の小さな表示板を置き、上段の青の列だけに順番を示す印。 一回の先攻する側のばん。打者側と表示上段の色を対応させ、実在球団なし。
+",data/batches/fixed-20261231-normal-208/crop-evidence.json,AI生成イラスト
+98530,やよいじだい,やよいじだい,日本で稲作が広まり、むらやくにが作られた時代。,normal-fixed208-word-98530.png,弥生時代を学ぶ独自復元イラスト。手前に低いあぜで区切る小さな水田と稲、奥に草葺きの竪穴建物と独立した高床倉。緩い平野に集落をまとめる。,sheets/fixed-20261231-normal-208.png,10,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 斜め上から実験展示用の透明な二つの無地の容器。片方は乳脂の層がうっすら浮いた牛乳、もう片方はその層を別の小さな皿に分けた均一な白い牛乳。皿を主役の容器の横に。 脂肪分を除いた牛乳が中心。ヨーグルトや粉ミルクにしない。
+2. 無地のフラットベッドスキャナーに普通の花の写真を置き、隣の画面に同じ角度・同じ形の花の写真が表示される。画面から原稿へ戻す構図にしない。 紙の写真をデジタル画像に変える関係が一目で分かる。印刷機や撮影の場面に見せない。
+3. 十分な食料、家具、予備の生活用品が整った落ち着いた家庭。手前に無地の貯金箱、隣に余裕のある数の硬貨を置き、奥に充足した生活の様子を描く。 お金・物にゆとりがある用法。宝くじや高級ブランドに依存しない。
+4. 子が友人に、空想の巨大な魚を捕まえたような大げさな身ぶりを見せ、そのすぐ後で両手を開いて笑い、友人も安心して笑い返す連続場面。魚は想像の輪郭だけ。 本気の話を訂正して冗談と明かす場面。相手をだます商取引や隠し事にしない。
+5. 修理前の三脚の椅子を比較。左は座れないほど壊れ、右は見た目に傷があっても安定して座れる。子は困り顔が少しほぐれ、右を選ぶ。 どちらも最良ではなく、右が相対的にまし。右だけ新品にしない。
+6. 種の教材。海から河口へ続く模式断面の中で、同じニジマスの生活史を川の小魚と海の成魚で表す。成魚は細長く銀色、尾と背に細かな黒点、淡い側線色。 海へ下るニジマスという関係と海の成魚が中心。鮭の遡上だけの絵や特定海域の推測は不可。
+7. 同じ小さな工作を二つの机で終える。完成した紙飛行機は同等、横の無数字タイマーは片方が短い弧でもう片方が長い弧。短時間側にも同程度の完成品。 得られる結果と時間の両方を比較できる。安さや速いだけの競争にしない。
+8. 明るい家で家族が年配の人の長寿の節目を祝う。中央の本人は赤いちゃんちゃんこと赤い頭巾、花束一つと小さなお祝いの席。 日本の還暦祝いの代表場面。全ての人がこの衣装を着るとの断定や生成数字なし。
+9. 初めて粘土を渡された二人が同じ時間で形を作る。片方が手本なしで立体の形を素早くとらえ、教える人がその成長の見込みに気づく。 上手に行う潜在力を具体的に示す。優劣の札や体格で能力を決めない。
+10. 弥生時代を学ぶ独自復元イラスト。手前に低いあぜで区切る小さな水田と稲、奥に草葺きの竪穴建物と独立した高床倉。緩い平野に集落をまとめる。 水田稲作と集落が共に分かる。近代農機や石垣の城、特定遺跡の復元と断定する要素なし。
+11. 浅い古代の海を横から。くびながりゅう一頭の胴は幅広く、細長い首に小さい頭、前後左右の四つの鰭を遠近を付けて見せる。尾は短めで推進の主役にしない。 長い首と四つの鰭の位置が判別できる。陸上恐竜・魚の尾鰭・現生ウミガメにしない。
+12. 同じ二種類の形の粒が反応して組み合わさる模式図を比較。下段だけに固定した淡色の表面を置き、同じ時点で下段の生成した組を多くする。表面の形と量は前後で全く同じ。 反応の速さが変わるが触媒は消費されない。粒の種類ではなく組が増え、特定の薬品・手順は描かない。
+13. 架空の山と川を描いた一幅の中国山水画の例。淡墨の霧を挟む高峰と谷、小さな岸辺の舟、広い余白の配置。水墨の紙の質感を見せる。 山と水が主役で、中国の山水画の代表的な考え方が伝わる。実在作品・落款・現実の特定名所は模写しない。
+14. 小さな地域の催しが取りやめになった直後、会場で複数の人が驚き、相談し、片付け始める。開いた入口の外は穏やかで晴れている。 実際の天気ではなく、一つの出来事が周囲を大きく揺さぶったたとえ。怒鳴り合いや被害再現なし。
+15. 架空の小さな集会所の机。手前で由来の絵巻を開き、野原で柱を立て始めた初期の一場面が見える。その奥の窓に現在の同じ会所と目印の木が見える。 同じ場所の始まりのいきさつを記したもの。占い、一般の昔話、実在寺院の伝承にしない。
+16. 野球場を斜め上から。無地の色分けで青のチームが最初に打席に立ち、橙のチームは守備位置へ。奥に二段の小さな表示板を置き、上段の青の列だけに順番を示す印。 一回の先攻する側のばん。打者側と表示上段の色を対応させ、実在球団なし。
+",data/batches/fixed-20261231-normal-208/crop-evidence.json,AI生成イラスト
+98609,くびながりゅう,くびながりゅう,恐竜がいた時代の海にすんだ爬虫類の仲間。四つのひれがあり、恐竜とは別の仲間。,normal-fixed208-word-98609.png,浅い古代の海を横から。くびながりゅう一頭の胴は幅広く、細長い首に小さい頭、前後左右の四つの鰭を遠近を付けて見せる。尾は短めで推進の主役にしない。,sheets/fixed-20261231-normal-208.png,11,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 斜め上から実験展示用の透明な二つの無地の容器。片方は乳脂の層がうっすら浮いた牛乳、もう片方はその層を別の小さな皿に分けた均一な白い牛乳。皿を主役の容器の横に。 脂肪分を除いた牛乳が中心。ヨーグルトや粉ミルクにしない。
+2. 無地のフラットベッドスキャナーに普通の花の写真を置き、隣の画面に同じ角度・同じ形の花の写真が表示される。画面から原稿へ戻す構図にしない。 紙の写真をデジタル画像に変える関係が一目で分かる。印刷機や撮影の場面に見せない。
+3. 十分な食料、家具、予備の生活用品が整った落ち着いた家庭。手前に無地の貯金箱、隣に余裕のある数の硬貨を置き、奥に充足した生活の様子を描く。 お金・物にゆとりがある用法。宝くじや高級ブランドに依存しない。
+4. 子が友人に、空想の巨大な魚を捕まえたような大げさな身ぶりを見せ、そのすぐ後で両手を開いて笑い、友人も安心して笑い返す連続場面。魚は想像の輪郭だけ。 本気の話を訂正して冗談と明かす場面。相手をだます商取引や隠し事にしない。
+5. 修理前の三脚の椅子を比較。左は座れないほど壊れ、右は見た目に傷があっても安定して座れる。子は困り顔が少しほぐれ、右を選ぶ。 どちらも最良ではなく、右が相対的にまし。右だけ新品にしない。
+6. 種の教材。海から河口へ続く模式断面の中で、同じニジマスの生活史を川の小魚と海の成魚で表す。成魚は細長く銀色、尾と背に細かな黒点、淡い側線色。 海へ下るニジマスという関係と海の成魚が中心。鮭の遡上だけの絵や特定海域の推測は不可。
+7. 同じ小さな工作を二つの机で終える。完成した紙飛行機は同等、横の無数字タイマーは片方が短い弧でもう片方が長い弧。短時間側にも同程度の完成品。 得られる結果と時間の両方を比較できる。安さや速いだけの競争にしない。
+8. 明るい家で家族が年配の人の長寿の節目を祝う。中央の本人は赤いちゃんちゃんこと赤い頭巾、花束一つと小さなお祝いの席。 日本の還暦祝いの代表場面。全ての人がこの衣装を着るとの断定や生成数字なし。
+9. 初めて粘土を渡された二人が同じ時間で形を作る。片方が手本なしで立体の形を素早くとらえ、教える人がその成長の見込みに気づく。 上手に行う潜在力を具体的に示す。優劣の札や体格で能力を決めない。
+10. 弥生時代を学ぶ独自復元イラスト。手前に低いあぜで区切る小さな水田と稲、奥に草葺きの竪穴建物と独立した高床倉。緩い平野に集落をまとめる。 水田稲作と集落が共に分かる。近代農機や石垣の城、特定遺跡の復元と断定する要素なし。
+11. 浅い古代の海を横から。くびながりゅう一頭の胴は幅広く、細長い首に小さい頭、前後左右の四つの鰭を遠近を付けて見せる。尾は短めで推進の主役にしない。 長い首と四つの鰭の位置が判別できる。陸上恐竜・魚の尾鰭・現生ウミガメにしない。
+12. 同じ二種類の形の粒が反応して組み合わさる模式図を比較。下段だけに固定した淡色の表面を置き、同じ時点で下段の生成した組を多くする。表面の形と量は前後で全く同じ。 反応の速さが変わるが触媒は消費されない。粒の種類ではなく組が増え、特定の薬品・手順は描かない。
+13. 架空の山と川を描いた一幅の中国山水画の例。淡墨の霧を挟む高峰と谷、小さな岸辺の舟、広い余白の配置。水墨の紙の質感を見せる。 山と水が主役で、中国の山水画の代表的な考え方が伝わる。実在作品・落款・現実の特定名所は模写しない。
+14. 小さな地域の催しが取りやめになった直後、会場で複数の人が驚き、相談し、片付け始める。開いた入口の外は穏やかで晴れている。 実際の天気ではなく、一つの出来事が周囲を大きく揺さぶったたとえ。怒鳴り合いや被害再現なし。
+15. 架空の小さな集会所の机。手前で由来の絵巻を開き、野原で柱を立て始めた初期の一場面が見える。その奥の窓に現在の同じ会所と目印の木が見える。 同じ場所の始まりのいきさつを記したもの。占い、一般の昔話、実在寺院の伝承にしない。
+16. 野球場を斜め上から。無地の色分けで青のチームが最初に打席に立ち、橙のチームは守備位置へ。奥に二段の小さな表示板を置き、上段の青の列だけに順番を示す印。 一回の先攻する側のばん。打者側と表示上段の色を対応させ、実在球団なし。
+",data/batches/fixed-20261231-normal-208/crop-evidence.json,AI生成イラスト
+107120,さんすいが,さんすいが,中国で発達した絵画のジャンルである。,normal-fixed208-word-107120.png,架空の山と川を描いた一幅の中国山水画の例。淡墨の霧を挟む高峰と谷、小さな岸辺の舟、広い余白の配置。水墨の紙の質感を見せる。,sheets/fixed-20261231-normal-208.png,13,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 斜め上から実験展示用の透明な二つの無地の容器。片方は乳脂の層がうっすら浮いた牛乳、もう片方はその層を別の小さな皿に分けた均一な白い牛乳。皿を主役の容器の横に。 脂肪分を除いた牛乳が中心。ヨーグルトや粉ミルクにしない。
+2. 無地のフラットベッドスキャナーに普通の花の写真を置き、隣の画面に同じ角度・同じ形の花の写真が表示される。画面から原稿へ戻す構図にしない。 紙の写真をデジタル画像に変える関係が一目で分かる。印刷機や撮影の場面に見せない。
+3. 十分な食料、家具、予備の生活用品が整った落ち着いた家庭。手前に無地の貯金箱、隣に余裕のある数の硬貨を置き、奥に充足した生活の様子を描く。 お金・物にゆとりがある用法。宝くじや高級ブランドに依存しない。
+4. 子が友人に、空想の巨大な魚を捕まえたような大げさな身ぶりを見せ、そのすぐ後で両手を開いて笑い、友人も安心して笑い返す連続場面。魚は想像の輪郭だけ。 本気の話を訂正して冗談と明かす場面。相手をだます商取引や隠し事にしない。
+5. 修理前の三脚の椅子を比較。左は座れないほど壊れ、右は見た目に傷があっても安定して座れる。子は困り顔が少しほぐれ、右を選ぶ。 どちらも最良ではなく、右が相対的にまし。右だけ新品にしない。
+6. 種の教材。海から河口へ続く模式断面の中で、同じニジマスの生活史を川の小魚と海の成魚で表す。成魚は細長く銀色、尾と背に細かな黒点、淡い側線色。 海へ下るニジマスという関係と海の成魚が中心。鮭の遡上だけの絵や特定海域の推測は不可。
+7. 同じ小さな工作を二つの机で終える。完成した紙飛行機は同等、横の無数字タイマーは片方が短い弧でもう片方が長い弧。短時間側にも同程度の完成品。 得られる結果と時間の両方を比較できる。安さや速いだけの競争にしない。
+8. 明るい家で家族が年配の人の長寿の節目を祝う。中央の本人は赤いちゃんちゃんこと赤い頭巾、花束一つと小さなお祝いの席。 日本の還暦祝いの代表場面。全ての人がこの衣装を着るとの断定や生成数字なし。
+9. 初めて粘土を渡された二人が同じ時間で形を作る。片方が手本なしで立体の形を素早くとらえ、教える人がその成長の見込みに気づく。 上手に行う潜在力を具体的に示す。優劣の札や体格で能力を決めない。
+10. 弥生時代を学ぶ独自復元イラスト。手前に低いあぜで区切る小さな水田と稲、奥に草葺きの竪穴建物と独立した高床倉。緩い平野に集落をまとめる。 水田稲作と集落が共に分かる。近代農機や石垣の城、特定遺跡の復元と断定する要素なし。
+11. 浅い古代の海を横から。くびながりゅう一頭の胴は幅広く、細長い首に小さい頭、前後左右の四つの鰭を遠近を付けて見せる。尾は短めで推進の主役にしない。 長い首と四つの鰭の位置が判別できる。陸上恐竜・魚の尾鰭・現生ウミガメにしない。
+12. 同じ二種類の形の粒が反応して組み合わさる模式図を比較。下段だけに固定した淡色の表面を置き、同じ時点で下段の生成した組を多くする。表面の形と量は前後で全く同じ。 反応の速さが変わるが触媒は消費されない。粒の種類ではなく組が増え、特定の薬品・手順は描かない。
+13. 架空の山と川を描いた一幅の中国山水画の例。淡墨の霧を挟む高峰と谷、小さな岸辺の舟、広い余白の配置。水墨の紙の質感を見せる。 山と水が主役で、中国の山水画の代表的な考え方が伝わる。実在作品・落款・現実の特定名所は模写しない。
+14. 小さな地域の催しが取りやめになった直後、会場で複数の人が驚き、相談し、片付け始める。開いた入口の外は穏やかで晴れている。 実際の天気ではなく、一つの出来事が周囲を大きく揺さぶったたとえ。怒鳴り合いや被害再現なし。
+15. 架空の小さな集会所の机。手前で由来の絵巻を開き、野原で柱を立て始めた初期の一場面が見える。その奥の窓に現在の同じ会所と目印の木が見える。 同じ場所の始まりのいきさつを記したもの。占い、一般の昔話、実在寺院の伝承にしない。
+16. 野球場を斜め上から。無地の色分けで青のチームが最初に打席に立ち、橙のチームは守備位置へ。奥に二段の小さな表示板を置き、上段の青の列だけに順番を示す印。 一回の先攻する側のばん。打者側と表示上段の色を対応させ、実在球団なし。
+",data/batches/fixed-20261231-normal-208/crop-evidence.json,AI生成イラスト
+123742,あらし,嵐,社会や気持ちなどを激しくゆさぶる出来事や動きのたとえ。,normal-fixed208-word-123742.png,小さな地域の催しが取りやめになった直後、会場で複数の人が驚き、相談し、片付け始める。開いた入口の外は穏やかで晴れている。,sheets/fixed-20261231-normal-208.png,14,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 斜め上から実験展示用の透明な二つの無地の容器。片方は乳脂の層がうっすら浮いた牛乳、もう片方はその層を別の小さな皿に分けた均一な白い牛乳。皿を主役の容器の横に。 脂肪分を除いた牛乳が中心。ヨーグルトや粉ミルクにしない。
+2. 無地のフラットベッドスキャナーに普通の花の写真を置き、隣の画面に同じ角度・同じ形の花の写真が表示される。画面から原稿へ戻す構図にしない。 紙の写真をデジタル画像に変える関係が一目で分かる。印刷機や撮影の場面に見せない。
+3. 十分な食料、家具、予備の生活用品が整った落ち着いた家庭。手前に無地の貯金箱、隣に余裕のある数の硬貨を置き、奥に充足した生活の様子を描く。 お金・物にゆとりがある用法。宝くじや高級ブランドに依存しない。
+4. 子が友人に、空想の巨大な魚を捕まえたような大げさな身ぶりを見せ、そのすぐ後で両手を開いて笑い、友人も安心して笑い返す連続場面。魚は想像の輪郭だけ。 本気の話を訂正して冗談と明かす場面。相手をだます商取引や隠し事にしない。
+5. 修理前の三脚の椅子を比較。左は座れないほど壊れ、右は見た目に傷があっても安定して座れる。子は困り顔が少しほぐれ、右を選ぶ。 どちらも最良ではなく、右が相対的にまし。右だけ新品にしない。
+6. 種の教材。海から河口へ続く模式断面の中で、同じニジマスの生活史を川の小魚と海の成魚で表す。成魚は細長く銀色、尾と背に細かな黒点、淡い側線色。 海へ下るニジマスという関係と海の成魚が中心。鮭の遡上だけの絵や特定海域の推測は不可。
+7. 同じ小さな工作を二つの机で終える。完成した紙飛行機は同等、横の無数字タイマーは片方が短い弧でもう片方が長い弧。短時間側にも同程度の完成品。 得られる結果と時間の両方を比較できる。安さや速いだけの競争にしない。
+8. 明るい家で家族が年配の人の長寿の節目を祝う。中央の本人は赤いちゃんちゃんこと赤い頭巾、花束一つと小さなお祝いの席。 日本の還暦祝いの代表場面。全ての人がこの衣装を着るとの断定や生成数字なし。
+9. 初めて粘土を渡された二人が同じ時間で形を作る。片方が手本なしで立体の形を素早くとらえ、教える人がその成長の見込みに気づく。 上手に行う潜在力を具体的に示す。優劣の札や体格で能力を決めない。
+10. 弥生時代を学ぶ独自復元イラスト。手前に低いあぜで区切る小さな水田と稲、奥に草葺きの竪穴建物と独立した高床倉。緩い平野に集落をまとめる。 水田稲作と集落が共に分かる。近代農機や石垣の城、特定遺跡の復元と断定する要素なし。
+11. 浅い古代の海を横から。くびながりゅう一頭の胴は幅広く、細長い首に小さい頭、前後左右の四つの鰭を遠近を付けて見せる。尾は短めで推進の主役にしない。 長い首と四つの鰭の位置が判別できる。陸上恐竜・魚の尾鰭・現生ウミガメにしない。
+12. 同じ二種類の形の粒が反応して組み合わさる模式図を比較。下段だけに固定した淡色の表面を置き、同じ時点で下段の生成した組を多くする。表面の形と量は前後で全く同じ。 反応の速さが変わるが触媒は消費されない。粒の種類ではなく組が増え、特定の薬品・手順は描かない。
+13. 架空の山と川を描いた一幅の中国山水画の例。淡墨の霧を挟む高峰と谷、小さな岸辺の舟、広い余白の配置。水墨の紙の質感を見せる。 山と水が主役で、中国の山水画の代表的な考え方が伝わる。実在作品・落款・現実の特定名所は模写しない。
+14. 小さな地域の催しが取りやめになった直後、会場で複数の人が驚き、相談し、片付け始める。開いた入口の外は穏やかで晴れている。 実際の天気ではなく、一つの出来事が周囲を大きく揺さぶったたとえ。怒鳴り合いや被害再現なし。
+15. 架空の小さな集会所の机。手前で由来の絵巻を開き、野原で柱を立て始めた初期の一場面が見える。その奥の窓に現在の同じ会所と目印の木が見える。 同じ場所の始まりのいきさつを記したもの。占い、一般の昔話、実在寺院の伝承にしない。
+16. 野球場を斜め上から。無地の色分けで青のチームが最初に打席に立ち、橙のチームは守備位置へ。奥に二段の小さな表示板を置き、上段の青の列だけに順番を示す印。 一回の先攻する側のばん。打者側と表示上段の色を対応させ、実在球団なし。
+",data/batches/fixed-20261231-normal-208/crop-evidence.json,AI生成イラスト
+123763,えんぎ,縁起,ものごとが始まったいきさつ。寺や神社などの由来や、それを書いたものも指す。,normal-fixed208-word-123763.png,架空の小さな集会所の机。手前で由来の絵巻を開き、野原で柱を立て始めた初期の一場面が見える。その奥の窓に現在の同じ会所と目印の木が見える。,sheets/fixed-20261231-normal-208.png,15,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 斜め上から実験展示用の透明な二つの無地の容器。片方は乳脂の層がうっすら浮いた牛乳、もう片方はその層を別の小さな皿に分けた均一な白い牛乳。皿を主役の容器の横に。 脂肪分を除いた牛乳が中心。ヨーグルトや粉ミルクにしない。
+2. 無地のフラットベッドスキャナーに普通の花の写真を置き、隣の画面に同じ角度・同じ形の花の写真が表示される。画面から原稿へ戻す構図にしない。 紙の写真をデジタル画像に変える関係が一目で分かる。印刷機や撮影の場面に見せない。
+3. 十分な食料、家具、予備の生活用品が整った落ち着いた家庭。手前に無地の貯金箱、隣に余裕のある数の硬貨を置き、奥に充足した生活の様子を描く。 お金・物にゆとりがある用法。宝くじや高級ブランドに依存しない。
+4. 子が友人に、空想の巨大な魚を捕まえたような大げさな身ぶりを見せ、そのすぐ後で両手を開いて笑い、友人も安心して笑い返す連続場面。魚は想像の輪郭だけ。 本気の話を訂正して冗談と明かす場面。相手をだます商取引や隠し事にしない。
+5. 修理前の三脚の椅子を比較。左は座れないほど壊れ、右は見た目に傷があっても安定して座れる。子は困り顔が少しほぐれ、右を選ぶ。 どちらも最良ではなく、右が相対的にまし。右だけ新品にしない。
+6. 種の教材。海から河口へ続く模式断面の中で、同じニジマスの生活史を川の小魚と海の成魚で表す。成魚は細長く銀色、尾と背に細かな黒点、淡い側線色。 海へ下るニジマスという関係と海の成魚が中心。鮭の遡上だけの絵や特定海域の推測は不可。
+7. 同じ小さな工作を二つの机で終える。完成した紙飛行機は同等、横の無数字タイマーは片方が短い弧でもう片方が長い弧。短時間側にも同程度の完成品。 得られる結果と時間の両方を比較できる。安さや速いだけの競争にしない。
+8. 明るい家で家族が年配の人の長寿の節目を祝う。中央の本人は赤いちゃんちゃんこと赤い頭巾、花束一つと小さなお祝いの席。 日本の還暦祝いの代表場面。全ての人がこの衣装を着るとの断定や生成数字なし。
+9. 初めて粘土を渡された二人が同じ時間で形を作る。片方が手本なしで立体の形を素早くとらえ、教える人がその成長の見込みに気づく。 上手に行う潜在力を具体的に示す。優劣の札や体格で能力を決めない。
+10. 弥生時代を学ぶ独自復元イラスト。手前に低いあぜで区切る小さな水田と稲、奥に草葺きの竪穴建物と独立した高床倉。緩い平野に集落をまとめる。 水田稲作と集落が共に分かる。近代農機や石垣の城、特定遺跡の復元と断定する要素なし。
+11. 浅い古代の海を横から。くびながりゅう一頭の胴は幅広く、細長い首に小さい頭、前後左右の四つの鰭を遠近を付けて見せる。尾は短めで推進の主役にしない。 長い首と四つの鰭の位置が判別できる。陸上恐竜・魚の尾鰭・現生ウミガメにしない。
+12. 同じ二種類の形の粒が反応して組み合わさる模式図を比較。下段だけに固定した淡色の表面を置き、同じ時点で下段の生成した組を多くする。表面の形と量は前後で全く同じ。 反応の速さが変わるが触媒は消費されない。粒の種類ではなく組が増え、特定の薬品・手順は描かない。
+13. 架空の山と川を描いた一幅の中国山水画の例。淡墨の霧を挟む高峰と谷、小さな岸辺の舟、広い余白の配置。水墨の紙の質感を見せる。 山と水が主役で、中国の山水画の代表的な考え方が伝わる。実在作品・落款・現実の特定名所は模写しない。
+14. 小さな地域の催しが取りやめになった直後、会場で複数の人が驚き、相談し、片付け始める。開いた入口の外は穏やかで晴れている。 実際の天気ではなく、一つの出来事が周囲を大きく揺さぶったたとえ。怒鳴り合いや被害再現なし。
+15. 架空の小さな集会所の机。手前で由来の絵巻を開き、野原で柱を立て始めた初期の一場面が見える。その奥の窓に現在の同じ会所と目印の木が見える。 同じ場所の始まりのいきさつを記したもの。占い、一般の昔話、実在寺院の伝承にしない。
+16. 野球場を斜め上から。無地の色分けで青のチームが最初に打席に立ち、橙のチームは守備位置へ。奥に二段の小さな表示板を置き、上段の青の列だけに順番を示す印。 一回の先攻する側のばん。打者側と表示上段の色を対応させ、実在球団なし。
+",data/batches/fixed-20261231-normal-208/crop-evidence.json,AI生成イラスト
+123777,おもて,表,野球で、一回ごとに、先に こうげきする チームの ばん。,normal-fixed208-word-123777.png,野球場を斜め上から。無地の色分けで青のチームが最初に打席に立ち、橙のチームは守備位置へ。奥に二段の小さな表示板を置き、上段の青の列だけに順番を示す印。,sheets/fixed-20261231-normal-208.png,16,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 斜め上から実験展示用の透明な二つの無地の容器。片方は乳脂の層がうっすら浮いた牛乳、もう片方はその層を別の小さな皿に分けた均一な白い牛乳。皿を主役の容器の横に。 脂肪分を除いた牛乳が中心。ヨーグルトや粉ミルクにしない。
+2. 無地のフラットベッドスキャナーに普通の花の写真を置き、隣の画面に同じ角度・同じ形の花の写真が表示される。画面から原稿へ戻す構図にしない。 紙の写真をデジタル画像に変える関係が一目で分かる。印刷機や撮影の場面に見せない。
+3. 十分な食料、家具、予備の生活用品が整った落ち着いた家庭。手前に無地の貯金箱、隣に余裕のある数の硬貨を置き、奥に充足した生活の様子を描く。 お金・物にゆとりがある用法。宝くじや高級ブランドに依存しない。
+4. 子が友人に、空想の巨大な魚を捕まえたような大げさな身ぶりを見せ、そのすぐ後で両手を開いて笑い、友人も安心して笑い返す連続場面。魚は想像の輪郭だけ。 本気の話を訂正して冗談と明かす場面。相手をだます商取引や隠し事にしない。
+5. 修理前の三脚の椅子を比較。左は座れないほど壊れ、右は見た目に傷があっても安定して座れる。子は困り顔が少しほぐれ、右を選ぶ。 どちらも最良ではなく、右が相対的にまし。右だけ新品にしない。
+6. 種の教材。海から河口へ続く模式断面の中で、同じニジマスの生活史を川の小魚と海の成魚で表す。成魚は細長く銀色、尾と背に細かな黒点、淡い側線色。 海へ下るニジマスという関係と海の成魚が中心。鮭の遡上だけの絵や特定海域の推測は不可。
+7. 同じ小さな工作を二つの机で終える。完成した紙飛行機は同等、横の無数字タイマーは片方が短い弧でもう片方が長い弧。短時間側にも同程度の完成品。 得られる結果と時間の両方を比較できる。安さや速いだけの競争にしない。
+8. 明るい家で家族が年配の人の長寿の節目を祝う。中央の本人は赤いちゃんちゃんこと赤い頭巾、花束一つと小さなお祝いの席。 日本の還暦祝いの代表場面。全ての人がこの衣装を着るとの断定や生成数字なし。
+9. 初めて粘土を渡された二人が同じ時間で形を作る。片方が手本なしで立体の形を素早くとらえ、教える人がその成長の見込みに気づく。 上手に行う潜在力を具体的に示す。優劣の札や体格で能力を決めない。
+10. 弥生時代を学ぶ独自復元イラスト。手前に低いあぜで区切る小さな水田と稲、奥に草葺きの竪穴建物と独立した高床倉。緩い平野に集落をまとめる。 水田稲作と集落が共に分かる。近代農機や石垣の城、特定遺跡の復元と断定する要素なし。
+11. 浅い古代の海を横から。くびながりゅう一頭の胴は幅広く、細長い首に小さい頭、前後左右の四つの鰭を遠近を付けて見せる。尾は短めで推進の主役にしない。 長い首と四つの鰭の位置が判別できる。陸上恐竜・魚の尾鰭・現生ウミガメにしない。
+12. 同じ二種類の形の粒が反応して組み合わさる模式図を比較。下段だけに固定した淡色の表面を置き、同じ時点で下段の生成した組を多くする。表面の形と量は前後で全く同じ。 反応の速さが変わるが触媒は消費されない。粒の種類ではなく組が増え、特定の薬品・手順は描かない。
+13. 架空の山と川を描いた一幅の中国山水画の例。淡墨の霧を挟む高峰と谷、小さな岸辺の舟、広い余白の配置。水墨の紙の質感を見せる。 山と水が主役で、中国の山水画の代表的な考え方が伝わる。実在作品・落款・現実の特定名所は模写しない。
+14. 小さな地域の催しが取りやめになった直後、会場で複数の人が驚き、相談し、片付け始める。開いた入口の外は穏やかで晴れている。 実際の天気ではなく、一つの出来事が周囲を大きく揺さぶったたとえ。怒鳴り合いや被害再現なし。
+15. 架空の小さな集会所の机。手前で由来の絵巻を開き、野原で柱を立て始めた初期の一場面が見える。その奥の窓に現在の同じ会所と目印の木が見える。 同じ場所の始まりのいきさつを記したもの。占い、一般の昔話、実在寺院の伝承にしない。
+16. 野球場を斜め上から。無地の色分けで青のチームが最初に打席に立ち、橙のチームは守備位置へ。奥に二段の小さな表示板を置き、上段の青の列だけに順番を示す印。 一回の先攻する側のばん。打者側と表示上段の色を対応させ、実在球団なし。
+",data/batches/fixed-20261231-normal-208/crop-evidence.json,AI生成イラスト

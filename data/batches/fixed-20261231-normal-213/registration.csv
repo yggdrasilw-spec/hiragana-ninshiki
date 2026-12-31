@@ -1,0 +1,616 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+125646,よそ,よそ,何かを 気に かけない ようす。「人の はなしを よそに」など。,normal-fixed213-word-125646.png,片側で一人が話しているのに、隣の人は顔を向けず、手元の無地の作業に集中し続ける。話者の視線だけが相手へ向く構図。,sheets/fixed-20261231-normal-213.png,1,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 片側で一人が話しているのに、隣の人は顔を向けず、手元の無地の作業に集中し続ける。話者の視線だけが相手へ向く構図。 話を気にかけない場面。物理的に部屋を出ることや耳の病気ではない。
+2. 無名の歌い手が無地の小さな舞台で、一定の打点を刻む打楽器に合わせて言葉のリズムを表情と身振りで刻む。短い音の線と拍の点を控えめに。 旋律主体の歌唱より言葉をリズムに乗せる例。実在楽曲の歌詞、演者、固有ブランドなし。
+3. 家具を動かす架空の引っ越しで、一人が軽くはなさそうな工具箱の左右の取っ手を安定した姿勢で持ち、周りの人がその力に驚く。 強い力を持つ人という用法。土俵、まわし、無理な持ち上げ方の教示なし。
+4. 架空の共同広場で、さまざまな家庭から集まった人が、それぞれ持参した遊びの道具や手仕事を互いに教え、一つの遊びを新しく考える。服や顔立ちから特定の民族と判断させない。 異なる文化や考えが出会って混じる場の比喩。火にかけた実物の容器だけを描かない。
+5. 架空の地域活動の組織図。中心の一つの無地の事務局が同じ方法で三つの小さな支部へ作業を配る。上から、主となる事務局から三本が等しく分かれる。 いくつかの組織のもとになる一つを指す。家族の親、通信への侵入、実在団体の図なし。
+6. 器を作る職人が、大丈夫そうに見える仕上がりでも手を止めて細部を確かめ、もう一度ていねいに手直しする。手と表情と、同じ形の器を配置。 職人らしい気質を行動で示す。「肌」の体の表面や外見の図にしない。
+7. 地域の新しい工作サークルに、別の場所から来た人たちを受け入れる場面。担当者が扉を開き、新しく来た人へ用意していた席と道具を示す。 人を受け入れる人・組織の役割。単なる来訪者、食器の皿、実在団体の標識なし。
+8. 架空の町の清掃活動。中心の作業小屋から、三組のスタッフが道具を持って別々の持ち場へ向かう。俯瞰で小屋・出入口・三つの出発方向を示す。 活動を始めて戻る拠点。論拠を示す本や軍事拠点にしない。
+9. 無地の広場で話し合う二人。聞いていた人が、頭の上の小さな思いつきの絵と同じ形を口元側の吹き出しへ表し、自分の考えを初めて伝える。 心に思ったことを口に出す用法。嘔吐や隠していた過去の告白に見せない。
+10. 薄く静かな広場で、ほぼ全員の視線が、遠くで初めて動きだした無地の風車の展示へ同時に向く。中心は動く作品と人々の視線。 人々の関心が一つのものに集まる行為。縄を引く動作や力比べに見せない。
+11. 架空の郊外で建ったばかりの小さな工房に電気が届くことを示す。遠方の電力線と明るく灯った工房を一枚の風景に入れ、工房の利用者が喜ぶ。 供給が届く状態が主題。接続箇所の詳細や配線・ガス設備の手順なし。
+12. 架空の推理読み物を開く子。頁から、足跡、落ちた無地の鍵、誰もいない部屋の前の閉じた扉という手掛かりが小さく浮かび、右に探偵役が三つを並べて考える場面。 手掛かりから答えを推理する物語。既存キャラクター、具体的な侵入方法や犯罪の再現なし。
+13. 無地の窓口で、受付係がまだ期限内にある入場券を確認して通す。隣の枠では期限の過ぎた券を丁寧に返す。日付は数字なしで同じ暦の前後位置に示す。 規則上使える側と使えない側が判別できる。効果の強さや現金の額を表さない。
+14. 架空の店が新しい無地の絵柄の文房具を売り出し、同じ商品を選ぶ何人かの客が集まって棚のその品だけが減る。隣には別の柄の品が残る。 発売した物が人気になった様子。くじに当たる、標的に当たる絵ではない。
+15. 空っぽだった無地の小店舗を模様替えして開業する二人。右奥には掃除と陳列が済んだ同じ店、入口に初めて訪れる客が一人。手前で店を開く鍵を回す創業者。 以前からある店の通常営業ではなく、新しく事業を始める場面。店名や実在ブランドなし。
+16. 初めて小さな野菜の収穫をする子を畑の目線から。友人の隣で自分の手で野菜を箱に入れて、実際の体験に驚き喜ぶ。奥の見学者とは動作を分ける。 自ら経験したことに焦点。眺めるだけ、詳細な収穫手順の図にしない。
+",data/batches/fixed-20261231-normal-213/crop-evidence.json,AI生成イラスト
+125662,らっぷ,らっぷ,言葉をリズムに乗せて語る歌い方や、その音楽。,normal-fixed213-word-125662.png,無名の歌い手が無地の小さな舞台で、一定の打点を刻む打楽器に合わせて言葉のリズムを表情と身振りで刻む。短い音の線と拍の点を控えめに。,sheets/fixed-20261231-normal-213.png,2,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 片側で一人が話しているのに、隣の人は顔を向けず、手元の無地の作業に集中し続ける。話者の視線だけが相手へ向く構図。 話を気にかけない場面。物理的に部屋を出ることや耳の病気ではない。
+2. 無名の歌い手が無地の小さな舞台で、一定の打点を刻む打楽器に合わせて言葉のリズムを表情と身振りで刻む。短い音の線と拍の点を控えめに。 旋律主体の歌唱より言葉をリズムに乗せる例。実在楽曲の歌詞、演者、固有ブランドなし。
+3. 家具を動かす架空の引っ越しで、一人が軽くはなさそうな工具箱の左右の取っ手を安定した姿勢で持ち、周りの人がその力に驚く。 強い力を持つ人という用法。土俵、まわし、無理な持ち上げ方の教示なし。
+4. 架空の共同広場で、さまざまな家庭から集まった人が、それぞれ持参した遊びの道具や手仕事を互いに教え、一つの遊びを新しく考える。服や顔立ちから特定の民族と判断させない。 異なる文化や考えが出会って混じる場の比喩。火にかけた実物の容器だけを描かない。
+5. 架空の地域活動の組織図。中心の一つの無地の事務局が同じ方法で三つの小さな支部へ作業を配る。上から、主となる事務局から三本が等しく分かれる。 いくつかの組織のもとになる一つを指す。家族の親、通信への侵入、実在団体の図なし。
+6. 器を作る職人が、大丈夫そうに見える仕上がりでも手を止めて細部を確かめ、もう一度ていねいに手直しする。手と表情と、同じ形の器を配置。 職人らしい気質を行動で示す。「肌」の体の表面や外見の図にしない。
+7. 地域の新しい工作サークルに、別の場所から来た人たちを受け入れる場面。担当者が扉を開き、新しく来た人へ用意していた席と道具を示す。 人を受け入れる人・組織の役割。単なる来訪者、食器の皿、実在団体の標識なし。
+8. 架空の町の清掃活動。中心の作業小屋から、三組のスタッフが道具を持って別々の持ち場へ向かう。俯瞰で小屋・出入口・三つの出発方向を示す。 活動を始めて戻る拠点。論拠を示す本や軍事拠点にしない。
+9. 無地の広場で話し合う二人。聞いていた人が、頭の上の小さな思いつきの絵と同じ形を口元側の吹き出しへ表し、自分の考えを初めて伝える。 心に思ったことを口に出す用法。嘔吐や隠していた過去の告白に見せない。
+10. 薄く静かな広場で、ほぼ全員の視線が、遠くで初めて動きだした無地の風車の展示へ同時に向く。中心は動く作品と人々の視線。 人々の関心が一つのものに集まる行為。縄を引く動作や力比べに見せない。
+11. 架空の郊外で建ったばかりの小さな工房に電気が届くことを示す。遠方の電力線と明るく灯った工房を一枚の風景に入れ、工房の利用者が喜ぶ。 供給が届く状態が主題。接続箇所の詳細や配線・ガス設備の手順なし。
+12. 架空の推理読み物を開く子。頁から、足跡、落ちた無地の鍵、誰もいない部屋の前の閉じた扉という手掛かりが小さく浮かび、右に探偵役が三つを並べて考える場面。 手掛かりから答えを推理する物語。既存キャラクター、具体的な侵入方法や犯罪の再現なし。
+13. 無地の窓口で、受付係がまだ期限内にある入場券を確認して通す。隣の枠では期限の過ぎた券を丁寧に返す。日付は数字なしで同じ暦の前後位置に示す。 規則上使える側と使えない側が判別できる。効果の強さや現金の額を表さない。
+14. 架空の店が新しい無地の絵柄の文房具を売り出し、同じ商品を選ぶ何人かの客が集まって棚のその品だけが減る。隣には別の柄の品が残る。 発売した物が人気になった様子。くじに当たる、標的に当たる絵ではない。
+15. 空っぽだった無地の小店舗を模様替えして開業する二人。右奥には掃除と陳列が済んだ同じ店、入口に初めて訪れる客が一人。手前で店を開く鍵を回す創業者。 以前からある店の通常営業ではなく、新しく事業を始める場面。店名や実在ブランドなし。
+16. 初めて小さな野菜の収穫をする子を畑の目線から。友人の隣で自分の手で野菜を箱に入れて、実際の体験に驚き喜ぶ。奥の見学者とは動作を分ける。 自ら経験したことに焦点。眺めるだけ、詳細な収穫手順の図にしない。
+",data/batches/fixed-20261231-normal-213/crop-evidence.json,AI生成イラスト
+125678,りきし,力士,力の強い人。,normal-fixed213-word-125678.png,家具を動かす架空の引っ越しで、一人が軽くはなさそうな工具箱の左右の取っ手を安定した姿勢で持ち、周りの人がその力に驚く。,sheets/fixed-20261231-normal-213.png,3,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 片側で一人が話しているのに、隣の人は顔を向けず、手元の無地の作業に集中し続ける。話者の視線だけが相手へ向く構図。 話を気にかけない場面。物理的に部屋を出ることや耳の病気ではない。
+2. 無名の歌い手が無地の小さな舞台で、一定の打点を刻む打楽器に合わせて言葉のリズムを表情と身振りで刻む。短い音の線と拍の点を控えめに。 旋律主体の歌唱より言葉をリズムに乗せる例。実在楽曲の歌詞、演者、固有ブランドなし。
+3. 家具を動かす架空の引っ越しで、一人が軽くはなさそうな工具箱の左右の取っ手を安定した姿勢で持ち、周りの人がその力に驚く。 強い力を持つ人という用法。土俵、まわし、無理な持ち上げ方の教示なし。
+4. 架空の共同広場で、さまざまな家庭から集まった人が、それぞれ持参した遊びの道具や手仕事を互いに教え、一つの遊びを新しく考える。服や顔立ちから特定の民族と判断させない。 異なる文化や考えが出会って混じる場の比喩。火にかけた実物の容器だけを描かない。
+5. 架空の地域活動の組織図。中心の一つの無地の事務局が同じ方法で三つの小さな支部へ作業を配る。上から、主となる事務局から三本が等しく分かれる。 いくつかの組織のもとになる一つを指す。家族の親、通信への侵入、実在団体の図なし。
+6. 器を作る職人が、大丈夫そうに見える仕上がりでも手を止めて細部を確かめ、もう一度ていねいに手直しする。手と表情と、同じ形の器を配置。 職人らしい気質を行動で示す。「肌」の体の表面や外見の図にしない。
+7. 地域の新しい工作サークルに、別の場所から来た人たちを受け入れる場面。担当者が扉を開き、新しく来た人へ用意していた席と道具を示す。 人を受け入れる人・組織の役割。単なる来訪者、食器の皿、実在団体の標識なし。
+8. 架空の町の清掃活動。中心の作業小屋から、三組のスタッフが道具を持って別々の持ち場へ向かう。俯瞰で小屋・出入口・三つの出発方向を示す。 活動を始めて戻る拠点。論拠を示す本や軍事拠点にしない。
+9. 無地の広場で話し合う二人。聞いていた人が、頭の上の小さな思いつきの絵と同じ形を口元側の吹き出しへ表し、自分の考えを初めて伝える。 心に思ったことを口に出す用法。嘔吐や隠していた過去の告白に見せない。
+10. 薄く静かな広場で、ほぼ全員の視線が、遠くで初めて動きだした無地の風車の展示へ同時に向く。中心は動く作品と人々の視線。 人々の関心が一つのものに集まる行為。縄を引く動作や力比べに見せない。
+11. 架空の郊外で建ったばかりの小さな工房に電気が届くことを示す。遠方の電力線と明るく灯った工房を一枚の風景に入れ、工房の利用者が喜ぶ。 供給が届く状態が主題。接続箇所の詳細や配線・ガス設備の手順なし。
+12. 架空の推理読み物を開く子。頁から、足跡、落ちた無地の鍵、誰もいない部屋の前の閉じた扉という手掛かりが小さく浮かび、右に探偵役が三つを並べて考える場面。 手掛かりから答えを推理する物語。既存キャラクター、具体的な侵入方法や犯罪の再現なし。
+13. 無地の窓口で、受付係がまだ期限内にある入場券を確認して通す。隣の枠では期限の過ぎた券を丁寧に返す。日付は数字なしで同じ暦の前後位置に示す。 規則上使える側と使えない側が判別できる。効果の強さや現金の額を表さない。
+14. 架空の店が新しい無地の絵柄の文房具を売り出し、同じ商品を選ぶ何人かの客が集まって棚のその品だけが減る。隣には別の柄の品が残る。 発売した物が人気になった様子。くじに当たる、標的に当たる絵ではない。
+15. 空っぽだった無地の小店舗を模様替えして開業する二人。右奥には掃除と陳列が済んだ同じ店、入口に初めて訪れる客が一人。手前で店を開く鍵を回す創業者。 以前からある店の通常営業ではなく、新しく事業を始める場面。店名や実在ブランドなし。
+16. 初めて小さな野菜の収穫をする子を畑の目線から。友人の隣で自分の手で野菜を箱に入れて、実際の体験に驚き喜ぶ。奥の見学者とは動作を分ける。 自ら経験したことに焦点。眺めるだけ、詳細な収穫手順の図にしない。
+",data/batches/fixed-20261231-normal-213/crop-evidence.json,AI生成イラスト
+125707,るつぼ,坩堝,いろいろな文化や考えを持つ人が集まり、混じり合う場所のたとえ。,normal-fixed213-word-125707.png,架空の共同広場で、さまざまな家庭から集まった人が、それぞれ持参した遊びの道具や手仕事を互いに教え、一つの遊びを新しく考える。服や顔立ちから特定の民族と判断させない。,sheets/fixed-20261231-normal-213.png,4,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 片側で一人が話しているのに、隣の人は顔を向けず、手元の無地の作業に集中し続ける。話者の視線だけが相手へ向く構図。 話を気にかけない場面。物理的に部屋を出ることや耳の病気ではない。
+2. 無名の歌い手が無地の小さな舞台で、一定の打点を刻む打楽器に合わせて言葉のリズムを表情と身振りで刻む。短い音の線と拍の点を控えめに。 旋律主体の歌唱より言葉をリズムに乗せる例。実在楽曲の歌詞、演者、固有ブランドなし。
+3. 家具を動かす架空の引っ越しで、一人が軽くはなさそうな工具箱の左右の取っ手を安定した姿勢で持ち、周りの人がその力に驚く。 強い力を持つ人という用法。土俵、まわし、無理な持ち上げ方の教示なし。
+4. 架空の共同広場で、さまざまな家庭から集まった人が、それぞれ持参した遊びの道具や手仕事を互いに教え、一つの遊びを新しく考える。服や顔立ちから特定の民族と判断させない。 異なる文化や考えが出会って混じる場の比喩。火にかけた実物の容器だけを描かない。
+5. 架空の地域活動の組織図。中心の一つの無地の事務局が同じ方法で三つの小さな支部へ作業を配る。上から、主となる事務局から三本が等しく分かれる。 いくつかの組織のもとになる一つを指す。家族の親、通信への侵入、実在団体の図なし。
+6. 器を作る職人が、大丈夫そうに見える仕上がりでも手を止めて細部を確かめ、もう一度ていねいに手直しする。手と表情と、同じ形の器を配置。 職人らしい気質を行動で示す。「肌」の体の表面や外見の図にしない。
+7. 地域の新しい工作サークルに、別の場所から来た人たちを受け入れる場面。担当者が扉を開き、新しく来た人へ用意していた席と道具を示す。 人を受け入れる人・組織の役割。単なる来訪者、食器の皿、実在団体の標識なし。
+8. 架空の町の清掃活動。中心の作業小屋から、三組のスタッフが道具を持って別々の持ち場へ向かう。俯瞰で小屋・出入口・三つの出発方向を示す。 活動を始めて戻る拠点。論拠を示す本や軍事拠点にしない。
+9. 無地の広場で話し合う二人。聞いていた人が、頭の上の小さな思いつきの絵と同じ形を口元側の吹き出しへ表し、自分の考えを初めて伝える。 心に思ったことを口に出す用法。嘔吐や隠していた過去の告白に見せない。
+10. 薄く静かな広場で、ほぼ全員の視線が、遠くで初めて動きだした無地の風車の展示へ同時に向く。中心は動く作品と人々の視線。 人々の関心が一つのものに集まる行為。縄を引く動作や力比べに見せない。
+11. 架空の郊外で建ったばかりの小さな工房に電気が届くことを示す。遠方の電力線と明るく灯った工房を一枚の風景に入れ、工房の利用者が喜ぶ。 供給が届く状態が主題。接続箇所の詳細や配線・ガス設備の手順なし。
+12. 架空の推理読み物を開く子。頁から、足跡、落ちた無地の鍵、誰もいない部屋の前の閉じた扉という手掛かりが小さく浮かび、右に探偵役が三つを並べて考える場面。 手掛かりから答えを推理する物語。既存キャラクター、具体的な侵入方法や犯罪の再現なし。
+13. 無地の窓口で、受付係がまだ期限内にある入場券を確認して通す。隣の枠では期限の過ぎた券を丁寧に返す。日付は数字なしで同じ暦の前後位置に示す。 規則上使える側と使えない側が判別できる。効果の強さや現金の額を表さない。
+14. 架空の店が新しい無地の絵柄の文房具を売り出し、同じ商品を選ぶ何人かの客が集まって棚のその品だけが減る。隣には別の柄の品が残る。 発売した物が人気になった様子。くじに当たる、標的に当たる絵ではない。
+15. 空っぽだった無地の小店舗を模様替えして開業する二人。右奥には掃除と陳列が済んだ同じ店、入口に初めて訪れる客が一人。手前で店を開く鍵を回す創業者。 以前からある店の通常営業ではなく、新しく事業を始める場面。店名や実在ブランドなし。
+16. 初めて小さな野菜の収穫をする子を畑の目線から。友人の隣で自分の手で野菜を箱に入れて、実際の体験に驚き喜ぶ。奥の見学者とは動作を分ける。 自ら経験したことに焦点。眺めるだけ、詳細な収穫手順の図にしない。
+",data/batches/fixed-20261231-normal-213/crop-evidence.json,AI生成イラスト
+125847,おや,親,ほかの組織や機器などの、もとになるもの。,normal-fixed213-word-125847.png,架空の地域活動の組織図。中心の一つの無地の事務局が同じ方法で三つの小さな支部へ作業を配る。上から、主となる事務局から三本が等しく分かれる。,sheets/fixed-20261231-normal-213.png,5,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 片側で一人が話しているのに、隣の人は顔を向けず、手元の無地の作業に集中し続ける。話者の視線だけが相手へ向く構図。 話を気にかけない場面。物理的に部屋を出ることや耳の病気ではない。
+2. 無名の歌い手が無地の小さな舞台で、一定の打点を刻む打楽器に合わせて言葉のリズムを表情と身振りで刻む。短い音の線と拍の点を控えめに。 旋律主体の歌唱より言葉をリズムに乗せる例。実在楽曲の歌詞、演者、固有ブランドなし。
+3. 家具を動かす架空の引っ越しで、一人が軽くはなさそうな工具箱の左右の取っ手を安定した姿勢で持ち、周りの人がその力に驚く。 強い力を持つ人という用法。土俵、まわし、無理な持ち上げ方の教示なし。
+4. 架空の共同広場で、さまざまな家庭から集まった人が、それぞれ持参した遊びの道具や手仕事を互いに教え、一つの遊びを新しく考える。服や顔立ちから特定の民族と判断させない。 異なる文化や考えが出会って混じる場の比喩。火にかけた実物の容器だけを描かない。
+5. 架空の地域活動の組織図。中心の一つの無地の事務局が同じ方法で三つの小さな支部へ作業を配る。上から、主となる事務局から三本が等しく分かれる。 いくつかの組織のもとになる一つを指す。家族の親、通信への侵入、実在団体の図なし。
+6. 器を作る職人が、大丈夫そうに見える仕上がりでも手を止めて細部を確かめ、もう一度ていねいに手直しする。手と表情と、同じ形の器を配置。 職人らしい気質を行動で示す。「肌」の体の表面や外見の図にしない。
+7. 地域の新しい工作サークルに、別の場所から来た人たちを受け入れる場面。担当者が扉を開き、新しく来た人へ用意していた席と道具を示す。 人を受け入れる人・組織の役割。単なる来訪者、食器の皿、実在団体の標識なし。
+8. 架空の町の清掃活動。中心の作業小屋から、三組のスタッフが道具を持って別々の持ち場へ向かう。俯瞰で小屋・出入口・三つの出発方向を示す。 活動を始めて戻る拠点。論拠を示す本や軍事拠点にしない。
+9. 無地の広場で話し合う二人。聞いていた人が、頭の上の小さな思いつきの絵と同じ形を口元側の吹き出しへ表し、自分の考えを初めて伝える。 心に思ったことを口に出す用法。嘔吐や隠していた過去の告白に見せない。
+10. 薄く静かな広場で、ほぼ全員の視線が、遠くで初めて動きだした無地の風車の展示へ同時に向く。中心は動く作品と人々の視線。 人々の関心が一つのものに集まる行為。縄を引く動作や力比べに見せない。
+11. 架空の郊外で建ったばかりの小さな工房に電気が届くことを示す。遠方の電力線と明るく灯った工房を一枚の風景に入れ、工房の利用者が喜ぶ。 供給が届く状態が主題。接続箇所の詳細や配線・ガス設備の手順なし。
+12. 架空の推理読み物を開く子。頁から、足跡、落ちた無地の鍵、誰もいない部屋の前の閉じた扉という手掛かりが小さく浮かび、右に探偵役が三つを並べて考える場面。 手掛かりから答えを推理する物語。既存キャラクター、具体的な侵入方法や犯罪の再現なし。
+13. 無地の窓口で、受付係がまだ期限内にある入場券を確認して通す。隣の枠では期限の過ぎた券を丁寧に返す。日付は数字なしで同じ暦の前後位置に示す。 規則上使える側と使えない側が判別できる。効果の強さや現金の額を表さない。
+14. 架空の店が新しい無地の絵柄の文房具を売り出し、同じ商品を選ぶ何人かの客が集まって棚のその品だけが減る。隣には別の柄の品が残る。 発売した物が人気になった様子。くじに当たる、標的に当たる絵ではない。
+15. 空っぽだった無地の小店舗を模様替えして開業する二人。右奥には掃除と陳列が済んだ同じ店、入口に初めて訪れる客が一人。手前で店を開く鍵を回す創業者。 以前からある店の通常営業ではなく、新しく事業を始める場面。店名や実在ブランドなし。
+16. 初めて小さな野菜の収穫をする子を畑の目線から。友人の隣で自分の手で野菜を箱に入れて、実際の体験に驚き喜ぶ。奥の見学者とは動作を分ける。 自ら経験したことに焦点。眺めるだけ、詳細な収穫手順の図にしない。
+",data/batches/fixed-20261231-normal-213/crop-evidence.json,AI生成イラスト
+125868,はだ,肌,人の性格や気質。「職人肌」など。,normal-fixed213-word-125868.png,器を作る職人が、大丈夫そうに見える仕上がりでも手を止めて細部を確かめ、もう一度ていねいに手直しする。手と表情と、同じ形の器を配置。,sheets/fixed-20261231-normal-213.png,6,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 片側で一人が話しているのに、隣の人は顔を向けず、手元の無地の作業に集中し続ける。話者の視線だけが相手へ向く構図。 話を気にかけない場面。物理的に部屋を出ることや耳の病気ではない。
+2. 無名の歌い手が無地の小さな舞台で、一定の打点を刻む打楽器に合わせて言葉のリズムを表情と身振りで刻む。短い音の線と拍の点を控えめに。 旋律主体の歌唱より言葉をリズムに乗せる例。実在楽曲の歌詞、演者、固有ブランドなし。
+3. 家具を動かす架空の引っ越しで、一人が軽くはなさそうな工具箱の左右の取っ手を安定した姿勢で持ち、周りの人がその力に驚く。 強い力を持つ人という用法。土俵、まわし、無理な持ち上げ方の教示なし。
+4. 架空の共同広場で、さまざまな家庭から集まった人が、それぞれ持参した遊びの道具や手仕事を互いに教え、一つの遊びを新しく考える。服や顔立ちから特定の民族と判断させない。 異なる文化や考えが出会って混じる場の比喩。火にかけた実物の容器だけを描かない。
+5. 架空の地域活動の組織図。中心の一つの無地の事務局が同じ方法で三つの小さな支部へ作業を配る。上から、主となる事務局から三本が等しく分かれる。 いくつかの組織のもとになる一つを指す。家族の親、通信への侵入、実在団体の図なし。
+6. 器を作る職人が、大丈夫そうに見える仕上がりでも手を止めて細部を確かめ、もう一度ていねいに手直しする。手と表情と、同じ形の器を配置。 職人らしい気質を行動で示す。「肌」の体の表面や外見の図にしない。
+7. 地域の新しい工作サークルに、別の場所から来た人たちを受け入れる場面。担当者が扉を開き、新しく来た人へ用意していた席と道具を示す。 人を受け入れる人・組織の役割。単なる来訪者、食器の皿、実在団体の標識なし。
+8. 架空の町の清掃活動。中心の作業小屋から、三組のスタッフが道具を持って別々の持ち場へ向かう。俯瞰で小屋・出入口・三つの出発方向を示す。 活動を始めて戻る拠点。論拠を示す本や軍事拠点にしない。
+9. 無地の広場で話し合う二人。聞いていた人が、頭の上の小さな思いつきの絵と同じ形を口元側の吹き出しへ表し、自分の考えを初めて伝える。 心に思ったことを口に出す用法。嘔吐や隠していた過去の告白に見せない。
+10. 薄く静かな広場で、ほぼ全員の視線が、遠くで初めて動きだした無地の風車の展示へ同時に向く。中心は動く作品と人々の視線。 人々の関心が一つのものに集まる行為。縄を引く動作や力比べに見せない。
+11. 架空の郊外で建ったばかりの小さな工房に電気が届くことを示す。遠方の電力線と明るく灯った工房を一枚の風景に入れ、工房の利用者が喜ぶ。 供給が届く状態が主題。接続箇所の詳細や配線・ガス設備の手順なし。
+12. 架空の推理読み物を開く子。頁から、足跡、落ちた無地の鍵、誰もいない部屋の前の閉じた扉という手掛かりが小さく浮かび、右に探偵役が三つを並べて考える場面。 手掛かりから答えを推理する物語。既存キャラクター、具体的な侵入方法や犯罪の再現なし。
+13. 無地の窓口で、受付係がまだ期限内にある入場券を確認して通す。隣の枠では期限の過ぎた券を丁寧に返す。日付は数字なしで同じ暦の前後位置に示す。 規則上使える側と使えない側が判別できる。効果の強さや現金の額を表さない。
+14. 架空の店が新しい無地の絵柄の文房具を売り出し、同じ商品を選ぶ何人かの客が集まって棚のその品だけが減る。隣には別の柄の品が残る。 発売した物が人気になった様子。くじに当たる、標的に当たる絵ではない。
+15. 空っぽだった無地の小店舗を模様替えして開業する二人。右奥には掃除と陳列が済んだ同じ店、入口に初めて訪れる客が一人。手前で店を開く鍵を回す創業者。 以前からある店の通常営業ではなく、新しく事業を始める場面。店名や実在ブランドなし。
+16. 初めて小さな野菜の収穫をする子を畑の目線から。友人の隣で自分の手で野菜を箱に入れて、実際の体験に驚き喜ぶ。奥の見学者とは動作を分ける。 自ら経験したことに焦点。眺めるだけ、詳細な収穫手順の図にしない。
+",data/batches/fixed-20261231-normal-213/crop-evidence.json,AI生成イラスト
+125883,うけざら,受け皿,人や仕事などを引き受け、受け入れる人や組織。,normal-fixed213-word-125883.png,地域の新しい工作サークルに、別の場所から来た人たちを受け入れる場面。担当者が扉を開き、新しく来た人へ用意していた席と道具を示す。,sheets/fixed-20261231-normal-213.png,7,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 片側で一人が話しているのに、隣の人は顔を向けず、手元の無地の作業に集中し続ける。話者の視線だけが相手へ向く構図。 話を気にかけない場面。物理的に部屋を出ることや耳の病気ではない。
+2. 無名の歌い手が無地の小さな舞台で、一定の打点を刻む打楽器に合わせて言葉のリズムを表情と身振りで刻む。短い音の線と拍の点を控えめに。 旋律主体の歌唱より言葉をリズムに乗せる例。実在楽曲の歌詞、演者、固有ブランドなし。
+3. 家具を動かす架空の引っ越しで、一人が軽くはなさそうな工具箱の左右の取っ手を安定した姿勢で持ち、周りの人がその力に驚く。 強い力を持つ人という用法。土俵、まわし、無理な持ち上げ方の教示なし。
+4. 架空の共同広場で、さまざまな家庭から集まった人が、それぞれ持参した遊びの道具や手仕事を互いに教え、一つの遊びを新しく考える。服や顔立ちから特定の民族と判断させない。 異なる文化や考えが出会って混じる場の比喩。火にかけた実物の容器だけを描かない。
+5. 架空の地域活動の組織図。中心の一つの無地の事務局が同じ方法で三つの小さな支部へ作業を配る。上から、主となる事務局から三本が等しく分かれる。 いくつかの組織のもとになる一つを指す。家族の親、通信への侵入、実在団体の図なし。
+6. 器を作る職人が、大丈夫そうに見える仕上がりでも手を止めて細部を確かめ、もう一度ていねいに手直しする。手と表情と、同じ形の器を配置。 職人らしい気質を行動で示す。「肌」の体の表面や外見の図にしない。
+7. 地域の新しい工作サークルに、別の場所から来た人たちを受け入れる場面。担当者が扉を開き、新しく来た人へ用意していた席と道具を示す。 人を受け入れる人・組織の役割。単なる来訪者、食器の皿、実在団体の標識なし。
+8. 架空の町の清掃活動。中心の作業小屋から、三組のスタッフが道具を持って別々の持ち場へ向かう。俯瞰で小屋・出入口・三つの出発方向を示す。 活動を始めて戻る拠点。論拠を示す本や軍事拠点にしない。
+9. 無地の広場で話し合う二人。聞いていた人が、頭の上の小さな思いつきの絵と同じ形を口元側の吹き出しへ表し、自分の考えを初めて伝える。 心に思ったことを口に出す用法。嘔吐や隠していた過去の告白に見せない。
+10. 薄く静かな広場で、ほぼ全員の視線が、遠くで初めて動きだした無地の風車の展示へ同時に向く。中心は動く作品と人々の視線。 人々の関心が一つのものに集まる行為。縄を引く動作や力比べに見せない。
+11. 架空の郊外で建ったばかりの小さな工房に電気が届くことを示す。遠方の電力線と明るく灯った工房を一枚の風景に入れ、工房の利用者が喜ぶ。 供給が届く状態が主題。接続箇所の詳細や配線・ガス設備の手順なし。
+12. 架空の推理読み物を開く子。頁から、足跡、落ちた無地の鍵、誰もいない部屋の前の閉じた扉という手掛かりが小さく浮かび、右に探偵役が三つを並べて考える場面。 手掛かりから答えを推理する物語。既存キャラクター、具体的な侵入方法や犯罪の再現なし。
+13. 無地の窓口で、受付係がまだ期限内にある入場券を確認して通す。隣の枠では期限の過ぎた券を丁寧に返す。日付は数字なしで同じ暦の前後位置に示す。 規則上使える側と使えない側が判別できる。効果の強さや現金の額を表さない。
+14. 架空の店が新しい無地の絵柄の文房具を売り出し、同じ商品を選ぶ何人かの客が集まって棚のその品だけが減る。隣には別の柄の品が残る。 発売した物が人気になった様子。くじに当たる、標的に当たる絵ではない。
+15. 空っぽだった無地の小店舗を模様替えして開業する二人。右奥には掃除と陳列が済んだ同じ店、入口に初めて訪れる客が一人。手前で店を開く鍵を回す創業者。 以前からある店の通常営業ではなく、新しく事業を始める場面。店名や実在ブランドなし。
+16. 初めて小さな野菜の収穫をする子を畑の目線から。友人の隣で自分の手で野菜を箱に入れて、実際の体験に驚き喜ぶ。奥の見学者とは動作を分ける。 自ら経験したことに焦点。眺めるだけ、詳細な収穫手順の図にしない。
+",data/batches/fixed-20261231-normal-213/crop-evidence.json,AI生成イラスト
+126008,こんきょ,根拠,活動を進めるための拠点。,normal-fixed213-word-126008.png,架空の町の清掃活動。中心の作業小屋から、三組のスタッフが道具を持って別々の持ち場へ向かう。俯瞰で小屋・出入口・三つの出発方向を示す。,sheets/fixed-20261231-normal-213.png,8,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 片側で一人が話しているのに、隣の人は顔を向けず、手元の無地の作業に集中し続ける。話者の視線だけが相手へ向く構図。 話を気にかけない場面。物理的に部屋を出ることや耳の病気ではない。
+2. 無名の歌い手が無地の小さな舞台で、一定の打点を刻む打楽器に合わせて言葉のリズムを表情と身振りで刻む。短い音の線と拍の点を控えめに。 旋律主体の歌唱より言葉をリズムに乗せる例。実在楽曲の歌詞、演者、固有ブランドなし。
+3. 家具を動かす架空の引っ越しで、一人が軽くはなさそうな工具箱の左右の取っ手を安定した姿勢で持ち、周りの人がその力に驚く。 強い力を持つ人という用法。土俵、まわし、無理な持ち上げ方の教示なし。
+4. 架空の共同広場で、さまざまな家庭から集まった人が、それぞれ持参した遊びの道具や手仕事を互いに教え、一つの遊びを新しく考える。服や顔立ちから特定の民族と判断させない。 異なる文化や考えが出会って混じる場の比喩。火にかけた実物の容器だけを描かない。
+5. 架空の地域活動の組織図。中心の一つの無地の事務局が同じ方法で三つの小さな支部へ作業を配る。上から、主となる事務局から三本が等しく分かれる。 いくつかの組織のもとになる一つを指す。家族の親、通信への侵入、実在団体の図なし。
+6. 器を作る職人が、大丈夫そうに見える仕上がりでも手を止めて細部を確かめ、もう一度ていねいに手直しする。手と表情と、同じ形の器を配置。 職人らしい気質を行動で示す。「肌」の体の表面や外見の図にしない。
+7. 地域の新しい工作サークルに、別の場所から来た人たちを受け入れる場面。担当者が扉を開き、新しく来た人へ用意していた席と道具を示す。 人を受け入れる人・組織の役割。単なる来訪者、食器の皿、実在団体の標識なし。
+8. 架空の町の清掃活動。中心の作業小屋から、三組のスタッフが道具を持って別々の持ち場へ向かう。俯瞰で小屋・出入口・三つの出発方向を示す。 活動を始めて戻る拠点。論拠を示す本や軍事拠点にしない。
+9. 無地の広場で話し合う二人。聞いていた人が、頭の上の小さな思いつきの絵と同じ形を口元側の吹き出しへ表し、自分の考えを初めて伝える。 心に思ったことを口に出す用法。嘔吐や隠していた過去の告白に見せない。
+10. 薄く静かな広場で、ほぼ全員の視線が、遠くで初めて動きだした無地の風車の展示へ同時に向く。中心は動く作品と人々の視線。 人々の関心が一つのものに集まる行為。縄を引く動作や力比べに見せない。
+11. 架空の郊外で建ったばかりの小さな工房に電気が届くことを示す。遠方の電力線と明るく灯った工房を一枚の風景に入れ、工房の利用者が喜ぶ。 供給が届く状態が主題。接続箇所の詳細や配線・ガス設備の手順なし。
+12. 架空の推理読み物を開く子。頁から、足跡、落ちた無地の鍵、誰もいない部屋の前の閉じた扉という手掛かりが小さく浮かび、右に探偵役が三つを並べて考える場面。 手掛かりから答えを推理する物語。既存キャラクター、具体的な侵入方法や犯罪の再現なし。
+13. 無地の窓口で、受付係がまだ期限内にある入場券を確認して通す。隣の枠では期限の過ぎた券を丁寧に返す。日付は数字なしで同じ暦の前後位置に示す。 規則上使える側と使えない側が判別できる。効果の強さや現金の額を表さない。
+14. 架空の店が新しい無地の絵柄の文房具を売り出し、同じ商品を選ぶ何人かの客が集まって棚のその品だけが減る。隣には別の柄の品が残る。 発売した物が人気になった様子。くじに当たる、標的に当たる絵ではない。
+15. 空っぽだった無地の小店舗を模様替えして開業する二人。右奥には掃除と陳列が済んだ同じ店、入口に初めて訪れる客が一人。手前で店を開く鍵を回す創業者。 以前からある店の通常営業ではなく、新しく事業を始める場面。店名や実在ブランドなし。
+16. 初めて小さな野菜の収穫をする子を畑の目線から。友人の隣で自分の手で野菜を箱に入れて、実際の体験に驚き喜ぶ。奥の見学者とは動作を分ける。 自ら経験したことに焦点。眺めるだけ、詳細な収穫手順の図にしない。
+",data/batches/fixed-20261231-normal-213/crop-evidence.json,AI生成イラスト
+126059,はく,吐く,思ったことなどを、口に出して言うこと。,normal-fixed213-word-126059.png,無地の広場で話し合う二人。聞いていた人が、頭の上の小さな思いつきの絵と同じ形を口元側の吹き出しへ表し、自分の考えを初めて伝える。,sheets/fixed-20261231-normal-213.png,9,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 片側で一人が話しているのに、隣の人は顔を向けず、手元の無地の作業に集中し続ける。話者の視線だけが相手へ向く構図。 話を気にかけない場面。物理的に部屋を出ることや耳の病気ではない。
+2. 無名の歌い手が無地の小さな舞台で、一定の打点を刻む打楽器に合わせて言葉のリズムを表情と身振りで刻む。短い音の線と拍の点を控えめに。 旋律主体の歌唱より言葉をリズムに乗せる例。実在楽曲の歌詞、演者、固有ブランドなし。
+3. 家具を動かす架空の引っ越しで、一人が軽くはなさそうな工具箱の左右の取っ手を安定した姿勢で持ち、周りの人がその力に驚く。 強い力を持つ人という用法。土俵、まわし、無理な持ち上げ方の教示なし。
+4. 架空の共同広場で、さまざまな家庭から集まった人が、それぞれ持参した遊びの道具や手仕事を互いに教え、一つの遊びを新しく考える。服や顔立ちから特定の民族と判断させない。 異なる文化や考えが出会って混じる場の比喩。火にかけた実物の容器だけを描かない。
+5. 架空の地域活動の組織図。中心の一つの無地の事務局が同じ方法で三つの小さな支部へ作業を配る。上から、主となる事務局から三本が等しく分かれる。 いくつかの組織のもとになる一つを指す。家族の親、通信への侵入、実在団体の図なし。
+6. 器を作る職人が、大丈夫そうに見える仕上がりでも手を止めて細部を確かめ、もう一度ていねいに手直しする。手と表情と、同じ形の器を配置。 職人らしい気質を行動で示す。「肌」の体の表面や外見の図にしない。
+7. 地域の新しい工作サークルに、別の場所から来た人たちを受け入れる場面。担当者が扉を開き、新しく来た人へ用意していた席と道具を示す。 人を受け入れる人・組織の役割。単なる来訪者、食器の皿、実在団体の標識なし。
+8. 架空の町の清掃活動。中心の作業小屋から、三組のスタッフが道具を持って別々の持ち場へ向かう。俯瞰で小屋・出入口・三つの出発方向を示す。 活動を始めて戻る拠点。論拠を示す本や軍事拠点にしない。
+9. 無地の広場で話し合う二人。聞いていた人が、頭の上の小さな思いつきの絵と同じ形を口元側の吹き出しへ表し、自分の考えを初めて伝える。 心に思ったことを口に出す用法。嘔吐や隠していた過去の告白に見せない。
+10. 薄く静かな広場で、ほぼ全員の視線が、遠くで初めて動きだした無地の風車の展示へ同時に向く。中心は動く作品と人々の視線。 人々の関心が一つのものに集まる行為。縄を引く動作や力比べに見せない。
+11. 架空の郊外で建ったばかりの小さな工房に電気が届くことを示す。遠方の電力線と明るく灯った工房を一枚の風景に入れ、工房の利用者が喜ぶ。 供給が届く状態が主題。接続箇所の詳細や配線・ガス設備の手順なし。
+12. 架空の推理読み物を開く子。頁から、足跡、落ちた無地の鍵、誰もいない部屋の前の閉じた扉という手掛かりが小さく浮かび、右に探偵役が三つを並べて考える場面。 手掛かりから答えを推理する物語。既存キャラクター、具体的な侵入方法や犯罪の再現なし。
+13. 無地の窓口で、受付係がまだ期限内にある入場券を確認して通す。隣の枠では期限の過ぎた券を丁寧に返す。日付は数字なしで同じ暦の前後位置に示す。 規則上使える側と使えない側が判別できる。効果の強さや現金の額を表さない。
+14. 架空の店が新しい無地の絵柄の文房具を売り出し、同じ商品を選ぶ何人かの客が集まって棚のその品だけが減る。隣には別の柄の品が残る。 発売した物が人気になった様子。くじに当たる、標的に当たる絵ではない。
+15. 空っぽだった無地の小店舗を模様替えして開業する二人。右奥には掃除と陳列が済んだ同じ店、入口に初めて訪れる客が一人。手前で店を開く鍵を回す創業者。 以前からある店の通常営業ではなく、新しく事業を始める場面。店名や実在ブランドなし。
+16. 初めて小さな野菜の収穫をする子を畑の目線から。友人の隣で自分の手で野菜を箱に入れて、実際の体験に驚き喜ぶ。奥の見学者とは動作を分ける。 自ら経験したことに焦点。眺めるだけ、詳細な収穫手順の図にしない。
+",data/batches/fixed-20261231-normal-213/crop-evidence.json,AI生成イラスト
+126064,ひく,引く,人の関心などを集めること。,normal-fixed213-word-126064.png,薄く静かな広場で、ほぼ全員の視線が、遠くで初めて動きだした無地の風車の展示へ同時に向く。中心は動く作品と人々の視線。,sheets/fixed-20261231-normal-213.png,10,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 片側で一人が話しているのに、隣の人は顔を向けず、手元の無地の作業に集中し続ける。話者の視線だけが相手へ向く構図。 話を気にかけない場面。物理的に部屋を出ることや耳の病気ではない。
+2. 無名の歌い手が無地の小さな舞台で、一定の打点を刻む打楽器に合わせて言葉のリズムを表情と身振りで刻む。短い音の線と拍の点を控えめに。 旋律主体の歌唱より言葉をリズムに乗せる例。実在楽曲の歌詞、演者、固有ブランドなし。
+3. 家具を動かす架空の引っ越しで、一人が軽くはなさそうな工具箱の左右の取っ手を安定した姿勢で持ち、周りの人がその力に驚く。 強い力を持つ人という用法。土俵、まわし、無理な持ち上げ方の教示なし。
+4. 架空の共同広場で、さまざまな家庭から集まった人が、それぞれ持参した遊びの道具や手仕事を互いに教え、一つの遊びを新しく考える。服や顔立ちから特定の民族と判断させない。 異なる文化や考えが出会って混じる場の比喩。火にかけた実物の容器だけを描かない。
+5. 架空の地域活動の組織図。中心の一つの無地の事務局が同じ方法で三つの小さな支部へ作業を配る。上から、主となる事務局から三本が等しく分かれる。 いくつかの組織のもとになる一つを指す。家族の親、通信への侵入、実在団体の図なし。
+6. 器を作る職人が、大丈夫そうに見える仕上がりでも手を止めて細部を確かめ、もう一度ていねいに手直しする。手と表情と、同じ形の器を配置。 職人らしい気質を行動で示す。「肌」の体の表面や外見の図にしない。
+7. 地域の新しい工作サークルに、別の場所から来た人たちを受け入れる場面。担当者が扉を開き、新しく来た人へ用意していた席と道具を示す。 人を受け入れる人・組織の役割。単なる来訪者、食器の皿、実在団体の標識なし。
+8. 架空の町の清掃活動。中心の作業小屋から、三組のスタッフが道具を持って別々の持ち場へ向かう。俯瞰で小屋・出入口・三つの出発方向を示す。 活動を始めて戻る拠点。論拠を示す本や軍事拠点にしない。
+9. 無地の広場で話し合う二人。聞いていた人が、頭の上の小さな思いつきの絵と同じ形を口元側の吹き出しへ表し、自分の考えを初めて伝える。 心に思ったことを口に出す用法。嘔吐や隠していた過去の告白に見せない。
+10. 薄く静かな広場で、ほぼ全員の視線が、遠くで初めて動きだした無地の風車の展示へ同時に向く。中心は動く作品と人々の視線。 人々の関心が一つのものに集まる行為。縄を引く動作や力比べに見せない。
+11. 架空の郊外で建ったばかりの小さな工房に電気が届くことを示す。遠方の電力線と明るく灯った工房を一枚の風景に入れ、工房の利用者が喜ぶ。 供給が届く状態が主題。接続箇所の詳細や配線・ガス設備の手順なし。
+12. 架空の推理読み物を開く子。頁から、足跡、落ちた無地の鍵、誰もいない部屋の前の閉じた扉という手掛かりが小さく浮かび、右に探偵役が三つを並べて考える場面。 手掛かりから答えを推理する物語。既存キャラクター、具体的な侵入方法や犯罪の再現なし。
+13. 無地の窓口で、受付係がまだ期限内にある入場券を確認して通す。隣の枠では期限の過ぎた券を丁寧に返す。日付は数字なしで同じ暦の前後位置に示す。 規則上使える側と使えない側が判別できる。効果の強さや現金の額を表さない。
+14. 架空の店が新しい無地の絵柄の文房具を売り出し、同じ商品を選ぶ何人かの客が集まって棚のその品だけが減る。隣には別の柄の品が残る。 発売した物が人気になった様子。くじに当たる、標的に当たる絵ではない。
+15. 空っぽだった無地の小店舗を模様替えして開業する二人。右奥には掃除と陳列が済んだ同じ店、入口に初めて訪れる客が一人。手前で店を開く鍵を回す創業者。 以前からある店の通常営業ではなく、新しく事業を始める場面。店名や実在ブランドなし。
+16. 初めて小さな野菜の収穫をする子を畑の目線から。友人の隣で自分の手で野菜を箱に入れて、実際の体験に驚き喜ぶ。奥の見学者とは動作を分ける。 自ら経験したことに焦点。眺めるだけ、詳細な収穫手順の図にしない。
+",data/batches/fixed-20261231-normal-213/crop-evidence.json,AI生成イラスト
+126074,ひく,引く,でんきや ガスが とどく ように すること。,normal-fixed213-word-126074.png,架空の郊外で建ったばかりの小さな工房に電気が届くことを示す。遠方の電力線と明るく灯った工房を一枚の風景に入れ、工房の利用者が喜ぶ。,sheets/fixed-20261231-normal-213.png,11,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 片側で一人が話しているのに、隣の人は顔を向けず、手元の無地の作業に集中し続ける。話者の視線だけが相手へ向く構図。 話を気にかけない場面。物理的に部屋を出ることや耳の病気ではない。
+2. 無名の歌い手が無地の小さな舞台で、一定の打点を刻む打楽器に合わせて言葉のリズムを表情と身振りで刻む。短い音の線と拍の点を控えめに。 旋律主体の歌唱より言葉をリズムに乗せる例。実在楽曲の歌詞、演者、固有ブランドなし。
+3. 家具を動かす架空の引っ越しで、一人が軽くはなさそうな工具箱の左右の取っ手を安定した姿勢で持ち、周りの人がその力に驚く。 強い力を持つ人という用法。土俵、まわし、無理な持ち上げ方の教示なし。
+4. 架空の共同広場で、さまざまな家庭から集まった人が、それぞれ持参した遊びの道具や手仕事を互いに教え、一つの遊びを新しく考える。服や顔立ちから特定の民族と判断させない。 異なる文化や考えが出会って混じる場の比喩。火にかけた実物の容器だけを描かない。
+5. 架空の地域活動の組織図。中心の一つの無地の事務局が同じ方法で三つの小さな支部へ作業を配る。上から、主となる事務局から三本が等しく分かれる。 いくつかの組織のもとになる一つを指す。家族の親、通信への侵入、実在団体の図なし。
+6. 器を作る職人が、大丈夫そうに見える仕上がりでも手を止めて細部を確かめ、もう一度ていねいに手直しする。手と表情と、同じ形の器を配置。 職人らしい気質を行動で示す。「肌」の体の表面や外見の図にしない。
+7. 地域の新しい工作サークルに、別の場所から来た人たちを受け入れる場面。担当者が扉を開き、新しく来た人へ用意していた席と道具を示す。 人を受け入れる人・組織の役割。単なる来訪者、食器の皿、実在団体の標識なし。
+8. 架空の町の清掃活動。中心の作業小屋から、三組のスタッフが道具を持って別々の持ち場へ向かう。俯瞰で小屋・出入口・三つの出発方向を示す。 活動を始めて戻る拠点。論拠を示す本や軍事拠点にしない。
+9. 無地の広場で話し合う二人。聞いていた人が、頭の上の小さな思いつきの絵と同じ形を口元側の吹き出しへ表し、自分の考えを初めて伝える。 心に思ったことを口に出す用法。嘔吐や隠していた過去の告白に見せない。
+10. 薄く静かな広場で、ほぼ全員の視線が、遠くで初めて動きだした無地の風車の展示へ同時に向く。中心は動く作品と人々の視線。 人々の関心が一つのものに集まる行為。縄を引く動作や力比べに見せない。
+11. 架空の郊外で建ったばかりの小さな工房に電気が届くことを示す。遠方の電力線と明るく灯った工房を一枚の風景に入れ、工房の利用者が喜ぶ。 供給が届く状態が主題。接続箇所の詳細や配線・ガス設備の手順なし。
+12. 架空の推理読み物を開く子。頁から、足跡、落ちた無地の鍵、誰もいない部屋の前の閉じた扉という手掛かりが小さく浮かび、右に探偵役が三つを並べて考える場面。 手掛かりから答えを推理する物語。既存キャラクター、具体的な侵入方法や犯罪の再現なし。
+13. 無地の窓口で、受付係がまだ期限内にある入場券を確認して通す。隣の枠では期限の過ぎた券を丁寧に返す。日付は数字なしで同じ暦の前後位置に示す。 規則上使える側と使えない側が判別できる。効果の強さや現金の額を表さない。
+14. 架空の店が新しい無地の絵柄の文房具を売り出し、同じ商品を選ぶ何人かの客が集まって棚のその品だけが減る。隣には別の柄の品が残る。 発売した物が人気になった様子。くじに当たる、標的に当たる絵ではない。
+15. 空っぽだった無地の小店舗を模様替えして開業する二人。右奥には掃除と陳列が済んだ同じ店、入口に初めて訪れる客が一人。手前で店を開く鍵を回す創業者。 以前からある店の通常営業ではなく、新しく事業を始める場面。店名や実在ブランドなし。
+16. 初めて小さな野菜の収穫をする子を畑の目線から。友人の隣で自分の手で野菜を箱に入れて、実際の体験に驚き喜ぶ。奥の見学者とは動作を分ける。 自ら経験したことに焦点。眺めるだけ、詳細な収穫手順の図にしない。
+",data/batches/fixed-20261231-normal-213/crop-evidence.json,AI生成イラスト
+126198,ゆうこう,有効,きまりや法律に照らして、効力が認められること。,normal-fixed213-word-126198.png,無地の窓口で、受付係がまだ期限内にある入場券を確認して通す。隣の枠では期限の過ぎた券を丁寧に返す。日付は数字なしで同じ暦の前後位置に示す。,sheets/fixed-20261231-normal-213.png,13,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 片側で一人が話しているのに、隣の人は顔を向けず、手元の無地の作業に集中し続ける。話者の視線だけが相手へ向く構図。 話を気にかけない場面。物理的に部屋を出ることや耳の病気ではない。
+2. 無名の歌い手が無地の小さな舞台で、一定の打点を刻む打楽器に合わせて言葉のリズムを表情と身振りで刻む。短い音の線と拍の点を控えめに。 旋律主体の歌唱より言葉をリズムに乗せる例。実在楽曲の歌詞、演者、固有ブランドなし。
+3. 家具を動かす架空の引っ越しで、一人が軽くはなさそうな工具箱の左右の取っ手を安定した姿勢で持ち、周りの人がその力に驚く。 強い力を持つ人という用法。土俵、まわし、無理な持ち上げ方の教示なし。
+4. 架空の共同広場で、さまざまな家庭から集まった人が、それぞれ持参した遊びの道具や手仕事を互いに教え、一つの遊びを新しく考える。服や顔立ちから特定の民族と判断させない。 異なる文化や考えが出会って混じる場の比喩。火にかけた実物の容器だけを描かない。
+5. 架空の地域活動の組織図。中心の一つの無地の事務局が同じ方法で三つの小さな支部へ作業を配る。上から、主となる事務局から三本が等しく分かれる。 いくつかの組織のもとになる一つを指す。家族の親、通信への侵入、実在団体の図なし。
+6. 器を作る職人が、大丈夫そうに見える仕上がりでも手を止めて細部を確かめ、もう一度ていねいに手直しする。手と表情と、同じ形の器を配置。 職人らしい気質を行動で示す。「肌」の体の表面や外見の図にしない。
+7. 地域の新しい工作サークルに、別の場所から来た人たちを受け入れる場面。担当者が扉を開き、新しく来た人へ用意していた席と道具を示す。 人を受け入れる人・組織の役割。単なる来訪者、食器の皿、実在団体の標識なし。
+8. 架空の町の清掃活動。中心の作業小屋から、三組のスタッフが道具を持って別々の持ち場へ向かう。俯瞰で小屋・出入口・三つの出発方向を示す。 活動を始めて戻る拠点。論拠を示す本や軍事拠点にしない。
+9. 無地の広場で話し合う二人。聞いていた人が、頭の上の小さな思いつきの絵と同じ形を口元側の吹き出しへ表し、自分の考えを初めて伝える。 心に思ったことを口に出す用法。嘔吐や隠していた過去の告白に見せない。
+10. 薄く静かな広場で、ほぼ全員の視線が、遠くで初めて動きだした無地の風車の展示へ同時に向く。中心は動く作品と人々の視線。 人々の関心が一つのものに集まる行為。縄を引く動作や力比べに見せない。
+11. 架空の郊外で建ったばかりの小さな工房に電気が届くことを示す。遠方の電力線と明るく灯った工房を一枚の風景に入れ、工房の利用者が喜ぶ。 供給が届く状態が主題。接続箇所の詳細や配線・ガス設備の手順なし。
+12. 架空の推理読み物を開く子。頁から、足跡、落ちた無地の鍵、誰もいない部屋の前の閉じた扉という手掛かりが小さく浮かび、右に探偵役が三つを並べて考える場面。 手掛かりから答えを推理する物語。既存キャラクター、具体的な侵入方法や犯罪の再現なし。
+13. 無地の窓口で、受付係がまだ期限内にある入場券を確認して通す。隣の枠では期限の過ぎた券を丁寧に返す。日付は数字なしで同じ暦の前後位置に示す。 規則上使える側と使えない側が判別できる。効果の強さや現金の額を表さない。
+14. 架空の店が新しい無地の絵柄の文房具を売り出し、同じ商品を選ぶ何人かの客が集まって棚のその品だけが減る。隣には別の柄の品が残る。 発売した物が人気になった様子。くじに当たる、標的に当たる絵ではない。
+15. 空っぽだった無地の小店舗を模様替えして開業する二人。右奥には掃除と陳列が済んだ同じ店、入口に初めて訪れる客が一人。手前で店を開く鍵を回す創業者。 以前からある店の通常営業ではなく、新しく事業を始める場面。店名や実在ブランドなし。
+16. 初めて小さな野菜の収穫をする子を畑の目線から。友人の隣で自分の手で野菜を箱に入れて、実際の体験に驚き喜ぶ。奥の見学者とは動作を分ける。 自ら経験したことに焦点。眺めるだけ、詳細な収穫手順の図にしない。
+",data/batches/fixed-20261231-normal-213/crop-evidence.json,AI生成イラスト
+126284,あたる,当たる,売り出した ものなどが 人気に なる こと。,normal-fixed213-word-126284.png,架空の店が新しい無地の絵柄の文房具を売り出し、同じ商品を選ぶ何人かの客が集まって棚のその品だけが減る。隣には別の柄の品が残る。,sheets/fixed-20261231-normal-213.png,14,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 片側で一人が話しているのに、隣の人は顔を向けず、手元の無地の作業に集中し続ける。話者の視線だけが相手へ向く構図。 話を気にかけない場面。物理的に部屋を出ることや耳の病気ではない。
+2. 無名の歌い手が無地の小さな舞台で、一定の打点を刻む打楽器に合わせて言葉のリズムを表情と身振りで刻む。短い音の線と拍の点を控えめに。 旋律主体の歌唱より言葉をリズムに乗せる例。実在楽曲の歌詞、演者、固有ブランドなし。
+3. 家具を動かす架空の引っ越しで、一人が軽くはなさそうな工具箱の左右の取っ手を安定した姿勢で持ち、周りの人がその力に驚く。 強い力を持つ人という用法。土俵、まわし、無理な持ち上げ方の教示なし。
+4. 架空の共同広場で、さまざまな家庭から集まった人が、それぞれ持参した遊びの道具や手仕事を互いに教え、一つの遊びを新しく考える。服や顔立ちから特定の民族と判断させない。 異なる文化や考えが出会って混じる場の比喩。火にかけた実物の容器だけを描かない。
+5. 架空の地域活動の組織図。中心の一つの無地の事務局が同じ方法で三つの小さな支部へ作業を配る。上から、主となる事務局から三本が等しく分かれる。 いくつかの組織のもとになる一つを指す。家族の親、通信への侵入、実在団体の図なし。
+6. 器を作る職人が、大丈夫そうに見える仕上がりでも手を止めて細部を確かめ、もう一度ていねいに手直しする。手と表情と、同じ形の器を配置。 職人らしい気質を行動で示す。「肌」の体の表面や外見の図にしない。
+7. 地域の新しい工作サークルに、別の場所から来た人たちを受け入れる場面。担当者が扉を開き、新しく来た人へ用意していた席と道具を示す。 人を受け入れる人・組織の役割。単なる来訪者、食器の皿、実在団体の標識なし。
+8. 架空の町の清掃活動。中心の作業小屋から、三組のスタッフが道具を持って別々の持ち場へ向かう。俯瞰で小屋・出入口・三つの出発方向を示す。 活動を始めて戻る拠点。論拠を示す本や軍事拠点にしない。
+9. 無地の広場で話し合う二人。聞いていた人が、頭の上の小さな思いつきの絵と同じ形を口元側の吹き出しへ表し、自分の考えを初めて伝える。 心に思ったことを口に出す用法。嘔吐や隠していた過去の告白に見せない。
+10. 薄く静かな広場で、ほぼ全員の視線が、遠くで初めて動きだした無地の風車の展示へ同時に向く。中心は動く作品と人々の視線。 人々の関心が一つのものに集まる行為。縄を引く動作や力比べに見せない。
+11. 架空の郊外で建ったばかりの小さな工房に電気が届くことを示す。遠方の電力線と明るく灯った工房を一枚の風景に入れ、工房の利用者が喜ぶ。 供給が届く状態が主題。接続箇所の詳細や配線・ガス設備の手順なし。
+12. 架空の推理読み物を開く子。頁から、足跡、落ちた無地の鍵、誰もいない部屋の前の閉じた扉という手掛かりが小さく浮かび、右に探偵役が三つを並べて考える場面。 手掛かりから答えを推理する物語。既存キャラクター、具体的な侵入方法や犯罪の再現なし。
+13. 無地の窓口で、受付係がまだ期限内にある入場券を確認して通す。隣の枠では期限の過ぎた券を丁寧に返す。日付は数字なしで同じ暦の前後位置に示す。 規則上使える側と使えない側が判別できる。効果の強さや現金の額を表さない。
+14. 架空の店が新しい無地の絵柄の文房具を売り出し、同じ商品を選ぶ何人かの客が集まって棚のその品だけが減る。隣には別の柄の品が残る。 発売した物が人気になった様子。くじに当たる、標的に当たる絵ではない。
+15. 空っぽだった無地の小店舗を模様替えして開業する二人。右奥には掃除と陳列が済んだ同じ店、入口に初めて訪れる客が一人。手前で店を開く鍵を回す創業者。 以前からある店の通常営業ではなく、新しく事業を始める場面。店名や実在ブランドなし。
+16. 初めて小さな野菜の収穫をする子を畑の目線から。友人の隣で自分の手で野菜を箱に入れて、実際の体験に驚き喜ぶ。奥の見学者とは動作を分ける。 自ら経験したことに焦点。眺めるだけ、詳細な収穫手順の図にしない。
+",data/batches/fixed-20261231-normal-213/crop-evidence.json,AI生成イラスト
+126360,おこす,起こす,会社などを 新しく はじめる こと。,normal-fixed213-word-126360.png,空っぽだった無地の小店舗を模様替えして開業する二人。右奥には掃除と陳列が済んだ同じ店、入口に初めて訪れる客が一人。手前で店を開く鍵を回す創業者。,sheets/fixed-20261231-normal-213.png,15,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 片側で一人が話しているのに、隣の人は顔を向けず、手元の無地の作業に集中し続ける。話者の視線だけが相手へ向く構図。 話を気にかけない場面。物理的に部屋を出ることや耳の病気ではない。
+2. 無名の歌い手が無地の小さな舞台で、一定の打点を刻む打楽器に合わせて言葉のリズムを表情と身振りで刻む。短い音の線と拍の点を控えめに。 旋律主体の歌唱より言葉をリズムに乗せる例。実在楽曲の歌詞、演者、固有ブランドなし。
+3. 家具を動かす架空の引っ越しで、一人が軽くはなさそうな工具箱の左右の取っ手を安定した姿勢で持ち、周りの人がその力に驚く。 強い力を持つ人という用法。土俵、まわし、無理な持ち上げ方の教示なし。
+4. 架空の共同広場で、さまざまな家庭から集まった人が、それぞれ持参した遊びの道具や手仕事を互いに教え、一つの遊びを新しく考える。服や顔立ちから特定の民族と判断させない。 異なる文化や考えが出会って混じる場の比喩。火にかけた実物の容器だけを描かない。
+5. 架空の地域活動の組織図。中心の一つの無地の事務局が同じ方法で三つの小さな支部へ作業を配る。上から、主となる事務局から三本が等しく分かれる。 いくつかの組織のもとになる一つを指す。家族の親、通信への侵入、実在団体の図なし。
+6. 器を作る職人が、大丈夫そうに見える仕上がりでも手を止めて細部を確かめ、もう一度ていねいに手直しする。手と表情と、同じ形の器を配置。 職人らしい気質を行動で示す。「肌」の体の表面や外見の図にしない。
+7. 地域の新しい工作サークルに、別の場所から来た人たちを受け入れる場面。担当者が扉を開き、新しく来た人へ用意していた席と道具を示す。 人を受け入れる人・組織の役割。単なる来訪者、食器の皿、実在団体の標識なし。
+8. 架空の町の清掃活動。中心の作業小屋から、三組のスタッフが道具を持って別々の持ち場へ向かう。俯瞰で小屋・出入口・三つの出発方向を示す。 活動を始めて戻る拠点。論拠を示す本や軍事拠点にしない。
+9. 無地の広場で話し合う二人。聞いていた人が、頭の上の小さな思いつきの絵と同じ形を口元側の吹き出しへ表し、自分の考えを初めて伝える。 心に思ったことを口に出す用法。嘔吐や隠していた過去の告白に見せない。
+10. 薄く静かな広場で、ほぼ全員の視線が、遠くで初めて動きだした無地の風車の展示へ同時に向く。中心は動く作品と人々の視線。 人々の関心が一つのものに集まる行為。縄を引く動作や力比べに見せない。
+11. 架空の郊外で建ったばかりの小さな工房に電気が届くことを示す。遠方の電力線と明るく灯った工房を一枚の風景に入れ、工房の利用者が喜ぶ。 供給が届く状態が主題。接続箇所の詳細や配線・ガス設備の手順なし。
+12. 架空の推理読み物を開く子。頁から、足跡、落ちた無地の鍵、誰もいない部屋の前の閉じた扉という手掛かりが小さく浮かび、右に探偵役が三つを並べて考える場面。 手掛かりから答えを推理する物語。既存キャラクター、具体的な侵入方法や犯罪の再現なし。
+13. 無地の窓口で、受付係がまだ期限内にある入場券を確認して通す。隣の枠では期限の過ぎた券を丁寧に返す。日付は数字なしで同じ暦の前後位置に示す。 規則上使える側と使えない側が判別できる。効果の強さや現金の額を表さない。
+14. 架空の店が新しい無地の絵柄の文房具を売り出し、同じ商品を選ぶ何人かの客が集まって棚のその品だけが減る。隣には別の柄の品が残る。 発売した物が人気になった様子。くじに当たる、標的に当たる絵ではない。
+15. 空っぽだった無地の小店舗を模様替えして開業する二人。右奥には掃除と陳列が済んだ同じ店、入口に初めて訪れる客が一人。手前で店を開く鍵を回す創業者。 以前からある店の通常営業ではなく、新しく事業を始める場面。店名や実在ブランドなし。
+16. 初めて小さな野菜の収穫をする子を畑の目線から。友人の隣で自分の手で野菜を箱に入れて、実際の体験に驚き喜ぶ。奥の見学者とは動作を分ける。 自ら経験したことに焦点。眺めるだけ、詳細な収穫手順の図にしない。
+",data/batches/fixed-20261231-normal-213/crop-evidence.json,AI生成イラスト
+126483,みる,見る,ある できごとを 身を もって けいけんする こと。,normal-fixed213-word-126483.png,初めて小さな野菜の収穫をする子を畑の目線から。友人の隣で自分の手で野菜を箱に入れて、実際の体験に驚き喜ぶ。奥の見学者とは動作を分ける。,sheets/fixed-20261231-normal-213.png,16,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 片側で一人が話しているのに、隣の人は顔を向けず、手元の無地の作業に集中し続ける。話者の視線だけが相手へ向く構図。 話を気にかけない場面。物理的に部屋を出ることや耳の病気ではない。
+2. 無名の歌い手が無地の小さな舞台で、一定の打点を刻む打楽器に合わせて言葉のリズムを表情と身振りで刻む。短い音の線と拍の点を控えめに。 旋律主体の歌唱より言葉をリズムに乗せる例。実在楽曲の歌詞、演者、固有ブランドなし。
+3. 家具を動かす架空の引っ越しで、一人が軽くはなさそうな工具箱の左右の取っ手を安定した姿勢で持ち、周りの人がその力に驚く。 強い力を持つ人という用法。土俵、まわし、無理な持ち上げ方の教示なし。
+4. 架空の共同広場で、さまざまな家庭から集まった人が、それぞれ持参した遊びの道具や手仕事を互いに教え、一つの遊びを新しく考える。服や顔立ちから特定の民族と判断させない。 異なる文化や考えが出会って混じる場の比喩。火にかけた実物の容器だけを描かない。
+5. 架空の地域活動の組織図。中心の一つの無地の事務局が同じ方法で三つの小さな支部へ作業を配る。上から、主となる事務局から三本が等しく分かれる。 いくつかの組織のもとになる一つを指す。家族の親、通信への侵入、実在団体の図なし。
+6. 器を作る職人が、大丈夫そうに見える仕上がりでも手を止めて細部を確かめ、もう一度ていねいに手直しする。手と表情と、同じ形の器を配置。 職人らしい気質を行動で示す。「肌」の体の表面や外見の図にしない。
+7. 地域の新しい工作サークルに、別の場所から来た人たちを受け入れる場面。担当者が扉を開き、新しく来た人へ用意していた席と道具を示す。 人を受け入れる人・組織の役割。単なる来訪者、食器の皿、実在団体の標識なし。
+8. 架空の町の清掃活動。中心の作業小屋から、三組のスタッフが道具を持って別々の持ち場へ向かう。俯瞰で小屋・出入口・三つの出発方向を示す。 活動を始めて戻る拠点。論拠を示す本や軍事拠点にしない。
+9. 無地の広場で話し合う二人。聞いていた人が、頭の上の小さな思いつきの絵と同じ形を口元側の吹き出しへ表し、自分の考えを初めて伝える。 心に思ったことを口に出す用法。嘔吐や隠していた過去の告白に見せない。
+10. 薄く静かな広場で、ほぼ全員の視線が、遠くで初めて動きだした無地の風車の展示へ同時に向く。中心は動く作品と人々の視線。 人々の関心が一つのものに集まる行為。縄を引く動作や力比べに見せない。
+11. 架空の郊外で建ったばかりの小さな工房に電気が届くことを示す。遠方の電力線と明るく灯った工房を一枚の風景に入れ、工房の利用者が喜ぶ。 供給が届く状態が主題。接続箇所の詳細や配線・ガス設備の手順なし。
+12. 架空の推理読み物を開く子。頁から、足跡、落ちた無地の鍵、誰もいない部屋の前の閉じた扉という手掛かりが小さく浮かび、右に探偵役が三つを並べて考える場面。 手掛かりから答えを推理する物語。既存キャラクター、具体的な侵入方法や犯罪の再現なし。
+13. 無地の窓口で、受付係がまだ期限内にある入場券を確認して通す。隣の枠では期限の過ぎた券を丁寧に返す。日付は数字なしで同じ暦の前後位置に示す。 規則上使える側と使えない側が判別できる。効果の強さや現金の額を表さない。
+14. 架空の店が新しい無地の絵柄の文房具を売り出し、同じ商品を選ぶ何人かの客が集まって棚のその品だけが減る。隣には別の柄の品が残る。 発売した物が人気になった様子。くじに当たる、標的に当たる絵ではない。
+15. 空っぽだった無地の小店舗を模様替えして開業する二人。右奥には掃除と陳列が済んだ同じ店、入口に初めて訪れる客が一人。手前で店を開く鍵を回す創業者。 以前からある店の通常営業ではなく、新しく事業を始める場面。店名や実在ブランドなし。
+16. 初めて小さな野菜の収穫をする子を畑の目線から。友人の隣で自分の手で野菜を箱に入れて、実際の体験に驚き喜ぶ。奥の見学者とは動作を分ける。 自ら経験したことに焦点。眺めるだけ、詳細な収穫手順の図にしない。
+",data/batches/fixed-20261231-normal-213/crop-evidence.json,AI生成イラスト

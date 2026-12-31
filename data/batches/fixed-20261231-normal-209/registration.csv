@@ -1,0 +1,616 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+123829,かりすま,カリスマ,多くの人を強く引きつけ、その分野で特別な影響力を持つ人。,normal-fixed209-word-123829.png,町の公開工作会。中央の一人が独創的な作品を動かすと、年齢の違う参加者が近づいて興味深く見て、次の制作にも参加しようとする。,sheets/fixed-20261231-normal-209.png,1,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 町の公開工作会。中央の一人が独創的な作品を動かすと、年齢の違う参加者が近づいて興味深く見て、次の制作にも参加しようとする。 魅力で人が集まり、活動を動かす人。地位を示す王冠や有名人の顔に頼らない。
+2. 大水が引いた後の道と川の境。水面は下がり、橋の欄干に残る泥の線と流れで削れた川岸が見える。手前の人は点検しているだけ。 終わった災害のあとに残った物理的な跡。増水や救助の最中、人体の傷を主役にしない。
+3. 架空の店で、店主が従業員の作業札を壁から外して説明し、本人が自分の品を箱に入れて出入口に向かう。別の従業員は通常どおり作業を続ける。 本人が仕事をやめさせられる場面。自分の都合で終業しただけに見えない。
+4. 同じ町の通りで複数の無地の店に客が入り、パンが買われ、品物を補充する配達も来る。通り全体を少し高い目線から描く。 特定の一店だけでなく商売全体が活発。富豪の肖像や株価の矢印だけにしない。
+5. 子が図画にうっかり水をこぼし、広がる跡に驚く。そばの友達が無地の紙を差し出し、子は困りながら片付けようとする。 予期しない失敗の意味。けがや病院の場面を入れない。
+6. 同じ場で二人が順に説明する。一人は早口で手を広げ、別の人は相手を見ながら穏やかに一言ずつ話す。小さな声の曲線もそれぞれ変える。 口の形の図鑑ではなく話し方の差。内容を表す生成文字なし。
+7. 冬の終わり、枝についた小さな新芽と地面の端に一輪の新しい花。まだ奥にわずかな雪が残り、子が新芽を見つけてにっこりする。 春に入り始めたしるし。真夏の景色や人が耳元で話す絵にしない。
+8. 同じ色紙の風車を折る二人。慣れた子が角を正しく合わせる小さなコツを手元で示し、隣の子がまねして形を整える。手元を大きく。 呼吸器ではなく物事がうまくいくやり方。道具の作り方を説明する連続図にしない。
+9. 架空の外国の議会。半円形の席に別々の人がいて、中央の議長の進行で法案を示す無地の書類に何人かが手を挙げる。遠景も架空の室内。 国の法律を話し合って決める議会。実在の議場、旗、議員の肖像を再現しない。
+10. 無地の室内で僧侶一人が着るゆったりした装束を、肩から足元まで見える斜め正面で。幅広い袖と重なった布が上半身から長く落ちる形。 装束が主役。現代のコートや実在宗派の紋、既存文化財の模写なし。
+11. 小さな図書の受付で、係が指一本を控えめに立て、利用者が一息待つ。片隅の無数字時計にごく短い色の弧を一つ添える。 ごく短い待ち時間。長い行列や料理の少量に見せない。
+12. 架空の三世代の家族を一枚に。祖父母の小さな絵から子、孫へ一本ずつ枝が下る簡単な家族の図。祖父母・親・子を上下におき、方向を見やすく。 血筋のつながり。血液の描写、似た顔を血縁の証拠にする表現、家名なし。
+13. 架空の町の小さな催しで中央の担当者が受付、舞台、小物の三組に順に確認を取り、全体の準備がそろうまで見渡す。指示先は小さな三つの身振りで見せる。 全体を調整してまとめる働き。国の役職、特定の政治家、ただの一方向の命令にしない。
+14. 無地の小さな工房を横から。数人が作業を続け、奥には十分な資材と予備の部品、職人の交代に来た人がいる。道具を整えて注文の増加に対応する様子。 人材と蓄えで活動を続ける会社の力。個人の筋力測定、具体の決算数値や企業名なし。
+15. 大雨の後で散らかった花壇を、泥の付いた作業着の人が一心に直す。姿勢は安定させ、花の苗と道具を大きく、周囲には整えた場所とまだ荒れた場所。 苦しい状況でもなりふりかまわず取り組むたとえ。血やけが、危険な作業を描かない。
+16. 絵の授業で、画材の違いをよく知る人が異なる筆と紙を見比べ、目的に合う一組を友人に示す。机には材料ごとの小さな試し描き。 ある分野に詳しいことが、理由のある選択と教え方から分かる。単に近道を通る絵にしない。
+",data/batches/fixed-20261231-normal-209/crop-evidence.json,AI生成イラスト
+123853,きずあと,傷跡,災害やつらい出来事のあとに残る被害や、心に残る痛み。,normal-fixed209-word-123853.png,大水が引いた後の道と川の境。水面は下がり、橋の欄干に残る泥の線と流れで削れた川岸が見える。手前の人は点検しているだけ。,sheets/fixed-20261231-normal-209.png,2,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 町の公開工作会。中央の一人が独創的な作品を動かすと、年齢の違う参加者が近づいて興味深く見て、次の制作にも参加しようとする。 魅力で人が集まり、活動を動かす人。地位を示す王冠や有名人の顔に頼らない。
+2. 大水が引いた後の道と川の境。水面は下がり、橋の欄干に残る泥の線と流れで削れた川岸が見える。手前の人は点検しているだけ。 終わった災害のあとに残った物理的な跡。増水や救助の最中、人体の傷を主役にしない。
+3. 架空の店で、店主が従業員の作業札を壁から外して説明し、本人が自分の品を箱に入れて出入口に向かう。別の従業員は通常どおり作業を続ける。 本人が仕事をやめさせられる場面。自分の都合で終業しただけに見えない。
+4. 同じ町の通りで複数の無地の店に客が入り、パンが買われ、品物を補充する配達も来る。通り全体を少し高い目線から描く。 特定の一店だけでなく商売全体が活発。富豪の肖像や株価の矢印だけにしない。
+5. 子が図画にうっかり水をこぼし、広がる跡に驚く。そばの友達が無地の紙を差し出し、子は困りながら片付けようとする。 予期しない失敗の意味。けがや病院の場面を入れない。
+6. 同じ場で二人が順に説明する。一人は早口で手を広げ、別の人は相手を見ながら穏やかに一言ずつ話す。小さな声の曲線もそれぞれ変える。 口の形の図鑑ではなく話し方の差。内容を表す生成文字なし。
+7. 冬の終わり、枝についた小さな新芽と地面の端に一輪の新しい花。まだ奥にわずかな雪が残り、子が新芽を見つけてにっこりする。 春に入り始めたしるし。真夏の景色や人が耳元で話す絵にしない。
+8. 同じ色紙の風車を折る二人。慣れた子が角を正しく合わせる小さなコツを手元で示し、隣の子がまねして形を整える。手元を大きく。 呼吸器ではなく物事がうまくいくやり方。道具の作り方を説明する連続図にしない。
+9. 架空の外国の議会。半円形の席に別々の人がいて、中央の議長の進行で法案を示す無地の書類に何人かが手を挙げる。遠景も架空の室内。 国の法律を話し合って決める議会。実在の議場、旗、議員の肖像を再現しない。
+10. 無地の室内で僧侶一人が着るゆったりした装束を、肩から足元まで見える斜め正面で。幅広い袖と重なった布が上半身から長く落ちる形。 装束が主役。現代のコートや実在宗派の紋、既存文化財の模写なし。
+11. 小さな図書の受付で、係が指一本を控えめに立て、利用者が一息待つ。片隅の無数字時計にごく短い色の弧を一つ添える。 ごく短い待ち時間。長い行列や料理の少量に見せない。
+12. 架空の三世代の家族を一枚に。祖父母の小さな絵から子、孫へ一本ずつ枝が下る簡単な家族の図。祖父母・親・子を上下におき、方向を見やすく。 血筋のつながり。血液の描写、似た顔を血縁の証拠にする表現、家名なし。
+13. 架空の町の小さな催しで中央の担当者が受付、舞台、小物の三組に順に確認を取り、全体の準備がそろうまで見渡す。指示先は小さな三つの身振りで見せる。 全体を調整してまとめる働き。国の役職、特定の政治家、ただの一方向の命令にしない。
+14. 無地の小さな工房を横から。数人が作業を続け、奥には十分な資材と予備の部品、職人の交代に来た人がいる。道具を整えて注文の増加に対応する様子。 人材と蓄えで活動を続ける会社の力。個人の筋力測定、具体の決算数値や企業名なし。
+15. 大雨の後で散らかった花壇を、泥の付いた作業着の人が一心に直す。姿勢は安定させ、花の苗と道具を大きく、周囲には整えた場所とまだ荒れた場所。 苦しい状況でもなりふりかまわず取り組むたとえ。血やけが、危険な作業を描かない。
+16. 絵の授業で、画材の違いをよく知る人が異なる筆と紙を見比べ、目的に合う一組を友人に示す。机には材料ごとの小さな試し描き。 ある分野に詳しいことが、理由のある選択と教え方から分かる。単に近道を通る絵にしない。
+",data/batches/fixed-20261231-normal-209/crop-evidence.json,AI生成イラスト
+123919,けいき,景気,商売がよく進み、経済の調子がよいこと。「景気が続く」のように使う。,normal-fixed209-word-123919.png,同じ町の通りで複数の無地の店に客が入り、パンが買われ、品物を補充する配達も来る。通り全体を少し高い目線から描く。,sheets/fixed-20261231-normal-209.png,4,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 町の公開工作会。中央の一人が独創的な作品を動かすと、年齢の違う参加者が近づいて興味深く見て、次の制作にも参加しようとする。 魅力で人が集まり、活動を動かす人。地位を示す王冠や有名人の顔に頼らない。
+2. 大水が引いた後の道と川の境。水面は下がり、橋の欄干に残る泥の線と流れで削れた川岸が見える。手前の人は点検しているだけ。 終わった災害のあとに残った物理的な跡。増水や救助の最中、人体の傷を主役にしない。
+3. 架空の店で、店主が従業員の作業札を壁から外して説明し、本人が自分の品を箱に入れて出入口に向かう。別の従業員は通常どおり作業を続ける。 本人が仕事をやめさせられる場面。自分の都合で終業しただけに見えない。
+4. 同じ町の通りで複数の無地の店に客が入り、パンが買われ、品物を補充する配達も来る。通り全体を少し高い目線から描く。 特定の一店だけでなく商売全体が活発。富豪の肖像や株価の矢印だけにしない。
+5. 子が図画にうっかり水をこぼし、広がる跡に驚く。そばの友達が無地の紙を差し出し、子は困りながら片付けようとする。 予期しない失敗の意味。けがや病院の場面を入れない。
+6. 同じ場で二人が順に説明する。一人は早口で手を広げ、別の人は相手を見ながら穏やかに一言ずつ話す。小さな声の曲線もそれぞれ変える。 口の形の図鑑ではなく話し方の差。内容を表す生成文字なし。
+7. 冬の終わり、枝についた小さな新芽と地面の端に一輪の新しい花。まだ奥にわずかな雪が残り、子が新芽を見つけてにっこりする。 春に入り始めたしるし。真夏の景色や人が耳元で話す絵にしない。
+8. 同じ色紙の風車を折る二人。慣れた子が角を正しく合わせる小さなコツを手元で示し、隣の子がまねして形を整える。手元を大きく。 呼吸器ではなく物事がうまくいくやり方。道具の作り方を説明する連続図にしない。
+9. 架空の外国の議会。半円形の席に別々の人がいて、中央の議長の進行で法案を示す無地の書類に何人かが手を挙げる。遠景も架空の室内。 国の法律を話し合って決める議会。実在の議場、旗、議員の肖像を再現しない。
+10. 無地の室内で僧侶一人が着るゆったりした装束を、肩から足元まで見える斜め正面で。幅広い袖と重なった布が上半身から長く落ちる形。 装束が主役。現代のコートや実在宗派の紋、既存文化財の模写なし。
+11. 小さな図書の受付で、係が指一本を控えめに立て、利用者が一息待つ。片隅の無数字時計にごく短い色の弧を一つ添える。 ごく短い待ち時間。長い行列や料理の少量に見せない。
+12. 架空の三世代の家族を一枚に。祖父母の小さな絵から子、孫へ一本ずつ枝が下る簡単な家族の図。祖父母・親・子を上下におき、方向を見やすく。 血筋のつながり。血液の描写、似た顔を血縁の証拠にする表現、家名なし。
+13. 架空の町の小さな催しで中央の担当者が受付、舞台、小物の三組に順に確認を取り、全体の準備がそろうまで見渡す。指示先は小さな三つの身振りで見せる。 全体を調整してまとめる働き。国の役職、特定の政治家、ただの一方向の命令にしない。
+14. 無地の小さな工房を横から。数人が作業を続け、奥には十分な資材と予備の部品、職人の交代に来た人がいる。道具を整えて注文の増加に対応する様子。 人材と蓄えで活動を続ける会社の力。個人の筋力測定、具体の決算数値や企業名なし。
+15. 大雨の後で散らかった花壇を、泥の付いた作業着の人が一心に直す。姿勢は安定させ、花の苗と道具を大きく、周囲には整えた場所とまだ荒れた場所。 苦しい状況でもなりふりかまわず取り組むたとえ。血やけが、危険な作業を描かない。
+16. 絵の授業で、画材の違いをよく知る人が異なる筆と紙を見比べ、目的に合う一組を友人に示す。机には材料ごとの小さな試し描き。 ある分野に詳しいことが、理由のある選択と教え方から分かる。単に近道を通る絵にしない。
+",data/batches/fixed-20261231-normal-209/crop-evidence.json,AI生成イラスト
+123924,けが,怪我,思わず起きた失敗やよくない出来事。「怪我の功名」など。,normal-fixed209-word-123924.png,子が図画にうっかり水をこぼし、広がる跡に驚く。そばの友達が無地の紙を差し出し、子は困りながら片付けようとする。,sheets/fixed-20261231-normal-209.png,5,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 町の公開工作会。中央の一人が独創的な作品を動かすと、年齢の違う参加者が近づいて興味深く見て、次の制作にも参加しようとする。 魅力で人が集まり、活動を動かす人。地位を示す王冠や有名人の顔に頼らない。
+2. 大水が引いた後の道と川の境。水面は下がり、橋の欄干に残る泥の線と流れで削れた川岸が見える。手前の人は点検しているだけ。 終わった災害のあとに残った物理的な跡。増水や救助の最中、人体の傷を主役にしない。
+3. 架空の店で、店主が従業員の作業札を壁から外して説明し、本人が自分の品を箱に入れて出入口に向かう。別の従業員は通常どおり作業を続ける。 本人が仕事をやめさせられる場面。自分の都合で終業しただけに見えない。
+4. 同じ町の通りで複数の無地の店に客が入り、パンが買われ、品物を補充する配達も来る。通り全体を少し高い目線から描く。 特定の一店だけでなく商売全体が活発。富豪の肖像や株価の矢印だけにしない。
+5. 子が図画にうっかり水をこぼし、広がる跡に驚く。そばの友達が無地の紙を差し出し、子は困りながら片付けようとする。 予期しない失敗の意味。けがや病院の場面を入れない。
+6. 同じ場で二人が順に説明する。一人は早口で手を広げ、別の人は相手を見ながら穏やかに一言ずつ話す。小さな声の曲線もそれぞれ変える。 口の形の図鑑ではなく話し方の差。内容を表す生成文字なし。
+7. 冬の終わり、枝についた小さな新芽と地面の端に一輪の新しい花。まだ奥にわずかな雪が残り、子が新芽を見つけてにっこりする。 春に入り始めたしるし。真夏の景色や人が耳元で話す絵にしない。
+8. 同じ色紙の風車を折る二人。慣れた子が角を正しく合わせる小さなコツを手元で示し、隣の子がまねして形を整える。手元を大きく。 呼吸器ではなく物事がうまくいくやり方。道具の作り方を説明する連続図にしない。
+9. 架空の外国の議会。半円形の席に別々の人がいて、中央の議長の進行で法案を示す無地の書類に何人かが手を挙げる。遠景も架空の室内。 国の法律を話し合って決める議会。実在の議場、旗、議員の肖像を再現しない。
+10. 無地の室内で僧侶一人が着るゆったりした装束を、肩から足元まで見える斜め正面で。幅広い袖と重なった布が上半身から長く落ちる形。 装束が主役。現代のコートや実在宗派の紋、既存文化財の模写なし。
+11. 小さな図書の受付で、係が指一本を控えめに立て、利用者が一息待つ。片隅の無数字時計にごく短い色の弧を一つ添える。 ごく短い待ち時間。長い行列や料理の少量に見せない。
+12. 架空の三世代の家族を一枚に。祖父母の小さな絵から子、孫へ一本ずつ枝が下る簡単な家族の図。祖父母・親・子を上下におき、方向を見やすく。 血筋のつながり。血液の描写、似た顔を血縁の証拠にする表現、家名なし。
+13. 架空の町の小さな催しで中央の担当者が受付、舞台、小物の三組に順に確認を取り、全体の準備がそろうまで見渡す。指示先は小さな三つの身振りで見せる。 全体を調整してまとめる働き。国の役職、特定の政治家、ただの一方向の命令にしない。
+14. 無地の小さな工房を横から。数人が作業を続け、奥には十分な資材と予備の部品、職人の交代に来た人がいる。道具を整えて注文の増加に対応する様子。 人材と蓄えで活動を続ける会社の力。個人の筋力測定、具体の決算数値や企業名なし。
+15. 大雨の後で散らかった花壇を、泥の付いた作業着の人が一心に直す。姿勢は安定させ、花の苗と道具を大きく、周囲には整えた場所とまだ荒れた場所。 苦しい状況でもなりふりかまわず取り組むたとえ。血やけが、危険な作業を描かない。
+16. 絵の授業で、画材の違いをよく知る人が異なる筆と紙を見比べ、目的に合う一組を友人に示す。机には材料ごとの小さな試し描き。 ある分野に詳しいことが、理由のある選択と教え方から分かる。単に近道を通る絵にしない。
+",data/batches/fixed-20261231-normal-209/crop-evidence.json,AI生成イラスト
+123956,くち,口,話すことや話し方。「口がうまい」の口。,normal-fixed209-word-123956.png,同じ場で二人が順に説明する。一人は早口で手を広げ、別の人は相手を見ながら穏やかに一言ずつ話す。小さな声の曲線もそれぞれ変える。,sheets/fixed-20261231-normal-209.png,6,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 町の公開工作会。中央の一人が独創的な作品を動かすと、年齢の違う参加者が近づいて興味深く見て、次の制作にも参加しようとする。 魅力で人が集まり、活動を動かす人。地位を示す王冠や有名人の顔に頼らない。
+2. 大水が引いた後の道と川の境。水面は下がり、橋の欄干に残る泥の線と流れで削れた川岸が見える。手前の人は点検しているだけ。 終わった災害のあとに残った物理的な跡。増水や救助の最中、人体の傷を主役にしない。
+3. 架空の店で、店主が従業員の作業札を壁から外して説明し、本人が自分の品を箱に入れて出入口に向かう。別の従業員は通常どおり作業を続ける。 本人が仕事をやめさせられる場面。自分の都合で終業しただけに見えない。
+4. 同じ町の通りで複数の無地の店に客が入り、パンが買われ、品物を補充する配達も来る。通り全体を少し高い目線から描く。 特定の一店だけでなく商売全体が活発。富豪の肖像や株価の矢印だけにしない。
+5. 子が図画にうっかり水をこぼし、広がる跡に驚く。そばの友達が無地の紙を差し出し、子は困りながら片付けようとする。 予期しない失敗の意味。けがや病院の場面を入れない。
+6. 同じ場で二人が順に説明する。一人は早口で手を広げ、別の人は相手を見ながら穏やかに一言ずつ話す。小さな声の曲線もそれぞれ変える。 口の形の図鑑ではなく話し方の差。内容を表す生成文字なし。
+7. 冬の終わり、枝についた小さな新芽と地面の端に一輪の新しい花。まだ奥にわずかな雪が残り、子が新芽を見つけてにっこりする。 春に入り始めたしるし。真夏の景色や人が耳元で話す絵にしない。
+8. 同じ色紙の風車を折る二人。慣れた子が角を正しく合わせる小さなコツを手元で示し、隣の子がまねして形を整える。手元を大きく。 呼吸器ではなく物事がうまくいくやり方。道具の作り方を説明する連続図にしない。
+9. 架空の外国の議会。半円形の席に別々の人がいて、中央の議長の進行で法案を示す無地の書類に何人かが手を挙げる。遠景も架空の室内。 国の法律を話し合って決める議会。実在の議場、旗、議員の肖像を再現しない。
+10. 無地の室内で僧侶一人が着るゆったりした装束を、肩から足元まで見える斜め正面で。幅広い袖と重なった布が上半身から長く落ちる形。 装束が主役。現代のコートや実在宗派の紋、既存文化財の模写なし。
+11. 小さな図書の受付で、係が指一本を控えめに立て、利用者が一息待つ。片隅の無数字時計にごく短い色の弧を一つ添える。 ごく短い待ち時間。長い行列や料理の少量に見せない。
+12. 架空の三世代の家族を一枚に。祖父母の小さな絵から子、孫へ一本ずつ枝が下る簡単な家族の図。祖父母・親・子を上下におき、方向を見やすく。 血筋のつながり。血液の描写、似た顔を血縁の証拠にする表現、家名なし。
+13. 架空の町の小さな催しで中央の担当者が受付、舞台、小物の三組に順に確認を取り、全体の準備がそろうまで見渡す。指示先は小さな三つの身振りで見せる。 全体を調整してまとめる働き。国の役職、特定の政治家、ただの一方向の命令にしない。
+14. 無地の小さな工房を横から。数人が作業を続け、奥には十分な資材と予備の部品、職人の交代に来た人がいる。道具を整えて注文の増加に対応する様子。 人材と蓄えで活動を続ける会社の力。個人の筋力測定、具体の決算数値や企業名なし。
+15. 大雨の後で散らかった花壇を、泥の付いた作業着の人が一心に直す。姿勢は安定させ、花の苗と道具を大きく、周囲には整えた場所とまだ荒れた場所。 苦しい状況でもなりふりかまわず取り組むたとえ。血やけが、危険な作業を描かない。
+16. 絵の授業で、画材の違いをよく知る人が異なる筆と紙を見比べ、目的に合う一組を友人に示す。机には材料ごとの小さな試し描き。 ある分野に詳しいことが、理由のある選択と教え方から分かる。単に近道を通る絵にしない。
+",data/batches/fixed-20261231-normal-209/crop-evidence.json,AI生成イラスト
+124021,こえ,声,季節やある時期に入ることをたとえた言い方。「春の声を聞く」などと使う。,normal-fixed209-word-124021.png,冬の終わり、枝についた小さな新芽と地面の端に一輪の新しい花。まだ奥にわずかな雪が残り、子が新芽を見つけてにっこりする。,sheets/fixed-20261231-normal-209.png,7,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 町の公開工作会。中央の一人が独創的な作品を動かすと、年齢の違う参加者が近づいて興味深く見て、次の制作にも参加しようとする。 魅力で人が集まり、活動を動かす人。地位を示す王冠や有名人の顔に頼らない。
+2. 大水が引いた後の道と川の境。水面は下がり、橋の欄干に残る泥の線と流れで削れた川岸が見える。手前の人は点検しているだけ。 終わった災害のあとに残った物理的な跡。増水や救助の最中、人体の傷を主役にしない。
+3. 架空の店で、店主が従業員の作業札を壁から外して説明し、本人が自分の品を箱に入れて出入口に向かう。別の従業員は通常どおり作業を続ける。 本人が仕事をやめさせられる場面。自分の都合で終業しただけに見えない。
+4. 同じ町の通りで複数の無地の店に客が入り、パンが買われ、品物を補充する配達も来る。通り全体を少し高い目線から描く。 特定の一店だけでなく商売全体が活発。富豪の肖像や株価の矢印だけにしない。
+5. 子が図画にうっかり水をこぼし、広がる跡に驚く。そばの友達が無地の紙を差し出し、子は困りながら片付けようとする。 予期しない失敗の意味。けがや病院の場面を入れない。
+6. 同じ場で二人が順に説明する。一人は早口で手を広げ、別の人は相手を見ながら穏やかに一言ずつ話す。小さな声の曲線もそれぞれ変える。 口の形の図鑑ではなく話し方の差。内容を表す生成文字なし。
+7. 冬の終わり、枝についた小さな新芽と地面の端に一輪の新しい花。まだ奥にわずかな雪が残り、子が新芽を見つけてにっこりする。 春に入り始めたしるし。真夏の景色や人が耳元で話す絵にしない。
+8. 同じ色紙の風車を折る二人。慣れた子が角を正しく合わせる小さなコツを手元で示し、隣の子がまねして形を整える。手元を大きく。 呼吸器ではなく物事がうまくいくやり方。道具の作り方を説明する連続図にしない。
+9. 架空の外国の議会。半円形の席に別々の人がいて、中央の議長の進行で法案を示す無地の書類に何人かが手を挙げる。遠景も架空の室内。 国の法律を話し合って決める議会。実在の議場、旗、議員の肖像を再現しない。
+10. 無地の室内で僧侶一人が着るゆったりした装束を、肩から足元まで見える斜め正面で。幅広い袖と重なった布が上半身から長く落ちる形。 装束が主役。現代のコートや実在宗派の紋、既存文化財の模写なし。
+11. 小さな図書の受付で、係が指一本を控えめに立て、利用者が一息待つ。片隅の無数字時計にごく短い色の弧を一つ添える。 ごく短い待ち時間。長い行列や料理の少量に見せない。
+12. 架空の三世代の家族を一枚に。祖父母の小さな絵から子、孫へ一本ずつ枝が下る簡単な家族の図。祖父母・親・子を上下におき、方向を見やすく。 血筋のつながり。血液の描写、似た顔を血縁の証拠にする表現、家名なし。
+13. 架空の町の小さな催しで中央の担当者が受付、舞台、小物の三組に順に確認を取り、全体の準備がそろうまで見渡す。指示先は小さな三つの身振りで見せる。 全体を調整してまとめる働き。国の役職、特定の政治家、ただの一方向の命令にしない。
+14. 無地の小さな工房を横から。数人が作業を続け、奥には十分な資材と予備の部品、職人の交代に来た人がいる。道具を整えて注文の増加に対応する様子。 人材と蓄えで活動を続ける会社の力。個人の筋力測定、具体の決算数値や企業名なし。
+15. 大雨の後で散らかった花壇を、泥の付いた作業着の人が一心に直す。姿勢は安定させ、花の苗と道具を大きく、周囲には整えた場所とまだ荒れた場所。 苦しい状況でもなりふりかまわず取り組むたとえ。血やけが、危険な作業を描かない。
+16. 絵の授業で、画材の違いをよく知る人が異なる筆と紙を見比べ、目的に合う一組を友人に示す。机には材料ごとの小さな試し描き。 ある分野に詳しいことが、理由のある選択と教え方から分かる。単に近道を通る絵にしない。
+",data/batches/fixed-20261231-normal-209/crop-evidence.json,AI生成イラスト
+124029,こきゅう,呼吸,うまく行うために身につけたやり方やこつ。,normal-fixed209-word-124029.png,同じ色紙の風車を折る二人。慣れた子が角を正しく合わせる小さなコツを手元で示し、隣の子がまねして形を整える。手元を大きく。,sheets/fixed-20261231-normal-209.png,8,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 町の公開工作会。中央の一人が独創的な作品を動かすと、年齢の違う参加者が近づいて興味深く見て、次の制作にも参加しようとする。 魅力で人が集まり、活動を動かす人。地位を示す王冠や有名人の顔に頼らない。
+2. 大水が引いた後の道と川の境。水面は下がり、橋の欄干に残る泥の線と流れで削れた川岸が見える。手前の人は点検しているだけ。 終わった災害のあとに残った物理的な跡。増水や救助の最中、人体の傷を主役にしない。
+3. 架空の店で、店主が従業員の作業札を壁から外して説明し、本人が自分の品を箱に入れて出入口に向かう。別の従業員は通常どおり作業を続ける。 本人が仕事をやめさせられる場面。自分の都合で終業しただけに見えない。
+4. 同じ町の通りで複数の無地の店に客が入り、パンが買われ、品物を補充する配達も来る。通り全体を少し高い目線から描く。 特定の一店だけでなく商売全体が活発。富豪の肖像や株価の矢印だけにしない。
+5. 子が図画にうっかり水をこぼし、広がる跡に驚く。そばの友達が無地の紙を差し出し、子は困りながら片付けようとする。 予期しない失敗の意味。けがや病院の場面を入れない。
+6. 同じ場で二人が順に説明する。一人は早口で手を広げ、別の人は相手を見ながら穏やかに一言ずつ話す。小さな声の曲線もそれぞれ変える。 口の形の図鑑ではなく話し方の差。内容を表す生成文字なし。
+7. 冬の終わり、枝についた小さな新芽と地面の端に一輪の新しい花。まだ奥にわずかな雪が残り、子が新芽を見つけてにっこりする。 春に入り始めたしるし。真夏の景色や人が耳元で話す絵にしない。
+8. 同じ色紙の風車を折る二人。慣れた子が角を正しく合わせる小さなコツを手元で示し、隣の子がまねして形を整える。手元を大きく。 呼吸器ではなく物事がうまくいくやり方。道具の作り方を説明する連続図にしない。
+9. 架空の外国の議会。半円形の席に別々の人がいて、中央の議長の進行で法案を示す無地の書類に何人かが手を挙げる。遠景も架空の室内。 国の法律を話し合って決める議会。実在の議場、旗、議員の肖像を再現しない。
+10. 無地の室内で僧侶一人が着るゆったりした装束を、肩から足元まで見える斜め正面で。幅広い袖と重なった布が上半身から長く落ちる形。 装束が主役。現代のコートや実在宗派の紋、既存文化財の模写なし。
+11. 小さな図書の受付で、係が指一本を控えめに立て、利用者が一息待つ。片隅の無数字時計にごく短い色の弧を一つ添える。 ごく短い待ち時間。長い行列や料理の少量に見せない。
+12. 架空の三世代の家族を一枚に。祖父母の小さな絵から子、孫へ一本ずつ枝が下る簡単な家族の図。祖父母・親・子を上下におき、方向を見やすく。 血筋のつながり。血液の描写、似た顔を血縁の証拠にする表現、家名なし。
+13. 架空の町の小さな催しで中央の担当者が受付、舞台、小物の三組に順に確認を取り、全体の準備がそろうまで見渡す。指示先は小さな三つの身振りで見せる。 全体を調整してまとめる働き。国の役職、特定の政治家、ただの一方向の命令にしない。
+14. 無地の小さな工房を横から。数人が作業を続け、奥には十分な資材と予備の部品、職人の交代に来た人がいる。道具を整えて注文の増加に対応する様子。 人材と蓄えで活動を続ける会社の力。個人の筋力測定、具体の決算数値や企業名なし。
+15. 大雨の後で散らかった花壇を、泥の付いた作業着の人が一心に直す。姿勢は安定させ、花の苗と道具を大きく、周囲には整えた場所とまだ荒れた場所。 苦しい状況でもなりふりかまわず取り組むたとえ。血やけが、危険な作業を描かない。
+16. 絵の授業で、画材の違いをよく知る人が異なる筆と紙を見比べ、目的に合う一組を友人に示す。机には材料ごとの小さな試し描き。 ある分野に詳しいことが、理由のある選択と教え方から分かる。単に近道を通る絵にしない。
+",data/batches/fixed-20261231-normal-209/crop-evidence.json,AI生成イラスト
+124061,こっかい,国会,外国で国の法律などを話し合って決める議会を指すこともある。,normal-fixed209-word-124061.png,架空の外国の議会。半円形の席に別々の人がいて、中央の議長の進行で法案を示す無地の書類に何人かが手を挙げる。遠景も架空の室内。,sheets/fixed-20261231-normal-209.png,9,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 町の公開工作会。中央の一人が独創的な作品を動かすと、年齢の違う参加者が近づいて興味深く見て、次の制作にも参加しようとする。 魅力で人が集まり、活動を動かす人。地位を示す王冠や有名人の顔に頼らない。
+2. 大水が引いた後の道と川の境。水面は下がり、橋の欄干に残る泥の線と流れで削れた川岸が見える。手前の人は点検しているだけ。 終わった災害のあとに残った物理的な跡。増水や救助の最中、人体の傷を主役にしない。
+3. 架空の店で、店主が従業員の作業札を壁から外して説明し、本人が自分の品を箱に入れて出入口に向かう。別の従業員は通常どおり作業を続ける。 本人が仕事をやめさせられる場面。自分の都合で終業しただけに見えない。
+4. 同じ町の通りで複数の無地の店に客が入り、パンが買われ、品物を補充する配達も来る。通り全体を少し高い目線から描く。 特定の一店だけでなく商売全体が活発。富豪の肖像や株価の矢印だけにしない。
+5. 子が図画にうっかり水をこぼし、広がる跡に驚く。そばの友達が無地の紙を差し出し、子は困りながら片付けようとする。 予期しない失敗の意味。けがや病院の場面を入れない。
+6. 同じ場で二人が順に説明する。一人は早口で手を広げ、別の人は相手を見ながら穏やかに一言ずつ話す。小さな声の曲線もそれぞれ変える。 口の形の図鑑ではなく話し方の差。内容を表す生成文字なし。
+7. 冬の終わり、枝についた小さな新芽と地面の端に一輪の新しい花。まだ奥にわずかな雪が残り、子が新芽を見つけてにっこりする。 春に入り始めたしるし。真夏の景色や人が耳元で話す絵にしない。
+8. 同じ色紙の風車を折る二人。慣れた子が角を正しく合わせる小さなコツを手元で示し、隣の子がまねして形を整える。手元を大きく。 呼吸器ではなく物事がうまくいくやり方。道具の作り方を説明する連続図にしない。
+9. 架空の外国の議会。半円形の席に別々の人がいて、中央の議長の進行で法案を示す無地の書類に何人かが手を挙げる。遠景も架空の室内。 国の法律を話し合って決める議会。実在の議場、旗、議員の肖像を再現しない。
+10. 無地の室内で僧侶一人が着るゆったりした装束を、肩から足元まで見える斜め正面で。幅広い袖と重なった布が上半身から長く落ちる形。 装束が主役。現代のコートや実在宗派の紋、既存文化財の模写なし。
+11. 小さな図書の受付で、係が指一本を控えめに立て、利用者が一息待つ。片隅の無数字時計にごく短い色の弧を一つ添える。 ごく短い待ち時間。長い行列や料理の少量に見せない。
+12. 架空の三世代の家族を一枚に。祖父母の小さな絵から子、孫へ一本ずつ枝が下る簡単な家族の図。祖父母・親・子を上下におき、方向を見やすく。 血筋のつながり。血液の描写、似た顔を血縁の証拠にする表現、家名なし。
+13. 架空の町の小さな催しで中央の担当者が受付、舞台、小物の三組に順に確認を取り、全体の準備がそろうまで見渡す。指示先は小さな三つの身振りで見せる。 全体を調整してまとめる働き。国の役職、特定の政治家、ただの一方向の命令にしない。
+14. 無地の小さな工房を横から。数人が作業を続け、奥には十分な資材と予備の部品、職人の交代に来た人がいる。道具を整えて注文の増加に対応する様子。 人材と蓄えで活動を続ける会社の力。個人の筋力測定、具体の決算数値や企業名なし。
+15. 大雨の後で散らかった花壇を、泥の付いた作業着の人が一心に直す。姿勢は安定させ、花の苗と道具を大きく、周囲には整えた場所とまだ荒れた場所。 苦しい状況でもなりふりかまわず取り組むたとえ。血やけが、危険な作業を描かない。
+16. 絵の授業で、画材の違いをよく知る人が異なる筆と紙を見比べ、目的に合う一組を友人に示す。机には材料ごとの小さな試し描き。 ある分野に詳しいことが、理由のある選択と教え方から分かる。単に近道を通る絵にしない。
+",data/batches/fixed-20261231-normal-209/crop-evidence.json,AI生成イラスト
+124117,ころも,衣,僧侶などが身につける、ゆったりした装束。,normal-fixed209-word-124117.png,無地の室内で僧侶一人が着るゆったりした装束を、肩から足元まで見える斜め正面で。幅広い袖と重なった布が上半身から長く落ちる形。,sheets/fixed-20261231-normal-209.png,10,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 町の公開工作会。中央の一人が独創的な作品を動かすと、年齢の違う参加者が近づいて興味深く見て、次の制作にも参加しようとする。 魅力で人が集まり、活動を動かす人。地位を示す王冠や有名人の顔に頼らない。
+2. 大水が引いた後の道と川の境。水面は下がり、橋の欄干に残る泥の線と流れで削れた川岸が見える。手前の人は点検しているだけ。 終わった災害のあとに残った物理的な跡。増水や救助の最中、人体の傷を主役にしない。
+3. 架空の店で、店主が従業員の作業札を壁から外して説明し、本人が自分の品を箱に入れて出入口に向かう。別の従業員は通常どおり作業を続ける。 本人が仕事をやめさせられる場面。自分の都合で終業しただけに見えない。
+4. 同じ町の通りで複数の無地の店に客が入り、パンが買われ、品物を補充する配達も来る。通り全体を少し高い目線から描く。 特定の一店だけでなく商売全体が活発。富豪の肖像や株価の矢印だけにしない。
+5. 子が図画にうっかり水をこぼし、広がる跡に驚く。そばの友達が無地の紙を差し出し、子は困りながら片付けようとする。 予期しない失敗の意味。けがや病院の場面を入れない。
+6. 同じ場で二人が順に説明する。一人は早口で手を広げ、別の人は相手を見ながら穏やかに一言ずつ話す。小さな声の曲線もそれぞれ変える。 口の形の図鑑ではなく話し方の差。内容を表す生成文字なし。
+7. 冬の終わり、枝についた小さな新芽と地面の端に一輪の新しい花。まだ奥にわずかな雪が残り、子が新芽を見つけてにっこりする。 春に入り始めたしるし。真夏の景色や人が耳元で話す絵にしない。
+8. 同じ色紙の風車を折る二人。慣れた子が角を正しく合わせる小さなコツを手元で示し、隣の子がまねして形を整える。手元を大きく。 呼吸器ではなく物事がうまくいくやり方。道具の作り方を説明する連続図にしない。
+9. 架空の外国の議会。半円形の席に別々の人がいて、中央の議長の進行で法案を示す無地の書類に何人かが手を挙げる。遠景も架空の室内。 国の法律を話し合って決める議会。実在の議場、旗、議員の肖像を再現しない。
+10. 無地の室内で僧侶一人が着るゆったりした装束を、肩から足元まで見える斜め正面で。幅広い袖と重なった布が上半身から長く落ちる形。 装束が主役。現代のコートや実在宗派の紋、既存文化財の模写なし。
+11. 小さな図書の受付で、係が指一本を控えめに立て、利用者が一息待つ。片隅の無数字時計にごく短い色の弧を一つ添える。 ごく短い待ち時間。長い行列や料理の少量に見せない。
+12. 架空の三世代の家族を一枚に。祖父母の小さな絵から子、孫へ一本ずつ枝が下る簡単な家族の図。祖父母・親・子を上下におき、方向を見やすく。 血筋のつながり。血液の描写、似た顔を血縁の証拠にする表現、家名なし。
+13. 架空の町の小さな催しで中央の担当者が受付、舞台、小物の三組に順に確認を取り、全体の準備がそろうまで見渡す。指示先は小さな三つの身振りで見せる。 全体を調整してまとめる働き。国の役職、特定の政治家、ただの一方向の命令にしない。
+14. 無地の小さな工房を横から。数人が作業を続け、奥には十分な資材と予備の部品、職人の交代に来た人がいる。道具を整えて注文の増加に対応する様子。 人材と蓄えで活動を続ける会社の力。個人の筋力測定、具体の決算数値や企業名なし。
+15. 大雨の後で散らかった花壇を、泥の付いた作業着の人が一心に直す。姿勢は安定させ、花の苗と道具を大きく、周囲には整えた場所とまだ荒れた場所。 苦しい状況でもなりふりかまわず取り組むたとえ。血やけが、危険な作業を描かない。
+16. 絵の授業で、画材の違いをよく知る人が異なる筆と紙を見比べ、目的に合う一組を友人に示す。机には材料ごとの小さな試し描き。 ある分野に詳しいことが、理由のある選択と教え方から分かる。単に近道を通る絵にしない。
+",data/batches/fixed-20261231-normal-209/crop-evidence.json,AI生成イラスト
+124354,しょうしょう,少々,短い時間。「少々お待ちください」など。,normal-fixed209-word-124354.png,小さな図書の受付で、係が指一本を控えめに立て、利用者が一息待つ。片隅の無数字時計にごく短い色の弧を一つ添える。,sheets/fixed-20261231-normal-209.png,11,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 町の公開工作会。中央の一人が独創的な作品を動かすと、年齢の違う参加者が近づいて興味深く見て、次の制作にも参加しようとする。 魅力で人が集まり、活動を動かす人。地位を示す王冠や有名人の顔に頼らない。
+2. 大水が引いた後の道と川の境。水面は下がり、橋の欄干に残る泥の線と流れで削れた川岸が見える。手前の人は点検しているだけ。 終わった災害のあとに残った物理的な跡。増水や救助の最中、人体の傷を主役にしない。
+3. 架空の店で、店主が従業員の作業札を壁から外して説明し、本人が自分の品を箱に入れて出入口に向かう。別の従業員は通常どおり作業を続ける。 本人が仕事をやめさせられる場面。自分の都合で終業しただけに見えない。
+4. 同じ町の通りで複数の無地の店に客が入り、パンが買われ、品物を補充する配達も来る。通り全体を少し高い目線から描く。 特定の一店だけでなく商売全体が活発。富豪の肖像や株価の矢印だけにしない。
+5. 子が図画にうっかり水をこぼし、広がる跡に驚く。そばの友達が無地の紙を差し出し、子は困りながら片付けようとする。 予期しない失敗の意味。けがや病院の場面を入れない。
+6. 同じ場で二人が順に説明する。一人は早口で手を広げ、別の人は相手を見ながら穏やかに一言ずつ話す。小さな声の曲線もそれぞれ変える。 口の形の図鑑ではなく話し方の差。内容を表す生成文字なし。
+7. 冬の終わり、枝についた小さな新芽と地面の端に一輪の新しい花。まだ奥にわずかな雪が残り、子が新芽を見つけてにっこりする。 春に入り始めたしるし。真夏の景色や人が耳元で話す絵にしない。
+8. 同じ色紙の風車を折る二人。慣れた子が角を正しく合わせる小さなコツを手元で示し、隣の子がまねして形を整える。手元を大きく。 呼吸器ではなく物事がうまくいくやり方。道具の作り方を説明する連続図にしない。
+9. 架空の外国の議会。半円形の席に別々の人がいて、中央の議長の進行で法案を示す無地の書類に何人かが手を挙げる。遠景も架空の室内。 国の法律を話し合って決める議会。実在の議場、旗、議員の肖像を再現しない。
+10. 無地の室内で僧侶一人が着るゆったりした装束を、肩から足元まで見える斜め正面で。幅広い袖と重なった布が上半身から長く落ちる形。 装束が主役。現代のコートや実在宗派の紋、既存文化財の模写なし。
+11. 小さな図書の受付で、係が指一本を控えめに立て、利用者が一息待つ。片隅の無数字時計にごく短い色の弧を一つ添える。 ごく短い待ち時間。長い行列や料理の少量に見せない。
+12. 架空の三世代の家族を一枚に。祖父母の小さな絵から子、孫へ一本ずつ枝が下る簡単な家族の図。祖父母・親・子を上下におき、方向を見やすく。 血筋のつながり。血液の描写、似た顔を血縁の証拠にする表現、家名なし。
+13. 架空の町の小さな催しで中央の担当者が受付、舞台、小物の三組に順に確認を取り、全体の準備がそろうまで見渡す。指示先は小さな三つの身振りで見せる。 全体を調整してまとめる働き。国の役職、特定の政治家、ただの一方向の命令にしない。
+14. 無地の小さな工房を横から。数人が作業を続け、奥には十分な資材と予備の部品、職人の交代に来た人がいる。道具を整えて注文の増加に対応する様子。 人材と蓄えで活動を続ける会社の力。個人の筋力測定、具体の決算数値や企業名なし。
+15. 大雨の後で散らかった花壇を、泥の付いた作業着の人が一心に直す。姿勢は安定させ、花の苗と道具を大きく、周囲には整えた場所とまだ荒れた場所。 苦しい状況でもなりふりかまわず取り組むたとえ。血やけが、危険な作業を描かない。
+16. 絵の授業で、画材の違いをよく知る人が異なる筆と紙を見比べ、目的に合う一組を友人に示す。机には材料ごとの小さな試し描き。 ある分野に詳しいことが、理由のある選択と教え方から分かる。単に近道を通る絵にしない。
+",data/batches/fixed-20261231-normal-209/crop-evidence.json,AI生成イラスト
+124401,すじ,筋,祖先からつながる血の流れ。,normal-fixed209-word-124401.png,架空の三世代の家族を一枚に。祖父母の小さな絵から子、孫へ一本ずつ枝が下る簡単な家族の図。祖父母・親・子を上下におき、方向を見やすく。,sheets/fixed-20261231-normal-209.png,12,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 町の公開工作会。中央の一人が独創的な作品を動かすと、年齢の違う参加者が近づいて興味深く見て、次の制作にも参加しようとする。 魅力で人が集まり、活動を動かす人。地位を示す王冠や有名人の顔に頼らない。
+2. 大水が引いた後の道と川の境。水面は下がり、橋の欄干に残る泥の線と流れで削れた川岸が見える。手前の人は点検しているだけ。 終わった災害のあとに残った物理的な跡。増水や救助の最中、人体の傷を主役にしない。
+3. 架空の店で、店主が従業員の作業札を壁から外して説明し、本人が自分の品を箱に入れて出入口に向かう。別の従業員は通常どおり作業を続ける。 本人が仕事をやめさせられる場面。自分の都合で終業しただけに見えない。
+4. 同じ町の通りで複数の無地の店に客が入り、パンが買われ、品物を補充する配達も来る。通り全体を少し高い目線から描く。 特定の一店だけでなく商売全体が活発。富豪の肖像や株価の矢印だけにしない。
+5. 子が図画にうっかり水をこぼし、広がる跡に驚く。そばの友達が無地の紙を差し出し、子は困りながら片付けようとする。 予期しない失敗の意味。けがや病院の場面を入れない。
+6. 同じ場で二人が順に説明する。一人は早口で手を広げ、別の人は相手を見ながら穏やかに一言ずつ話す。小さな声の曲線もそれぞれ変える。 口の形の図鑑ではなく話し方の差。内容を表す生成文字なし。
+7. 冬の終わり、枝についた小さな新芽と地面の端に一輪の新しい花。まだ奥にわずかな雪が残り、子が新芽を見つけてにっこりする。 春に入り始めたしるし。真夏の景色や人が耳元で話す絵にしない。
+8. 同じ色紙の風車を折る二人。慣れた子が角を正しく合わせる小さなコツを手元で示し、隣の子がまねして形を整える。手元を大きく。 呼吸器ではなく物事がうまくいくやり方。道具の作り方を説明する連続図にしない。
+9. 架空の外国の議会。半円形の席に別々の人がいて、中央の議長の進行で法案を示す無地の書類に何人かが手を挙げる。遠景も架空の室内。 国の法律を話し合って決める議会。実在の議場、旗、議員の肖像を再現しない。
+10. 無地の室内で僧侶一人が着るゆったりした装束を、肩から足元まで見える斜め正面で。幅広い袖と重なった布が上半身から長く落ちる形。 装束が主役。現代のコートや実在宗派の紋、既存文化財の模写なし。
+11. 小さな図書の受付で、係が指一本を控えめに立て、利用者が一息待つ。片隅の無数字時計にごく短い色の弧を一つ添える。 ごく短い待ち時間。長い行列や料理の少量に見せない。
+12. 架空の三世代の家族を一枚に。祖父母の小さな絵から子、孫へ一本ずつ枝が下る簡単な家族の図。祖父母・親・子を上下におき、方向を見やすく。 血筋のつながり。血液の描写、似た顔を血縁の証拠にする表現、家名なし。
+13. 架空の町の小さな催しで中央の担当者が受付、舞台、小物の三組に順に確認を取り、全体の準備がそろうまで見渡す。指示先は小さな三つの身振りで見せる。 全体を調整してまとめる働き。国の役職、特定の政治家、ただの一方向の命令にしない。
+14. 無地の小さな工房を横から。数人が作業を続け、奥には十分な資材と予備の部品、職人の交代に来た人がいる。道具を整えて注文の増加に対応する様子。 人材と蓄えで活動を続ける会社の力。個人の筋力測定、具体の決算数値や企業名なし。
+15. 大雨の後で散らかった花壇を、泥の付いた作業着の人が一心に直す。姿勢は安定させ、花の苗と道具を大きく、周囲には整えた場所とまだ荒れた場所。 苦しい状況でもなりふりかまわず取り組むたとえ。血やけが、危険な作業を描かない。
+16. 絵の授業で、画材の違いをよく知る人が異なる筆と紙を見比べ、目的に合う一組を友人に示す。机には材料ごとの小さな試し描き。 ある分野に詳しいことが、理由のある選択と教え方から分かる。単に近道を通る絵にしない。
+",data/batches/fixed-20261231-normal-209/crop-evidence.json,AI生成イラスト
+124497,そうり,総理,すべてをまとめて取りしきること。,normal-fixed209-word-124497.png,架空の町の小さな催しで中央の担当者が受付、舞台、小物の三組に順に確認を取り、全体の準備がそろうまで見渡す。指示先は小さな三つの身振りで見せる。,sheets/fixed-20261231-normal-209.png,13,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 町の公開工作会。中央の一人が独創的な作品を動かすと、年齢の違う参加者が近づいて興味深く見て、次の制作にも参加しようとする。 魅力で人が集まり、活動を動かす人。地位を示す王冠や有名人の顔に頼らない。
+2. 大水が引いた後の道と川の境。水面は下がり、橋の欄干に残る泥の線と流れで削れた川岸が見える。手前の人は点検しているだけ。 終わった災害のあとに残った物理的な跡。増水や救助の最中、人体の傷を主役にしない。
+3. 架空の店で、店主が従業員の作業札を壁から外して説明し、本人が自分の品を箱に入れて出入口に向かう。別の従業員は通常どおり作業を続ける。 本人が仕事をやめさせられる場面。自分の都合で終業しただけに見えない。
+4. 同じ町の通りで複数の無地の店に客が入り、パンが買われ、品物を補充する配達も来る。通り全体を少し高い目線から描く。 特定の一店だけでなく商売全体が活発。富豪の肖像や株価の矢印だけにしない。
+5. 子が図画にうっかり水をこぼし、広がる跡に驚く。そばの友達が無地の紙を差し出し、子は困りながら片付けようとする。 予期しない失敗の意味。けがや病院の場面を入れない。
+6. 同じ場で二人が順に説明する。一人は早口で手を広げ、別の人は相手を見ながら穏やかに一言ずつ話す。小さな声の曲線もそれぞれ変える。 口の形の図鑑ではなく話し方の差。内容を表す生成文字なし。
+7. 冬の終わり、枝についた小さな新芽と地面の端に一輪の新しい花。まだ奥にわずかな雪が残り、子が新芽を見つけてにっこりする。 春に入り始めたしるし。真夏の景色や人が耳元で話す絵にしない。
+8. 同じ色紙の風車を折る二人。慣れた子が角を正しく合わせる小さなコツを手元で示し、隣の子がまねして形を整える。手元を大きく。 呼吸器ではなく物事がうまくいくやり方。道具の作り方を説明する連続図にしない。
+9. 架空の外国の議会。半円形の席に別々の人がいて、中央の議長の進行で法案を示す無地の書類に何人かが手を挙げる。遠景も架空の室内。 国の法律を話し合って決める議会。実在の議場、旗、議員の肖像を再現しない。
+10. 無地の室内で僧侶一人が着るゆったりした装束を、肩から足元まで見える斜め正面で。幅広い袖と重なった布が上半身から長く落ちる形。 装束が主役。現代のコートや実在宗派の紋、既存文化財の模写なし。
+11. 小さな図書の受付で、係が指一本を控えめに立て、利用者が一息待つ。片隅の無数字時計にごく短い色の弧を一つ添える。 ごく短い待ち時間。長い行列や料理の少量に見せない。
+12. 架空の三世代の家族を一枚に。祖父母の小さな絵から子、孫へ一本ずつ枝が下る簡単な家族の図。祖父母・親・子を上下におき、方向を見やすく。 血筋のつながり。血液の描写、似た顔を血縁の証拠にする表現、家名なし。
+13. 架空の町の小さな催しで中央の担当者が受付、舞台、小物の三組に順に確認を取り、全体の準備がそろうまで見渡す。指示先は小さな三つの身振りで見せる。 全体を調整してまとめる働き。国の役職、特定の政治家、ただの一方向の命令にしない。
+14. 無地の小さな工房を横から。数人が作業を続け、奥には十分な資材と予備の部品、職人の交代に来た人がいる。道具を整えて注文の増加に対応する様子。 人材と蓄えで活動を続ける会社の力。個人の筋力測定、具体の決算数値や企業名なし。
+15. 大雨の後で散らかった花壇を、泥の付いた作業着の人が一心に直す。姿勢は安定させ、花の苗と道具を大きく、周囲には整えた場所とまだ荒れた場所。 苦しい状況でもなりふりかまわず取り組むたとえ。血やけが、危険な作業を描かない。
+16. 絵の授業で、画材の違いをよく知る人が異なる筆と紙を見比べ、目的に合う一組を友人に示す。机には材料ごとの小さな試し描き。 ある分野に詳しいことが、理由のある選択と教え方から分かる。単に近道を通る絵にしない。
+",data/batches/fixed-20261231-normal-209/crop-evidence.json,AI生成イラスト
+124547,たいりょく,体力,会社などが活動を維持できる、資金や人材などの力。,normal-fixed209-word-124547.png,無地の小さな工房を横から。数人が作業を続け、奥には十分な資材と予備の部品、職人の交代に来た人がいる。道具を整えて注文の増加に対応する様子。,sheets/fixed-20261231-normal-209.png,14,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 町の公開工作会。中央の一人が独創的な作品を動かすと、年齢の違う参加者が近づいて興味深く見て、次の制作にも参加しようとする。 魅力で人が集まり、活動を動かす人。地位を示す王冠や有名人の顔に頼らない。
+2. 大水が引いた後の道と川の境。水面は下がり、橋の欄干に残る泥の線と流れで削れた川岸が見える。手前の人は点検しているだけ。 終わった災害のあとに残った物理的な跡。増水や救助の最中、人体の傷を主役にしない。
+3. 架空の店で、店主が従業員の作業札を壁から外して説明し、本人が自分の品を箱に入れて出入口に向かう。別の従業員は通常どおり作業を続ける。 本人が仕事をやめさせられる場面。自分の都合で終業しただけに見えない。
+4. 同じ町の通りで複数の無地の店に客が入り、パンが買われ、品物を補充する配達も来る。通り全体を少し高い目線から描く。 特定の一店だけでなく商売全体が活発。富豪の肖像や株価の矢印だけにしない。
+5. 子が図画にうっかり水をこぼし、広がる跡に驚く。そばの友達が無地の紙を差し出し、子は困りながら片付けようとする。 予期しない失敗の意味。けがや病院の場面を入れない。
+6. 同じ場で二人が順に説明する。一人は早口で手を広げ、別の人は相手を見ながら穏やかに一言ずつ話す。小さな声の曲線もそれぞれ変える。 口の形の図鑑ではなく話し方の差。内容を表す生成文字なし。
+7. 冬の終わり、枝についた小さな新芽と地面の端に一輪の新しい花。まだ奥にわずかな雪が残り、子が新芽を見つけてにっこりする。 春に入り始めたしるし。真夏の景色や人が耳元で話す絵にしない。
+8. 同じ色紙の風車を折る二人。慣れた子が角を正しく合わせる小さなコツを手元で示し、隣の子がまねして形を整える。手元を大きく。 呼吸器ではなく物事がうまくいくやり方。道具の作り方を説明する連続図にしない。
+9. 架空の外国の議会。半円形の席に別々の人がいて、中央の議長の進行で法案を示す無地の書類に何人かが手を挙げる。遠景も架空の室内。 国の法律を話し合って決める議会。実在の議場、旗、議員の肖像を再現しない。
+10. 無地の室内で僧侶一人が着るゆったりした装束を、肩から足元まで見える斜め正面で。幅広い袖と重なった布が上半身から長く落ちる形。 装束が主役。現代のコートや実在宗派の紋、既存文化財の模写なし。
+11. 小さな図書の受付で、係が指一本を控えめに立て、利用者が一息待つ。片隅の無数字時計にごく短い色の弧を一つ添える。 ごく短い待ち時間。長い行列や料理の少量に見せない。
+12. 架空の三世代の家族を一枚に。祖父母の小さな絵から子、孫へ一本ずつ枝が下る簡単な家族の図。祖父母・親・子を上下におき、方向を見やすく。 血筋のつながり。血液の描写、似た顔を血縁の証拠にする表現、家名なし。
+13. 架空の町の小さな催しで中央の担当者が受付、舞台、小物の三組に順に確認を取り、全体の準備がそろうまで見渡す。指示先は小さな三つの身振りで見せる。 全体を調整してまとめる働き。国の役職、特定の政治家、ただの一方向の命令にしない。
+14. 無地の小さな工房を横から。数人が作業を続け、奥には十分な資材と予備の部品、職人の交代に来た人がいる。道具を整えて注文の増加に対応する様子。 人材と蓄えで活動を続ける会社の力。個人の筋力測定、具体の決算数値や企業名なし。
+15. 大雨の後で散らかった花壇を、泥の付いた作業着の人が一心に直す。姿勢は安定させ、花の苗と道具を大きく、周囲には整えた場所とまだ荒れた場所。 苦しい状況でもなりふりかまわず取り組むたとえ。血やけが、危険な作業を描かない。
+16. 絵の授業で、画材の違いをよく知る人が異なる筆と紙を見比べ、目的に合う一組を友人に示す。机には材料ごとの小さな試し描き。 ある分野に詳しいことが、理由のある選択と教え方から分かる。単に近道を通る絵にしない。
+",data/batches/fixed-20261231-normal-209/crop-evidence.json,AI生成イラスト
+124686,ちみどろ,血みどろ,苦しい状況で、なりふりかまわず懸命に取り組むようす。,normal-fixed209-word-124686.png,大雨の後で散らかった花壇を、泥の付いた作業着の人が一心に直す。姿勢は安定させ、花の苗と道具を大きく、周囲には整えた場所とまだ荒れた場所。,sheets/fixed-20261231-normal-209.png,15,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 町の公開工作会。中央の一人が独創的な作品を動かすと、年齢の違う参加者が近づいて興味深く見て、次の制作にも参加しようとする。 魅力で人が集まり、活動を動かす人。地位を示す王冠や有名人の顔に頼らない。
+2. 大水が引いた後の道と川の境。水面は下がり、橋の欄干に残る泥の線と流れで削れた川岸が見える。手前の人は点検しているだけ。 終わった災害のあとに残った物理的な跡。増水や救助の最中、人体の傷を主役にしない。
+3. 架空の店で、店主が従業員の作業札を壁から外して説明し、本人が自分の品を箱に入れて出入口に向かう。別の従業員は通常どおり作業を続ける。 本人が仕事をやめさせられる場面。自分の都合で終業しただけに見えない。
+4. 同じ町の通りで複数の無地の店に客が入り、パンが買われ、品物を補充する配達も来る。通り全体を少し高い目線から描く。 特定の一店だけでなく商売全体が活発。富豪の肖像や株価の矢印だけにしない。
+5. 子が図画にうっかり水をこぼし、広がる跡に驚く。そばの友達が無地の紙を差し出し、子は困りながら片付けようとする。 予期しない失敗の意味。けがや病院の場面を入れない。
+6. 同じ場で二人が順に説明する。一人は早口で手を広げ、別の人は相手を見ながら穏やかに一言ずつ話す。小さな声の曲線もそれぞれ変える。 口の形の図鑑ではなく話し方の差。内容を表す生成文字なし。
+7. 冬の終わり、枝についた小さな新芽と地面の端に一輪の新しい花。まだ奥にわずかな雪が残り、子が新芽を見つけてにっこりする。 春に入り始めたしるし。真夏の景色や人が耳元で話す絵にしない。
+8. 同じ色紙の風車を折る二人。慣れた子が角を正しく合わせる小さなコツを手元で示し、隣の子がまねして形を整える。手元を大きく。 呼吸器ではなく物事がうまくいくやり方。道具の作り方を説明する連続図にしない。
+9. 架空の外国の議会。半円形の席に別々の人がいて、中央の議長の進行で法案を示す無地の書類に何人かが手を挙げる。遠景も架空の室内。 国の法律を話し合って決める議会。実在の議場、旗、議員の肖像を再現しない。
+10. 無地の室内で僧侶一人が着るゆったりした装束を、肩から足元まで見える斜め正面で。幅広い袖と重なった布が上半身から長く落ちる形。 装束が主役。現代のコートや実在宗派の紋、既存文化財の模写なし。
+11. 小さな図書の受付で、係が指一本を控えめに立て、利用者が一息待つ。片隅の無数字時計にごく短い色の弧を一つ添える。 ごく短い待ち時間。長い行列や料理の少量に見せない。
+12. 架空の三世代の家族を一枚に。祖父母の小さな絵から子、孫へ一本ずつ枝が下る簡単な家族の図。祖父母・親・子を上下におき、方向を見やすく。 血筋のつながり。血液の描写、似た顔を血縁の証拠にする表現、家名なし。
+13. 架空の町の小さな催しで中央の担当者が受付、舞台、小物の三組に順に確認を取り、全体の準備がそろうまで見渡す。指示先は小さな三つの身振りで見せる。 全体を調整してまとめる働き。国の役職、特定の政治家、ただの一方向の命令にしない。
+14. 無地の小さな工房を横から。数人が作業を続け、奥には十分な資材と予備の部品、職人の交代に来た人がいる。道具を整えて注文の増加に対応する様子。 人材と蓄えで活動を続ける会社の力。個人の筋力測定、具体の決算数値や企業名なし。
+15. 大雨の後で散らかった花壇を、泥の付いた作業着の人が一心に直す。姿勢は安定させ、花の苗と道具を大きく、周囲には整えた場所とまだ荒れた場所。 苦しい状況でもなりふりかまわず取り組むたとえ。血やけが、危険な作業を描かない。
+16. 絵の授業で、画材の違いをよく知る人が異なる筆と紙を見比べ、目的に合う一組を友人に示す。机には材料ごとの小さな試し描き。 ある分野に詳しいことが、理由のある選択と教え方から分かる。単に近道を通る絵にしない。
+",data/batches/fixed-20261231-normal-209/crop-evidence.json,AI生成イラスト
+124732,つうじる,通じる,ある分野の物事をよく知っている。,normal-fixed209-word-124732.png,絵の授業で、画材の違いをよく知る人が異なる筆と紙を見比べ、目的に合う一組を友人に示す。机には材料ごとの小さな試し描き。,sheets/fixed-20261231-normal-209.png,16,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 町の公開工作会。中央の一人が独創的な作品を動かすと、年齢の違う参加者が近づいて興味深く見て、次の制作にも参加しようとする。 魅力で人が集まり、活動を動かす人。地位を示す王冠や有名人の顔に頼らない。
+2. 大水が引いた後の道と川の境。水面は下がり、橋の欄干に残る泥の線と流れで削れた川岸が見える。手前の人は点検しているだけ。 終わった災害のあとに残った物理的な跡。増水や救助の最中、人体の傷を主役にしない。
+3. 架空の店で、店主が従業員の作業札を壁から外して説明し、本人が自分の品を箱に入れて出入口に向かう。別の従業員は通常どおり作業を続ける。 本人が仕事をやめさせられる場面。自分の都合で終業しただけに見えない。
+4. 同じ町の通りで複数の無地の店に客が入り、パンが買われ、品物を補充する配達も来る。通り全体を少し高い目線から描く。 特定の一店だけでなく商売全体が活発。富豪の肖像や株価の矢印だけにしない。
+5. 子が図画にうっかり水をこぼし、広がる跡に驚く。そばの友達が無地の紙を差し出し、子は困りながら片付けようとする。 予期しない失敗の意味。けがや病院の場面を入れない。
+6. 同じ場で二人が順に説明する。一人は早口で手を広げ、別の人は相手を見ながら穏やかに一言ずつ話す。小さな声の曲線もそれぞれ変える。 口の形の図鑑ではなく話し方の差。内容を表す生成文字なし。
+7. 冬の終わり、枝についた小さな新芽と地面の端に一輪の新しい花。まだ奥にわずかな雪が残り、子が新芽を見つけてにっこりする。 春に入り始めたしるし。真夏の景色や人が耳元で話す絵にしない。
+8. 同じ色紙の風車を折る二人。慣れた子が角を正しく合わせる小さなコツを手元で示し、隣の子がまねして形を整える。手元を大きく。 呼吸器ではなく物事がうまくいくやり方。道具の作り方を説明する連続図にしない。
+9. 架空の外国の議会。半円形の席に別々の人がいて、中央の議長の進行で法案を示す無地の書類に何人かが手を挙げる。遠景も架空の室内。 国の法律を話し合って決める議会。実在の議場、旗、議員の肖像を再現しない。
+10. 無地の室内で僧侶一人が着るゆったりした装束を、肩から足元まで見える斜め正面で。幅広い袖と重なった布が上半身から長く落ちる形。 装束が主役。現代のコートや実在宗派の紋、既存文化財の模写なし。
+11. 小さな図書の受付で、係が指一本を控えめに立て、利用者が一息待つ。片隅の無数字時計にごく短い色の弧を一つ添える。 ごく短い待ち時間。長い行列や料理の少量に見せない。
+12. 架空の三世代の家族を一枚に。祖父母の小さな絵から子、孫へ一本ずつ枝が下る簡単な家族の図。祖父母・親・子を上下におき、方向を見やすく。 血筋のつながり。血液の描写、似た顔を血縁の証拠にする表現、家名なし。
+13. 架空の町の小さな催しで中央の担当者が受付、舞台、小物の三組に順に確認を取り、全体の準備がそろうまで見渡す。指示先は小さな三つの身振りで見せる。 全体を調整してまとめる働き。国の役職、特定の政治家、ただの一方向の命令にしない。
+14. 無地の小さな工房を横から。数人が作業を続け、奥には十分な資材と予備の部品、職人の交代に来た人がいる。道具を整えて注文の増加に対応する様子。 人材と蓄えで活動を続ける会社の力。個人の筋力測定、具体の決算数値や企業名なし。
+15. 大雨の後で散らかった花壇を、泥の付いた作業着の人が一心に直す。姿勢は安定させ、花の苗と道具を大きく、周囲には整えた場所とまだ荒れた場所。 苦しい状況でもなりふりかまわず取り組むたとえ。血やけが、危険な作業を描かない。
+16. 絵の授業で、画材の違いをよく知る人が異なる筆と紙を見比べ、目的に合う一組を友人に示す。机には材料ごとの小さな試し描き。 ある分野に詳しいことが、理由のある選択と教え方から分かる。単に近道を通る絵にしない。
+",data/batches/fixed-20261231-normal-209/crop-evidence.json,AI生成イラスト

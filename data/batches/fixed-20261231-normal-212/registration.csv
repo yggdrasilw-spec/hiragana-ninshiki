@@ -1,0 +1,657 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+124715,ちょっと,ちょっと,人に 声を かける ときの ことば。「ちょっと、いいですか」など。,normal-fixed212-word-124715.png,図書室で一人が作業中の友達の横へ来て、相手を驚かさない位置から軽く片手を挙げる。相手が静かに振り向き、二人はまだ会話本題を始めていない。,sheets/fixed-20261231-normal-212.png,1,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 図書室で一人が作業中の友達の横へ来て、相手を驚かさない位置から軽く片手を挙げる。相手が静かに振り向き、二人はまだ会話本題を始めていない。 話しかけるための短い呼びかけ。遠くで別れの挨拶をする場面と区別。
+2. 机の上で一枚の細かなパズルを前に、挑戦する子が二つの合わなかった部品を戻し、少し考えながら別の形を試そうとする。粗い失敗の記号なし。 容易にはできないという意味。断るだけ、全く不可能と絶望する表情なし。
+3. 遊びの箱の仕組みを友達へ説明する子が、全体ではなく色で強調した一つの連結部だけを指す。そこを合わせると大きな二枚がかみ合う位置関係。 理解するための肝心な箇所を示す。陶器のつぼや秘密の抜け道を描かない。
+4. 架空の読み物一覧。手前の無地の端末には目を引く大きな星形の告知、その先の画面にごく普通の小さな話題しかないことを同じ子が見比べている。ネット画面は単純な絵枠だけ。 注意を引いて開かせる仕掛けの比喩。魚釣り、詐欺手口、実在サイトの画面や文字なし。
+5. 少人数の発表の場で、辞退したそうな参加者がいったん扉を見てから、見守っている仲間に気づいて席へ戻る。視線と戻る方向をはっきり描く。 周りからどう見えるかを気にする場面。人に強制される描写なし。
+6. 架空の組織の担当者が、責任を果たしかけの仕事を机に残し、係の腕章も机に置いて部屋を去る。残る二人は未完成の用紙を見ている。 役目や立場から離れる用法。腕章を投げる、仕事の終了を祝う、暴力はなし。
+7. 一世代の暮らしを表す無名の昭和中頃を思わせる室内。黒い回転ダイヤル電話、脚付きの無銘テレビ、布のカーテン、家族の暮らしを一場面にまとめる。 ある時代の生活のありさま。時計の時刻、実在ブランド、特定年と断定する表示なし。
+8. 長く離れていた親しい二人が、架空の小さな駅で思いがけず出会い、最初は驚いた後、手を伸ばして再会を喜ぶ。観客のいる劇場にしない。 現実の気持ちが大きく動く出来事。撮影中のドラマ、実在人物や作品の再現なし。
+9. 色も形も同じ無地の焼き物が並ぶ中、一つだけまったく違う形の手作りの器を中央の小さな台に置き、ほかに同型がないことが見える俯瞰。 一つしかない特別な物。売り切れで空の棚や、全て違う品の展示にしない。
+10. 絵合わせ遊びの一場面。青い丸を想定して開いたカードには明るい橙色の丸が描かれ、子が隣の青い見本を見て首を横に振る。形は同じ。 「青くない」という否定の具体例。青い物を壊す・優劣を採点する場面なし。
+11. 友達の思いがけない話を聞いた人が、大きく目を開いて首をわずかにかしげ、同じ相手へ聞き返す表情と小さな聞き返しの身振り。 驚いて「えっ」と聞き返すこと。物の情報を探す質問や声をかけ始める場面と区別。
+12. 工房の展示台に無地の家具が並ぶ。中央の一点だけ、特徴的で華やかな色布の編み込みが人々の目を引き、その箇所を構図で大きく見せる。 物の華やかで目立つところを指す。花そのもの、展覧会の主催者、既存模様のコピーなし。
+13. 強風で崩れた庭の工作台の前で落ち込む子に、友達が残っていた無傷の部品を見つけて差し出す。子がもう一度組み立てられそうと表情を明るくする。 困難の中で見えた希望という意味。照明や日光が当たることだけを主役にしない。
+14. 子が椅子から立ち上がるまさにその瞬間、服の端が机の無地の空コップに触れ、コップが傾き始める。全てを一つの横向きの場面に。 動作と同時に別のことが起きた瞬間。前後の順番が逆に見えない。けがなし。
+15. 贈り物ではなく、遠くから帰ってきた親友を見つけた子が、胸に片手を当ててうれしさをかみしめる。肩と表情を大きく、友人は遠景。 感情を受け止める心という用法。体の部位の図や心臓の診断を描かない。
+16. 最後のページを閉じた子の向こうに、その本に直接は描かれていない、淡い架空の景色が想像として広がる。本の表紙は無地で、現実の机とは色の調子を分ける。 読み終わっても想像が広がる味わい。音の残響、実在の物語・文章の再現なし。
+",data/batches/fixed-20261231-normal-212/crop-evidence.json,AI生成イラスト
+124716,ちょっと,ちょっと,「ちょっと〜ない」の 形で、かんたんには できない ことを 表す。,normal-fixed212-word-124716.png,机の上で一枚の細かなパズルを前に、挑戦する子が二つの合わなかった部品を戻し、少し考えながら別の形を試そうとする。粗い失敗の記号なし。,sheets/fixed-20261231-normal-212.png,2,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 図書室で一人が作業中の友達の横へ来て、相手を驚かさない位置から軽く片手を挙げる。相手が静かに振り向き、二人はまだ会話本題を始めていない。 話しかけるための短い呼びかけ。遠くで別れの挨拶をする場面と区別。
+2. 机の上で一枚の細かなパズルを前に、挑戦する子が二つの合わなかった部品を戻し、少し考えながら別の形を試そうとする。粗い失敗の記号なし。 容易にはできないという意味。断るだけ、全く不可能と絶望する表情なし。
+3. 遊びの箱の仕組みを友達へ説明する子が、全体ではなく色で強調した一つの連結部だけを指す。そこを合わせると大きな二枚がかみ合う位置関係。 理解するための肝心な箇所を示す。陶器のつぼや秘密の抜け道を描かない。
+4. 架空の読み物一覧。手前の無地の端末には目を引く大きな星形の告知、その先の画面にごく普通の小さな話題しかないことを同じ子が見比べている。ネット画面は単純な絵枠だけ。 注意を引いて開かせる仕掛けの比喩。魚釣り、詐欺手口、実在サイトの画面や文字なし。
+5. 少人数の発表の場で、辞退したそうな参加者がいったん扉を見てから、見守っている仲間に気づいて席へ戻る。視線と戻る方向をはっきり描く。 周りからどう見えるかを気にする場面。人に強制される描写なし。
+6. 架空の組織の担当者が、責任を果たしかけの仕事を机に残し、係の腕章も机に置いて部屋を去る。残る二人は未完成の用紙を見ている。 役目や立場から離れる用法。腕章を投げる、仕事の終了を祝う、暴力はなし。
+7. 一世代の暮らしを表す無名の昭和中頃を思わせる室内。黒い回転ダイヤル電話、脚付きの無銘テレビ、布のカーテン、家族の暮らしを一場面にまとめる。 ある時代の生活のありさま。時計の時刻、実在ブランド、特定年と断定する表示なし。
+8. 長く離れていた親しい二人が、架空の小さな駅で思いがけず出会い、最初は驚いた後、手を伸ばして再会を喜ぶ。観客のいる劇場にしない。 現実の気持ちが大きく動く出来事。撮影中のドラマ、実在人物や作品の再現なし。
+9. 色も形も同じ無地の焼き物が並ぶ中、一つだけまったく違う形の手作りの器を中央の小さな台に置き、ほかに同型がないことが見える俯瞰。 一つしかない特別な物。売り切れで空の棚や、全て違う品の展示にしない。
+10. 絵合わせ遊びの一場面。青い丸を想定して開いたカードには明るい橙色の丸が描かれ、子が隣の青い見本を見て首を横に振る。形は同じ。 「青くない」という否定の具体例。青い物を壊す・優劣を採点する場面なし。
+11. 友達の思いがけない話を聞いた人が、大きく目を開いて首をわずかにかしげ、同じ相手へ聞き返す表情と小さな聞き返しの身振り。 驚いて「えっ」と聞き返すこと。物の情報を探す質問や声をかけ始める場面と区別。
+12. 工房の展示台に無地の家具が並ぶ。中央の一点だけ、特徴的で華やかな色布の編み込みが人々の目を引き、その箇所を構図で大きく見せる。 物の華やかで目立つところを指す。花そのもの、展覧会の主催者、既存模様のコピーなし。
+13. 強風で崩れた庭の工作台の前で落ち込む子に、友達が残っていた無傷の部品を見つけて差し出す。子がもう一度組み立てられそうと表情を明るくする。 困難の中で見えた希望という意味。照明や日光が当たることだけを主役にしない。
+14. 子が椅子から立ち上がるまさにその瞬間、服の端が机の無地の空コップに触れ、コップが傾き始める。全てを一つの横向きの場面に。 動作と同時に別のことが起きた瞬間。前後の順番が逆に見えない。けがなし。
+15. 贈り物ではなく、遠くから帰ってきた親友を見つけた子が、胸に片手を当ててうれしさをかみしめる。肩と表情を大きく、友人は遠景。 感情を受け止める心という用法。体の部位の図や心臓の診断を描かない。
+16. 最後のページを閉じた子の向こうに、その本に直接は描かれていない、淡い架空の景色が想像として広がる。本の表紙は無地で、現実の机とは色の調子を分ける。 読み終わっても想像が広がる味わい。音の残響、実在の物語・文章の再現なし。
+",data/batches/fixed-20261231-normal-212/crop-evidence.json,AI生成イラスト
+124798,つぼ,壺,理解したり進めたりするうえで大事なところ。,normal-fixed212-word-124798.png,遊びの箱の仕組みを友達へ説明する子が、全体ではなく色で強調した一つの連結部だけを指す。そこを合わせると大きな二枚がかみ合う位置関係。,sheets/fixed-20261231-normal-212.png,3,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 図書室で一人が作業中の友達の横へ来て、相手を驚かさない位置から軽く片手を挙げる。相手が静かに振り向き、二人はまだ会話本題を始めていない。 話しかけるための短い呼びかけ。遠くで別れの挨拶をする場面と区別。
+2. 机の上で一枚の細かなパズルを前に、挑戦する子が二つの合わなかった部品を戻し、少し考えながら別の形を試そうとする。粗い失敗の記号なし。 容易にはできないという意味。断るだけ、全く不可能と絶望する表情なし。
+3. 遊びの箱の仕組みを友達へ説明する子が、全体ではなく色で強調した一つの連結部だけを指す。そこを合わせると大きな二枚がかみ合う位置関係。 理解するための肝心な箇所を示す。陶器のつぼや秘密の抜け道を描かない。
+4. 架空の読み物一覧。手前の無地の端末には目を引く大きな星形の告知、その先の画面にごく普通の小さな話題しかないことを同じ子が見比べている。ネット画面は単純な絵枠だけ。 注意を引いて開かせる仕掛けの比喩。魚釣り、詐欺手口、実在サイトの画面や文字なし。
+5. 少人数の発表の場で、辞退したそうな参加者がいったん扉を見てから、見守っている仲間に気づいて席へ戻る。視線と戻る方向をはっきり描く。 周りからどう見えるかを気にする場面。人に強制される描写なし。
+6. 架空の組織の担当者が、責任を果たしかけの仕事を机に残し、係の腕章も机に置いて部屋を去る。残る二人は未完成の用紙を見ている。 役目や立場から離れる用法。腕章を投げる、仕事の終了を祝う、暴力はなし。
+7. 一世代の暮らしを表す無名の昭和中頃を思わせる室内。黒い回転ダイヤル電話、脚付きの無銘テレビ、布のカーテン、家族の暮らしを一場面にまとめる。 ある時代の生活のありさま。時計の時刻、実在ブランド、特定年と断定する表示なし。
+8. 長く離れていた親しい二人が、架空の小さな駅で思いがけず出会い、最初は驚いた後、手を伸ばして再会を喜ぶ。観客のいる劇場にしない。 現実の気持ちが大きく動く出来事。撮影中のドラマ、実在人物や作品の再現なし。
+9. 色も形も同じ無地の焼き物が並ぶ中、一つだけまったく違う形の手作りの器を中央の小さな台に置き、ほかに同型がないことが見える俯瞰。 一つしかない特別な物。売り切れで空の棚や、全て違う品の展示にしない。
+10. 絵合わせ遊びの一場面。青い丸を想定して開いたカードには明るい橙色の丸が描かれ、子が隣の青い見本を見て首を横に振る。形は同じ。 「青くない」という否定の具体例。青い物を壊す・優劣を採点する場面なし。
+11. 友達の思いがけない話を聞いた人が、大きく目を開いて首をわずかにかしげ、同じ相手へ聞き返す表情と小さな聞き返しの身振り。 驚いて「えっ」と聞き返すこと。物の情報を探す質問や声をかけ始める場面と区別。
+12. 工房の展示台に無地の家具が並ぶ。中央の一点だけ、特徴的で華やかな色布の編み込みが人々の目を引き、その箇所を構図で大きく見せる。 物の華やかで目立つところを指す。花そのもの、展覧会の主催者、既存模様のコピーなし。
+13. 強風で崩れた庭の工作台の前で落ち込む子に、友達が残っていた無傷の部品を見つけて差し出す。子がもう一度組み立てられそうと表情を明るくする。 困難の中で見えた希望という意味。照明や日光が当たることだけを主役にしない。
+14. 子が椅子から立ち上がるまさにその瞬間、服の端が机の無地の空コップに触れ、コップが傾き始める。全てを一つの横向きの場面に。 動作と同時に別のことが起きた瞬間。前後の順番が逆に見えない。けがなし。
+15. 贈り物ではなく、遠くから帰ってきた親友を見つけた子が、胸に片手を当ててうれしさをかみしめる。肩と表情を大きく、友人は遠景。 感情を受け止める心という用法。体の部位の図や心臓の診断を描かない。
+16. 最後のページを閉じた子の向こうに、その本に直接は描かれていない、淡い架空の景色が想像として広がる。本の表紙は無地で、現実の机とは色の調子を分ける。 読み終わっても想像が広がる味わい。音の残響、実在の物語・文章の再現なし。
+",data/batches/fixed-20261231-normal-212/crop-evidence.json,AI生成イラスト
+124830,つり,釣り,興味を引く仕掛けで、記事などを開かせたり反応を誘ったりすること。,normal-fixed212-word-124830.png,架空の読み物一覧。手前の無地の端末には目を引く大きな星形の告知、その先の画面にごく普通の小さな話題しかないことを同じ子が見比べている。ネット画面は単純な絵枠だけ。,sheets/fixed-20261231-normal-212.png,4,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 図書室で一人が作業中の友達の横へ来て、相手を驚かさない位置から軽く片手を挙げる。相手が静かに振り向き、二人はまだ会話本題を始めていない。 話しかけるための短い呼びかけ。遠くで別れの挨拶をする場面と区別。
+2. 机の上で一枚の細かなパズルを前に、挑戦する子が二つの合わなかった部品を戻し、少し考えながら別の形を試そうとする。粗い失敗の記号なし。 容易にはできないという意味。断るだけ、全く不可能と絶望する表情なし。
+3. 遊びの箱の仕組みを友達へ説明する子が、全体ではなく色で強調した一つの連結部だけを指す。そこを合わせると大きな二枚がかみ合う位置関係。 理解するための肝心な箇所を示す。陶器のつぼや秘密の抜け道を描かない。
+4. 架空の読み物一覧。手前の無地の端末には目を引く大きな星形の告知、その先の画面にごく普通の小さな話題しかないことを同じ子が見比べている。ネット画面は単純な絵枠だけ。 注意を引いて開かせる仕掛けの比喩。魚釣り、詐欺手口、実在サイトの画面や文字なし。
+5. 少人数の発表の場で、辞退したそうな参加者がいったん扉を見てから、見守っている仲間に気づいて席へ戻る。視線と戻る方向をはっきり描く。 周りからどう見えるかを気にする場面。人に強制される描写なし。
+6. 架空の組織の担当者が、責任を果たしかけの仕事を机に残し、係の腕章も机に置いて部屋を去る。残る二人は未完成の用紙を見ている。 役目や立場から離れる用法。腕章を投げる、仕事の終了を祝う、暴力はなし。
+7. 一世代の暮らしを表す無名の昭和中頃を思わせる室内。黒い回転ダイヤル電話、脚付きの無銘テレビ、布のカーテン、家族の暮らしを一場面にまとめる。 ある時代の生活のありさま。時計の時刻、実在ブランド、特定年と断定する表示なし。
+8. 長く離れていた親しい二人が、架空の小さな駅で思いがけず出会い、最初は驚いた後、手を伸ばして再会を喜ぶ。観客のいる劇場にしない。 現実の気持ちが大きく動く出来事。撮影中のドラマ、実在人物や作品の再現なし。
+9. 色も形も同じ無地の焼き物が並ぶ中、一つだけまったく違う形の手作りの器を中央の小さな台に置き、ほかに同型がないことが見える俯瞰。 一つしかない特別な物。売り切れで空の棚や、全て違う品の展示にしない。
+10. 絵合わせ遊びの一場面。青い丸を想定して開いたカードには明るい橙色の丸が描かれ、子が隣の青い見本を見て首を横に振る。形は同じ。 「青くない」という否定の具体例。青い物を壊す・優劣を採点する場面なし。
+11. 友達の思いがけない話を聞いた人が、大きく目を開いて首をわずかにかしげ、同じ相手へ聞き返す表情と小さな聞き返しの身振り。 驚いて「えっ」と聞き返すこと。物の情報を探す質問や声をかけ始める場面と区別。
+12. 工房の展示台に無地の家具が並ぶ。中央の一点だけ、特徴的で華やかな色布の編み込みが人々の目を引き、その箇所を構図で大きく見せる。 物の華やかで目立つところを指す。花そのもの、展覧会の主催者、既存模様のコピーなし。
+13. 強風で崩れた庭の工作台の前で落ち込む子に、友達が残っていた無傷の部品を見つけて差し出す。子がもう一度組み立てられそうと表情を明るくする。 困難の中で見えた希望という意味。照明や日光が当たることだけを主役にしない。
+14. 子が椅子から立ち上がるまさにその瞬間、服の端が机の無地の空コップに触れ、コップが傾き始める。全てを一つの横向きの場面に。 動作と同時に別のことが起きた瞬間。前後の順番が逆に見えない。けがなし。
+15. 贈り物ではなく、遠くから帰ってきた親友を見つけた子が、胸に片手を当ててうれしさをかみしめる。肩と表情を大きく、友人は遠景。 感情を受け止める心という用法。体の部位の図や心臓の診断を描かない。
+16. 最後のページを閉じた子の向こうに、その本に直接は描かれていない、淡い架空の景色が想像として広がる。本の表紙は無地で、現実の机とは色の調子を分ける。 読み終わっても想像が広がる味わい。音の残響、実在の物語・文章の再現なし。
+",data/batches/fixed-20261231-normal-212/crop-evidence.json,AI生成イラスト
+124862,てまえ,手前,相手から どう 見えるかを 気にする ときの ことば。「みんなの 手前、やめられない」など。,normal-fixed212-word-124862.png,少人数の発表の場で、辞退したそうな参加者がいったん扉を見てから、見守っている仲間に気づいて席へ戻る。視線と戻る方向をはっきり描く。,sheets/fixed-20261231-normal-212.png,5,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 図書室で一人が作業中の友達の横へ来て、相手を驚かさない位置から軽く片手を挙げる。相手が静かに振り向き、二人はまだ会話本題を始めていない。 話しかけるための短い呼びかけ。遠くで別れの挨拶をする場面と区別。
+2. 机の上で一枚の細かなパズルを前に、挑戦する子が二つの合わなかった部品を戻し、少し考えながら別の形を試そうとする。粗い失敗の記号なし。 容易にはできないという意味。断るだけ、全く不可能と絶望する表情なし。
+3. 遊びの箱の仕組みを友達へ説明する子が、全体ではなく色で強調した一つの連結部だけを指す。そこを合わせると大きな二枚がかみ合う位置関係。 理解するための肝心な箇所を示す。陶器のつぼや秘密の抜け道を描かない。
+4. 架空の読み物一覧。手前の無地の端末には目を引く大きな星形の告知、その先の画面にごく普通の小さな話題しかないことを同じ子が見比べている。ネット画面は単純な絵枠だけ。 注意を引いて開かせる仕掛けの比喩。魚釣り、詐欺手口、実在サイトの画面や文字なし。
+5. 少人数の発表の場で、辞退したそうな参加者がいったん扉を見てから、見守っている仲間に気づいて席へ戻る。視線と戻る方向をはっきり描く。 周りからどう見えるかを気にする場面。人に強制される描写なし。
+6. 架空の組織の担当者が、責任を果たしかけの仕事を机に残し、係の腕章も机に置いて部屋を去る。残る二人は未完成の用紙を見ている。 役目や立場から離れる用法。腕章を投げる、仕事の終了を祝う、暴力はなし。
+7. 一世代の暮らしを表す無名の昭和中頃を思わせる室内。黒い回転ダイヤル電話、脚付きの無銘テレビ、布のカーテン、家族の暮らしを一場面にまとめる。 ある時代の生活のありさま。時計の時刻、実在ブランド、特定年と断定する表示なし。
+8. 長く離れていた親しい二人が、架空の小さな駅で思いがけず出会い、最初は驚いた後、手を伸ばして再会を喜ぶ。観客のいる劇場にしない。 現実の気持ちが大きく動く出来事。撮影中のドラマ、実在人物や作品の再現なし。
+9. 色も形も同じ無地の焼き物が並ぶ中、一つだけまったく違う形の手作りの器を中央の小さな台に置き、ほかに同型がないことが見える俯瞰。 一つしかない特別な物。売り切れで空の棚や、全て違う品の展示にしない。
+10. 絵合わせ遊びの一場面。青い丸を想定して開いたカードには明るい橙色の丸が描かれ、子が隣の青い見本を見て首を横に振る。形は同じ。 「青くない」という否定の具体例。青い物を壊す・優劣を採点する場面なし。
+11. 友達の思いがけない話を聞いた人が、大きく目を開いて首をわずかにかしげ、同じ相手へ聞き返す表情と小さな聞き返しの身振り。 驚いて「えっ」と聞き返すこと。物の情報を探す質問や声をかけ始める場面と区別。
+12. 工房の展示台に無地の家具が並ぶ。中央の一点だけ、特徴的で華やかな色布の編み込みが人々の目を引き、その箇所を構図で大きく見せる。 物の華やかで目立つところを指す。花そのもの、展覧会の主催者、既存模様のコピーなし。
+13. 強風で崩れた庭の工作台の前で落ち込む子に、友達が残っていた無傷の部品を見つけて差し出す。子がもう一度組み立てられそうと表情を明るくする。 困難の中で見えた希望という意味。照明や日光が当たることだけを主役にしない。
+14. 子が椅子から立ち上がるまさにその瞬間、服の端が机の無地の空コップに触れ、コップが傾き始める。全てを一つの横向きの場面に。 動作と同時に別のことが起きた瞬間。前後の順番が逆に見えない。けがなし。
+15. 贈り物ではなく、遠くから帰ってきた親友を見つけた子が、胸に片手を当ててうれしさをかみしめる。肩と表情を大きく、友人は遠景。 感情を受け止める心という用法。体の部位の図や心臓の診断を描かない。
+16. 最後のページを閉じた子の向こうに、その本に直接は描かれていない、淡い架空の景色が想像として広がる。本の表紙は無地で、現実の机とは色の調子を分ける。 読み終わっても想像が広がる味わい。音の残響、実在の物語・文章の再現なし。
+",data/batches/fixed-20261231-normal-212/crop-evidence.json,AI生成イラスト
+124900,とうじる,投じる,投げ出して、その場や立場を離れる。,normal-fixed212-word-124900.png,架空の組織の担当者が、責任を果たしかけの仕事を机に残し、係の腕章も机に置いて部屋を去る。残る二人は未完成の用紙を見ている。,sheets/fixed-20261231-normal-212.png,6,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 図書室で一人が作業中の友達の横へ来て、相手を驚かさない位置から軽く片手を挙げる。相手が静かに振り向き、二人はまだ会話本題を始めていない。 話しかけるための短い呼びかけ。遠くで別れの挨拶をする場面と区別。
+2. 机の上で一枚の細かなパズルを前に、挑戦する子が二つの合わなかった部品を戻し、少し考えながら別の形を試そうとする。粗い失敗の記号なし。 容易にはできないという意味。断るだけ、全く不可能と絶望する表情なし。
+3. 遊びの箱の仕組みを友達へ説明する子が、全体ではなく色で強調した一つの連結部だけを指す。そこを合わせると大きな二枚がかみ合う位置関係。 理解するための肝心な箇所を示す。陶器のつぼや秘密の抜け道を描かない。
+4. 架空の読み物一覧。手前の無地の端末には目を引く大きな星形の告知、その先の画面にごく普通の小さな話題しかないことを同じ子が見比べている。ネット画面は単純な絵枠だけ。 注意を引いて開かせる仕掛けの比喩。魚釣り、詐欺手口、実在サイトの画面や文字なし。
+5. 少人数の発表の場で、辞退したそうな参加者がいったん扉を見てから、見守っている仲間に気づいて席へ戻る。視線と戻る方向をはっきり描く。 周りからどう見えるかを気にする場面。人に強制される描写なし。
+6. 架空の組織の担当者が、責任を果たしかけの仕事を机に残し、係の腕章も机に置いて部屋を去る。残る二人は未完成の用紙を見ている。 役目や立場から離れる用法。腕章を投げる、仕事の終了を祝う、暴力はなし。
+7. 一世代の暮らしを表す無名の昭和中頃を思わせる室内。黒い回転ダイヤル電話、脚付きの無銘テレビ、布のカーテン、家族の暮らしを一場面にまとめる。 ある時代の生活のありさま。時計の時刻、実在ブランド、特定年と断定する表示なし。
+8. 長く離れていた親しい二人が、架空の小さな駅で思いがけず出会い、最初は驚いた後、手を伸ばして再会を喜ぶ。観客のいる劇場にしない。 現実の気持ちが大きく動く出来事。撮影中のドラマ、実在人物や作品の再現なし。
+9. 色も形も同じ無地の焼き物が並ぶ中、一つだけまったく違う形の手作りの器を中央の小さな台に置き、ほかに同型がないことが見える俯瞰。 一つしかない特別な物。売り切れで空の棚や、全て違う品の展示にしない。
+10. 絵合わせ遊びの一場面。青い丸を想定して開いたカードには明るい橙色の丸が描かれ、子が隣の青い見本を見て首を横に振る。形は同じ。 「青くない」という否定の具体例。青い物を壊す・優劣を採点する場面なし。
+11. 友達の思いがけない話を聞いた人が、大きく目を開いて首をわずかにかしげ、同じ相手へ聞き返す表情と小さな聞き返しの身振り。 驚いて「えっ」と聞き返すこと。物の情報を探す質問や声をかけ始める場面と区別。
+12. 工房の展示台に無地の家具が並ぶ。中央の一点だけ、特徴的で華やかな色布の編み込みが人々の目を引き、その箇所を構図で大きく見せる。 物の華やかで目立つところを指す。花そのもの、展覧会の主催者、既存模様のコピーなし。
+13. 強風で崩れた庭の工作台の前で落ち込む子に、友達が残っていた無傷の部品を見つけて差し出す。子がもう一度組み立てられそうと表情を明るくする。 困難の中で見えた希望という意味。照明や日光が当たることだけを主役にしない。
+14. 子が椅子から立ち上がるまさにその瞬間、服の端が机の無地の空コップに触れ、コップが傾き始める。全てを一つの横向きの場面に。 動作と同時に別のことが起きた瞬間。前後の順番が逆に見えない。けがなし。
+15. 贈り物ではなく、遠くから帰ってきた親友を見つけた子が、胸に片手を当ててうれしさをかみしめる。肩と表情を大きく、友人は遠景。 感情を受け止める心という用法。体の部位の図や心臓の診断を描かない。
+16. 最後のページを閉じた子の向こうに、その本に直接は描かれていない、淡い架空の景色が想像として広がる。本の表紙は無地で、現実の机とは色の調子を分ける。 読み終わっても想像が広がる味わい。音の残響、実在の物語・文章の再現なし。
+",data/batches/fixed-20261231-normal-212/crop-evidence.json,AI生成イラスト
+124925,とき,時,ある時代や世の中のありさま。,normal-fixed212-word-124925.png,一世代の暮らしを表す無名の昭和中頃を思わせる室内。黒い回転ダイヤル電話、脚付きの無銘テレビ、布のカーテン、家族の暮らしを一場面にまとめる。,sheets/fixed-20261231-normal-212.png,7,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 図書室で一人が作業中の友達の横へ来て、相手を驚かさない位置から軽く片手を挙げる。相手が静かに振り向き、二人はまだ会話本題を始めていない。 話しかけるための短い呼びかけ。遠くで別れの挨拶をする場面と区別。
+2. 机の上で一枚の細かなパズルを前に、挑戦する子が二つの合わなかった部品を戻し、少し考えながら別の形を試そうとする。粗い失敗の記号なし。 容易にはできないという意味。断るだけ、全く不可能と絶望する表情なし。
+3. 遊びの箱の仕組みを友達へ説明する子が、全体ではなく色で強調した一つの連結部だけを指す。そこを合わせると大きな二枚がかみ合う位置関係。 理解するための肝心な箇所を示す。陶器のつぼや秘密の抜け道を描かない。
+4. 架空の読み物一覧。手前の無地の端末には目を引く大きな星形の告知、その先の画面にごく普通の小さな話題しかないことを同じ子が見比べている。ネット画面は単純な絵枠だけ。 注意を引いて開かせる仕掛けの比喩。魚釣り、詐欺手口、実在サイトの画面や文字なし。
+5. 少人数の発表の場で、辞退したそうな参加者がいったん扉を見てから、見守っている仲間に気づいて席へ戻る。視線と戻る方向をはっきり描く。 周りからどう見えるかを気にする場面。人に強制される描写なし。
+6. 架空の組織の担当者が、責任を果たしかけの仕事を机に残し、係の腕章も机に置いて部屋を去る。残る二人は未完成の用紙を見ている。 役目や立場から離れる用法。腕章を投げる、仕事の終了を祝う、暴力はなし。
+7. 一世代の暮らしを表す無名の昭和中頃を思わせる室内。黒い回転ダイヤル電話、脚付きの無銘テレビ、布のカーテン、家族の暮らしを一場面にまとめる。 ある時代の生活のありさま。時計の時刻、実在ブランド、特定年と断定する表示なし。
+8. 長く離れていた親しい二人が、架空の小さな駅で思いがけず出会い、最初は驚いた後、手を伸ばして再会を喜ぶ。観客のいる劇場にしない。 現実の気持ちが大きく動く出来事。撮影中のドラマ、実在人物や作品の再現なし。
+9. 色も形も同じ無地の焼き物が並ぶ中、一つだけまったく違う形の手作りの器を中央の小さな台に置き、ほかに同型がないことが見える俯瞰。 一つしかない特別な物。売り切れで空の棚や、全て違う品の展示にしない。
+10. 絵合わせ遊びの一場面。青い丸を想定して開いたカードには明るい橙色の丸が描かれ、子が隣の青い見本を見て首を横に振る。形は同じ。 「青くない」という否定の具体例。青い物を壊す・優劣を採点する場面なし。
+11. 友達の思いがけない話を聞いた人が、大きく目を開いて首をわずかにかしげ、同じ相手へ聞き返す表情と小さな聞き返しの身振り。 驚いて「えっ」と聞き返すこと。物の情報を探す質問や声をかけ始める場面と区別。
+12. 工房の展示台に無地の家具が並ぶ。中央の一点だけ、特徴的で華やかな色布の編み込みが人々の目を引き、その箇所を構図で大きく見せる。 物の華やかで目立つところを指す。花そのもの、展覧会の主催者、既存模様のコピーなし。
+13. 強風で崩れた庭の工作台の前で落ち込む子に、友達が残っていた無傷の部品を見つけて差し出す。子がもう一度組み立てられそうと表情を明るくする。 困難の中で見えた希望という意味。照明や日光が当たることだけを主役にしない。
+14. 子が椅子から立ち上がるまさにその瞬間、服の端が机の無地の空コップに触れ、コップが傾き始める。全てを一つの横向きの場面に。 動作と同時に別のことが起きた瞬間。前後の順番が逆に見えない。けがなし。
+15. 贈り物ではなく、遠くから帰ってきた親友を見つけた子が、胸に片手を当ててうれしさをかみしめる。肩と表情を大きく、友人は遠景。 感情を受け止める心という用法。体の部位の図や心臓の診断を描かない。
+16. 最後のページを閉じた子の向こうに、その本に直接は描かれていない、淡い架空の景色が想像として広がる。本の表紙は無地で、現実の机とは色の調子を分ける。 読み終わっても想像が広がる味わい。音の残響、実在の物語・文章の再現なし。
+",data/batches/fixed-20261231-normal-212/crop-evidence.json,AI生成イラスト
+124988,どらま,ドラマ,げきの ように 気もちが 大きく うごく できごと。,normal-fixed212-word-124988.png,長く離れていた親しい二人が、架空の小さな駅で思いがけず出会い、最初は驚いた後、手を伸ばして再会を喜ぶ。観客のいる劇場にしない。,sheets/fixed-20261231-normal-212.png,8,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 図書室で一人が作業中の友達の横へ来て、相手を驚かさない位置から軽く片手を挙げる。相手が静かに振り向き、二人はまだ会話本題を始めていない。 話しかけるための短い呼びかけ。遠くで別れの挨拶をする場面と区別。
+2. 机の上で一枚の細かなパズルを前に、挑戦する子が二つの合わなかった部品を戻し、少し考えながら別の形を試そうとする。粗い失敗の記号なし。 容易にはできないという意味。断るだけ、全く不可能と絶望する表情なし。
+3. 遊びの箱の仕組みを友達へ説明する子が、全体ではなく色で強調した一つの連結部だけを指す。そこを合わせると大きな二枚がかみ合う位置関係。 理解するための肝心な箇所を示す。陶器のつぼや秘密の抜け道を描かない。
+4. 架空の読み物一覧。手前の無地の端末には目を引く大きな星形の告知、その先の画面にごく普通の小さな話題しかないことを同じ子が見比べている。ネット画面は単純な絵枠だけ。 注意を引いて開かせる仕掛けの比喩。魚釣り、詐欺手口、実在サイトの画面や文字なし。
+5. 少人数の発表の場で、辞退したそうな参加者がいったん扉を見てから、見守っている仲間に気づいて席へ戻る。視線と戻る方向をはっきり描く。 周りからどう見えるかを気にする場面。人に強制される描写なし。
+6. 架空の組織の担当者が、責任を果たしかけの仕事を机に残し、係の腕章も机に置いて部屋を去る。残る二人は未完成の用紙を見ている。 役目や立場から離れる用法。腕章を投げる、仕事の終了を祝う、暴力はなし。
+7. 一世代の暮らしを表す無名の昭和中頃を思わせる室内。黒い回転ダイヤル電話、脚付きの無銘テレビ、布のカーテン、家族の暮らしを一場面にまとめる。 ある時代の生活のありさま。時計の時刻、実在ブランド、特定年と断定する表示なし。
+8. 長く離れていた親しい二人が、架空の小さな駅で思いがけず出会い、最初は驚いた後、手を伸ばして再会を喜ぶ。観客のいる劇場にしない。 現実の気持ちが大きく動く出来事。撮影中のドラマ、実在人物や作品の再現なし。
+9. 色も形も同じ無地の焼き物が並ぶ中、一つだけまったく違う形の手作りの器を中央の小さな台に置き、ほかに同型がないことが見える俯瞰。 一つしかない特別な物。売り切れで空の棚や、全て違う品の展示にしない。
+10. 絵合わせ遊びの一場面。青い丸を想定して開いたカードには明るい橙色の丸が描かれ、子が隣の青い見本を見て首を横に振る。形は同じ。 「青くない」という否定の具体例。青い物を壊す・優劣を採点する場面なし。
+11. 友達の思いがけない話を聞いた人が、大きく目を開いて首をわずかにかしげ、同じ相手へ聞き返す表情と小さな聞き返しの身振り。 驚いて「えっ」と聞き返すこと。物の情報を探す質問や声をかけ始める場面と区別。
+12. 工房の展示台に無地の家具が並ぶ。中央の一点だけ、特徴的で華やかな色布の編み込みが人々の目を引き、その箇所を構図で大きく見せる。 物の華やかで目立つところを指す。花そのもの、展覧会の主催者、既存模様のコピーなし。
+13. 強風で崩れた庭の工作台の前で落ち込む子に、友達が残っていた無傷の部品を見つけて差し出す。子がもう一度組み立てられそうと表情を明るくする。 困難の中で見えた希望という意味。照明や日光が当たることだけを主役にしない。
+14. 子が椅子から立ち上がるまさにその瞬間、服の端が机の無地の空コップに触れ、コップが傾き始める。全てを一つの横向きの場面に。 動作と同時に別のことが起きた瞬間。前後の順番が逆に見えない。けがなし。
+15. 贈り物ではなく、遠くから帰ってきた親友を見つけた子が、胸に片手を当ててうれしさをかみしめる。肩と表情を大きく、友人は遠景。 感情を受け止める心という用法。体の部位の図や心臓の診断を描かない。
+16. 最後のページを閉じた子の向こうに、その本に直接は描かれていない、淡い架空の景色が想像として広がる。本の表紙は無地で、現実の机とは色の調子を分ける。 読み終わっても想像が広がる味わい。音の残響、実在の物語・文章の再現なし。
+",data/batches/fixed-20261231-normal-212/crop-evidence.json,AI生成イラスト
+124997,ない,無い,ほかには 同じ ような ものが 見つからない こと。「二つと ない」など。,normal-fixed212-word-124997.png,色も形も同じ無地の焼き物が並ぶ中、一つだけまったく違う形の手作りの器を中央の小さな台に置き、ほかに同型がないことが見える俯瞰。,sheets/fixed-20261231-normal-212.png,9,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 図書室で一人が作業中の友達の横へ来て、相手を驚かさない位置から軽く片手を挙げる。相手が静かに振り向き、二人はまだ会話本題を始めていない。 話しかけるための短い呼びかけ。遠くで別れの挨拶をする場面と区別。
+2. 机の上で一枚の細かなパズルを前に、挑戦する子が二つの合わなかった部品を戻し、少し考えながら別の形を試そうとする。粗い失敗の記号なし。 容易にはできないという意味。断るだけ、全く不可能と絶望する表情なし。
+3. 遊びの箱の仕組みを友達へ説明する子が、全体ではなく色で強調した一つの連結部だけを指す。そこを合わせると大きな二枚がかみ合う位置関係。 理解するための肝心な箇所を示す。陶器のつぼや秘密の抜け道を描かない。
+4. 架空の読み物一覧。手前の無地の端末には目を引く大きな星形の告知、その先の画面にごく普通の小さな話題しかないことを同じ子が見比べている。ネット画面は単純な絵枠だけ。 注意を引いて開かせる仕掛けの比喩。魚釣り、詐欺手口、実在サイトの画面や文字なし。
+5. 少人数の発表の場で、辞退したそうな参加者がいったん扉を見てから、見守っている仲間に気づいて席へ戻る。視線と戻る方向をはっきり描く。 周りからどう見えるかを気にする場面。人に強制される描写なし。
+6. 架空の組織の担当者が、責任を果たしかけの仕事を机に残し、係の腕章も机に置いて部屋を去る。残る二人は未完成の用紙を見ている。 役目や立場から離れる用法。腕章を投げる、仕事の終了を祝う、暴力はなし。
+7. 一世代の暮らしを表す無名の昭和中頃を思わせる室内。黒い回転ダイヤル電話、脚付きの無銘テレビ、布のカーテン、家族の暮らしを一場面にまとめる。 ある時代の生活のありさま。時計の時刻、実在ブランド、特定年と断定する表示なし。
+8. 長く離れていた親しい二人が、架空の小さな駅で思いがけず出会い、最初は驚いた後、手を伸ばして再会を喜ぶ。観客のいる劇場にしない。 現実の気持ちが大きく動く出来事。撮影中のドラマ、実在人物や作品の再現なし。
+9. 色も形も同じ無地の焼き物が並ぶ中、一つだけまったく違う形の手作りの器を中央の小さな台に置き、ほかに同型がないことが見える俯瞰。 一つしかない特別な物。売り切れで空の棚や、全て違う品の展示にしない。
+10. 絵合わせ遊びの一場面。青い丸を想定して開いたカードには明るい橙色の丸が描かれ、子が隣の青い見本を見て首を横に振る。形は同じ。 「青くない」という否定の具体例。青い物を壊す・優劣を採点する場面なし。
+11. 友達の思いがけない話を聞いた人が、大きく目を開いて首をわずかにかしげ、同じ相手へ聞き返す表情と小さな聞き返しの身振り。 驚いて「えっ」と聞き返すこと。物の情報を探す質問や声をかけ始める場面と区別。
+12. 工房の展示台に無地の家具が並ぶ。中央の一点だけ、特徴的で華やかな色布の編み込みが人々の目を引き、その箇所を構図で大きく見せる。 物の華やかで目立つところを指す。花そのもの、展覧会の主催者、既存模様のコピーなし。
+13. 強風で崩れた庭の工作台の前で落ち込む子に、友達が残っていた無傷の部品を見つけて差し出す。子がもう一度組み立てられそうと表情を明るくする。 困難の中で見えた希望という意味。照明や日光が当たることだけを主役にしない。
+14. 子が椅子から立ち上がるまさにその瞬間、服の端が机の無地の空コップに触れ、コップが傾き始める。全てを一つの横向きの場面に。 動作と同時に別のことが起きた瞬間。前後の順番が逆に見えない。けがなし。
+15. 贈り物ではなく、遠くから帰ってきた親友を見つけた子が、胸に片手を当ててうれしさをかみしめる。肩と表情を大きく、友人は遠景。 感情を受け止める心という用法。体の部位の図や心臓の診断を描かない。
+16. 最後のページを閉じた子の向こうに、その本に直接は描かれていない、淡い架空の景色が想像として広がる。本の表紙は無地で、現実の机とは色の調子を分ける。 読み終わっても想像が広がる味わい。音の残響、実在の物語・文章の再現なし。
+",data/batches/fixed-20261231-normal-212/crop-evidence.json,AI生成イラスト
+124998,ない,無い,そうでは ない ことを 言う ときの ことば。「青く ない」など。,normal-fixed212-word-124998.png,絵合わせ遊びの一場面。青い丸を想定して開いたカードには明るい橙色の丸が描かれ、子が隣の青い見本を見て首を横に振る。形は同じ。,sheets/fixed-20261231-normal-212.png,10,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 図書室で一人が作業中の友達の横へ来て、相手を驚かさない位置から軽く片手を挙げる。相手が静かに振り向き、二人はまだ会話本題を始めていない。 話しかけるための短い呼びかけ。遠くで別れの挨拶をする場面と区別。
+2. 机の上で一枚の細かなパズルを前に、挑戦する子が二つの合わなかった部品を戻し、少し考えながら別の形を試そうとする。粗い失敗の記号なし。 容易にはできないという意味。断るだけ、全く不可能と絶望する表情なし。
+3. 遊びの箱の仕組みを友達へ説明する子が、全体ではなく色で強調した一つの連結部だけを指す。そこを合わせると大きな二枚がかみ合う位置関係。 理解するための肝心な箇所を示す。陶器のつぼや秘密の抜け道を描かない。
+4. 架空の読み物一覧。手前の無地の端末には目を引く大きな星形の告知、その先の画面にごく普通の小さな話題しかないことを同じ子が見比べている。ネット画面は単純な絵枠だけ。 注意を引いて開かせる仕掛けの比喩。魚釣り、詐欺手口、実在サイトの画面や文字なし。
+5. 少人数の発表の場で、辞退したそうな参加者がいったん扉を見てから、見守っている仲間に気づいて席へ戻る。視線と戻る方向をはっきり描く。 周りからどう見えるかを気にする場面。人に強制される描写なし。
+6. 架空の組織の担当者が、責任を果たしかけの仕事を机に残し、係の腕章も机に置いて部屋を去る。残る二人は未完成の用紙を見ている。 役目や立場から離れる用法。腕章を投げる、仕事の終了を祝う、暴力はなし。
+7. 一世代の暮らしを表す無名の昭和中頃を思わせる室内。黒い回転ダイヤル電話、脚付きの無銘テレビ、布のカーテン、家族の暮らしを一場面にまとめる。 ある時代の生活のありさま。時計の時刻、実在ブランド、特定年と断定する表示なし。
+8. 長く離れていた親しい二人が、架空の小さな駅で思いがけず出会い、最初は驚いた後、手を伸ばして再会を喜ぶ。観客のいる劇場にしない。 現実の気持ちが大きく動く出来事。撮影中のドラマ、実在人物や作品の再現なし。
+9. 色も形も同じ無地の焼き物が並ぶ中、一つだけまったく違う形の手作りの器を中央の小さな台に置き、ほかに同型がないことが見える俯瞰。 一つしかない特別な物。売り切れで空の棚や、全て違う品の展示にしない。
+10. 絵合わせ遊びの一場面。青い丸を想定して開いたカードには明るい橙色の丸が描かれ、子が隣の青い見本を見て首を横に振る。形は同じ。 「青くない」という否定の具体例。青い物を壊す・優劣を採点する場面なし。
+11. 友達の思いがけない話を聞いた人が、大きく目を開いて首をわずかにかしげ、同じ相手へ聞き返す表情と小さな聞き返しの身振り。 驚いて「えっ」と聞き返すこと。物の情報を探す質問や声をかけ始める場面と区別。
+12. 工房の展示台に無地の家具が並ぶ。中央の一点だけ、特徴的で華やかな色布の編み込みが人々の目を引き、その箇所を構図で大きく見せる。 物の華やかで目立つところを指す。花そのもの、展覧会の主催者、既存模様のコピーなし。
+13. 強風で崩れた庭の工作台の前で落ち込む子に、友達が残っていた無傷の部品を見つけて差し出す。子がもう一度組み立てられそうと表情を明るくする。 困難の中で見えた希望という意味。照明や日光が当たることだけを主役にしない。
+14. 子が椅子から立ち上がるまさにその瞬間、服の端が机の無地の空コップに触れ、コップが傾き始める。全てを一つの横向きの場面に。 動作と同時に別のことが起きた瞬間。前後の順番が逆に見えない。けがなし。
+15. 贈り物ではなく、遠くから帰ってきた親友を見つけた子が、胸に片手を当ててうれしさをかみしめる。肩と表情を大きく、友人は遠景。 感情を受け止める心という用法。体の部位の図や心臓の診断を描かない。
+16. 最後のページを閉じた子の向こうに、その本に直接は描かれていない、淡い架空の景色が想像として広がる。本の表紙は無地で、現実の机とは色の調子を分ける。 読み終わっても想像が広がる味わい。音の残響、実在の物語・文章の再現なし。
+",data/batches/fixed-20261231-normal-212/crop-evidence.json,AI生成イラスト
+125045,なに,何,おどろいた ときに「えっ」と 聞きかえす ことば。,normal-fixed212-word-125045.png,友達の思いがけない話を聞いた人が、大きく目を開いて首をわずかにかしげ、同じ相手へ聞き返す表情と小さな聞き返しの身振り。,sheets/fixed-20261231-normal-212.png,11,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 図書室で一人が作業中の友達の横へ来て、相手を驚かさない位置から軽く片手を挙げる。相手が静かに振り向き、二人はまだ会話本題を始めていない。 話しかけるための短い呼びかけ。遠くで別れの挨拶をする場面と区別。
+2. 机の上で一枚の細かなパズルを前に、挑戦する子が二つの合わなかった部品を戻し、少し考えながら別の形を試そうとする。粗い失敗の記号なし。 容易にはできないという意味。断るだけ、全く不可能と絶望する表情なし。
+3. 遊びの箱の仕組みを友達へ説明する子が、全体ではなく色で強調した一つの連結部だけを指す。そこを合わせると大きな二枚がかみ合う位置関係。 理解するための肝心な箇所を示す。陶器のつぼや秘密の抜け道を描かない。
+4. 架空の読み物一覧。手前の無地の端末には目を引く大きな星形の告知、その先の画面にごく普通の小さな話題しかないことを同じ子が見比べている。ネット画面は単純な絵枠だけ。 注意を引いて開かせる仕掛けの比喩。魚釣り、詐欺手口、実在サイトの画面や文字なし。
+5. 少人数の発表の場で、辞退したそうな参加者がいったん扉を見てから、見守っている仲間に気づいて席へ戻る。視線と戻る方向をはっきり描く。 周りからどう見えるかを気にする場面。人に強制される描写なし。
+6. 架空の組織の担当者が、責任を果たしかけの仕事を机に残し、係の腕章も机に置いて部屋を去る。残る二人は未完成の用紙を見ている。 役目や立場から離れる用法。腕章を投げる、仕事の終了を祝う、暴力はなし。
+7. 一世代の暮らしを表す無名の昭和中頃を思わせる室内。黒い回転ダイヤル電話、脚付きの無銘テレビ、布のカーテン、家族の暮らしを一場面にまとめる。 ある時代の生活のありさま。時計の時刻、実在ブランド、特定年と断定する表示なし。
+8. 長く離れていた親しい二人が、架空の小さな駅で思いがけず出会い、最初は驚いた後、手を伸ばして再会を喜ぶ。観客のいる劇場にしない。 現実の気持ちが大きく動く出来事。撮影中のドラマ、実在人物や作品の再現なし。
+9. 色も形も同じ無地の焼き物が並ぶ中、一つだけまったく違う形の手作りの器を中央の小さな台に置き、ほかに同型がないことが見える俯瞰。 一つしかない特別な物。売り切れで空の棚や、全て違う品の展示にしない。
+10. 絵合わせ遊びの一場面。青い丸を想定して開いたカードには明るい橙色の丸が描かれ、子が隣の青い見本を見て首を横に振る。形は同じ。 「青くない」という否定の具体例。青い物を壊す・優劣を採点する場面なし。
+11. 友達の思いがけない話を聞いた人が、大きく目を開いて首をわずかにかしげ、同じ相手へ聞き返す表情と小さな聞き返しの身振り。 驚いて「えっ」と聞き返すこと。物の情報を探す質問や声をかけ始める場面と区別。
+12. 工房の展示台に無地の家具が並ぶ。中央の一点だけ、特徴的で華やかな色布の編み込みが人々の目を引き、その箇所を構図で大きく見せる。 物の華やかで目立つところを指す。花そのもの、展覧会の主催者、既存模様のコピーなし。
+13. 強風で崩れた庭の工作台の前で落ち込む子に、友達が残っていた無傷の部品を見つけて差し出す。子がもう一度組み立てられそうと表情を明るくする。 困難の中で見えた希望という意味。照明や日光が当たることだけを主役にしない。
+14. 子が椅子から立ち上がるまさにその瞬間、服の端が机の無地の空コップに触れ、コップが傾き始める。全てを一つの横向きの場面に。 動作と同時に別のことが起きた瞬間。前後の順番が逆に見えない。けがなし。
+15. 贈り物ではなく、遠くから帰ってきた親友を見つけた子が、胸に片手を当ててうれしさをかみしめる。肩と表情を大きく、友人は遠景。 感情を受け止める心という用法。体の部位の図や心臓の診断を描かない。
+16. 最後のページを閉じた子の向こうに、その本に直接は描かれていない、淡い架空の景色が想像として広がる。本の表紙は無地で、現実の机とは色の調子を分ける。 読み終わっても想像が広がる味わい。音の残響、実在の物語・文章の再現なし。
+",data/batches/fixed-20261231-normal-212/crop-evidence.json,AI生成イラスト
+125268,はな,花,人や ものの、はなやかで 目を ひく ところ。,normal-fixed212-word-125268.png,工房の展示台に無地の家具が並ぶ。中央の一点だけ、特徴的で華やかな色布の編み込みが人々の目を引き、その箇所を構図で大きく見せる。,sheets/fixed-20261231-normal-212.png,12,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 図書室で一人が作業中の友達の横へ来て、相手を驚かさない位置から軽く片手を挙げる。相手が静かに振り向き、二人はまだ会話本題を始めていない。 話しかけるための短い呼びかけ。遠くで別れの挨拶をする場面と区別。
+2. 机の上で一枚の細かなパズルを前に、挑戦する子が二つの合わなかった部品を戻し、少し考えながら別の形を試そうとする。粗い失敗の記号なし。 容易にはできないという意味。断るだけ、全く不可能と絶望する表情なし。
+3. 遊びの箱の仕組みを友達へ説明する子が、全体ではなく色で強調した一つの連結部だけを指す。そこを合わせると大きな二枚がかみ合う位置関係。 理解するための肝心な箇所を示す。陶器のつぼや秘密の抜け道を描かない。
+4. 架空の読み物一覧。手前の無地の端末には目を引く大きな星形の告知、その先の画面にごく普通の小さな話題しかないことを同じ子が見比べている。ネット画面は単純な絵枠だけ。 注意を引いて開かせる仕掛けの比喩。魚釣り、詐欺手口、実在サイトの画面や文字なし。
+5. 少人数の発表の場で、辞退したそうな参加者がいったん扉を見てから、見守っている仲間に気づいて席へ戻る。視線と戻る方向をはっきり描く。 周りからどう見えるかを気にする場面。人に強制される描写なし。
+6. 架空の組織の担当者が、責任を果たしかけの仕事を机に残し、係の腕章も机に置いて部屋を去る。残る二人は未完成の用紙を見ている。 役目や立場から離れる用法。腕章を投げる、仕事の終了を祝う、暴力はなし。
+7. 一世代の暮らしを表す無名の昭和中頃を思わせる室内。黒い回転ダイヤル電話、脚付きの無銘テレビ、布のカーテン、家族の暮らしを一場面にまとめる。 ある時代の生活のありさま。時計の時刻、実在ブランド、特定年と断定する表示なし。
+8. 長く離れていた親しい二人が、架空の小さな駅で思いがけず出会い、最初は驚いた後、手を伸ばして再会を喜ぶ。観客のいる劇場にしない。 現実の気持ちが大きく動く出来事。撮影中のドラマ、実在人物や作品の再現なし。
+9. 色も形も同じ無地の焼き物が並ぶ中、一つだけまったく違う形の手作りの器を中央の小さな台に置き、ほかに同型がないことが見える俯瞰。 一つしかない特別な物。売り切れで空の棚や、全て違う品の展示にしない。
+10. 絵合わせ遊びの一場面。青い丸を想定して開いたカードには明るい橙色の丸が描かれ、子が隣の青い見本を見て首を横に振る。形は同じ。 「青くない」という否定の具体例。青い物を壊す・優劣を採点する場面なし。
+11. 友達の思いがけない話を聞いた人が、大きく目を開いて首をわずかにかしげ、同じ相手へ聞き返す表情と小さな聞き返しの身振り。 驚いて「えっ」と聞き返すこと。物の情報を探す質問や声をかけ始める場面と区別。
+12. 工房の展示台に無地の家具が並ぶ。中央の一点だけ、特徴的で華やかな色布の編み込みが人々の目を引き、その箇所を構図で大きく見せる。 物の華やかで目立つところを指す。花そのもの、展覧会の主催者、既存模様のコピーなし。
+13. 強風で崩れた庭の工作台の前で落ち込む子に、友達が残っていた無傷の部品を見つけて差し出す。子がもう一度組み立てられそうと表情を明るくする。 困難の中で見えた希望という意味。照明や日光が当たることだけを主役にしない。
+14. 子が椅子から立ち上がるまさにその瞬間、服の端が机の無地の空コップに触れ、コップが傾き始める。全てを一つの横向きの場面に。 動作と同時に別のことが起きた瞬間。前後の順番が逆に見えない。けがなし。
+15. 贈り物ではなく、遠くから帰ってきた親友を見つけた子が、胸に片手を当ててうれしさをかみしめる。肩と表情を大きく、友人は遠景。 感情を受け止める心という用法。体の部位の図や心臓の診断を描かない。
+16. 最後のページを閉じた子の向こうに、その本に直接は描かれていない、淡い架空の景色が想像として広がる。本の表紙は無地で、現実の机とは色の調子を分ける。 読み終わっても想像が広がる味わい。音の残響、実在の物語・文章の再現なし。
+",data/batches/fixed-20261231-normal-212/crop-evidence.json,AI生成イラスト
+125343,ひかり,光,苦しいときなどに見えてきた希望。,normal-fixed212-word-125343.png,強風で崩れた庭の工作台の前で落ち込む子に、友達が残っていた無傷の部品を見つけて差し出す。子がもう一度組み立てられそうと表情を明るくする。,sheets/fixed-20261231-normal-212.png,13,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 図書室で一人が作業中の友達の横へ来て、相手を驚かさない位置から軽く片手を挙げる。相手が静かに振り向き、二人はまだ会話本題を始めていない。 話しかけるための短い呼びかけ。遠くで別れの挨拶をする場面と区別。
+2. 机の上で一枚の細かなパズルを前に、挑戦する子が二つの合わなかった部品を戻し、少し考えながら別の形を試そうとする。粗い失敗の記号なし。 容易にはできないという意味。断るだけ、全く不可能と絶望する表情なし。
+3. 遊びの箱の仕組みを友達へ説明する子が、全体ではなく色で強調した一つの連結部だけを指す。そこを合わせると大きな二枚がかみ合う位置関係。 理解するための肝心な箇所を示す。陶器のつぼや秘密の抜け道を描かない。
+4. 架空の読み物一覧。手前の無地の端末には目を引く大きな星形の告知、その先の画面にごく普通の小さな話題しかないことを同じ子が見比べている。ネット画面は単純な絵枠だけ。 注意を引いて開かせる仕掛けの比喩。魚釣り、詐欺手口、実在サイトの画面や文字なし。
+5. 少人数の発表の場で、辞退したそうな参加者がいったん扉を見てから、見守っている仲間に気づいて席へ戻る。視線と戻る方向をはっきり描く。 周りからどう見えるかを気にする場面。人に強制される描写なし。
+6. 架空の組織の担当者が、責任を果たしかけの仕事を机に残し、係の腕章も机に置いて部屋を去る。残る二人は未完成の用紙を見ている。 役目や立場から離れる用法。腕章を投げる、仕事の終了を祝う、暴力はなし。
+7. 一世代の暮らしを表す無名の昭和中頃を思わせる室内。黒い回転ダイヤル電話、脚付きの無銘テレビ、布のカーテン、家族の暮らしを一場面にまとめる。 ある時代の生活のありさま。時計の時刻、実在ブランド、特定年と断定する表示なし。
+8. 長く離れていた親しい二人が、架空の小さな駅で思いがけず出会い、最初は驚いた後、手を伸ばして再会を喜ぶ。観客のいる劇場にしない。 現実の気持ちが大きく動く出来事。撮影中のドラマ、実在人物や作品の再現なし。
+9. 色も形も同じ無地の焼き物が並ぶ中、一つだけまったく違う形の手作りの器を中央の小さな台に置き、ほかに同型がないことが見える俯瞰。 一つしかない特別な物。売り切れで空の棚や、全て違う品の展示にしない。
+10. 絵合わせ遊びの一場面。青い丸を想定して開いたカードには明るい橙色の丸が描かれ、子が隣の青い見本を見て首を横に振る。形は同じ。 「青くない」という否定の具体例。青い物を壊す・優劣を採点する場面なし。
+11. 友達の思いがけない話を聞いた人が、大きく目を開いて首をわずかにかしげ、同じ相手へ聞き返す表情と小さな聞き返しの身振り。 驚いて「えっ」と聞き返すこと。物の情報を探す質問や声をかけ始める場面と区別。
+12. 工房の展示台に無地の家具が並ぶ。中央の一点だけ、特徴的で華やかな色布の編み込みが人々の目を引き、その箇所を構図で大きく見せる。 物の華やかで目立つところを指す。花そのもの、展覧会の主催者、既存模様のコピーなし。
+13. 強風で崩れた庭の工作台の前で落ち込む子に、友達が残っていた無傷の部品を見つけて差し出す。子がもう一度組み立てられそうと表情を明るくする。 困難の中で見えた希望という意味。照明や日光が当たることだけを主役にしない。
+14. 子が椅子から立ち上がるまさにその瞬間、服の端が机の無地の空コップに触れ、コップが傾き始める。全てを一つの横向きの場面に。 動作と同時に別のことが起きた瞬間。前後の順番が逆に見えない。けがなし。
+15. 贈り物ではなく、遠くから帰ってきた親友を見つけた子が、胸に片手を当ててうれしさをかみしめる。肩と表情を大きく、友人は遠景。 感情を受け止める心という用法。体の部位の図や心臓の診断を描かない。
+16. 最後のページを閉じた子の向こうに、その本に直接は描かれていない、淡い架空の景色が想像として広がる。本の表紙は無地で、現実の机とは色の調子を分ける。 読み終わっても想像が広がる味わい。音の残響、実在の物語・文章の再現なし。
+",data/batches/fixed-20261231-normal-212/crop-evidence.json,AI生成イラスト
+125369,ひょうし,拍子,何かをしたちょうどそのとき。「立った拍子に」のように使う。,normal-fixed212-word-125369.png,子が椅子から立ち上がるまさにその瞬間、服の端が机の無地の空コップに触れ、コップが傾き始める。全てを一つの横向きの場面に。,sheets/fixed-20261231-normal-212.png,14,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 図書室で一人が作業中の友達の横へ来て、相手を驚かさない位置から軽く片手を挙げる。相手が静かに振り向き、二人はまだ会話本題を始めていない。 話しかけるための短い呼びかけ。遠くで別れの挨拶をする場面と区別。
+2. 机の上で一枚の細かなパズルを前に、挑戦する子が二つの合わなかった部品を戻し、少し考えながら別の形を試そうとする。粗い失敗の記号なし。 容易にはできないという意味。断るだけ、全く不可能と絶望する表情なし。
+3. 遊びの箱の仕組みを友達へ説明する子が、全体ではなく色で強調した一つの連結部だけを指す。そこを合わせると大きな二枚がかみ合う位置関係。 理解するための肝心な箇所を示す。陶器のつぼや秘密の抜け道を描かない。
+4. 架空の読み物一覧。手前の無地の端末には目を引く大きな星形の告知、その先の画面にごく普通の小さな話題しかないことを同じ子が見比べている。ネット画面は単純な絵枠だけ。 注意を引いて開かせる仕掛けの比喩。魚釣り、詐欺手口、実在サイトの画面や文字なし。
+5. 少人数の発表の場で、辞退したそうな参加者がいったん扉を見てから、見守っている仲間に気づいて席へ戻る。視線と戻る方向をはっきり描く。 周りからどう見えるかを気にする場面。人に強制される描写なし。
+6. 架空の組織の担当者が、責任を果たしかけの仕事を机に残し、係の腕章も机に置いて部屋を去る。残る二人は未完成の用紙を見ている。 役目や立場から離れる用法。腕章を投げる、仕事の終了を祝う、暴力はなし。
+7. 一世代の暮らしを表す無名の昭和中頃を思わせる室内。黒い回転ダイヤル電話、脚付きの無銘テレビ、布のカーテン、家族の暮らしを一場面にまとめる。 ある時代の生活のありさま。時計の時刻、実在ブランド、特定年と断定する表示なし。
+8. 長く離れていた親しい二人が、架空の小さな駅で思いがけず出会い、最初は驚いた後、手を伸ばして再会を喜ぶ。観客のいる劇場にしない。 現実の気持ちが大きく動く出来事。撮影中のドラマ、実在人物や作品の再現なし。
+9. 色も形も同じ無地の焼き物が並ぶ中、一つだけまったく違う形の手作りの器を中央の小さな台に置き、ほかに同型がないことが見える俯瞰。 一つしかない特別な物。売り切れで空の棚や、全て違う品の展示にしない。
+10. 絵合わせ遊びの一場面。青い丸を想定して開いたカードには明るい橙色の丸が描かれ、子が隣の青い見本を見て首を横に振る。形は同じ。 「青くない」という否定の具体例。青い物を壊す・優劣を採点する場面なし。
+11. 友達の思いがけない話を聞いた人が、大きく目を開いて首をわずかにかしげ、同じ相手へ聞き返す表情と小さな聞き返しの身振り。 驚いて「えっ」と聞き返すこと。物の情報を探す質問や声をかけ始める場面と区別。
+12. 工房の展示台に無地の家具が並ぶ。中央の一点だけ、特徴的で華やかな色布の編み込みが人々の目を引き、その箇所を構図で大きく見せる。 物の華やかで目立つところを指す。花そのもの、展覧会の主催者、既存模様のコピーなし。
+13. 強風で崩れた庭の工作台の前で落ち込む子に、友達が残っていた無傷の部品を見つけて差し出す。子がもう一度組み立てられそうと表情を明るくする。 困難の中で見えた希望という意味。照明や日光が当たることだけを主役にしない。
+14. 子が椅子から立ち上がるまさにその瞬間、服の端が机の無地の空コップに触れ、コップが傾き始める。全てを一つの横向きの場面に。 動作と同時に別のことが起きた瞬間。前後の順番が逆に見えない。けがなし。
+15. 贈り物ではなく、遠くから帰ってきた親友を見つけた子が、胸に片手を当ててうれしさをかみしめる。肩と表情を大きく、友人は遠景。 感情を受け止める心という用法。体の部位の図や心臓の診断を描かない。
+16. 最後のページを閉じた子の向こうに、その本に直接は描かれていない、淡い架空の景色が想像として広がる。本の表紙は無地で、現実の机とは色の調子を分ける。 読み終わっても想像が広がる味わい。音の残響、実在の物語・文章の再現なし。
+",data/batches/fixed-20261231-normal-212/crop-evidence.json,AI生成イラスト
+125558,むね,胸,気持ちを 感じる 心。「うれしさで 胸が いっぱい」などと 言う。,normal-fixed212-word-125558.png,贈り物ではなく、遠くから帰ってきた親友を見つけた子が、胸に片手を当ててうれしさをかみしめる。肩と表情を大きく、友人は遠景。,sheets/fixed-20261231-normal-212.png,15,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 図書室で一人が作業中の友達の横へ来て、相手を驚かさない位置から軽く片手を挙げる。相手が静かに振り向き、二人はまだ会話本題を始めていない。 話しかけるための短い呼びかけ。遠くで別れの挨拶をする場面と区別。
+2. 机の上で一枚の細かなパズルを前に、挑戦する子が二つの合わなかった部品を戻し、少し考えながら別の形を試そうとする。粗い失敗の記号なし。 容易にはできないという意味。断るだけ、全く不可能と絶望する表情なし。
+3. 遊びの箱の仕組みを友達へ説明する子が、全体ではなく色で強調した一つの連結部だけを指す。そこを合わせると大きな二枚がかみ合う位置関係。 理解するための肝心な箇所を示す。陶器のつぼや秘密の抜け道を描かない。
+4. 架空の読み物一覧。手前の無地の端末には目を引く大きな星形の告知、その先の画面にごく普通の小さな話題しかないことを同じ子が見比べている。ネット画面は単純な絵枠だけ。 注意を引いて開かせる仕掛けの比喩。魚釣り、詐欺手口、実在サイトの画面や文字なし。
+5. 少人数の発表の場で、辞退したそうな参加者がいったん扉を見てから、見守っている仲間に気づいて席へ戻る。視線と戻る方向をはっきり描く。 周りからどう見えるかを気にする場面。人に強制される描写なし。
+6. 架空の組織の担当者が、責任を果たしかけの仕事を机に残し、係の腕章も机に置いて部屋を去る。残る二人は未完成の用紙を見ている。 役目や立場から離れる用法。腕章を投げる、仕事の終了を祝う、暴力はなし。
+7. 一世代の暮らしを表す無名の昭和中頃を思わせる室内。黒い回転ダイヤル電話、脚付きの無銘テレビ、布のカーテン、家族の暮らしを一場面にまとめる。 ある時代の生活のありさま。時計の時刻、実在ブランド、特定年と断定する表示なし。
+8. 長く離れていた親しい二人が、架空の小さな駅で思いがけず出会い、最初は驚いた後、手を伸ばして再会を喜ぶ。観客のいる劇場にしない。 現実の気持ちが大きく動く出来事。撮影中のドラマ、実在人物や作品の再現なし。
+9. 色も形も同じ無地の焼き物が並ぶ中、一つだけまったく違う形の手作りの器を中央の小さな台に置き、ほかに同型がないことが見える俯瞰。 一つしかない特別な物。売り切れで空の棚や、全て違う品の展示にしない。
+10. 絵合わせ遊びの一場面。青い丸を想定して開いたカードには明るい橙色の丸が描かれ、子が隣の青い見本を見て首を横に振る。形は同じ。 「青くない」という否定の具体例。青い物を壊す・優劣を採点する場面なし。
+11. 友達の思いがけない話を聞いた人が、大きく目を開いて首をわずかにかしげ、同じ相手へ聞き返す表情と小さな聞き返しの身振り。 驚いて「えっ」と聞き返すこと。物の情報を探す質問や声をかけ始める場面と区別。
+12. 工房の展示台に無地の家具が並ぶ。中央の一点だけ、特徴的で華やかな色布の編み込みが人々の目を引き、その箇所を構図で大きく見せる。 物の華やかで目立つところを指す。花そのもの、展覧会の主催者、既存模様のコピーなし。
+13. 強風で崩れた庭の工作台の前で落ち込む子に、友達が残っていた無傷の部品を見つけて差し出す。子がもう一度組み立てられそうと表情を明るくする。 困難の中で見えた希望という意味。照明や日光が当たることだけを主役にしない。
+14. 子が椅子から立ち上がるまさにその瞬間、服の端が机の無地の空コップに触れ、コップが傾き始める。全てを一つの横向きの場面に。 動作と同時に別のことが起きた瞬間。前後の順番が逆に見えない。けがなし。
+15. 贈り物ではなく、遠くから帰ってきた親友を見つけた子が、胸に片手を当ててうれしさをかみしめる。肩と表情を大きく、友人は遠景。 感情を受け止める心という用法。体の部位の図や心臓の診断を描かない。
+16. 最後のページを閉じた子の向こうに、その本に直接は描かれていない、淡い架空の景色が想像として広がる。本の表紙は無地で、現実の机とは色の調子を分ける。 読み終わっても想像が広がる味わい。音の残響、実在の物語・文章の再現なし。
+",data/batches/fixed-20261231-normal-212/crop-evidence.json,AI生成イラスト
+125637,よいん,余韻,本や詩などが、書かれていること以上のものを想像させる味わい。,normal-fixed212-word-125637.png,最後のページを閉じた子の向こうに、その本に直接は描かれていない、淡い架空の景色が想像として広がる。本の表紙は無地で、現実の机とは色の調子を分ける。,sheets/fixed-20261231-normal-212.png,16,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 図書室で一人が作業中の友達の横へ来て、相手を驚かさない位置から軽く片手を挙げる。相手が静かに振り向き、二人はまだ会話本題を始めていない。 話しかけるための短い呼びかけ。遠くで別れの挨拶をする場面と区別。
+2. 机の上で一枚の細かなパズルを前に、挑戦する子が二つの合わなかった部品を戻し、少し考えながら別の形を試そうとする。粗い失敗の記号なし。 容易にはできないという意味。断るだけ、全く不可能と絶望する表情なし。
+3. 遊びの箱の仕組みを友達へ説明する子が、全体ではなく色で強調した一つの連結部だけを指す。そこを合わせると大きな二枚がかみ合う位置関係。 理解するための肝心な箇所を示す。陶器のつぼや秘密の抜け道を描かない。
+4. 架空の読み物一覧。手前の無地の端末には目を引く大きな星形の告知、その先の画面にごく普通の小さな話題しかないことを同じ子が見比べている。ネット画面は単純な絵枠だけ。 注意を引いて開かせる仕掛けの比喩。魚釣り、詐欺手口、実在サイトの画面や文字なし。
+5. 少人数の発表の場で、辞退したそうな参加者がいったん扉を見てから、見守っている仲間に気づいて席へ戻る。視線と戻る方向をはっきり描く。 周りからどう見えるかを気にする場面。人に強制される描写なし。
+6. 架空の組織の担当者が、責任を果たしかけの仕事を机に残し、係の腕章も机に置いて部屋を去る。残る二人は未完成の用紙を見ている。 役目や立場から離れる用法。腕章を投げる、仕事の終了を祝う、暴力はなし。
+7. 一世代の暮らしを表す無名の昭和中頃を思わせる室内。黒い回転ダイヤル電話、脚付きの無銘テレビ、布のカーテン、家族の暮らしを一場面にまとめる。 ある時代の生活のありさま。時計の時刻、実在ブランド、特定年と断定する表示なし。
+8. 長く離れていた親しい二人が、架空の小さな駅で思いがけず出会い、最初は驚いた後、手を伸ばして再会を喜ぶ。観客のいる劇場にしない。 現実の気持ちが大きく動く出来事。撮影中のドラマ、実在人物や作品の再現なし。
+9. 色も形も同じ無地の焼き物が並ぶ中、一つだけまったく違う形の手作りの器を中央の小さな台に置き、ほかに同型がないことが見える俯瞰。 一つしかない特別な物。売り切れで空の棚や、全て違う品の展示にしない。
+10. 絵合わせ遊びの一場面。青い丸を想定して開いたカードには明るい橙色の丸が描かれ、子が隣の青い見本を見て首を横に振る。形は同じ。 「青くない」という否定の具体例。青い物を壊す・優劣を採点する場面なし。
+11. 友達の思いがけない話を聞いた人が、大きく目を開いて首をわずかにかしげ、同じ相手へ聞き返す表情と小さな聞き返しの身振り。 驚いて「えっ」と聞き返すこと。物の情報を探す質問や声をかけ始める場面と区別。
+12. 工房の展示台に無地の家具が並ぶ。中央の一点だけ、特徴的で華やかな色布の編み込みが人々の目を引き、その箇所を構図で大きく見せる。 物の華やかで目立つところを指す。花そのもの、展覧会の主催者、既存模様のコピーなし。
+13. 強風で崩れた庭の工作台の前で落ち込む子に、友達が残っていた無傷の部品を見つけて差し出す。子がもう一度組み立てられそうと表情を明るくする。 困難の中で見えた希望という意味。照明や日光が当たることだけを主役にしない。
+14. 子が椅子から立ち上がるまさにその瞬間、服の端が机の無地の空コップに触れ、コップが傾き始める。全てを一つの横向きの場面に。 動作と同時に別のことが起きた瞬間。前後の順番が逆に見えない。けがなし。
+15. 贈り物ではなく、遠くから帰ってきた親友を見つけた子が、胸に片手を当ててうれしさをかみしめる。肩と表情を大きく、友人は遠景。 感情を受け止める心という用法。体の部位の図や心臓の診断を描かない。
+16. 最後のページを閉じた子の向こうに、その本に直接は描かれていない、淡い架空の景色が想像として広がる。本の表紙は無地で、現実の机とは色の調子を分ける。 読み終わっても想像が広がる味わい。音の残響、実在の物語・文章の再現なし。
+",data/batches/fixed-20261231-normal-212/crop-evidence.json,AI生成イラスト

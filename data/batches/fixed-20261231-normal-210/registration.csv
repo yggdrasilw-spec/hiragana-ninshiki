@@ -1,0 +1,657 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+124801,つぼみ,蕾,これからの成長や活躍が楽しみな、若い人のたとえ。,normal-fixed210-word-124801.png,音楽の練習室で小さな舞台に立ち始めた子を、先輩が少し奥から静かに見守る。舞台わきに一つの鉢のつぼみを小さく重ね、これからの成長の比喩にする。,sheets/fixed-20261231-normal-210.png,1,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 音楽の練習室で小さな舞台に立ち始めた子を、先輩が少し奥から静かに見守る。舞台わきに一つの鉢のつぼみを小さく重ね、これからの成長の比喩にする。 中心はこれから伸びる若い人。花だけ、既存の作品や実在の演者なし。
+2. 同じ料理の盛り付けに見せず、紙の箱をまとめて整える作業。同じ一つの箱に、折る、合わせる、整えるという手間がかかり、横には作業済みと待機中の箱。 必要な労力と時間を具体物で表す。体の手を主役にするだけの絵にしない。
+3. 無地のかばんを使い比べる二人。一方のかばんの水をはじく生地に丸い水滴が残るのを拡大円で示し、顔は小さく。かばん全体の評価をする札なし。 数ある特徴のうち一つの長所を指していると分かる。採点の点や単なる点状模様ではない。
+4. 日暮れの教室の出口。荷物をしまった子が上着を着て、開いた扉の内側から外へ踏み出す寸前。別の子がちょうど声をかける。 帰ろうとしている直前である様子。すでに帰宅した場面や話の場所だけを描かない。
+5. 子が昨日の出来事を思い返し、頭上に思い出の小さな三場面を細い順路で並べる。真ん中の一場面だけが淡く消えて空白になり、本人は困った表情。 中の記憶が抜けたと分かる。物や人が空を飛ぶ絵に見せない。
+6. 同じ陶器の絵付けの技で三世代を左から右へ示す。年長の職人が手を添えて教え、次の職人が受け継ぎ、最後に新しい学び手が無地の器に同じ基本の模様を描く。 水の流れでなく技術の系統が続く。実在の工房・家系や既存の名工の模様を再現しない。
+7. 光が落ちる夕方の机でも、一人が好きな紙の模型を丁寧に何度も改善している。以前の試作品を奥に、本人の明るく集中した目を近くに。 好きなことに強く打ち込む気持ち。発熱や暖房、熱い物に依存しない。
+8. 無地の服の人の片手を正面から大きく。人さし指と中指だけを伸ばして離し、薬指と小指を折り、親指で軽く押さえる。手首と五本の関係が読める。 二本指のVが明瞭で、指を増減させない。実在人物や標章なし。
+9. 音楽の練習で子が目を閉じ、別の人が順に鳴らした高さの違う二つの短い音を聞き分ける。子が高い方と分かるよう、上の位置の無地の丸を自信を持って指す。 耳の形でなく音の高低を識別する力。歌の歌詞、実在曲、楽譜の再現なし。
+10. 溶かした鉄を扱う架空の金属工場を安全な距離から。容器の縁の内側にだけ赤橙に光る液面があり、離れたところに冷えて固まった濃灰色の鉄素材を並べる。人は離れた監視場所。 液体になった鉄と固体の鉄を対比。水や炎だけ、加熱温度・炉の操作・製造手順の描写なし。
+11. 無地の周回走路を俯瞰。走者が同じ白い横線から出発し、一周して同じ線に戻る方向を一本の閉じた矢印で示す。近くで係がストップウォッチを持つ。 一周にかかった時間に注目。競走の順位や全行程時間にしない。
+12. 真上から、形が混ざった無地のカードを一定の条件で仕分けた例。中央の淡い枠内に丸い印のカードだけ、枠の外には三角や四角のカード。 条件により一群として扱うこと。額縁や機械の外枠そのものを主役にしない。
+13. 同じ長さの日を表す三つのカレンダー枠を横一列。それぞれの下に同数の小さい包みを並べ、各日と各まとまりを一本ずつ淡い縦線で結ぶ。 一日ごとの同じ数量を表す。三日分を一かたまりにした総数と混同させない。数字・曜日名なし。
+14. 町の小さな人形劇を、舞台の正面と舞台裏の二面で示す。手前の観客からは完成した演技、後ろ側では無地の人形を持つ人と照明係が支えている。 表から見えない事情と、その事情が表の場面を支える関係。実在劇団・作品の人形なし。
+15. 無地の端末二台を机で並べ、紙の手紙を象徴する小さな封筒の形と、画面から画面への矢印を中心に。人は端末上でやりとりする。 紙を郵送する代わりに機器とデータで扱う方式。電子の粒子や具体のアプリの画面なし。
+16. 同じ架空の街路の少し前と今を二場面に。以前は徒歩や自転車の人がまばら、今は複数の通勤者が自転車を選び、自転車置き場も自然に増えている。 複数の人の行動の傾向が変わってきた社会的な流れ。川・海・風の矢印で表さない。
+",data/batches/fixed-20261231-normal-210/crop-evidence.json,AI生成イラスト
+124837,て,手,しごとを する ために かかる ひまや くろう。,normal-fixed210-word-124837.png,同じ料理の盛り付けに見せず、紙の箱をまとめて整える作業。同じ一つの箱に、折る、合わせる、整えるという手間がかかり、横には作業済みと待機中の箱。,sheets/fixed-20261231-normal-210.png,2,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 音楽の練習室で小さな舞台に立ち始めた子を、先輩が少し奥から静かに見守る。舞台わきに一つの鉢のつぼみを小さく重ね、これからの成長の比喩にする。 中心はこれから伸びる若い人。花だけ、既存の作品や実在の演者なし。
+2. 同じ料理の盛り付けに見せず、紙の箱をまとめて整える作業。同じ一つの箱に、折る、合わせる、整えるという手間がかかり、横には作業済みと待機中の箱。 必要な労力と時間を具体物で表す。体の手を主役にするだけの絵にしない。
+3. 無地のかばんを使い比べる二人。一方のかばんの水をはじく生地に丸い水滴が残るのを拡大円で示し、顔は小さく。かばん全体の評価をする札なし。 数ある特徴のうち一つの長所を指していると分かる。採点の点や単なる点状模様ではない。
+4. 日暮れの教室の出口。荷物をしまった子が上着を着て、開いた扉の内側から外へ踏み出す寸前。別の子がちょうど声をかける。 帰ろうとしている直前である様子。すでに帰宅した場面や話の場所だけを描かない。
+5. 子が昨日の出来事を思い返し、頭上に思い出の小さな三場面を細い順路で並べる。真ん中の一場面だけが淡く消えて空白になり、本人は困った表情。 中の記憶が抜けたと分かる。物や人が空を飛ぶ絵に見せない。
+6. 同じ陶器の絵付けの技で三世代を左から右へ示す。年長の職人が手を添えて教え、次の職人が受け継ぎ、最後に新しい学び手が無地の器に同じ基本の模様を描く。 水の流れでなく技術の系統が続く。実在の工房・家系や既存の名工の模様を再現しない。
+7. 光が落ちる夕方の机でも、一人が好きな紙の模型を丁寧に何度も改善している。以前の試作品を奥に、本人の明るく集中した目を近くに。 好きなことに強く打ち込む気持ち。発熱や暖房、熱い物に依存しない。
+8. 無地の服の人の片手を正面から大きく。人さし指と中指だけを伸ばして離し、薬指と小指を折り、親指で軽く押さえる。手首と五本の関係が読める。 二本指のVが明瞭で、指を増減させない。実在人物や標章なし。
+9. 音楽の練習で子が目を閉じ、別の人が順に鳴らした高さの違う二つの短い音を聞き分ける。子が高い方と分かるよう、上の位置の無地の丸を自信を持って指す。 耳の形でなく音の高低を識別する力。歌の歌詞、実在曲、楽譜の再現なし。
+10. 溶かした鉄を扱う架空の金属工場を安全な距離から。容器の縁の内側にだけ赤橙に光る液面があり、離れたところに冷えて固まった濃灰色の鉄素材を並べる。人は離れた監視場所。 液体になった鉄と固体の鉄を対比。水や炎だけ、加熱温度・炉の操作・製造手順の描写なし。
+11. 無地の周回走路を俯瞰。走者が同じ白い横線から出発し、一周して同じ線に戻る方向を一本の閉じた矢印で示す。近くで係がストップウォッチを持つ。 一周にかかった時間に注目。競走の順位や全行程時間にしない。
+12. 真上から、形が混ざった無地のカードを一定の条件で仕分けた例。中央の淡い枠内に丸い印のカードだけ、枠の外には三角や四角のカード。 条件により一群として扱うこと。額縁や機械の外枠そのものを主役にしない。
+13. 同じ長さの日を表す三つのカレンダー枠を横一列。それぞれの下に同数の小さい包みを並べ、各日と各まとまりを一本ずつ淡い縦線で結ぶ。 一日ごとの同じ数量を表す。三日分を一かたまりにした総数と混同させない。数字・曜日名なし。
+14. 町の小さな人形劇を、舞台の正面と舞台裏の二面で示す。手前の観客からは完成した演技、後ろ側では無地の人形を持つ人と照明係が支えている。 表から見えない事情と、その事情が表の場面を支える関係。実在劇団・作品の人形なし。
+15. 無地の端末二台を机で並べ、紙の手紙を象徴する小さな封筒の形と、画面から画面への矢印を中心に。人は端末上でやりとりする。 紙を郵送する代わりに機器とデータで扱う方式。電子の粒子や具体のアプリの画面なし。
+16. 同じ架空の街路の少し前と今を二場面に。以前は徒歩や自転車の人がまばら、今は複数の通勤者が自転車を選び、自転車置き場も自然に増えている。 複数の人の行動の傾向が変わってきた社会的な流れ。川・海・風の矢印で表さない。
+",data/batches/fixed-20261231-normal-210/crop-evidence.json,AI生成イラスト
+124872,てん,点,ものごとの 一つの ところ。「よい 点」など。,normal-fixed210-word-124872.png,無地のかばんを使い比べる二人。一方のかばんの水をはじく生地に丸い水滴が残るのを拡大円で示し、顔は小さく。かばん全体の評価をする札なし。,sheets/fixed-20261231-normal-210.png,3,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 音楽の練習室で小さな舞台に立ち始めた子を、先輩が少し奥から静かに見守る。舞台わきに一つの鉢のつぼみを小さく重ね、これからの成長の比喩にする。 中心はこれから伸びる若い人。花だけ、既存の作品や実在の演者なし。
+2. 同じ料理の盛り付けに見せず、紙の箱をまとめて整える作業。同じ一つの箱に、折る、合わせる、整えるという手間がかかり、横には作業済みと待機中の箱。 必要な労力と時間を具体物で表す。体の手を主役にするだけの絵にしない。
+3. 無地のかばんを使い比べる二人。一方のかばんの水をはじく生地に丸い水滴が残るのを拡大円で示し、顔は小さく。かばん全体の評価をする札なし。 数ある特徴のうち一つの長所を指していると分かる。採点の点や単なる点状模様ではない。
+4. 日暮れの教室の出口。荷物をしまった子が上着を着て、開いた扉の内側から外へ踏み出す寸前。別の子がちょうど声をかける。 帰ろうとしている直前である様子。すでに帰宅した場面や話の場所だけを描かない。
+5. 子が昨日の出来事を思い返し、頭上に思い出の小さな三場面を細い順路で並べる。真ん中の一場面だけが淡く消えて空白になり、本人は困った表情。 中の記憶が抜けたと分かる。物や人が空を飛ぶ絵に見せない。
+6. 同じ陶器の絵付けの技で三世代を左から右へ示す。年長の職人が手を添えて教え、次の職人が受け継ぎ、最後に新しい学び手が無地の器に同じ基本の模様を描く。 水の流れでなく技術の系統が続く。実在の工房・家系や既存の名工の模様を再現しない。
+7. 光が落ちる夕方の机でも、一人が好きな紙の模型を丁寧に何度も改善している。以前の試作品を奥に、本人の明るく集中した目を近くに。 好きなことに強く打ち込む気持ち。発熱や暖房、熱い物に依存しない。
+8. 無地の服の人の片手を正面から大きく。人さし指と中指だけを伸ばして離し、薬指と小指を折り、親指で軽く押さえる。手首と五本の関係が読める。 二本指のVが明瞭で、指を増減させない。実在人物や標章なし。
+9. 音楽の練習で子が目を閉じ、別の人が順に鳴らした高さの違う二つの短い音を聞き分ける。子が高い方と分かるよう、上の位置の無地の丸を自信を持って指す。 耳の形でなく音の高低を識別する力。歌の歌詞、実在曲、楽譜の再現なし。
+10. 溶かした鉄を扱う架空の金属工場を安全な距離から。容器の縁の内側にだけ赤橙に光る液面があり、離れたところに冷えて固まった濃灰色の鉄素材を並べる。人は離れた監視場所。 液体になった鉄と固体の鉄を対比。水や炎だけ、加熱温度・炉の操作・製造手順の描写なし。
+11. 無地の周回走路を俯瞰。走者が同じ白い横線から出発し、一周して同じ線に戻る方向を一本の閉じた矢印で示す。近くで係がストップウォッチを持つ。 一周にかかった時間に注目。競走の順位や全行程時間にしない。
+12. 真上から、形が混ざった無地のカードを一定の条件で仕分けた例。中央の淡い枠内に丸い印のカードだけ、枠の外には三角や四角のカード。 条件により一群として扱うこと。額縁や機械の外枠そのものを主役にしない。
+13. 同じ長さの日を表す三つのカレンダー枠を横一列。それぞれの下に同数の小さい包みを並べ、各日と各まとまりを一本ずつ淡い縦線で結ぶ。 一日ごとの同じ数量を表す。三日分を一かたまりにした総数と混同させない。数字・曜日名なし。
+14. 町の小さな人形劇を、舞台の正面と舞台裏の二面で示す。手前の観客からは完成した演技、後ろ側では無地の人形を持つ人と照明係が支えている。 表から見えない事情と、その事情が表の場面を支える関係。実在劇団・作品の人形なし。
+15. 無地の端末二台を机で並べ、紙の手紙を象徴する小さな封筒の形と、画面から画面への矢印を中心に。人は端末上でやりとりする。 紙を郵送する代わりに機器とデータで扱う方式。電子の粒子や具体のアプリの画面なし。
+16. 同じ架空の街路の少し前と今を二場面に。以前は徒歩や自転車の人がまばら、今は複数の通勤者が自転車を選び、自転車置き場も自然に増えている。 複数の人の行動の傾向が変わってきた社会的な流れ。川・海・風の矢印で表さない。
+",data/batches/fixed-20261231-normal-210/crop-evidence.json,AI生成イラスト
+124938,ところ,所,今から すぐに しよう と して いる こと。「帰る ところ」など。,normal-fixed210-word-124938.png,日暮れの教室の出口。荷物をしまった子が上着を着て、開いた扉の内側から外へ踏み出す寸前。別の子がちょうど声をかける。,sheets/fixed-20261231-normal-210.png,4,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 音楽の練習室で小さな舞台に立ち始めた子を、先輩が少し奥から静かに見守る。舞台わきに一つの鉢のつぼみを小さく重ね、これからの成長の比喩にする。 中心はこれから伸びる若い人。花だけ、既存の作品や実在の演者なし。
+2. 同じ料理の盛り付けに見せず、紙の箱をまとめて整える作業。同じ一つの箱に、折る、合わせる、整えるという手間がかかり、横には作業済みと待機中の箱。 必要な労力と時間を具体物で表す。体の手を主役にするだけの絵にしない。
+3. 無地のかばんを使い比べる二人。一方のかばんの水をはじく生地に丸い水滴が残るのを拡大円で示し、顔は小さく。かばん全体の評価をする札なし。 数ある特徴のうち一つの長所を指していると分かる。採点の点や単なる点状模様ではない。
+4. 日暮れの教室の出口。荷物をしまった子が上着を着て、開いた扉の内側から外へ踏み出す寸前。別の子がちょうど声をかける。 帰ろうとしている直前である様子。すでに帰宅した場面や話の場所だけを描かない。
+5. 子が昨日の出来事を思い返し、頭上に思い出の小さな三場面を細い順路で並べる。真ん中の一場面だけが淡く消えて空白になり、本人は困った表情。 中の記憶が抜けたと分かる。物や人が空を飛ぶ絵に見せない。
+6. 同じ陶器の絵付けの技で三世代を左から右へ示す。年長の職人が手を添えて教え、次の職人が受け継ぎ、最後に新しい学び手が無地の器に同じ基本の模様を描く。 水の流れでなく技術の系統が続く。実在の工房・家系や既存の名工の模様を再現しない。
+7. 光が落ちる夕方の机でも、一人が好きな紙の模型を丁寧に何度も改善している。以前の試作品を奥に、本人の明るく集中した目を近くに。 好きなことに強く打ち込む気持ち。発熱や暖房、熱い物に依存しない。
+8. 無地の服の人の片手を正面から大きく。人さし指と中指だけを伸ばして離し、薬指と小指を折り、親指で軽く押さえる。手首と五本の関係が読める。 二本指のVが明瞭で、指を増減させない。実在人物や標章なし。
+9. 音楽の練習で子が目を閉じ、別の人が順に鳴らした高さの違う二つの短い音を聞き分ける。子が高い方と分かるよう、上の位置の無地の丸を自信を持って指す。 耳の形でなく音の高低を識別する力。歌の歌詞、実在曲、楽譜の再現なし。
+10. 溶かした鉄を扱う架空の金属工場を安全な距離から。容器の縁の内側にだけ赤橙に光る液面があり、離れたところに冷えて固まった濃灰色の鉄素材を並べる。人は離れた監視場所。 液体になった鉄と固体の鉄を対比。水や炎だけ、加熱温度・炉の操作・製造手順の描写なし。
+11. 無地の周回走路を俯瞰。走者が同じ白い横線から出発し、一周して同じ線に戻る方向を一本の閉じた矢印で示す。近くで係がストップウォッチを持つ。 一周にかかった時間に注目。競走の順位や全行程時間にしない。
+12. 真上から、形が混ざった無地のカードを一定の条件で仕分けた例。中央の淡い枠内に丸い印のカードだけ、枠の外には三角や四角のカード。 条件により一群として扱うこと。額縁や機械の外枠そのものを主役にしない。
+13. 同じ長さの日を表す三つのカレンダー枠を横一列。それぞれの下に同数の小さい包みを並べ、各日と各まとまりを一本ずつ淡い縦線で結ぶ。 一日ごとの同じ数量を表す。三日分を一かたまりにした総数と混同させない。数字・曜日名なし。
+14. 町の小さな人形劇を、舞台の正面と舞台裏の二面で示す。手前の観客からは完成した演技、後ろ側では無地の人形を持つ人と照明係が支えている。 表から見えない事情と、その事情が表の場面を支える関係。実在劇団・作品の人形なし。
+15. 無地の端末二台を机で並べ、紙の手紙を象徴する小さな封筒の形と、画面から画面への矢印を中心に。人は端末上でやりとりする。 紙を郵送する代わりに機器とデータで扱う方式。電子の粒子や具体のアプリの画面なし。
+16. 同じ架空の街路の少し前と今を二場面に。以前は徒歩や自転車の人がまばら、今は複数の通勤者が自転車を選び、自転車置き場も自然に増えている。 複数の人の行動の傾向が変わってきた社会的な流れ。川・海・風の矢印で表さない。
+",data/batches/fixed-20261231-normal-210/crop-evidence.json,AI生成イラスト
+124957,とぶ,飛ぶ,中に あった ものが なくなる。「きおくが 飛ぶ」など。,normal-fixed210-word-124957.png,子が昨日の出来事を思い返し、頭上に思い出の小さな三場面を細い順路で並べる。真ん中の一場面だけが淡く消えて空白になり、本人は困った表情。,sheets/fixed-20261231-normal-210.png,5,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 音楽の練習室で小さな舞台に立ち始めた子を、先輩が少し奥から静かに見守る。舞台わきに一つの鉢のつぼみを小さく重ね、これからの成長の比喩にする。 中心はこれから伸びる若い人。花だけ、既存の作品や実在の演者なし。
+2. 同じ料理の盛り付けに見せず、紙の箱をまとめて整える作業。同じ一つの箱に、折る、合わせる、整えるという手間がかかり、横には作業済みと待機中の箱。 必要な労力と時間を具体物で表す。体の手を主役にするだけの絵にしない。
+3. 無地のかばんを使い比べる二人。一方のかばんの水をはじく生地に丸い水滴が残るのを拡大円で示し、顔は小さく。かばん全体の評価をする札なし。 数ある特徴のうち一つの長所を指していると分かる。採点の点や単なる点状模様ではない。
+4. 日暮れの教室の出口。荷物をしまった子が上着を着て、開いた扉の内側から外へ踏み出す寸前。別の子がちょうど声をかける。 帰ろうとしている直前である様子。すでに帰宅した場面や話の場所だけを描かない。
+5. 子が昨日の出来事を思い返し、頭上に思い出の小さな三場面を細い順路で並べる。真ん中の一場面だけが淡く消えて空白になり、本人は困った表情。 中の記憶が抜けたと分かる。物や人が空を飛ぶ絵に見せない。
+6. 同じ陶器の絵付けの技で三世代を左から右へ示す。年長の職人が手を添えて教え、次の職人が受け継ぎ、最後に新しい学び手が無地の器に同じ基本の模様を描く。 水の流れでなく技術の系統が続く。実在の工房・家系や既存の名工の模様を再現しない。
+7. 光が落ちる夕方の机でも、一人が好きな紙の模型を丁寧に何度も改善している。以前の試作品を奥に、本人の明るく集中した目を近くに。 好きなことに強く打ち込む気持ち。発熱や暖房、熱い物に依存しない。
+8. 無地の服の人の片手を正面から大きく。人さし指と中指だけを伸ばして離し、薬指と小指を折り、親指で軽く押さえる。手首と五本の関係が読める。 二本指のVが明瞭で、指を増減させない。実在人物や標章なし。
+9. 音楽の練習で子が目を閉じ、別の人が順に鳴らした高さの違う二つの短い音を聞き分ける。子が高い方と分かるよう、上の位置の無地の丸を自信を持って指す。 耳の形でなく音の高低を識別する力。歌の歌詞、実在曲、楽譜の再現なし。
+10. 溶かした鉄を扱う架空の金属工場を安全な距離から。容器の縁の内側にだけ赤橙に光る液面があり、離れたところに冷えて固まった濃灰色の鉄素材を並べる。人は離れた監視場所。 液体になった鉄と固体の鉄を対比。水や炎だけ、加熱温度・炉の操作・製造手順の描写なし。
+11. 無地の周回走路を俯瞰。走者が同じ白い横線から出発し、一周して同じ線に戻る方向を一本の閉じた矢印で示す。近くで係がストップウォッチを持つ。 一周にかかった時間に注目。競走の順位や全行程時間にしない。
+12. 真上から、形が混ざった無地のカードを一定の条件で仕分けた例。中央の淡い枠内に丸い印のカードだけ、枠の外には三角や四角のカード。 条件により一群として扱うこと。額縁や機械の外枠そのものを主役にしない。
+13. 同じ長さの日を表す三つのカレンダー枠を横一列。それぞれの下に同数の小さい包みを並べ、各日と各まとまりを一本ずつ淡い縦線で結ぶ。 一日ごとの同じ数量を表す。三日分を一かたまりにした総数と混同させない。数字・曜日名なし。
+14. 町の小さな人形劇を、舞台の正面と舞台裏の二面で示す。手前の観客からは完成した演技、後ろ側では無地の人形を持つ人と照明係が支えている。 表から見えない事情と、その事情が表の場面を支える関係。実在劇団・作品の人形なし。
+15. 無地の端末二台を机で並べ、紙の手紙を象徴する小さな封筒の形と、画面から画面への矢印を中心に。人は端末上でやりとりする。 紙を郵送する代わりに機器とデータで扱う方式。電子の粒子や具体のアプリの画面なし。
+16. 同じ架空の街路の少し前と今を二場面に。以前は徒歩や自転車の人がまばら、今は複数の通勤者が自転車を選び、自転車置き場も自然に増えている。 複数の人の行動の傾向が変わってきた社会的な流れ。川・海・風の矢印で表さない。
+",data/batches/fixed-20261231-normal-210/crop-evidence.json,AI生成イラスト
+125029,ながれ,流れ,学問や技などが受け継がれてきた系統。,normal-fixed210-word-125029.png,同じ陶器の絵付けの技で三世代を左から右へ示す。年長の職人が手を添えて教え、次の職人が受け継ぎ、最後に新しい学び手が無地の器に同じ基本の模様を描く。,sheets/fixed-20261231-normal-210.png,6,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 音楽の練習室で小さな舞台に立ち始めた子を、先輩が少し奥から静かに見守る。舞台わきに一つの鉢のつぼみを小さく重ね、これからの成長の比喩にする。 中心はこれから伸びる若い人。花だけ、既存の作品や実在の演者なし。
+2. 同じ料理の盛り付けに見せず、紙の箱をまとめて整える作業。同じ一つの箱に、折る、合わせる、整えるという手間がかかり、横には作業済みと待機中の箱。 必要な労力と時間を具体物で表す。体の手を主役にするだけの絵にしない。
+3. 無地のかばんを使い比べる二人。一方のかばんの水をはじく生地に丸い水滴が残るのを拡大円で示し、顔は小さく。かばん全体の評価をする札なし。 数ある特徴のうち一つの長所を指していると分かる。採点の点や単なる点状模様ではない。
+4. 日暮れの教室の出口。荷物をしまった子が上着を着て、開いた扉の内側から外へ踏み出す寸前。別の子がちょうど声をかける。 帰ろうとしている直前である様子。すでに帰宅した場面や話の場所だけを描かない。
+5. 子が昨日の出来事を思い返し、頭上に思い出の小さな三場面を細い順路で並べる。真ん中の一場面だけが淡く消えて空白になり、本人は困った表情。 中の記憶が抜けたと分かる。物や人が空を飛ぶ絵に見せない。
+6. 同じ陶器の絵付けの技で三世代を左から右へ示す。年長の職人が手を添えて教え、次の職人が受け継ぎ、最後に新しい学び手が無地の器に同じ基本の模様を描く。 水の流れでなく技術の系統が続く。実在の工房・家系や既存の名工の模様を再現しない。
+7. 光が落ちる夕方の机でも、一人が好きな紙の模型を丁寧に何度も改善している。以前の試作品を奥に、本人の明るく集中した目を近くに。 好きなことに強く打ち込む気持ち。発熱や暖房、熱い物に依存しない。
+8. 無地の服の人の片手を正面から大きく。人さし指と中指だけを伸ばして離し、薬指と小指を折り、親指で軽く押さえる。手首と五本の関係が読める。 二本指のVが明瞭で、指を増減させない。実在人物や標章なし。
+9. 音楽の練習で子が目を閉じ、別の人が順に鳴らした高さの違う二つの短い音を聞き分ける。子が高い方と分かるよう、上の位置の無地の丸を自信を持って指す。 耳の形でなく音の高低を識別する力。歌の歌詞、実在曲、楽譜の再現なし。
+10. 溶かした鉄を扱う架空の金属工場を安全な距離から。容器の縁の内側にだけ赤橙に光る液面があり、離れたところに冷えて固まった濃灰色の鉄素材を並べる。人は離れた監視場所。 液体になった鉄と固体の鉄を対比。水や炎だけ、加熱温度・炉の操作・製造手順の描写なし。
+11. 無地の周回走路を俯瞰。走者が同じ白い横線から出発し、一周して同じ線に戻る方向を一本の閉じた矢印で示す。近くで係がストップウォッチを持つ。 一周にかかった時間に注目。競走の順位や全行程時間にしない。
+12. 真上から、形が混ざった無地のカードを一定の条件で仕分けた例。中央の淡い枠内に丸い印のカードだけ、枠の外には三角や四角のカード。 条件により一群として扱うこと。額縁や機械の外枠そのものを主役にしない。
+13. 同じ長さの日を表す三つのカレンダー枠を横一列。それぞれの下に同数の小さい包みを並べ、各日と各まとまりを一本ずつ淡い縦線で結ぶ。 一日ごとの同じ数量を表す。三日分を一かたまりにした総数と混同させない。数字・曜日名なし。
+14. 町の小さな人形劇を、舞台の正面と舞台裏の二面で示す。手前の観客からは完成した演技、後ろ側では無地の人形を持つ人と照明係が支えている。 表から見えない事情と、その事情が表の場面を支える関係。実在劇団・作品の人形なし。
+15. 無地の端末二台を机で並べ、紙の手紙を象徴する小さな封筒の形と、画面から画面への矢印を中心に。人は端末上でやりとりする。 紙を郵送する代わりに機器とデータで扱う方式。電子の粒子や具体のアプリの画面なし。
+16. 同じ架空の街路の少し前と今を二場面に。以前は徒歩や自転車の人がまばら、今は複数の通勤者が自転車を選び、自転車置き場も自然に増えている。 複数の人の行動の傾向が変わってきた社会的な流れ。川・海・風の矢印で表さない。
+",data/batches/fixed-20261231-normal-210/crop-evidence.json,AI生成イラスト
+125156,ねつ,熱,あることに強く打ち込む気持ち。,normal-fixed210-word-125156.png,光が落ちる夕方の机でも、一人が好きな紙の模型を丁寧に何度も改善している。以前の試作品を奥に、本人の明るく集中した目を近くに。,sheets/fixed-20261231-normal-210.png,7,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 音楽の練習室で小さな舞台に立ち始めた子を、先輩が少し奥から静かに見守る。舞台わきに一つの鉢のつぼみを小さく重ね、これからの成長の比喩にする。 中心はこれから伸びる若い人。花だけ、既存の作品や実在の演者なし。
+2. 同じ料理の盛り付けに見せず、紙の箱をまとめて整える作業。同じ一つの箱に、折る、合わせる、整えるという手間がかかり、横には作業済みと待機中の箱。 必要な労力と時間を具体物で表す。体の手を主役にするだけの絵にしない。
+3. 無地のかばんを使い比べる二人。一方のかばんの水をはじく生地に丸い水滴が残るのを拡大円で示し、顔は小さく。かばん全体の評価をする札なし。 数ある特徴のうち一つの長所を指していると分かる。採点の点や単なる点状模様ではない。
+4. 日暮れの教室の出口。荷物をしまった子が上着を着て、開いた扉の内側から外へ踏み出す寸前。別の子がちょうど声をかける。 帰ろうとしている直前である様子。すでに帰宅した場面や話の場所だけを描かない。
+5. 子が昨日の出来事を思い返し、頭上に思い出の小さな三場面を細い順路で並べる。真ん中の一場面だけが淡く消えて空白になり、本人は困った表情。 中の記憶が抜けたと分かる。物や人が空を飛ぶ絵に見せない。
+6. 同じ陶器の絵付けの技で三世代を左から右へ示す。年長の職人が手を添えて教え、次の職人が受け継ぎ、最後に新しい学び手が無地の器に同じ基本の模様を描く。 水の流れでなく技術の系統が続く。実在の工房・家系や既存の名工の模様を再現しない。
+7. 光が落ちる夕方の机でも、一人が好きな紙の模型を丁寧に何度も改善している。以前の試作品を奥に、本人の明るく集中した目を近くに。 好きなことに強く打ち込む気持ち。発熱や暖房、熱い物に依存しない。
+8. 無地の服の人の片手を正面から大きく。人さし指と中指だけを伸ばして離し、薬指と小指を折り、親指で軽く押さえる。手首と五本の関係が読める。 二本指のVが明瞭で、指を増減させない。実在人物や標章なし。
+9. 音楽の練習で子が目を閉じ、別の人が順に鳴らした高さの違う二つの短い音を聞き分ける。子が高い方と分かるよう、上の位置の無地の丸を自信を持って指す。 耳の形でなく音の高低を識別する力。歌の歌詞、実在曲、楽譜の再現なし。
+10. 溶かした鉄を扱う架空の金属工場を安全な距離から。容器の縁の内側にだけ赤橙に光る液面があり、離れたところに冷えて固まった濃灰色の鉄素材を並べる。人は離れた監視場所。 液体になった鉄と固体の鉄を対比。水や炎だけ、加熱温度・炉の操作・製造手順の描写なし。
+11. 無地の周回走路を俯瞰。走者が同じ白い横線から出発し、一周して同じ線に戻る方向を一本の閉じた矢印で示す。近くで係がストップウォッチを持つ。 一周にかかった時間に注目。競走の順位や全行程時間にしない。
+12. 真上から、形が混ざった無地のカードを一定の条件で仕分けた例。中央の淡い枠内に丸い印のカードだけ、枠の外には三角や四角のカード。 条件により一群として扱うこと。額縁や機械の外枠そのものを主役にしない。
+13. 同じ長さの日を表す三つのカレンダー枠を横一列。それぞれの下に同数の小さい包みを並べ、各日と各まとまりを一本ずつ淡い縦線で結ぶ。 一日ごとの同じ数量を表す。三日分を一かたまりにした総数と混同させない。数字・曜日名なし。
+14. 町の小さな人形劇を、舞台の正面と舞台裏の二面で示す。手前の観客からは完成した演技、後ろ側では無地の人形を持つ人と照明係が支えている。 表から見えない事情と、その事情が表の場面を支える関係。実在劇団・作品の人形なし。
+15. 無地の端末二台を机で並べ、紙の手紙を象徴する小さな封筒の形と、画面から画面への矢印を中心に。人は端末上でやりとりする。 紙を郵送する代わりに機器とデータで扱う方式。電子の粒子や具体のアプリの画面なし。
+16. 同じ架空の街路の少し前と今を二場面に。以前は徒歩や自転車の人がまばら、今は複数の通勤者が自転車を選び、自転車置き場も自然に増えている。 複数の人の行動の傾向が変わってきた社会的な流れ。川・海・風の矢印で表さない。
+",data/batches/fixed-20261231-normal-210/crop-evidence.json,AI生成イラスト
+125375,ぴーす,ピース,人さしゆびと 中ゆびを Vの かたちに ひらく しぐさ。,normal-fixed210-word-125375.png,無地の服の人の片手を正面から大きく。人さし指と中指だけを伸ばして離し、薬指と小指を折り、親指で軽く押さえる。手首と五本の関係が読める。,sheets/fixed-20261231-normal-210.png,8,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 音楽の練習室で小さな舞台に立ち始めた子を、先輩が少し奥から静かに見守る。舞台わきに一つの鉢のつぼみを小さく重ね、これからの成長の比喩にする。 中心はこれから伸びる若い人。花だけ、既存の作品や実在の演者なし。
+2. 同じ料理の盛り付けに見せず、紙の箱をまとめて整える作業。同じ一つの箱に、折る、合わせる、整えるという手間がかかり、横には作業済みと待機中の箱。 必要な労力と時間を具体物で表す。体の手を主役にするだけの絵にしない。
+3. 無地のかばんを使い比べる二人。一方のかばんの水をはじく生地に丸い水滴が残るのを拡大円で示し、顔は小さく。かばん全体の評価をする札なし。 数ある特徴のうち一つの長所を指していると分かる。採点の点や単なる点状模様ではない。
+4. 日暮れの教室の出口。荷物をしまった子が上着を着て、開いた扉の内側から外へ踏み出す寸前。別の子がちょうど声をかける。 帰ろうとしている直前である様子。すでに帰宅した場面や話の場所だけを描かない。
+5. 子が昨日の出来事を思い返し、頭上に思い出の小さな三場面を細い順路で並べる。真ん中の一場面だけが淡く消えて空白になり、本人は困った表情。 中の記憶が抜けたと分かる。物や人が空を飛ぶ絵に見せない。
+6. 同じ陶器の絵付けの技で三世代を左から右へ示す。年長の職人が手を添えて教え、次の職人が受け継ぎ、最後に新しい学び手が無地の器に同じ基本の模様を描く。 水の流れでなく技術の系統が続く。実在の工房・家系や既存の名工の模様を再現しない。
+7. 光が落ちる夕方の机でも、一人が好きな紙の模型を丁寧に何度も改善している。以前の試作品を奥に、本人の明るく集中した目を近くに。 好きなことに強く打ち込む気持ち。発熱や暖房、熱い物に依存しない。
+8. 無地の服の人の片手を正面から大きく。人さし指と中指だけを伸ばして離し、薬指と小指を折り、親指で軽く押さえる。手首と五本の関係が読める。 二本指のVが明瞭で、指を増減させない。実在人物や標章なし。
+9. 音楽の練習で子が目を閉じ、別の人が順に鳴らした高さの違う二つの短い音を聞き分ける。子が高い方と分かるよう、上の位置の無地の丸を自信を持って指す。 耳の形でなく音の高低を識別する力。歌の歌詞、実在曲、楽譜の再現なし。
+10. 溶かした鉄を扱う架空の金属工場を安全な距離から。容器の縁の内側にだけ赤橙に光る液面があり、離れたところに冷えて固まった濃灰色の鉄素材を並べる。人は離れた監視場所。 液体になった鉄と固体の鉄を対比。水や炎だけ、加熱温度・炉の操作・製造手順の描写なし。
+11. 無地の周回走路を俯瞰。走者が同じ白い横線から出発し、一周して同じ線に戻る方向を一本の閉じた矢印で示す。近くで係がストップウォッチを持つ。 一周にかかった時間に注目。競走の順位や全行程時間にしない。
+12. 真上から、形が混ざった無地のカードを一定の条件で仕分けた例。中央の淡い枠内に丸い印のカードだけ、枠の外には三角や四角のカード。 条件により一群として扱うこと。額縁や機械の外枠そのものを主役にしない。
+13. 同じ長さの日を表す三つのカレンダー枠を横一列。それぞれの下に同数の小さい包みを並べ、各日と各まとまりを一本ずつ淡い縦線で結ぶ。 一日ごとの同じ数量を表す。三日分を一かたまりにした総数と混同させない。数字・曜日名なし。
+14. 町の小さな人形劇を、舞台の正面と舞台裏の二面で示す。手前の観客からは完成した演技、後ろ側では無地の人形を持つ人と照明係が支えている。 表から見えない事情と、その事情が表の場面を支える関係。実在劇団・作品の人形なし。
+15. 無地の端末二台を机で並べ、紙の手紙を象徴する小さな封筒の形と、画面から画面への矢印を中心に。人は端末上でやりとりする。 紙を郵送する代わりに機器とデータで扱う方式。電子の粒子や具体のアプリの画面なし。
+16. 同じ架空の街路の少し前と今を二場面に。以前は徒歩や自転車の人がまばら、今は複数の通勤者が自転車を選び、自転車置き場も自然に増えている。 複数の人の行動の傾向が変わってきた社会的な流れ。川・海・風の矢印で表さない。
+",data/batches/fixed-20261231-normal-210/crop-evidence.json,AI生成イラスト
+125544,みみ,耳,音楽などで、音の たかさや ちがいを よく 聞き分ける 力。,normal-fixed210-word-125544.png,音楽の練習で子が目を閉じ、別の人が順に鳴らした高さの違う二つの短い音を聞き分ける。子が高い方と分かるよう、上の位置の無地の丸を自信を持って指す。,sheets/fixed-20261231-normal-210.png,9,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 音楽の練習室で小さな舞台に立ち始めた子を、先輩が少し奥から静かに見守る。舞台わきに一つの鉢のつぼみを小さく重ね、これからの成長の比喩にする。 中心はこれから伸びる若い人。花だけ、既存の作品や実在の演者なし。
+2. 同じ料理の盛り付けに見せず、紙の箱をまとめて整える作業。同じ一つの箱に、折る、合わせる、整えるという手間がかかり、横には作業済みと待機中の箱。 必要な労力と時間を具体物で表す。体の手を主役にするだけの絵にしない。
+3. 無地のかばんを使い比べる二人。一方のかばんの水をはじく生地に丸い水滴が残るのを拡大円で示し、顔は小さく。かばん全体の評価をする札なし。 数ある特徴のうち一つの長所を指していると分かる。採点の点や単なる点状模様ではない。
+4. 日暮れの教室の出口。荷物をしまった子が上着を着て、開いた扉の内側から外へ踏み出す寸前。別の子がちょうど声をかける。 帰ろうとしている直前である様子。すでに帰宅した場面や話の場所だけを描かない。
+5. 子が昨日の出来事を思い返し、頭上に思い出の小さな三場面を細い順路で並べる。真ん中の一場面だけが淡く消えて空白になり、本人は困った表情。 中の記憶が抜けたと分かる。物や人が空を飛ぶ絵に見せない。
+6. 同じ陶器の絵付けの技で三世代を左から右へ示す。年長の職人が手を添えて教え、次の職人が受け継ぎ、最後に新しい学び手が無地の器に同じ基本の模様を描く。 水の流れでなく技術の系統が続く。実在の工房・家系や既存の名工の模様を再現しない。
+7. 光が落ちる夕方の机でも、一人が好きな紙の模型を丁寧に何度も改善している。以前の試作品を奥に、本人の明るく集中した目を近くに。 好きなことに強く打ち込む気持ち。発熱や暖房、熱い物に依存しない。
+8. 無地の服の人の片手を正面から大きく。人さし指と中指だけを伸ばして離し、薬指と小指を折り、親指で軽く押さえる。手首と五本の関係が読める。 二本指のVが明瞭で、指を増減させない。実在人物や標章なし。
+9. 音楽の練習で子が目を閉じ、別の人が順に鳴らした高さの違う二つの短い音を聞き分ける。子が高い方と分かるよう、上の位置の無地の丸を自信を持って指す。 耳の形でなく音の高低を識別する力。歌の歌詞、実在曲、楽譜の再現なし。
+10. 溶かした鉄を扱う架空の金属工場を安全な距離から。容器の縁の内側にだけ赤橙に光る液面があり、離れたところに冷えて固まった濃灰色の鉄素材を並べる。人は離れた監視場所。 液体になった鉄と固体の鉄を対比。水や炎だけ、加熱温度・炉の操作・製造手順の描写なし。
+11. 無地の周回走路を俯瞰。走者が同じ白い横線から出発し、一周して同じ線に戻る方向を一本の閉じた矢印で示す。近くで係がストップウォッチを持つ。 一周にかかった時間に注目。競走の順位や全行程時間にしない。
+12. 真上から、形が混ざった無地のカードを一定の条件で仕分けた例。中央の淡い枠内に丸い印のカードだけ、枠の外には三角や四角のカード。 条件により一群として扱うこと。額縁や機械の外枠そのものを主役にしない。
+13. 同じ長さの日を表す三つのカレンダー枠を横一列。それぞれの下に同数の小さい包みを並べ、各日と各まとまりを一本ずつ淡い縦線で結ぶ。 一日ごとの同じ数量を表す。三日分を一かたまりにした総数と混同させない。数字・曜日名なし。
+14. 町の小さな人形劇を、舞台の正面と舞台裏の二面で示す。手前の観客からは完成した演技、後ろ側では無地の人形を持つ人と照明係が支えている。 表から見えない事情と、その事情が表の場面を支える関係。実在劇団・作品の人形なし。
+15. 無地の端末二台を机で並べ、紙の手紙を象徴する小さな封筒の形と、画面から画面への矢印を中心に。人は端末上でやりとりする。 紙を郵送する代わりに機器とデータで扱う方式。電子の粒子や具体のアプリの画面なし。
+16. 同じ架空の街路の少し前と今を二場面に。以前は徒歩や自転車の人がまばら、今は複数の通勤者が自転車を選び、自転車置き場も自然に増えている。 複数の人の行動の傾向が変わってきた社会的な流れ。川・海・風の矢印で表さない。
+",data/batches/fixed-20261231-normal-210/crop-evidence.json,AI生成イラスト
+125616,ゆ,湯,熱でとけて液体になった鉄。,normal-fixed210-word-125616.png,溶かした鉄を扱う架空の金属工場を安全な距離から。容器の縁の内側にだけ赤橙に光る液面があり、離れたところに冷えて固まった濃灰色の鉄素材を並べる。人は離れた監視場所。,sheets/fixed-20261231-normal-210.png,10,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 音楽の練習室で小さな舞台に立ち始めた子を、先輩が少し奥から静かに見守る。舞台わきに一つの鉢のつぼみを小さく重ね、これからの成長の比喩にする。 中心はこれから伸びる若い人。花だけ、既存の作品や実在の演者なし。
+2. 同じ料理の盛り付けに見せず、紙の箱をまとめて整える作業。同じ一つの箱に、折る、合わせる、整えるという手間がかかり、横には作業済みと待機中の箱。 必要な労力と時間を具体物で表す。体の手を主役にするだけの絵にしない。
+3. 無地のかばんを使い比べる二人。一方のかばんの水をはじく生地に丸い水滴が残るのを拡大円で示し、顔は小さく。かばん全体の評価をする札なし。 数ある特徴のうち一つの長所を指していると分かる。採点の点や単なる点状模様ではない。
+4. 日暮れの教室の出口。荷物をしまった子が上着を着て、開いた扉の内側から外へ踏み出す寸前。別の子がちょうど声をかける。 帰ろうとしている直前である様子。すでに帰宅した場面や話の場所だけを描かない。
+5. 子が昨日の出来事を思い返し、頭上に思い出の小さな三場面を細い順路で並べる。真ん中の一場面だけが淡く消えて空白になり、本人は困った表情。 中の記憶が抜けたと分かる。物や人が空を飛ぶ絵に見せない。
+6. 同じ陶器の絵付けの技で三世代を左から右へ示す。年長の職人が手を添えて教え、次の職人が受け継ぎ、最後に新しい学び手が無地の器に同じ基本の模様を描く。 水の流れでなく技術の系統が続く。実在の工房・家系や既存の名工の模様を再現しない。
+7. 光が落ちる夕方の机でも、一人が好きな紙の模型を丁寧に何度も改善している。以前の試作品を奥に、本人の明るく集中した目を近くに。 好きなことに強く打ち込む気持ち。発熱や暖房、熱い物に依存しない。
+8. 無地の服の人の片手を正面から大きく。人さし指と中指だけを伸ばして離し、薬指と小指を折り、親指で軽く押さえる。手首と五本の関係が読める。 二本指のVが明瞭で、指を増減させない。実在人物や標章なし。
+9. 音楽の練習で子が目を閉じ、別の人が順に鳴らした高さの違う二つの短い音を聞き分ける。子が高い方と分かるよう、上の位置の無地の丸を自信を持って指す。 耳の形でなく音の高低を識別する力。歌の歌詞、実在曲、楽譜の再現なし。
+10. 溶かした鉄を扱う架空の金属工場を安全な距離から。容器の縁の内側にだけ赤橙に光る液面があり、離れたところに冷えて固まった濃灰色の鉄素材を並べる。人は離れた監視場所。 液体になった鉄と固体の鉄を対比。水や炎だけ、加熱温度・炉の操作・製造手順の描写なし。
+11. 無地の周回走路を俯瞰。走者が同じ白い横線から出発し、一周して同じ線に戻る方向を一本の閉じた矢印で示す。近くで係がストップウォッチを持つ。 一周にかかった時間に注目。競走の順位や全行程時間にしない。
+12. 真上から、形が混ざった無地のカードを一定の条件で仕分けた例。中央の淡い枠内に丸い印のカードだけ、枠の外には三角や四角のカード。 条件により一群として扱うこと。額縁や機械の外枠そのものを主役にしない。
+13. 同じ長さの日を表す三つのカレンダー枠を横一列。それぞれの下に同数の小さい包みを並べ、各日と各まとまりを一本ずつ淡い縦線で結ぶ。 一日ごとの同じ数量を表す。三日分を一かたまりにした総数と混同させない。数字・曜日名なし。
+14. 町の小さな人形劇を、舞台の正面と舞台裏の二面で示す。手前の観客からは完成した演技、後ろ側では無地の人形を持つ人と照明係が支えている。 表から見えない事情と、その事情が表の場面を支える関係。実在劇団・作品の人形なし。
+15. 無地の端末二台を机で並べ、紙の手紙を象徴する小さな封筒の形と、画面から画面への矢印を中心に。人は端末上でやりとりする。 紙を郵送する代わりに機器とデータで扱う方式。電子の粒子や具体のアプリの画面なし。
+16. 同じ架空の街路の少し前と今を二場面に。以前は徒歩や自転車の人がまばら、今は複数の通勤者が自転車を選び、自転車置き場も自然に増えている。 複数の人の行動の傾向が変わってきた社会的な流れ。川・海・風の矢印で表さない。
+",data/batches/fixed-20261231-normal-210/crop-evidence.json,AI生成イラスト
+125664,らっぷ,らっぷ,コースの一周などにかかった時間。,normal-fixed210-word-125664.png,無地の周回走路を俯瞰。走者が同じ白い横線から出発し、一周して同じ線に戻る方向を一本の閉じた矢印で示す。近くで係がストップウォッチを持つ。,sheets/fixed-20261231-normal-210.png,11,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 音楽の練習室で小さな舞台に立ち始めた子を、先輩が少し奥から静かに見守る。舞台わきに一つの鉢のつぼみを小さく重ね、これからの成長の比喩にする。 中心はこれから伸びる若い人。花だけ、既存の作品や実在の演者なし。
+2. 同じ料理の盛り付けに見せず、紙の箱をまとめて整える作業。同じ一つの箱に、折る、合わせる、整えるという手間がかかり、横には作業済みと待機中の箱。 必要な労力と時間を具体物で表す。体の手を主役にするだけの絵にしない。
+3. 無地のかばんを使い比べる二人。一方のかばんの水をはじく生地に丸い水滴が残るのを拡大円で示し、顔は小さく。かばん全体の評価をする札なし。 数ある特徴のうち一つの長所を指していると分かる。採点の点や単なる点状模様ではない。
+4. 日暮れの教室の出口。荷物をしまった子が上着を着て、開いた扉の内側から外へ踏み出す寸前。別の子がちょうど声をかける。 帰ろうとしている直前である様子。すでに帰宅した場面や話の場所だけを描かない。
+5. 子が昨日の出来事を思い返し、頭上に思い出の小さな三場面を細い順路で並べる。真ん中の一場面だけが淡く消えて空白になり、本人は困った表情。 中の記憶が抜けたと分かる。物や人が空を飛ぶ絵に見せない。
+6. 同じ陶器の絵付けの技で三世代を左から右へ示す。年長の職人が手を添えて教え、次の職人が受け継ぎ、最後に新しい学び手が無地の器に同じ基本の模様を描く。 水の流れでなく技術の系統が続く。実在の工房・家系や既存の名工の模様を再現しない。
+7. 光が落ちる夕方の机でも、一人が好きな紙の模型を丁寧に何度も改善している。以前の試作品を奥に、本人の明るく集中した目を近くに。 好きなことに強く打ち込む気持ち。発熱や暖房、熱い物に依存しない。
+8. 無地の服の人の片手を正面から大きく。人さし指と中指だけを伸ばして離し、薬指と小指を折り、親指で軽く押さえる。手首と五本の関係が読める。 二本指のVが明瞭で、指を増減させない。実在人物や標章なし。
+9. 音楽の練習で子が目を閉じ、別の人が順に鳴らした高さの違う二つの短い音を聞き分ける。子が高い方と分かるよう、上の位置の無地の丸を自信を持って指す。 耳の形でなく音の高低を識別する力。歌の歌詞、実在曲、楽譜の再現なし。
+10. 溶かした鉄を扱う架空の金属工場を安全な距離から。容器の縁の内側にだけ赤橙に光る液面があり、離れたところに冷えて固まった濃灰色の鉄素材を並べる。人は離れた監視場所。 液体になった鉄と固体の鉄を対比。水や炎だけ、加熱温度・炉の操作・製造手順の描写なし。
+11. 無地の周回走路を俯瞰。走者が同じ白い横線から出発し、一周して同じ線に戻る方向を一本の閉じた矢印で示す。近くで係がストップウォッチを持つ。 一周にかかった時間に注目。競走の順位や全行程時間にしない。
+12. 真上から、形が混ざった無地のカードを一定の条件で仕分けた例。中央の淡い枠内に丸い印のカードだけ、枠の外には三角や四角のカード。 条件により一群として扱うこと。額縁や機械の外枠そのものを主役にしない。
+13. 同じ長さの日を表す三つのカレンダー枠を横一列。それぞれの下に同数の小さい包みを並べ、各日と各まとまりを一本ずつ淡い縦線で結ぶ。 一日ごとの同じ数量を表す。三日分を一かたまりにした総数と混同させない。数字・曜日名なし。
+14. 町の小さな人形劇を、舞台の正面と舞台裏の二面で示す。手前の観客からは完成した演技、後ろ側では無地の人形を持つ人と照明係が支えている。 表から見えない事情と、その事情が表の場面を支える関係。実在劇団・作品の人形なし。
+15. 無地の端末二台を机で並べ、紙の手紙を象徴する小さな封筒の形と、画面から画面への矢印を中心に。人は端末上でやりとりする。 紙を郵送する代わりに機器とデータで扱う方式。電子の粒子や具体のアプリの画面なし。
+16. 同じ架空の街路の少し前と今を二場面に。以前は徒歩や自転車の人がまばら、今は複数の通勤者が自転車を選び、自転車置き場も自然に増えている。 複数の人の行動の傾向が変わってきた社会的な流れ。川・海・風の矢印で表さない。
+",data/batches/fixed-20261231-normal-210/crop-evidence.json,AI生成イラスト
+125750,わく,枠,ある条件の人や物をまとめて扱うための区分。,normal-fixed210-word-125750.png,真上から、形が混ざった無地のカードを一定の条件で仕分けた例。中央の淡い枠内に丸い印のカードだけ、枠の外には三角や四角のカード。,sheets/fixed-20261231-normal-210.png,12,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 音楽の練習室で小さな舞台に立ち始めた子を、先輩が少し奥から静かに見守る。舞台わきに一つの鉢のつぼみを小さく重ね、これからの成長の比喩にする。 中心はこれから伸びる若い人。花だけ、既存の作品や実在の演者なし。
+2. 同じ料理の盛り付けに見せず、紙の箱をまとめて整える作業。同じ一つの箱に、折る、合わせる、整えるという手間がかかり、横には作業済みと待機中の箱。 必要な労力と時間を具体物で表す。体の手を主役にするだけの絵にしない。
+3. 無地のかばんを使い比べる二人。一方のかばんの水をはじく生地に丸い水滴が残るのを拡大円で示し、顔は小さく。かばん全体の評価をする札なし。 数ある特徴のうち一つの長所を指していると分かる。採点の点や単なる点状模様ではない。
+4. 日暮れの教室の出口。荷物をしまった子が上着を着て、開いた扉の内側から外へ踏み出す寸前。別の子がちょうど声をかける。 帰ろうとしている直前である様子。すでに帰宅した場面や話の場所だけを描かない。
+5. 子が昨日の出来事を思い返し、頭上に思い出の小さな三場面を細い順路で並べる。真ん中の一場面だけが淡く消えて空白になり、本人は困った表情。 中の記憶が抜けたと分かる。物や人が空を飛ぶ絵に見せない。
+6. 同じ陶器の絵付けの技で三世代を左から右へ示す。年長の職人が手を添えて教え、次の職人が受け継ぎ、最後に新しい学び手が無地の器に同じ基本の模様を描く。 水の流れでなく技術の系統が続く。実在の工房・家系や既存の名工の模様を再現しない。
+7. 光が落ちる夕方の机でも、一人が好きな紙の模型を丁寧に何度も改善している。以前の試作品を奥に、本人の明るく集中した目を近くに。 好きなことに強く打ち込む気持ち。発熱や暖房、熱い物に依存しない。
+8. 無地の服の人の片手を正面から大きく。人さし指と中指だけを伸ばして離し、薬指と小指を折り、親指で軽く押さえる。手首と五本の関係が読める。 二本指のVが明瞭で、指を増減させない。実在人物や標章なし。
+9. 音楽の練習で子が目を閉じ、別の人が順に鳴らした高さの違う二つの短い音を聞き分ける。子が高い方と分かるよう、上の位置の無地の丸を自信を持って指す。 耳の形でなく音の高低を識別する力。歌の歌詞、実在曲、楽譜の再現なし。
+10. 溶かした鉄を扱う架空の金属工場を安全な距離から。容器の縁の内側にだけ赤橙に光る液面があり、離れたところに冷えて固まった濃灰色の鉄素材を並べる。人は離れた監視場所。 液体になった鉄と固体の鉄を対比。水や炎だけ、加熱温度・炉の操作・製造手順の描写なし。
+11. 無地の周回走路を俯瞰。走者が同じ白い横線から出発し、一周して同じ線に戻る方向を一本の閉じた矢印で示す。近くで係がストップウォッチを持つ。 一周にかかった時間に注目。競走の順位や全行程時間にしない。
+12. 真上から、形が混ざった無地のカードを一定の条件で仕分けた例。中央の淡い枠内に丸い印のカードだけ、枠の外には三角や四角のカード。 条件により一群として扱うこと。額縁や機械の外枠そのものを主役にしない。
+13. 同じ長さの日を表す三つのカレンダー枠を横一列。それぞれの下に同数の小さい包みを並べ、各日と各まとまりを一本ずつ淡い縦線で結ぶ。 一日ごとの同じ数量を表す。三日分を一かたまりにした総数と混同させない。数字・曜日名なし。
+14. 町の小さな人形劇を、舞台の正面と舞台裏の二面で示す。手前の観客からは完成した演技、後ろ側では無地の人形を持つ人と照明係が支えている。 表から見えない事情と、その事情が表の場面を支える関係。実在劇団・作品の人形なし。
+15. 無地の端末二台を机で並べ、紙の手紙を象徴する小さな封筒の形と、画面から画面への矢印を中心に。人は端末上でやりとりする。 紙を郵送する代わりに機器とデータで扱う方式。電子の粒子や具体のアプリの画面なし。
+16. 同じ架空の街路の少し前と今を二場面に。以前は徒歩や自転車の人がまばら、今は複数の通勤者が自転車を選び、自転車置き場も自然に増えている。 複数の人の行動の傾向が変わってきた社会的な流れ。川・海・風の矢印で表さない。
+",data/batches/fixed-20261231-normal-210/crop-evidence.json,AI生成イラスト
+125807,ひあたり,日当たり,一日につき、という意味。「一日当たり」の形で使う。,normal-fixed210-word-125807.png,同じ長さの日を表す三つのカレンダー枠を横一列。それぞれの下に同数の小さい包みを並べ、各日と各まとまりを一本ずつ淡い縦線で結ぶ。,sheets/fixed-20261231-normal-210.png,13,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 音楽の練習室で小さな舞台に立ち始めた子を、先輩が少し奥から静かに見守る。舞台わきに一つの鉢のつぼみを小さく重ね、これからの成長の比喩にする。 中心はこれから伸びる若い人。花だけ、既存の作品や実在の演者なし。
+2. 同じ料理の盛り付けに見せず、紙の箱をまとめて整える作業。同じ一つの箱に、折る、合わせる、整えるという手間がかかり、横には作業済みと待機中の箱。 必要な労力と時間を具体物で表す。体の手を主役にするだけの絵にしない。
+3. 無地のかばんを使い比べる二人。一方のかばんの水をはじく生地に丸い水滴が残るのを拡大円で示し、顔は小さく。かばん全体の評価をする札なし。 数ある特徴のうち一つの長所を指していると分かる。採点の点や単なる点状模様ではない。
+4. 日暮れの教室の出口。荷物をしまった子が上着を着て、開いた扉の内側から外へ踏み出す寸前。別の子がちょうど声をかける。 帰ろうとしている直前である様子。すでに帰宅した場面や話の場所だけを描かない。
+5. 子が昨日の出来事を思い返し、頭上に思い出の小さな三場面を細い順路で並べる。真ん中の一場面だけが淡く消えて空白になり、本人は困った表情。 中の記憶が抜けたと分かる。物や人が空を飛ぶ絵に見せない。
+6. 同じ陶器の絵付けの技で三世代を左から右へ示す。年長の職人が手を添えて教え、次の職人が受け継ぎ、最後に新しい学び手が無地の器に同じ基本の模様を描く。 水の流れでなく技術の系統が続く。実在の工房・家系や既存の名工の模様を再現しない。
+7. 光が落ちる夕方の机でも、一人が好きな紙の模型を丁寧に何度も改善している。以前の試作品を奥に、本人の明るく集中した目を近くに。 好きなことに強く打ち込む気持ち。発熱や暖房、熱い物に依存しない。
+8. 無地の服の人の片手を正面から大きく。人さし指と中指だけを伸ばして離し、薬指と小指を折り、親指で軽く押さえる。手首と五本の関係が読める。 二本指のVが明瞭で、指を増減させない。実在人物や標章なし。
+9. 音楽の練習で子が目を閉じ、別の人が順に鳴らした高さの違う二つの短い音を聞き分ける。子が高い方と分かるよう、上の位置の無地の丸を自信を持って指す。 耳の形でなく音の高低を識別する力。歌の歌詞、実在曲、楽譜の再現なし。
+10. 溶かした鉄を扱う架空の金属工場を安全な距離から。容器の縁の内側にだけ赤橙に光る液面があり、離れたところに冷えて固まった濃灰色の鉄素材を並べる。人は離れた監視場所。 液体になった鉄と固体の鉄を対比。水や炎だけ、加熱温度・炉の操作・製造手順の描写なし。
+11. 無地の周回走路を俯瞰。走者が同じ白い横線から出発し、一周して同じ線に戻る方向を一本の閉じた矢印で示す。近くで係がストップウォッチを持つ。 一周にかかった時間に注目。競走の順位や全行程時間にしない。
+12. 真上から、形が混ざった無地のカードを一定の条件で仕分けた例。中央の淡い枠内に丸い印のカードだけ、枠の外には三角や四角のカード。 条件により一群として扱うこと。額縁や機械の外枠そのものを主役にしない。
+13. 同じ長さの日を表す三つのカレンダー枠を横一列。それぞれの下に同数の小さい包みを並べ、各日と各まとまりを一本ずつ淡い縦線で結ぶ。 一日ごとの同じ数量を表す。三日分を一かたまりにした総数と混同させない。数字・曜日名なし。
+14. 町の小さな人形劇を、舞台の正面と舞台裏の二面で示す。手前の観客からは完成した演技、後ろ側では無地の人形を持つ人と照明係が支えている。 表から見えない事情と、その事情が表の場面を支える関係。実在劇団・作品の人形なし。
+15. 無地の端末二台を机で並べ、紙の手紙を象徴する小さな封筒の形と、画面から画面への矢印を中心に。人は端末上でやりとりする。 紙を郵送する代わりに機器とデータで扱う方式。電子の粒子や具体のアプリの画面なし。
+16. 同じ架空の街路の少し前と今を二場面に。以前は徒歩や自転車の人がまばら、今は複数の通勤者が自転車を選び、自転車置き場も自然に増えている。 複数の人の行動の傾向が変わってきた社会的な流れ。川・海・風の矢印で表さない。
+",data/batches/fixed-20261231-normal-210/crop-evidence.json,AI生成イラスト
+125813,うらがわ,裏側,物事のうち、表からは見えない事情。,normal-fixed210-word-125813.png,町の小さな人形劇を、舞台の正面と舞台裏の二面で示す。手前の観客からは完成した演技、後ろ側では無地の人形を持つ人と照明係が支えている。,sheets/fixed-20261231-normal-210.png,14,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 音楽の練習室で小さな舞台に立ち始めた子を、先輩が少し奥から静かに見守る。舞台わきに一つの鉢のつぼみを小さく重ね、これからの成長の比喩にする。 中心はこれから伸びる若い人。花だけ、既存の作品や実在の演者なし。
+2. 同じ料理の盛り付けに見せず、紙の箱をまとめて整える作業。同じ一つの箱に、折る、合わせる、整えるという手間がかかり、横には作業済みと待機中の箱。 必要な労力と時間を具体物で表す。体の手を主役にするだけの絵にしない。
+3. 無地のかばんを使い比べる二人。一方のかばんの水をはじく生地に丸い水滴が残るのを拡大円で示し、顔は小さく。かばん全体の評価をする札なし。 数ある特徴のうち一つの長所を指していると分かる。採点の点や単なる点状模様ではない。
+4. 日暮れの教室の出口。荷物をしまった子が上着を着て、開いた扉の内側から外へ踏み出す寸前。別の子がちょうど声をかける。 帰ろうとしている直前である様子。すでに帰宅した場面や話の場所だけを描かない。
+5. 子が昨日の出来事を思い返し、頭上に思い出の小さな三場面を細い順路で並べる。真ん中の一場面だけが淡く消えて空白になり、本人は困った表情。 中の記憶が抜けたと分かる。物や人が空を飛ぶ絵に見せない。
+6. 同じ陶器の絵付けの技で三世代を左から右へ示す。年長の職人が手を添えて教え、次の職人が受け継ぎ、最後に新しい学び手が無地の器に同じ基本の模様を描く。 水の流れでなく技術の系統が続く。実在の工房・家系や既存の名工の模様を再現しない。
+7. 光が落ちる夕方の机でも、一人が好きな紙の模型を丁寧に何度も改善している。以前の試作品を奥に、本人の明るく集中した目を近くに。 好きなことに強く打ち込む気持ち。発熱や暖房、熱い物に依存しない。
+8. 無地の服の人の片手を正面から大きく。人さし指と中指だけを伸ばして離し、薬指と小指を折り、親指で軽く押さえる。手首と五本の関係が読める。 二本指のVが明瞭で、指を増減させない。実在人物や標章なし。
+9. 音楽の練習で子が目を閉じ、別の人が順に鳴らした高さの違う二つの短い音を聞き分ける。子が高い方と分かるよう、上の位置の無地の丸を自信を持って指す。 耳の形でなく音の高低を識別する力。歌の歌詞、実在曲、楽譜の再現なし。
+10. 溶かした鉄を扱う架空の金属工場を安全な距離から。容器の縁の内側にだけ赤橙に光る液面があり、離れたところに冷えて固まった濃灰色の鉄素材を並べる。人は離れた監視場所。 液体になった鉄と固体の鉄を対比。水や炎だけ、加熱温度・炉の操作・製造手順の描写なし。
+11. 無地の周回走路を俯瞰。走者が同じ白い横線から出発し、一周して同じ線に戻る方向を一本の閉じた矢印で示す。近くで係がストップウォッチを持つ。 一周にかかった時間に注目。競走の順位や全行程時間にしない。
+12. 真上から、形が混ざった無地のカードを一定の条件で仕分けた例。中央の淡い枠内に丸い印のカードだけ、枠の外には三角や四角のカード。 条件により一群として扱うこと。額縁や機械の外枠そのものを主役にしない。
+13. 同じ長さの日を表す三つのカレンダー枠を横一列。それぞれの下に同数の小さい包みを並べ、各日と各まとまりを一本ずつ淡い縦線で結ぶ。 一日ごとの同じ数量を表す。三日分を一かたまりにした総数と混同させない。数字・曜日名なし。
+14. 町の小さな人形劇を、舞台の正面と舞台裏の二面で示す。手前の観客からは完成した演技、後ろ側では無地の人形を持つ人と照明係が支えている。 表から見えない事情と、その事情が表の場面を支える関係。実在劇団・作品の人形なし。
+15. 無地の端末二台を机で並べ、紙の手紙を象徴する小さな封筒の形と、画面から画面への矢印を中心に。人は端末上でやりとりする。 紙を郵送する代わりに機器とデータで扱う方式。電子の粒子や具体のアプリの画面なし。
+16. 同じ架空の街路の少し前と今を二場面に。以前は徒歩や自転車の人がまばら、今は複数の通勤者が自転車を選び、自転車置き場も自然に増えている。 複数の人の行動の傾向が変わってきた社会的な流れ。川・海・風の矢印で表さない。
+",data/batches/fixed-20261231-normal-210/crop-evidence.json,AI生成イラスト
+125831,でんし,電子,機器やデータを使った方式を表す言い方。「電子メール」など。,normal-fixed210-word-125831.png,無地の端末二台を机で並べ、紙の手紙を象徴する小さな封筒の形と、画面から画面への矢印を中心に。人は端末上でやりとりする。,sheets/fixed-20261231-normal-210.png,15,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 音楽の練習室で小さな舞台に立ち始めた子を、先輩が少し奥から静かに見守る。舞台わきに一つの鉢のつぼみを小さく重ね、これからの成長の比喩にする。 中心はこれから伸びる若い人。花だけ、既存の作品や実在の演者なし。
+2. 同じ料理の盛り付けに見せず、紙の箱をまとめて整える作業。同じ一つの箱に、折る、合わせる、整えるという手間がかかり、横には作業済みと待機中の箱。 必要な労力と時間を具体物で表す。体の手を主役にするだけの絵にしない。
+3. 無地のかばんを使い比べる二人。一方のかばんの水をはじく生地に丸い水滴が残るのを拡大円で示し、顔は小さく。かばん全体の評価をする札なし。 数ある特徴のうち一つの長所を指していると分かる。採点の点や単なる点状模様ではない。
+4. 日暮れの教室の出口。荷物をしまった子が上着を着て、開いた扉の内側から外へ踏み出す寸前。別の子がちょうど声をかける。 帰ろうとしている直前である様子。すでに帰宅した場面や話の場所だけを描かない。
+5. 子が昨日の出来事を思い返し、頭上に思い出の小さな三場面を細い順路で並べる。真ん中の一場面だけが淡く消えて空白になり、本人は困った表情。 中の記憶が抜けたと分かる。物や人が空を飛ぶ絵に見せない。
+6. 同じ陶器の絵付けの技で三世代を左から右へ示す。年長の職人が手を添えて教え、次の職人が受け継ぎ、最後に新しい学び手が無地の器に同じ基本の模様を描く。 水の流れでなく技術の系統が続く。実在の工房・家系や既存の名工の模様を再現しない。
+7. 光が落ちる夕方の机でも、一人が好きな紙の模型を丁寧に何度も改善している。以前の試作品を奥に、本人の明るく集中した目を近くに。 好きなことに強く打ち込む気持ち。発熱や暖房、熱い物に依存しない。
+8. 無地の服の人の片手を正面から大きく。人さし指と中指だけを伸ばして離し、薬指と小指を折り、親指で軽く押さえる。手首と五本の関係が読める。 二本指のVが明瞭で、指を増減させない。実在人物や標章なし。
+9. 音楽の練習で子が目を閉じ、別の人が順に鳴らした高さの違う二つの短い音を聞き分ける。子が高い方と分かるよう、上の位置の無地の丸を自信を持って指す。 耳の形でなく音の高低を識別する力。歌の歌詞、実在曲、楽譜の再現なし。
+10. 溶かした鉄を扱う架空の金属工場を安全な距離から。容器の縁の内側にだけ赤橙に光る液面があり、離れたところに冷えて固まった濃灰色の鉄素材を並べる。人は離れた監視場所。 液体になった鉄と固体の鉄を対比。水や炎だけ、加熱温度・炉の操作・製造手順の描写なし。
+11. 無地の周回走路を俯瞰。走者が同じ白い横線から出発し、一周して同じ線に戻る方向を一本の閉じた矢印で示す。近くで係がストップウォッチを持つ。 一周にかかった時間に注目。競走の順位や全行程時間にしない。
+12. 真上から、形が混ざった無地のカードを一定の条件で仕分けた例。中央の淡い枠内に丸い印のカードだけ、枠の外には三角や四角のカード。 条件により一群として扱うこと。額縁や機械の外枠そのものを主役にしない。
+13. 同じ長さの日を表す三つのカレンダー枠を横一列。それぞれの下に同数の小さい包みを並べ、各日と各まとまりを一本ずつ淡い縦線で結ぶ。 一日ごとの同じ数量を表す。三日分を一かたまりにした総数と混同させない。数字・曜日名なし。
+14. 町の小さな人形劇を、舞台の正面と舞台裏の二面で示す。手前の観客からは完成した演技、後ろ側では無地の人形を持つ人と照明係が支えている。 表から見えない事情と、その事情が表の場面を支える関係。実在劇団・作品の人形なし。
+15. 無地の端末二台を机で並べ、紙の手紙を象徴する小さな封筒の形と、画面から画面への矢印を中心に。人は端末上でやりとりする。 紙を郵送する代わりに機器とデータで扱う方式。電子の粒子や具体のアプリの画面なし。
+16. 同じ架空の街路の少し前と今を二場面に。以前は徒歩や自転車の人がまばら、今は複数の通勤者が自転車を選び、自転車置き場も自然に増えている。 複数の人の行動の傾向が変わってきた社会的な流れ。川・海・風の矢印で表さない。
+",data/batches/fixed-20261231-normal-210/crop-evidence.json,AI生成イラスト
+125836,ちょうりゅう,潮流,社会や時代がある方向に動いていく流れ。,normal-fixed210-word-125836.png,同じ架空の街路の少し前と今を二場面に。以前は徒歩や自転車の人がまばら、今は複数の通勤者が自転車を選び、自転車置き場も自然に増えている。,sheets/fixed-20261231-normal-210.png,16,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 音楽の練習室で小さな舞台に立ち始めた子を、先輩が少し奥から静かに見守る。舞台わきに一つの鉢のつぼみを小さく重ね、これからの成長の比喩にする。 中心はこれから伸びる若い人。花だけ、既存の作品や実在の演者なし。
+2. 同じ料理の盛り付けに見せず、紙の箱をまとめて整える作業。同じ一つの箱に、折る、合わせる、整えるという手間がかかり、横には作業済みと待機中の箱。 必要な労力と時間を具体物で表す。体の手を主役にするだけの絵にしない。
+3. 無地のかばんを使い比べる二人。一方のかばんの水をはじく生地に丸い水滴が残るのを拡大円で示し、顔は小さく。かばん全体の評価をする札なし。 数ある特徴のうち一つの長所を指していると分かる。採点の点や単なる点状模様ではない。
+4. 日暮れの教室の出口。荷物をしまった子が上着を着て、開いた扉の内側から外へ踏み出す寸前。別の子がちょうど声をかける。 帰ろうとしている直前である様子。すでに帰宅した場面や話の場所だけを描かない。
+5. 子が昨日の出来事を思い返し、頭上に思い出の小さな三場面を細い順路で並べる。真ん中の一場面だけが淡く消えて空白になり、本人は困った表情。 中の記憶が抜けたと分かる。物や人が空を飛ぶ絵に見せない。
+6. 同じ陶器の絵付けの技で三世代を左から右へ示す。年長の職人が手を添えて教え、次の職人が受け継ぎ、最後に新しい学び手が無地の器に同じ基本の模様を描く。 水の流れでなく技術の系統が続く。実在の工房・家系や既存の名工の模様を再現しない。
+7. 光が落ちる夕方の机でも、一人が好きな紙の模型を丁寧に何度も改善している。以前の試作品を奥に、本人の明るく集中した目を近くに。 好きなことに強く打ち込む気持ち。発熱や暖房、熱い物に依存しない。
+8. 無地の服の人の片手を正面から大きく。人さし指と中指だけを伸ばして離し、薬指と小指を折り、親指で軽く押さえる。手首と五本の関係が読める。 二本指のVが明瞭で、指を増減させない。実在人物や標章なし。
+9. 音楽の練習で子が目を閉じ、別の人が順に鳴らした高さの違う二つの短い音を聞き分ける。子が高い方と分かるよう、上の位置の無地の丸を自信を持って指す。 耳の形でなく音の高低を識別する力。歌の歌詞、実在曲、楽譜の再現なし。
+10. 溶かした鉄を扱う架空の金属工場を安全な距離から。容器の縁の内側にだけ赤橙に光る液面があり、離れたところに冷えて固まった濃灰色の鉄素材を並べる。人は離れた監視場所。 液体になった鉄と固体の鉄を対比。水や炎だけ、加熱温度・炉の操作・製造手順の描写なし。
+11. 無地の周回走路を俯瞰。走者が同じ白い横線から出発し、一周して同じ線に戻る方向を一本の閉じた矢印で示す。近くで係がストップウォッチを持つ。 一周にかかった時間に注目。競走の順位や全行程時間にしない。
+12. 真上から、形が混ざった無地のカードを一定の条件で仕分けた例。中央の淡い枠内に丸い印のカードだけ、枠の外には三角や四角のカード。 条件により一群として扱うこと。額縁や機械の外枠そのものを主役にしない。
+13. 同じ長さの日を表す三つのカレンダー枠を横一列。それぞれの下に同数の小さい包みを並べ、各日と各まとまりを一本ずつ淡い縦線で結ぶ。 一日ごとの同じ数量を表す。三日分を一かたまりにした総数と混同させない。数字・曜日名なし。
+14. 町の小さな人形劇を、舞台の正面と舞台裏の二面で示す。手前の観客からは完成した演技、後ろ側では無地の人形を持つ人と照明係が支えている。 表から見えない事情と、その事情が表の場面を支える関係。実在劇団・作品の人形なし。
+15. 無地の端末二台を机で並べ、紙の手紙を象徴する小さな封筒の形と、画面から画面への矢印を中心に。人は端末上でやりとりする。 紙を郵送する代わりに機器とデータで扱う方式。電子の粒子や具体のアプリの画面なし。
+16. 同じ架空の街路の少し前と今を二場面に。以前は徒歩や自転車の人がまばら、今は複数の通勤者が自転車を選び、自転車置き場も自然に増えている。 複数の人の行動の傾向が変わってきた社会的な流れ。川・海・風の矢印で表さない。
+",data/batches/fixed-20261231-normal-210/crop-evidence.json,AI生成イラスト

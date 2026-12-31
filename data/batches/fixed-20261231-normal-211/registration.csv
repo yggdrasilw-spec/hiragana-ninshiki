@@ -1,0 +1,657 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+123749,うどんげ,優曇華,めったに出会えないような、きわめてめずらしいものごと。,normal-fixed211-word-123749.png,毎日同じ窓から空を見てきた子が、初めて夜の月明かりに淡い虹がかかるのを目にする。手前に、虹のない日が続いたことを示す小さな観察帳の無字の空の絵を二枚、主景に観察者と淡い虹の弧。月の光源そのものは画角の外。,sheets/fixed-20261231-normal-211.png,1,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 毎日同じ窓から空を見てきた子が、初めて夜の月明かりに淡い虹がかかるのを目にする。手前に、虹のない日が続いたことを示す小さな観察帳の無字の空の絵を二枚、主景に観察者と淡い虹の弧。月の光源そのものは画角の外。 長く見られなかったことと珍しい一度の経験が主題。実在の場所・花の固有品種と見せない。
+2. 植木鉢に育った一株を中央に、種、湿った土、水、日差しを別々の小さな絵で周囲に置き、いずれも中央に関わる細い線でつなぐ。ひとつだけで草が生まれる絵にしない。 何かが一つの原因だけでなく複数の条件から生じるという考え方の例。宗派固有の宗教画を模倣しない。
+3. 夕方の静かな家の玄関で、帰ってきた人が誰かのいたことをほのかに感じて振り向く。部屋そのものは空、温かそうな湯飲みとまだ動くカーテンだけを見せる。 見えない人の気配を場所から感じる場面。幽霊、実際に立っている人、恐怖演出なし。
+4. 架空の裁判所の法廷で審理する場面。中央に裁判官、両側は当事者席、係が無地の事件記録を順に示す。室内の構成を分かりやすく、人物を一般の服装で。 犯罪と刑罰を法廷で扱うこと。犯罪の方法・処罰の実演・固有裁判所の再現なし。
+5. 子どもたちの小さな展示づくり。手前の端に選ばれなかった二案を無字のスケッチで置き、中央と右奥には話し合いが終わって全員が選んだ一案だけが完成した模型。 紆余曲折の末に決まった最終結果が中心。複数の完成結果や作業中だけに見せない。
+6. 掲示した工作案をめぐる同年齢の会議。一人が案の紙を強い身ぶりで指し、大きな声を出して非難する。ほかの参加者は口を閉じて驚き、互いに距離がある。 ことばで強く責める場面。殴る・威嚇する道具・物理的な攻撃は描かない。
+7. 二つの色の工作班の間にいる一人。左の班に便利な道具がある時は左に合流し、右の班に道具が移った後は右へ移る同じ人を、同じ机を目印にして二つの時点で示す。 自分の都合によってつく側が変わる。動物、戦闘、真ん中で仲裁するだけの絵なし。
+8. 放課後の自由活動で、周囲ではそれぞれの小グループが支え合っているが、中央の成人だけは相談できる相手を見つけられず一人で作業の紙を持つ。施設や家庭の描写なし。 仲間を頼れない孤立の比喩。両親を亡くした子どもの場面と区別する。
+9. 透明なやかんの口から、少しずつ流れる水が透明な器へ入る瞬間のクローズアップ。細い水の筋と水面の小さな輪を中心に置き、小さな音を示す淡い線を器の縁だけに。 食べ物をかむ音ではなく液体を注ぐ音。激流、飛び散りすぎ、生成文字なし。
+10. 架空の世界の三つの国を説明する単純な模式図。無名の地面を三つの異なる色の領域だけに分け、各領域の中央に同程度の規模の町の記号を置く。 国の数がちょうど三つに見える。実在の国境、国旗、歴史上の三国の断定なし。
+11. 架空の絵本の計画を示す机。開始の迷子の小鳥、途中の足跡の発見、最後の巣への帰着を、同じ鳥を使った三枚の大きな絵カードにして順に置く。 話を進める筋立てが最初から最後まで分かる。機械の歯車や実在作品を写さない。
+12. 一月の始まりを表す無数字の年の暦。十二枚の細いタブから最初の一枚だけが大きく開き、前景の小さな玄関には松の飾りと祝いの器。 一年の初めの月の用法。暦の最初を描き、旧暦の特定日、生成数字、実在行事会場の再現なし。
+13. 苦手な読みものに向き合う児童が、以前は止まっていた箇所を、支えてくれる人と落ち着いて何度も読み直し、少しずつ進む様子。 困った事に負けず努力する意味。戦闘、病名、病気が努力だけで治るという表現なし。
+14. 雨の降る前に外へ出したままの工作カードと、後で雨にぬれて色がにじみ使えなくなった同じカードを二時点で表す。手前に見て困っている本人。 前の出来事が悪い結果を引き起こす関係。超自然の呪いや他人への攻撃なし。
+15. 読み物の説明を考える二人。無字の三枚の絵カードを、雨雲、降る雨、ぬれた地面の順でつなぎ、説明を聞いた子がうなずく。逆順の選択は描かない。 筋道が通った説明の例。立ち上がる動作や人物の身分で示さない。
+16. 小さな大会の開始が近い場面。準備がほぼ終わり、壁の無数字時計で現在の針と開始を示す小印の間に短い弧だけが残る。出場者は入口で待機する。 距離でなくある時刻までの時間が短いこと。終了直後や長い待ち時間に見せない。
+",data/batches/fixed-20261231-normal-211/crop-evidence.json,AI生成イラスト
+123764,えんぎ,縁起,どんなものごとも、原因や条件がかかわり合って生まれるとする仏教の考え方。,normal-fixed211-word-123764.png,植木鉢に育った一株を中央に、種、湿った土、水、日差しを別々の小さな絵で周囲に置き、いずれも中央に関わる細い線でつなぐ。ひとつだけで草が生まれる絵にしない。,sheets/fixed-20261231-normal-211.png,2,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 毎日同じ窓から空を見てきた子が、初めて夜の月明かりに淡い虹がかかるのを目にする。手前に、虹のない日が続いたことを示す小さな観察帳の無字の空の絵を二枚、主景に観察者と淡い虹の弧。月の光源そのものは画角の外。 長く見られなかったことと珍しい一度の経験が主題。実在の場所・花の固有品種と見せない。
+2. 植木鉢に育った一株を中央に、種、湿った土、水、日差しを別々の小さな絵で周囲に置き、いずれも中央に関わる細い線でつなぐ。ひとつだけで草が生まれる絵にしない。 何かが一つの原因だけでなく複数の条件から生じるという考え方の例。宗派固有の宗教画を模倣しない。
+3. 夕方の静かな家の玄関で、帰ってきた人が誰かのいたことをほのかに感じて振り向く。部屋そのものは空、温かそうな湯飲みとまだ動くカーテンだけを見せる。 見えない人の気配を場所から感じる場面。幽霊、実際に立っている人、恐怖演出なし。
+4. 架空の裁判所の法廷で審理する場面。中央に裁判官、両側は当事者席、係が無地の事件記録を順に示す。室内の構成を分かりやすく、人物を一般の服装で。 犯罪と刑罰を法廷で扱うこと。犯罪の方法・処罰の実演・固有裁判所の再現なし。
+5. 子どもたちの小さな展示づくり。手前の端に選ばれなかった二案を無字のスケッチで置き、中央と右奥には話し合いが終わって全員が選んだ一案だけが完成した模型。 紆余曲折の末に決まった最終結果が中心。複数の完成結果や作業中だけに見せない。
+6. 掲示した工作案をめぐる同年齢の会議。一人が案の紙を強い身ぶりで指し、大きな声を出して非難する。ほかの参加者は口を閉じて驚き、互いに距離がある。 ことばで強く責める場面。殴る・威嚇する道具・物理的な攻撃は描かない。
+7. 二つの色の工作班の間にいる一人。左の班に便利な道具がある時は左に合流し、右の班に道具が移った後は右へ移る同じ人を、同じ机を目印にして二つの時点で示す。 自分の都合によってつく側が変わる。動物、戦闘、真ん中で仲裁するだけの絵なし。
+8. 放課後の自由活動で、周囲ではそれぞれの小グループが支え合っているが、中央の成人だけは相談できる相手を見つけられず一人で作業の紙を持つ。施設や家庭の描写なし。 仲間を頼れない孤立の比喩。両親を亡くした子どもの場面と区別する。
+9. 透明なやかんの口から、少しずつ流れる水が透明な器へ入る瞬間のクローズアップ。細い水の筋と水面の小さな輪を中心に置き、小さな音を示す淡い線を器の縁だけに。 食べ物をかむ音ではなく液体を注ぐ音。激流、飛び散りすぎ、生成文字なし。
+10. 架空の世界の三つの国を説明する単純な模式図。無名の地面を三つの異なる色の領域だけに分け、各領域の中央に同程度の規模の町の記号を置く。 国の数がちょうど三つに見える。実在の国境、国旗、歴史上の三国の断定なし。
+11. 架空の絵本の計画を示す机。開始の迷子の小鳥、途中の足跡の発見、最後の巣への帰着を、同じ鳥を使った三枚の大きな絵カードにして順に置く。 話を進める筋立てが最初から最後まで分かる。機械の歯車や実在作品を写さない。
+12. 一月の始まりを表す無数字の年の暦。十二枚の細いタブから最初の一枚だけが大きく開き、前景の小さな玄関には松の飾りと祝いの器。 一年の初めの月の用法。暦の最初を描き、旧暦の特定日、生成数字、実在行事会場の再現なし。
+13. 苦手な読みものに向き合う児童が、以前は止まっていた箇所を、支えてくれる人と落ち着いて何度も読み直し、少しずつ進む様子。 困った事に負けず努力する意味。戦闘、病名、病気が努力だけで治るという表現なし。
+14. 雨の降る前に外へ出したままの工作カードと、後で雨にぬれて色がにじみ使えなくなった同じカードを二時点で表す。手前に見て困っている本人。 前の出来事が悪い結果を引き起こす関係。超自然の呪いや他人への攻撃なし。
+15. 読み物の説明を考える二人。無字の三枚の絵カードを、雨雲、降る雨、ぬれた地面の順でつなぎ、説明を聞いた子がうなずく。逆順の選択は描かない。 筋道が通った説明の例。立ち上がる動作や人物の身分で示さない。
+16. 小さな大会の開始が近い場面。準備がほぼ終わり、壁の無数字時計で現在の針と開始を示す小印の間に短い弧だけが残る。出場者は入口で待機する。 距離でなくある時刻までの時間が短いこと。終了直後や長い待ち時間に見せない。
+",data/batches/fixed-20261231-normal-211/crop-evidence.json,AI生成イラスト
+123850,き,気,ものや場所からなんとなく感じ取れる様子。「人の気がする」など。,normal-fixed211-word-123850.png,夕方の静かな家の玄関で、帰ってきた人が誰かのいたことをほのかに感じて振り向く。部屋そのものは空、温かそうな湯飲みとまだ動くカーテンだけを見せる。,sheets/fixed-20261231-normal-211.png,3,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 毎日同じ窓から空を見てきた子が、初めて夜の月明かりに淡い虹がかかるのを目にする。手前に、虹のない日が続いたことを示す小さな観察帳の無字の空の絵を二枚、主景に観察者と淡い虹の弧。月の光源そのものは画角の外。 長く見られなかったことと珍しい一度の経験が主題。実在の場所・花の固有品種と見せない。
+2. 植木鉢に育った一株を中央に、種、湿った土、水、日差しを別々の小さな絵で周囲に置き、いずれも中央に関わる細い線でつなぐ。ひとつだけで草が生まれる絵にしない。 何かが一つの原因だけでなく複数の条件から生じるという考え方の例。宗派固有の宗教画を模倣しない。
+3. 夕方の静かな家の玄関で、帰ってきた人が誰かのいたことをほのかに感じて振り向く。部屋そのものは空、温かそうな湯飲みとまだ動くカーテンだけを見せる。 見えない人の気配を場所から感じる場面。幽霊、実際に立っている人、恐怖演出なし。
+4. 架空の裁判所の法廷で審理する場面。中央に裁判官、両側は当事者席、係が無地の事件記録を順に示す。室内の構成を分かりやすく、人物を一般の服装で。 犯罪と刑罰を法廷で扱うこと。犯罪の方法・処罰の実演・固有裁判所の再現なし。
+5. 子どもたちの小さな展示づくり。手前の端に選ばれなかった二案を無字のスケッチで置き、中央と右奥には話し合いが終わって全員が選んだ一案だけが完成した模型。 紆余曲折の末に決まった最終結果が中心。複数の完成結果や作業中だけに見せない。
+6. 掲示した工作案をめぐる同年齢の会議。一人が案の紙を強い身ぶりで指し、大きな声を出して非難する。ほかの参加者は口を閉じて驚き、互いに距離がある。 ことばで強く責める場面。殴る・威嚇する道具・物理的な攻撃は描かない。
+7. 二つの色の工作班の間にいる一人。左の班に便利な道具がある時は左に合流し、右の班に道具が移った後は右へ移る同じ人を、同じ机を目印にして二つの時点で示す。 自分の都合によってつく側が変わる。動物、戦闘、真ん中で仲裁するだけの絵なし。
+8. 放課後の自由活動で、周囲ではそれぞれの小グループが支え合っているが、中央の成人だけは相談できる相手を見つけられず一人で作業の紙を持つ。施設や家庭の描写なし。 仲間を頼れない孤立の比喩。両親を亡くした子どもの場面と区別する。
+9. 透明なやかんの口から、少しずつ流れる水が透明な器へ入る瞬間のクローズアップ。細い水の筋と水面の小さな輪を中心に置き、小さな音を示す淡い線を器の縁だけに。 食べ物をかむ音ではなく液体を注ぐ音。激流、飛び散りすぎ、生成文字なし。
+10. 架空の世界の三つの国を説明する単純な模式図。無名の地面を三つの異なる色の領域だけに分け、各領域の中央に同程度の規模の町の記号を置く。 国の数がちょうど三つに見える。実在の国境、国旗、歴史上の三国の断定なし。
+11. 架空の絵本の計画を示す机。開始の迷子の小鳥、途中の足跡の発見、最後の巣への帰着を、同じ鳥を使った三枚の大きな絵カードにして順に置く。 話を進める筋立てが最初から最後まで分かる。機械の歯車や実在作品を写さない。
+12. 一月の始まりを表す無数字の年の暦。十二枚の細いタブから最初の一枚だけが大きく開き、前景の小さな玄関には松の飾りと祝いの器。 一年の初めの月の用法。暦の最初を描き、旧暦の特定日、生成数字、実在行事会場の再現なし。
+13. 苦手な読みものに向き合う児童が、以前は止まっていた箇所を、支えてくれる人と落ち着いて何度も読み直し、少しずつ進む様子。 困った事に負けず努力する意味。戦闘、病名、病気が努力だけで治るという表現なし。
+14. 雨の降る前に外へ出したままの工作カードと、後で雨にぬれて色がにじみ使えなくなった同じカードを二時点で表す。手前に見て困っている本人。 前の出来事が悪い結果を引き起こす関係。超自然の呪いや他人への攻撃なし。
+15. 読み物の説明を考える二人。無字の三枚の絵カードを、雨雲、降る雨、ぬれた地面の順でつなぎ、説明を聞いた子がうなずく。逆順の選択は描かない。 筋道が通った説明の例。立ち上がる動作や人物の身分で示さない。
+16. 小さな大会の開始が近い場面。準備がほぼ終わり、壁の無数字時計で現在の針と開始を示す小印の間に短い弧だけが残る。出場者は入口で待機する。 距離でなくある時刻までの時間が短いこと。終了直後や長い待ち時間に見せない。
+",data/batches/fixed-20261231-normal-211/crop-evidence.json,AI生成イラスト
+123921,けいじ,刑事,犯罪と刑罰にかかわること。「刑事事件」の刑事。,normal-fixed211-word-123921.png,架空の裁判所の法廷で審理する場面。中央に裁判官、両側は当事者席、係が無地の事件記録を順に示す。室内の構成を分かりやすく、人物を一般の服装で。,sheets/fixed-20261231-normal-211.png,4,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 毎日同じ窓から空を見てきた子が、初めて夜の月明かりに淡い虹がかかるのを目にする。手前に、虹のない日が続いたことを示す小さな観察帳の無字の空の絵を二枚、主景に観察者と淡い虹の弧。月の光源そのものは画角の外。 長く見られなかったことと珍しい一度の経験が主題。実在の場所・花の固有品種と見せない。
+2. 植木鉢に育った一株を中央に、種、湿った土、水、日差しを別々の小さな絵で周囲に置き、いずれも中央に関わる細い線でつなぐ。ひとつだけで草が生まれる絵にしない。 何かが一つの原因だけでなく複数の条件から生じるという考え方の例。宗派固有の宗教画を模倣しない。
+3. 夕方の静かな家の玄関で、帰ってきた人が誰かのいたことをほのかに感じて振り向く。部屋そのものは空、温かそうな湯飲みとまだ動くカーテンだけを見せる。 見えない人の気配を場所から感じる場面。幽霊、実際に立っている人、恐怖演出なし。
+4. 架空の裁判所の法廷で審理する場面。中央に裁判官、両側は当事者席、係が無地の事件記録を順に示す。室内の構成を分かりやすく、人物を一般の服装で。 犯罪と刑罰を法廷で扱うこと。犯罪の方法・処罰の実演・固有裁判所の再現なし。
+5. 子どもたちの小さな展示づくり。手前の端に選ばれなかった二案を無字のスケッチで置き、中央と右奥には話し合いが終わって全員が選んだ一案だけが完成した模型。 紆余曲折の末に決まった最終結果が中心。複数の完成結果や作業中だけに見せない。
+6. 掲示した工作案をめぐる同年齢の会議。一人が案の紙を強い身ぶりで指し、大きな声を出して非難する。ほかの参加者は口を閉じて驚き、互いに距離がある。 ことばで強く責める場面。殴る・威嚇する道具・物理的な攻撃は描かない。
+7. 二つの色の工作班の間にいる一人。左の班に便利な道具がある時は左に合流し、右の班に道具が移った後は右へ移る同じ人を、同じ机を目印にして二つの時点で示す。 自分の都合によってつく側が変わる。動物、戦闘、真ん中で仲裁するだけの絵なし。
+8. 放課後の自由活動で、周囲ではそれぞれの小グループが支え合っているが、中央の成人だけは相談できる相手を見つけられず一人で作業の紙を持つ。施設や家庭の描写なし。 仲間を頼れない孤立の比喩。両親を亡くした子どもの場面と区別する。
+9. 透明なやかんの口から、少しずつ流れる水が透明な器へ入る瞬間のクローズアップ。細い水の筋と水面の小さな輪を中心に置き、小さな音を示す淡い線を器の縁だけに。 食べ物をかむ音ではなく液体を注ぐ音。激流、飛び散りすぎ、生成文字なし。
+10. 架空の世界の三つの国を説明する単純な模式図。無名の地面を三つの異なる色の領域だけに分け、各領域の中央に同程度の規模の町の記号を置く。 国の数がちょうど三つに見える。実在の国境、国旗、歴史上の三国の断定なし。
+11. 架空の絵本の計画を示す机。開始の迷子の小鳥、途中の足跡の発見、最後の巣への帰着を、同じ鳥を使った三枚の大きな絵カードにして順に置く。 話を進める筋立てが最初から最後まで分かる。機械の歯車や実在作品を写さない。
+12. 一月の始まりを表す無数字の年の暦。十二枚の細いタブから最初の一枚だけが大きく開き、前景の小さな玄関には松の飾りと祝いの器。 一年の初めの月の用法。暦の最初を描き、旧暦の特定日、生成数字、実在行事会場の再現なし。
+13. 苦手な読みものに向き合う児童が、以前は止まっていた箇所を、支えてくれる人と落ち着いて何度も読み直し、少しずつ進む様子。 困った事に負けず努力する意味。戦闘、病名、病気が努力だけで治るという表現なし。
+14. 雨の降る前に外へ出したままの工作カードと、後で雨にぬれて色がにじみ使えなくなった同じカードを二時点で表す。手前に見て困っている本人。 前の出来事が悪い結果を引き起こす関係。超自然の呪いや他人への攻撃なし。
+15. 読み物の説明を考える二人。無字の三枚の絵カードを、雨雲、降る雨、ぬれた地面の順でつなぎ、説明を聞いた子がうなずく。逆順の選択は描かない。 筋道が通った説明の例。立ち上がる動作や人物の身分で示さない。
+16. 小さな大会の開始が近い場面。準備がほぼ終わり、壁の無数字時計で現在の針と開始を示す小印の間に短い弧だけが残る。出場者は入口で待機する。 距離でなくある時刻までの時間が短いこと。終了直後や長い待ち時間に見せない。
+",data/batches/fixed-20261231-normal-211/crop-evidence.json,AI生成イラスト
+123931,けっく,結句,いろいろあった末に、最後はどうなったかを示す言葉。「結局」に近い。,normal-fixed211-word-123931.png,子どもたちの小さな展示づくり。手前の端に選ばれなかった二案を無字のスケッチで置き、中央と右奥には話し合いが終わって全員が選んだ一案だけが完成した模型。,sheets/fixed-20261231-normal-211.png,5,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 毎日同じ窓から空を見てきた子が、初めて夜の月明かりに淡い虹がかかるのを目にする。手前に、虹のない日が続いたことを示す小さな観察帳の無字の空の絵を二枚、主景に観察者と淡い虹の弧。月の光源そのものは画角の外。 長く見られなかったことと珍しい一度の経験が主題。実在の場所・花の固有品種と見せない。
+2. 植木鉢に育った一株を中央に、種、湿った土、水、日差しを別々の小さな絵で周囲に置き、いずれも中央に関わる細い線でつなぐ。ひとつだけで草が生まれる絵にしない。 何かが一つの原因だけでなく複数の条件から生じるという考え方の例。宗派固有の宗教画を模倣しない。
+3. 夕方の静かな家の玄関で、帰ってきた人が誰かのいたことをほのかに感じて振り向く。部屋そのものは空、温かそうな湯飲みとまだ動くカーテンだけを見せる。 見えない人の気配を場所から感じる場面。幽霊、実際に立っている人、恐怖演出なし。
+4. 架空の裁判所の法廷で審理する場面。中央に裁判官、両側は当事者席、係が無地の事件記録を順に示す。室内の構成を分かりやすく、人物を一般の服装で。 犯罪と刑罰を法廷で扱うこと。犯罪の方法・処罰の実演・固有裁判所の再現なし。
+5. 子どもたちの小さな展示づくり。手前の端に選ばれなかった二案を無字のスケッチで置き、中央と右奥には話し合いが終わって全員が選んだ一案だけが完成した模型。 紆余曲折の末に決まった最終結果が中心。複数の完成結果や作業中だけに見せない。
+6. 掲示した工作案をめぐる同年齢の会議。一人が案の紙を強い身ぶりで指し、大きな声を出して非難する。ほかの参加者は口を閉じて驚き、互いに距離がある。 ことばで強く責める場面。殴る・威嚇する道具・物理的な攻撃は描かない。
+7. 二つの色の工作班の間にいる一人。左の班に便利な道具がある時は左に合流し、右の班に道具が移った後は右へ移る同じ人を、同じ机を目印にして二つの時点で示す。 自分の都合によってつく側が変わる。動物、戦闘、真ん中で仲裁するだけの絵なし。
+8. 放課後の自由活動で、周囲ではそれぞれの小グループが支え合っているが、中央の成人だけは相談できる相手を見つけられず一人で作業の紙を持つ。施設や家庭の描写なし。 仲間を頼れない孤立の比喩。両親を亡くした子どもの場面と区別する。
+9. 透明なやかんの口から、少しずつ流れる水が透明な器へ入る瞬間のクローズアップ。細い水の筋と水面の小さな輪を中心に置き、小さな音を示す淡い線を器の縁だけに。 食べ物をかむ音ではなく液体を注ぐ音。激流、飛び散りすぎ、生成文字なし。
+10. 架空の世界の三つの国を説明する単純な模式図。無名の地面を三つの異なる色の領域だけに分け、各領域の中央に同程度の規模の町の記号を置く。 国の数がちょうど三つに見える。実在の国境、国旗、歴史上の三国の断定なし。
+11. 架空の絵本の計画を示す机。開始の迷子の小鳥、途中の足跡の発見、最後の巣への帰着を、同じ鳥を使った三枚の大きな絵カードにして順に置く。 話を進める筋立てが最初から最後まで分かる。機械の歯車や実在作品を写さない。
+12. 一月の始まりを表す無数字の年の暦。十二枚の細いタブから最初の一枚だけが大きく開き、前景の小さな玄関には松の飾りと祝いの器。 一年の初めの月の用法。暦の最初を描き、旧暦の特定日、生成数字、実在行事会場の再現なし。
+13. 苦手な読みものに向き合う児童が、以前は止まっていた箇所を、支えてくれる人と落ち着いて何度も読み直し、少しずつ進む様子。 困った事に負けず努力する意味。戦闘、病名、病気が努力だけで治るという表現なし。
+14. 雨の降る前に外へ出したままの工作カードと、後で雨にぬれて色がにじみ使えなくなった同じカードを二時点で表す。手前に見て困っている本人。 前の出来事が悪い結果を引き起こす関係。超自然の呪いや他人への攻撃なし。
+15. 読み物の説明を考える二人。無字の三枚の絵カードを、雨雲、降る雨、ぬれた地面の順でつなぎ、説明を聞いた子がうなずく。逆順の選択は描かない。 筋道が通った説明の例。立ち上がる動作や人物の身分で示さない。
+16. 小さな大会の開始が近い場面。準備がほぼ終わり、壁の無数字時計で現在の針と開始を示す小印の間に短い弧だけが残る。出場者は入口で待機する。 距離でなくある時刻までの時間が短いこと。終了直後や長い待ち時間に見せない。
+",data/batches/fixed-20261231-normal-211/crop-evidence.json,AI生成イラスト
+123993,こうげき,攻撃,人や意見に向けて、強く非難すること。,normal-fixed211-word-123993.png,掲示した工作案をめぐる同年齢の会議。一人が案の紙を強い身ぶりで指し、大きな声を出して非難する。ほかの参加者は口を閉じて驚き、互いに距離がある。,sheets/fixed-20261231-normal-211.png,6,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 毎日同じ窓から空を見てきた子が、初めて夜の月明かりに淡い虹がかかるのを目にする。手前に、虹のない日が続いたことを示す小さな観察帳の無字の空の絵を二枚、主景に観察者と淡い虹の弧。月の光源そのものは画角の外。 長く見られなかったことと珍しい一度の経験が主題。実在の場所・花の固有品種と見せない。
+2. 植木鉢に育った一株を中央に、種、湿った土、水、日差しを別々の小さな絵で周囲に置き、いずれも中央に関わる細い線でつなぐ。ひとつだけで草が生まれる絵にしない。 何かが一つの原因だけでなく複数の条件から生じるという考え方の例。宗派固有の宗教画を模倣しない。
+3. 夕方の静かな家の玄関で、帰ってきた人が誰かのいたことをほのかに感じて振り向く。部屋そのものは空、温かそうな湯飲みとまだ動くカーテンだけを見せる。 見えない人の気配を場所から感じる場面。幽霊、実際に立っている人、恐怖演出なし。
+4. 架空の裁判所の法廷で審理する場面。中央に裁判官、両側は当事者席、係が無地の事件記録を順に示す。室内の構成を分かりやすく、人物を一般の服装で。 犯罪と刑罰を法廷で扱うこと。犯罪の方法・処罰の実演・固有裁判所の再現なし。
+5. 子どもたちの小さな展示づくり。手前の端に選ばれなかった二案を無字のスケッチで置き、中央と右奥には話し合いが終わって全員が選んだ一案だけが完成した模型。 紆余曲折の末に決まった最終結果が中心。複数の完成結果や作業中だけに見せない。
+6. 掲示した工作案をめぐる同年齢の会議。一人が案の紙を強い身ぶりで指し、大きな声を出して非難する。ほかの参加者は口を閉じて驚き、互いに距離がある。 ことばで強く責める場面。殴る・威嚇する道具・物理的な攻撃は描かない。
+7. 二つの色の工作班の間にいる一人。左の班に便利な道具がある時は左に合流し、右の班に道具が移った後は右へ移る同じ人を、同じ机を目印にして二つの時点で示す。 自分の都合によってつく側が変わる。動物、戦闘、真ん中で仲裁するだけの絵なし。
+8. 放課後の自由活動で、周囲ではそれぞれの小グループが支え合っているが、中央の成人だけは相談できる相手を見つけられず一人で作業の紙を持つ。施設や家庭の描写なし。 仲間を頼れない孤立の比喩。両親を亡くした子どもの場面と区別する。
+9. 透明なやかんの口から、少しずつ流れる水が透明な器へ入る瞬間のクローズアップ。細い水の筋と水面の小さな輪を中心に置き、小さな音を示す淡い線を器の縁だけに。 食べ物をかむ音ではなく液体を注ぐ音。激流、飛び散りすぎ、生成文字なし。
+10. 架空の世界の三つの国を説明する単純な模式図。無名の地面を三つの異なる色の領域だけに分け、各領域の中央に同程度の規模の町の記号を置く。 国の数がちょうど三つに見える。実在の国境、国旗、歴史上の三国の断定なし。
+11. 架空の絵本の計画を示す机。開始の迷子の小鳥、途中の足跡の発見、最後の巣への帰着を、同じ鳥を使った三枚の大きな絵カードにして順に置く。 話を進める筋立てが最初から最後まで分かる。機械の歯車や実在作品を写さない。
+12. 一月の始まりを表す無数字の年の暦。十二枚の細いタブから最初の一枚だけが大きく開き、前景の小さな玄関には松の飾りと祝いの器。 一年の初めの月の用法。暦の最初を描き、旧暦の特定日、生成数字、実在行事会場の再現なし。
+13. 苦手な読みものに向き合う児童が、以前は止まっていた箇所を、支えてくれる人と落ち着いて何度も読み直し、少しずつ進む様子。 困った事に負けず努力する意味。戦闘、病名、病気が努力だけで治るという表現なし。
+14. 雨の降る前に外へ出したままの工作カードと、後で雨にぬれて色がにじみ使えなくなった同じカードを二時点で表す。手前に見て困っている本人。 前の出来事が悪い結果を引き起こす関係。超自然の呪いや他人への攻撃なし。
+15. 読み物の説明を考える二人。無字の三枚の絵カードを、雨雲、降る雨、ぬれた地面の順でつなぎ、説明を聞いた子がうなずく。逆順の選択は描かない。 筋道が通った説明の例。立ち上がる動作や人物の身分で示さない。
+16. 小さな大会の開始が近い場面。準備がほぼ終わり、壁の無数字時計で現在の針と開始を示す小印の間に短い弧だけが残る。出場者は入口で待機する。 距離でなくある時刻までの時間が短いこと。終了直後や長い待ち時間に見せない。
+",data/batches/fixed-20261231-normal-211/crop-evidence.json,AI生成イラスト
+124016,こうもり,蝙蝠,都合によって、どちらにつくかを変える人をたとえていう言い方。,normal-fixed211-word-124016.png,二つの色の工作班の間にいる一人。左の班に便利な道具がある時は左に合流し、右の班に道具が移った後は右へ移る同じ人を、同じ机を目印にして二つの時点で示す。,sheets/fixed-20261231-normal-211.png,7,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 毎日同じ窓から空を見てきた子が、初めて夜の月明かりに淡い虹がかかるのを目にする。手前に、虹のない日が続いたことを示す小さな観察帳の無字の空の絵を二枚、主景に観察者と淡い虹の弧。月の光源そのものは画角の外。 長く見られなかったことと珍しい一度の経験が主題。実在の場所・花の固有品種と見せない。
+2. 植木鉢に育った一株を中央に、種、湿った土、水、日差しを別々の小さな絵で周囲に置き、いずれも中央に関わる細い線でつなぐ。ひとつだけで草が生まれる絵にしない。 何かが一つの原因だけでなく複数の条件から生じるという考え方の例。宗派固有の宗教画を模倣しない。
+3. 夕方の静かな家の玄関で、帰ってきた人が誰かのいたことをほのかに感じて振り向く。部屋そのものは空、温かそうな湯飲みとまだ動くカーテンだけを見せる。 見えない人の気配を場所から感じる場面。幽霊、実際に立っている人、恐怖演出なし。
+4. 架空の裁判所の法廷で審理する場面。中央に裁判官、両側は当事者席、係が無地の事件記録を順に示す。室内の構成を分かりやすく、人物を一般の服装で。 犯罪と刑罰を法廷で扱うこと。犯罪の方法・処罰の実演・固有裁判所の再現なし。
+5. 子どもたちの小さな展示づくり。手前の端に選ばれなかった二案を無字のスケッチで置き、中央と右奥には話し合いが終わって全員が選んだ一案だけが完成した模型。 紆余曲折の末に決まった最終結果が中心。複数の完成結果や作業中だけに見せない。
+6. 掲示した工作案をめぐる同年齢の会議。一人が案の紙を強い身ぶりで指し、大きな声を出して非難する。ほかの参加者は口を閉じて驚き、互いに距離がある。 ことばで強く責める場面。殴る・威嚇する道具・物理的な攻撃は描かない。
+7. 二つの色の工作班の間にいる一人。左の班に便利な道具がある時は左に合流し、右の班に道具が移った後は右へ移る同じ人を、同じ机を目印にして二つの時点で示す。 自分の都合によってつく側が変わる。動物、戦闘、真ん中で仲裁するだけの絵なし。
+8. 放課後の自由活動で、周囲ではそれぞれの小グループが支え合っているが、中央の成人だけは相談できる相手を見つけられず一人で作業の紙を持つ。施設や家庭の描写なし。 仲間を頼れない孤立の比喩。両親を亡くした子どもの場面と区別する。
+9. 透明なやかんの口から、少しずつ流れる水が透明な器へ入る瞬間のクローズアップ。細い水の筋と水面の小さな輪を中心に置き、小さな音を示す淡い線を器の縁だけに。 食べ物をかむ音ではなく液体を注ぐ音。激流、飛び散りすぎ、生成文字なし。
+10. 架空の世界の三つの国を説明する単純な模式図。無名の地面を三つの異なる色の領域だけに分け、各領域の中央に同程度の規模の町の記号を置く。 国の数がちょうど三つに見える。実在の国境、国旗、歴史上の三国の断定なし。
+11. 架空の絵本の計画を示す机。開始の迷子の小鳥、途中の足跡の発見、最後の巣への帰着を、同じ鳥を使った三枚の大きな絵カードにして順に置く。 話を進める筋立てが最初から最後まで分かる。機械の歯車や実在作品を写さない。
+12. 一月の始まりを表す無数字の年の暦。十二枚の細いタブから最初の一枚だけが大きく開き、前景の小さな玄関には松の飾りと祝いの器。 一年の初めの月の用法。暦の最初を描き、旧暦の特定日、生成数字、実在行事会場の再現なし。
+13. 苦手な読みものに向き合う児童が、以前は止まっていた箇所を、支えてくれる人と落ち着いて何度も読み直し、少しずつ進む様子。 困った事に負けず努力する意味。戦闘、病名、病気が努力だけで治るという表現なし。
+14. 雨の降る前に外へ出したままの工作カードと、後で雨にぬれて色がにじみ使えなくなった同じカードを二時点で表す。手前に見て困っている本人。 前の出来事が悪い結果を引き起こす関係。超自然の呪いや他人への攻撃なし。
+15. 読み物の説明を考える二人。無字の三枚の絵カードを、雨雲、降る雨、ぬれた地面の順でつなぎ、説明を聞いた子がうなずく。逆順の選択は描かない。 筋道が通った説明の例。立ち上がる動作や人物の身分で示さない。
+16. 小さな大会の開始が近い場面。準備がほぼ終わり、壁の無数字時計で現在の針と開始を示す小印の間に短い弧だけが残る。出場者は入口で待機する。 距離でなくある時刻までの時間が短いこと。終了直後や長い待ち時間に見せない。
+",data/batches/fixed-20261231-normal-211/crop-evidence.json,AI生成イラスト
+124053,こじ,孤児,頼れる友人や仲間がおらず、孤立した人をたとえる言葉。,normal-fixed211-word-124053.png,放課後の自由活動で、周囲ではそれぞれの小グループが支え合っているが、中央の成人だけは相談できる相手を見つけられず一人で作業の紙を持つ。施設や家庭の描写なし。,sheets/fixed-20261231-normal-211.png,8,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 毎日同じ窓から空を見てきた子が、初めて夜の月明かりに淡い虹がかかるのを目にする。手前に、虹のない日が続いたことを示す小さな観察帳の無字の空の絵を二枚、主景に観察者と淡い虹の弧。月の光源そのものは画角の外。 長く見られなかったことと珍しい一度の経験が主題。実在の場所・花の固有品種と見せない。
+2. 植木鉢に育った一株を中央に、種、湿った土、水、日差しを別々の小さな絵で周囲に置き、いずれも中央に関わる細い線でつなぐ。ひとつだけで草が生まれる絵にしない。 何かが一つの原因だけでなく複数の条件から生じるという考え方の例。宗派固有の宗教画を模倣しない。
+3. 夕方の静かな家の玄関で、帰ってきた人が誰かのいたことをほのかに感じて振り向く。部屋そのものは空、温かそうな湯飲みとまだ動くカーテンだけを見せる。 見えない人の気配を場所から感じる場面。幽霊、実際に立っている人、恐怖演出なし。
+4. 架空の裁判所の法廷で審理する場面。中央に裁判官、両側は当事者席、係が無地の事件記録を順に示す。室内の構成を分かりやすく、人物を一般の服装で。 犯罪と刑罰を法廷で扱うこと。犯罪の方法・処罰の実演・固有裁判所の再現なし。
+5. 子どもたちの小さな展示づくり。手前の端に選ばれなかった二案を無字のスケッチで置き、中央と右奥には話し合いが終わって全員が選んだ一案だけが完成した模型。 紆余曲折の末に決まった最終結果が中心。複数の完成結果や作業中だけに見せない。
+6. 掲示した工作案をめぐる同年齢の会議。一人が案の紙を強い身ぶりで指し、大きな声を出して非難する。ほかの参加者は口を閉じて驚き、互いに距離がある。 ことばで強く責める場面。殴る・威嚇する道具・物理的な攻撃は描かない。
+7. 二つの色の工作班の間にいる一人。左の班に便利な道具がある時は左に合流し、右の班に道具が移った後は右へ移る同じ人を、同じ机を目印にして二つの時点で示す。 自分の都合によってつく側が変わる。動物、戦闘、真ん中で仲裁するだけの絵なし。
+8. 放課後の自由活動で、周囲ではそれぞれの小グループが支え合っているが、中央の成人だけは相談できる相手を見つけられず一人で作業の紙を持つ。施設や家庭の描写なし。 仲間を頼れない孤立の比喩。両親を亡くした子どもの場面と区別する。
+9. 透明なやかんの口から、少しずつ流れる水が透明な器へ入る瞬間のクローズアップ。細い水の筋と水面の小さな輪を中心に置き、小さな音を示す淡い線を器の縁だけに。 食べ物をかむ音ではなく液体を注ぐ音。激流、飛び散りすぎ、生成文字なし。
+10. 架空の世界の三つの国を説明する単純な模式図。無名の地面を三つの異なる色の領域だけに分け、各領域の中央に同程度の規模の町の記号を置く。 国の数がちょうど三つに見える。実在の国境、国旗、歴史上の三国の断定なし。
+11. 架空の絵本の計画を示す机。開始の迷子の小鳥、途中の足跡の発見、最後の巣への帰着を、同じ鳥を使った三枚の大きな絵カードにして順に置く。 話を進める筋立てが最初から最後まで分かる。機械の歯車や実在作品を写さない。
+12. 一月の始まりを表す無数字の年の暦。十二枚の細いタブから最初の一枚だけが大きく開き、前景の小さな玄関には松の飾りと祝いの器。 一年の初めの月の用法。暦の最初を描き、旧暦の特定日、生成数字、実在行事会場の再現なし。
+13. 苦手な読みものに向き合う児童が、以前は止まっていた箇所を、支えてくれる人と落ち着いて何度も読み直し、少しずつ進む様子。 困った事に負けず努力する意味。戦闘、病名、病気が努力だけで治るという表現なし。
+14. 雨の降る前に外へ出したままの工作カードと、後で雨にぬれて色がにじみ使えなくなった同じカードを二時点で表す。手前に見て困っている本人。 前の出来事が悪い結果を引き起こす関係。超自然の呪いや他人への攻撃なし。
+15. 読み物の説明を考える二人。無字の三枚の絵カードを、雨雲、降る雨、ぬれた地面の順でつなぎ、説明を聞いた子がうなずく。逆順の選択は描かない。 筋道が通った説明の例。立ち上がる動作や人物の身分で示さない。
+16. 小さな大会の開始が近い場面。準備がほぼ終わり、壁の無数字時計で現在の針と開始を示す小印の間に短い弧だけが残る。出場者は入口で待機する。 距離でなくある時刻までの時間が短いこと。終了直後や長い待ち時間に見せない。
+",data/batches/fixed-20261231-normal-211/crop-evidence.json,AI生成イラスト
+124206,さくさく,サクサク,液体を注いだときの音を表す言葉。,normal-fixed211-word-124206.png,透明なやかんの口から、少しずつ流れる水が透明な器へ入る瞬間のクローズアップ。細い水の筋と水面の小さな輪を中心に置き、小さな音を示す淡い線を器の縁だけに。,sheets/fixed-20261231-normal-211.png,9,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 毎日同じ窓から空を見てきた子が、初めて夜の月明かりに淡い虹がかかるのを目にする。手前に、虹のない日が続いたことを示す小さな観察帳の無字の空の絵を二枚、主景に観察者と淡い虹の弧。月の光源そのものは画角の外。 長く見られなかったことと珍しい一度の経験が主題。実在の場所・花の固有品種と見せない。
+2. 植木鉢に育った一株を中央に、種、湿った土、水、日差しを別々の小さな絵で周囲に置き、いずれも中央に関わる細い線でつなぐ。ひとつだけで草が生まれる絵にしない。 何かが一つの原因だけでなく複数の条件から生じるという考え方の例。宗派固有の宗教画を模倣しない。
+3. 夕方の静かな家の玄関で、帰ってきた人が誰かのいたことをほのかに感じて振り向く。部屋そのものは空、温かそうな湯飲みとまだ動くカーテンだけを見せる。 見えない人の気配を場所から感じる場面。幽霊、実際に立っている人、恐怖演出なし。
+4. 架空の裁判所の法廷で審理する場面。中央に裁判官、両側は当事者席、係が無地の事件記録を順に示す。室内の構成を分かりやすく、人物を一般の服装で。 犯罪と刑罰を法廷で扱うこと。犯罪の方法・処罰の実演・固有裁判所の再現なし。
+5. 子どもたちの小さな展示づくり。手前の端に選ばれなかった二案を無字のスケッチで置き、中央と右奥には話し合いが終わって全員が選んだ一案だけが完成した模型。 紆余曲折の末に決まった最終結果が中心。複数の完成結果や作業中だけに見せない。
+6. 掲示した工作案をめぐる同年齢の会議。一人が案の紙を強い身ぶりで指し、大きな声を出して非難する。ほかの参加者は口を閉じて驚き、互いに距離がある。 ことばで強く責める場面。殴る・威嚇する道具・物理的な攻撃は描かない。
+7. 二つの色の工作班の間にいる一人。左の班に便利な道具がある時は左に合流し、右の班に道具が移った後は右へ移る同じ人を、同じ机を目印にして二つの時点で示す。 自分の都合によってつく側が変わる。動物、戦闘、真ん中で仲裁するだけの絵なし。
+8. 放課後の自由活動で、周囲ではそれぞれの小グループが支え合っているが、中央の成人だけは相談できる相手を見つけられず一人で作業の紙を持つ。施設や家庭の描写なし。 仲間を頼れない孤立の比喩。両親を亡くした子どもの場面と区別する。
+9. 透明なやかんの口から、少しずつ流れる水が透明な器へ入る瞬間のクローズアップ。細い水の筋と水面の小さな輪を中心に置き、小さな音を示す淡い線を器の縁だけに。 食べ物をかむ音ではなく液体を注ぐ音。激流、飛び散りすぎ、生成文字なし。
+10. 架空の世界の三つの国を説明する単純な模式図。無名の地面を三つの異なる色の領域だけに分け、各領域の中央に同程度の規模の町の記号を置く。 国の数がちょうど三つに見える。実在の国境、国旗、歴史上の三国の断定なし。
+11. 架空の絵本の計画を示す机。開始の迷子の小鳥、途中の足跡の発見、最後の巣への帰着を、同じ鳥を使った三枚の大きな絵カードにして順に置く。 話を進める筋立てが最初から最後まで分かる。機械の歯車や実在作品を写さない。
+12. 一月の始まりを表す無数字の年の暦。十二枚の細いタブから最初の一枚だけが大きく開き、前景の小さな玄関には松の飾りと祝いの器。 一年の初めの月の用法。暦の最初を描き、旧暦の特定日、生成数字、実在行事会場の再現なし。
+13. 苦手な読みものに向き合う児童が、以前は止まっていた箇所を、支えてくれる人と落ち着いて何度も読み直し、少しずつ進む様子。 困った事に負けず努力する意味。戦闘、病名、病気が努力だけで治るという表現なし。
+14. 雨の降る前に外へ出したままの工作カードと、後で雨にぬれて色がにじみ使えなくなった同じカードを二時点で表す。手前に見て困っている本人。 前の出来事が悪い結果を引き起こす関係。超自然の呪いや他人への攻撃なし。
+15. 読み物の説明を考える二人。無字の三枚の絵カードを、雨雲、降る雨、ぬれた地面の順でつなぎ、説明を聞いた子がうなずく。逆順の選択は描かない。 筋道が通った説明の例。立ち上がる動作や人物の身分で示さない。
+16. 小さな大会の開始が近い場面。準備がほぼ終わり、壁の無数字時計で現在の針と開始を示す小印の間に短い弧だけが残る。出場者は入口で待機する。 距離でなくある時刻までの時間が短いこと。終了直後や長い待ち時間に見せない。
+",data/batches/fixed-20261231-normal-211/crop-evidence.json,AI生成イラスト
+124310,さんごく,三国,三つの国。,normal-fixed211-word-124310.png,架空の世界の三つの国を説明する単純な模式図。無名の地面を三つの異なる色の領域だけに分け、各領域の中央に同程度の規模の町の記号を置く。,sheets/fixed-20261231-normal-211.png,10,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 毎日同じ窓から空を見てきた子が、初めて夜の月明かりに淡い虹がかかるのを目にする。手前に、虹のない日が続いたことを示す小さな観察帳の無字の空の絵を二枚、主景に観察者と淡い虹の弧。月の光源そのものは画角の外。 長く見られなかったことと珍しい一度の経験が主題。実在の場所・花の固有品種と見せない。
+2. 植木鉢に育った一株を中央に、種、湿った土、水、日差しを別々の小さな絵で周囲に置き、いずれも中央に関わる細い線でつなぐ。ひとつだけで草が生まれる絵にしない。 何かが一つの原因だけでなく複数の条件から生じるという考え方の例。宗派固有の宗教画を模倣しない。
+3. 夕方の静かな家の玄関で、帰ってきた人が誰かのいたことをほのかに感じて振り向く。部屋そのものは空、温かそうな湯飲みとまだ動くカーテンだけを見せる。 見えない人の気配を場所から感じる場面。幽霊、実際に立っている人、恐怖演出なし。
+4. 架空の裁判所の法廷で審理する場面。中央に裁判官、両側は当事者席、係が無地の事件記録を順に示す。室内の構成を分かりやすく、人物を一般の服装で。 犯罪と刑罰を法廷で扱うこと。犯罪の方法・処罰の実演・固有裁判所の再現なし。
+5. 子どもたちの小さな展示づくり。手前の端に選ばれなかった二案を無字のスケッチで置き、中央と右奥には話し合いが終わって全員が選んだ一案だけが完成した模型。 紆余曲折の末に決まった最終結果が中心。複数の完成結果や作業中だけに見せない。
+6. 掲示した工作案をめぐる同年齢の会議。一人が案の紙を強い身ぶりで指し、大きな声を出して非難する。ほかの参加者は口を閉じて驚き、互いに距離がある。 ことばで強く責める場面。殴る・威嚇する道具・物理的な攻撃は描かない。
+7. 二つの色の工作班の間にいる一人。左の班に便利な道具がある時は左に合流し、右の班に道具が移った後は右へ移る同じ人を、同じ机を目印にして二つの時点で示す。 自分の都合によってつく側が変わる。動物、戦闘、真ん中で仲裁するだけの絵なし。
+8. 放課後の自由活動で、周囲ではそれぞれの小グループが支え合っているが、中央の成人だけは相談できる相手を見つけられず一人で作業の紙を持つ。施設や家庭の描写なし。 仲間を頼れない孤立の比喩。両親を亡くした子どもの場面と区別する。
+9. 透明なやかんの口から、少しずつ流れる水が透明な器へ入る瞬間のクローズアップ。細い水の筋と水面の小さな輪を中心に置き、小さな音を示す淡い線を器の縁だけに。 食べ物をかむ音ではなく液体を注ぐ音。激流、飛び散りすぎ、生成文字なし。
+10. 架空の世界の三つの国を説明する単純な模式図。無名の地面を三つの異なる色の領域だけに分け、各領域の中央に同程度の規模の町の記号を置く。 国の数がちょうど三つに見える。実在の国境、国旗、歴史上の三国の断定なし。
+11. 架空の絵本の計画を示す机。開始の迷子の小鳥、途中の足跡の発見、最後の巣への帰着を、同じ鳥を使った三枚の大きな絵カードにして順に置く。 話を進める筋立てが最初から最後まで分かる。機械の歯車や実在作品を写さない。
+12. 一月の始まりを表す無数字の年の暦。十二枚の細いタブから最初の一枚だけが大きく開き、前景の小さな玄関には松の飾りと祝いの器。 一年の初めの月の用法。暦の最初を描き、旧暦の特定日、生成数字、実在行事会場の再現なし。
+13. 苦手な読みものに向き合う児童が、以前は止まっていた箇所を、支えてくれる人と落ち着いて何度も読み直し、少しずつ進む様子。 困った事に負けず努力する意味。戦闘、病名、病気が努力だけで治るという表現なし。
+14. 雨の降る前に外へ出したままの工作カードと、後で雨にぬれて色がにじみ使えなくなった同じカードを二時点で表す。手前に見て困っている本人。 前の出来事が悪い結果を引き起こす関係。超自然の呪いや他人への攻撃なし。
+15. 読み物の説明を考える二人。無字の三枚の絵カードを、雨雲、降る雨、ぬれた地面の順でつなぎ、説明を聞いた子がうなずく。逆順の選択は描かない。 筋道が通った説明の例。立ち上がる動作や人物の身分で示さない。
+16. 小さな大会の開始が近い場面。準備がほぼ終わり、壁の無数字時計で現在の針と開始を示す小印の間に短い弧だけが残る。出場者は入口で待機する。 距離でなくある時刻までの時間が短いこと。終了直後や長い待ち時間に見せない。
+",data/batches/fixed-20261231-normal-211/crop-evidence.json,AI生成イラスト
+124329,しくみ,仕組み,物事を進めるために作った計画や、物語の筋立て。,normal-fixed211-word-124329.png,架空の絵本の計画を示す机。開始の迷子の小鳥、途中の足跡の発見、最後の巣への帰着を、同じ鳥を使った三枚の大きな絵カードにして順に置く。,sheets/fixed-20261231-normal-211.png,11,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 毎日同じ窓から空を見てきた子が、初めて夜の月明かりに淡い虹がかかるのを目にする。手前に、虹のない日が続いたことを示す小さな観察帳の無字の空の絵を二枚、主景に観察者と淡い虹の弧。月の光源そのものは画角の外。 長く見られなかったことと珍しい一度の経験が主題。実在の場所・花の固有品種と見せない。
+2. 植木鉢に育った一株を中央に、種、湿った土、水、日差しを別々の小さな絵で周囲に置き、いずれも中央に関わる細い線でつなぐ。ひとつだけで草が生まれる絵にしない。 何かが一つの原因だけでなく複数の条件から生じるという考え方の例。宗派固有の宗教画を模倣しない。
+3. 夕方の静かな家の玄関で、帰ってきた人が誰かのいたことをほのかに感じて振り向く。部屋そのものは空、温かそうな湯飲みとまだ動くカーテンだけを見せる。 見えない人の気配を場所から感じる場面。幽霊、実際に立っている人、恐怖演出なし。
+4. 架空の裁判所の法廷で審理する場面。中央に裁判官、両側は当事者席、係が無地の事件記録を順に示す。室内の構成を分かりやすく、人物を一般の服装で。 犯罪と刑罰を法廷で扱うこと。犯罪の方法・処罰の実演・固有裁判所の再現なし。
+5. 子どもたちの小さな展示づくり。手前の端に選ばれなかった二案を無字のスケッチで置き、中央と右奥には話し合いが終わって全員が選んだ一案だけが完成した模型。 紆余曲折の末に決まった最終結果が中心。複数の完成結果や作業中だけに見せない。
+6. 掲示した工作案をめぐる同年齢の会議。一人が案の紙を強い身ぶりで指し、大きな声を出して非難する。ほかの参加者は口を閉じて驚き、互いに距離がある。 ことばで強く責める場面。殴る・威嚇する道具・物理的な攻撃は描かない。
+7. 二つの色の工作班の間にいる一人。左の班に便利な道具がある時は左に合流し、右の班に道具が移った後は右へ移る同じ人を、同じ机を目印にして二つの時点で示す。 自分の都合によってつく側が変わる。動物、戦闘、真ん中で仲裁するだけの絵なし。
+8. 放課後の自由活動で、周囲ではそれぞれの小グループが支え合っているが、中央の成人だけは相談できる相手を見つけられず一人で作業の紙を持つ。施設や家庭の描写なし。 仲間を頼れない孤立の比喩。両親を亡くした子どもの場面と区別する。
+9. 透明なやかんの口から、少しずつ流れる水が透明な器へ入る瞬間のクローズアップ。細い水の筋と水面の小さな輪を中心に置き、小さな音を示す淡い線を器の縁だけに。 食べ物をかむ音ではなく液体を注ぐ音。激流、飛び散りすぎ、生成文字なし。
+10. 架空の世界の三つの国を説明する単純な模式図。無名の地面を三つの異なる色の領域だけに分け、各領域の中央に同程度の規模の町の記号を置く。 国の数がちょうど三つに見える。実在の国境、国旗、歴史上の三国の断定なし。
+11. 架空の絵本の計画を示す机。開始の迷子の小鳥、途中の足跡の発見、最後の巣への帰着を、同じ鳥を使った三枚の大きな絵カードにして順に置く。 話を進める筋立てが最初から最後まで分かる。機械の歯車や実在作品を写さない。
+12. 一月の始まりを表す無数字の年の暦。十二枚の細いタブから最初の一枚だけが大きく開き、前景の小さな玄関には松の飾りと祝いの器。 一年の初めの月の用法。暦の最初を描き、旧暦の特定日、生成数字、実在行事会場の再現なし。
+13. 苦手な読みものに向き合う児童が、以前は止まっていた箇所を、支えてくれる人と落ち着いて何度も読み直し、少しずつ進む様子。 困った事に負けず努力する意味。戦闘、病名、病気が努力だけで治るという表現なし。
+14. 雨の降る前に外へ出したままの工作カードと、後で雨にぬれて色がにじみ使えなくなった同じカードを二時点で表す。手前に見て困っている本人。 前の出来事が悪い結果を引き起こす関係。超自然の呪いや他人への攻撃なし。
+15. 読み物の説明を考える二人。無字の三枚の絵カードを、雨雲、降る雨、ぬれた地面の順でつなぎ、説明を聞いた子がうなずく。逆順の選択は描かない。 筋道が通った説明の例。立ち上がる動作や人物の身分で示さない。
+16. 小さな大会の開始が近い場面。準備がほぼ終わり、壁の無数字時計で現在の針と開始を示す小印の間に短い弧だけが残る。出場者は入口で待機する。 距離でなくある時刻までの時間が短いこと。終了直後や長い待ち時間に見せない。
+",data/batches/fixed-20261231-normal-211/crop-evidence.json,AI生成イラスト
+124353,しょうがつ,正月,一年の 初めの 月。一月。,normal-fixed211-word-124353.png,一月の始まりを表す無数字の年の暦。十二枚の細いタブから最初の一枚だけが大きく開き、前景の小さな玄関には松の飾りと祝いの器。,sheets/fixed-20261231-normal-211.png,12,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 毎日同じ窓から空を見てきた子が、初めて夜の月明かりに淡い虹がかかるのを目にする。手前に、虹のない日が続いたことを示す小さな観察帳の無字の空の絵を二枚、主景に観察者と淡い虹の弧。月の光源そのものは画角の外。 長く見られなかったことと珍しい一度の経験が主題。実在の場所・花の固有品種と見せない。
+2. 植木鉢に育った一株を中央に、種、湿った土、水、日差しを別々の小さな絵で周囲に置き、いずれも中央に関わる細い線でつなぐ。ひとつだけで草が生まれる絵にしない。 何かが一つの原因だけでなく複数の条件から生じるという考え方の例。宗派固有の宗教画を模倣しない。
+3. 夕方の静かな家の玄関で、帰ってきた人が誰かのいたことをほのかに感じて振り向く。部屋そのものは空、温かそうな湯飲みとまだ動くカーテンだけを見せる。 見えない人の気配を場所から感じる場面。幽霊、実際に立っている人、恐怖演出なし。
+4. 架空の裁判所の法廷で審理する場面。中央に裁判官、両側は当事者席、係が無地の事件記録を順に示す。室内の構成を分かりやすく、人物を一般の服装で。 犯罪と刑罰を法廷で扱うこと。犯罪の方法・処罰の実演・固有裁判所の再現なし。
+5. 子どもたちの小さな展示づくり。手前の端に選ばれなかった二案を無字のスケッチで置き、中央と右奥には話し合いが終わって全員が選んだ一案だけが完成した模型。 紆余曲折の末に決まった最終結果が中心。複数の完成結果や作業中だけに見せない。
+6. 掲示した工作案をめぐる同年齢の会議。一人が案の紙を強い身ぶりで指し、大きな声を出して非難する。ほかの参加者は口を閉じて驚き、互いに距離がある。 ことばで強く責める場面。殴る・威嚇する道具・物理的な攻撃は描かない。
+7. 二つの色の工作班の間にいる一人。左の班に便利な道具がある時は左に合流し、右の班に道具が移った後は右へ移る同じ人を、同じ机を目印にして二つの時点で示す。 自分の都合によってつく側が変わる。動物、戦闘、真ん中で仲裁するだけの絵なし。
+8. 放課後の自由活動で、周囲ではそれぞれの小グループが支え合っているが、中央の成人だけは相談できる相手を見つけられず一人で作業の紙を持つ。施設や家庭の描写なし。 仲間を頼れない孤立の比喩。両親を亡くした子どもの場面と区別する。
+9. 透明なやかんの口から、少しずつ流れる水が透明な器へ入る瞬間のクローズアップ。細い水の筋と水面の小さな輪を中心に置き、小さな音を示す淡い線を器の縁だけに。 食べ物をかむ音ではなく液体を注ぐ音。激流、飛び散りすぎ、生成文字なし。
+10. 架空の世界の三つの国を説明する単純な模式図。無名の地面を三つの異なる色の領域だけに分け、各領域の中央に同程度の規模の町の記号を置く。 国の数がちょうど三つに見える。実在の国境、国旗、歴史上の三国の断定なし。
+11. 架空の絵本の計画を示す机。開始の迷子の小鳥、途中の足跡の発見、最後の巣への帰着を、同じ鳥を使った三枚の大きな絵カードにして順に置く。 話を進める筋立てが最初から最後まで分かる。機械の歯車や実在作品を写さない。
+12. 一月の始まりを表す無数字の年の暦。十二枚の細いタブから最初の一枚だけが大きく開き、前景の小さな玄関には松の飾りと祝いの器。 一年の初めの月の用法。暦の最初を描き、旧暦の特定日、生成数字、実在行事会場の再現なし。
+13. 苦手な読みものに向き合う児童が、以前は止まっていた箇所を、支えてくれる人と落ち着いて何度も読み直し、少しずつ進む様子。 困った事に負けず努力する意味。戦闘、病名、病気が努力だけで治るという表現なし。
+14. 雨の降る前に外へ出したままの工作カードと、後で雨にぬれて色がにじみ使えなくなった同じカードを二時点で表す。手前に見て困っている本人。 前の出来事が悪い結果を引き起こす関係。超自然の呪いや他人への攻撃なし。
+15. 読み物の説明を考える二人。無字の三枚の絵カードを、雨雲、降る雨、ぬれた地面の順でつなぎ、説明を聞いた子がうなずく。逆順の選択は描かない。 筋道が通った説明の例。立ち上がる動作や人物の身分で示さない。
+16. 小さな大会の開始が近い場面。準備がほぼ終わり、壁の無数字時計で現在の針と開始を示す小印の間に短い弧だけが残る。出場者は入口で待機する。 距離でなくある時刻までの時間が短いこと。終了直後や長い待ち時間に見せない。
+",data/batches/fixed-20261231-normal-211/crop-evidence.json,AI生成イラスト
+124582,たたかい,戦い,びょうきや こまった ことに まけないように、がんばる こと。,normal-fixed211-word-124582.png,苦手な読みものに向き合う児童が、以前は止まっていた箇所を、支えてくれる人と落ち着いて何度も読み直し、少しずつ進む様子。,sheets/fixed-20261231-normal-211.png,13,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 毎日同じ窓から空を見てきた子が、初めて夜の月明かりに淡い虹がかかるのを目にする。手前に、虹のない日が続いたことを示す小さな観察帳の無字の空の絵を二枚、主景に観察者と淡い虹の弧。月の光源そのものは画角の外。 長く見られなかったことと珍しい一度の経験が主題。実在の場所・花の固有品種と見せない。
+2. 植木鉢に育った一株を中央に、種、湿った土、水、日差しを別々の小さな絵で周囲に置き、いずれも中央に関わる細い線でつなぐ。ひとつだけで草が生まれる絵にしない。 何かが一つの原因だけでなく複数の条件から生じるという考え方の例。宗派固有の宗教画を模倣しない。
+3. 夕方の静かな家の玄関で、帰ってきた人が誰かのいたことをほのかに感じて振り向く。部屋そのものは空、温かそうな湯飲みとまだ動くカーテンだけを見せる。 見えない人の気配を場所から感じる場面。幽霊、実際に立っている人、恐怖演出なし。
+4. 架空の裁判所の法廷で審理する場面。中央に裁判官、両側は当事者席、係が無地の事件記録を順に示す。室内の構成を分かりやすく、人物を一般の服装で。 犯罪と刑罰を法廷で扱うこと。犯罪の方法・処罰の実演・固有裁判所の再現なし。
+5. 子どもたちの小さな展示づくり。手前の端に選ばれなかった二案を無字のスケッチで置き、中央と右奥には話し合いが終わって全員が選んだ一案だけが完成した模型。 紆余曲折の末に決まった最終結果が中心。複数の完成結果や作業中だけに見せない。
+6. 掲示した工作案をめぐる同年齢の会議。一人が案の紙を強い身ぶりで指し、大きな声を出して非難する。ほかの参加者は口を閉じて驚き、互いに距離がある。 ことばで強く責める場面。殴る・威嚇する道具・物理的な攻撃は描かない。
+7. 二つの色の工作班の間にいる一人。左の班に便利な道具がある時は左に合流し、右の班に道具が移った後は右へ移る同じ人を、同じ机を目印にして二つの時点で示す。 自分の都合によってつく側が変わる。動物、戦闘、真ん中で仲裁するだけの絵なし。
+8. 放課後の自由活動で、周囲ではそれぞれの小グループが支え合っているが、中央の成人だけは相談できる相手を見つけられず一人で作業の紙を持つ。施設や家庭の描写なし。 仲間を頼れない孤立の比喩。両親を亡くした子どもの場面と区別する。
+9. 透明なやかんの口から、少しずつ流れる水が透明な器へ入る瞬間のクローズアップ。細い水の筋と水面の小さな輪を中心に置き、小さな音を示す淡い線を器の縁だけに。 食べ物をかむ音ではなく液体を注ぐ音。激流、飛び散りすぎ、生成文字なし。
+10. 架空の世界の三つの国を説明する単純な模式図。無名の地面を三つの異なる色の領域だけに分け、各領域の中央に同程度の規模の町の記号を置く。 国の数がちょうど三つに見える。実在の国境、国旗、歴史上の三国の断定なし。
+11. 架空の絵本の計画を示す机。開始の迷子の小鳥、途中の足跡の発見、最後の巣への帰着を、同じ鳥を使った三枚の大きな絵カードにして順に置く。 話を進める筋立てが最初から最後まで分かる。機械の歯車や実在作品を写さない。
+12. 一月の始まりを表す無数字の年の暦。十二枚の細いタブから最初の一枚だけが大きく開き、前景の小さな玄関には松の飾りと祝いの器。 一年の初めの月の用法。暦の最初を描き、旧暦の特定日、生成数字、実在行事会場の再現なし。
+13. 苦手な読みものに向き合う児童が、以前は止まっていた箇所を、支えてくれる人と落ち着いて何度も読み直し、少しずつ進む様子。 困った事に負けず努力する意味。戦闘、病名、病気が努力だけで治るという表現なし。
+14. 雨の降る前に外へ出したままの工作カードと、後で雨にぬれて色がにじみ使えなくなった同じカードを二時点で表す。手前に見て困っている本人。 前の出来事が悪い結果を引き起こす関係。超自然の呪いや他人への攻撃なし。
+15. 読み物の説明を考える二人。無字の三枚の絵カードを、雨雲、降る雨、ぬれた地面の順でつなぎ、説明を聞いた子がうなずく。逆順の選択は描かない。 筋道が通った説明の例。立ち上がる動作や人物の身分で示さない。
+16. 小さな大会の開始が近い場面。準備がほぼ終わり、壁の無数字時計で現在の針と開始を示す小印の間に短い弧だけが残る。出場者は入口で待機する。 距離でなくある時刻までの時間が短いこと。終了直後や長い待ち時間に見せない。
+",data/batches/fixed-20261231-normal-211/crop-evidence.json,AI生成イラスト
+124594,たたる,祟る,ある出来事がもとになって、悪い結果を引き起こす。,normal-fixed211-word-124594.png,雨の降る前に外へ出したままの工作カードと、後で雨にぬれて色がにじみ使えなくなった同じカードを二時点で表す。手前に見て困っている本人。,sheets/fixed-20261231-normal-211.png,14,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 毎日同じ窓から空を見てきた子が、初めて夜の月明かりに淡い虹がかかるのを目にする。手前に、虹のない日が続いたことを示す小さな観察帳の無字の空の絵を二枚、主景に観察者と淡い虹の弧。月の光源そのものは画角の外。 長く見られなかったことと珍しい一度の経験が主題。実在の場所・花の固有品種と見せない。
+2. 植木鉢に育った一株を中央に、種、湿った土、水、日差しを別々の小さな絵で周囲に置き、いずれも中央に関わる細い線でつなぐ。ひとつだけで草が生まれる絵にしない。 何かが一つの原因だけでなく複数の条件から生じるという考え方の例。宗派固有の宗教画を模倣しない。
+3. 夕方の静かな家の玄関で、帰ってきた人が誰かのいたことをほのかに感じて振り向く。部屋そのものは空、温かそうな湯飲みとまだ動くカーテンだけを見せる。 見えない人の気配を場所から感じる場面。幽霊、実際に立っている人、恐怖演出なし。
+4. 架空の裁判所の法廷で審理する場面。中央に裁判官、両側は当事者席、係が無地の事件記録を順に示す。室内の構成を分かりやすく、人物を一般の服装で。 犯罪と刑罰を法廷で扱うこと。犯罪の方法・処罰の実演・固有裁判所の再現なし。
+5. 子どもたちの小さな展示づくり。手前の端に選ばれなかった二案を無字のスケッチで置き、中央と右奥には話し合いが終わって全員が選んだ一案だけが完成した模型。 紆余曲折の末に決まった最終結果が中心。複数の完成結果や作業中だけに見せない。
+6. 掲示した工作案をめぐる同年齢の会議。一人が案の紙を強い身ぶりで指し、大きな声を出して非難する。ほかの参加者は口を閉じて驚き、互いに距離がある。 ことばで強く責める場面。殴る・威嚇する道具・物理的な攻撃は描かない。
+7. 二つの色の工作班の間にいる一人。左の班に便利な道具がある時は左に合流し、右の班に道具が移った後は右へ移る同じ人を、同じ机を目印にして二つの時点で示す。 自分の都合によってつく側が変わる。動物、戦闘、真ん中で仲裁するだけの絵なし。
+8. 放課後の自由活動で、周囲ではそれぞれの小グループが支え合っているが、中央の成人だけは相談できる相手を見つけられず一人で作業の紙を持つ。施設や家庭の描写なし。 仲間を頼れない孤立の比喩。両親を亡くした子どもの場面と区別する。
+9. 透明なやかんの口から、少しずつ流れる水が透明な器へ入る瞬間のクローズアップ。細い水の筋と水面の小さな輪を中心に置き、小さな音を示す淡い線を器の縁だけに。 食べ物をかむ音ではなく液体を注ぐ音。激流、飛び散りすぎ、生成文字なし。
+10. 架空の世界の三つの国を説明する単純な模式図。無名の地面を三つの異なる色の領域だけに分け、各領域の中央に同程度の規模の町の記号を置く。 国の数がちょうど三つに見える。実在の国境、国旗、歴史上の三国の断定なし。
+11. 架空の絵本の計画を示す机。開始の迷子の小鳥、途中の足跡の発見、最後の巣への帰着を、同じ鳥を使った三枚の大きな絵カードにして順に置く。 話を進める筋立てが最初から最後まで分かる。機械の歯車や実在作品を写さない。
+12. 一月の始まりを表す無数字の年の暦。十二枚の細いタブから最初の一枚だけが大きく開き、前景の小さな玄関には松の飾りと祝いの器。 一年の初めの月の用法。暦の最初を描き、旧暦の特定日、生成数字、実在行事会場の再現なし。
+13. 苦手な読みものに向き合う児童が、以前は止まっていた箇所を、支えてくれる人と落ち着いて何度も読み直し、少しずつ進む様子。 困った事に負けず努力する意味。戦闘、病名、病気が努力だけで治るという表現なし。
+14. 雨の降る前に外へ出したままの工作カードと、後で雨にぬれて色がにじみ使えなくなった同じカードを二時点で表す。手前に見て困っている本人。 前の出来事が悪い結果を引き起こす関係。超自然の呪いや他人への攻撃なし。
+15. 読み物の説明を考える二人。無字の三枚の絵カードを、雨雲、降る雨、ぬれた地面の順でつなぎ、説明を聞いた子がうなずく。逆順の選択は描かない。 筋道が通った説明の例。立ち上がる動作や人物の身分で示さない。
+16. 小さな大会の開始が近い場面。準備がほぼ終わり、壁の無数字時計で現在の針と開始を示す小印の間に短い弧だけが残る。出場者は入口で待機する。 距離でなくある時刻までの時間が短いこと。終了直後や長い待ち時間に見せない。
+",data/batches/fixed-20261231-normal-211/crop-evidence.json,AI生成イラスト
+124607,たつ,立つ,話のすじが通る。,normal-fixed211-word-124607.png,読み物の説明を考える二人。無字の三枚の絵カードを、雨雲、降る雨、ぬれた地面の順でつなぎ、説明を聞いた子がうなずく。逆順の選択は描かない。,sheets/fixed-20261231-normal-211.png,15,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 毎日同じ窓から空を見てきた子が、初めて夜の月明かりに淡い虹がかかるのを目にする。手前に、虹のない日が続いたことを示す小さな観察帳の無字の空の絵を二枚、主景に観察者と淡い虹の弧。月の光源そのものは画角の外。 長く見られなかったことと珍しい一度の経験が主題。実在の場所・花の固有品種と見せない。
+2. 植木鉢に育った一株を中央に、種、湿った土、水、日差しを別々の小さな絵で周囲に置き、いずれも中央に関わる細い線でつなぐ。ひとつだけで草が生まれる絵にしない。 何かが一つの原因だけでなく複数の条件から生じるという考え方の例。宗派固有の宗教画を模倣しない。
+3. 夕方の静かな家の玄関で、帰ってきた人が誰かのいたことをほのかに感じて振り向く。部屋そのものは空、温かそうな湯飲みとまだ動くカーテンだけを見せる。 見えない人の気配を場所から感じる場面。幽霊、実際に立っている人、恐怖演出なし。
+4. 架空の裁判所の法廷で審理する場面。中央に裁判官、両側は当事者席、係が無地の事件記録を順に示す。室内の構成を分かりやすく、人物を一般の服装で。 犯罪と刑罰を法廷で扱うこと。犯罪の方法・処罰の実演・固有裁判所の再現なし。
+5. 子どもたちの小さな展示づくり。手前の端に選ばれなかった二案を無字のスケッチで置き、中央と右奥には話し合いが終わって全員が選んだ一案だけが完成した模型。 紆余曲折の末に決まった最終結果が中心。複数の完成結果や作業中だけに見せない。
+6. 掲示した工作案をめぐる同年齢の会議。一人が案の紙を強い身ぶりで指し、大きな声を出して非難する。ほかの参加者は口を閉じて驚き、互いに距離がある。 ことばで強く責める場面。殴る・威嚇する道具・物理的な攻撃は描かない。
+7. 二つの色の工作班の間にいる一人。左の班に便利な道具がある時は左に合流し、右の班に道具が移った後は右へ移る同じ人を、同じ机を目印にして二つの時点で示す。 自分の都合によってつく側が変わる。動物、戦闘、真ん中で仲裁するだけの絵なし。
+8. 放課後の自由活動で、周囲ではそれぞれの小グループが支え合っているが、中央の成人だけは相談できる相手を見つけられず一人で作業の紙を持つ。施設や家庭の描写なし。 仲間を頼れない孤立の比喩。両親を亡くした子どもの場面と区別する。
+9. 透明なやかんの口から、少しずつ流れる水が透明な器へ入る瞬間のクローズアップ。細い水の筋と水面の小さな輪を中心に置き、小さな音を示す淡い線を器の縁だけに。 食べ物をかむ音ではなく液体を注ぐ音。激流、飛び散りすぎ、生成文字なし。
+10. 架空の世界の三つの国を説明する単純な模式図。無名の地面を三つの異なる色の領域だけに分け、各領域の中央に同程度の規模の町の記号を置く。 国の数がちょうど三つに見える。実在の国境、国旗、歴史上の三国の断定なし。
+11. 架空の絵本の計画を示す机。開始の迷子の小鳥、途中の足跡の発見、最後の巣への帰着を、同じ鳥を使った三枚の大きな絵カードにして順に置く。 話を進める筋立てが最初から最後まで分かる。機械の歯車や実在作品を写さない。
+12. 一月の始まりを表す無数字の年の暦。十二枚の細いタブから最初の一枚だけが大きく開き、前景の小さな玄関には松の飾りと祝いの器。 一年の初めの月の用法。暦の最初を描き、旧暦の特定日、生成数字、実在行事会場の再現なし。
+13. 苦手な読みものに向き合う児童が、以前は止まっていた箇所を、支えてくれる人と落ち着いて何度も読み直し、少しずつ進む様子。 困った事に負けず努力する意味。戦闘、病名、病気が努力だけで治るという表現なし。
+14. 雨の降る前に外へ出したままの工作カードと、後で雨にぬれて色がにじみ使えなくなった同じカードを二時点で表す。手前に見て困っている本人。 前の出来事が悪い結果を引き起こす関係。超自然の呪いや他人への攻撃なし。
+15. 読み物の説明を考える二人。無字の三枚の絵カードを、雨雲、降る雨、ぬれた地面の順でつなぎ、説明を聞いた子がうなずく。逆順の選択は描かない。 筋道が通った説明の例。立ち上がる動作や人物の身分で示さない。
+16. 小さな大会の開始が近い場面。準備がほぼ終わり、壁の無数字時計で現在の針と開始を示す小印の間に短い弧だけが残る。出場者は入口で待機する。 距離でなくある時刻までの時間が短いこと。終了直後や長い待ち時間に見せない。
+",data/batches/fixed-20261231-normal-211/crop-evidence.json,AI生成イラスト
+124664,ちかい,近い,ある 時までの あいだが みじかい。「ゴールの 時こくが 近い」など。,normal-fixed211-word-124664.png,小さな大会の開始が近い場面。準備がほぼ終わり、壁の無数字時計で現在の針と開始を示す小印の間に短い弧だけが残る。出場者は入口で待機する。,sheets/fixed-20261231-normal-211.png,16,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 毎日同じ窓から空を見てきた子が、初めて夜の月明かりに淡い虹がかかるのを目にする。手前に、虹のない日が続いたことを示す小さな観察帳の無字の空の絵を二枚、主景に観察者と淡い虹の弧。月の光源そのものは画角の外。 長く見られなかったことと珍しい一度の経験が主題。実在の場所・花の固有品種と見せない。
+2. 植木鉢に育った一株を中央に、種、湿った土、水、日差しを別々の小さな絵で周囲に置き、いずれも中央に関わる細い線でつなぐ。ひとつだけで草が生まれる絵にしない。 何かが一つの原因だけでなく複数の条件から生じるという考え方の例。宗派固有の宗教画を模倣しない。
+3. 夕方の静かな家の玄関で、帰ってきた人が誰かのいたことをほのかに感じて振り向く。部屋そのものは空、温かそうな湯飲みとまだ動くカーテンだけを見せる。 見えない人の気配を場所から感じる場面。幽霊、実際に立っている人、恐怖演出なし。
+4. 架空の裁判所の法廷で審理する場面。中央に裁判官、両側は当事者席、係が無地の事件記録を順に示す。室内の構成を分かりやすく、人物を一般の服装で。 犯罪と刑罰を法廷で扱うこと。犯罪の方法・処罰の実演・固有裁判所の再現なし。
+5. 子どもたちの小さな展示づくり。手前の端に選ばれなかった二案を無字のスケッチで置き、中央と右奥には話し合いが終わって全員が選んだ一案だけが完成した模型。 紆余曲折の末に決まった最終結果が中心。複数の完成結果や作業中だけに見せない。
+6. 掲示した工作案をめぐる同年齢の会議。一人が案の紙を強い身ぶりで指し、大きな声を出して非難する。ほかの参加者は口を閉じて驚き、互いに距離がある。 ことばで強く責める場面。殴る・威嚇する道具・物理的な攻撃は描かない。
+7. 二つの色の工作班の間にいる一人。左の班に便利な道具がある時は左に合流し、右の班に道具が移った後は右へ移る同じ人を、同じ机を目印にして二つの時点で示す。 自分の都合によってつく側が変わる。動物、戦闘、真ん中で仲裁するだけの絵なし。
+8. 放課後の自由活動で、周囲ではそれぞれの小グループが支え合っているが、中央の成人だけは相談できる相手を見つけられず一人で作業の紙を持つ。施設や家庭の描写なし。 仲間を頼れない孤立の比喩。両親を亡くした子どもの場面と区別する。
+9. 透明なやかんの口から、少しずつ流れる水が透明な器へ入る瞬間のクローズアップ。細い水の筋と水面の小さな輪を中心に置き、小さな音を示す淡い線を器の縁だけに。 食べ物をかむ音ではなく液体を注ぐ音。激流、飛び散りすぎ、生成文字なし。
+10. 架空の世界の三つの国を説明する単純な模式図。無名の地面を三つの異なる色の領域だけに分け、各領域の中央に同程度の規模の町の記号を置く。 国の数がちょうど三つに見える。実在の国境、国旗、歴史上の三国の断定なし。
+11. 架空の絵本の計画を示す机。開始の迷子の小鳥、途中の足跡の発見、最後の巣への帰着を、同じ鳥を使った三枚の大きな絵カードにして順に置く。 話を進める筋立てが最初から最後まで分かる。機械の歯車や実在作品を写さない。
+12. 一月の始まりを表す無数字の年の暦。十二枚の細いタブから最初の一枚だけが大きく開き、前景の小さな玄関には松の飾りと祝いの器。 一年の初めの月の用法。暦の最初を描き、旧暦の特定日、生成数字、実在行事会場の再現なし。
+13. 苦手な読みものに向き合う児童が、以前は止まっていた箇所を、支えてくれる人と落ち着いて何度も読み直し、少しずつ進む様子。 困った事に負けず努力する意味。戦闘、病名、病気が努力だけで治るという表現なし。
+14. 雨の降る前に外へ出したままの工作カードと、後で雨にぬれて色がにじみ使えなくなった同じカードを二時点で表す。手前に見て困っている本人。 前の出来事が悪い結果を引き起こす関係。超自然の呪いや他人への攻撃なし。
+15. 読み物の説明を考える二人。無字の三枚の絵カードを、雨雲、降る雨、ぬれた地面の順でつなぎ、説明を聞いた子がうなずく。逆順の選択は描かない。 筋道が通った説明の例。立ち上がる動作や人物の身分で示さない。
+16. 小さな大会の開始が近い場面。準備がほぼ終わり、壁の無数字時計で現在の針と開始を示す小印の間に短い弧だけが残る。出場者は入口で待機する。 距離でなくある時刻までの時間が短いこと。終了直後や長い待ち時間に見せない。
+",data/batches/fixed-20261231-normal-211/crop-evidence.json,AI生成イラスト

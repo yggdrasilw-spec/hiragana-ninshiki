@@ -1,0 +1,493 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+35680,えんてん,遠点,軌道上の天体が中心天体から最も遠い位置。,normal-fixed206-word-35680.png,真上から横長の楕円軌道一つ。軌道中心から左へ長半径の五分の三の位置（左焦点）に恒星を置き、小天体は楕円の最右端に置く。水平中心線上で結ぶ。,sheets/fixed-20261231-normal-206.png,2,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ扉を真上から見た比較。左端の蝶番で水平な細長い扉を支え、二例とも同じ長さの押す矢印を紙面の下から上へ、扉に直角に置く。左の例では蝶番のすぐ脇、右の例では遠い取っ手に矢印を置く。取っ手側の回転の弧を大きくする。 力の向き・大きさは同じ、蝶番からの距離だけが違う。蝶番を通る押し矢印や扉に平行な矢印は保留。
+2. 真上から横長の楕円軌道一つ。軌道中心から左へ長半径の五分の三の位置（左焦点）に恒星を置き、小天体は楕円の最右端に置く。水平中心線上で結ぶ。 恒星は左端でも中央でもない。右端の小天体と恒星の間が最長。数字や名称は描かない。
+3. 床の一点で回るこまを少し上から。支点一点を通る鉛直の点線と傾いた自転軸を描く。傾いた軸の上端が描く水平円は斜め上の視点で楕円に見え、鉛直線がその中心を貫く。 軸二本の足元は同じ一点。上端軌跡の中心は鉛直線上。図を単なるこまの自転に見せない。
+4. 一続きの山地を横断面で示し、幅広い連続地下帯を暖色の淡い面で明示。その中の一点から拡大枠へ細線を引く。枠では同じ粒状岩が熱と圧力を受けて、鉱物が面状に並ぶ岩に変わる前後を並べる。 山地下の広い帯と岩の組織の変化を両方判別できる。地層の曲がりだけ、火山や溶融を主題にしない。
+5. 海中の岩棚を横から見た接写。岩棚の真下を腹側が上になる向きで泳ぐ小さなアオギハゼを一匹。橙系の体、目を通る細い青い帯、尾びれの付け根の黒点二つ。第一背びれは床側を向く。 岩棚・腹側・背びれの位置で逆さ泳ぎが分かる。青い帯と橙色が識別でき、無地の灰褐色の魚にしない。
+6. 七つの鰓孔が見えるヤツメウナギ一匹の頭部側面を真横から。先端に丸い吸盤口、その後ろに眼一つと、さらに後方へ等間隔の小さい丸い鰓孔七つを一直線に描く。 眼と鰓孔を別に見分け、鰓孔を七つ数えられる。普通の魚の鰓ぶた、余分な穴や顎を描かない。
+7. 岩礁近くのシマゾイ一匹を真横から。黄褐色で背側をやや暗くし、頭から尾の方向へ、側線に沿う明るい帯と背びれの付け根に沿う明るい帯を通す。背景は淡い海水だけ。 主な帯は体長に沿う。胴を上下に横切る縦縞にせず、頭から尾まで切れない。
+8. 同じ床目印を背景に、無地の普段着のダンサーを固定横視点の連続二姿勢で描く。背筋を立て、後ろへ滑る足は足裏を水平にし、もう一方は爪先をつき踵を上げる。次の姿勢では脚の役割を交換し、体が同じ向きのまま床目印より後ろへ移る。 足が床を滑って後退する。走る・跳ぶ・宇宙歩行に見えない。実在の演者や衣装なし。
+9. 紙いっぱいに一本の水平な目盛り線。同じ間隔の印を九つ置き、中央の一本だけでなく左右に隣り合う印も含めた中央三本分を薄い青の一つの帯で囲う。両端から少なくとも二本の印は囲い外。 中心の近くの幅を読み取れる。単一点や目盛り全体を塗らない。
+10. 公園の横向き。口を閉じ重そうなかばんを背負い、肩を落としている子がベンチを横目で見ている。友人がその視線と姿勢に気づき、荷物をどけて座席を空ける。二人を中景、ベンチを中央に。 言葉にしなかった「少し休みたい」を様子から察する。荷物の受け渡しや明示の頼み事に見せない。
+11. 小さな工作の交渉。片側の子が作業場所として空の机一台と筆を出し、もう一人がその提示を見て笑顔でうなずき、机へ道具を置いて始める。提示側の開いた掌と、受ける側のうなずきを見せる。 限られた提示条件を「これで十分」と受け入れた場面。高級品の評価・挑発や闘いに見せない。
+12. 走路を真上から、走る矢印は両段で右向き。上段は青い服が前・赤い服が後ろ。下段は別の横位置から抜き終え、赤い服が前・青い服が後ろ。二段とも同じ木と白い横線を目印にする。 服の色を変えず、左右の順位が明瞭に逆転。両段で順序が同じなら保留。
+13. 古いアラビアの物語に出る想像上の巨鳥を、低い視点から見上げる。灰褐色と灰白色の猛禽風の羽を大きく左右へ。下の地面に小さなヤシと草地を置き、巨鳥との大きさを比べる。 小さな木と対比できる巨大な鳥。炎・発光・長い火の尾・既存作品の意匠なし。
+14. 縄跳びをする場所を選ぶ場面。左奥に物が多い狭い通路、右手前に縄が頭上と左右を十分に通る平らで空いた広場。子どもが縄を振り、広場に空間がある理由を構図で示す。 広場が練習にぴったりであることが空間の対比で伝わる。姿勢や服装を主役にしない。
+15. 同じ黄色い傘と同じ玄関前で小さな一続きの話。左は雨が降り始め、子が閉じた傘を持ったまま空を見上げる。右も雨のまま、同じ子が開いた傘で出かける。間に右向き矢印一つ。 雨が降り始めた後で傘を開く順と因果が分かる。右で晴れさせない。
+16. 架空野球場の本塁を斜め上から。白の投手を手前、赤の走者の片足が白い本塁板を踏む様子を中央で大きく。捕手は球を持たず、審判は両腕を横に広げる。背後の無地の表示板の赤いチームの列だけに一点を丸印で加え、白側は空欄を保つ。 本塁を踏んだ赤の得点が投手側の失点。拳を上げたアウト判定や双方の得点は不可。
+",data/batches/fixed-20261231-normal-206/crop-evidence.json,AI生成イラスト
+39845,こういきへんせいさよう,広域変成作用,造山運動などに伴い、広い範囲の岩石が温度や圧力の上昇によって変成する作用。,normal-fixed206-word-39845.png,一続きの山地を横断面で示し、幅広い連続地下帯を暖色の淡い面で明示。その中の一点から拡大枠へ細線を引く。枠では同じ粒状岩が熱と圧力を受けて、鉱物が面状に並ぶ岩に変わる前後を並べる。,sheets/fixed-20261231-normal-206.png,4,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ扉を真上から見た比較。左端の蝶番で水平な細長い扉を支え、二例とも同じ長さの押す矢印を紙面の下から上へ、扉に直角に置く。左の例では蝶番のすぐ脇、右の例では遠い取っ手に矢印を置く。取っ手側の回転の弧を大きくする。 力の向き・大きさは同じ、蝶番からの距離だけが違う。蝶番を通る押し矢印や扉に平行な矢印は保留。
+2. 真上から横長の楕円軌道一つ。軌道中心から左へ長半径の五分の三の位置（左焦点）に恒星を置き、小天体は楕円の最右端に置く。水平中心線上で結ぶ。 恒星は左端でも中央でもない。右端の小天体と恒星の間が最長。数字や名称は描かない。
+3. 床の一点で回るこまを少し上から。支点一点を通る鉛直の点線と傾いた自転軸を描く。傾いた軸の上端が描く水平円は斜め上の視点で楕円に見え、鉛直線がその中心を貫く。 軸二本の足元は同じ一点。上端軌跡の中心は鉛直線上。図を単なるこまの自転に見せない。
+4. 一続きの山地を横断面で示し、幅広い連続地下帯を暖色の淡い面で明示。その中の一点から拡大枠へ細線を引く。枠では同じ粒状岩が熱と圧力を受けて、鉱物が面状に並ぶ岩に変わる前後を並べる。 山地下の広い帯と岩の組織の変化を両方判別できる。地層の曲がりだけ、火山や溶融を主題にしない。
+5. 海中の岩棚を横から見た接写。岩棚の真下を腹側が上になる向きで泳ぐ小さなアオギハゼを一匹。橙系の体、目を通る細い青い帯、尾びれの付け根の黒点二つ。第一背びれは床側を向く。 岩棚・腹側・背びれの位置で逆さ泳ぎが分かる。青い帯と橙色が識別でき、無地の灰褐色の魚にしない。
+6. 七つの鰓孔が見えるヤツメウナギ一匹の頭部側面を真横から。先端に丸い吸盤口、その後ろに眼一つと、さらに後方へ等間隔の小さい丸い鰓孔七つを一直線に描く。 眼と鰓孔を別に見分け、鰓孔を七つ数えられる。普通の魚の鰓ぶた、余分な穴や顎を描かない。
+7. 岩礁近くのシマゾイ一匹を真横から。黄褐色で背側をやや暗くし、頭から尾の方向へ、側線に沿う明るい帯と背びれの付け根に沿う明るい帯を通す。背景は淡い海水だけ。 主な帯は体長に沿う。胴を上下に横切る縦縞にせず、頭から尾まで切れない。
+8. 同じ床目印を背景に、無地の普段着のダンサーを固定横視点の連続二姿勢で描く。背筋を立て、後ろへ滑る足は足裏を水平にし、もう一方は爪先をつき踵を上げる。次の姿勢では脚の役割を交換し、体が同じ向きのまま床目印より後ろへ移る。 足が床を滑って後退する。走る・跳ぶ・宇宙歩行に見えない。実在の演者や衣装なし。
+9. 紙いっぱいに一本の水平な目盛り線。同じ間隔の印を九つ置き、中央の一本だけでなく左右に隣り合う印も含めた中央三本分を薄い青の一つの帯で囲う。両端から少なくとも二本の印は囲い外。 中心の近くの幅を読み取れる。単一点や目盛り全体を塗らない。
+10. 公園の横向き。口を閉じ重そうなかばんを背負い、肩を落としている子がベンチを横目で見ている。友人がその視線と姿勢に気づき、荷物をどけて座席を空ける。二人を中景、ベンチを中央に。 言葉にしなかった「少し休みたい」を様子から察する。荷物の受け渡しや明示の頼み事に見せない。
+11. 小さな工作の交渉。片側の子が作業場所として空の机一台と筆を出し、もう一人がその提示を見て笑顔でうなずき、机へ道具を置いて始める。提示側の開いた掌と、受ける側のうなずきを見せる。 限られた提示条件を「これで十分」と受け入れた場面。高級品の評価・挑発や闘いに見せない。
+12. 走路を真上から、走る矢印は両段で右向き。上段は青い服が前・赤い服が後ろ。下段は別の横位置から抜き終え、赤い服が前・青い服が後ろ。二段とも同じ木と白い横線を目印にする。 服の色を変えず、左右の順位が明瞭に逆転。両段で順序が同じなら保留。
+13. 古いアラビアの物語に出る想像上の巨鳥を、低い視点から見上げる。灰褐色と灰白色の猛禽風の羽を大きく左右へ。下の地面に小さなヤシと草地を置き、巨鳥との大きさを比べる。 小さな木と対比できる巨大な鳥。炎・発光・長い火の尾・既存作品の意匠なし。
+14. 縄跳びをする場所を選ぶ場面。左奥に物が多い狭い通路、右手前に縄が頭上と左右を十分に通る平らで空いた広場。子どもが縄を振り、広場に空間がある理由を構図で示す。 広場が練習にぴったりであることが空間の対比で伝わる。姿勢や服装を主役にしない。
+15. 同じ黄色い傘と同じ玄関前で小さな一続きの話。左は雨が降り始め、子が閉じた傘を持ったまま空を見上げる。右も雨のまま、同じ子が開いた傘で出かける。間に右向き矢印一つ。 雨が降り始めた後で傘を開く順と因果が分かる。右で晴れさせない。
+16. 架空野球場の本塁を斜め上から。白の投手を手前、赤の走者の片足が白い本塁板を踏む様子を中央で大きく。捕手は球を持たず、審判は両腕を横に広げる。背後の無地の表示板の赤いチームの列だけに一点を丸印で加え、白側は空欄を保つ。 本塁を踏んだ赤の得点が投手側の失点。拳を上げたアウト判定や双方の得点は不可。
+",data/batches/fixed-20261231-normal-206/crop-evidence.json,AI生成イラスト
+91481,やつめうなぎ,ヤツメウナギ,口が吸盤状になり、目の後ろに七対のえらの穴が並ぶ、あごのない魚の仲間。,normal-fixed206-word-91481.png,七つの鰓孔が見えるヤツメウナギ一匹の頭部側面を真横から。先端に丸い吸盤口、その後ろに眼一つと、さらに後方へ等間隔の小さい丸い鰓孔七つを一直線に描く。,sheets/fixed-20261231-normal-206.png,6,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ扉を真上から見た比較。左端の蝶番で水平な細長い扉を支え、二例とも同じ長さの押す矢印を紙面の下から上へ、扉に直角に置く。左の例では蝶番のすぐ脇、右の例では遠い取っ手に矢印を置く。取っ手側の回転の弧を大きくする。 力の向き・大きさは同じ、蝶番からの距離だけが違う。蝶番を通る押し矢印や扉に平行な矢印は保留。
+2. 真上から横長の楕円軌道一つ。軌道中心から左へ長半径の五分の三の位置（左焦点）に恒星を置き、小天体は楕円の最右端に置く。水平中心線上で結ぶ。 恒星は左端でも中央でもない。右端の小天体と恒星の間が最長。数字や名称は描かない。
+3. 床の一点で回るこまを少し上から。支点一点を通る鉛直の点線と傾いた自転軸を描く。傾いた軸の上端が描く水平円は斜め上の視点で楕円に見え、鉛直線がその中心を貫く。 軸二本の足元は同じ一点。上端軌跡の中心は鉛直線上。図を単なるこまの自転に見せない。
+4. 一続きの山地を横断面で示し、幅広い連続地下帯を暖色の淡い面で明示。その中の一点から拡大枠へ細線を引く。枠では同じ粒状岩が熱と圧力を受けて、鉱物が面状に並ぶ岩に変わる前後を並べる。 山地下の広い帯と岩の組織の変化を両方判別できる。地層の曲がりだけ、火山や溶融を主題にしない。
+5. 海中の岩棚を横から見た接写。岩棚の真下を腹側が上になる向きで泳ぐ小さなアオギハゼを一匹。橙系の体、目を通る細い青い帯、尾びれの付け根の黒点二つ。第一背びれは床側を向く。 岩棚・腹側・背びれの位置で逆さ泳ぎが分かる。青い帯と橙色が識別でき、無地の灰褐色の魚にしない。
+6. 七つの鰓孔が見えるヤツメウナギ一匹の頭部側面を真横から。先端に丸い吸盤口、その後ろに眼一つと、さらに後方へ等間隔の小さい丸い鰓孔七つを一直線に描く。 眼と鰓孔を別に見分け、鰓孔を七つ数えられる。普通の魚の鰓ぶた、余分な穴や顎を描かない。
+7. 岩礁近くのシマゾイ一匹を真横から。黄褐色で背側をやや暗くし、頭から尾の方向へ、側線に沿う明るい帯と背びれの付け根に沿う明るい帯を通す。背景は淡い海水だけ。 主な帯は体長に沿う。胴を上下に横切る縦縞にせず、頭から尾まで切れない。
+8. 同じ床目印を背景に、無地の普段着のダンサーを固定横視点の連続二姿勢で描く。背筋を立て、後ろへ滑る足は足裏を水平にし、もう一方は爪先をつき踵を上げる。次の姿勢では脚の役割を交換し、体が同じ向きのまま床目印より後ろへ移る。 足が床を滑って後退する。走る・跳ぶ・宇宙歩行に見えない。実在の演者や衣装なし。
+9. 紙いっぱいに一本の水平な目盛り線。同じ間隔の印を九つ置き、中央の一本だけでなく左右に隣り合う印も含めた中央三本分を薄い青の一つの帯で囲う。両端から少なくとも二本の印は囲い外。 中心の近くの幅を読み取れる。単一点や目盛り全体を塗らない。
+10. 公園の横向き。口を閉じ重そうなかばんを背負い、肩を落としている子がベンチを横目で見ている。友人がその視線と姿勢に気づき、荷物をどけて座席を空ける。二人を中景、ベンチを中央に。 言葉にしなかった「少し休みたい」を様子から察する。荷物の受け渡しや明示の頼み事に見せない。
+11. 小さな工作の交渉。片側の子が作業場所として空の机一台と筆を出し、もう一人がその提示を見て笑顔でうなずき、机へ道具を置いて始める。提示側の開いた掌と、受ける側のうなずきを見せる。 限られた提示条件を「これで十分」と受け入れた場面。高級品の評価・挑発や闘いに見せない。
+12. 走路を真上から、走る矢印は両段で右向き。上段は青い服が前・赤い服が後ろ。下段は別の横位置から抜き終え、赤い服が前・青い服が後ろ。二段とも同じ木と白い横線を目印にする。 服の色を変えず、左右の順位が明瞭に逆転。両段で順序が同じなら保留。
+13. 古いアラビアの物語に出る想像上の巨鳥を、低い視点から見上げる。灰褐色と灰白色の猛禽風の羽を大きく左右へ。下の地面に小さなヤシと草地を置き、巨鳥との大きさを比べる。 小さな木と対比できる巨大な鳥。炎・発光・長い火の尾・既存作品の意匠なし。
+14. 縄跳びをする場所を選ぶ場面。左奥に物が多い狭い通路、右手前に縄が頭上と左右を十分に通る平らで空いた広場。子どもが縄を振り、広場に空間がある理由を構図で示す。 広場が練習にぴったりであることが空間の対比で伝わる。姿勢や服装を主役にしない。
+15. 同じ黄色い傘と同じ玄関前で小さな一続きの話。左は雨が降り始め、子が閉じた傘を持ったまま空を見上げる。右も雨のまま、同じ子が開いた傘で出かける。間に右向き矢印一つ。 雨が降り始めた後で傘を開く順と因果が分かる。右で晴れさせない。
+16. 架空野球場の本塁を斜め上から。白の投手を手前、赤の走者の片足が白い本塁板を踏む様子を中央で大きく。捕手は球を持たず、審判は両腕を横に広げる。背後の無地の表示板の赤いチームの列だけに一点を丸印で加え、白側は空欄を保つ。 本塁を踏んだ赤の得点が投手側の失点。拳を上げたアウト判定や双方の得点は不可。
+",data/batches/fixed-20261231-normal-206/crop-evidence.json,AI生成イラスト
+91509,しまぞい,シマゾイ,北の沿岸にすむ、体に暗いしま模様がある魚。,normal-fixed206-word-91509.png,岩礁近くのシマゾイ一匹を真横から。黄褐色で背側をやや暗くし、頭から尾の方向へ、側線に沿う明るい帯と背びれの付け根に沿う明るい帯を通す。背景は淡い海水だけ。,sheets/fixed-20261231-normal-206.png,7,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ扉を真上から見た比較。左端の蝶番で水平な細長い扉を支え、二例とも同じ長さの押す矢印を紙面の下から上へ、扉に直角に置く。左の例では蝶番のすぐ脇、右の例では遠い取っ手に矢印を置く。取っ手側の回転の弧を大きくする。 力の向き・大きさは同じ、蝶番からの距離だけが違う。蝶番を通る押し矢印や扉に平行な矢印は保留。
+2. 真上から横長の楕円軌道一つ。軌道中心から左へ長半径の五分の三の位置（左焦点）に恒星を置き、小天体は楕円の最右端に置く。水平中心線上で結ぶ。 恒星は左端でも中央でもない。右端の小天体と恒星の間が最長。数字や名称は描かない。
+3. 床の一点で回るこまを少し上から。支点一点を通る鉛直の点線と傾いた自転軸を描く。傾いた軸の上端が描く水平円は斜め上の視点で楕円に見え、鉛直線がその中心を貫く。 軸二本の足元は同じ一点。上端軌跡の中心は鉛直線上。図を単なるこまの自転に見せない。
+4. 一続きの山地を横断面で示し、幅広い連続地下帯を暖色の淡い面で明示。その中の一点から拡大枠へ細線を引く。枠では同じ粒状岩が熱と圧力を受けて、鉱物が面状に並ぶ岩に変わる前後を並べる。 山地下の広い帯と岩の組織の変化を両方判別できる。地層の曲がりだけ、火山や溶融を主題にしない。
+5. 海中の岩棚を横から見た接写。岩棚の真下を腹側が上になる向きで泳ぐ小さなアオギハゼを一匹。橙系の体、目を通る細い青い帯、尾びれの付け根の黒点二つ。第一背びれは床側を向く。 岩棚・腹側・背びれの位置で逆さ泳ぎが分かる。青い帯と橙色が識別でき、無地の灰褐色の魚にしない。
+6. 七つの鰓孔が見えるヤツメウナギ一匹の頭部側面を真横から。先端に丸い吸盤口、その後ろに眼一つと、さらに後方へ等間隔の小さい丸い鰓孔七つを一直線に描く。 眼と鰓孔を別に見分け、鰓孔を七つ数えられる。普通の魚の鰓ぶた、余分な穴や顎を描かない。
+7. 岩礁近くのシマゾイ一匹を真横から。黄褐色で背側をやや暗くし、頭から尾の方向へ、側線に沿う明るい帯と背びれの付け根に沿う明るい帯を通す。背景は淡い海水だけ。 主な帯は体長に沿う。胴を上下に横切る縦縞にせず、頭から尾まで切れない。
+8. 同じ床目印を背景に、無地の普段着のダンサーを固定横視点の連続二姿勢で描く。背筋を立て、後ろへ滑る足は足裏を水平にし、もう一方は爪先をつき踵を上げる。次の姿勢では脚の役割を交換し、体が同じ向きのまま床目印より後ろへ移る。 足が床を滑って後退する。走る・跳ぶ・宇宙歩行に見えない。実在の演者や衣装なし。
+9. 紙いっぱいに一本の水平な目盛り線。同じ間隔の印を九つ置き、中央の一本だけでなく左右に隣り合う印も含めた中央三本分を薄い青の一つの帯で囲う。両端から少なくとも二本の印は囲い外。 中心の近くの幅を読み取れる。単一点や目盛り全体を塗らない。
+10. 公園の横向き。口を閉じ重そうなかばんを背負い、肩を落としている子がベンチを横目で見ている。友人がその視線と姿勢に気づき、荷物をどけて座席を空ける。二人を中景、ベンチを中央に。 言葉にしなかった「少し休みたい」を様子から察する。荷物の受け渡しや明示の頼み事に見せない。
+11. 小さな工作の交渉。片側の子が作業場所として空の机一台と筆を出し、もう一人がその提示を見て笑顔でうなずき、机へ道具を置いて始める。提示側の開いた掌と、受ける側のうなずきを見せる。 限られた提示条件を「これで十分」と受け入れた場面。高級品の評価・挑発や闘いに見せない。
+12. 走路を真上から、走る矢印は両段で右向き。上段は青い服が前・赤い服が後ろ。下段は別の横位置から抜き終え、赤い服が前・青い服が後ろ。二段とも同じ木と白い横線を目印にする。 服の色を変えず、左右の順位が明瞭に逆転。両段で順序が同じなら保留。
+13. 古いアラビアの物語に出る想像上の巨鳥を、低い視点から見上げる。灰褐色と灰白色の猛禽風の羽を大きく左右へ。下の地面に小さなヤシと草地を置き、巨鳥との大きさを比べる。 小さな木と対比できる巨大な鳥。炎・発光・長い火の尾・既存作品の意匠なし。
+14. 縄跳びをする場所を選ぶ場面。左奥に物が多い狭い通路、右手前に縄が頭上と左右を十分に通る平らで空いた広場。子どもが縄を振り、広場に空間がある理由を構図で示す。 広場が練習にぴったりであることが空間の対比で伝わる。姿勢や服装を主役にしない。
+15. 同じ黄色い傘と同じ玄関前で小さな一続きの話。左は雨が降り始め、子が閉じた傘を持ったまま空を見上げる。右も雨のまま、同じ子が開いた傘で出かける。間に右向き矢印一つ。 雨が降り始めた後で傘を開く順と因果が分かる。右で晴れさせない。
+16. 架空野球場の本塁を斜め上から。白の投手を手前、赤の走者の片足が白い本塁板を踏む様子を中央で大きく。捕手は球を持たず、審判は両腕を横に広げる。背後の無地の表示板の赤いチームの列だけに一点を丸印で加え、白側は空欄を保つ。 本塁を踏んだ赤の得点が投手側の失点。拳を上げたアウト判定や双方の得点は不可。
+",data/batches/fixed-20261231-normal-206/crop-evidence.json,AI生成イラスト
+126566,あたり,辺り,数などが ぴったり きまらず、その 近くで ある こと。,normal-fixed206-word-126566.png,紙いっぱいに一本の水平な目盛り線。同じ間隔の印を九つ置き、中央の一本だけでなく左右に隣り合う印も含めた中央三本分を薄い青の一つの帯で囲う。両端から少なくとも二本の印は囲い外。,sheets/fixed-20261231-normal-206.png,9,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ扉を真上から見た比較。左端の蝶番で水平な細長い扉を支え、二例とも同じ長さの押す矢印を紙面の下から上へ、扉に直角に置く。左の例では蝶番のすぐ脇、右の例では遠い取っ手に矢印を置く。取っ手側の回転の弧を大きくする。 力の向き・大きさは同じ、蝶番からの距離だけが違う。蝶番を通る押し矢印や扉に平行な矢印は保留。
+2. 真上から横長の楕円軌道一つ。軌道中心から左へ長半径の五分の三の位置（左焦点）に恒星を置き、小天体は楕円の最右端に置く。水平中心線上で結ぶ。 恒星は左端でも中央でもない。右端の小天体と恒星の間が最長。数字や名称は描かない。
+3. 床の一点で回るこまを少し上から。支点一点を通る鉛直の点線と傾いた自転軸を描く。傾いた軸の上端が描く水平円は斜め上の視点で楕円に見え、鉛直線がその中心を貫く。 軸二本の足元は同じ一点。上端軌跡の中心は鉛直線上。図を単なるこまの自転に見せない。
+4. 一続きの山地を横断面で示し、幅広い連続地下帯を暖色の淡い面で明示。その中の一点から拡大枠へ細線を引く。枠では同じ粒状岩が熱と圧力を受けて、鉱物が面状に並ぶ岩に変わる前後を並べる。 山地下の広い帯と岩の組織の変化を両方判別できる。地層の曲がりだけ、火山や溶融を主題にしない。
+5. 海中の岩棚を横から見た接写。岩棚の真下を腹側が上になる向きで泳ぐ小さなアオギハゼを一匹。橙系の体、目を通る細い青い帯、尾びれの付け根の黒点二つ。第一背びれは床側を向く。 岩棚・腹側・背びれの位置で逆さ泳ぎが分かる。青い帯と橙色が識別でき、無地の灰褐色の魚にしない。
+6. 七つの鰓孔が見えるヤツメウナギ一匹の頭部側面を真横から。先端に丸い吸盤口、その後ろに眼一つと、さらに後方へ等間隔の小さい丸い鰓孔七つを一直線に描く。 眼と鰓孔を別に見分け、鰓孔を七つ数えられる。普通の魚の鰓ぶた、余分な穴や顎を描かない。
+7. 岩礁近くのシマゾイ一匹を真横から。黄褐色で背側をやや暗くし、頭から尾の方向へ、側線に沿う明るい帯と背びれの付け根に沿う明るい帯を通す。背景は淡い海水だけ。 主な帯は体長に沿う。胴を上下に横切る縦縞にせず、頭から尾まで切れない。
+8. 同じ床目印を背景に、無地の普段着のダンサーを固定横視点の連続二姿勢で描く。背筋を立て、後ろへ滑る足は足裏を水平にし、もう一方は爪先をつき踵を上げる。次の姿勢では脚の役割を交換し、体が同じ向きのまま床目印より後ろへ移る。 足が床を滑って後退する。走る・跳ぶ・宇宙歩行に見えない。実在の演者や衣装なし。
+9. 紙いっぱいに一本の水平な目盛り線。同じ間隔の印を九つ置き、中央の一本だけでなく左右に隣り合う印も含めた中央三本分を薄い青の一つの帯で囲う。両端から少なくとも二本の印は囲い外。 中心の近くの幅を読み取れる。単一点や目盛り全体を塗らない。
+10. 公園の横向き。口を閉じ重そうなかばんを背負い、肩を落としている子がベンチを横目で見ている。友人がその視線と姿勢に気づき、荷物をどけて座席を空ける。二人を中景、ベンチを中央に。 言葉にしなかった「少し休みたい」を様子から察する。荷物の受け渡しや明示の頼み事に見せない。
+11. 小さな工作の交渉。片側の子が作業場所として空の机一台と筆を出し、もう一人がその提示を見て笑顔でうなずき、机へ道具を置いて始める。提示側の開いた掌と、受ける側のうなずきを見せる。 限られた提示条件を「これで十分」と受け入れた場面。高級品の評価・挑発や闘いに見せない。
+12. 走路を真上から、走る矢印は両段で右向き。上段は青い服が前・赤い服が後ろ。下段は別の横位置から抜き終え、赤い服が前・青い服が後ろ。二段とも同じ木と白い横線を目印にする。 服の色を変えず、左右の順位が明瞭に逆転。両段で順序が同じなら保留。
+13. 古いアラビアの物語に出る想像上の巨鳥を、低い視点から見上げる。灰褐色と灰白色の猛禽風の羽を大きく左右へ。下の地面に小さなヤシと草地を置き、巨鳥との大きさを比べる。 小さな木と対比できる巨大な鳥。炎・発光・長い火の尾・既存作品の意匠なし。
+14. 縄跳びをする場所を選ぶ場面。左奥に物が多い狭い通路、右手前に縄が頭上と左右を十分に通る平らで空いた広場。子どもが縄を振り、広場に空間がある理由を構図で示す。 広場が練習にぴったりであることが空間の対比で伝わる。姿勢や服装を主役にしない。
+15. 同じ黄色い傘と同じ玄関前で小さな一続きの話。左は雨が降り始め、子が閉じた傘を持ったまま空を見上げる。右も雨のまま、同じ子が開いた傘で出かける。間に右向き矢印一つ。 雨が降り始めた後で傘を開く順と因果が分かる。右で晴れさせない。
+16. 架空野球場の本塁を斜め上から。白の投手を手前、赤の走者の片足が白い本塁板を踏む様子を中央で大きく。捕手は球を持たず、審判は両腕を横に広げる。背後の無地の表示板の赤いチームの列だけに一点を丸印で加え、白側は空欄を保つ。 本塁を踏んだ赤の得点が投手側の失点。拳を上げたアウト判定や双方の得点は不可。
+",data/batches/fixed-20261231-normal-206/crop-evidence.json,AI生成イラスト
+126892,くみとる,汲み取る,人がはっきり言わなかった気持ちや考えを、言葉や様子から読み取る。,normal-fixed206-word-126892.png,公園の横向き。口を閉じ重そうなかばんを背負い、肩を落としている子がベンチを横目で見ている。友人がその視線と姿勢に気づき、荷物をどけて座席を空ける。二人を中景、ベンチを中央に。,sheets/fixed-20261231-normal-206.png,10,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ扉を真上から見た比較。左端の蝶番で水平な細長い扉を支え、二例とも同じ長さの押す矢印を紙面の下から上へ、扉に直角に置く。左の例では蝶番のすぐ脇、右の例では遠い取っ手に矢印を置く。取っ手側の回転の弧を大きくする。 力の向き・大きさは同じ、蝶番からの距離だけが違う。蝶番を通る押し矢印や扉に平行な矢印は保留。
+2. 真上から横長の楕円軌道一つ。軌道中心から左へ長半径の五分の三の位置（左焦点）に恒星を置き、小天体は楕円の最右端に置く。水平中心線上で結ぶ。 恒星は左端でも中央でもない。右端の小天体と恒星の間が最長。数字や名称は描かない。
+3. 床の一点で回るこまを少し上から。支点一点を通る鉛直の点線と傾いた自転軸を描く。傾いた軸の上端が描く水平円は斜め上の視点で楕円に見え、鉛直線がその中心を貫く。 軸二本の足元は同じ一点。上端軌跡の中心は鉛直線上。図を単なるこまの自転に見せない。
+4. 一続きの山地を横断面で示し、幅広い連続地下帯を暖色の淡い面で明示。その中の一点から拡大枠へ細線を引く。枠では同じ粒状岩が熱と圧力を受けて、鉱物が面状に並ぶ岩に変わる前後を並べる。 山地下の広い帯と岩の組織の変化を両方判別できる。地層の曲がりだけ、火山や溶融を主題にしない。
+5. 海中の岩棚を横から見た接写。岩棚の真下を腹側が上になる向きで泳ぐ小さなアオギハゼを一匹。橙系の体、目を通る細い青い帯、尾びれの付け根の黒点二つ。第一背びれは床側を向く。 岩棚・腹側・背びれの位置で逆さ泳ぎが分かる。青い帯と橙色が識別でき、無地の灰褐色の魚にしない。
+6. 七つの鰓孔が見えるヤツメウナギ一匹の頭部側面を真横から。先端に丸い吸盤口、その後ろに眼一つと、さらに後方へ等間隔の小さい丸い鰓孔七つを一直線に描く。 眼と鰓孔を別に見分け、鰓孔を七つ数えられる。普通の魚の鰓ぶた、余分な穴や顎を描かない。
+7. 岩礁近くのシマゾイ一匹を真横から。黄褐色で背側をやや暗くし、頭から尾の方向へ、側線に沿う明るい帯と背びれの付け根に沿う明るい帯を通す。背景は淡い海水だけ。 主な帯は体長に沿う。胴を上下に横切る縦縞にせず、頭から尾まで切れない。
+8. 同じ床目印を背景に、無地の普段着のダンサーを固定横視点の連続二姿勢で描く。背筋を立て、後ろへ滑る足は足裏を水平にし、もう一方は爪先をつき踵を上げる。次の姿勢では脚の役割を交換し、体が同じ向きのまま床目印より後ろへ移る。 足が床を滑って後退する。走る・跳ぶ・宇宙歩行に見えない。実在の演者や衣装なし。
+9. 紙いっぱいに一本の水平な目盛り線。同じ間隔の印を九つ置き、中央の一本だけでなく左右に隣り合う印も含めた中央三本分を薄い青の一つの帯で囲う。両端から少なくとも二本の印は囲い外。 中心の近くの幅を読み取れる。単一点や目盛り全体を塗らない。
+10. 公園の横向き。口を閉じ重そうなかばんを背負い、肩を落としている子がベンチを横目で見ている。友人がその視線と姿勢に気づき、荷物をどけて座席を空ける。二人を中景、ベンチを中央に。 言葉にしなかった「少し休みたい」を様子から察する。荷物の受け渡しや明示の頼み事に見せない。
+11. 小さな工作の交渉。片側の子が作業場所として空の机一台と筆を出し、もう一人がその提示を見て笑顔でうなずき、机へ道具を置いて始める。提示側の開いた掌と、受ける側のうなずきを見せる。 限られた提示条件を「これで十分」と受け入れた場面。高級品の評価・挑発や闘いに見せない。
+12. 走路を真上から、走る矢印は両段で右向き。上段は青い服が前・赤い服が後ろ。下段は別の横位置から抜き終え、赤い服が前・青い服が後ろ。二段とも同じ木と白い横線を目印にする。 服の色を変えず、左右の順位が明瞭に逆転。両段で順序が同じなら保留。
+13. 古いアラビアの物語に出る想像上の巨鳥を、低い視点から見上げる。灰褐色と灰白色の猛禽風の羽を大きく左右へ。下の地面に小さなヤシと草地を置き、巨鳥との大きさを比べる。 小さな木と対比できる巨大な鳥。炎・発光・長い火の尾・既存作品の意匠なし。
+14. 縄跳びをする場所を選ぶ場面。左奥に物が多い狭い通路、右手前に縄が頭上と左右を十分に通る平らで空いた広場。子どもが縄を振り、広場に空間がある理由を構図で示す。 広場が練習にぴったりであることが空間の対比で伝わる。姿勢や服装を主役にしない。
+15. 同じ黄色い傘と同じ玄関前で小さな一続きの話。左は雨が降り始め、子が閉じた傘を持ったまま空を見上げる。右も雨のまま、同じ子が開いた傘で出かける。間に右向き矢印一つ。 雨が降り始めた後で傘を開く順と因果が分かる。右で晴れさせない。
+16. 架空野球場の本塁を斜め上から。白の投手を手前、赤の走者の片足が白い本塁板を踏む様子を中央で大きく。捕手は球を持たず、審判は両腕を横に広げる。背後の無地の表示板の赤いチームの列だけに一点を丸印で加え、白側は空欄を保つ。 本塁を踏んだ赤の得点が投手側の失点。拳を上げたアウト判定や双方の得点は不可。
+",data/batches/fixed-20261231-normal-206/crop-evidence.json,AI生成イラスト
+126968,じょうとう,上等,その条件で十分だ、望むところだ、という気持ちを表す言い方。,normal-fixed206-word-126968.png,小さな工作の交渉。片側の子が作業場所として空の机一台と筆を出し、もう一人がその提示を見て笑顔でうなずき、机へ道具を置いて始める。提示側の開いた掌と、受ける側のうなずきを見せる。,sheets/fixed-20261231-normal-206.png,11,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ扉を真上から見た比較。左端の蝶番で水平な細長い扉を支え、二例とも同じ長さの押す矢印を紙面の下から上へ、扉に直角に置く。左の例では蝶番のすぐ脇、右の例では遠い取っ手に矢印を置く。取っ手側の回転の弧を大きくする。 力の向き・大きさは同じ、蝶番からの距離だけが違う。蝶番を通る押し矢印や扉に平行な矢印は保留。
+2. 真上から横長の楕円軌道一つ。軌道中心から左へ長半径の五分の三の位置（左焦点）に恒星を置き、小天体は楕円の最右端に置く。水平中心線上で結ぶ。 恒星は左端でも中央でもない。右端の小天体と恒星の間が最長。数字や名称は描かない。
+3. 床の一点で回るこまを少し上から。支点一点を通る鉛直の点線と傾いた自転軸を描く。傾いた軸の上端が描く水平円は斜め上の視点で楕円に見え、鉛直線がその中心を貫く。 軸二本の足元は同じ一点。上端軌跡の中心は鉛直線上。図を単なるこまの自転に見せない。
+4. 一続きの山地を横断面で示し、幅広い連続地下帯を暖色の淡い面で明示。その中の一点から拡大枠へ細線を引く。枠では同じ粒状岩が熱と圧力を受けて、鉱物が面状に並ぶ岩に変わる前後を並べる。 山地下の広い帯と岩の組織の変化を両方判別できる。地層の曲がりだけ、火山や溶融を主題にしない。
+5. 海中の岩棚を横から見た接写。岩棚の真下を腹側が上になる向きで泳ぐ小さなアオギハゼを一匹。橙系の体、目を通る細い青い帯、尾びれの付け根の黒点二つ。第一背びれは床側を向く。 岩棚・腹側・背びれの位置で逆さ泳ぎが分かる。青い帯と橙色が識別でき、無地の灰褐色の魚にしない。
+6. 七つの鰓孔が見えるヤツメウナギ一匹の頭部側面を真横から。先端に丸い吸盤口、その後ろに眼一つと、さらに後方へ等間隔の小さい丸い鰓孔七つを一直線に描く。 眼と鰓孔を別に見分け、鰓孔を七つ数えられる。普通の魚の鰓ぶた、余分な穴や顎を描かない。
+7. 岩礁近くのシマゾイ一匹を真横から。黄褐色で背側をやや暗くし、頭から尾の方向へ、側線に沿う明るい帯と背びれの付け根に沿う明るい帯を通す。背景は淡い海水だけ。 主な帯は体長に沿う。胴を上下に横切る縦縞にせず、頭から尾まで切れない。
+8. 同じ床目印を背景に、無地の普段着のダンサーを固定横視点の連続二姿勢で描く。背筋を立て、後ろへ滑る足は足裏を水平にし、もう一方は爪先をつき踵を上げる。次の姿勢では脚の役割を交換し、体が同じ向きのまま床目印より後ろへ移る。 足が床を滑って後退する。走る・跳ぶ・宇宙歩行に見えない。実在の演者や衣装なし。
+9. 紙いっぱいに一本の水平な目盛り線。同じ間隔の印を九つ置き、中央の一本だけでなく左右に隣り合う印も含めた中央三本分を薄い青の一つの帯で囲う。両端から少なくとも二本の印は囲い外。 中心の近くの幅を読み取れる。単一点や目盛り全体を塗らない。
+10. 公園の横向き。口を閉じ重そうなかばんを背負い、肩を落としている子がベンチを横目で見ている。友人がその視線と姿勢に気づき、荷物をどけて座席を空ける。二人を中景、ベンチを中央に。 言葉にしなかった「少し休みたい」を様子から察する。荷物の受け渡しや明示の頼み事に見せない。
+11. 小さな工作の交渉。片側の子が作業場所として空の机一台と筆を出し、もう一人がその提示を見て笑顔でうなずき、机へ道具を置いて始める。提示側の開いた掌と、受ける側のうなずきを見せる。 限られた提示条件を「これで十分」と受け入れた場面。高級品の評価・挑発や闘いに見せない。
+12. 走路を真上から、走る矢印は両段で右向き。上段は青い服が前・赤い服が後ろ。下段は別の横位置から抜き終え、赤い服が前・青い服が後ろ。二段とも同じ木と白い横線を目印にする。 服の色を変えず、左右の順位が明瞭に逆転。両段で順序が同じなら保留。
+13. 古いアラビアの物語に出る想像上の巨鳥を、低い視点から見上げる。灰褐色と灰白色の猛禽風の羽を大きく左右へ。下の地面に小さなヤシと草地を置き、巨鳥との大きさを比べる。 小さな木と対比できる巨大な鳥。炎・発光・長い火の尾・既存作品の意匠なし。
+14. 縄跳びをする場所を選ぶ場面。左奥に物が多い狭い通路、右手前に縄が頭上と左右を十分に通る平らで空いた広場。子どもが縄を振り、広場に空間がある理由を構図で示す。 広場が練習にぴったりであることが空間の対比で伝わる。姿勢や服装を主役にしない。
+15. 同じ黄色い傘と同じ玄関前で小さな一続きの話。左は雨が降り始め、子が閉じた傘を持ったまま空を見上げる。右も雨のまま、同じ子が開いた傘で出かける。間に右向き矢印一つ。 雨が降り始めた後で傘を開く順と因果が分かる。右で晴れさせない。
+16. 架空野球場の本塁を斜め上から。白の投手を手前、赤の走者の片足が白い本塁板を踏む様子を中央で大きく。捕手は球を持たず、審判は両腕を横に広げる。背後の無地の表示板の赤いチームの列だけに一点を丸印で加え、白側は空欄を保つ。 本塁を踏んだ赤の得点が投手側の失点。拳を上げたアウト判定や双方の得点は不可。
+",data/batches/fixed-20261231-normal-206/crop-evidence.json,AI生成イラスト
+127137,ぬく,抜く,まえを すすむ ひとなどに おいついて、さきへ いく。,normal-fixed206-word-127137.png,走路を真上から、走る矢印は両段で右向き。上段は青い服が前・赤い服が後ろ。下段は別の横位置から抜き終え、赤い服が前・青い服が後ろ。二段とも同じ木と白い横線を目印にする。,sheets/fixed-20261231-normal-206.png,12,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ扉を真上から見た比較。左端の蝶番で水平な細長い扉を支え、二例とも同じ長さの押す矢印を紙面の下から上へ、扉に直角に置く。左の例では蝶番のすぐ脇、右の例では遠い取っ手に矢印を置く。取っ手側の回転の弧を大きくする。 力の向き・大きさは同じ、蝶番からの距離だけが違う。蝶番を通る押し矢印や扉に平行な矢印は保留。
+2. 真上から横長の楕円軌道一つ。軌道中心から左へ長半径の五分の三の位置（左焦点）に恒星を置き、小天体は楕円の最右端に置く。水平中心線上で結ぶ。 恒星は左端でも中央でもない。右端の小天体と恒星の間が最長。数字や名称は描かない。
+3. 床の一点で回るこまを少し上から。支点一点を通る鉛直の点線と傾いた自転軸を描く。傾いた軸の上端が描く水平円は斜め上の視点で楕円に見え、鉛直線がその中心を貫く。 軸二本の足元は同じ一点。上端軌跡の中心は鉛直線上。図を単なるこまの自転に見せない。
+4. 一続きの山地を横断面で示し、幅広い連続地下帯を暖色の淡い面で明示。その中の一点から拡大枠へ細線を引く。枠では同じ粒状岩が熱と圧力を受けて、鉱物が面状に並ぶ岩に変わる前後を並べる。 山地下の広い帯と岩の組織の変化を両方判別できる。地層の曲がりだけ、火山や溶融を主題にしない。
+5. 海中の岩棚を横から見た接写。岩棚の真下を腹側が上になる向きで泳ぐ小さなアオギハゼを一匹。橙系の体、目を通る細い青い帯、尾びれの付け根の黒点二つ。第一背びれは床側を向く。 岩棚・腹側・背びれの位置で逆さ泳ぎが分かる。青い帯と橙色が識別でき、無地の灰褐色の魚にしない。
+6. 七つの鰓孔が見えるヤツメウナギ一匹の頭部側面を真横から。先端に丸い吸盤口、その後ろに眼一つと、さらに後方へ等間隔の小さい丸い鰓孔七つを一直線に描く。 眼と鰓孔を別に見分け、鰓孔を七つ数えられる。普通の魚の鰓ぶた、余分な穴や顎を描かない。
+7. 岩礁近くのシマゾイ一匹を真横から。黄褐色で背側をやや暗くし、頭から尾の方向へ、側線に沿う明るい帯と背びれの付け根に沿う明るい帯を通す。背景は淡い海水だけ。 主な帯は体長に沿う。胴を上下に横切る縦縞にせず、頭から尾まで切れない。
+8. 同じ床目印を背景に、無地の普段着のダンサーを固定横視点の連続二姿勢で描く。背筋を立て、後ろへ滑る足は足裏を水平にし、もう一方は爪先をつき踵を上げる。次の姿勢では脚の役割を交換し、体が同じ向きのまま床目印より後ろへ移る。 足が床を滑って後退する。走る・跳ぶ・宇宙歩行に見えない。実在の演者や衣装なし。
+9. 紙いっぱいに一本の水平な目盛り線。同じ間隔の印を九つ置き、中央の一本だけでなく左右に隣り合う印も含めた中央三本分を薄い青の一つの帯で囲う。両端から少なくとも二本の印は囲い外。 中心の近くの幅を読み取れる。単一点や目盛り全体を塗らない。
+10. 公園の横向き。口を閉じ重そうなかばんを背負い、肩を落としている子がベンチを横目で見ている。友人がその視線と姿勢に気づき、荷物をどけて座席を空ける。二人を中景、ベンチを中央に。 言葉にしなかった「少し休みたい」を様子から察する。荷物の受け渡しや明示の頼み事に見せない。
+11. 小さな工作の交渉。片側の子が作業場所として空の机一台と筆を出し、もう一人がその提示を見て笑顔でうなずき、机へ道具を置いて始める。提示側の開いた掌と、受ける側のうなずきを見せる。 限られた提示条件を「これで十分」と受け入れた場面。高級品の評価・挑発や闘いに見せない。
+12. 走路を真上から、走る矢印は両段で右向き。上段は青い服が前・赤い服が後ろ。下段は別の横位置から抜き終え、赤い服が前・青い服が後ろ。二段とも同じ木と白い横線を目印にする。 服の色を変えず、左右の順位が明瞭に逆転。両段で順序が同じなら保留。
+13. 古いアラビアの物語に出る想像上の巨鳥を、低い視点から見上げる。灰褐色と灰白色の猛禽風の羽を大きく左右へ。下の地面に小さなヤシと草地を置き、巨鳥との大きさを比べる。 小さな木と対比できる巨大な鳥。炎・発光・長い火の尾・既存作品の意匠なし。
+14. 縄跳びをする場所を選ぶ場面。左奥に物が多い狭い通路、右手前に縄が頭上と左右を十分に通る平らで空いた広場。子どもが縄を振り、広場に空間がある理由を構図で示す。 広場が練習にぴったりであることが空間の対比で伝わる。姿勢や服装を主役にしない。
+15. 同じ黄色い傘と同じ玄関前で小さな一続きの話。左は雨が降り始め、子が閉じた傘を持ったまま空を見上げる。右も雨のまま、同じ子が開いた傘で出かける。間に右向き矢印一つ。 雨が降り始めた後で傘を開く順と因果が分かる。右で晴れさせない。
+16. 架空野球場の本塁を斜め上から。白の投手を手前、赤の走者の片足が白い本塁板を踏む様子を中央で大きく。捕手は球を持たず、審判は両腕を横に広げる。背後の無地の表示板の赤いチームの列だけに一点を丸印で加え、白側は空欄を保つ。 本塁を踏んだ赤の得点が投手側の失点。拳を上げたアウト判定や双方の得点は不可。
+",data/batches/fixed-20261231-normal-206/crop-evidence.json,AI生成イラスト
+127663,ろっく,ロック,アラビアなどの物語に現れる、とても大きな想像上の鳥。,normal-fixed206-word-127663.png,古いアラビアの物語に出る想像上の巨鳥を、低い視点から見上げる。灰褐色と灰白色の猛禽風の羽を大きく左右へ。下の地面に小さなヤシと草地を置き、巨鳥との大きさを比べる。,sheets/fixed-20261231-normal-206.png,13,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ扉を真上から見た比較。左端の蝶番で水平な細長い扉を支え、二例とも同じ長さの押す矢印を紙面の下から上へ、扉に直角に置く。左の例では蝶番のすぐ脇、右の例では遠い取っ手に矢印を置く。取っ手側の回転の弧を大きくする。 力の向き・大きさは同じ、蝶番からの距離だけが違う。蝶番を通る押し矢印や扉に平行な矢印は保留。
+2. 真上から横長の楕円軌道一つ。軌道中心から左へ長半径の五分の三の位置（左焦点）に恒星を置き、小天体は楕円の最右端に置く。水平中心線上で結ぶ。 恒星は左端でも中央でもない。右端の小天体と恒星の間が最長。数字や名称は描かない。
+3. 床の一点で回るこまを少し上から。支点一点を通る鉛直の点線と傾いた自転軸を描く。傾いた軸の上端が描く水平円は斜め上の視点で楕円に見え、鉛直線がその中心を貫く。 軸二本の足元は同じ一点。上端軌跡の中心は鉛直線上。図を単なるこまの自転に見せない。
+4. 一続きの山地を横断面で示し、幅広い連続地下帯を暖色の淡い面で明示。その中の一点から拡大枠へ細線を引く。枠では同じ粒状岩が熱と圧力を受けて、鉱物が面状に並ぶ岩に変わる前後を並べる。 山地下の広い帯と岩の組織の変化を両方判別できる。地層の曲がりだけ、火山や溶融を主題にしない。
+5. 海中の岩棚を横から見た接写。岩棚の真下を腹側が上になる向きで泳ぐ小さなアオギハゼを一匹。橙系の体、目を通る細い青い帯、尾びれの付け根の黒点二つ。第一背びれは床側を向く。 岩棚・腹側・背びれの位置で逆さ泳ぎが分かる。青い帯と橙色が識別でき、無地の灰褐色の魚にしない。
+6. 七つの鰓孔が見えるヤツメウナギ一匹の頭部側面を真横から。先端に丸い吸盤口、その後ろに眼一つと、さらに後方へ等間隔の小さい丸い鰓孔七つを一直線に描く。 眼と鰓孔を別に見分け、鰓孔を七つ数えられる。普通の魚の鰓ぶた、余分な穴や顎を描かない。
+7. 岩礁近くのシマゾイ一匹を真横から。黄褐色で背側をやや暗くし、頭から尾の方向へ、側線に沿う明るい帯と背びれの付け根に沿う明るい帯を通す。背景は淡い海水だけ。 主な帯は体長に沿う。胴を上下に横切る縦縞にせず、頭から尾まで切れない。
+8. 同じ床目印を背景に、無地の普段着のダンサーを固定横視点の連続二姿勢で描く。背筋を立て、後ろへ滑る足は足裏を水平にし、もう一方は爪先をつき踵を上げる。次の姿勢では脚の役割を交換し、体が同じ向きのまま床目印より後ろへ移る。 足が床を滑って後退する。走る・跳ぶ・宇宙歩行に見えない。実在の演者や衣装なし。
+9. 紙いっぱいに一本の水平な目盛り線。同じ間隔の印を九つ置き、中央の一本だけでなく左右に隣り合う印も含めた中央三本分を薄い青の一つの帯で囲う。両端から少なくとも二本の印は囲い外。 中心の近くの幅を読み取れる。単一点や目盛り全体を塗らない。
+10. 公園の横向き。口を閉じ重そうなかばんを背負い、肩を落としている子がベンチを横目で見ている。友人がその視線と姿勢に気づき、荷物をどけて座席を空ける。二人を中景、ベンチを中央に。 言葉にしなかった「少し休みたい」を様子から察する。荷物の受け渡しや明示の頼み事に見せない。
+11. 小さな工作の交渉。片側の子が作業場所として空の机一台と筆を出し、もう一人がその提示を見て笑顔でうなずき、机へ道具を置いて始める。提示側の開いた掌と、受ける側のうなずきを見せる。 限られた提示条件を「これで十分」と受け入れた場面。高級品の評価・挑発や闘いに見せない。
+12. 走路を真上から、走る矢印は両段で右向き。上段は青い服が前・赤い服が後ろ。下段は別の横位置から抜き終え、赤い服が前・青い服が後ろ。二段とも同じ木と白い横線を目印にする。 服の色を変えず、左右の順位が明瞭に逆転。両段で順序が同じなら保留。
+13. 古いアラビアの物語に出る想像上の巨鳥を、低い視点から見上げる。灰褐色と灰白色の猛禽風の羽を大きく左右へ。下の地面に小さなヤシと草地を置き、巨鳥との大きさを比べる。 小さな木と対比できる巨大な鳥。炎・発光・長い火の尾・既存作品の意匠なし。
+14. 縄跳びをする場所を選ぶ場面。左奥に物が多い狭い通路、右手前に縄が頭上と左右を十分に通る平らで空いた広場。子どもが縄を振り、広場に空間がある理由を構図で示す。 広場が練習にぴったりであることが空間の対比で伝わる。姿勢や服装を主役にしない。
+15. 同じ黄色い傘と同じ玄関前で小さな一続きの話。左は雨が降り始め、子が閉じた傘を持ったまま空を見上げる。右も雨のまま、同じ子が開いた傘で出かける。間に右向き矢印一つ。 雨が降り始めた後で傘を開く順と因果が分かる。右で晴れさせない。
+16. 架空野球場の本塁を斜め上から。白の投手を手前、赤の走者の片足が白い本塁板を踏む様子を中央で大きく。捕手は球を持たず、審判は両腕を横に広げる。背後の無地の表示板の赤いチームの列だけに一点を丸印で加え、白側は空欄を保つ。 本塁を踏んだ赤の得点が投手側の失点。拳を上げたアウト判定や双方の得点は不可。
+",data/batches/fixed-20261231-normal-206/crop-evidence.json,AI生成イラスト
+128076,かっこう,格好,何かをするのにちょうどよいこと。「格好の練習場所」のように使う。,normal-fixed206-word-128076.png,縄跳びをする場所を選ぶ場面。左奥に物が多い狭い通路、右手前に縄が頭上と左右を十分に通る平らで空いた広場。子どもが縄を振り、広場に空間がある理由を構図で示す。,sheets/fixed-20261231-normal-206.png,14,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ扉を真上から見た比較。左端の蝶番で水平な細長い扉を支え、二例とも同じ長さの押す矢印を紙面の下から上へ、扉に直角に置く。左の例では蝶番のすぐ脇、右の例では遠い取っ手に矢印を置く。取っ手側の回転の弧を大きくする。 力の向き・大きさは同じ、蝶番からの距離だけが違う。蝶番を通る押し矢印や扉に平行な矢印は保留。
+2. 真上から横長の楕円軌道一つ。軌道中心から左へ長半径の五分の三の位置（左焦点）に恒星を置き、小天体は楕円の最右端に置く。水平中心線上で結ぶ。 恒星は左端でも中央でもない。右端の小天体と恒星の間が最長。数字や名称は描かない。
+3. 床の一点で回るこまを少し上から。支点一点を通る鉛直の点線と傾いた自転軸を描く。傾いた軸の上端が描く水平円は斜め上の視点で楕円に見え、鉛直線がその中心を貫く。 軸二本の足元は同じ一点。上端軌跡の中心は鉛直線上。図を単なるこまの自転に見せない。
+4. 一続きの山地を横断面で示し、幅広い連続地下帯を暖色の淡い面で明示。その中の一点から拡大枠へ細線を引く。枠では同じ粒状岩が熱と圧力を受けて、鉱物が面状に並ぶ岩に変わる前後を並べる。 山地下の広い帯と岩の組織の変化を両方判別できる。地層の曲がりだけ、火山や溶融を主題にしない。
+5. 海中の岩棚を横から見た接写。岩棚の真下を腹側が上になる向きで泳ぐ小さなアオギハゼを一匹。橙系の体、目を通る細い青い帯、尾びれの付け根の黒点二つ。第一背びれは床側を向く。 岩棚・腹側・背びれの位置で逆さ泳ぎが分かる。青い帯と橙色が識別でき、無地の灰褐色の魚にしない。
+6. 七つの鰓孔が見えるヤツメウナギ一匹の頭部側面を真横から。先端に丸い吸盤口、その後ろに眼一つと、さらに後方へ等間隔の小さい丸い鰓孔七つを一直線に描く。 眼と鰓孔を別に見分け、鰓孔を七つ数えられる。普通の魚の鰓ぶた、余分な穴や顎を描かない。
+7. 岩礁近くのシマゾイ一匹を真横から。黄褐色で背側をやや暗くし、頭から尾の方向へ、側線に沿う明るい帯と背びれの付け根に沿う明るい帯を通す。背景は淡い海水だけ。 主な帯は体長に沿う。胴を上下に横切る縦縞にせず、頭から尾まで切れない。
+8. 同じ床目印を背景に、無地の普段着のダンサーを固定横視点の連続二姿勢で描く。背筋を立て、後ろへ滑る足は足裏を水平にし、もう一方は爪先をつき踵を上げる。次の姿勢では脚の役割を交換し、体が同じ向きのまま床目印より後ろへ移る。 足が床を滑って後退する。走る・跳ぶ・宇宙歩行に見えない。実在の演者や衣装なし。
+9. 紙いっぱいに一本の水平な目盛り線。同じ間隔の印を九つ置き、中央の一本だけでなく左右に隣り合う印も含めた中央三本分を薄い青の一つの帯で囲う。両端から少なくとも二本の印は囲い外。 中心の近くの幅を読み取れる。単一点や目盛り全体を塗らない。
+10. 公園の横向き。口を閉じ重そうなかばんを背負い、肩を落としている子がベンチを横目で見ている。友人がその視線と姿勢に気づき、荷物をどけて座席を空ける。二人を中景、ベンチを中央に。 言葉にしなかった「少し休みたい」を様子から察する。荷物の受け渡しや明示の頼み事に見せない。
+11. 小さな工作の交渉。片側の子が作業場所として空の机一台と筆を出し、もう一人がその提示を見て笑顔でうなずき、机へ道具を置いて始める。提示側の開いた掌と、受ける側のうなずきを見せる。 限られた提示条件を「これで十分」と受け入れた場面。高級品の評価・挑発や闘いに見せない。
+12. 走路を真上から、走る矢印は両段で右向き。上段は青い服が前・赤い服が後ろ。下段は別の横位置から抜き終え、赤い服が前・青い服が後ろ。二段とも同じ木と白い横線を目印にする。 服の色を変えず、左右の順位が明瞭に逆転。両段で順序が同じなら保留。
+13. 古いアラビアの物語に出る想像上の巨鳥を、低い視点から見上げる。灰褐色と灰白色の猛禽風の羽を大きく左右へ。下の地面に小さなヤシと草地を置き、巨鳥との大きさを比べる。 小さな木と対比できる巨大な鳥。炎・発光・長い火の尾・既存作品の意匠なし。
+14. 縄跳びをする場所を選ぶ場面。左奥に物が多い狭い通路、右手前に縄が頭上と左右を十分に通る平らで空いた広場。子どもが縄を振り、広場に空間がある理由を構図で示す。 広場が練習にぴったりであることが空間の対比で伝わる。姿勢や服装を主役にしない。
+15. 同じ黄色い傘と同じ玄関前で小さな一続きの話。左は雨が降り始め、子が閉じた傘を持ったまま空を見上げる。右も雨のまま、同じ子が開いた傘で出かける。間に右向き矢印一つ。 雨が降り始めた後で傘を開く順と因果が分かる。右で晴れさせない。
+16. 架空野球場の本塁を斜め上から。白の投手を手前、赤の走者の片足が白い本塁板を踏む様子を中央で大きく。捕手は球を持たず、審判は両腕を横に広げる。背後の無地の表示板の赤いチームの列だけに一点を丸印で加え、白側は空欄を保つ。 本塁を踏んだ赤の得点が投手側の失点。拳を上げたアウト判定や双方の得点は不可。
+",data/batches/fixed-20261231-normal-206/crop-evidence.json,AI生成イラスト
+128258,ぜんご,前後,ものごとのつながりや順番。「話の前後」などと使う。,normal-fixed206-word-128258.png,同じ黄色い傘と同じ玄関前で小さな一続きの話。左は雨が降り始め、子が閉じた傘を持ったまま空を見上げる。右も雨のまま、同じ子が開いた傘で出かける。間に右向き矢印一つ。,sheets/fixed-20261231-normal-206.png,15,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ扉を真上から見た比較。左端の蝶番で水平な細長い扉を支え、二例とも同じ長さの押す矢印を紙面の下から上へ、扉に直角に置く。左の例では蝶番のすぐ脇、右の例では遠い取っ手に矢印を置く。取っ手側の回転の弧を大きくする。 力の向き・大きさは同じ、蝶番からの距離だけが違う。蝶番を通る押し矢印や扉に平行な矢印は保留。
+2. 真上から横長の楕円軌道一つ。軌道中心から左へ長半径の五分の三の位置（左焦点）に恒星を置き、小天体は楕円の最右端に置く。水平中心線上で結ぶ。 恒星は左端でも中央でもない。右端の小天体と恒星の間が最長。数字や名称は描かない。
+3. 床の一点で回るこまを少し上から。支点一点を通る鉛直の点線と傾いた自転軸を描く。傾いた軸の上端が描く水平円は斜め上の視点で楕円に見え、鉛直線がその中心を貫く。 軸二本の足元は同じ一点。上端軌跡の中心は鉛直線上。図を単なるこまの自転に見せない。
+4. 一続きの山地を横断面で示し、幅広い連続地下帯を暖色の淡い面で明示。その中の一点から拡大枠へ細線を引く。枠では同じ粒状岩が熱と圧力を受けて、鉱物が面状に並ぶ岩に変わる前後を並べる。 山地下の広い帯と岩の組織の変化を両方判別できる。地層の曲がりだけ、火山や溶融を主題にしない。
+5. 海中の岩棚を横から見た接写。岩棚の真下を腹側が上になる向きで泳ぐ小さなアオギハゼを一匹。橙系の体、目を通る細い青い帯、尾びれの付け根の黒点二つ。第一背びれは床側を向く。 岩棚・腹側・背びれの位置で逆さ泳ぎが分かる。青い帯と橙色が識別でき、無地の灰褐色の魚にしない。
+6. 七つの鰓孔が見えるヤツメウナギ一匹の頭部側面を真横から。先端に丸い吸盤口、その後ろに眼一つと、さらに後方へ等間隔の小さい丸い鰓孔七つを一直線に描く。 眼と鰓孔を別に見分け、鰓孔を七つ数えられる。普通の魚の鰓ぶた、余分な穴や顎を描かない。
+7. 岩礁近くのシマゾイ一匹を真横から。黄褐色で背側をやや暗くし、頭から尾の方向へ、側線に沿う明るい帯と背びれの付け根に沿う明るい帯を通す。背景は淡い海水だけ。 主な帯は体長に沿う。胴を上下に横切る縦縞にせず、頭から尾まで切れない。
+8. 同じ床目印を背景に、無地の普段着のダンサーを固定横視点の連続二姿勢で描く。背筋を立て、後ろへ滑る足は足裏を水平にし、もう一方は爪先をつき踵を上げる。次の姿勢では脚の役割を交換し、体が同じ向きのまま床目印より後ろへ移る。 足が床を滑って後退する。走る・跳ぶ・宇宙歩行に見えない。実在の演者や衣装なし。
+9. 紙いっぱいに一本の水平な目盛り線。同じ間隔の印を九つ置き、中央の一本だけでなく左右に隣り合う印も含めた中央三本分を薄い青の一つの帯で囲う。両端から少なくとも二本の印は囲い外。 中心の近くの幅を読み取れる。単一点や目盛り全体を塗らない。
+10. 公園の横向き。口を閉じ重そうなかばんを背負い、肩を落としている子がベンチを横目で見ている。友人がその視線と姿勢に気づき、荷物をどけて座席を空ける。二人を中景、ベンチを中央に。 言葉にしなかった「少し休みたい」を様子から察する。荷物の受け渡しや明示の頼み事に見せない。
+11. 小さな工作の交渉。片側の子が作業場所として空の机一台と筆を出し、もう一人がその提示を見て笑顔でうなずき、机へ道具を置いて始める。提示側の開いた掌と、受ける側のうなずきを見せる。 限られた提示条件を「これで十分」と受け入れた場面。高級品の評価・挑発や闘いに見せない。
+12. 走路を真上から、走る矢印は両段で右向き。上段は青い服が前・赤い服が後ろ。下段は別の横位置から抜き終え、赤い服が前・青い服が後ろ。二段とも同じ木と白い横線を目印にする。 服の色を変えず、左右の順位が明瞭に逆転。両段で順序が同じなら保留。
+13. 古いアラビアの物語に出る想像上の巨鳥を、低い視点から見上げる。灰褐色と灰白色の猛禽風の羽を大きく左右へ。下の地面に小さなヤシと草地を置き、巨鳥との大きさを比べる。 小さな木と対比できる巨大な鳥。炎・発光・長い火の尾・既存作品の意匠なし。
+14. 縄跳びをする場所を選ぶ場面。左奥に物が多い狭い通路、右手前に縄が頭上と左右を十分に通る平らで空いた広場。子どもが縄を振り、広場に空間がある理由を構図で示す。 広場が練習にぴったりであることが空間の対比で伝わる。姿勢や服装を主役にしない。
+15. 同じ黄色い傘と同じ玄関前で小さな一続きの話。左は雨が降り始め、子が閉じた傘を持ったまま空を見上げる。右も雨のまま、同じ子が開いた傘で出かける。間に右向き矢印一つ。 雨が降り始めた後で傘を開く順と因果が分かる。右で晴れさせない。
+16. 架空野球場の本塁を斜め上から。白の投手を手前、赤の走者の片足が白い本塁板を踏む様子を中央で大きく。捕手は球を持たず、審判は両腕を横に広げる。背後の無地の表示板の赤いチームの列だけに一点を丸印で加え、白側は空欄を保つ。 本塁を踏んだ赤の得点が投手側の失点。拳を上げたアウト判定や双方の得点は不可。
+",data/batches/fixed-20261231-normal-206/crop-evidence.json,AI生成イラスト
+128322,しってん,失点,野球で、その投手に記録される、相手に取られた点。,normal-fixed206-word-128322.png,架空野球場の本塁を斜め上から。白の投手を手前、赤の走者の片足が白い本塁板を踏む様子を中央で大きく。捕手は球を持たず、審判は両腕を横に広げる。背後の無地の表示板の赤いチームの列だけに一点を丸印で加え、白側は空欄を保つ。,sheets/fixed-20261231-normal-206.png,16,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 同じ扉を真上から見た比較。左端の蝶番で水平な細長い扉を支え、二例とも同じ長さの押す矢印を紙面の下から上へ、扉に直角に置く。左の例では蝶番のすぐ脇、右の例では遠い取っ手に矢印を置く。取っ手側の回転の弧を大きくする。 力の向き・大きさは同じ、蝶番からの距離だけが違う。蝶番を通る押し矢印や扉に平行な矢印は保留。
+2. 真上から横長の楕円軌道一つ。軌道中心から左へ長半径の五分の三の位置（左焦点）に恒星を置き、小天体は楕円の最右端に置く。水平中心線上で結ぶ。 恒星は左端でも中央でもない。右端の小天体と恒星の間が最長。数字や名称は描かない。
+3. 床の一点で回るこまを少し上から。支点一点を通る鉛直の点線と傾いた自転軸を描く。傾いた軸の上端が描く水平円は斜め上の視点で楕円に見え、鉛直線がその中心を貫く。 軸二本の足元は同じ一点。上端軌跡の中心は鉛直線上。図を単なるこまの自転に見せない。
+4. 一続きの山地を横断面で示し、幅広い連続地下帯を暖色の淡い面で明示。その中の一点から拡大枠へ細線を引く。枠では同じ粒状岩が熱と圧力を受けて、鉱物が面状に並ぶ岩に変わる前後を並べる。 山地下の広い帯と岩の組織の変化を両方判別できる。地層の曲がりだけ、火山や溶融を主題にしない。
+5. 海中の岩棚を横から見た接写。岩棚の真下を腹側が上になる向きで泳ぐ小さなアオギハゼを一匹。橙系の体、目を通る細い青い帯、尾びれの付け根の黒点二つ。第一背びれは床側を向く。 岩棚・腹側・背びれの位置で逆さ泳ぎが分かる。青い帯と橙色が識別でき、無地の灰褐色の魚にしない。
+6. 七つの鰓孔が見えるヤツメウナギ一匹の頭部側面を真横から。先端に丸い吸盤口、その後ろに眼一つと、さらに後方へ等間隔の小さい丸い鰓孔七つを一直線に描く。 眼と鰓孔を別に見分け、鰓孔を七つ数えられる。普通の魚の鰓ぶた、余分な穴や顎を描かない。
+7. 岩礁近くのシマゾイ一匹を真横から。黄褐色で背側をやや暗くし、頭から尾の方向へ、側線に沿う明るい帯と背びれの付け根に沿う明るい帯を通す。背景は淡い海水だけ。 主な帯は体長に沿う。胴を上下に横切る縦縞にせず、頭から尾まで切れない。
+8. 同じ床目印を背景に、無地の普段着のダンサーを固定横視点の連続二姿勢で描く。背筋を立て、後ろへ滑る足は足裏を水平にし、もう一方は爪先をつき踵を上げる。次の姿勢では脚の役割を交換し、体が同じ向きのまま床目印より後ろへ移る。 足が床を滑って後退する。走る・跳ぶ・宇宙歩行に見えない。実在の演者や衣装なし。
+9. 紙いっぱいに一本の水平な目盛り線。同じ間隔の印を九つ置き、中央の一本だけでなく左右に隣り合う印も含めた中央三本分を薄い青の一つの帯で囲う。両端から少なくとも二本の印は囲い外。 中心の近くの幅を読み取れる。単一点や目盛り全体を塗らない。
+10. 公園の横向き。口を閉じ重そうなかばんを背負い、肩を落としている子がベンチを横目で見ている。友人がその視線と姿勢に気づき、荷物をどけて座席を空ける。二人を中景、ベンチを中央に。 言葉にしなかった「少し休みたい」を様子から察する。荷物の受け渡しや明示の頼み事に見せない。
+11. 小さな工作の交渉。片側の子が作業場所として空の机一台と筆を出し、もう一人がその提示を見て笑顔でうなずき、机へ道具を置いて始める。提示側の開いた掌と、受ける側のうなずきを見せる。 限られた提示条件を「これで十分」と受け入れた場面。高級品の評価・挑発や闘いに見せない。
+12. 走路を真上から、走る矢印は両段で右向き。上段は青い服が前・赤い服が後ろ。下段は別の横位置から抜き終え、赤い服が前・青い服が後ろ。二段とも同じ木と白い横線を目印にする。 服の色を変えず、左右の順位が明瞭に逆転。両段で順序が同じなら保留。
+13. 古いアラビアの物語に出る想像上の巨鳥を、低い視点から見上げる。灰褐色と灰白色の猛禽風の羽を大きく左右へ。下の地面に小さなヤシと草地を置き、巨鳥との大きさを比べる。 小さな木と対比できる巨大な鳥。炎・発光・長い火の尾・既存作品の意匠なし。
+14. 縄跳びをする場所を選ぶ場面。左奥に物が多い狭い通路、右手前に縄が頭上と左右を十分に通る平らで空いた広場。子どもが縄を振り、広場に空間がある理由を構図で示す。 広場が練習にぴったりであることが空間の対比で伝わる。姿勢や服装を主役にしない。
+15. 同じ黄色い傘と同じ玄関前で小さな一続きの話。左は雨が降り始め、子が閉じた傘を持ったまま空を見上げる。右も雨のまま、同じ子が開いた傘で出かける。間に右向き矢印一つ。 雨が降り始めた後で傘を開く順と因果が分かる。右で晴れさせない。
+16. 架空野球場の本塁を斜め上から。白の投手を手前、赤の走者の片足が白い本塁板を踏む様子を中央で大きく。捕手は球を持たず、審判は両腕を横に広げる。背後の無地の表示板の赤いチームの列だけに一点を丸印で加え、白側は空欄を保つ。 本塁を踏んだ赤の得点が投手側の失点。拳を上げたアウト判定や双方の得点は不可。
+",data/batches/fixed-20261231-normal-206/crop-evidence.json,AI生成イラスト
