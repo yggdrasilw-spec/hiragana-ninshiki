@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "dictionarySha256": "28e7244d86e48325ac61316d60fde21bc62d0c919343ebfe7ad8283ef55711e2",
+  "approvedCount": 1,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "source": "assets/shiritori/sheets/fixed-cursor-api-partial-181.png",
+      "sourceSheet": "sheets/fixed-cursor-api-partial-181.png",
+      "cropValidation": "data/batches/fixed-cursor-api-partial-181.json",
+      "receivedItems": "data/batches/fixed-cursor-api-partial-181-items.json",
+      "localSource": "sheet-181/original.png",
+      "localReport": "sheet-181/partial-proof.json",
+      "localReceivedItems": "sheet-181/received-items.json",
+      "sourceSha256": "50cdcf599642c522d46086e0a6271fce6deeddacfd9bfc8c6f6e5bc1f55e3926",
+      "receivedItemsSha256": "15eaef2b62689ee06b3529d99ace2811f67af2dfd47c3d5025cd69bb74c9a84d",
+      "reportSha256": "1ccc3bfe6267c54887fe32a7222cfac25d8aab445ca05a07d08f6a25a749c468",
+      "items": [
+        {
+          "id": 86158,
+          "word": "スナップショット",
+          "reading": "すなっぷしょっと",
+          "meaning": "形式張らない写真; ふつう小型で手持ちのカメラで取る。",
+          "tileIndex": 9,
+          "file": "next2048-repair181-word-86158.png",
+          "sha256": "a338c6ef82bd453217922f2949e2f81e248702e4cb721523844f06dd0a0a7271",
+          "localAsset": "sheet-181/tiles/next2048-repair181-word-86158.png",
+          "cropBox": [
+            7,
+            1026,
+            510,
+            1529
+          ],
+          "decision": "rescued-pass",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "review": "手持ちカメラで散歩中の人を自然に撮る場面。撮った同じ人物の写真が添えられ、48/96pxで撮影者・被写体・写真を識別。隣セルの混入と主要部欠けなし。"
+        }
+      ]
+    }
+  ]
+}
