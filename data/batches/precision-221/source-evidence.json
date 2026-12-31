@@ -1,0 +1,65 @@
+[
+  {
+    "id": 85847,
+    "word": "塩素消毒",
+    "reading": "えんそしょうどく",
+    "meaning": "少量の塩素か塩素化合物の添加による水の消毒。",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta5437&dataType=1",
+    "sources": [
+      "https://www.waterworks.metro.tokyo.lg.jp/faq/qa-21"
+    ],
+    "sourceEvidence": "浄水の塩素による消毒を処理前後の微生物概念図で説明。投入量・処理手順を記載しない。",
+    "visualReview": "48pxで前後の水滴と菌の違い、96pxで「塩素で消毒」を確認。処理条件、薬品の扱い方、濃度は含めない。",
+    "sha256": "a6c6dfccc15331ff19f0a8bdd6062dde60a3cd9b5ec4688d3635f4ef8a42445d",
+    "svgSha256": "475c96e52d1b6052c3ddf53bb3a0a85f2d50180b221e1c6d9225aefde11e6030",
+    "credit": "プログラム生成図",
+    "rights": "独自図版。出典は事実・形態・規則の確認に使用。"
+  },
+  {
+    "id": 91307,
+    "word": "竜馬",
+    "reading": "りゅうま",
+    "meaning": "将棋で角行が成った駒。角の動きに加え、縦横にも一マス動ける。",
+    "sourceUrl": "https://www.shogi.or.jp/match/taikyoku_rules/",
+    "sources": [],
+    "sourceEvidence": "将棋連盟の規則に従い自作盤面の中央に竜馬。斜め四方向は長い矢印、縦横四方向は隣接マスだけ。先行の未確認点だった規則を公式資料で照合。",
+    "visualReview": "48pxで四方の長い斜線と中央駒、96pxで馬の字と縦横の隣接一マスを示す短い矢印を確認。",
+    "sha256": "0b23d3af4873216678a1cfadb9c008d6e9fd501a81e9bfa65262609724006a2f",
+    "svgSha256": "61df22941d029e15f9b217bf0ab004ba324261dd87a7a21815545c8c1ae33c04",
+    "credit": "プログラム生成図",
+    "rights": "独自図版。出典は事実・形態・規則の確認に使用。"
+  },
+  {
+    "id": 91503,
+    "word": "シロメバル",
+    "reading": "しろめばる",
+    "meaning": "沿岸にすむ、メバルの仲間の海水魚。",
+    "sourceUrl": "https://www.gao-aqua.jp/animal/44403.html",
+    "sources": [
+      "https://aquarium.co.jp/picturebook/sebastes-cheni.html"
+    ],
+    "sourceEvidence": "Sebastes cheni の側面。胸びれの軟条17本、腹びれが臀びれの始まりへ達する傾向、体側の明瞭な帯を併記。原図確認と48/96px検品を行う。",
+    "visualReview": "48pxで魚の形と体側帯、96pxで背びれ・腹びれの位置関係を確認。胸びれの17本の線は原寸で確認する。",
+    "sha256": "703e103668c64da7676520e66581b4b73a2fb50e63dad7409096d53c0a1101e6",
+    "svgSha256": "1f16f6d27e332b8899fba7f902d2288a75f124a26ec6e2c6c47e58a5b058f6e4",
+    "credit": "プログラム生成図",
+    "rights": "独自図版。出典は事実・形態・規則の確認に使用。"
+  },
+  {
+    "id": 98683,
+    "word": "なんとろくせい",
+    "reading": "なんとろくせい",
+    "meaning": "いて座の一部にある星の並び。",
+    "sourceUrl": "https://www.nayoro-star.jp/kitasubaru/astro/photogallery/asterism/southerndipper.html",
+    "sources": [
+      "https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf#page=617",
+      "https://www.asso-sterenn.fr/comprendre/les-chemins-du-ciel-etoile/sagittaire/"
+    ],
+    "sourceEvidence": "なよろ市立天文台で、いて座の一部をなすひしゃく形の六星を照合。写真転載なし。星表で座標を別途確認して6点を正確に配置。",
+    "visualReview": "48pxで黄色い六点と柄杓形を確認。96pxで六点すべてといて座の表示が明瞭。",
+    "sha256": "5053555fee1647448ba2c1b535095dec50eadf9a33588ce49a283cfdd5293427",
+    "svgSha256": "040fc33320898698ba2bc87de52cda726763e6a6ff28367e04ad31e16e000c1e",
+    "credit": "プログラム生成図",
+    "rights": "独自図版。出典は事実・形態・規則の確認に使用。"
+  }
+]

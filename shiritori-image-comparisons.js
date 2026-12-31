@@ -1,6 +1,10 @@
 /* Reviewed images shared by the same sense in the detail card. */
 (function(root){
   const imageComparisons = [
+  {"id":82361,"word":"御客さん","reading":"おきゃくさん","meaning":"もてなしを受ける訪問者。","expectedAsset":null,"asset":"assets/shiritori/normal-fixed207-word-81674.png","assetCredit":"AI生成イラスト"},
+  {"id":84029,"word":"マティエール","reading":"まてぃえーる","meaning":"物の構成に費やされる、触れることのできる物質。","expectedAsset":null,"asset":"assets/shiritori/normal-fixed207-word-81761.png","assetCredit":"AI生成イラスト"},
+  {"id":85060,"word":"タクティックス","reading":"たくてぃっくす","meaning":"特定の目標に達するためのプラン。","expectedAsset":null,"asset":"assets/shiritori/normal-fixed207-word-83314.png","assetCredit":"AI生成イラスト"},
+  {"id":87208,"word":"ディスティネーション","reading":"でぃすてぃねーしょん","meaning":"何かをなすときの最終的な目標。","expectedAsset":null,"asset":"assets/shiritori/normal-fixed207-word-86917.png","assetCredit":"AI生成イラスト"},
   {"id":87139,"reading":"こんふぃぐれーしょん","word":"コンフィグレーション","meaning":"部品または要素の配置。","expectedAsset":null,"asset":"assets/shiritori/general1107b-repair02-word-72310.png","assetCredit":"AI生成イラスト"},
   {"id":87161,"reading":"しゅうようのうりょく","word":"収容能力","meaning":"入れることが可能な量。","expectedAsset":null,"asset":"assets/shiritori/next1248-ordinary89-word-86079.png","assetCredit":"AI生成イラスト"},
   {"id":87211,"reading":"ですくとっぷぱそこん","word":"デスクトップパソコン","meaning":"個人の作業空間に都合よく収まるくらい小型のパーソナルコンピュータ。","expectedAsset":null,"asset":"assets/shiritori/general-b51-word-83495.png","assetCredit":"AI生成イラスト"},

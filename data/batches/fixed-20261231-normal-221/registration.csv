@@ -1,0 +1,616 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+96197,かんぽうやく,かんぽうやく,かんぽうのかんがえにもとづいて、しょうやくをくみあわせてつくるくすり。,normal-fixed221-word-96197.png,薬局の紹介展示を斜め上から見る。形の違う乾いた根、樹皮、実がそれぞれ別の密封容器にあり、そばにそれらの生薬を組み合わせることを示す無字の展示カードと個包装の製剤見本がある。,sheets/fixed-20261231-normal-221.png,1,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 薬局の紹介展示を斜め上から見る。形の違う乾いた根、樹皮、実がそれぞれ別の密封容器にあり、そばにそれらの生薬を組み合わせることを示す無字の展示カードと個包装の製剤見本がある。 複数の生薬を組み合わせる薬の概念。具体的な処方、量、飲み方、効能、製品名を示さない。
+2. 架空の木造寺院の一部分を正面やや下から描く。中央に板を桟で組んだ両開きの木の戸、左右に頂部がとがって曲線で下へ広がる花頭窓、軒下には柱間にも間隔を詰めて木の組物を並べる。 花頭窓と桟唐戸を区別でき、柱間の組物が見える。実在の寺院や文化財写真を再現しない。
+3. 架空の共同工作室で、二人が署名して使い方を決めた契約書を手前に置く。右の場面では決めた約束に基づいて管理人が一人に鍵を渡し、扉が開く。文字や法令名なし。 署名するだけで終わらず、締結した約束が実際に働き許された利用が始まる。
+4. 落ち着いた礼拝の集まりで、一人が集まった人たちの前に立ち、無字の短い文書を持って自分の信じる教えをはっきり言葉にする。聞き手は穏やかに耳を傾ける。特定の宗派や儀式を再現しない。 個人が皆の前で自分の信仰を述べる場面。過ちを打ち明ける個別相談、授業、勧誘には見えない。
+5. 同じくらいの大きさの三つの実物標本を並べ、観察していた人が中央の一つを明確に指さし、他の人も視線をそこに向ける。中央だけを窓の光と余白で強調する。 判断の対象として特に一つを強調して示す。人を呼びつけたり場所を案内したりする姿ではない。
+6. 子どもが読み聞かせを聞き、物語を想像する大きな雲形の吹き出しに、地上から上方へ続く光の先にある穏やかな空想の庭を描く。人物の死や特定の宗派の象徴は描かない。 地上とは別の、信仰や物語で考えられる場所だと分かる。単なる空や実在する土地の描写にしない。
+7. 駅の時刻を見守る子どもたちが、止まったままの電車を離れた場所から見ている。子どもが駅の外の人に、止まった電車らしいことを疑問の残る表情と無字の絵の吹き出しで伝える。 観察した手掛かりから、まだ確定していない様子を伝える。事故の原因や実際の運行情報を断定しない。
+8. 作業場で道具が一つしか残らず困っている人と、必要な道具をいくつも持っていて余裕のある相手が机を挟んで話す。困った側の空の道具棚と表情が目立ち、もう一人は落ち着いている。 相手より不利で困った立場と分かる。身体的な弱さや足のけが、だまし方の描写は不要。
+9. 人の集まる賑やかな室内。ほかの人は舞台に向いており、一人だけが心配そうに振り返りながら手近の開いた扉の外へそっと去る姿を横から描く。 その人が人に気づかれずにその場を離れる。走るフォームや警備をすり抜ける手順を描かない。
+10. 町の修理屋が別々の日に、複数の住民へ約束どおり直した物を手渡す。次の場面では以前の客も含めた住民が、安心して別の壊れた物をその同じ店へ持ち込む。 これまでの行いが積み重なって周囲の人から信頼される。ローン・後払いの描写なし。
+11. 学校の展示会で、普段の小さな紙工作と見比べ、熟練した子が一人で組み立てたとびきり精巧な大きい紙の動物に、ほかの子が驚いて集まる。大きさだけに頼らず細部と仕上がりに差を出す。 通常の水準を超えてすぐれていること。スーパーの店舗やキャラクター衣装なし。
+12. 屋外で大きな紙の模型を組み立てる子どもたちが、強い風で紙の部分を持っていかれそうになり、みんなで紙を押さえる。一方向へ流れる葉や布を大きく描き風を可視化する。 自分の活動を妨げる厄介なものが風だと分かる。人間の敵、けんか、武器は不要。
+13. 静かな部屋で椅子に座った人が目を開けたまま一点をぼんやり見つめ、すぐ近くから声をかけられても反応しない。声をかける人は開いた口と小さな無字の吹き出しで示す。 目が開いているのに声に反応しにくい状態。眠りや発作、原因の断定は描かない。
+14. 古い仏教説話を語る人と聞き手を画面の端に置き、その上の空想場面に車輪のある木の車が炎をまとい、暗い異界の門へ向かう姿を描く。人の身体の苦痛や処罰は描かない。 説話中の火をまとう車と分かる。消防車、現代車両、実在の火災を避ける。
+15. 昔の寺の庭で、同じくらいの距離に立つほかの僧より体格が大きい一人の僧が、衣を着て庭の掃除を手伝う。正常な人体比率にする。 体の大きな僧という日常の呼び名。妖怪の巨人、化け物、特定の実在僧を描かない。
+16. 昔の帳場で会計係が、机の銭と家の鍵と土地を表す簡潔な絵図をひとまとめにして財産台帳に記録する。横から少し見下ろし、硬貨に銘文は入れない。 財産としてまとめるお金と家や土地。運搬中の荷物として描かない。
+",data/batches/fixed-20261231-normal-221/crop-evidence.json,AI生成イラスト
+112366,ぜんしゅうよう,ぜんしゅうよう,日本の伝統的な建築様式の一つ。,normal-fixed221-word-112366.png,架空の木造寺院の一部分を正面やや下から描く。中央に板を桟で組んだ両開きの木の戸、左右に頂部がとがって曲線で下へ広がる花頭窓、軒下には柱間にも間隔を詰めて木の組物を並べる。,sheets/fixed-20261231-normal-221.png,2,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 薬局の紹介展示を斜め上から見る。形の違う乾いた根、樹皮、実がそれぞれ別の密封容器にあり、そばにそれらの生薬を組み合わせることを示す無字の展示カードと個包装の製剤見本がある。 複数の生薬を組み合わせる薬の概念。具体的な処方、量、飲み方、効能、製品名を示さない。
+2. 架空の木造寺院の一部分を正面やや下から描く。中央に板を桟で組んだ両開きの木の戸、左右に頂部がとがって曲線で下へ広がる花頭窓、軒下には柱間にも間隔を詰めて木の組物を並べる。 花頭窓と桟唐戸を区別でき、柱間の組物が見える。実在の寺院や文化財写真を再現しない。
+3. 架空の共同工作室で、二人が署名して使い方を決めた契約書を手前に置く。右の場面では決めた約束に基づいて管理人が一人に鍵を渡し、扉が開く。文字や法令名なし。 署名するだけで終わらず、締結した約束が実際に働き許された利用が始まる。
+4. 落ち着いた礼拝の集まりで、一人が集まった人たちの前に立ち、無字の短い文書を持って自分の信じる教えをはっきり言葉にする。聞き手は穏やかに耳を傾ける。特定の宗派や儀式を再現しない。 個人が皆の前で自分の信仰を述べる場面。過ちを打ち明ける個別相談、授業、勧誘には見えない。
+5. 同じくらいの大きさの三つの実物標本を並べ、観察していた人が中央の一つを明確に指さし、他の人も視線をそこに向ける。中央だけを窓の光と余白で強調する。 判断の対象として特に一つを強調して示す。人を呼びつけたり場所を案内したりする姿ではない。
+6. 子どもが読み聞かせを聞き、物語を想像する大きな雲形の吹き出しに、地上から上方へ続く光の先にある穏やかな空想の庭を描く。人物の死や特定の宗派の象徴は描かない。 地上とは別の、信仰や物語で考えられる場所だと分かる。単なる空や実在する土地の描写にしない。
+7. 駅の時刻を見守る子どもたちが、止まったままの電車を離れた場所から見ている。子どもが駅の外の人に、止まった電車らしいことを疑問の残る表情と無字の絵の吹き出しで伝える。 観察した手掛かりから、まだ確定していない様子を伝える。事故の原因や実際の運行情報を断定しない。
+8. 作業場で道具が一つしか残らず困っている人と、必要な道具をいくつも持っていて余裕のある相手が机を挟んで話す。困った側の空の道具棚と表情が目立ち、もう一人は落ち着いている。 相手より不利で困った立場と分かる。身体的な弱さや足のけが、だまし方の描写は不要。
+9. 人の集まる賑やかな室内。ほかの人は舞台に向いており、一人だけが心配そうに振り返りながら手近の開いた扉の外へそっと去る姿を横から描く。 その人が人に気づかれずにその場を離れる。走るフォームや警備をすり抜ける手順を描かない。
+10. 町の修理屋が別々の日に、複数の住民へ約束どおり直した物を手渡す。次の場面では以前の客も含めた住民が、安心して別の壊れた物をその同じ店へ持ち込む。 これまでの行いが積み重なって周囲の人から信頼される。ローン・後払いの描写なし。
+11. 学校の展示会で、普段の小さな紙工作と見比べ、熟練した子が一人で組み立てたとびきり精巧な大きい紙の動物に、ほかの子が驚いて集まる。大きさだけに頼らず細部と仕上がりに差を出す。 通常の水準を超えてすぐれていること。スーパーの店舗やキャラクター衣装なし。
+12. 屋外で大きな紙の模型を組み立てる子どもたちが、強い風で紙の部分を持っていかれそうになり、みんなで紙を押さえる。一方向へ流れる葉や布を大きく描き風を可視化する。 自分の活動を妨げる厄介なものが風だと分かる。人間の敵、けんか、武器は不要。
+13. 静かな部屋で椅子に座った人が目を開けたまま一点をぼんやり見つめ、すぐ近くから声をかけられても反応しない。声をかける人は開いた口と小さな無字の吹き出しで示す。 目が開いているのに声に反応しにくい状態。眠りや発作、原因の断定は描かない。
+14. 古い仏教説話を語る人と聞き手を画面の端に置き、その上の空想場面に車輪のある木の車が炎をまとい、暗い異界の門へ向かう姿を描く。人の身体の苦痛や処罰は描かない。 説話中の火をまとう車と分かる。消防車、現代車両、実在の火災を避ける。
+15. 昔の寺の庭で、同じくらいの距離に立つほかの僧より体格が大きい一人の僧が、衣を着て庭の掃除を手伝う。正常な人体比率にする。 体の大きな僧という日常の呼び名。妖怪の巨人、化け物、特定の実在僧を描かない。
+16. 昔の帳場で会計係が、机の銭と家の鍵と土地を表す簡潔な絵図をひとまとめにして財産台帳に記録する。横から少し見下ろし、硬貨に銘文は入れない。 財産としてまとめるお金と家や土地。運搬中の荷物として描かない。
+",data/batches/fixed-20261231-normal-221/crop-evidence.json,AI生成イラスト
+124018,こうりょく,効力,法律や契約などが有効で、決められたとおりの働きをすること。,normal-fixed221-word-124018.png,架空の共同工作室で、二人が署名して使い方を決めた契約書を手前に置く。右の場面では決めた約束に基づいて管理人が一人に鍵を渡し、扉が開く。文字や法令名なし。,sheets/fixed-20261231-normal-221.png,3,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 薬局の紹介展示を斜め上から見る。形の違う乾いた根、樹皮、実がそれぞれ別の密封容器にあり、そばにそれらの生薬を組み合わせることを示す無字の展示カードと個包装の製剤見本がある。 複数の生薬を組み合わせる薬の概念。具体的な処方、量、飲み方、効能、製品名を示さない。
+2. 架空の木造寺院の一部分を正面やや下から描く。中央に板を桟で組んだ両開きの木の戸、左右に頂部がとがって曲線で下へ広がる花頭窓、軒下には柱間にも間隔を詰めて木の組物を並べる。 花頭窓と桟唐戸を区別でき、柱間の組物が見える。実在の寺院や文化財写真を再現しない。
+3. 架空の共同工作室で、二人が署名して使い方を決めた契約書を手前に置く。右の場面では決めた約束に基づいて管理人が一人に鍵を渡し、扉が開く。文字や法令名なし。 署名するだけで終わらず、締結した約束が実際に働き許された利用が始まる。
+4. 落ち着いた礼拝の集まりで、一人が集まった人たちの前に立ち、無字の短い文書を持って自分の信じる教えをはっきり言葉にする。聞き手は穏やかに耳を傾ける。特定の宗派や儀式を再現しない。 個人が皆の前で自分の信仰を述べる場面。過ちを打ち明ける個別相談、授業、勧誘には見えない。
+5. 同じくらいの大きさの三つの実物標本を並べ、観察していた人が中央の一つを明確に指さし、他の人も視線をそこに向ける。中央だけを窓の光と余白で強調する。 判断の対象として特に一つを強調して示す。人を呼びつけたり場所を案内したりする姿ではない。
+6. 子どもが読み聞かせを聞き、物語を想像する大きな雲形の吹き出しに、地上から上方へ続く光の先にある穏やかな空想の庭を描く。人物の死や特定の宗派の象徴は描かない。 地上とは別の、信仰や物語で考えられる場所だと分かる。単なる空や実在する土地の描写にしない。
+7. 駅の時刻を見守る子どもたちが、止まったままの電車を離れた場所から見ている。子どもが駅の外の人に、止まった電車らしいことを疑問の残る表情と無字の絵の吹き出しで伝える。 観察した手掛かりから、まだ確定していない様子を伝える。事故の原因や実際の運行情報を断定しない。
+8. 作業場で道具が一つしか残らず困っている人と、必要な道具をいくつも持っていて余裕のある相手が机を挟んで話す。困った側の空の道具棚と表情が目立ち、もう一人は落ち着いている。 相手より不利で困った立場と分かる。身体的な弱さや足のけが、だまし方の描写は不要。
+9. 人の集まる賑やかな室内。ほかの人は舞台に向いており、一人だけが心配そうに振り返りながら手近の開いた扉の外へそっと去る姿を横から描く。 その人が人に気づかれずにその場を離れる。走るフォームや警備をすり抜ける手順を描かない。
+10. 町の修理屋が別々の日に、複数の住民へ約束どおり直した物を手渡す。次の場面では以前の客も含めた住民が、安心して別の壊れた物をその同じ店へ持ち込む。 これまでの行いが積み重なって周囲の人から信頼される。ローン・後払いの描写なし。
+11. 学校の展示会で、普段の小さな紙工作と見比べ、熟練した子が一人で組み立てたとびきり精巧な大きい紙の動物に、ほかの子が驚いて集まる。大きさだけに頼らず細部と仕上がりに差を出す。 通常の水準を超えてすぐれていること。スーパーの店舗やキャラクター衣装なし。
+12. 屋外で大きな紙の模型を組み立てる子どもたちが、強い風で紙の部分を持っていかれそうになり、みんなで紙を押さえる。一方向へ流れる葉や布を大きく描き風を可視化する。 自分の活動を妨げる厄介なものが風だと分かる。人間の敵、けんか、武器は不要。
+13. 静かな部屋で椅子に座った人が目を開けたまま一点をぼんやり見つめ、すぐ近くから声をかけられても反応しない。声をかける人は開いた口と小さな無字の吹き出しで示す。 目が開いているのに声に反応しにくい状態。眠りや発作、原因の断定は描かない。
+14. 古い仏教説話を語る人と聞き手を画面の端に置き、その上の空想場面に車輪のある木の車が炎をまとい、暗い異界の門へ向かう姿を描く。人の身体の苦痛や処罰は描かない。 説話中の火をまとう車と分かる。消防車、現代車両、実在の火災を避ける。
+15. 昔の寺の庭で、同じくらいの距離に立つほかの僧より体格が大きい一人の僧が、衣を着て庭の掃除を手伝う。正常な人体比率にする。 体の大きな僧という日常の呼び名。妖怪の巨人、化け物、特定の実在僧を描かない。
+16. 昔の帳場で会計係が、机の銭と家の鍵と土地を表す簡潔な絵図をひとまとめにして財産台帳に記録する。横から少し見下ろし、硬貨に銘文は入れない。 財産としてまとめるお金と家や土地。運搬中の荷物として描かない。
+",data/batches/fixed-20261231-normal-221/crop-evidence.json,AI生成イラスト
+124224,これ,これ,判断する相手や物事を、特に強調して指す言葉。「これすなわち」のように使う。,normal-fixed221-word-124224.png,同じくらいの大きさの三つの実物標本を並べ、観察していた人が中央の一つを明確に指さし、他の人も視線をそこに向ける。中央だけを窓の光と余白で強調する。,sheets/fixed-20261231-normal-221.png,5,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 薬局の紹介展示を斜め上から見る。形の違う乾いた根、樹皮、実がそれぞれ別の密封容器にあり、そばにそれらの生薬を組み合わせることを示す無字の展示カードと個包装の製剤見本がある。 複数の生薬を組み合わせる薬の概念。具体的な処方、量、飲み方、効能、製品名を示さない。
+2. 架空の木造寺院の一部分を正面やや下から描く。中央に板を桟で組んだ両開きの木の戸、左右に頂部がとがって曲線で下へ広がる花頭窓、軒下には柱間にも間隔を詰めて木の組物を並べる。 花頭窓と桟唐戸を区別でき、柱間の組物が見える。実在の寺院や文化財写真を再現しない。
+3. 架空の共同工作室で、二人が署名して使い方を決めた契約書を手前に置く。右の場面では決めた約束に基づいて管理人が一人に鍵を渡し、扉が開く。文字や法令名なし。 署名するだけで終わらず、締結した約束が実際に働き許された利用が始まる。
+4. 落ち着いた礼拝の集まりで、一人が集まった人たちの前に立ち、無字の短い文書を持って自分の信じる教えをはっきり言葉にする。聞き手は穏やかに耳を傾ける。特定の宗派や儀式を再現しない。 個人が皆の前で自分の信仰を述べる場面。過ちを打ち明ける個別相談、授業、勧誘には見えない。
+5. 同じくらいの大きさの三つの実物標本を並べ、観察していた人が中央の一つを明確に指さし、他の人も視線をそこに向ける。中央だけを窓の光と余白で強調する。 判断の対象として特に一つを強調して示す。人を呼びつけたり場所を案内したりする姿ではない。
+6. 子どもが読み聞かせを聞き、物語を想像する大きな雲形の吹き出しに、地上から上方へ続く光の先にある穏やかな空想の庭を描く。人物の死や特定の宗派の象徴は描かない。 地上とは別の、信仰や物語で考えられる場所だと分かる。単なる空や実在する土地の描写にしない。
+7. 駅の時刻を見守る子どもたちが、止まったままの電車を離れた場所から見ている。子どもが駅の外の人に、止まった電車らしいことを疑問の残る表情と無字の絵の吹き出しで伝える。 観察した手掛かりから、まだ確定していない様子を伝える。事故の原因や実際の運行情報を断定しない。
+8. 作業場で道具が一つしか残らず困っている人と、必要な道具をいくつも持っていて余裕のある相手が机を挟んで話す。困った側の空の道具棚と表情が目立ち、もう一人は落ち着いている。 相手より不利で困った立場と分かる。身体的な弱さや足のけが、だまし方の描写は不要。
+9. 人の集まる賑やかな室内。ほかの人は舞台に向いており、一人だけが心配そうに振り返りながら手近の開いた扉の外へそっと去る姿を横から描く。 その人が人に気づかれずにその場を離れる。走るフォームや警備をすり抜ける手順を描かない。
+10. 町の修理屋が別々の日に、複数の住民へ約束どおり直した物を手渡す。次の場面では以前の客も含めた住民が、安心して別の壊れた物をその同じ店へ持ち込む。 これまでの行いが積み重なって周囲の人から信頼される。ローン・後払いの描写なし。
+11. 学校の展示会で、普段の小さな紙工作と見比べ、熟練した子が一人で組み立てたとびきり精巧な大きい紙の動物に、ほかの子が驚いて集まる。大きさだけに頼らず細部と仕上がりに差を出す。 通常の水準を超えてすぐれていること。スーパーの店舗やキャラクター衣装なし。
+12. 屋外で大きな紙の模型を組み立てる子どもたちが、強い風で紙の部分を持っていかれそうになり、みんなで紙を押さえる。一方向へ流れる葉や布を大きく描き風を可視化する。 自分の活動を妨げる厄介なものが風だと分かる。人間の敵、けんか、武器は不要。
+13. 静かな部屋で椅子に座った人が目を開けたまま一点をぼんやり見つめ、すぐ近くから声をかけられても反応しない。声をかける人は開いた口と小さな無字の吹き出しで示す。 目が開いているのに声に反応しにくい状態。眠りや発作、原因の断定は描かない。
+14. 古い仏教説話を語る人と聞き手を画面の端に置き、その上の空想場面に車輪のある木の車が炎をまとい、暗い異界の門へ向かう姿を描く。人の身体の苦痛や処罰は描かない。 説話中の火をまとう車と分かる。消防車、現代車両、実在の火災を避ける。
+15. 昔の寺の庭で、同じくらいの距離に立つほかの僧より体格が大きい一人の僧が、衣を着て庭の掃除を手伝う。正常な人体比率にする。 体の大きな僧という日常の呼び名。妖怪の巨人、化け物、特定の実在僧を描かない。
+16. 昔の帳場で会計係が、机の銭と家の鍵と土地を表す簡潔な絵図をひとまとめにして財産台帳に記録する。横から少し見下ろし、硬貨に銘文は入れない。 財産としてまとめるお金と家や土地。運搬中の荷物として描かない。
+",data/batches/fixed-20261231-normal-221/crop-evidence.json,AI生成イラスト
+124875,てん,天,かみさまの 住む ところや、死んだ あとに 行く と 考えられる ところ。,normal-fixed221-word-124875.png,子どもが読み聞かせを聞き、物語を想像する大きな雲形の吹き出しに、地上から上方へ続く光の先にある穏やかな空想の庭を描く。人物の死や特定の宗派の象徴は描かない。,sheets/fixed-20261231-normal-221.png,6,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 薬局の紹介展示を斜め上から見る。形の違う乾いた根、樹皮、実がそれぞれ別の密封容器にあり、そばにそれらの生薬を組み合わせることを示す無字の展示カードと個包装の製剤見本がある。 複数の生薬を組み合わせる薬の概念。具体的な処方、量、飲み方、効能、製品名を示さない。
+2. 架空の木造寺院の一部分を正面やや下から描く。中央に板を桟で組んだ両開きの木の戸、左右に頂部がとがって曲線で下へ広がる花頭窓、軒下には柱間にも間隔を詰めて木の組物を並べる。 花頭窓と桟唐戸を区別でき、柱間の組物が見える。実在の寺院や文化財写真を再現しない。
+3. 架空の共同工作室で、二人が署名して使い方を決めた契約書を手前に置く。右の場面では決めた約束に基づいて管理人が一人に鍵を渡し、扉が開く。文字や法令名なし。 署名するだけで終わらず、締結した約束が実際に働き許された利用が始まる。
+4. 落ち着いた礼拝の集まりで、一人が集まった人たちの前に立ち、無字の短い文書を持って自分の信じる教えをはっきり言葉にする。聞き手は穏やかに耳を傾ける。特定の宗派や儀式を再現しない。 個人が皆の前で自分の信仰を述べる場面。過ちを打ち明ける個別相談、授業、勧誘には見えない。
+5. 同じくらいの大きさの三つの実物標本を並べ、観察していた人が中央の一つを明確に指さし、他の人も視線をそこに向ける。中央だけを窓の光と余白で強調する。 判断の対象として特に一つを強調して示す。人を呼びつけたり場所を案内したりする姿ではない。
+6. 子どもが読み聞かせを聞き、物語を想像する大きな雲形の吹き出しに、地上から上方へ続く光の先にある穏やかな空想の庭を描く。人物の死や特定の宗派の象徴は描かない。 地上とは別の、信仰や物語で考えられる場所だと分かる。単なる空や実在する土地の描写にしない。
+7. 駅の時刻を見守る子どもたちが、止まったままの電車を離れた場所から見ている。子どもが駅の外の人に、止まった電車らしいことを疑問の残る表情と無字の絵の吹き出しで伝える。 観察した手掛かりから、まだ確定していない様子を伝える。事故の原因や実際の運行情報を断定しない。
+8. 作業場で道具が一つしか残らず困っている人と、必要な道具をいくつも持っていて余裕のある相手が机を挟んで話す。困った側の空の道具棚と表情が目立ち、もう一人は落ち着いている。 相手より不利で困った立場と分かる。身体的な弱さや足のけが、だまし方の描写は不要。
+9. 人の集まる賑やかな室内。ほかの人は舞台に向いており、一人だけが心配そうに振り返りながら手近の開いた扉の外へそっと去る姿を横から描く。 その人が人に気づかれずにその場を離れる。走るフォームや警備をすり抜ける手順を描かない。
+10. 町の修理屋が別々の日に、複数の住民へ約束どおり直した物を手渡す。次の場面では以前の客も含めた住民が、安心して別の壊れた物をその同じ店へ持ち込む。 これまでの行いが積み重なって周囲の人から信頼される。ローン・後払いの描写なし。
+11. 学校の展示会で、普段の小さな紙工作と見比べ、熟練した子が一人で組み立てたとびきり精巧な大きい紙の動物に、ほかの子が驚いて集まる。大きさだけに頼らず細部と仕上がりに差を出す。 通常の水準を超えてすぐれていること。スーパーの店舗やキャラクター衣装なし。
+12. 屋外で大きな紙の模型を組み立てる子どもたちが、強い風で紙の部分を持っていかれそうになり、みんなで紙を押さえる。一方向へ流れる葉や布を大きく描き風を可視化する。 自分の活動を妨げる厄介なものが風だと分かる。人間の敵、けんか、武器は不要。
+13. 静かな部屋で椅子に座った人が目を開けたまま一点をぼんやり見つめ、すぐ近くから声をかけられても反応しない。声をかける人は開いた口と小さな無字の吹き出しで示す。 目が開いているのに声に反応しにくい状態。眠りや発作、原因の断定は描かない。
+14. 古い仏教説話を語る人と聞き手を画面の端に置き、その上の空想場面に車輪のある木の車が炎をまとい、暗い異界の門へ向かう姿を描く。人の身体の苦痛や処罰は描かない。 説話中の火をまとう車と分かる。消防車、現代車両、実在の火災を避ける。
+15. 昔の寺の庭で、同じくらいの距離に立つほかの僧より体格が大きい一人の僧が、衣を着て庭の掃除を手伝う。正常な人体比率にする。 体の大きな僧という日常の呼び名。妖怪の巨人、化け物、特定の実在僧を描かない。
+16. 昔の帳場で会計係が、机の銭と家の鍵と土地を表す簡潔な絵図をひとまとめにして財産台帳に記録する。横から少し見下ろし、硬貨に銘文は入れない。 財産としてまとめるお金と家や土地。運搬中の荷物として描かない。
+",data/batches/fixed-20261231-normal-221/crop-evidence.json,AI生成イラスト
+125578,もよう,模様,何かが あったらしいと 伝える 言い方。「電車が 止まった もようです」など。,normal-fixed221-word-125578.png,駅の時刻を見守る子どもたちが、止まったままの電車を離れた場所から見ている。子どもが駅の外の人に、止まった電車らしいことを疑問の残る表情と無字の絵の吹き出しで伝える。,sheets/fixed-20261231-normal-221.png,7,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 薬局の紹介展示を斜め上から見る。形の違う乾いた根、樹皮、実がそれぞれ別の密封容器にあり、そばにそれらの生薬を組み合わせることを示す無字の展示カードと個包装の製剤見本がある。 複数の生薬を組み合わせる薬の概念。具体的な処方、量、飲み方、効能、製品名を示さない。
+2. 架空の木造寺院の一部分を正面やや下から描く。中央に板を桟で組んだ両開きの木の戸、左右に頂部がとがって曲線で下へ広がる花頭窓、軒下には柱間にも間隔を詰めて木の組物を並べる。 花頭窓と桟唐戸を区別でき、柱間の組物が見える。実在の寺院や文化財写真を再現しない。
+3. 架空の共同工作室で、二人が署名して使い方を決めた契約書を手前に置く。右の場面では決めた約束に基づいて管理人が一人に鍵を渡し、扉が開く。文字や法令名なし。 署名するだけで終わらず、締結した約束が実際に働き許された利用が始まる。
+4. 落ち着いた礼拝の集まりで、一人が集まった人たちの前に立ち、無字の短い文書を持って自分の信じる教えをはっきり言葉にする。聞き手は穏やかに耳を傾ける。特定の宗派や儀式を再現しない。 個人が皆の前で自分の信仰を述べる場面。過ちを打ち明ける個別相談、授業、勧誘には見えない。
+5. 同じくらいの大きさの三つの実物標本を並べ、観察していた人が中央の一つを明確に指さし、他の人も視線をそこに向ける。中央だけを窓の光と余白で強調する。 判断の対象として特に一つを強調して示す。人を呼びつけたり場所を案内したりする姿ではない。
+6. 子どもが読み聞かせを聞き、物語を想像する大きな雲形の吹き出しに、地上から上方へ続く光の先にある穏やかな空想の庭を描く。人物の死や特定の宗派の象徴は描かない。 地上とは別の、信仰や物語で考えられる場所だと分かる。単なる空や実在する土地の描写にしない。
+7. 駅の時刻を見守る子どもたちが、止まったままの電車を離れた場所から見ている。子どもが駅の外の人に、止まった電車らしいことを疑問の残る表情と無字の絵の吹き出しで伝える。 観察した手掛かりから、まだ確定していない様子を伝える。事故の原因や実際の運行情報を断定しない。
+8. 作業場で道具が一つしか残らず困っている人と、必要な道具をいくつも持っていて余裕のある相手が机を挟んで話す。困った側の空の道具棚と表情が目立ち、もう一人は落ち着いている。 相手より不利で困った立場と分かる。身体的な弱さや足のけが、だまし方の描写は不要。
+9. 人の集まる賑やかな室内。ほかの人は舞台に向いており、一人だけが心配そうに振り返りながら手近の開いた扉の外へそっと去る姿を横から描く。 その人が人に気づかれずにその場を離れる。走るフォームや警備をすり抜ける手順を描かない。
+10. 町の修理屋が別々の日に、複数の住民へ約束どおり直した物を手渡す。次の場面では以前の客も含めた住民が、安心して別の壊れた物をその同じ店へ持ち込む。 これまでの行いが積み重なって周囲の人から信頼される。ローン・後払いの描写なし。
+11. 学校の展示会で、普段の小さな紙工作と見比べ、熟練した子が一人で組み立てたとびきり精巧な大きい紙の動物に、ほかの子が驚いて集まる。大きさだけに頼らず細部と仕上がりに差を出す。 通常の水準を超えてすぐれていること。スーパーの店舗やキャラクター衣装なし。
+12. 屋外で大きな紙の模型を組み立てる子どもたちが、強い風で紙の部分を持っていかれそうになり、みんなで紙を押さえる。一方向へ流れる葉や布を大きく描き風を可視化する。 自分の活動を妨げる厄介なものが風だと分かる。人間の敵、けんか、武器は不要。
+13. 静かな部屋で椅子に座った人が目を開けたまま一点をぼんやり見つめ、すぐ近くから声をかけられても反応しない。声をかける人は開いた口と小さな無字の吹き出しで示す。 目が開いているのに声に反応しにくい状態。眠りや発作、原因の断定は描かない。
+14. 古い仏教説話を語る人と聞き手を画面の端に置き、その上の空想場面に車輪のある木の車が炎をまとい、暗い異界の門へ向かう姿を描く。人の身体の苦痛や処罰は描かない。 説話中の火をまとう車と分かる。消防車、現代車両、実在の火災を避ける。
+15. 昔の寺の庭で、同じくらいの距離に立つほかの僧より体格が大きい一人の僧が、衣を着て庭の掃除を手伝う。正常な人体比率にする。 体の大きな僧という日常の呼び名。妖怪の巨人、化け物、特定の実在僧を描かない。
+16. 昔の帳場で会計係が、机の銭と家の鍵と土地を表す簡潔な絵図をひとまとめにして財産台帳に記録する。横から少し見下ろし、硬貨に銘文は入れない。 財産としてまとめるお金と家や土地。運搬中の荷物として描かない。
+",data/batches/fixed-20261231-normal-221/crop-evidence.json,AI生成イラスト
+125948,あしもと,足元,人の困った立場や弱み。「足元につけ込む」など。,normal-fixed221-word-125948.png,作業場で道具が一つしか残らず困っている人と、必要な道具をいくつも持っていて余裕のある相手が机を挟んで話す。困った側の空の道具棚と表情が目立ち、もう一人は落ち着いている。,sheets/fixed-20261231-normal-221.png,8,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 薬局の紹介展示を斜め上から見る。形の違う乾いた根、樹皮、実がそれぞれ別の密封容器にあり、そばにそれらの生薬を組み合わせることを示す無字の展示カードと個包装の製剤見本がある。 複数の生薬を組み合わせる薬の概念。具体的な処方、量、飲み方、効能、製品名を示さない。
+2. 架空の木造寺院の一部分を正面やや下から描く。中央に板を桟で組んだ両開きの木の戸、左右に頂部がとがって曲線で下へ広がる花頭窓、軒下には柱間にも間隔を詰めて木の組物を並べる。 花頭窓と桟唐戸を区別でき、柱間の組物が見える。実在の寺院や文化財写真を再現しない。
+3. 架空の共同工作室で、二人が署名して使い方を決めた契約書を手前に置く。右の場面では決めた約束に基づいて管理人が一人に鍵を渡し、扉が開く。文字や法令名なし。 署名するだけで終わらず、締結した約束が実際に働き許された利用が始まる。
+4. 落ち着いた礼拝の集まりで、一人が集まった人たちの前に立ち、無字の短い文書を持って自分の信じる教えをはっきり言葉にする。聞き手は穏やかに耳を傾ける。特定の宗派や儀式を再現しない。 個人が皆の前で自分の信仰を述べる場面。過ちを打ち明ける個別相談、授業、勧誘には見えない。
+5. 同じくらいの大きさの三つの実物標本を並べ、観察していた人が中央の一つを明確に指さし、他の人も視線をそこに向ける。中央だけを窓の光と余白で強調する。 判断の対象として特に一つを強調して示す。人を呼びつけたり場所を案内したりする姿ではない。
+6. 子どもが読み聞かせを聞き、物語を想像する大きな雲形の吹き出しに、地上から上方へ続く光の先にある穏やかな空想の庭を描く。人物の死や特定の宗派の象徴は描かない。 地上とは別の、信仰や物語で考えられる場所だと分かる。単なる空や実在する土地の描写にしない。
+7. 駅の時刻を見守る子どもたちが、止まったままの電車を離れた場所から見ている。子どもが駅の外の人に、止まった電車らしいことを疑問の残る表情と無字の絵の吹き出しで伝える。 観察した手掛かりから、まだ確定していない様子を伝える。事故の原因や実際の運行情報を断定しない。
+8. 作業場で道具が一つしか残らず困っている人と、必要な道具をいくつも持っていて余裕のある相手が机を挟んで話す。困った側の空の道具棚と表情が目立ち、もう一人は落ち着いている。 相手より不利で困った立場と分かる。身体的な弱さや足のけが、だまし方の描写は不要。
+9. 人の集まる賑やかな室内。ほかの人は舞台に向いており、一人だけが心配そうに振り返りながら手近の開いた扉の外へそっと去る姿を横から描く。 その人が人に気づかれずにその場を離れる。走るフォームや警備をすり抜ける手順を描かない。
+10. 町の修理屋が別々の日に、複数の住民へ約束どおり直した物を手渡す。次の場面では以前の客も含めた住民が、安心して別の壊れた物をその同じ店へ持ち込む。 これまでの行いが積み重なって周囲の人から信頼される。ローン・後払いの描写なし。
+11. 学校の展示会で、普段の小さな紙工作と見比べ、熟練した子が一人で組み立てたとびきり精巧な大きい紙の動物に、ほかの子が驚いて集まる。大きさだけに頼らず細部と仕上がりに差を出す。 通常の水準を超えてすぐれていること。スーパーの店舗やキャラクター衣装なし。
+12. 屋外で大きな紙の模型を組み立てる子どもたちが、強い風で紙の部分を持っていかれそうになり、みんなで紙を押さえる。一方向へ流れる葉や布を大きく描き風を可視化する。 自分の活動を妨げる厄介なものが風だと分かる。人間の敵、けんか、武器は不要。
+13. 静かな部屋で椅子に座った人が目を開けたまま一点をぼんやり見つめ、すぐ近くから声をかけられても反応しない。声をかける人は開いた口と小さな無字の吹き出しで示す。 目が開いているのに声に反応しにくい状態。眠りや発作、原因の断定は描かない。
+14. 古い仏教説話を語る人と聞き手を画面の端に置き、その上の空想場面に車輪のある木の車が炎をまとい、暗い異界の門へ向かう姿を描く。人の身体の苦痛や処罰は描かない。 説話中の火をまとう車と分かる。消防車、現代車両、実在の火災を避ける。
+15. 昔の寺の庭で、同じくらいの距離に立つほかの僧より体格が大きい一人の僧が、衣を着て庭の掃除を手伝う。正常な人体比率にする。 体の大きな僧という日常の呼び名。妖怪の巨人、化け物、特定の実在僧を描かない。
+16. 昔の帳場で会計係が、机の銭と家の鍵と土地を表す簡潔な絵図をひとまとめにして財産台帳に記録する。横から少し見下ろし、硬貨に銘文は入れない。 財産としてまとめるお金と家や土地。運搬中の荷物として描かない。
+",data/batches/fixed-20261231-normal-221/crop-evidence.json,AI生成イラスト
+125958,はしる,走る,人に知られないように逃げ出すこと。,normal-fixed221-word-125958.png,人の集まる賑やかな室内。ほかの人は舞台に向いており、一人だけが心配そうに振り返りながら手近の開いた扉の外へそっと去る姿を横から描く。,sheets/fixed-20261231-normal-221.png,9,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 薬局の紹介展示を斜め上から見る。形の違う乾いた根、樹皮、実がそれぞれ別の密封容器にあり、そばにそれらの生薬を組み合わせることを示す無字の展示カードと個包装の製剤見本がある。 複数の生薬を組み合わせる薬の概念。具体的な処方、量、飲み方、効能、製品名を示さない。
+2. 架空の木造寺院の一部分を正面やや下から描く。中央に板を桟で組んだ両開きの木の戸、左右に頂部がとがって曲線で下へ広がる花頭窓、軒下には柱間にも間隔を詰めて木の組物を並べる。 花頭窓と桟唐戸を区別でき、柱間の組物が見える。実在の寺院や文化財写真を再現しない。
+3. 架空の共同工作室で、二人が署名して使い方を決めた契約書を手前に置く。右の場面では決めた約束に基づいて管理人が一人に鍵を渡し、扉が開く。文字や法令名なし。 署名するだけで終わらず、締結した約束が実際に働き許された利用が始まる。
+4. 落ち着いた礼拝の集まりで、一人が集まった人たちの前に立ち、無字の短い文書を持って自分の信じる教えをはっきり言葉にする。聞き手は穏やかに耳を傾ける。特定の宗派や儀式を再現しない。 個人が皆の前で自分の信仰を述べる場面。過ちを打ち明ける個別相談、授業、勧誘には見えない。
+5. 同じくらいの大きさの三つの実物標本を並べ、観察していた人が中央の一つを明確に指さし、他の人も視線をそこに向ける。中央だけを窓の光と余白で強調する。 判断の対象として特に一つを強調して示す。人を呼びつけたり場所を案内したりする姿ではない。
+6. 子どもが読み聞かせを聞き、物語を想像する大きな雲形の吹き出しに、地上から上方へ続く光の先にある穏やかな空想の庭を描く。人物の死や特定の宗派の象徴は描かない。 地上とは別の、信仰や物語で考えられる場所だと分かる。単なる空や実在する土地の描写にしない。
+7. 駅の時刻を見守る子どもたちが、止まったままの電車を離れた場所から見ている。子どもが駅の外の人に、止まった電車らしいことを疑問の残る表情と無字の絵の吹き出しで伝える。 観察した手掛かりから、まだ確定していない様子を伝える。事故の原因や実際の運行情報を断定しない。
+8. 作業場で道具が一つしか残らず困っている人と、必要な道具をいくつも持っていて余裕のある相手が机を挟んで話す。困った側の空の道具棚と表情が目立ち、もう一人は落ち着いている。 相手より不利で困った立場と分かる。身体的な弱さや足のけが、だまし方の描写は不要。
+9. 人の集まる賑やかな室内。ほかの人は舞台に向いており、一人だけが心配そうに振り返りながら手近の開いた扉の外へそっと去る姿を横から描く。 その人が人に気づかれずにその場を離れる。走るフォームや警備をすり抜ける手順を描かない。
+10. 町の修理屋が別々の日に、複数の住民へ約束どおり直した物を手渡す。次の場面では以前の客も含めた住民が、安心して別の壊れた物をその同じ店へ持ち込む。 これまでの行いが積み重なって周囲の人から信頼される。ローン・後払いの描写なし。
+11. 学校の展示会で、普段の小さな紙工作と見比べ、熟練した子が一人で組み立てたとびきり精巧な大きい紙の動物に、ほかの子が驚いて集まる。大きさだけに頼らず細部と仕上がりに差を出す。 通常の水準を超えてすぐれていること。スーパーの店舗やキャラクター衣装なし。
+12. 屋外で大きな紙の模型を組み立てる子どもたちが、強い風で紙の部分を持っていかれそうになり、みんなで紙を押さえる。一方向へ流れる葉や布を大きく描き風を可視化する。 自分の活動を妨げる厄介なものが風だと分かる。人間の敵、けんか、武器は不要。
+13. 静かな部屋で椅子に座った人が目を開けたまま一点をぼんやり見つめ、すぐ近くから声をかけられても反応しない。声をかける人は開いた口と小さな無字の吹き出しで示す。 目が開いているのに声に反応しにくい状態。眠りや発作、原因の断定は描かない。
+14. 古い仏教説話を語る人と聞き手を画面の端に置き、その上の空想場面に車輪のある木の車が炎をまとい、暗い異界の門へ向かう姿を描く。人の身体の苦痛や処罰は描かない。 説話中の火をまとう車と分かる。消防車、現代車両、実在の火災を避ける。
+15. 昔の寺の庭で、同じくらいの距離に立つほかの僧より体格が大きい一人の僧が、衣を着て庭の掃除を手伝う。正常な人体比率にする。 体の大きな僧という日常の呼び名。妖怪の巨人、化け物、特定の実在僧を描かない。
+16. 昔の帳場で会計係が、机の銭と家の鍵と土地を表す簡潔な絵図をひとまとめにして財産台帳に記録する。横から少し見下ろし、硬貨に銘文は入れない。 財産としてまとめるお金と家や土地。運搬中の荷物として描かない。
+",data/batches/fixed-20261231-normal-221/crop-evidence.json,AI生成イラスト
+126228,しんよう,信用,これまでの行いなどを見て、信頼できる人や会社だと世間が認めること。,normal-fixed221-word-126228.png,町の修理屋が別々の日に、複数の住民へ約束どおり直した物を手渡す。次の場面では以前の客も含めた住民が、安心して別の壊れた物をその同じ店へ持ち込む。,sheets/fixed-20261231-normal-221.png,10,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 薬局の紹介展示を斜め上から見る。形の違う乾いた根、樹皮、実がそれぞれ別の密封容器にあり、そばにそれらの生薬を組み合わせることを示す無字の展示カードと個包装の製剤見本がある。 複数の生薬を組み合わせる薬の概念。具体的な処方、量、飲み方、効能、製品名を示さない。
+2. 架空の木造寺院の一部分を正面やや下から描く。中央に板を桟で組んだ両開きの木の戸、左右に頂部がとがって曲線で下へ広がる花頭窓、軒下には柱間にも間隔を詰めて木の組物を並べる。 花頭窓と桟唐戸を区別でき、柱間の組物が見える。実在の寺院や文化財写真を再現しない。
+3. 架空の共同工作室で、二人が署名して使い方を決めた契約書を手前に置く。右の場面では決めた約束に基づいて管理人が一人に鍵を渡し、扉が開く。文字や法令名なし。 署名するだけで終わらず、締結した約束が実際に働き許された利用が始まる。
+4. 落ち着いた礼拝の集まりで、一人が集まった人たちの前に立ち、無字の短い文書を持って自分の信じる教えをはっきり言葉にする。聞き手は穏やかに耳を傾ける。特定の宗派や儀式を再現しない。 個人が皆の前で自分の信仰を述べる場面。過ちを打ち明ける個別相談、授業、勧誘には見えない。
+5. 同じくらいの大きさの三つの実物標本を並べ、観察していた人が中央の一つを明確に指さし、他の人も視線をそこに向ける。中央だけを窓の光と余白で強調する。 判断の対象として特に一つを強調して示す。人を呼びつけたり場所を案内したりする姿ではない。
+6. 子どもが読み聞かせを聞き、物語を想像する大きな雲形の吹き出しに、地上から上方へ続く光の先にある穏やかな空想の庭を描く。人物の死や特定の宗派の象徴は描かない。 地上とは別の、信仰や物語で考えられる場所だと分かる。単なる空や実在する土地の描写にしない。
+7. 駅の時刻を見守る子どもたちが、止まったままの電車を離れた場所から見ている。子どもが駅の外の人に、止まった電車らしいことを疑問の残る表情と無字の絵の吹き出しで伝える。 観察した手掛かりから、まだ確定していない様子を伝える。事故の原因や実際の運行情報を断定しない。
+8. 作業場で道具が一つしか残らず困っている人と、必要な道具をいくつも持っていて余裕のある相手が机を挟んで話す。困った側の空の道具棚と表情が目立ち、もう一人は落ち着いている。 相手より不利で困った立場と分かる。身体的な弱さや足のけが、だまし方の描写は不要。
+9. 人の集まる賑やかな室内。ほかの人は舞台に向いており、一人だけが心配そうに振り返りながら手近の開いた扉の外へそっと去る姿を横から描く。 その人が人に気づかれずにその場を離れる。走るフォームや警備をすり抜ける手順を描かない。
+10. 町の修理屋が別々の日に、複数の住民へ約束どおり直した物を手渡す。次の場面では以前の客も含めた住民が、安心して別の壊れた物をその同じ店へ持ち込む。 これまでの行いが積み重なって周囲の人から信頼される。ローン・後払いの描写なし。
+11. 学校の展示会で、普段の小さな紙工作と見比べ、熟練した子が一人で組み立てたとびきり精巧な大きい紙の動物に、ほかの子が驚いて集まる。大きさだけに頼らず細部と仕上がりに差を出す。 通常の水準を超えてすぐれていること。スーパーの店舗やキャラクター衣装なし。
+12. 屋外で大きな紙の模型を組み立てる子どもたちが、強い風で紙の部分を持っていかれそうになり、みんなで紙を押さえる。一方向へ流れる葉や布を大きく描き風を可視化する。 自分の活動を妨げる厄介なものが風だと分かる。人間の敵、けんか、武器は不要。
+13. 静かな部屋で椅子に座った人が目を開けたまま一点をぼんやり見つめ、すぐ近くから声をかけられても反応しない。声をかける人は開いた口と小さな無字の吹き出しで示す。 目が開いているのに声に反応しにくい状態。眠りや発作、原因の断定は描かない。
+14. 古い仏教説話を語る人と聞き手を画面の端に置き、その上の空想場面に車輪のある木の車が炎をまとい、暗い異界の門へ向かう姿を描く。人の身体の苦痛や処罰は描かない。 説話中の火をまとう車と分かる。消防車、現代車両、実在の火災を避ける。
+15. 昔の寺の庭で、同じくらいの距離に立つほかの僧より体格が大きい一人の僧が、衣を着て庭の掃除を手伝う。正常な人体比率にする。 体の大きな僧という日常の呼び名。妖怪の巨人、化け物、特定の実在僧を描かない。
+16. 昔の帳場で会計係が、机の銭と家の鍵と土地を表す簡潔な絵図をひとまとめにして財産台帳に記録する。横から少し見下ろし、硬貨に銘文は入れない。 財産としてまとめるお金と家や土地。運搬中の荷物として描かない。
+",data/batches/fixed-20261231-normal-221/crop-evidence.json,AI生成イラスト
+127274,すーぱー,スーパー,ふつうのものより特に優れていることを表す言い方。「スーパー選手」などと使う。,normal-fixed221-word-127274.png,学校の展示会で、普段の小さな紙工作と見比べ、熟練した子が一人で組み立てたとびきり精巧な大きい紙の動物に、ほかの子が驚いて集まる。大きさだけに頼らず細部と仕上がりに差を出す。,sheets/fixed-20261231-normal-221.png,11,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 薬局の紹介展示を斜め上から見る。形の違う乾いた根、樹皮、実がそれぞれ別の密封容器にあり、そばにそれらの生薬を組み合わせることを示す無字の展示カードと個包装の製剤見本がある。 複数の生薬を組み合わせる薬の概念。具体的な処方、量、飲み方、効能、製品名を示さない。
+2. 架空の木造寺院の一部分を正面やや下から描く。中央に板を桟で組んだ両開きの木の戸、左右に頂部がとがって曲線で下へ広がる花頭窓、軒下には柱間にも間隔を詰めて木の組物を並べる。 花頭窓と桟唐戸を区別でき、柱間の組物が見える。実在の寺院や文化財写真を再現しない。
+3. 架空の共同工作室で、二人が署名して使い方を決めた契約書を手前に置く。右の場面では決めた約束に基づいて管理人が一人に鍵を渡し、扉が開く。文字や法令名なし。 署名するだけで終わらず、締結した約束が実際に働き許された利用が始まる。
+4. 落ち着いた礼拝の集まりで、一人が集まった人たちの前に立ち、無字の短い文書を持って自分の信じる教えをはっきり言葉にする。聞き手は穏やかに耳を傾ける。特定の宗派や儀式を再現しない。 個人が皆の前で自分の信仰を述べる場面。過ちを打ち明ける個別相談、授業、勧誘には見えない。
+5. 同じくらいの大きさの三つの実物標本を並べ、観察していた人が中央の一つを明確に指さし、他の人も視線をそこに向ける。中央だけを窓の光と余白で強調する。 判断の対象として特に一つを強調して示す。人を呼びつけたり場所を案内したりする姿ではない。
+6. 子どもが読み聞かせを聞き、物語を想像する大きな雲形の吹き出しに、地上から上方へ続く光の先にある穏やかな空想の庭を描く。人物の死や特定の宗派の象徴は描かない。 地上とは別の、信仰や物語で考えられる場所だと分かる。単なる空や実在する土地の描写にしない。
+7. 駅の時刻を見守る子どもたちが、止まったままの電車を離れた場所から見ている。子どもが駅の外の人に、止まった電車らしいことを疑問の残る表情と無字の絵の吹き出しで伝える。 観察した手掛かりから、まだ確定していない様子を伝える。事故の原因や実際の運行情報を断定しない。
+8. 作業場で道具が一つしか残らず困っている人と、必要な道具をいくつも持っていて余裕のある相手が机を挟んで話す。困った側の空の道具棚と表情が目立ち、もう一人は落ち着いている。 相手より不利で困った立場と分かる。身体的な弱さや足のけが、だまし方の描写は不要。
+9. 人の集まる賑やかな室内。ほかの人は舞台に向いており、一人だけが心配そうに振り返りながら手近の開いた扉の外へそっと去る姿を横から描く。 その人が人に気づかれずにその場を離れる。走るフォームや警備をすり抜ける手順を描かない。
+10. 町の修理屋が別々の日に、複数の住民へ約束どおり直した物を手渡す。次の場面では以前の客も含めた住民が、安心して別の壊れた物をその同じ店へ持ち込む。 これまでの行いが積み重なって周囲の人から信頼される。ローン・後払いの描写なし。
+11. 学校の展示会で、普段の小さな紙工作と見比べ、熟練した子が一人で組み立てたとびきり精巧な大きい紙の動物に、ほかの子が驚いて集まる。大きさだけに頼らず細部と仕上がりに差を出す。 通常の水準を超えてすぐれていること。スーパーの店舗やキャラクター衣装なし。
+12. 屋外で大きな紙の模型を組み立てる子どもたちが、強い風で紙の部分を持っていかれそうになり、みんなで紙を押さえる。一方向へ流れる葉や布を大きく描き風を可視化する。 自分の活動を妨げる厄介なものが風だと分かる。人間の敵、けんか、武器は不要。
+13. 静かな部屋で椅子に座った人が目を開けたまま一点をぼんやり見つめ、すぐ近くから声をかけられても反応しない。声をかける人は開いた口と小さな無字の吹き出しで示す。 目が開いているのに声に反応しにくい状態。眠りや発作、原因の断定は描かない。
+14. 古い仏教説話を語る人と聞き手を画面の端に置き、その上の空想場面に車輪のある木の車が炎をまとい、暗い異界の門へ向かう姿を描く。人の身体の苦痛や処罰は描かない。 説話中の火をまとう車と分かる。消防車、現代車両、実在の火災を避ける。
+15. 昔の寺の庭で、同じくらいの距離に立つほかの僧より体格が大きい一人の僧が、衣を着て庭の掃除を手伝う。正常な人体比率にする。 体の大きな僧という日常の呼び名。妖怪の巨人、化け物、特定の実在僧を描かない。
+16. 昔の帳場で会計係が、机の銭と家の鍵と土地を表す簡潔な絵図をひとまとめにして財産台帳に記録する。横から少し見下ろし、硬貨に銘文は入れない。 財産としてまとめるお金と家や土地。運搬中の荷物として描かない。
+",data/batches/fixed-20261231-normal-221/crop-evidence.json,AI生成イラスト
+127316,てき,敵,じぶんに がいを あたえる、にがてな もの。,normal-fixed221-word-127316.png,屋外で大きな紙の模型を組み立てる子どもたちが、強い風で紙の部分を持っていかれそうになり、みんなで紙を押さえる。一方向へ流れる葉や布を大きく描き風を可視化する。,sheets/fixed-20261231-normal-221.png,12,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 薬局の紹介展示を斜め上から見る。形の違う乾いた根、樹皮、実がそれぞれ別の密封容器にあり、そばにそれらの生薬を組み合わせることを示す無字の展示カードと個包装の製剤見本がある。 複数の生薬を組み合わせる薬の概念。具体的な処方、量、飲み方、効能、製品名を示さない。
+2. 架空の木造寺院の一部分を正面やや下から描く。中央に板を桟で組んだ両開きの木の戸、左右に頂部がとがって曲線で下へ広がる花頭窓、軒下には柱間にも間隔を詰めて木の組物を並べる。 花頭窓と桟唐戸を区別でき、柱間の組物が見える。実在の寺院や文化財写真を再現しない。
+3. 架空の共同工作室で、二人が署名して使い方を決めた契約書を手前に置く。右の場面では決めた約束に基づいて管理人が一人に鍵を渡し、扉が開く。文字や法令名なし。 署名するだけで終わらず、締結した約束が実際に働き許された利用が始まる。
+4. 落ち着いた礼拝の集まりで、一人が集まった人たちの前に立ち、無字の短い文書を持って自分の信じる教えをはっきり言葉にする。聞き手は穏やかに耳を傾ける。特定の宗派や儀式を再現しない。 個人が皆の前で自分の信仰を述べる場面。過ちを打ち明ける個別相談、授業、勧誘には見えない。
+5. 同じくらいの大きさの三つの実物標本を並べ、観察していた人が中央の一つを明確に指さし、他の人も視線をそこに向ける。中央だけを窓の光と余白で強調する。 判断の対象として特に一つを強調して示す。人を呼びつけたり場所を案内したりする姿ではない。
+6. 子どもが読み聞かせを聞き、物語を想像する大きな雲形の吹き出しに、地上から上方へ続く光の先にある穏やかな空想の庭を描く。人物の死や特定の宗派の象徴は描かない。 地上とは別の、信仰や物語で考えられる場所だと分かる。単なる空や実在する土地の描写にしない。
+7. 駅の時刻を見守る子どもたちが、止まったままの電車を離れた場所から見ている。子どもが駅の外の人に、止まった電車らしいことを疑問の残る表情と無字の絵の吹き出しで伝える。 観察した手掛かりから、まだ確定していない様子を伝える。事故の原因や実際の運行情報を断定しない。
+8. 作業場で道具が一つしか残らず困っている人と、必要な道具をいくつも持っていて余裕のある相手が机を挟んで話す。困った側の空の道具棚と表情が目立ち、もう一人は落ち着いている。 相手より不利で困った立場と分かる。身体的な弱さや足のけが、だまし方の描写は不要。
+9. 人の集まる賑やかな室内。ほかの人は舞台に向いており、一人だけが心配そうに振り返りながら手近の開いた扉の外へそっと去る姿を横から描く。 その人が人に気づかれずにその場を離れる。走るフォームや警備をすり抜ける手順を描かない。
+10. 町の修理屋が別々の日に、複数の住民へ約束どおり直した物を手渡す。次の場面では以前の客も含めた住民が、安心して別の壊れた物をその同じ店へ持ち込む。 これまでの行いが積み重なって周囲の人から信頼される。ローン・後払いの描写なし。
+11. 学校の展示会で、普段の小さな紙工作と見比べ、熟練した子が一人で組み立てたとびきり精巧な大きい紙の動物に、ほかの子が驚いて集まる。大きさだけに頼らず細部と仕上がりに差を出す。 通常の水準を超えてすぐれていること。スーパーの店舗やキャラクター衣装なし。
+12. 屋外で大きな紙の模型を組み立てる子どもたちが、強い風で紙の部分を持っていかれそうになり、みんなで紙を押さえる。一方向へ流れる葉や布を大きく描き風を可視化する。 自分の活動を妨げる厄介なものが風だと分かる。人間の敵、けんか、武器は不要。
+13. 静かな部屋で椅子に座った人が目を開けたまま一点をぼんやり見つめ、すぐ近くから声をかけられても反応しない。声をかける人は開いた口と小さな無字の吹き出しで示す。 目が開いているのに声に反応しにくい状態。眠りや発作、原因の断定は描かない。
+14. 古い仏教説話を語る人と聞き手を画面の端に置き、その上の空想場面に車輪のある木の車が炎をまとい、暗い異界の門へ向かう姿を描く。人の身体の苦痛や処罰は描かない。 説話中の火をまとう車と分かる。消防車、現代車両、実在の火災を避ける。
+15. 昔の寺の庭で、同じくらいの距離に立つほかの僧より体格が大きい一人の僧が、衣を着て庭の掃除を手伝う。正常な人体比率にする。 体の大きな僧という日常の呼び名。妖怪の巨人、化け物、特定の実在僧を描かない。
+16. 昔の帳場で会計係が、机の銭と家の鍵と土地を表す簡潔な絵図をひとまとめにして財産台帳に記録する。横から少し見下ろし、硬貨に銘文は入れない。 財産としてまとめるお金と家や土地。運搬中の荷物として描かない。
+",data/batches/fixed-20261231-normal-221/crop-evidence.json,AI生成イラスト
+127429,とらんす,トランス,意識がぼんやりして、外からの声などに反応しにくくなる状態。,normal-fixed221-word-127429.png,静かな部屋で椅子に座った人が目を開けたまま一点をぼんやり見つめ、すぐ近くから声をかけられても反応しない。声をかける人は開いた口と小さな無字の吹き出しで示す。,sheets/fixed-20261231-normal-221.png,13,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 薬局の紹介展示を斜め上から見る。形の違う乾いた根、樹皮、実がそれぞれ別の密封容器にあり、そばにそれらの生薬を組み合わせることを示す無字の展示カードと個包装の製剤見本がある。 複数の生薬を組み合わせる薬の概念。具体的な処方、量、飲み方、効能、製品名を示さない。
+2. 架空の木造寺院の一部分を正面やや下から描く。中央に板を桟で組んだ両開きの木の戸、左右に頂部がとがって曲線で下へ広がる花頭窓、軒下には柱間にも間隔を詰めて木の組物を並べる。 花頭窓と桟唐戸を区別でき、柱間の組物が見える。実在の寺院や文化財写真を再現しない。
+3. 架空の共同工作室で、二人が署名して使い方を決めた契約書を手前に置く。右の場面では決めた約束に基づいて管理人が一人に鍵を渡し、扉が開く。文字や法令名なし。 署名するだけで終わらず、締結した約束が実際に働き許された利用が始まる。
+4. 落ち着いた礼拝の集まりで、一人が集まった人たちの前に立ち、無字の短い文書を持って自分の信じる教えをはっきり言葉にする。聞き手は穏やかに耳を傾ける。特定の宗派や儀式を再現しない。 個人が皆の前で自分の信仰を述べる場面。過ちを打ち明ける個別相談、授業、勧誘には見えない。
+5. 同じくらいの大きさの三つの実物標本を並べ、観察していた人が中央の一つを明確に指さし、他の人も視線をそこに向ける。中央だけを窓の光と余白で強調する。 判断の対象として特に一つを強調して示す。人を呼びつけたり場所を案内したりする姿ではない。
+6. 子どもが読み聞かせを聞き、物語を想像する大きな雲形の吹き出しに、地上から上方へ続く光の先にある穏やかな空想の庭を描く。人物の死や特定の宗派の象徴は描かない。 地上とは別の、信仰や物語で考えられる場所だと分かる。単なる空や実在する土地の描写にしない。
+7. 駅の時刻を見守る子どもたちが、止まったままの電車を離れた場所から見ている。子どもが駅の外の人に、止まった電車らしいことを疑問の残る表情と無字の絵の吹き出しで伝える。 観察した手掛かりから、まだ確定していない様子を伝える。事故の原因や実際の運行情報を断定しない。
+8. 作業場で道具が一つしか残らず困っている人と、必要な道具をいくつも持っていて余裕のある相手が机を挟んで話す。困った側の空の道具棚と表情が目立ち、もう一人は落ち着いている。 相手より不利で困った立場と分かる。身体的な弱さや足のけが、だまし方の描写は不要。
+9. 人の集まる賑やかな室内。ほかの人は舞台に向いており、一人だけが心配そうに振り返りながら手近の開いた扉の外へそっと去る姿を横から描く。 その人が人に気づかれずにその場を離れる。走るフォームや警備をすり抜ける手順を描かない。
+10. 町の修理屋が別々の日に、複数の住民へ約束どおり直した物を手渡す。次の場面では以前の客も含めた住民が、安心して別の壊れた物をその同じ店へ持ち込む。 これまでの行いが積み重なって周囲の人から信頼される。ローン・後払いの描写なし。
+11. 学校の展示会で、普段の小さな紙工作と見比べ、熟練した子が一人で組み立てたとびきり精巧な大きい紙の動物に、ほかの子が驚いて集まる。大きさだけに頼らず細部と仕上がりに差を出す。 通常の水準を超えてすぐれていること。スーパーの店舗やキャラクター衣装なし。
+12. 屋外で大きな紙の模型を組み立てる子どもたちが、強い風で紙の部分を持っていかれそうになり、みんなで紙を押さえる。一方向へ流れる葉や布を大きく描き風を可視化する。 自分の活動を妨げる厄介なものが風だと分かる。人間の敵、けんか、武器は不要。
+13. 静かな部屋で椅子に座った人が目を開けたまま一点をぼんやり見つめ、すぐ近くから声をかけられても反応しない。声をかける人は開いた口と小さな無字の吹き出しで示す。 目が開いているのに声に反応しにくい状態。眠りや発作、原因の断定は描かない。
+14. 古い仏教説話を語る人と聞き手を画面の端に置き、その上の空想場面に車輪のある木の車が炎をまとい、暗い異界の門へ向かう姿を描く。人の身体の苦痛や処罰は描かない。 説話中の火をまとう車と分かる。消防車、現代車両、実在の火災を避ける。
+15. 昔の寺の庭で、同じくらいの距離に立つほかの僧より体格が大きい一人の僧が、衣を着て庭の掃除を手伝う。正常な人体比率にする。 体の大きな僧という日常の呼び名。妖怪の巨人、化け物、特定の実在僧を描かない。
+16. 昔の帳場で会計係が、机の銭と家の鍵と土地を表す簡潔な絵図をひとまとめにして財産台帳に記録する。横から少し見下ろし、硬貨に銘文は入れない。 財産としてまとめるお金と家や土地。運搬中の荷物として描かない。
+",data/batches/fixed-20261231-normal-221/crop-evidence.json,AI生成イラスト
+127604,かしゃ,火車,仏教の説話などで、罪を犯した人を地獄へ運ぶという火の車。,normal-fixed221-word-127604.png,古い仏教説話を語る人と聞き手を画面の端に置き、その上の空想場面に車輪のある木の車が炎をまとい、暗い異界の門へ向かう姿を描く。人の身体の苦痛や処罰は描かない。,sheets/fixed-20261231-normal-221.png,14,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 薬局の紹介展示を斜め上から見る。形の違う乾いた根、樹皮、実がそれぞれ別の密封容器にあり、そばにそれらの生薬を組み合わせることを示す無字の展示カードと個包装の製剤見本がある。 複数の生薬を組み合わせる薬の概念。具体的な処方、量、飲み方、効能、製品名を示さない。
+2. 架空の木造寺院の一部分を正面やや下から描く。中央に板を桟で組んだ両開きの木の戸、左右に頂部がとがって曲線で下へ広がる花頭窓、軒下には柱間にも間隔を詰めて木の組物を並べる。 花頭窓と桟唐戸を区別でき、柱間の組物が見える。実在の寺院や文化財写真を再現しない。
+3. 架空の共同工作室で、二人が署名して使い方を決めた契約書を手前に置く。右の場面では決めた約束に基づいて管理人が一人に鍵を渡し、扉が開く。文字や法令名なし。 署名するだけで終わらず、締結した約束が実際に働き許された利用が始まる。
+4. 落ち着いた礼拝の集まりで、一人が集まった人たちの前に立ち、無字の短い文書を持って自分の信じる教えをはっきり言葉にする。聞き手は穏やかに耳を傾ける。特定の宗派や儀式を再現しない。 個人が皆の前で自分の信仰を述べる場面。過ちを打ち明ける個別相談、授業、勧誘には見えない。
+5. 同じくらいの大きさの三つの実物標本を並べ、観察していた人が中央の一つを明確に指さし、他の人も視線をそこに向ける。中央だけを窓の光と余白で強調する。 判断の対象として特に一つを強調して示す。人を呼びつけたり場所を案内したりする姿ではない。
+6. 子どもが読み聞かせを聞き、物語を想像する大きな雲形の吹き出しに、地上から上方へ続く光の先にある穏やかな空想の庭を描く。人物の死や特定の宗派の象徴は描かない。 地上とは別の、信仰や物語で考えられる場所だと分かる。単なる空や実在する土地の描写にしない。
+7. 駅の時刻を見守る子どもたちが、止まったままの電車を離れた場所から見ている。子どもが駅の外の人に、止まった電車らしいことを疑問の残る表情と無字の絵の吹き出しで伝える。 観察した手掛かりから、まだ確定していない様子を伝える。事故の原因や実際の運行情報を断定しない。
+8. 作業場で道具が一つしか残らず困っている人と、必要な道具をいくつも持っていて余裕のある相手が机を挟んで話す。困った側の空の道具棚と表情が目立ち、もう一人は落ち着いている。 相手より不利で困った立場と分かる。身体的な弱さや足のけが、だまし方の描写は不要。
+9. 人の集まる賑やかな室内。ほかの人は舞台に向いており、一人だけが心配そうに振り返りながら手近の開いた扉の外へそっと去る姿を横から描く。 その人が人に気づかれずにその場を離れる。走るフォームや警備をすり抜ける手順を描かない。
+10. 町の修理屋が別々の日に、複数の住民へ約束どおり直した物を手渡す。次の場面では以前の客も含めた住民が、安心して別の壊れた物をその同じ店へ持ち込む。 これまでの行いが積み重なって周囲の人から信頼される。ローン・後払いの描写なし。
+11. 学校の展示会で、普段の小さな紙工作と見比べ、熟練した子が一人で組み立てたとびきり精巧な大きい紙の動物に、ほかの子が驚いて集まる。大きさだけに頼らず細部と仕上がりに差を出す。 通常の水準を超えてすぐれていること。スーパーの店舗やキャラクター衣装なし。
+12. 屋外で大きな紙の模型を組み立てる子どもたちが、強い風で紙の部分を持っていかれそうになり、みんなで紙を押さえる。一方向へ流れる葉や布を大きく描き風を可視化する。 自分の活動を妨げる厄介なものが風だと分かる。人間の敵、けんか、武器は不要。
+13. 静かな部屋で椅子に座った人が目を開けたまま一点をぼんやり見つめ、すぐ近くから声をかけられても反応しない。声をかける人は開いた口と小さな無字の吹き出しで示す。 目が開いているのに声に反応しにくい状態。眠りや発作、原因の断定は描かない。
+14. 古い仏教説話を語る人と聞き手を画面の端に置き、その上の空想場面に車輪のある木の車が炎をまとい、暗い異界の門へ向かう姿を描く。人の身体の苦痛や処罰は描かない。 説話中の火をまとう車と分かる。消防車、現代車両、実在の火災を避ける。
+15. 昔の寺の庭で、同じくらいの距離に立つほかの僧より体格が大きい一人の僧が、衣を着て庭の掃除を手伝う。正常な人体比率にする。 体の大きな僧という日常の呼び名。妖怪の巨人、化け物、特定の実在僧を描かない。
+16. 昔の帳場で会計係が、机の銭と家の鍵と土地を表す簡潔な絵図をひとまとめにして財産台帳に記録する。横から少し見下ろし、硬貨に銘文は入れない。 財産としてまとめるお金と家や土地。運搬中の荷物として描かない。
+",data/batches/fixed-20261231-normal-221/crop-evidence.json,AI生成イラスト
+127608,おおにゅうどう,大入道,体の大きな僧を指す呼び方。,normal-fixed221-word-127608.png,昔の寺の庭で、同じくらいの距離に立つほかの僧より体格が大きい一人の僧が、衣を着て庭の掃除を手伝う。正常な人体比率にする。,sheets/fixed-20261231-normal-221.png,15,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 薬局の紹介展示を斜め上から見る。形の違う乾いた根、樹皮、実がそれぞれ別の密封容器にあり、そばにそれらの生薬を組み合わせることを示す無字の展示カードと個包装の製剤見本がある。 複数の生薬を組み合わせる薬の概念。具体的な処方、量、飲み方、効能、製品名を示さない。
+2. 架空の木造寺院の一部分を正面やや下から描く。中央に板を桟で組んだ両開きの木の戸、左右に頂部がとがって曲線で下へ広がる花頭窓、軒下には柱間にも間隔を詰めて木の組物を並べる。 花頭窓と桟唐戸を区別でき、柱間の組物が見える。実在の寺院や文化財写真を再現しない。
+3. 架空の共同工作室で、二人が署名して使い方を決めた契約書を手前に置く。右の場面では決めた約束に基づいて管理人が一人に鍵を渡し、扉が開く。文字や法令名なし。 署名するだけで終わらず、締結した約束が実際に働き許された利用が始まる。
+4. 落ち着いた礼拝の集まりで、一人が集まった人たちの前に立ち、無字の短い文書を持って自分の信じる教えをはっきり言葉にする。聞き手は穏やかに耳を傾ける。特定の宗派や儀式を再現しない。 個人が皆の前で自分の信仰を述べる場面。過ちを打ち明ける個別相談、授業、勧誘には見えない。
+5. 同じくらいの大きさの三つの実物標本を並べ、観察していた人が中央の一つを明確に指さし、他の人も視線をそこに向ける。中央だけを窓の光と余白で強調する。 判断の対象として特に一つを強調して示す。人を呼びつけたり場所を案内したりする姿ではない。
+6. 子どもが読み聞かせを聞き、物語を想像する大きな雲形の吹き出しに、地上から上方へ続く光の先にある穏やかな空想の庭を描く。人物の死や特定の宗派の象徴は描かない。 地上とは別の、信仰や物語で考えられる場所だと分かる。単なる空や実在する土地の描写にしない。
+7. 駅の時刻を見守る子どもたちが、止まったままの電車を離れた場所から見ている。子どもが駅の外の人に、止まった電車らしいことを疑問の残る表情と無字の絵の吹き出しで伝える。 観察した手掛かりから、まだ確定していない様子を伝える。事故の原因や実際の運行情報を断定しない。
+8. 作業場で道具が一つしか残らず困っている人と、必要な道具をいくつも持っていて余裕のある相手が机を挟んで話す。困った側の空の道具棚と表情が目立ち、もう一人は落ち着いている。 相手より不利で困った立場と分かる。身体的な弱さや足のけが、だまし方の描写は不要。
+9. 人の集まる賑やかな室内。ほかの人は舞台に向いており、一人だけが心配そうに振り返りながら手近の開いた扉の外へそっと去る姿を横から描く。 その人が人に気づかれずにその場を離れる。走るフォームや警備をすり抜ける手順を描かない。
+10. 町の修理屋が別々の日に、複数の住民へ約束どおり直した物を手渡す。次の場面では以前の客も含めた住民が、安心して別の壊れた物をその同じ店へ持ち込む。 これまでの行いが積み重なって周囲の人から信頼される。ローン・後払いの描写なし。
+11. 学校の展示会で、普段の小さな紙工作と見比べ、熟練した子が一人で組み立てたとびきり精巧な大きい紙の動物に、ほかの子が驚いて集まる。大きさだけに頼らず細部と仕上がりに差を出す。 通常の水準を超えてすぐれていること。スーパーの店舗やキャラクター衣装なし。
+12. 屋外で大きな紙の模型を組み立てる子どもたちが、強い風で紙の部分を持っていかれそうになり、みんなで紙を押さえる。一方向へ流れる葉や布を大きく描き風を可視化する。 自分の活動を妨げる厄介なものが風だと分かる。人間の敵、けんか、武器は不要。
+13. 静かな部屋で椅子に座った人が目を開けたまま一点をぼんやり見つめ、すぐ近くから声をかけられても反応しない。声をかける人は開いた口と小さな無字の吹き出しで示す。 目が開いているのに声に反応しにくい状態。眠りや発作、原因の断定は描かない。
+14. 古い仏教説話を語る人と聞き手を画面の端に置き、その上の空想場面に車輪のある木の車が炎をまとい、暗い異界の門へ向かう姿を描く。人の身体の苦痛や処罰は描かない。 説話中の火をまとう車と分かる。消防車、現代車両、実在の火災を避ける。
+15. 昔の寺の庭で、同じくらいの距離に立つほかの僧より体格が大きい一人の僧が、衣を着て庭の掃除を手伝う。正常な人体比率にする。 体の大きな僧という日常の呼び名。妖怪の巨人、化け物、特定の実在僧を描かない。
+16. 昔の帳場で会計係が、机の銭と家の鍵と土地を表す簡潔な絵図をひとまとめにして財産台帳に記録する。横から少し見下ろし、硬貨に銘文は入れない。 財産としてまとめるお金と家や土地。運搬中の荷物として描かない。
+",data/batches/fixed-20261231-normal-221/crop-evidence.json,AI生成イラスト
+127922,かもつ,貨物,金銭や財産を指す古い用法。,normal-fixed221-word-127922.png,昔の帳場で会計係が、机の銭と家の鍵と土地を表す簡潔な絵図をひとまとめにして財産台帳に記録する。横から少し見下ろし、硬貨に銘文は入れない。,sheets/fixed-20261231-normal-221.png,16,2026-12-31,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 薬局の紹介展示を斜め上から見る。形の違う乾いた根、樹皮、実がそれぞれ別の密封容器にあり、そばにそれらの生薬を組み合わせることを示す無字の展示カードと個包装の製剤見本がある。 複数の生薬を組み合わせる薬の概念。具体的な処方、量、飲み方、効能、製品名を示さない。
+2. 架空の木造寺院の一部分を正面やや下から描く。中央に板を桟で組んだ両開きの木の戸、左右に頂部がとがって曲線で下へ広がる花頭窓、軒下には柱間にも間隔を詰めて木の組物を並べる。 花頭窓と桟唐戸を区別でき、柱間の組物が見える。実在の寺院や文化財写真を再現しない。
+3. 架空の共同工作室で、二人が署名して使い方を決めた契約書を手前に置く。右の場面では決めた約束に基づいて管理人が一人に鍵を渡し、扉が開く。文字や法令名なし。 署名するだけで終わらず、締結した約束が実際に働き許された利用が始まる。
+4. 落ち着いた礼拝の集まりで、一人が集まった人たちの前に立ち、無字の短い文書を持って自分の信じる教えをはっきり言葉にする。聞き手は穏やかに耳を傾ける。特定の宗派や儀式を再現しない。 個人が皆の前で自分の信仰を述べる場面。過ちを打ち明ける個別相談、授業、勧誘には見えない。
+5. 同じくらいの大きさの三つの実物標本を並べ、観察していた人が中央の一つを明確に指さし、他の人も視線をそこに向ける。中央だけを窓の光と余白で強調する。 判断の対象として特に一つを強調して示す。人を呼びつけたり場所を案内したりする姿ではない。
+6. 子どもが読み聞かせを聞き、物語を想像する大きな雲形の吹き出しに、地上から上方へ続く光の先にある穏やかな空想の庭を描く。人物の死や特定の宗派の象徴は描かない。 地上とは別の、信仰や物語で考えられる場所だと分かる。単なる空や実在する土地の描写にしない。
+7. 駅の時刻を見守る子どもたちが、止まったままの電車を離れた場所から見ている。子どもが駅の外の人に、止まった電車らしいことを疑問の残る表情と無字の絵の吹き出しで伝える。 観察した手掛かりから、まだ確定していない様子を伝える。事故の原因や実際の運行情報を断定しない。
+8. 作業場で道具が一つしか残らず困っている人と、必要な道具をいくつも持っていて余裕のある相手が机を挟んで話す。困った側の空の道具棚と表情が目立ち、もう一人は落ち着いている。 相手より不利で困った立場と分かる。身体的な弱さや足のけが、だまし方の描写は不要。
+9. 人の集まる賑やかな室内。ほかの人は舞台に向いており、一人だけが心配そうに振り返りながら手近の開いた扉の外へそっと去る姿を横から描く。 その人が人に気づかれずにその場を離れる。走るフォームや警備をすり抜ける手順を描かない。
+10. 町の修理屋が別々の日に、複数の住民へ約束どおり直した物を手渡す。次の場面では以前の客も含めた住民が、安心して別の壊れた物をその同じ店へ持ち込む。 これまでの行いが積み重なって周囲の人から信頼される。ローン・後払いの描写なし。
+11. 学校の展示会で、普段の小さな紙工作と見比べ、熟練した子が一人で組み立てたとびきり精巧な大きい紙の動物に、ほかの子が驚いて集まる。大きさだけに頼らず細部と仕上がりに差を出す。 通常の水準を超えてすぐれていること。スーパーの店舗やキャラクター衣装なし。
+12. 屋外で大きな紙の模型を組み立てる子どもたちが、強い風で紙の部分を持っていかれそうになり、みんなで紙を押さえる。一方向へ流れる葉や布を大きく描き風を可視化する。 自分の活動を妨げる厄介なものが風だと分かる。人間の敵、けんか、武器は不要。
+13. 静かな部屋で椅子に座った人が目を開けたまま一点をぼんやり見つめ、すぐ近くから声をかけられても反応しない。声をかける人は開いた口と小さな無字の吹き出しで示す。 目が開いているのに声に反応しにくい状態。眠りや発作、原因の断定は描かない。
+14. 古い仏教説話を語る人と聞き手を画面の端に置き、その上の空想場面に車輪のある木の車が炎をまとい、暗い異界の門へ向かう姿を描く。人の身体の苦痛や処罰は描かない。 説話中の火をまとう車と分かる。消防車、現代車両、実在の火災を避ける。
+15. 昔の寺の庭で、同じくらいの距離に立つほかの僧より体格が大きい一人の僧が、衣を着て庭の掃除を手伝う。正常な人体比率にする。 体の大きな僧という日常の呼び名。妖怪の巨人、化け物、特定の実在僧を描かない。
+16. 昔の帳場で会計係が、机の銭と家の鍵と土地を表す簡潔な絵図をひとまとめにして財産台帳に記録する。横から少し見下ろし、硬貨に銘文は入れない。 財産としてまとめるお金と家や土地。運搬中の荷物として描かない。
+",data/batches/fixed-20261231-normal-221/crop-evidence.json,AI生成イラスト
