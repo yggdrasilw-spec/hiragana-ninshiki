@@ -1,0 +1,485 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+81676,ほうししゃ,奉仕者,隷属的地位の。,label-recovery-240-word-81676.png,歴史の言葉を学ぶ教材。架空の昔の家で、主人から仕事を割り振られた奉公人が帳面の短い伝言を受け取る。人を低く見せる描写、拘束、暴力、特定の属性の外見は描かない。 既存挿絵の表示補足：従属的な身分で仕える人,sheets/fixed-20270101-api-240-annotation-derivative.png,1,2027-01-01,既存の原本から作成した文字注釈つき派生シート。歴史の言葉を学ぶ教材。架空の昔の家で、主人から仕事を割り振られた奉公人が帳面の短い伝言を受け取る。人を低く見せる描写、拘束、暴力、特定の属性の外見は描かない。,data/batches/fixed-20270101-api-240/crop-evidence.json,AI生成イラスト
+85657,らぶちゃいるど,ラブチャイルド,未婚の両親から生まれた非嫡出子。,label-recovery-240-word-85657.png,家族のことばの歴史に関する資料展示。創作の家族系図に、大人二人とその子を同じ大きさの色面アイコンで描き、婚姻情報の欄は無地のまま。容姿、男女の身体の表現、人格や価値の差をつけない。 既存挿絵の表示補足：古い呼び方／結婚していない親の子を指す,sheets/fixed-20270101-api-240-annotation-derivative.png,2,2027-01-01,既存の原本から作成した文字注釈つき派生シート。家族のことばの歴史に関する資料展示。創作の家族系図に、大人二人とその子を同じ大きさの色面アイコンで描き、婚姻情報の欄は無地のまま。容姿、男女の身体の表現、人格や価値の差をつけない。,data/batches/fixed-20270101-api-240/crop-evidence.json,AI生成イラスト
+97138,かんえい,かんえい,むかしのじだい,label-recovery-240-word-97138.png,日本史の教材。江戸初めの暦を意味する独自の古い紙の手帳を、三つの元号の空白カードが横に並ぶ展示と一緒に。城の名前や実在の手帳、正確な暦の紙面は複製しない。 既存挿絵の表示補足：元和／寛永／正保／寛永：1624年～1644年,sheets/fixed-20270101-api-240-annotation-derivative.png,3,2027-01-01,既存の原本から作成した文字注釈つき派生シート。日本史の教材。江戸初めの暦を意味する独自の古い紙の手帳を、三つの元号の空白カードが横に並ぶ展示と一緒に。城の名前や実在の手帳、正確な暦の紙面は複製しない。,data/batches/fixed-20270101-api-240/crop-evidence.json,AI生成イラスト
+124321,ざる,ざる,酒をいくら飲んでも酔わない人を指す俗な言い方。,label-recovery-240-word-124321.png,ことばの教材。成人が参加した会の後の机に無地の空のグラスが残り、一人の成人は酔った様子を見せず座る場面。飲酒中の様子、飲酒を競う描写、酒の銘柄や量、健康・能力の保証はなし。 既存挿絵の表示補足：酒に酔いにくい人の俗称,sheets/fixed-20270101-api-240-annotation-derivative.png,4,2027-01-01,既存の原本から作成した文字注釈つき派生シート。ことばの教材。成人が参加した会の後の机に無地の空のグラスが残り、一人の成人は酔った様子を見せず座る場面。飲酒中の様子、飲酒を競う描写、酒の銘柄や量、健康・能力の保証はなし。,data/batches/fixed-20270101-api-240/crop-evidence.json,AI生成イラスト
+129286,りょうがん,両眼,右と左の、二つの目。,next2048-rebuild240-word-129286.png,正面を向く架空の子どもの顔を目の高さでごく大きく切り取り、左右の目両方が画面の主役になるよう左右を同じ大きさで描く。左右のまぶたと黒目が開いて見える。鼻の上側は少しだけ。二人や動物の目を混ぜない。,sheets/fixed-20270101-api-240.png,5,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 歴史の言葉を学ぶ教材。架空の昔の家で、主人から仕事を割り振られた奉公人が帳面の短い伝言を受け取る。人を低く見せる描写、拘束、暴力、特定の属性の外見は描かない。 自分の役割が主人に従属する歴史上の奉公の例。自由意思で助けるボランティアとは区別。
+2. 家族のことばの歴史に関する資料展示。創作の家族系図に、大人二人とその子を同じ大きさの色面アイコンで描き、婚姻情報の欄は無地のまま。容姿、男女の身体の表現、人格や価値の差をつけない。 親の婚姻状態による歴史的な呼び方の資料。児童本人の価値を表したり不名誉と扱わない。
+3. 日本史の教材。江戸初めの暦を意味する独自の古い紙の手帳を、三つの元号の空白カードが横に並ぶ展示と一緒に。城の名前や実在の手帳、正確な暦の紙面は複製しない。 元号の前後関係が見える。江戸時代全体を寛永として描かない。
+4. ことばの教材。成人が参加した会の後の机に無地の空のグラスが残り、一人の成人は酔った様子を見せず座る場面。飲酒中の様子、飲酒を競う描写、酒の銘柄や量、健康・能力の保証はなし。 食器のざるではなく、酒に酔いにくい人を言う俗語という例。
+5. 正面を向く架空の子どもの顔を目の高さでごく大きく切り取り、左右の目両方が画面の主役になるよう左右を同じ大きさで描く。左右のまぶたと黒目が開いて見える。鼻の上側は少しだけ。二人や動物の目を混ぜない。 遠目でも同じ顔の左右の目が一組あると分かる。片目や視力表の絵にしない。
+6. 真横に近い斜め上から、白い厚手の布切れの端が透明な浅皿の水に触れ、先端から内側へ連続して青く水がしみていく瞬間。布の残りは乾いた白。濡れた側は境目がぼけており、水の上に浮く色の膜や水漏れは描かない。 布が外から水を内側に取り込む方向と、湿った部分と乾いた部分の違いが見える。
+7. 無名の小さな新聞売り場を少し横から見せる。低い夕日と長い影を窓の外に大きく、手前では店員が折った刷りたての同じ新聞の束を夕方の客に一部渡す。紙面は写真枠と短い線だけ。夕焼けは橙、屋内は白い光。 新聞の束と手渡しがすぐ見え、低い夕日で夕方の発行・販売の例だと分かる。
+8. 架空の平屋の玄関と掃き出し戸の直下。外に出る石の一段から始まって、生け垣まで続く家に接した小さな土の庭を中心に、少し上から描く。庭先の鉢植えと草の面を大きく見せ、遠くの公園、門の外の道路、室内は主役にしない。 玄関・一段・すぐ続く土の庭が一続きで読み取れる。
+9. 同じ二人を示す静止画。今の二人は成人で、久しぶりに再会し、手に持った子ども時代の写真を懐かしそうに一緒に見ている。その写真を左手前に大きく、写真の二人も同じ橙と青の誰とも似ない特徴的な帽子をかぶる。人の数は二人だけ。 子どものころから知っている二人の再会だと、今の姿と大きな昔の写真から読み取れる。
+10. 木目のはっきり見える一枚の木の型を斜め上から。手で触れられる開いた型の凹部は単純な梅の花形。すぐ横に同じ大きさと輪郭で抜いた淡い素地を一つと、丸い未成形の素地を少しだけ置く。刃物・加熱・金属の鋳型は描かない。 木製の凹型と成形品の輪郭が同じで、木で作った形を写す道具だと分かる。
+11. 春の山道の斜面を斜め下から。明るい新緑と土の表面がほぼ現れ、日陰の大きな岩の横や吹きだまりだけに縁の不ぞろいな白い雪が数か所残る。雪は降っておらず、遠くの山頂や雪景色で画面を埋めない。 土と新芽の隣に点々と融け残った雪が見える。積雪や降雪の場面にしない。
+12. 透明な学校教材の箱を真横から。箱の片側に入った水が、境界を仕切る薄い透明な弾性膜を水のない側へふくらませている。水面は水平で、膜の最も大きなふくらみは水面より下。水が膜から漏れたり、外から手で押したりしていない。 水のある側と膜のふくらむ方向が分かり、水そのものが膜を押していると読める。
+13. 一つの部屋を二場面で並べて、同じ天井灯、同じ窓、同じ壁スイッチであることをはっきり揃える。左では灯りが点いて部屋が暖色。右では手が壁スイッチを押して天井灯が消え、窓からの薄青い明かりだけになる。火・停電・街の遠景は描かない。 同じ電灯の点灯から消灯への変化が見える。夕方と夜の風景の違いだけで説明しない。
+14. 同じ机の斜め上。左に推敲の取り消し線がある一枚、右に同じ行割りで清潔に書き移した紙を並べ、鉛筆を持つ手が右の最後の行を書いている。読める文字は使わず、同じ太い短線の行パターンを使う。紙面を主役とする。 消した跡のある下書きを右の読みやすい紙へ書き直す関係が絵から伝わる。
+15. 明るい公民館の机で三人の参加者が折り紙の一つの折り方を教わる短い講習。講師が折り目を大きい紙で見せ、参加者がそれぞれ同じ段階の紙を机で折って手を動かしている。講師と机を同じ絵に。作品展示や観客だけの会場にしない。 少人数が講師の実演を見ながら技術をその場で練習していることが分かる。
+16. 家庭のパン生地を発酵させる例。三つの同じふた付きの透明ボウルを並べる。左の冷たい環境と右の熱い環境は小さな青と赤の温度計、中央の穏やかな環境は中ほどを指す温度計とよく膨らんだ生地。数値は不要で、温度計の色だけにも頼らない。 同じ目的に対して中ほどの温度が適し、中央の生地がよく膨らむ関係を読み取れる。",data/batches/fixed-20270101-api-240/crop-evidence.json,AI生成イラスト
+129289,きゅうすい,吸水,紙や布などが水を吸いこむこと。,next2048-rebuild240-word-129289.png,真横に近い斜め上から、白い厚手の布切れの端が透明な浅皿の水に触れ、先端から内側へ連続して青く水がしみていく瞬間。布の残りは乾いた白。濡れた側は境目がぼけており、水の上に浮く色の膜や水漏れは描かない。,sheets/fixed-20270101-api-240.png,6,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 歴史の言葉を学ぶ教材。架空の昔の家で、主人から仕事を割り振られた奉公人が帳面の短い伝言を受け取る。人を低く見せる描写、拘束、暴力、特定の属性の外見は描かない。 自分の役割が主人に従属する歴史上の奉公の例。自由意思で助けるボランティアとは区別。
+2. 家族のことばの歴史に関する資料展示。創作の家族系図に、大人二人とその子を同じ大きさの色面アイコンで描き、婚姻情報の欄は無地のまま。容姿、男女の身体の表現、人格や価値の差をつけない。 親の婚姻状態による歴史的な呼び方の資料。児童本人の価値を表したり不名誉と扱わない。
+3. 日本史の教材。江戸初めの暦を意味する独自の古い紙の手帳を、三つの元号の空白カードが横に並ぶ展示と一緒に。城の名前や実在の手帳、正確な暦の紙面は複製しない。 元号の前後関係が見える。江戸時代全体を寛永として描かない。
+4. ことばの教材。成人が参加した会の後の机に無地の空のグラスが残り、一人の成人は酔った様子を見せず座る場面。飲酒中の様子、飲酒を競う描写、酒の銘柄や量、健康・能力の保証はなし。 食器のざるではなく、酒に酔いにくい人を言う俗語という例。
+5. 正面を向く架空の子どもの顔を目の高さでごく大きく切り取り、左右の目両方が画面の主役になるよう左右を同じ大きさで描く。左右のまぶたと黒目が開いて見える。鼻の上側は少しだけ。二人や動物の目を混ぜない。 遠目でも同じ顔の左右の目が一組あると分かる。片目や視力表の絵にしない。
+6. 真横に近い斜め上から、白い厚手の布切れの端が透明な浅皿の水に触れ、先端から内側へ連続して青く水がしみていく瞬間。布の残りは乾いた白。濡れた側は境目がぼけており、水の上に浮く色の膜や水漏れは描かない。 布が外から水を内側に取り込む方向と、湿った部分と乾いた部分の違いが見える。
+7. 無名の小さな新聞売り場を少し横から見せる。低い夕日と長い影を窓の外に大きく、手前では店員が折った刷りたての同じ新聞の束を夕方の客に一部渡す。紙面は写真枠と短い線だけ。夕焼けは橙、屋内は白い光。 新聞の束と手渡しがすぐ見え、低い夕日で夕方の発行・販売の例だと分かる。
+8. 架空の平屋の玄関と掃き出し戸の直下。外に出る石の一段から始まって、生け垣まで続く家に接した小さな土の庭を中心に、少し上から描く。庭先の鉢植えと草の面を大きく見せ、遠くの公園、門の外の道路、室内は主役にしない。 玄関・一段・すぐ続く土の庭が一続きで読み取れる。
+9. 同じ二人を示す静止画。今の二人は成人で、久しぶりに再会し、手に持った子ども時代の写真を懐かしそうに一緒に見ている。その写真を左手前に大きく、写真の二人も同じ橙と青の誰とも似ない特徴的な帽子をかぶる。人の数は二人だけ。 子どものころから知っている二人の再会だと、今の姿と大きな昔の写真から読み取れる。
+10. 木目のはっきり見える一枚の木の型を斜め上から。手で触れられる開いた型の凹部は単純な梅の花形。すぐ横に同じ大きさと輪郭で抜いた淡い素地を一つと、丸い未成形の素地を少しだけ置く。刃物・加熱・金属の鋳型は描かない。 木製の凹型と成形品の輪郭が同じで、木で作った形を写す道具だと分かる。
+11. 春の山道の斜面を斜め下から。明るい新緑と土の表面がほぼ現れ、日陰の大きな岩の横や吹きだまりだけに縁の不ぞろいな白い雪が数か所残る。雪は降っておらず、遠くの山頂や雪景色で画面を埋めない。 土と新芽の隣に点々と融け残った雪が見える。積雪や降雪の場面にしない。
+12. 透明な学校教材の箱を真横から。箱の片側に入った水が、境界を仕切る薄い透明な弾性膜を水のない側へふくらませている。水面は水平で、膜の最も大きなふくらみは水面より下。水が膜から漏れたり、外から手で押したりしていない。 水のある側と膜のふくらむ方向が分かり、水そのものが膜を押していると読める。
+13. 一つの部屋を二場面で並べて、同じ天井灯、同じ窓、同じ壁スイッチであることをはっきり揃える。左では灯りが点いて部屋が暖色。右では手が壁スイッチを押して天井灯が消え、窓からの薄青い明かりだけになる。火・停電・街の遠景は描かない。 同じ電灯の点灯から消灯への変化が見える。夕方と夜の風景の違いだけで説明しない。
+14. 同じ机の斜め上。左に推敲の取り消し線がある一枚、右に同じ行割りで清潔に書き移した紙を並べ、鉛筆を持つ手が右の最後の行を書いている。読める文字は使わず、同じ太い短線の行パターンを使う。紙面を主役とする。 消した跡のある下書きを右の読みやすい紙へ書き直す関係が絵から伝わる。
+15. 明るい公民館の机で三人の参加者が折り紙の一つの折り方を教わる短い講習。講師が折り目を大きい紙で見せ、参加者がそれぞれ同じ段階の紙を机で折って手を動かしている。講師と机を同じ絵に。作品展示や観客だけの会場にしない。 少人数が講師の実演を見ながら技術をその場で練習していることが分かる。
+16. 家庭のパン生地を発酵させる例。三つの同じふた付きの透明ボウルを並べる。左の冷たい環境と右の熱い環境は小さな青と赤の温度計、中央の穏やかな環境は中ほどを指す温度計とよく膨らんだ生地。数値は不要で、温度計の色だけにも頼らない。 同じ目的に対して中ほどの温度が適し、中央の生地がよく膨らむ関係を読み取れる。",data/batches/fixed-20270101-api-240/crop-evidence.json,AI生成イラスト
+129290,ゆうかん,夕刊,夕方に出る新聞。,next2048-rebuild240-word-129290.png,無名の小さな新聞売り場を少し横から見せる。低い夕日と長い影を窓の外に大きく、手前では店員が折った刷りたての同じ新聞の束を夕方の客に一部渡す。紙面は写真枠と短い線だけ。夕焼けは橙、屋内は白い光。,sheets/fixed-20270101-api-240.png,7,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 歴史の言葉を学ぶ教材。架空の昔の家で、主人から仕事を割り振られた奉公人が帳面の短い伝言を受け取る。人を低く見せる描写、拘束、暴力、特定の属性の外見は描かない。 自分の役割が主人に従属する歴史上の奉公の例。自由意思で助けるボランティアとは区別。
+2. 家族のことばの歴史に関する資料展示。創作の家族系図に、大人二人とその子を同じ大きさの色面アイコンで描き、婚姻情報の欄は無地のまま。容姿、男女の身体の表現、人格や価値の差をつけない。 親の婚姻状態による歴史的な呼び方の資料。児童本人の価値を表したり不名誉と扱わない。
+3. 日本史の教材。江戸初めの暦を意味する独自の古い紙の手帳を、三つの元号の空白カードが横に並ぶ展示と一緒に。城の名前や実在の手帳、正確な暦の紙面は複製しない。 元号の前後関係が見える。江戸時代全体を寛永として描かない。
+4. ことばの教材。成人が参加した会の後の机に無地の空のグラスが残り、一人の成人は酔った様子を見せず座る場面。飲酒中の様子、飲酒を競う描写、酒の銘柄や量、健康・能力の保証はなし。 食器のざるではなく、酒に酔いにくい人を言う俗語という例。
+5. 正面を向く架空の子どもの顔を目の高さでごく大きく切り取り、左右の目両方が画面の主役になるよう左右を同じ大きさで描く。左右のまぶたと黒目が開いて見える。鼻の上側は少しだけ。二人や動物の目を混ぜない。 遠目でも同じ顔の左右の目が一組あると分かる。片目や視力表の絵にしない。
+6. 真横に近い斜め上から、白い厚手の布切れの端が透明な浅皿の水に触れ、先端から内側へ連続して青く水がしみていく瞬間。布の残りは乾いた白。濡れた側は境目がぼけており、水の上に浮く色の膜や水漏れは描かない。 布が外から水を内側に取り込む方向と、湿った部分と乾いた部分の違いが見える。
+7. 無名の小さな新聞売り場を少し横から見せる。低い夕日と長い影を窓の外に大きく、手前では店員が折った刷りたての同じ新聞の束を夕方の客に一部渡す。紙面は写真枠と短い線だけ。夕焼けは橙、屋内は白い光。 新聞の束と手渡しがすぐ見え、低い夕日で夕方の発行・販売の例だと分かる。
+8. 架空の平屋の玄関と掃き出し戸の直下。外に出る石の一段から始まって、生け垣まで続く家に接した小さな土の庭を中心に、少し上から描く。庭先の鉢植えと草の面を大きく見せ、遠くの公園、門の外の道路、室内は主役にしない。 玄関・一段・すぐ続く土の庭が一続きで読み取れる。
+9. 同じ二人を示す静止画。今の二人は成人で、久しぶりに再会し、手に持った子ども時代の写真を懐かしそうに一緒に見ている。その写真を左手前に大きく、写真の二人も同じ橙と青の誰とも似ない特徴的な帽子をかぶる。人の数は二人だけ。 子どものころから知っている二人の再会だと、今の姿と大きな昔の写真から読み取れる。
+10. 木目のはっきり見える一枚の木の型を斜め上から。手で触れられる開いた型の凹部は単純な梅の花形。すぐ横に同じ大きさと輪郭で抜いた淡い素地を一つと、丸い未成形の素地を少しだけ置く。刃物・加熱・金属の鋳型は描かない。 木製の凹型と成形品の輪郭が同じで、木で作った形を写す道具だと分かる。
+11. 春の山道の斜面を斜め下から。明るい新緑と土の表面がほぼ現れ、日陰の大きな岩の横や吹きだまりだけに縁の不ぞろいな白い雪が数か所残る。雪は降っておらず、遠くの山頂や雪景色で画面を埋めない。 土と新芽の隣に点々と融け残った雪が見える。積雪や降雪の場面にしない。
+12. 透明な学校教材の箱を真横から。箱の片側に入った水が、境界を仕切る薄い透明な弾性膜を水のない側へふくらませている。水面は水平で、膜の最も大きなふくらみは水面より下。水が膜から漏れたり、外から手で押したりしていない。 水のある側と膜のふくらむ方向が分かり、水そのものが膜を押していると読める。
+13. 一つの部屋を二場面で並べて、同じ天井灯、同じ窓、同じ壁スイッチであることをはっきり揃える。左では灯りが点いて部屋が暖色。右では手が壁スイッチを押して天井灯が消え、窓からの薄青い明かりだけになる。火・停電・街の遠景は描かない。 同じ電灯の点灯から消灯への変化が見える。夕方と夜の風景の違いだけで説明しない。
+14. 同じ机の斜め上。左に推敲の取り消し線がある一枚、右に同じ行割りで清潔に書き移した紙を並べ、鉛筆を持つ手が右の最後の行を書いている。読める文字は使わず、同じ太い短線の行パターンを使う。紙面を主役とする。 消した跡のある下書きを右の読みやすい紙へ書き直す関係が絵から伝わる。
+15. 明るい公民館の机で三人の参加者が折り紙の一つの折り方を教わる短い講習。講師が折り目を大きい紙で見せ、参加者がそれぞれ同じ段階の紙を机で折って手を動かしている。講師と机を同じ絵に。作品展示や観客だけの会場にしない。 少人数が講師の実演を見ながら技術をその場で練習していることが分かる。
+16. 家庭のパン生地を発酵させる例。三つの同じふた付きの透明ボウルを並べる。左の冷たい環境と右の熱い環境は小さな青と赤の温度計、中央の穏やかな環境は中ほどを指す温度計とよく膨らんだ生地。数値は不要で、温度計の色だけにも頼らない。 同じ目的に対して中ほどの温度が適し、中央の生地がよく膨らむ関係を読み取れる。",data/batches/fixed-20270101-api-240/crop-evidence.json,AI生成イラスト
+129292,にわさき,庭先,家のすぐそばにある庭の部分。,next2048-rebuild240-word-129292.png,架空の平屋の玄関と掃き出し戸の直下。外に出る石の一段から始まって、生け垣まで続く家に接した小さな土の庭を中心に、少し上から描く。庭先の鉢植えと草の面を大きく見せ、遠くの公園、門の外の道路、室内は主役にしない。,sheets/fixed-20270101-api-240.png,8,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 歴史の言葉を学ぶ教材。架空の昔の家で、主人から仕事を割り振られた奉公人が帳面の短い伝言を受け取る。人を低く見せる描写、拘束、暴力、特定の属性の外見は描かない。 自分の役割が主人に従属する歴史上の奉公の例。自由意思で助けるボランティアとは区別。
+2. 家族のことばの歴史に関する資料展示。創作の家族系図に、大人二人とその子を同じ大きさの色面アイコンで描き、婚姻情報の欄は無地のまま。容姿、男女の身体の表現、人格や価値の差をつけない。 親の婚姻状態による歴史的な呼び方の資料。児童本人の価値を表したり不名誉と扱わない。
+3. 日本史の教材。江戸初めの暦を意味する独自の古い紙の手帳を、三つの元号の空白カードが横に並ぶ展示と一緒に。城の名前や実在の手帳、正確な暦の紙面は複製しない。 元号の前後関係が見える。江戸時代全体を寛永として描かない。
+4. ことばの教材。成人が参加した会の後の机に無地の空のグラスが残り、一人の成人は酔った様子を見せず座る場面。飲酒中の様子、飲酒を競う描写、酒の銘柄や量、健康・能力の保証はなし。 食器のざるではなく、酒に酔いにくい人を言う俗語という例。
+5. 正面を向く架空の子どもの顔を目の高さでごく大きく切り取り、左右の目両方が画面の主役になるよう左右を同じ大きさで描く。左右のまぶたと黒目が開いて見える。鼻の上側は少しだけ。二人や動物の目を混ぜない。 遠目でも同じ顔の左右の目が一組あると分かる。片目や視力表の絵にしない。
+6. 真横に近い斜め上から、白い厚手の布切れの端が透明な浅皿の水に触れ、先端から内側へ連続して青く水がしみていく瞬間。布の残りは乾いた白。濡れた側は境目がぼけており、水の上に浮く色の膜や水漏れは描かない。 布が外から水を内側に取り込む方向と、湿った部分と乾いた部分の違いが見える。
+7. 無名の小さな新聞売り場を少し横から見せる。低い夕日と長い影を窓の外に大きく、手前では店員が折った刷りたての同じ新聞の束を夕方の客に一部渡す。紙面は写真枠と短い線だけ。夕焼けは橙、屋内は白い光。 新聞の束と手渡しがすぐ見え、低い夕日で夕方の発行・販売の例だと分かる。
+8. 架空の平屋の玄関と掃き出し戸の直下。外に出る石の一段から始まって、生け垣まで続く家に接した小さな土の庭を中心に、少し上から描く。庭先の鉢植えと草の面を大きく見せ、遠くの公園、門の外の道路、室内は主役にしない。 玄関・一段・すぐ続く土の庭が一続きで読み取れる。
+9. 同じ二人を示す静止画。今の二人は成人で、久しぶりに再会し、手に持った子ども時代の写真を懐かしそうに一緒に見ている。その写真を左手前に大きく、写真の二人も同じ橙と青の誰とも似ない特徴的な帽子をかぶる。人の数は二人だけ。 子どものころから知っている二人の再会だと、今の姿と大きな昔の写真から読み取れる。
+10. 木目のはっきり見える一枚の木の型を斜め上から。手で触れられる開いた型の凹部は単純な梅の花形。すぐ横に同じ大きさと輪郭で抜いた淡い素地を一つと、丸い未成形の素地を少しだけ置く。刃物・加熱・金属の鋳型は描かない。 木製の凹型と成形品の輪郭が同じで、木で作った形を写す道具だと分かる。
+11. 春の山道の斜面を斜め下から。明るい新緑と土の表面がほぼ現れ、日陰の大きな岩の横や吹きだまりだけに縁の不ぞろいな白い雪が数か所残る。雪は降っておらず、遠くの山頂や雪景色で画面を埋めない。 土と新芽の隣に点々と融け残った雪が見える。積雪や降雪の場面にしない。
+12. 透明な学校教材の箱を真横から。箱の片側に入った水が、境界を仕切る薄い透明な弾性膜を水のない側へふくらませている。水面は水平で、膜の最も大きなふくらみは水面より下。水が膜から漏れたり、外から手で押したりしていない。 水のある側と膜のふくらむ方向が分かり、水そのものが膜を押していると読める。
+13. 一つの部屋を二場面で並べて、同じ天井灯、同じ窓、同じ壁スイッチであることをはっきり揃える。左では灯りが点いて部屋が暖色。右では手が壁スイッチを押して天井灯が消え、窓からの薄青い明かりだけになる。火・停電・街の遠景は描かない。 同じ電灯の点灯から消灯への変化が見える。夕方と夜の風景の違いだけで説明しない。
+14. 同じ机の斜め上。左に推敲の取り消し線がある一枚、右に同じ行割りで清潔に書き移した紙を並べ、鉛筆を持つ手が右の最後の行を書いている。読める文字は使わず、同じ太い短線の行パターンを使う。紙面を主役とする。 消した跡のある下書きを右の読みやすい紙へ書き直す関係が絵から伝わる。
+15. 明るい公民館の机で三人の参加者が折り紙の一つの折り方を教わる短い講習。講師が折り目を大きい紙で見せ、参加者がそれぞれ同じ段階の紙を机で折って手を動かしている。講師と机を同じ絵に。作品展示や観客だけの会場にしない。 少人数が講師の実演を見ながら技術をその場で練習していることが分かる。
+16. 家庭のパン生地を発酵させる例。三つの同じふた付きの透明ボウルを並べる。左の冷たい環境と右の熱い環境は小さな青と赤の温度計、中央の穏やかな環境は中ほどを指す温度計とよく膨らんだ生地。数値は不要で、温度計の色だけにも頼らない。 同じ目的に対して中ほどの温度が適し、中央の生地がよく膨らむ関係を読み取れる。",data/batches/fixed-20270101-api-240/crop-evidence.json,AI生成イラスト
+129294,きゅうゆう,旧友,前から知っている、昔の友だち。,next2048-rebuild240-word-129294.png,同じ二人を示す静止画。今の二人は成人で、久しぶりに再会し、手に持った子ども時代の写真を懐かしそうに一緒に見ている。その写真を左手前に大きく、写真の二人も同じ橙と青の誰とも似ない特徴的な帽子をかぶる。人の数は二人だけ。,sheets/fixed-20270101-api-240.png,9,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 歴史の言葉を学ぶ教材。架空の昔の家で、主人から仕事を割り振られた奉公人が帳面の短い伝言を受け取る。人を低く見せる描写、拘束、暴力、特定の属性の外見は描かない。 自分の役割が主人に従属する歴史上の奉公の例。自由意思で助けるボランティアとは区別。
+2. 家族のことばの歴史に関する資料展示。創作の家族系図に、大人二人とその子を同じ大きさの色面アイコンで描き、婚姻情報の欄は無地のまま。容姿、男女の身体の表現、人格や価値の差をつけない。 親の婚姻状態による歴史的な呼び方の資料。児童本人の価値を表したり不名誉と扱わない。
+3. 日本史の教材。江戸初めの暦を意味する独自の古い紙の手帳を、三つの元号の空白カードが横に並ぶ展示と一緒に。城の名前や実在の手帳、正確な暦の紙面は複製しない。 元号の前後関係が見える。江戸時代全体を寛永として描かない。
+4. ことばの教材。成人が参加した会の後の机に無地の空のグラスが残り、一人の成人は酔った様子を見せず座る場面。飲酒中の様子、飲酒を競う描写、酒の銘柄や量、健康・能力の保証はなし。 食器のざるではなく、酒に酔いにくい人を言う俗語という例。
+5. 正面を向く架空の子どもの顔を目の高さでごく大きく切り取り、左右の目両方が画面の主役になるよう左右を同じ大きさで描く。左右のまぶたと黒目が開いて見える。鼻の上側は少しだけ。二人や動物の目を混ぜない。 遠目でも同じ顔の左右の目が一組あると分かる。片目や視力表の絵にしない。
+6. 真横に近い斜め上から、白い厚手の布切れの端が透明な浅皿の水に触れ、先端から内側へ連続して青く水がしみていく瞬間。布の残りは乾いた白。濡れた側は境目がぼけており、水の上に浮く色の膜や水漏れは描かない。 布が外から水を内側に取り込む方向と、湿った部分と乾いた部分の違いが見える。
+7. 無名の小さな新聞売り場を少し横から見せる。低い夕日と長い影を窓の外に大きく、手前では店員が折った刷りたての同じ新聞の束を夕方の客に一部渡す。紙面は写真枠と短い線だけ。夕焼けは橙、屋内は白い光。 新聞の束と手渡しがすぐ見え、低い夕日で夕方の発行・販売の例だと分かる。
+8. 架空の平屋の玄関と掃き出し戸の直下。外に出る石の一段から始まって、生け垣まで続く家に接した小さな土の庭を中心に、少し上から描く。庭先の鉢植えと草の面を大きく見せ、遠くの公園、門の外の道路、室内は主役にしない。 玄関・一段・すぐ続く土の庭が一続きで読み取れる。
+9. 同じ二人を示す静止画。今の二人は成人で、久しぶりに再会し、手に持った子ども時代の写真を懐かしそうに一緒に見ている。その写真を左手前に大きく、写真の二人も同じ橙と青の誰とも似ない特徴的な帽子をかぶる。人の数は二人だけ。 子どものころから知っている二人の再会だと、今の姿と大きな昔の写真から読み取れる。
+10. 木目のはっきり見える一枚の木の型を斜め上から。手で触れられる開いた型の凹部は単純な梅の花形。すぐ横に同じ大きさと輪郭で抜いた淡い素地を一つと、丸い未成形の素地を少しだけ置く。刃物・加熱・金属の鋳型は描かない。 木製の凹型と成形品の輪郭が同じで、木で作った形を写す道具だと分かる。
+11. 春の山道の斜面を斜め下から。明るい新緑と土の表面がほぼ現れ、日陰の大きな岩の横や吹きだまりだけに縁の不ぞろいな白い雪が数か所残る。雪は降っておらず、遠くの山頂や雪景色で画面を埋めない。 土と新芽の隣に点々と融け残った雪が見える。積雪や降雪の場面にしない。
+12. 透明な学校教材の箱を真横から。箱の片側に入った水が、境界を仕切る薄い透明な弾性膜を水のない側へふくらませている。水面は水平で、膜の最も大きなふくらみは水面より下。水が膜から漏れたり、外から手で押したりしていない。 水のある側と膜のふくらむ方向が分かり、水そのものが膜を押していると読める。
+13. 一つの部屋を二場面で並べて、同じ天井灯、同じ窓、同じ壁スイッチであることをはっきり揃える。左では灯りが点いて部屋が暖色。右では手が壁スイッチを押して天井灯が消え、窓からの薄青い明かりだけになる。火・停電・街の遠景は描かない。 同じ電灯の点灯から消灯への変化が見える。夕方と夜の風景の違いだけで説明しない。
+14. 同じ机の斜め上。左に推敲の取り消し線がある一枚、右に同じ行割りで清潔に書き移した紙を並べ、鉛筆を持つ手が右の最後の行を書いている。読める文字は使わず、同じ太い短線の行パターンを使う。紙面を主役とする。 消した跡のある下書きを右の読みやすい紙へ書き直す関係が絵から伝わる。
+15. 明るい公民館の机で三人の参加者が折り紙の一つの折り方を教わる短い講習。講師が折り目を大きい紙で見せ、参加者がそれぞれ同じ段階の紙を机で折って手を動かしている。講師と机を同じ絵に。作品展示や観客だけの会場にしない。 少人数が講師の実演を見ながら技術をその場で練習していることが分かる。
+16. 家庭のパン生地を発酵させる例。三つの同じふた付きの透明ボウルを並べる。左の冷たい環境と右の熱い環境は小さな青と赤の温度計、中央の穏やかな環境は中ほどを指す温度計とよく膨らんだ生地。数値は不要で、温度計の色だけにも頼らない。 同じ目的に対して中ほどの温度が適し、中央の生地がよく膨らむ関係を読み取れる。",data/batches/fixed-20270101-api-240/crop-evidence.json,AI生成イラスト
+129295,きがた,木型,同じ形の物を作るために使う、木でできた型。,next2048-rebuild240-word-129295.png,木目のはっきり見える一枚の木の型を斜め上から。手で触れられる開いた型の凹部は単純な梅の花形。すぐ横に同じ大きさと輪郭で抜いた淡い素地を一つと、丸い未成形の素地を少しだけ置く。刃物・加熱・金属の鋳型は描かない。,sheets/fixed-20270101-api-240.png,10,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 歴史の言葉を学ぶ教材。架空の昔の家で、主人から仕事を割り振られた奉公人が帳面の短い伝言を受け取る。人を低く見せる描写、拘束、暴力、特定の属性の外見は描かない。 自分の役割が主人に従属する歴史上の奉公の例。自由意思で助けるボランティアとは区別。
+2. 家族のことばの歴史に関する資料展示。創作の家族系図に、大人二人とその子を同じ大きさの色面アイコンで描き、婚姻情報の欄は無地のまま。容姿、男女の身体の表現、人格や価値の差をつけない。 親の婚姻状態による歴史的な呼び方の資料。児童本人の価値を表したり不名誉と扱わない。
+3. 日本史の教材。江戸初めの暦を意味する独自の古い紙の手帳を、三つの元号の空白カードが横に並ぶ展示と一緒に。城の名前や実在の手帳、正確な暦の紙面は複製しない。 元号の前後関係が見える。江戸時代全体を寛永として描かない。
+4. ことばの教材。成人が参加した会の後の机に無地の空のグラスが残り、一人の成人は酔った様子を見せず座る場面。飲酒中の様子、飲酒を競う描写、酒の銘柄や量、健康・能力の保証はなし。 食器のざるではなく、酒に酔いにくい人を言う俗語という例。
+5. 正面を向く架空の子どもの顔を目の高さでごく大きく切り取り、左右の目両方が画面の主役になるよう左右を同じ大きさで描く。左右のまぶたと黒目が開いて見える。鼻の上側は少しだけ。二人や動物の目を混ぜない。 遠目でも同じ顔の左右の目が一組あると分かる。片目や視力表の絵にしない。
+6. 真横に近い斜め上から、白い厚手の布切れの端が透明な浅皿の水に触れ、先端から内側へ連続して青く水がしみていく瞬間。布の残りは乾いた白。濡れた側は境目がぼけており、水の上に浮く色の膜や水漏れは描かない。 布が外から水を内側に取り込む方向と、湿った部分と乾いた部分の違いが見える。
+7. 無名の小さな新聞売り場を少し横から見せる。低い夕日と長い影を窓の外に大きく、手前では店員が折った刷りたての同じ新聞の束を夕方の客に一部渡す。紙面は写真枠と短い線だけ。夕焼けは橙、屋内は白い光。 新聞の束と手渡しがすぐ見え、低い夕日で夕方の発行・販売の例だと分かる。
+8. 架空の平屋の玄関と掃き出し戸の直下。外に出る石の一段から始まって、生け垣まで続く家に接した小さな土の庭を中心に、少し上から描く。庭先の鉢植えと草の面を大きく見せ、遠くの公園、門の外の道路、室内は主役にしない。 玄関・一段・すぐ続く土の庭が一続きで読み取れる。
+9. 同じ二人を示す静止画。今の二人は成人で、久しぶりに再会し、手に持った子ども時代の写真を懐かしそうに一緒に見ている。その写真を左手前に大きく、写真の二人も同じ橙と青の誰とも似ない特徴的な帽子をかぶる。人の数は二人だけ。 子どものころから知っている二人の再会だと、今の姿と大きな昔の写真から読み取れる。
+10. 木目のはっきり見える一枚の木の型を斜め上から。手で触れられる開いた型の凹部は単純な梅の花形。すぐ横に同じ大きさと輪郭で抜いた淡い素地を一つと、丸い未成形の素地を少しだけ置く。刃物・加熱・金属の鋳型は描かない。 木製の凹型と成形品の輪郭が同じで、木で作った形を写す道具だと分かる。
+11. 春の山道の斜面を斜め下から。明るい新緑と土の表面がほぼ現れ、日陰の大きな岩の横や吹きだまりだけに縁の不ぞろいな白い雪が数か所残る。雪は降っておらず、遠くの山頂や雪景色で画面を埋めない。 土と新芽の隣に点々と融け残った雪が見える。積雪や降雪の場面にしない。
+12. 透明な学校教材の箱を真横から。箱の片側に入った水が、境界を仕切る薄い透明な弾性膜を水のない側へふくらませている。水面は水平で、膜の最も大きなふくらみは水面より下。水が膜から漏れたり、外から手で押したりしていない。 水のある側と膜のふくらむ方向が分かり、水そのものが膜を押していると読める。
+13. 一つの部屋を二場面で並べて、同じ天井灯、同じ窓、同じ壁スイッチであることをはっきり揃える。左では灯りが点いて部屋が暖色。右では手が壁スイッチを押して天井灯が消え、窓からの薄青い明かりだけになる。火・停電・街の遠景は描かない。 同じ電灯の点灯から消灯への変化が見える。夕方と夜の風景の違いだけで説明しない。
+14. 同じ机の斜め上。左に推敲の取り消し線がある一枚、右に同じ行割りで清潔に書き移した紙を並べ、鉛筆を持つ手が右の最後の行を書いている。読める文字は使わず、同じ太い短線の行パターンを使う。紙面を主役とする。 消した跡のある下書きを右の読みやすい紙へ書き直す関係が絵から伝わる。
+15. 明るい公民館の机で三人の参加者が折り紙の一つの折り方を教わる短い講習。講師が折り目を大きい紙で見せ、参加者がそれぞれ同じ段階の紙を机で折って手を動かしている。講師と机を同じ絵に。作品展示や観客だけの会場にしない。 少人数が講師の実演を見ながら技術をその場で練習していることが分かる。
+16. 家庭のパン生地を発酵させる例。三つの同じふた付きの透明ボウルを並べる。左の冷たい環境と右の熱い環境は小さな青と赤の温度計、中央の穏やかな環境は中ほどを指す温度計とよく膨らんだ生地。数値は不要で、温度計の色だけにも頼らない。 同じ目的に対して中ほどの温度が適し、中央の生地がよく膨らむ関係を読み取れる。",data/batches/fixed-20270101-api-240/crop-evidence.json,AI生成イラスト
+129296,ざんせつ,残雪,とけずに、地面や山などに残っている雪。,next2048-rebuild240-word-129296.png,春の山道の斜面を斜め下から。明るい新緑と土の表面がほぼ現れ、日陰の大きな岩の横や吹きだまりだけに縁の不ぞろいな白い雪が数か所残る。雪は降っておらず、遠くの山頂や雪景色で画面を埋めない。,sheets/fixed-20270101-api-240.png,11,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 歴史の言葉を学ぶ教材。架空の昔の家で、主人から仕事を割り振られた奉公人が帳面の短い伝言を受け取る。人を低く見せる描写、拘束、暴力、特定の属性の外見は描かない。 自分の役割が主人に従属する歴史上の奉公の例。自由意思で助けるボランティアとは区別。
+2. 家族のことばの歴史に関する資料展示。創作の家族系図に、大人二人とその子を同じ大きさの色面アイコンで描き、婚姻情報の欄は無地のまま。容姿、男女の身体の表現、人格や価値の差をつけない。 親の婚姻状態による歴史的な呼び方の資料。児童本人の価値を表したり不名誉と扱わない。
+3. 日本史の教材。江戸初めの暦を意味する独自の古い紙の手帳を、三つの元号の空白カードが横に並ぶ展示と一緒に。城の名前や実在の手帳、正確な暦の紙面は複製しない。 元号の前後関係が見える。江戸時代全体を寛永として描かない。
+4. ことばの教材。成人が参加した会の後の机に無地の空のグラスが残り、一人の成人は酔った様子を見せず座る場面。飲酒中の様子、飲酒を競う描写、酒の銘柄や量、健康・能力の保証はなし。 食器のざるではなく、酒に酔いにくい人を言う俗語という例。
+5. 正面を向く架空の子どもの顔を目の高さでごく大きく切り取り、左右の目両方が画面の主役になるよう左右を同じ大きさで描く。左右のまぶたと黒目が開いて見える。鼻の上側は少しだけ。二人や動物の目を混ぜない。 遠目でも同じ顔の左右の目が一組あると分かる。片目や視力表の絵にしない。
+6. 真横に近い斜め上から、白い厚手の布切れの端が透明な浅皿の水に触れ、先端から内側へ連続して青く水がしみていく瞬間。布の残りは乾いた白。濡れた側は境目がぼけており、水の上に浮く色の膜や水漏れは描かない。 布が外から水を内側に取り込む方向と、湿った部分と乾いた部分の違いが見える。
+7. 無名の小さな新聞売り場を少し横から見せる。低い夕日と長い影を窓の外に大きく、手前では店員が折った刷りたての同じ新聞の束を夕方の客に一部渡す。紙面は写真枠と短い線だけ。夕焼けは橙、屋内は白い光。 新聞の束と手渡しがすぐ見え、低い夕日で夕方の発行・販売の例だと分かる。
+8. 架空の平屋の玄関と掃き出し戸の直下。外に出る石の一段から始まって、生け垣まで続く家に接した小さな土の庭を中心に、少し上から描く。庭先の鉢植えと草の面を大きく見せ、遠くの公園、門の外の道路、室内は主役にしない。 玄関・一段・すぐ続く土の庭が一続きで読み取れる。
+9. 同じ二人を示す静止画。今の二人は成人で、久しぶりに再会し、手に持った子ども時代の写真を懐かしそうに一緒に見ている。その写真を左手前に大きく、写真の二人も同じ橙と青の誰とも似ない特徴的な帽子をかぶる。人の数は二人だけ。 子どものころから知っている二人の再会だと、今の姿と大きな昔の写真から読み取れる。
+10. 木目のはっきり見える一枚の木の型を斜め上から。手で触れられる開いた型の凹部は単純な梅の花形。すぐ横に同じ大きさと輪郭で抜いた淡い素地を一つと、丸い未成形の素地を少しだけ置く。刃物・加熱・金属の鋳型は描かない。 木製の凹型と成形品の輪郭が同じで、木で作った形を写す道具だと分かる。
+11. 春の山道の斜面を斜め下から。明るい新緑と土の表面がほぼ現れ、日陰の大きな岩の横や吹きだまりだけに縁の不ぞろいな白い雪が数か所残る。雪は降っておらず、遠くの山頂や雪景色で画面を埋めない。 土と新芽の隣に点々と融け残った雪が見える。積雪や降雪の場面にしない。
+12. 透明な学校教材の箱を真横から。箱の片側に入った水が、境界を仕切る薄い透明な弾性膜を水のない側へふくらませている。水面は水平で、膜の最も大きなふくらみは水面より下。水が膜から漏れたり、外から手で押したりしていない。 水のある側と膜のふくらむ方向が分かり、水そのものが膜を押していると読める。
+13. 一つの部屋を二場面で並べて、同じ天井灯、同じ窓、同じ壁スイッチであることをはっきり揃える。左では灯りが点いて部屋が暖色。右では手が壁スイッチを押して天井灯が消え、窓からの薄青い明かりだけになる。火・停電・街の遠景は描かない。 同じ電灯の点灯から消灯への変化が見える。夕方と夜の風景の違いだけで説明しない。
+14. 同じ机の斜め上。左に推敲の取り消し線がある一枚、右に同じ行割りで清潔に書き移した紙を並べ、鉛筆を持つ手が右の最後の行を書いている。読める文字は使わず、同じ太い短線の行パターンを使う。紙面を主役とする。 消した跡のある下書きを右の読みやすい紙へ書き直す関係が絵から伝わる。
+15. 明るい公民館の机で三人の参加者が折り紙の一つの折り方を教わる短い講習。講師が折り目を大きい紙で見せ、参加者がそれぞれ同じ段階の紙を机で折って手を動かしている。講師と机を同じ絵に。作品展示や観客だけの会場にしない。 少人数が講師の実演を見ながら技術をその場で練習していることが分かる。
+16. 家庭のパン生地を発酵させる例。三つの同じふた付きの透明ボウルを並べる。左の冷たい環境と右の熱い環境は小さな青と赤の温度計、中央の穏やかな環境は中ほどを指す温度計とよく膨らんだ生地。数値は不要で、温度計の色だけにも頼らない。 同じ目的に対して中ほどの温度が適し、中央の生地がよく膨らむ関係を読み取れる。",data/batches/fixed-20270101-api-240/crop-evidence.json,AI生成イラスト
+129297,すいあつ,水圧,水が、ふれている物をおす力の強さ。,next2048-rebuild240-word-129297.png,透明な学校教材の箱を真横から。箱の片側に入った水が、境界を仕切る薄い透明な弾性膜を水のない側へふくらませている。水面は水平で、膜の最も大きなふくらみは水面より下。水が膜から漏れたり、外から手で押したりしていない。,sheets/fixed-20270101-api-240.png,12,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 歴史の言葉を学ぶ教材。架空の昔の家で、主人から仕事を割り振られた奉公人が帳面の短い伝言を受け取る。人を低く見せる描写、拘束、暴力、特定の属性の外見は描かない。 自分の役割が主人に従属する歴史上の奉公の例。自由意思で助けるボランティアとは区別。
+2. 家族のことばの歴史に関する資料展示。創作の家族系図に、大人二人とその子を同じ大きさの色面アイコンで描き、婚姻情報の欄は無地のまま。容姿、男女の身体の表現、人格や価値の差をつけない。 親の婚姻状態による歴史的な呼び方の資料。児童本人の価値を表したり不名誉と扱わない。
+3. 日本史の教材。江戸初めの暦を意味する独自の古い紙の手帳を、三つの元号の空白カードが横に並ぶ展示と一緒に。城の名前や実在の手帳、正確な暦の紙面は複製しない。 元号の前後関係が見える。江戸時代全体を寛永として描かない。
+4. ことばの教材。成人が参加した会の後の机に無地の空のグラスが残り、一人の成人は酔った様子を見せず座る場面。飲酒中の様子、飲酒を競う描写、酒の銘柄や量、健康・能力の保証はなし。 食器のざるではなく、酒に酔いにくい人を言う俗語という例。
+5. 正面を向く架空の子どもの顔を目の高さでごく大きく切り取り、左右の目両方が画面の主役になるよう左右を同じ大きさで描く。左右のまぶたと黒目が開いて見える。鼻の上側は少しだけ。二人や動物の目を混ぜない。 遠目でも同じ顔の左右の目が一組あると分かる。片目や視力表の絵にしない。
+6. 真横に近い斜め上から、白い厚手の布切れの端が透明な浅皿の水に触れ、先端から内側へ連続して青く水がしみていく瞬間。布の残りは乾いた白。濡れた側は境目がぼけており、水の上に浮く色の膜や水漏れは描かない。 布が外から水を内側に取り込む方向と、湿った部分と乾いた部分の違いが見える。
+7. 無名の小さな新聞売り場を少し横から見せる。低い夕日と長い影を窓の外に大きく、手前では店員が折った刷りたての同じ新聞の束を夕方の客に一部渡す。紙面は写真枠と短い線だけ。夕焼けは橙、屋内は白い光。 新聞の束と手渡しがすぐ見え、低い夕日で夕方の発行・販売の例だと分かる。
+8. 架空の平屋の玄関と掃き出し戸の直下。外に出る石の一段から始まって、生け垣まで続く家に接した小さな土の庭を中心に、少し上から描く。庭先の鉢植えと草の面を大きく見せ、遠くの公園、門の外の道路、室内は主役にしない。 玄関・一段・すぐ続く土の庭が一続きで読み取れる。
+9. 同じ二人を示す静止画。今の二人は成人で、久しぶりに再会し、手に持った子ども時代の写真を懐かしそうに一緒に見ている。その写真を左手前に大きく、写真の二人も同じ橙と青の誰とも似ない特徴的な帽子をかぶる。人の数は二人だけ。 子どものころから知っている二人の再会だと、今の姿と大きな昔の写真から読み取れる。
+10. 木目のはっきり見える一枚の木の型を斜め上から。手で触れられる開いた型の凹部は単純な梅の花形。すぐ横に同じ大きさと輪郭で抜いた淡い素地を一つと、丸い未成形の素地を少しだけ置く。刃物・加熱・金属の鋳型は描かない。 木製の凹型と成形品の輪郭が同じで、木で作った形を写す道具だと分かる。
+11. 春の山道の斜面を斜め下から。明るい新緑と土の表面がほぼ現れ、日陰の大きな岩の横や吹きだまりだけに縁の不ぞろいな白い雪が数か所残る。雪は降っておらず、遠くの山頂や雪景色で画面を埋めない。 土と新芽の隣に点々と融け残った雪が見える。積雪や降雪の場面にしない。
+12. 透明な学校教材の箱を真横から。箱の片側に入った水が、境界を仕切る薄い透明な弾性膜を水のない側へふくらませている。水面は水平で、膜の最も大きなふくらみは水面より下。水が膜から漏れたり、外から手で押したりしていない。 水のある側と膜のふくらむ方向が分かり、水そのものが膜を押していると読める。
+13. 一つの部屋を二場面で並べて、同じ天井灯、同じ窓、同じ壁スイッチであることをはっきり揃える。左では灯りが点いて部屋が暖色。右では手が壁スイッチを押して天井灯が消え、窓からの薄青い明かりだけになる。火・停電・街の遠景は描かない。 同じ電灯の点灯から消灯への変化が見える。夕方と夜の風景の違いだけで説明しない。
+14. 同じ机の斜め上。左に推敲の取り消し線がある一枚、右に同じ行割りで清潔に書き移した紙を並べ、鉛筆を持つ手が右の最後の行を書いている。読める文字は使わず、同じ太い短線の行パターンを使う。紙面を主役とする。 消した跡のある下書きを右の読みやすい紙へ書き直す関係が絵から伝わる。
+15. 明るい公民館の机で三人の参加者が折り紙の一つの折り方を教わる短い講習。講師が折り目を大きい紙で見せ、参加者がそれぞれ同じ段階の紙を机で折って手を動かしている。講師と机を同じ絵に。作品展示や観客だけの会場にしない。 少人数が講師の実演を見ながら技術をその場で練習していることが分かる。
+16. 家庭のパン生地を発酵させる例。三つの同じふた付きの透明ボウルを並べる。左の冷たい環境と右の熱い環境は小さな青と赤の温度計、中央の穏やかな環境は中ほどを指す温度計とよく膨らんだ生地。数値は不要で、温度計の色だけにも頼らない。 同じ目的に対して中ほどの温度が適し、中央の生地がよく膨らむ関係を読み取れる。",data/batches/fixed-20270101-api-240/crop-evidence.json,AI生成イラスト
+129299,しょうとう,消灯,電気などの明かりを消すこと。,next2048-rebuild240-word-129299.png,一つの部屋を二場面で並べて、同じ天井灯、同じ窓、同じ壁スイッチであることをはっきり揃える。左では灯りが点いて部屋が暖色。右では手が壁スイッチを押して天井灯が消え、窓からの薄青い明かりだけになる。火・停電・街の遠景は描かない。,sheets/fixed-20270101-api-240.png,13,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 歴史の言葉を学ぶ教材。架空の昔の家で、主人から仕事を割り振られた奉公人が帳面の短い伝言を受け取る。人を低く見せる描写、拘束、暴力、特定の属性の外見は描かない。 自分の役割が主人に従属する歴史上の奉公の例。自由意思で助けるボランティアとは区別。
+2. 家族のことばの歴史に関する資料展示。創作の家族系図に、大人二人とその子を同じ大きさの色面アイコンで描き、婚姻情報の欄は無地のまま。容姿、男女の身体の表現、人格や価値の差をつけない。 親の婚姻状態による歴史的な呼び方の資料。児童本人の価値を表したり不名誉と扱わない。
+3. 日本史の教材。江戸初めの暦を意味する独自の古い紙の手帳を、三つの元号の空白カードが横に並ぶ展示と一緒に。城の名前や実在の手帳、正確な暦の紙面は複製しない。 元号の前後関係が見える。江戸時代全体を寛永として描かない。
+4. ことばの教材。成人が参加した会の後の机に無地の空のグラスが残り、一人の成人は酔った様子を見せず座る場面。飲酒中の様子、飲酒を競う描写、酒の銘柄や量、健康・能力の保証はなし。 食器のざるではなく、酒に酔いにくい人を言う俗語という例。
+5. 正面を向く架空の子どもの顔を目の高さでごく大きく切り取り、左右の目両方が画面の主役になるよう左右を同じ大きさで描く。左右のまぶたと黒目が開いて見える。鼻の上側は少しだけ。二人や動物の目を混ぜない。 遠目でも同じ顔の左右の目が一組あると分かる。片目や視力表の絵にしない。
+6. 真横に近い斜め上から、白い厚手の布切れの端が透明な浅皿の水に触れ、先端から内側へ連続して青く水がしみていく瞬間。布の残りは乾いた白。濡れた側は境目がぼけており、水の上に浮く色の膜や水漏れは描かない。 布が外から水を内側に取り込む方向と、湿った部分と乾いた部分の違いが見える。
+7. 無名の小さな新聞売り場を少し横から見せる。低い夕日と長い影を窓の外に大きく、手前では店員が折った刷りたての同じ新聞の束を夕方の客に一部渡す。紙面は写真枠と短い線だけ。夕焼けは橙、屋内は白い光。 新聞の束と手渡しがすぐ見え、低い夕日で夕方の発行・販売の例だと分かる。
+8. 架空の平屋の玄関と掃き出し戸の直下。外に出る石の一段から始まって、生け垣まで続く家に接した小さな土の庭を中心に、少し上から描く。庭先の鉢植えと草の面を大きく見せ、遠くの公園、門の外の道路、室内は主役にしない。 玄関・一段・すぐ続く土の庭が一続きで読み取れる。
+9. 同じ二人を示す静止画。今の二人は成人で、久しぶりに再会し、手に持った子ども時代の写真を懐かしそうに一緒に見ている。その写真を左手前に大きく、写真の二人も同じ橙と青の誰とも似ない特徴的な帽子をかぶる。人の数は二人だけ。 子どものころから知っている二人の再会だと、今の姿と大きな昔の写真から読み取れる。
+10. 木目のはっきり見える一枚の木の型を斜め上から。手で触れられる開いた型の凹部は単純な梅の花形。すぐ横に同じ大きさと輪郭で抜いた淡い素地を一つと、丸い未成形の素地を少しだけ置く。刃物・加熱・金属の鋳型は描かない。 木製の凹型と成形品の輪郭が同じで、木で作った形を写す道具だと分かる。
+11. 春の山道の斜面を斜め下から。明るい新緑と土の表面がほぼ現れ、日陰の大きな岩の横や吹きだまりだけに縁の不ぞろいな白い雪が数か所残る。雪は降っておらず、遠くの山頂や雪景色で画面を埋めない。 土と新芽の隣に点々と融け残った雪が見える。積雪や降雪の場面にしない。
+12. 透明な学校教材の箱を真横から。箱の片側に入った水が、境界を仕切る薄い透明な弾性膜を水のない側へふくらませている。水面は水平で、膜の最も大きなふくらみは水面より下。水が膜から漏れたり、外から手で押したりしていない。 水のある側と膜のふくらむ方向が分かり、水そのものが膜を押していると読める。
+13. 一つの部屋を二場面で並べて、同じ天井灯、同じ窓、同じ壁スイッチであることをはっきり揃える。左では灯りが点いて部屋が暖色。右では手が壁スイッチを押して天井灯が消え、窓からの薄青い明かりだけになる。火・停電・街の遠景は描かない。 同じ電灯の点灯から消灯への変化が見える。夕方と夜の風景の違いだけで説明しない。
+14. 同じ机の斜め上。左に推敲の取り消し線がある一枚、右に同じ行割りで清潔に書き移した紙を並べ、鉛筆を持つ手が右の最後の行を書いている。読める文字は使わず、同じ太い短線の行パターンを使う。紙面を主役とする。 消した跡のある下書きを右の読みやすい紙へ書き直す関係が絵から伝わる。
+15. 明るい公民館の机で三人の参加者が折り紙の一つの折り方を教わる短い講習。講師が折り目を大きい紙で見せ、参加者がそれぞれ同じ段階の紙を机で折って手を動かしている。講師と机を同じ絵に。作品展示や観客だけの会場にしない。 少人数が講師の実演を見ながら技術をその場で練習していることが分かる。
+16. 家庭のパン生地を発酵させる例。三つの同じふた付きの透明ボウルを並べる。左の冷たい環境と右の熱い環境は小さな青と赤の温度計、中央の穏やかな環境は中ほどを指す温度計とよく膨らんだ生地。数値は不要で、温度計の色だけにも頼らない。 同じ目的に対して中ほどの温度が適し、中央の生地がよく膨らむ関係を読み取れる。",data/batches/fixed-20270101-api-240/crop-evidence.json,AI生成イラスト
+129300,せいしょ,清書,下書きしたものを、読みやすくきれいに書き直すこと。,next2048-rebuild240-word-129300.png,同じ机の斜め上。左に推敲の取り消し線がある一枚、右に同じ行割りで清潔に書き移した紙を並べ、鉛筆を持つ手が右の最後の行を書いている。読める文字は使わず、同じ太い短線の行パターンを使う。紙面を主役とする。,sheets/fixed-20270101-api-240.png,14,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 歴史の言葉を学ぶ教材。架空の昔の家で、主人から仕事を割り振られた奉公人が帳面の短い伝言を受け取る。人を低く見せる描写、拘束、暴力、特定の属性の外見は描かない。 自分の役割が主人に従属する歴史上の奉公の例。自由意思で助けるボランティアとは区別。
+2. 家族のことばの歴史に関する資料展示。創作の家族系図に、大人二人とその子を同じ大きさの色面アイコンで描き、婚姻情報の欄は無地のまま。容姿、男女の身体の表現、人格や価値の差をつけない。 親の婚姻状態による歴史的な呼び方の資料。児童本人の価値を表したり不名誉と扱わない。
+3. 日本史の教材。江戸初めの暦を意味する独自の古い紙の手帳を、三つの元号の空白カードが横に並ぶ展示と一緒に。城の名前や実在の手帳、正確な暦の紙面は複製しない。 元号の前後関係が見える。江戸時代全体を寛永として描かない。
+4. ことばの教材。成人が参加した会の後の机に無地の空のグラスが残り、一人の成人は酔った様子を見せず座る場面。飲酒中の様子、飲酒を競う描写、酒の銘柄や量、健康・能力の保証はなし。 食器のざるではなく、酒に酔いにくい人を言う俗語という例。
+5. 正面を向く架空の子どもの顔を目の高さでごく大きく切り取り、左右の目両方が画面の主役になるよう左右を同じ大きさで描く。左右のまぶたと黒目が開いて見える。鼻の上側は少しだけ。二人や動物の目を混ぜない。 遠目でも同じ顔の左右の目が一組あると分かる。片目や視力表の絵にしない。
+6. 真横に近い斜め上から、白い厚手の布切れの端が透明な浅皿の水に触れ、先端から内側へ連続して青く水がしみていく瞬間。布の残りは乾いた白。濡れた側は境目がぼけており、水の上に浮く色の膜や水漏れは描かない。 布が外から水を内側に取り込む方向と、湿った部分と乾いた部分の違いが見える。
+7. 無名の小さな新聞売り場を少し横から見せる。低い夕日と長い影を窓の外に大きく、手前では店員が折った刷りたての同じ新聞の束を夕方の客に一部渡す。紙面は写真枠と短い線だけ。夕焼けは橙、屋内は白い光。 新聞の束と手渡しがすぐ見え、低い夕日で夕方の発行・販売の例だと分かる。
+8. 架空の平屋の玄関と掃き出し戸の直下。外に出る石の一段から始まって、生け垣まで続く家に接した小さな土の庭を中心に、少し上から描く。庭先の鉢植えと草の面を大きく見せ、遠くの公園、門の外の道路、室内は主役にしない。 玄関・一段・すぐ続く土の庭が一続きで読み取れる。
+9. 同じ二人を示す静止画。今の二人は成人で、久しぶりに再会し、手に持った子ども時代の写真を懐かしそうに一緒に見ている。その写真を左手前に大きく、写真の二人も同じ橙と青の誰とも似ない特徴的な帽子をかぶる。人の数は二人だけ。 子どものころから知っている二人の再会だと、今の姿と大きな昔の写真から読み取れる。
+10. 木目のはっきり見える一枚の木の型を斜め上から。手で触れられる開いた型の凹部は単純な梅の花形。すぐ横に同じ大きさと輪郭で抜いた淡い素地を一つと、丸い未成形の素地を少しだけ置く。刃物・加熱・金属の鋳型は描かない。 木製の凹型と成形品の輪郭が同じで、木で作った形を写す道具だと分かる。
+11. 春の山道の斜面を斜め下から。明るい新緑と土の表面がほぼ現れ、日陰の大きな岩の横や吹きだまりだけに縁の不ぞろいな白い雪が数か所残る。雪は降っておらず、遠くの山頂や雪景色で画面を埋めない。 土と新芽の隣に点々と融け残った雪が見える。積雪や降雪の場面にしない。
+12. 透明な学校教材の箱を真横から。箱の片側に入った水が、境界を仕切る薄い透明な弾性膜を水のない側へふくらませている。水面は水平で、膜の最も大きなふくらみは水面より下。水が膜から漏れたり、外から手で押したりしていない。 水のある側と膜のふくらむ方向が分かり、水そのものが膜を押していると読める。
+13. 一つの部屋を二場面で並べて、同じ天井灯、同じ窓、同じ壁スイッチであることをはっきり揃える。左では灯りが点いて部屋が暖色。右では手が壁スイッチを押して天井灯が消え、窓からの薄青い明かりだけになる。火・停電・街の遠景は描かない。 同じ電灯の点灯から消灯への変化が見える。夕方と夜の風景の違いだけで説明しない。
+14. 同じ机の斜め上。左に推敲の取り消し線がある一枚、右に同じ行割りで清潔に書き移した紙を並べ、鉛筆を持つ手が右の最後の行を書いている。読める文字は使わず、同じ太い短線の行パターンを使う。紙面を主役とする。 消した跡のある下書きを右の読みやすい紙へ書き直す関係が絵から伝わる。
+15. 明るい公民館の机で三人の参加者が折り紙の一つの折り方を教わる短い講習。講師が折り目を大きい紙で見せ、参加者がそれぞれ同じ段階の紙を机で折って手を動かしている。講師と机を同じ絵に。作品展示や観客だけの会場にしない。 少人数が講師の実演を見ながら技術をその場で練習していることが分かる。
+16. 家庭のパン生地を発酵させる例。三つの同じふた付きの透明ボウルを並べる。左の冷たい環境と右の熱い環境は小さな青と赤の温度計、中央の穏やかな環境は中ほどを指す温度計とよく膨らんだ生地。数値は不要で、温度計の色だけにも頼らない。 同じ目的に対して中ほどの温度が適し、中央の生地がよく膨らむ関係を読み取れる。",data/batches/fixed-20270101-api-240/crop-evidence.json,AI生成イラスト
+129305,こうしゅう,講習,あることができるようになるために、決まった時間や期間に教わること。,next2048-rebuild240-word-129305.png,明るい公民館の机で三人の参加者が折り紙の一つの折り方を教わる短い講習。講師が折り目を大きい紙で見せ、参加者がそれぞれ同じ段階の紙を机で折って手を動かしている。講師と机を同じ絵に。作品展示や観客だけの会場にしない。,sheets/fixed-20270101-api-240.png,15,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 歴史の言葉を学ぶ教材。架空の昔の家で、主人から仕事を割り振られた奉公人が帳面の短い伝言を受け取る。人を低く見せる描写、拘束、暴力、特定の属性の外見は描かない。 自分の役割が主人に従属する歴史上の奉公の例。自由意思で助けるボランティアとは区別。
+2. 家族のことばの歴史に関する資料展示。創作の家族系図に、大人二人とその子を同じ大きさの色面アイコンで描き、婚姻情報の欄は無地のまま。容姿、男女の身体の表現、人格や価値の差をつけない。 親の婚姻状態による歴史的な呼び方の資料。児童本人の価値を表したり不名誉と扱わない。
+3. 日本史の教材。江戸初めの暦を意味する独自の古い紙の手帳を、三つの元号の空白カードが横に並ぶ展示と一緒に。城の名前や実在の手帳、正確な暦の紙面は複製しない。 元号の前後関係が見える。江戸時代全体を寛永として描かない。
+4. ことばの教材。成人が参加した会の後の机に無地の空のグラスが残り、一人の成人は酔った様子を見せず座る場面。飲酒中の様子、飲酒を競う描写、酒の銘柄や量、健康・能力の保証はなし。 食器のざるではなく、酒に酔いにくい人を言う俗語という例。
+5. 正面を向く架空の子どもの顔を目の高さでごく大きく切り取り、左右の目両方が画面の主役になるよう左右を同じ大きさで描く。左右のまぶたと黒目が開いて見える。鼻の上側は少しだけ。二人や動物の目を混ぜない。 遠目でも同じ顔の左右の目が一組あると分かる。片目や視力表の絵にしない。
+6. 真横に近い斜め上から、白い厚手の布切れの端が透明な浅皿の水に触れ、先端から内側へ連続して青く水がしみていく瞬間。布の残りは乾いた白。濡れた側は境目がぼけており、水の上に浮く色の膜や水漏れは描かない。 布が外から水を内側に取り込む方向と、湿った部分と乾いた部分の違いが見える。
+7. 無名の小さな新聞売り場を少し横から見せる。低い夕日と長い影を窓の外に大きく、手前では店員が折った刷りたての同じ新聞の束を夕方の客に一部渡す。紙面は写真枠と短い線だけ。夕焼けは橙、屋内は白い光。 新聞の束と手渡しがすぐ見え、低い夕日で夕方の発行・販売の例だと分かる。
+8. 架空の平屋の玄関と掃き出し戸の直下。外に出る石の一段から始まって、生け垣まで続く家に接した小さな土の庭を中心に、少し上から描く。庭先の鉢植えと草の面を大きく見せ、遠くの公園、門の外の道路、室内は主役にしない。 玄関・一段・すぐ続く土の庭が一続きで読み取れる。
+9. 同じ二人を示す静止画。今の二人は成人で、久しぶりに再会し、手に持った子ども時代の写真を懐かしそうに一緒に見ている。その写真を左手前に大きく、写真の二人も同じ橙と青の誰とも似ない特徴的な帽子をかぶる。人の数は二人だけ。 子どものころから知っている二人の再会だと、今の姿と大きな昔の写真から読み取れる。
+10. 木目のはっきり見える一枚の木の型を斜め上から。手で触れられる開いた型の凹部は単純な梅の花形。すぐ横に同じ大きさと輪郭で抜いた淡い素地を一つと、丸い未成形の素地を少しだけ置く。刃物・加熱・金属の鋳型は描かない。 木製の凹型と成形品の輪郭が同じで、木で作った形を写す道具だと分かる。
+11. 春の山道の斜面を斜め下から。明るい新緑と土の表面がほぼ現れ、日陰の大きな岩の横や吹きだまりだけに縁の不ぞろいな白い雪が数か所残る。雪は降っておらず、遠くの山頂や雪景色で画面を埋めない。 土と新芽の隣に点々と融け残った雪が見える。積雪や降雪の場面にしない。
+12. 透明な学校教材の箱を真横から。箱の片側に入った水が、境界を仕切る薄い透明な弾性膜を水のない側へふくらませている。水面は水平で、膜の最も大きなふくらみは水面より下。水が膜から漏れたり、外から手で押したりしていない。 水のある側と膜のふくらむ方向が分かり、水そのものが膜を押していると読める。
+13. 一つの部屋を二場面で並べて、同じ天井灯、同じ窓、同じ壁スイッチであることをはっきり揃える。左では灯りが点いて部屋が暖色。右では手が壁スイッチを押して天井灯が消え、窓からの薄青い明かりだけになる。火・停電・街の遠景は描かない。 同じ電灯の点灯から消灯への変化が見える。夕方と夜の風景の違いだけで説明しない。
+14. 同じ机の斜め上。左に推敲の取り消し線がある一枚、右に同じ行割りで清潔に書き移した紙を並べ、鉛筆を持つ手が右の最後の行を書いている。読める文字は使わず、同じ太い短線の行パターンを使う。紙面を主役とする。 消した跡のある下書きを右の読みやすい紙へ書き直す関係が絵から伝わる。
+15. 明るい公民館の机で三人の参加者が折り紙の一つの折り方を教わる短い講習。講師が折り目を大きい紙で見せ、参加者がそれぞれ同じ段階の紙を机で折って手を動かしている。講師と机を同じ絵に。作品展示や観客だけの会場にしない。 少人数が講師の実演を見ながら技術をその場で練習していることが分かる。
+16. 家庭のパン生地を発酵させる例。三つの同じふた付きの透明ボウルを並べる。左の冷たい環境と右の熱い環境は小さな青と赤の温度計、中央の穏やかな環境は中ほどを指す温度計とよく膨らんだ生地。数値は不要で、温度計の色だけにも頼らない。 同じ目的に対して中ほどの温度が適し、中央の生地がよく膨らむ関係を読み取れる。",data/batches/fixed-20270101-api-240/crop-evidence.json,AI生成イラスト
+129306,てきおん,適温,その物や目的にちょうどよい温度。,next2048-rebuild240-word-129306.png,家庭のパン生地を発酵させる例。三つの同じふた付きの透明ボウルを並べる。左の冷たい環境と右の熱い環境は小さな青と赤の温度計、中央の穏やかな環境は中ほどを指す温度計とよく膨らんだ生地。数値は不要で、温度計の色だけにも頼らない。,sheets/fixed-20270101-api-240.png,16,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 歴史の言葉を学ぶ教材。架空の昔の家で、主人から仕事を割り振られた奉公人が帳面の短い伝言を受け取る。人を低く見せる描写、拘束、暴力、特定の属性の外見は描かない。 自分の役割が主人に従属する歴史上の奉公の例。自由意思で助けるボランティアとは区別。
+2. 家族のことばの歴史に関する資料展示。創作の家族系図に、大人二人とその子を同じ大きさの色面アイコンで描き、婚姻情報の欄は無地のまま。容姿、男女の身体の表現、人格や価値の差をつけない。 親の婚姻状態による歴史的な呼び方の資料。児童本人の価値を表したり不名誉と扱わない。
+3. 日本史の教材。江戸初めの暦を意味する独自の古い紙の手帳を、三つの元号の空白カードが横に並ぶ展示と一緒に。城の名前や実在の手帳、正確な暦の紙面は複製しない。 元号の前後関係が見える。江戸時代全体を寛永として描かない。
+4. ことばの教材。成人が参加した会の後の机に無地の空のグラスが残り、一人の成人は酔った様子を見せず座る場面。飲酒中の様子、飲酒を競う描写、酒の銘柄や量、健康・能力の保証はなし。 食器のざるではなく、酒に酔いにくい人を言う俗語という例。
+5. 正面を向く架空の子どもの顔を目の高さでごく大きく切り取り、左右の目両方が画面の主役になるよう左右を同じ大きさで描く。左右のまぶたと黒目が開いて見える。鼻の上側は少しだけ。二人や動物の目を混ぜない。 遠目でも同じ顔の左右の目が一組あると分かる。片目や視力表の絵にしない。
+6. 真横に近い斜め上から、白い厚手の布切れの端が透明な浅皿の水に触れ、先端から内側へ連続して青く水がしみていく瞬間。布の残りは乾いた白。濡れた側は境目がぼけており、水の上に浮く色の膜や水漏れは描かない。 布が外から水を内側に取り込む方向と、湿った部分と乾いた部分の違いが見える。
+7. 無名の小さな新聞売り場を少し横から見せる。低い夕日と長い影を窓の外に大きく、手前では店員が折った刷りたての同じ新聞の束を夕方の客に一部渡す。紙面は写真枠と短い線だけ。夕焼けは橙、屋内は白い光。 新聞の束と手渡しがすぐ見え、低い夕日で夕方の発行・販売の例だと分かる。
+8. 架空の平屋の玄関と掃き出し戸の直下。外に出る石の一段から始まって、生け垣まで続く家に接した小さな土の庭を中心に、少し上から描く。庭先の鉢植えと草の面を大きく見せ、遠くの公園、門の外の道路、室内は主役にしない。 玄関・一段・すぐ続く土の庭が一続きで読み取れる。
+9. 同じ二人を示す静止画。今の二人は成人で、久しぶりに再会し、手に持った子ども時代の写真を懐かしそうに一緒に見ている。その写真を左手前に大きく、写真の二人も同じ橙と青の誰とも似ない特徴的な帽子をかぶる。人の数は二人だけ。 子どものころから知っている二人の再会だと、今の姿と大きな昔の写真から読み取れる。
+10. 木目のはっきり見える一枚の木の型を斜め上から。手で触れられる開いた型の凹部は単純な梅の花形。すぐ横に同じ大きさと輪郭で抜いた淡い素地を一つと、丸い未成形の素地を少しだけ置く。刃物・加熱・金属の鋳型は描かない。 木製の凹型と成形品の輪郭が同じで、木で作った形を写す道具だと分かる。
+11. 春の山道の斜面を斜め下から。明るい新緑と土の表面がほぼ現れ、日陰の大きな岩の横や吹きだまりだけに縁の不ぞろいな白い雪が数か所残る。雪は降っておらず、遠くの山頂や雪景色で画面を埋めない。 土と新芽の隣に点々と融け残った雪が見える。積雪や降雪の場面にしない。
+12. 透明な学校教材の箱を真横から。箱の片側に入った水が、境界を仕切る薄い透明な弾性膜を水のない側へふくらませている。水面は水平で、膜の最も大きなふくらみは水面より下。水が膜から漏れたり、外から手で押したりしていない。 水のある側と膜のふくらむ方向が分かり、水そのものが膜を押していると読める。
+13. 一つの部屋を二場面で並べて、同じ天井灯、同じ窓、同じ壁スイッチであることをはっきり揃える。左では灯りが点いて部屋が暖色。右では手が壁スイッチを押して天井灯が消え、窓からの薄青い明かりだけになる。火・停電・街の遠景は描かない。 同じ電灯の点灯から消灯への変化が見える。夕方と夜の風景の違いだけで説明しない。
+14. 同じ机の斜め上。左に推敲の取り消し線がある一枚、右に同じ行割りで清潔に書き移した紙を並べ、鉛筆を持つ手が右の最後の行を書いている。読める文字は使わず、同じ太い短線の行パターンを使う。紙面を主役とする。 消した跡のある下書きを右の読みやすい紙へ書き直す関係が絵から伝わる。
+15. 明るい公民館の机で三人の参加者が折り紙の一つの折り方を教わる短い講習。講師が折り目を大きい紙で見せ、参加者がそれぞれ同じ段階の紙を机で折って手を動かしている。講師と机を同じ絵に。作品展示や観客だけの会場にしない。 少人数が講師の実演を見ながら技術をその場で練習していることが分かる。
+16. 家庭のパン生地を発酵させる例。三つの同じふた付きの透明ボウルを並べる。左の冷たい環境と右の熱い環境は小さな青と赤の温度計、中央の穏やかな環境は中ほどを指す温度計とよく膨らんだ生地。数値は不要で、温度計の色だけにも頼らない。 同じ目的に対して中ほどの温度が適し、中央の生地がよく膨らむ関係を読み取れる。",data/batches/fixed-20270101-api-240/crop-evidence.json,AI生成イラスト
