@@ -1,0 +1,281 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+124380,すえ,末,いろいろなことがあった後で。「話し合いの末」など。,next2048-repair222-word-124380.png,地域の展示会の係が準備について時間をかけて話し合う二場面。左で多くの付せんと配置案を机に広げ、時計の横で意見を交わす。右は同じ人々が決定した配置で絵を壁に掲示し、展示会を始める。下部一割五分は白無地。,sheets/fixed-20270101-api-222.png,5,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 白い学校掲示板に小さな写真二枚。左はすでに終わった図書会の日に印がある古い月の月間カレンダー。右は今の月の月間カレンダーと今日掲示している写真。写真は同じ会から一枚だけ。下部一割五分は白無地。 過去の日付を話題にしている。現在や未来の日付を指ささない。
+2. 3本の同じ大きさの試験用コップを並べ、その横にほぼ3杯分の水を注いだ透明な容器。三杯の基準線と水面は近いが少しずらし、左基準と右実量の違いを見せる。下部一割五分は白無地。 量を見積もる場面。順位を示さず、実量が基準とほぼ合うこと。
+3. 学校の遊びの掲示板。上に雨上がりの虹、隣に開いた絵の具箱。下に二つに共通する色の並びが伝わるよう、抽象的な色帯を一本だけ。その下に無地の横長余白。 別の二つを結び付けるなぞかけの共通の意味が分かる。感情や心臓を主題にしない。
+4. 放課後の作業を終えた児童二人が片づけた道具を挟んで、片方からもう片方にねぎらいをかける。吹き出しは広めの白無地、二人は名札なし。 相手の名前を呼ぶ場面ではなく、ねぎらいを丁寧に言う場面。
+5. 地域の展示会の係が準備について時間をかけて話し合う二場面。左で多くの付せんと配置案を机に広げ、時計の横で意見を交わす。右は同じ人々が決定した配置で絵を壁に掲示し、展示会を始める。下部一割五分は白無地。 いくつもの手順や長い相談を経て結果に至った流れ。「月末」や直後の動作は示さない。
+6. 帰り道の約束。左で子どもが遊びに行く招待をうなずいて受け、右で時計を指しながら遅れて到着する事情を添える。二場面の白い吹き出しをひとつずつ確保。 行けるという答えを取り消さず、後から条件を付け足す場面。
+7. 屋外の広い会場を俯瞰し、特定の人ではなく大勢が集まっている様子を描く。下部に白帯。数字・旗・区画の数字は描かない。 数の多さを強調する構図。人物数を実測したという描写にしない。
+8. 子どもが作った紙飛行機を机で見比べ、一機の左右の折り目がぴったり合う部分を、先生が近くで指さして褒める。手前の折り目が画面中央、下部に白帯。 場所ではなく、ひとつの品のよい点を取り上げて伝える場面。
+9. 学習展示として浅い台の上に独自に造形した同程度の大きさの座像が二体だけ。木の支柱などは画面に入れず、下部一割五分は白無地。宗派・国宝・実在彫刻を特定しない。 二体を敬って数える例。柱状の物体や第三の像を混ぜない。
+10. 学校の工作発表会で今まさに机に作品を並べている場面。後方に別の日に使う閉じた箱を置く。手前は現在の発表会。掲示板の下帯に無地領域を残す。 話題にしているこの発表会を指すこと。過去会・次回や本そのものとの混同を避ける。
+11. 架空の給油所。青系と緑系の二種類の無地の燃料取扱機が並ぶ。一般乗用車を中央手前に置き、機器の上部に大きな余白を残す。給油操作は描かない。 車用の一般的な種類を文字と配置で区別。燃料色やノズルの色を規格として示さない。
+12. 机の上で子どもが理由と結果をつなぐ三枚のカードを順に並べる。種をまき、水をやり、芽が出るという自然な順序で、手前に余白を残す。 話や考えの順番が一筋につながること。人体や脈拍の語義でない。
+13. 誰からも見られていない子が落とし物を見つけ、自分も失くしたら返してほしいと想像し、持ち主に戻すため係の人に届ける。左右二場面で思考と実行を分ける。下部は白無地。 叱られる恐れからではなく、誰にでも当てはまると思う決まりを自分で考え従う例。
+14. 小学生向けの単純な体の横向き輪郭の中に、胃を左の上腹部、食道を胃から喉へ、口をその先に一筋につなげて示す。胃から口の手前まで太い矢印を一方向に置く。外に出るものや治療は描かない。 口から胃に入る嚥下と矢印の方向が逆で、胃の内容が口を通って戻ることが分かる。気道を通る絵にしない。
+15. 地域の工作会で、子どもと大人が「壊れた物は捨てず大切にする」という共通の考えで集まる。左は小さな椅子を直す参加者、右は古い布をバッグに直す別の参加者。両場面に同じ道具棚と会の無字の旗を置く。 行動を支える同じ考え方が、材料や作業の異なる二つの場面に表れる。製品や美術運動の名称を描かない。
+16. 大正から昭和初期の架空の日本の店内を描く。木の壁と丸い小卓、当時風の洋装の客、卓へ給仕する店員、奥の棚に無地の洋酒瓶を少数置く。静かな歴史展示の挿絵にする。 時代の雰囲気と、客をもてなし洋酒を扱う店の特徴が伝わる。実在店・広告・飲酒を誘う演出なし。",data/batches/fixed-20270101-api-222/crop-evidence.json,AI生成イラスト
+124936,ところ,所,あるものごとの なかの 一つの 点。「よい 所」など。,next2048-repair222-word-124936.png,子どもが作った紙飛行機を机で見比べ、一機の左右の折り目がぴったり合う部分を、先生が近くで指さして褒める。手前の折り目が画面中央、下部に白帯。,sheets/fixed-20270101-api-222.png,8,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 白い学校掲示板に小さな写真二枚。左はすでに終わった図書会の日に印がある古い月の月間カレンダー。右は今の月の月間カレンダーと今日掲示している写真。写真は同じ会から一枚だけ。下部一割五分は白無地。 過去の日付を話題にしている。現在や未来の日付を指ささない。
+2. 3本の同じ大きさの試験用コップを並べ、その横にほぼ3杯分の水を注いだ透明な容器。三杯の基準線と水面は近いが少しずらし、左基準と右実量の違いを見せる。下部一割五分は白無地。 量を見積もる場面。順位を示さず、実量が基準とほぼ合うこと。
+3. 学校の遊びの掲示板。上に雨上がりの虹、隣に開いた絵の具箱。下に二つに共通する色の並びが伝わるよう、抽象的な色帯を一本だけ。その下に無地の横長余白。 別の二つを結び付けるなぞかけの共通の意味が分かる。感情や心臓を主題にしない。
+4. 放課後の作業を終えた児童二人が片づけた道具を挟んで、片方からもう片方にねぎらいをかける。吹き出しは広めの白無地、二人は名札なし。 相手の名前を呼ぶ場面ではなく、ねぎらいを丁寧に言う場面。
+5. 地域の展示会の係が準備について時間をかけて話し合う二場面。左で多くの付せんと配置案を机に広げ、時計の横で意見を交わす。右は同じ人々が決定した配置で絵を壁に掲示し、展示会を始める。下部一割五分は白無地。 いくつもの手順や長い相談を経て結果に至った流れ。「月末」や直後の動作は示さない。
+6. 帰り道の約束。左で子どもが遊びに行く招待をうなずいて受け、右で時計を指しながら遅れて到着する事情を添える。二場面の白い吹き出しをひとつずつ確保。 行けるという答えを取り消さず、後から条件を付け足す場面。
+7. 屋外の広い会場を俯瞰し、特定の人ではなく大勢が集まっている様子を描く。下部に白帯。数字・旗・区画の数字は描かない。 数の多さを強調する構図。人物数を実測したという描写にしない。
+8. 子どもが作った紙飛行機を机で見比べ、一機の左右の折り目がぴったり合う部分を、先生が近くで指さして褒める。手前の折り目が画面中央、下部に白帯。 場所ではなく、ひとつの品のよい点を取り上げて伝える場面。
+9. 学習展示として浅い台の上に独自に造形した同程度の大きさの座像が二体だけ。木の支柱などは画面に入れず、下部一割五分は白無地。宗派・国宝・実在彫刻を特定しない。 二体を敬って数える例。柱状の物体や第三の像を混ぜない。
+10. 学校の工作発表会で今まさに机に作品を並べている場面。後方に別の日に使う閉じた箱を置く。手前は現在の発表会。掲示板の下帯に無地領域を残す。 話題にしているこの発表会を指すこと。過去会・次回や本そのものとの混同を避ける。
+11. 架空の給油所。青系と緑系の二種類の無地の燃料取扱機が並ぶ。一般乗用車を中央手前に置き、機器の上部に大きな余白を残す。給油操作は描かない。 車用の一般的な種類を文字と配置で区別。燃料色やノズルの色を規格として示さない。
+12. 机の上で子どもが理由と結果をつなぐ三枚のカードを順に並べる。種をまき、水をやり、芽が出るという自然な順序で、手前に余白を残す。 話や考えの順番が一筋につながること。人体や脈拍の語義でない。
+13. 誰からも見られていない子が落とし物を見つけ、自分も失くしたら返してほしいと想像し、持ち主に戻すため係の人に届ける。左右二場面で思考と実行を分ける。下部は白無地。 叱られる恐れからではなく、誰にでも当てはまると思う決まりを自分で考え従う例。
+14. 小学生向けの単純な体の横向き輪郭の中に、胃を左の上腹部、食道を胃から喉へ、口をその先に一筋につなげて示す。胃から口の手前まで太い矢印を一方向に置く。外に出るものや治療は描かない。 口から胃に入る嚥下と矢印の方向が逆で、胃の内容が口を通って戻ることが分かる。気道を通る絵にしない。
+15. 地域の工作会で、子どもと大人が「壊れた物は捨てず大切にする」という共通の考えで集まる。左は小さな椅子を直す参加者、右は古い布をバッグに直す別の参加者。両場面に同じ道具棚と会の無字の旗を置く。 行動を支える同じ考え方が、材料や作業の異なる二つの場面に表れる。製品や美術運動の名称を描かない。
+16. 大正から昭和初期の架空の日本の店内を描く。木の壁と丸い小卓、当時風の洋装の客、卓へ給仕する店員、奥の棚に無地の洋酒瓶を少数置く。静かな歴史展示の挿絵にする。 時代の雰囲気と、客をもてなし洋酒を扱う店の特徴が伝わる。実在店・広告・飲酒を誘う演出なし。",data/batches/fixed-20270101-api-222/crop-evidence.json,AI生成イラスト
+125259,はしら,柱,仏像や神などを一柱、二柱と数える言葉。,next2048-repair222-word-125259.png,学習展示として浅い台の上に独自に造形した同程度の大きさの座像が二体だけ。木の支柱などは画面に入れず、下部一割五分は白無地。宗派・国宝・実在彫刻を特定しない。,sheets/fixed-20270101-api-222.png,9,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 白い学校掲示板に小さな写真二枚。左はすでに終わった図書会の日に印がある古い月の月間カレンダー。右は今の月の月間カレンダーと今日掲示している写真。写真は同じ会から一枚だけ。下部一割五分は白無地。 過去の日付を話題にしている。現在や未来の日付を指ささない。
+2. 3本の同じ大きさの試験用コップを並べ、その横にほぼ3杯分の水を注いだ透明な容器。三杯の基準線と水面は近いが少しずらし、左基準と右実量の違いを見せる。下部一割五分は白無地。 量を見積もる場面。順位を示さず、実量が基準とほぼ合うこと。
+3. 学校の遊びの掲示板。上に雨上がりの虹、隣に開いた絵の具箱。下に二つに共通する色の並びが伝わるよう、抽象的な色帯を一本だけ。その下に無地の横長余白。 別の二つを結び付けるなぞかけの共通の意味が分かる。感情や心臓を主題にしない。
+4. 放課後の作業を終えた児童二人が片づけた道具を挟んで、片方からもう片方にねぎらいをかける。吹き出しは広めの白無地、二人は名札なし。 相手の名前を呼ぶ場面ではなく、ねぎらいを丁寧に言う場面。
+5. 地域の展示会の係が準備について時間をかけて話し合う二場面。左で多くの付せんと配置案を机に広げ、時計の横で意見を交わす。右は同じ人々が決定した配置で絵を壁に掲示し、展示会を始める。下部一割五分は白無地。 いくつもの手順や長い相談を経て結果に至った流れ。「月末」や直後の動作は示さない。
+6. 帰り道の約束。左で子どもが遊びに行く招待をうなずいて受け、右で時計を指しながら遅れて到着する事情を添える。二場面の白い吹き出しをひとつずつ確保。 行けるという答えを取り消さず、後から条件を付け足す場面。
+7. 屋外の広い会場を俯瞰し、特定の人ではなく大勢が集まっている様子を描く。下部に白帯。数字・旗・区画の数字は描かない。 数の多さを強調する構図。人物数を実測したという描写にしない。
+8. 子どもが作った紙飛行機を机で見比べ、一機の左右の折り目がぴったり合う部分を、先生が近くで指さして褒める。手前の折り目が画面中央、下部に白帯。 場所ではなく、ひとつの品のよい点を取り上げて伝える場面。
+9. 学習展示として浅い台の上に独自に造形した同程度の大きさの座像が二体だけ。木の支柱などは画面に入れず、下部一割五分は白無地。宗派・国宝・実在彫刻を特定しない。 二体を敬って数える例。柱状の物体や第三の像を混ぜない。
+10. 学校の工作発表会で今まさに机に作品を並べている場面。後方に別の日に使う閉じた箱を置く。手前は現在の発表会。掲示板の下帯に無地領域を残す。 話題にしているこの発表会を指すこと。過去会・次回や本そのものとの混同を避ける。
+11. 架空の給油所。青系と緑系の二種類の無地の燃料取扱機が並ぶ。一般乗用車を中央手前に置き、機器の上部に大きな余白を残す。給油操作は描かない。 車用の一般的な種類を文字と配置で区別。燃料色やノズルの色を規格として示さない。
+12. 机の上で子どもが理由と結果をつなぐ三枚のカードを順に並べる。種をまき、水をやり、芽が出るという自然な順序で、手前に余白を残す。 話や考えの順番が一筋につながること。人体や脈拍の語義でない。
+13. 誰からも見られていない子が落とし物を見つけ、自分も失くしたら返してほしいと想像し、持ち主に戻すため係の人に届ける。左右二場面で思考と実行を分ける。下部は白無地。 叱られる恐れからではなく、誰にでも当てはまると思う決まりを自分で考え従う例。
+14. 小学生向けの単純な体の横向き輪郭の中に、胃を左の上腹部、食道を胃から喉へ、口をその先に一筋につなげて示す。胃から口の手前まで太い矢印を一方向に置く。外に出るものや治療は描かない。 口から胃に入る嚥下と矢印の方向が逆で、胃の内容が口を通って戻ることが分かる。気道を通る絵にしない。
+15. 地域の工作会で、子どもと大人が「壊れた物は捨てず大切にする」という共通の考えで集まる。左は小さな椅子を直す参加者、右は古い布をバッグに直す別の参加者。両場面に同じ道具棚と会の無字の旗を置く。 行動を支える同じ考え方が、材料や作業の異なる二つの場面に表れる。製品や美術運動の名称を描かない。
+16. 大正から昭和初期の架空の日本の店内を描く。木の壁と丸い小卓、当時風の洋装の客、卓へ給仕する店員、奥の棚に無地の洋酒瓶を少数置く。静かな歴史展示の挿絵にする。 時代の雰囲気と、客をもてなし洋酒を扱う店の特徴が伝わる。実在店・広告・飲酒を誘う演出なし。",data/batches/fixed-20270101-api-222/crop-evidence.json,AI生成イラスト
+125823,みゃく,脈,話や考えの前後をつなぐ筋道。,next2048-repair222-word-125823.png,机の上で子どもが理由と結果をつなぐ三枚のカードを順に並べる。種をまき、水をやり、芽が出るという自然な順序で、手前に余白を残す。,sheets/fixed-20270101-api-222.png,12,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 白い学校掲示板に小さな写真二枚。左はすでに終わった図書会の日に印がある古い月の月間カレンダー。右は今の月の月間カレンダーと今日掲示している写真。写真は同じ会から一枚だけ。下部一割五分は白無地。 過去の日付を話題にしている。現在や未来の日付を指ささない。
+2. 3本の同じ大きさの試験用コップを並べ、その横にほぼ3杯分の水を注いだ透明な容器。三杯の基準線と水面は近いが少しずらし、左基準と右実量の違いを見せる。下部一割五分は白無地。 量を見積もる場面。順位を示さず、実量が基準とほぼ合うこと。
+3. 学校の遊びの掲示板。上に雨上がりの虹、隣に開いた絵の具箱。下に二つに共通する色の並びが伝わるよう、抽象的な色帯を一本だけ。その下に無地の横長余白。 別の二つを結び付けるなぞかけの共通の意味が分かる。感情や心臓を主題にしない。
+4. 放課後の作業を終えた児童二人が片づけた道具を挟んで、片方からもう片方にねぎらいをかける。吹き出しは広めの白無地、二人は名札なし。 相手の名前を呼ぶ場面ではなく、ねぎらいを丁寧に言う場面。
+5. 地域の展示会の係が準備について時間をかけて話し合う二場面。左で多くの付せんと配置案を机に広げ、時計の横で意見を交わす。右は同じ人々が決定した配置で絵を壁に掲示し、展示会を始める。下部一割五分は白無地。 いくつもの手順や長い相談を経て結果に至った流れ。「月末」や直後の動作は示さない。
+6. 帰り道の約束。左で子どもが遊びに行く招待をうなずいて受け、右で時計を指しながら遅れて到着する事情を添える。二場面の白い吹き出しをひとつずつ確保。 行けるという答えを取り消さず、後から条件を付け足す場面。
+7. 屋外の広い会場を俯瞰し、特定の人ではなく大勢が集まっている様子を描く。下部に白帯。数字・旗・区画の数字は描かない。 数の多さを強調する構図。人物数を実測したという描写にしない。
+8. 子どもが作った紙飛行機を机で見比べ、一機の左右の折り目がぴったり合う部分を、先生が近くで指さして褒める。手前の折り目が画面中央、下部に白帯。 場所ではなく、ひとつの品のよい点を取り上げて伝える場面。
+9. 学習展示として浅い台の上に独自に造形した同程度の大きさの座像が二体だけ。木の支柱などは画面に入れず、下部一割五分は白無地。宗派・国宝・実在彫刻を特定しない。 二体を敬って数える例。柱状の物体や第三の像を混ぜない。
+10. 学校の工作発表会で今まさに机に作品を並べている場面。後方に別の日に使う閉じた箱を置く。手前は現在の発表会。掲示板の下帯に無地領域を残す。 話題にしているこの発表会を指すこと。過去会・次回や本そのものとの混同を避ける。
+11. 架空の給油所。青系と緑系の二種類の無地の燃料取扱機が並ぶ。一般乗用車を中央手前に置き、機器の上部に大きな余白を残す。給油操作は描かない。 車用の一般的な種類を文字と配置で区別。燃料色やノズルの色を規格として示さない。
+12. 机の上で子どもが理由と結果をつなぐ三枚のカードを順に並べる。種をまき、水をやり、芽が出るという自然な順序で、手前に余白を残す。 話や考えの順番が一筋につながること。人体や脈拍の語義でない。
+13. 誰からも見られていない子が落とし物を見つけ、自分も失くしたら返してほしいと想像し、持ち主に戻すため係の人に届ける。左右二場面で思考と実行を分ける。下部は白無地。 叱られる恐れからではなく、誰にでも当てはまると思う決まりを自分で考え従う例。
+14. 小学生向けの単純な体の横向き輪郭の中に、胃を左の上腹部、食道を胃から喉へ、口をその先に一筋につなげて示す。胃から口の手前まで太い矢印を一方向に置く。外に出るものや治療は描かない。 口から胃に入る嚥下と矢印の方向が逆で、胃の内容が口を通って戻ることが分かる。気道を通る絵にしない。
+15. 地域の工作会で、子どもと大人が「壊れた物は捨てず大切にする」という共通の考えで集まる。左は小さな椅子を直す参加者、右は古い布をバッグに直す別の参加者。両場面に同じ道具棚と会の無字の旗を置く。 行動を支える同じ考え方が、材料や作業の異なる二つの場面に表れる。製品や美術運動の名称を描かない。
+16. 大正から昭和初期の架空の日本の店内を描く。木の壁と丸い小卓、当時風の洋装の客、卓へ給仕する店員、奥の棚に無地の洋酒瓶を少数置く。静かな歴史展示の挿絵にする。 時代の雰囲気と、客をもてなし洋酒を扱う店の特徴が伝わる。実在店・広告・飲酒を誘う演出なし。",data/batches/fixed-20270101-api-222/crop-evidence.json,AI生成イラスト
+126010,じりつ,自律,カントの哲学で、自分の理性が立てた道徳の決まりに従うこと。,next2048-repair222-word-126010.png,誰からも見られていない子が落とし物を見つけ、自分も失くしたら返してほしいと想像し、持ち主に戻すため係の人に届ける。左右二場面で思考と実行を分ける。下部は白無地。,sheets/fixed-20270101-api-222.png,13,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 白い学校掲示板に小さな写真二枚。左はすでに終わった図書会の日に印がある古い月の月間カレンダー。右は今の月の月間カレンダーと今日掲示している写真。写真は同じ会から一枚だけ。下部一割五分は白無地。 過去の日付を話題にしている。現在や未来の日付を指ささない。
+2. 3本の同じ大きさの試験用コップを並べ、その横にほぼ3杯分の水を注いだ透明な容器。三杯の基準線と水面は近いが少しずらし、左基準と右実量の違いを見せる。下部一割五分は白無地。 量を見積もる場面。順位を示さず、実量が基準とほぼ合うこと。
+3. 学校の遊びの掲示板。上に雨上がりの虹、隣に開いた絵の具箱。下に二つに共通する色の並びが伝わるよう、抽象的な色帯を一本だけ。その下に無地の横長余白。 別の二つを結び付けるなぞかけの共通の意味が分かる。感情や心臓を主題にしない。
+4. 放課後の作業を終えた児童二人が片づけた道具を挟んで、片方からもう片方にねぎらいをかける。吹き出しは広めの白無地、二人は名札なし。 相手の名前を呼ぶ場面ではなく、ねぎらいを丁寧に言う場面。
+5. 地域の展示会の係が準備について時間をかけて話し合う二場面。左で多くの付せんと配置案を机に広げ、時計の横で意見を交わす。右は同じ人々が決定した配置で絵を壁に掲示し、展示会を始める。下部一割五分は白無地。 いくつもの手順や長い相談を経て結果に至った流れ。「月末」や直後の動作は示さない。
+6. 帰り道の約束。左で子どもが遊びに行く招待をうなずいて受け、右で時計を指しながら遅れて到着する事情を添える。二場面の白い吹き出しをひとつずつ確保。 行けるという答えを取り消さず、後から条件を付け足す場面。
+7. 屋外の広い会場を俯瞰し、特定の人ではなく大勢が集まっている様子を描く。下部に白帯。数字・旗・区画の数字は描かない。 数の多さを強調する構図。人物数を実測したという描写にしない。
+8. 子どもが作った紙飛行機を机で見比べ、一機の左右の折り目がぴったり合う部分を、先生が近くで指さして褒める。手前の折り目が画面中央、下部に白帯。 場所ではなく、ひとつの品のよい点を取り上げて伝える場面。
+9. 学習展示として浅い台の上に独自に造形した同程度の大きさの座像が二体だけ。木の支柱などは画面に入れず、下部一割五分は白無地。宗派・国宝・実在彫刻を特定しない。 二体を敬って数える例。柱状の物体や第三の像を混ぜない。
+10. 学校の工作発表会で今まさに机に作品を並べている場面。後方に別の日に使う閉じた箱を置く。手前は現在の発表会。掲示板の下帯に無地領域を残す。 話題にしているこの発表会を指すこと。過去会・次回や本そのものとの混同を避ける。
+11. 架空の給油所。青系と緑系の二種類の無地の燃料取扱機が並ぶ。一般乗用車を中央手前に置き、機器の上部に大きな余白を残す。給油操作は描かない。 車用の一般的な種類を文字と配置で区別。燃料色やノズルの色を規格として示さない。
+12. 机の上で子どもが理由と結果をつなぐ三枚のカードを順に並べる。種をまき、水をやり、芽が出るという自然な順序で、手前に余白を残す。 話や考えの順番が一筋につながること。人体や脈拍の語義でない。
+13. 誰からも見られていない子が落とし物を見つけ、自分も失くしたら返してほしいと想像し、持ち主に戻すため係の人に届ける。左右二場面で思考と実行を分ける。下部は白無地。 叱られる恐れからではなく、誰にでも当てはまると思う決まりを自分で考え従う例。
+14. 小学生向けの単純な体の横向き輪郭の中に、胃を左の上腹部、食道を胃から喉へ、口をその先に一筋につなげて示す。胃から口の手前まで太い矢印を一方向に置く。外に出るものや治療は描かない。 口から胃に入る嚥下と矢印の方向が逆で、胃の内容が口を通って戻ることが分かる。気道を通る絵にしない。
+15. 地域の工作会で、子どもと大人が「壊れた物は捨てず大切にする」という共通の考えで集まる。左は小さな椅子を直す参加者、右は古い布をバッグに直す別の参加者。両場面に同じ道具棚と会の無字の旗を置く。 行動を支える同じ考え方が、材料や作業の異なる二つの場面に表れる。製品や美術運動の名称を描かない。
+16. 大正から昭和初期の架空の日本の店内を描く。木の壁と丸い小卓、当時風の洋装の客、卓へ給仕する店員、奥の棚に無地の洋酒瓶を少数置く。静かな歴史展示の挿絵にする。 時代の雰囲気と、客をもてなし洋酒を扱う店の特徴が伝わる。実在店・広告・飲酒を誘う演出なし。",data/batches/fixed-20270101-api-222/crop-evidence.json,AI生成イラスト
+127528,えすぷり,エスプリ,考え方や行動のもとにある精神を指す語。,next2048-repair222-word-127528.png,地域の工作会で、子どもと大人が「壊れた物は捨てず大切にする」という共通の考えで集まる。左は小さな椅子を直す参加者、右は古い布をバッグに直す別の参加者。両場面に同じ道具棚と会の無字の旗を置く。,sheets/fixed-20270101-api-222.png,15,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 白い学校掲示板に小さな写真二枚。左はすでに終わった図書会の日に印がある古い月の月間カレンダー。右は今の月の月間カレンダーと今日掲示している写真。写真は同じ会から一枚だけ。下部一割五分は白無地。 過去の日付を話題にしている。現在や未来の日付を指ささない。
+2. 3本の同じ大きさの試験用コップを並べ、その横にほぼ3杯分の水を注いだ透明な容器。三杯の基準線と水面は近いが少しずらし、左基準と右実量の違いを見せる。下部一割五分は白無地。 量を見積もる場面。順位を示さず、実量が基準とほぼ合うこと。
+3. 学校の遊びの掲示板。上に雨上がりの虹、隣に開いた絵の具箱。下に二つに共通する色の並びが伝わるよう、抽象的な色帯を一本だけ。その下に無地の横長余白。 別の二つを結び付けるなぞかけの共通の意味が分かる。感情や心臓を主題にしない。
+4. 放課後の作業を終えた児童二人が片づけた道具を挟んで、片方からもう片方にねぎらいをかける。吹き出しは広めの白無地、二人は名札なし。 相手の名前を呼ぶ場面ではなく、ねぎらいを丁寧に言う場面。
+5. 地域の展示会の係が準備について時間をかけて話し合う二場面。左で多くの付せんと配置案を机に広げ、時計の横で意見を交わす。右は同じ人々が決定した配置で絵を壁に掲示し、展示会を始める。下部一割五分は白無地。 いくつもの手順や長い相談を経て結果に至った流れ。「月末」や直後の動作は示さない。
+6. 帰り道の約束。左で子どもが遊びに行く招待をうなずいて受け、右で時計を指しながら遅れて到着する事情を添える。二場面の白い吹き出しをひとつずつ確保。 行けるという答えを取り消さず、後から条件を付け足す場面。
+7. 屋外の広い会場を俯瞰し、特定の人ではなく大勢が集まっている様子を描く。下部に白帯。数字・旗・区画の数字は描かない。 数の多さを強調する構図。人物数を実測したという描写にしない。
+8. 子どもが作った紙飛行機を机で見比べ、一機の左右の折り目がぴったり合う部分を、先生が近くで指さして褒める。手前の折り目が画面中央、下部に白帯。 場所ではなく、ひとつの品のよい点を取り上げて伝える場面。
+9. 学習展示として浅い台の上に独自に造形した同程度の大きさの座像が二体だけ。木の支柱などは画面に入れず、下部一割五分は白無地。宗派・国宝・実在彫刻を特定しない。 二体を敬って数える例。柱状の物体や第三の像を混ぜない。
+10. 学校の工作発表会で今まさに机に作品を並べている場面。後方に別の日に使う閉じた箱を置く。手前は現在の発表会。掲示板の下帯に無地領域を残す。 話題にしているこの発表会を指すこと。過去会・次回や本そのものとの混同を避ける。
+11. 架空の給油所。青系と緑系の二種類の無地の燃料取扱機が並ぶ。一般乗用車を中央手前に置き、機器の上部に大きな余白を残す。給油操作は描かない。 車用の一般的な種類を文字と配置で区別。燃料色やノズルの色を規格として示さない。
+12. 机の上で子どもが理由と結果をつなぐ三枚のカードを順に並べる。種をまき、水をやり、芽が出るという自然な順序で、手前に余白を残す。 話や考えの順番が一筋につながること。人体や脈拍の語義でない。
+13. 誰からも見られていない子が落とし物を見つけ、自分も失くしたら返してほしいと想像し、持ち主に戻すため係の人に届ける。左右二場面で思考と実行を分ける。下部は白無地。 叱られる恐れからではなく、誰にでも当てはまると思う決まりを自分で考え従う例。
+14. 小学生向けの単純な体の横向き輪郭の中に、胃を左の上腹部、食道を胃から喉へ、口をその先に一筋につなげて示す。胃から口の手前まで太い矢印を一方向に置く。外に出るものや治療は描かない。 口から胃に入る嚥下と矢印の方向が逆で、胃の内容が口を通って戻ることが分かる。気道を通る絵にしない。
+15. 地域の工作会で、子どもと大人が「壊れた物は捨てず大切にする」という共通の考えで集まる。左は小さな椅子を直す参加者、右は古い布をバッグに直す別の参加者。両場面に同じ道具棚と会の無字の旗を置く。 行動を支える同じ考え方が、材料や作業の異なる二つの場面に表れる。製品や美術運動の名称を描かない。
+16. 大正から昭和初期の架空の日本の店内を描く。木の壁と丸い小卓、当時風の洋装の客、卓へ給仕する店員、奥の棚に無地の洋酒瓶を少数置く。静かな歴史展示の挿絵にする。 時代の雰囲気と、客をもてなし洋酒を扱う店の特徴が伝わる。実在店・広告・飲酒を誘う演出なし。",data/batches/fixed-20270101-api-222/crop-evidence.json,AI生成イラスト
+127825,かふぇ,カフェ,大正から昭和にかけて、洋酒などを出して客をもてなした店。,next2048-repair222-word-127825.png,大正から昭和初期の架空の日本の店内を描く。木の壁と丸い小卓、当時風の洋装の客、卓へ給仕する店員、奥の棚に無地の洋酒瓶を少数置く。静かな歴史展示の挿絵にする。,sheets/fixed-20270101-api-222.png,16,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 白い学校掲示板に小さな写真二枚。左はすでに終わった図書会の日に印がある古い月の月間カレンダー。右は今の月の月間カレンダーと今日掲示している写真。写真は同じ会から一枚だけ。下部一割五分は白無地。 過去の日付を話題にしている。現在や未来の日付を指ささない。
+2. 3本の同じ大きさの試験用コップを並べ、その横にほぼ3杯分の水を注いだ透明な容器。三杯の基準線と水面は近いが少しずらし、左基準と右実量の違いを見せる。下部一割五分は白無地。 量を見積もる場面。順位を示さず、実量が基準とほぼ合うこと。
+3. 学校の遊びの掲示板。上に雨上がりの虹、隣に開いた絵の具箱。下に二つに共通する色の並びが伝わるよう、抽象的な色帯を一本だけ。その下に無地の横長余白。 別の二つを結び付けるなぞかけの共通の意味が分かる。感情や心臓を主題にしない。
+4. 放課後の作業を終えた児童二人が片づけた道具を挟んで、片方からもう片方にねぎらいをかける。吹き出しは広めの白無地、二人は名札なし。 相手の名前を呼ぶ場面ではなく、ねぎらいを丁寧に言う場面。
+5. 地域の展示会の係が準備について時間をかけて話し合う二場面。左で多くの付せんと配置案を机に広げ、時計の横で意見を交わす。右は同じ人々が決定した配置で絵を壁に掲示し、展示会を始める。下部一割五分は白無地。 いくつもの手順や長い相談を経て結果に至った流れ。「月末」や直後の動作は示さない。
+6. 帰り道の約束。左で子どもが遊びに行く招待をうなずいて受け、右で時計を指しながら遅れて到着する事情を添える。二場面の白い吹き出しをひとつずつ確保。 行けるという答えを取り消さず、後から条件を付け足す場面。
+7. 屋外の広い会場を俯瞰し、特定の人ではなく大勢が集まっている様子を描く。下部に白帯。数字・旗・区画の数字は描かない。 数の多さを強調する構図。人物数を実測したという描写にしない。
+8. 子どもが作った紙飛行機を机で見比べ、一機の左右の折り目がぴったり合う部分を、先生が近くで指さして褒める。手前の折り目が画面中央、下部に白帯。 場所ではなく、ひとつの品のよい点を取り上げて伝える場面。
+9. 学習展示として浅い台の上に独自に造形した同程度の大きさの座像が二体だけ。木の支柱などは画面に入れず、下部一割五分は白無地。宗派・国宝・実在彫刻を特定しない。 二体を敬って数える例。柱状の物体や第三の像を混ぜない。
+10. 学校の工作発表会で今まさに机に作品を並べている場面。後方に別の日に使う閉じた箱を置く。手前は現在の発表会。掲示板の下帯に無地領域を残す。 話題にしているこの発表会を指すこと。過去会・次回や本そのものとの混同を避ける。
+11. 架空の給油所。青系と緑系の二種類の無地の燃料取扱機が並ぶ。一般乗用車を中央手前に置き、機器の上部に大きな余白を残す。給油操作は描かない。 車用の一般的な種類を文字と配置で区別。燃料色やノズルの色を規格として示さない。
+12. 机の上で子どもが理由と結果をつなぐ三枚のカードを順に並べる。種をまき、水をやり、芽が出るという自然な順序で、手前に余白を残す。 話や考えの順番が一筋につながること。人体や脈拍の語義でない。
+13. 誰からも見られていない子が落とし物を見つけ、自分も失くしたら返してほしいと想像し、持ち主に戻すため係の人に届ける。左右二場面で思考と実行を分ける。下部は白無地。 叱られる恐れからではなく、誰にでも当てはまると思う決まりを自分で考え従う例。
+14. 小学生向けの単純な体の横向き輪郭の中に、胃を左の上腹部、食道を胃から喉へ、口をその先に一筋につなげて示す。胃から口の手前まで太い矢印を一方向に置く。外に出るものや治療は描かない。 口から胃に入る嚥下と矢印の方向が逆で、胃の内容が口を通って戻ることが分かる。気道を通る絵にしない。
+15. 地域の工作会で、子どもと大人が「壊れた物は捨てず大切にする」という共通の考えで集まる。左は小さな椅子を直す参加者、右は古い布をバッグに直す別の参加者。両場面に同じ道具棚と会の無字の旗を置く。 行動を支える同じ考え方が、材料や作業の異なる二つの場面に表れる。製品や美術運動の名称を描かない。
+16. 大正から昭和初期の架空の日本の店内を描く。木の壁と丸い小卓、当時風の洋装の客、卓へ給仕する店員、奥の棚に無地の洋酒瓶を少数置く。静かな歴史展示の挿絵にする。 時代の雰囲気と、客をもてなし洋酒を扱う店の特徴が伝わる。実在店・広告・飲酒を誘う演出なし。",data/batches/fixed-20270101-api-222/crop-evidence.json,AI生成イラスト

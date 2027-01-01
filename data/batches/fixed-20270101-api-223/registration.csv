@@ -1,0 +1,361 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+124122,こんど,今度,いま やっている ことや、こんかいの ことを さす ことば。,next2048-repair223-word-124122.png,工作進行中の教室。手前の机で児童が今日作っている青い紙の風車を中心に描く。奥の棚には次回用の未開封の黄色い紙、別の脇には前回の完成品を小さく置く。手前の下端に白い短い帯。,sheets/fixed-20270101-api-223.png,1,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作進行中の教室。手前の机で児童が今日作っている青い紙の風車を中心に描く。奥の棚には次回用の未開封の黄色い紙、別の脇には前回の完成品を小さく置く。手前の下端に白い短い帯。 今進行中の回を指す。次回用の紙や前回の完成品が主役にならない。
+2. 平安時代の物語を読む授業のための架空の場面。左にいる話し手が胸に手を当てて自分のことを述べ、向かいの人が聞く。視線と空の吹き出しは話し手の顔につなぐ。下端に白い帯。 話し手自身を指す古い自称の例。相手や手元の物を指さない。
+3. 古い言葉の注釈を調べる授業。中央の開いた本の一箇所と、根拠を示す資料の対応を、先生が二つを指して示す。白無地の注釈札を一枚置く。 文章中の言葉が正しく何を意味するかを確認する場面。裁判、善悪、英雄は描かない。
+4. 苦しい時に助けてくれた相手に、時間を置いて再会し、お礼を述べる人。話し手が胸に手を置いて表情を見せ、相手の姿も同じ高さに描く。下端に白い短い帯。 気持ちの奥深くから出るお礼。底に沈む物や心臓の解剖図を描かない。
+5. 昔の物語の挿絵風に、左の話し手の正面に右の聞き手が立ち、左の人の開いた手のひらが聞き手側の空間を示す。右の人物の手前に何も置かない。下端に白無地の帯。 聞き手本人を名指しするより、その人のいる側・方角が主題。左右の位置と手の向きが一致する。
+6. 同じ庭の二場面。左で花の種をまいた出来事をまず描き、右でその後に育った苗を同じ人が見守る。二場面を区切り、左の出来事に後から印を置ける余白。 話に出た出来事が時の起点となる。苗や種を単に指す「それ」と区別する。
+7. 発表前に書きとめた大切な思いを表す数枚の小さなメモを、子どもが最後の一枚まで机から集め、一つの手紙として封筒に入れる。封筒の下に白い帯。 気持ちを一部だけでなく余さず伝える例。背丈や布の長さを描かない。
+8. 模型が予定どおりに届かなかった理由について、子ども会の人が話し合う。中心の人が議論の途中で、最初に使うはずだった空の箱へ目を向け、計画の根本に話を戻す。白無地の吹き出しを中心の人に一つ。 概算・要約ではなく、議論の初めの事情を改めて取り上げる。
+9. 工作教室で大人が定規を逆に持って線を引き直しており、子どもも間違いに気づく。子どもは失礼でない表情で、右上に短い無地の吹き出し。 普段は間違えないと思われる大人も間違える例。反抗や人を笑う様子にしない。
+10. 町の発表会の様子を紹介する場面。舞台の演者、席で聞く人、進行役を、入口から同時に見通せる構図にする。下端に事後報告の見出し用白帯。 その会場で実際にどんなことが起きているかが画面で伝わる。柄・文様や推測の表情を主題にしない。
+11. 律令時代の図書寮の仕事を説明する架空再現。畳の近代的な書斎ではなく、簡素な板床の役所の一室で、官人二人が巻物を保管棚へ収め、もう一人が筆と墨で巻物の内容を写す。欄外に白い札。 書物を管理・書写する古い国の役所の具体例。寝室、現代の学生寮、特定の現存建物を描かない。
+12. 学習用の架空パソコンを正面から見る。大きく自然な画面の上半分を淡い無地の入力欄、下半分を独立した淡い無地の実行結果欄として確保。子どもの手はキーボードの端に小さく。 プログラムを書き、下に結果が出る構成。宝石、企業ロゴ、実在のアプリ画面を使わない。
+13. 地域の作品展。展示した作者本人は画面外で、会場の異なる場所にいる二組の来場者が、同じ作者名欄のある案内カードを見て、もう知っていることが分かる反応をする。短い白帯。 作った人の名が地域の複数の人に知られている例。道路、人通り、商品の品質や信用を主題にしない。
+14. 前を歩く二人が、雨雲を見て、先の道がぬれている場合と乾いたままの場合を、左右の小さな想像の絵で思い浮かべる。右下に無地の帯。 実際に起きたという報告ではなく、起こる可能性を考えている。
+15. 架空の物語の中で、人に知られずひっそり続けられた読書の集まり。手前左に活動が告知されていない架空の公共掲示板、右に少人数の読書会の場面。安全で平和な活動のみ。 実際の場所の地下階ではなく、世間の目に触れず続く活動を示す。隠し方・抜け道や暴力は描かない。
+16. 仏教説話の学習用イラスト。浅い庵で座って修行する成人と、その集中を乱そうとする小さな黒い雲状の架空の存在。雲は吹き出しの中など象徴であり、攻撃・恐怖描写をしない。 一般的な障害物ではなく仏教説話の修行を妨げる存在という文脈。実在の宗派・表象を断定しない。",data/batches/fixed-20270101-api-223/crop-evidence.json,AI生成イラスト
+124225,これ,これ,話している人が、自分を指すことがある古い言い方。,next2048-repair223-word-124225.png,平安時代の物語を読む授業のための架空の場面。左にいる話し手が胸に手を当てて自分のことを述べ、向かいの人が聞く。視線と空の吹き出しは話し手の顔につなぐ。下端に白い帯。,sheets/fixed-20270101-api-223.png,2,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作進行中の教室。手前の机で児童が今日作っている青い紙の風車を中心に描く。奥の棚には次回用の未開封の黄色い紙、別の脇には前回の完成品を小さく置く。手前の下端に白い短い帯。 今進行中の回を指す。次回用の紙や前回の完成品が主役にならない。
+2. 平安時代の物語を読む授業のための架空の場面。左にいる話し手が胸に手を当てて自分のことを述べ、向かいの人が聞く。視線と空の吹き出しは話し手の顔につなぐ。下端に白い帯。 話し手自身を指す古い自称の例。相手や手元の物を指さない。
+3. 古い言葉の注釈を調べる授業。中央の開いた本の一箇所と、根拠を示す資料の対応を、先生が二つを指して示す。白無地の注釈札を一枚置く。 文章中の言葉が正しく何を意味するかを確認する場面。裁判、善悪、英雄は描かない。
+4. 苦しい時に助けてくれた相手に、時間を置いて再会し、お礼を述べる人。話し手が胸に手を置いて表情を見せ、相手の姿も同じ高さに描く。下端に白い短い帯。 気持ちの奥深くから出るお礼。底に沈む物や心臓の解剖図を描かない。
+5. 昔の物語の挿絵風に、左の話し手の正面に右の聞き手が立ち、左の人の開いた手のひらが聞き手側の空間を示す。右の人物の手前に何も置かない。下端に白無地の帯。 聞き手本人を名指しするより、その人のいる側・方角が主題。左右の位置と手の向きが一致する。
+6. 同じ庭の二場面。左で花の種をまいた出来事をまず描き、右でその後に育った苗を同じ人が見守る。二場面を区切り、左の出来事に後から印を置ける余白。 話に出た出来事が時の起点となる。苗や種を単に指す「それ」と区別する。
+7. 発表前に書きとめた大切な思いを表す数枚の小さなメモを、子どもが最後の一枚まで机から集め、一つの手紙として封筒に入れる。封筒の下に白い帯。 気持ちを一部だけでなく余さず伝える例。背丈や布の長さを描かない。
+8. 模型が予定どおりに届かなかった理由について、子ども会の人が話し合う。中心の人が議論の途中で、最初に使うはずだった空の箱へ目を向け、計画の根本に話を戻す。白無地の吹き出しを中心の人に一つ。 概算・要約ではなく、議論の初めの事情を改めて取り上げる。
+9. 工作教室で大人が定規を逆に持って線を引き直しており、子どもも間違いに気づく。子どもは失礼でない表情で、右上に短い無地の吹き出し。 普段は間違えないと思われる大人も間違える例。反抗や人を笑う様子にしない。
+10. 町の発表会の様子を紹介する場面。舞台の演者、席で聞く人、進行役を、入口から同時に見通せる構図にする。下端に事後報告の見出し用白帯。 その会場で実際にどんなことが起きているかが画面で伝わる。柄・文様や推測の表情を主題にしない。
+11. 律令時代の図書寮の仕事を説明する架空再現。畳の近代的な書斎ではなく、簡素な板床の役所の一室で、官人二人が巻物を保管棚へ収め、もう一人が筆と墨で巻物の内容を写す。欄外に白い札。 書物を管理・書写する古い国の役所の具体例。寝室、現代の学生寮、特定の現存建物を描かない。
+12. 学習用の架空パソコンを正面から見る。大きく自然な画面の上半分を淡い無地の入力欄、下半分を独立した淡い無地の実行結果欄として確保。子どもの手はキーボードの端に小さく。 プログラムを書き、下に結果が出る構成。宝石、企業ロゴ、実在のアプリ画面を使わない。
+13. 地域の作品展。展示した作者本人は画面外で、会場の異なる場所にいる二組の来場者が、同じ作者名欄のある案内カードを見て、もう知っていることが分かる反応をする。短い白帯。 作った人の名が地域の複数の人に知られている例。道路、人通り、商品の品質や信用を主題にしない。
+14. 前を歩く二人が、雨雲を見て、先の道がぬれている場合と乾いたままの場合を、左右の小さな想像の絵で思い浮かべる。右下に無地の帯。 実際に起きたという報告ではなく、起こる可能性を考えている。
+15. 架空の物語の中で、人に知られずひっそり続けられた読書の集まり。手前左に活動が告知されていない架空の公共掲示板、右に少人数の読書会の場面。安全で平和な活動のみ。 実際の場所の地下階ではなく、世間の目に触れず続く活動を示す。隠し方・抜け道や暴力は描かない。
+16. 仏教説話の学習用イラスト。浅い庵で座って修行する成人と、その集中を乱そうとする小さな黒い雲状の架空の存在。雲は吹き出しの中など象徴であり、攻撃・恐怖描写をしない。 一般的な障害物ではなく仏教説話の修行を妨げる存在という文脈。実在の宗派・表象を断定しない。",data/batches/fixed-20270101-api-223/crop-evidence.json,AI生成イラスト
+124500,そこ,底,気もちなどの いちばん ふかい ところ。「心の そこから」など。,next2048-repair223-word-124500.png,苦しい時に助けてくれた相手に、時間を置いて再会し、お礼を述べる人。話し手が胸に手を置いて表情を見せ、相手の姿も同じ高さに描く。下端に白い短い帯。,sheets/fixed-20270101-api-223.png,4,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作進行中の教室。手前の机で児童が今日作っている青い紙の風車を中心に描く。奥の棚には次回用の未開封の黄色い紙、別の脇には前回の完成品を小さく置く。手前の下端に白い短い帯。 今進行中の回を指す。次回用の紙や前回の完成品が主役にならない。
+2. 平安時代の物語を読む授業のための架空の場面。左にいる話し手が胸に手を当てて自分のことを述べ、向かいの人が聞く。視線と空の吹き出しは話し手の顔につなぐ。下端に白い帯。 話し手自身を指す古い自称の例。相手や手元の物を指さない。
+3. 古い言葉の注釈を調べる授業。中央の開いた本の一箇所と、根拠を示す資料の対応を、先生が二つを指して示す。白無地の注釈札を一枚置く。 文章中の言葉が正しく何を意味するかを確認する場面。裁判、善悪、英雄は描かない。
+4. 苦しい時に助けてくれた相手に、時間を置いて再会し、お礼を述べる人。話し手が胸に手を置いて表情を見せ、相手の姿も同じ高さに描く。下端に白い短い帯。 気持ちの奥深くから出るお礼。底に沈む物や心臓の解剖図を描かない。
+5. 昔の物語の挿絵風に、左の話し手の正面に右の聞き手が立ち、左の人の開いた手のひらが聞き手側の空間を示す。右の人物の手前に何も置かない。下端に白無地の帯。 聞き手本人を名指しするより、その人のいる側・方角が主題。左右の位置と手の向きが一致する。
+6. 同じ庭の二場面。左で花の種をまいた出来事をまず描き、右でその後に育った苗を同じ人が見守る。二場面を区切り、左の出来事に後から印を置ける余白。 話に出た出来事が時の起点となる。苗や種を単に指す「それ」と区別する。
+7. 発表前に書きとめた大切な思いを表す数枚の小さなメモを、子どもが最後の一枚まで机から集め、一つの手紙として封筒に入れる。封筒の下に白い帯。 気持ちを一部だけでなく余さず伝える例。背丈や布の長さを描かない。
+8. 模型が予定どおりに届かなかった理由について、子ども会の人が話し合う。中心の人が議論の途中で、最初に使うはずだった空の箱へ目を向け、計画の根本に話を戻す。白無地の吹き出しを中心の人に一つ。 概算・要約ではなく、議論の初めの事情を改めて取り上げる。
+9. 工作教室で大人が定規を逆に持って線を引き直しており、子どもも間違いに気づく。子どもは失礼でない表情で、右上に短い無地の吹き出し。 普段は間違えないと思われる大人も間違える例。反抗や人を笑う様子にしない。
+10. 町の発表会の様子を紹介する場面。舞台の演者、席で聞く人、進行役を、入口から同時に見通せる構図にする。下端に事後報告の見出し用白帯。 その会場で実際にどんなことが起きているかが画面で伝わる。柄・文様や推測の表情を主題にしない。
+11. 律令時代の図書寮の仕事を説明する架空再現。畳の近代的な書斎ではなく、簡素な板床の役所の一室で、官人二人が巻物を保管棚へ収め、もう一人が筆と墨で巻物の内容を写す。欄外に白い札。 書物を管理・書写する古い国の役所の具体例。寝室、現代の学生寮、特定の現存建物を描かない。
+12. 学習用の架空パソコンを正面から見る。大きく自然な画面の上半分を淡い無地の入力欄、下半分を独立した淡い無地の実行結果欄として確保。子どもの手はキーボードの端に小さく。 プログラムを書き、下に結果が出る構成。宝石、企業ロゴ、実在のアプリ画面を使わない。
+13. 地域の作品展。展示した作者本人は画面外で、会場の異なる場所にいる二組の来場者が、同じ作者名欄のある案内カードを見て、もう知っていることが分かる反応をする。短い白帯。 作った人の名が地域の複数の人に知られている例。道路、人通り、商品の品質や信用を主題にしない。
+14. 前を歩く二人が、雨雲を見て、先の道がぬれている場合と乾いたままの場合を、左右の小さな想像の絵で思い浮かべる。右下に無地の帯。 実際に起きたという報告ではなく、起こる可能性を考えている。
+15. 架空の物語の中で、人に知られずひっそり続けられた読書の集まり。手前左に活動が告知されていない架空の公共掲示板、右に少人数の読書会の場面。安全で平和な活動のみ。 実際の場所の地下階ではなく、世間の目に触れず続く活動を示す。隠し方・抜け道や暴力は描かない。
+16. 仏教説話の学習用イラスト。浅い庵で座って修行する成人と、その集中を乱そうとする小さな黒い雲状の架空の存在。雲は吹き出しの中など象徴であり、攻撃・恐怖描写をしない。 一般的な障害物ではなく仏教説話の修行を妨げる存在という文脈。実在の宗派・表象を断定しない。",data/batches/fixed-20270101-api-223/crop-evidence.json,AI生成イラスト
+124521,それ,それ,話に 出た その とき。「それから」など。,next2048-repair223-word-124521.png,同じ庭の二場面。左で花の種をまいた出来事をまず描き、右でその後に育った苗を同じ人が見守る。二場面を区切り、左の出来事に後から印を置ける余白。,sheets/fixed-20270101-api-223.png,6,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作進行中の教室。手前の机で児童が今日作っている青い紙の風車を中心に描く。奥の棚には次回用の未開封の黄色い紙、別の脇には前回の完成品を小さく置く。手前の下端に白い短い帯。 今進行中の回を指す。次回用の紙や前回の完成品が主役にならない。
+2. 平安時代の物語を読む授業のための架空の場面。左にいる話し手が胸に手を当てて自分のことを述べ、向かいの人が聞く。視線と空の吹き出しは話し手の顔につなぐ。下端に白い帯。 話し手自身を指す古い自称の例。相手や手元の物を指さない。
+3. 古い言葉の注釈を調べる授業。中央の開いた本の一箇所と、根拠を示す資料の対応を、先生が二つを指して示す。白無地の注釈札を一枚置く。 文章中の言葉が正しく何を意味するかを確認する場面。裁判、善悪、英雄は描かない。
+4. 苦しい時に助けてくれた相手に、時間を置いて再会し、お礼を述べる人。話し手が胸に手を置いて表情を見せ、相手の姿も同じ高さに描く。下端に白い短い帯。 気持ちの奥深くから出るお礼。底に沈む物や心臓の解剖図を描かない。
+5. 昔の物語の挿絵風に、左の話し手の正面に右の聞き手が立ち、左の人の開いた手のひらが聞き手側の空間を示す。右の人物の手前に何も置かない。下端に白無地の帯。 聞き手本人を名指しするより、その人のいる側・方角が主題。左右の位置と手の向きが一致する。
+6. 同じ庭の二場面。左で花の種をまいた出来事をまず描き、右でその後に育った苗を同じ人が見守る。二場面を区切り、左の出来事に後から印を置ける余白。 話に出た出来事が時の起点となる。苗や種を単に指す「それ」と区別する。
+7. 発表前に書きとめた大切な思いを表す数枚の小さなメモを、子どもが最後の一枚まで机から集め、一つの手紙として封筒に入れる。封筒の下に白い帯。 気持ちを一部だけでなく余さず伝える例。背丈や布の長さを描かない。
+8. 模型が予定どおりに届かなかった理由について、子ども会の人が話し合う。中心の人が議論の途中で、最初に使うはずだった空の箱へ目を向け、計画の根本に話を戻す。白無地の吹き出しを中心の人に一つ。 概算・要約ではなく、議論の初めの事情を改めて取り上げる。
+9. 工作教室で大人が定規を逆に持って線を引き直しており、子どもも間違いに気づく。子どもは失礼でない表情で、右上に短い無地の吹き出し。 普段は間違えないと思われる大人も間違える例。反抗や人を笑う様子にしない。
+10. 町の発表会の様子を紹介する場面。舞台の演者、席で聞く人、進行役を、入口から同時に見通せる構図にする。下端に事後報告の見出し用白帯。 その会場で実際にどんなことが起きているかが画面で伝わる。柄・文様や推測の表情を主題にしない。
+11. 律令時代の図書寮の仕事を説明する架空再現。畳の近代的な書斎ではなく、簡素な板床の役所の一室で、官人二人が巻物を保管棚へ収め、もう一人が筆と墨で巻物の内容を写す。欄外に白い札。 書物を管理・書写する古い国の役所の具体例。寝室、現代の学生寮、特定の現存建物を描かない。
+12. 学習用の架空パソコンを正面から見る。大きく自然な画面の上半分を淡い無地の入力欄、下半分を独立した淡い無地の実行結果欄として確保。子どもの手はキーボードの端に小さく。 プログラムを書き、下に結果が出る構成。宝石、企業ロゴ、実在のアプリ画面を使わない。
+13. 地域の作品展。展示した作者本人は画面外で、会場の異なる場所にいる二組の来場者が、同じ作者名欄のある案内カードを見て、もう知っていることが分かる反応をする。短い白帯。 作った人の名が地域の複数の人に知られている例。道路、人通り、商品の品質や信用を主題にしない。
+14. 前を歩く二人が、雨雲を見て、先の道がぬれている場合と乾いたままの場合を、左右の小さな想像の絵で思い浮かべる。右下に無地の帯。 実際に起きたという報告ではなく、起こる可能性を考えている。
+15. 架空の物語の中で、人に知られずひっそり続けられた読書の集まり。手前左に活動が告知されていない架空の公共掲示板、右に少人数の読書会の場面。安全で平和な活動のみ。 実際の場所の地下階ではなく、世間の目に触れず続く活動を示す。隠し方・抜け道や暴力は描かない。
+16. 仏教説話の学習用イラスト。浅い庵で座って修行する成人と、その集中を乱そうとする小さな黒い雲状の架空の存在。雲は吹き出しの中など象徴であり、攻撃・恐怖描写をしない。 一般的な障害物ではなく仏教説話の修行を妨げる存在という文脈。実在の宗派・表象を断定しない。",data/batches/fixed-20270101-api-223/crop-evidence.json,AI生成イラスト
+124568,たけ,丈,持っているもののすべて。「思いの丈」など。,next2048-repair223-word-124568.png,発表前に書きとめた大切な思いを表す数枚の小さなメモを、子どもが最後の一枚まで机から集め、一つの手紙として封筒に入れる。封筒の下に白い帯。,sheets/fixed-20270101-api-223.png,7,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作進行中の教室。手前の机で児童が今日作っている青い紙の風車を中心に描く。奥の棚には次回用の未開封の黄色い紙、別の脇には前回の完成品を小さく置く。手前の下端に白い短い帯。 今進行中の回を指す。次回用の紙や前回の完成品が主役にならない。
+2. 平安時代の物語を読む授業のための架空の場面。左にいる話し手が胸に手を当てて自分のことを述べ、向かいの人が聞く。視線と空の吹き出しは話し手の顔につなぐ。下端に白い帯。 話し手自身を指す古い自称の例。相手や手元の物を指さない。
+3. 古い言葉の注釈を調べる授業。中央の開いた本の一箇所と、根拠を示す資料の対応を、先生が二つを指して示す。白無地の注釈札を一枚置く。 文章中の言葉が正しく何を意味するかを確認する場面。裁判、善悪、英雄は描かない。
+4. 苦しい時に助けてくれた相手に、時間を置いて再会し、お礼を述べる人。話し手が胸に手を置いて表情を見せ、相手の姿も同じ高さに描く。下端に白い短い帯。 気持ちの奥深くから出るお礼。底に沈む物や心臓の解剖図を描かない。
+5. 昔の物語の挿絵風に、左の話し手の正面に右の聞き手が立ち、左の人の開いた手のひらが聞き手側の空間を示す。右の人物の手前に何も置かない。下端に白無地の帯。 聞き手本人を名指しするより、その人のいる側・方角が主題。左右の位置と手の向きが一致する。
+6. 同じ庭の二場面。左で花の種をまいた出来事をまず描き、右でその後に育った苗を同じ人が見守る。二場面を区切り、左の出来事に後から印を置ける余白。 話に出た出来事が時の起点となる。苗や種を単に指す「それ」と区別する。
+7. 発表前に書きとめた大切な思いを表す数枚の小さなメモを、子どもが最後の一枚まで机から集め、一つの手紙として封筒に入れる。封筒の下に白い帯。 気持ちを一部だけでなく余さず伝える例。背丈や布の長さを描かない。
+8. 模型が予定どおりに届かなかった理由について、子ども会の人が話し合う。中心の人が議論の途中で、最初に使うはずだった空の箱へ目を向け、計画の根本に話を戻す。白無地の吹き出しを中心の人に一つ。 概算・要約ではなく、議論の初めの事情を改めて取り上げる。
+9. 工作教室で大人が定規を逆に持って線を引き直しており、子どもも間違いに気づく。子どもは失礼でない表情で、右上に短い無地の吹き出し。 普段は間違えないと思われる大人も間違える例。反抗や人を笑う様子にしない。
+10. 町の発表会の様子を紹介する場面。舞台の演者、席で聞く人、進行役を、入口から同時に見通せる構図にする。下端に事後報告の見出し用白帯。 その会場で実際にどんなことが起きているかが画面で伝わる。柄・文様や推測の表情を主題にしない。
+11. 律令時代の図書寮の仕事を説明する架空再現。畳の近代的な書斎ではなく、簡素な板床の役所の一室で、官人二人が巻物を保管棚へ収め、もう一人が筆と墨で巻物の内容を写す。欄外に白い札。 書物を管理・書写する古い国の役所の具体例。寝室、現代の学生寮、特定の現存建物を描かない。
+12. 学習用の架空パソコンを正面から見る。大きく自然な画面の上半分を淡い無地の入力欄、下半分を独立した淡い無地の実行結果欄として確保。子どもの手はキーボードの端に小さく。 プログラムを書き、下に結果が出る構成。宝石、企業ロゴ、実在のアプリ画面を使わない。
+13. 地域の作品展。展示した作者本人は画面外で、会場の異なる場所にいる二組の来場者が、同じ作者名欄のある案内カードを見て、もう知っていることが分かる反応をする。短い白帯。 作った人の名が地域の複数の人に知られている例。道路、人通り、商品の品質や信用を主題にしない。
+14. 前を歩く二人が、雨雲を見て、先の道がぬれている場合と乾いたままの場合を、左右の小さな想像の絵で思い浮かべる。右下に無地の帯。 実際に起きたという報告ではなく、起こる可能性を考えている。
+15. 架空の物語の中で、人に知られずひっそり続けられた読書の集まり。手前左に活動が告知されていない架空の公共掲示板、右に少人数の読書会の場面。安全で平和な活動のみ。 実際の場所の地下階ではなく、世間の目に触れず続く活動を示す。隠し方・抜け道や暴力は描かない。
+16. 仏教説話の学習用イラスト。浅い庵で座って修行する成人と、その集中を乱そうとする小さな黒い雲状の架空の存在。雲は吹き出しの中など象徴であり、攻撃・恐怖描写をしない。 一般的な障害物ではなく仏教説話の修行を妨げる存在という文脈。実在の宗派・表象を断定しない。",data/batches/fixed-20270101-api-223/crop-evidence.json,AI生成イラスト
+125577,もよう,模様,何かが どんな ありさまかを 表す 言い方。,next2048-repair223-word-125577.png,町の発表会の様子を紹介する場面。舞台の演者、席で聞く人、進行役を、入口から同時に見通せる構図にする。下端に事後報告の見出し用白帯。,sheets/fixed-20270101-api-223.png,10,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作進行中の教室。手前の机で児童が今日作っている青い紙の風車を中心に描く。奥の棚には次回用の未開封の黄色い紙、別の脇には前回の完成品を小さく置く。手前の下端に白い短い帯。 今進行中の回を指す。次回用の紙や前回の完成品が主役にならない。
+2. 平安時代の物語を読む授業のための架空の場面。左にいる話し手が胸に手を当てて自分のことを述べ、向かいの人が聞く。視線と空の吹き出しは話し手の顔につなぐ。下端に白い帯。 話し手自身を指す古い自称の例。相手や手元の物を指さない。
+3. 古い言葉の注釈を調べる授業。中央の開いた本の一箇所と、根拠を示す資料の対応を、先生が二つを指して示す。白無地の注釈札を一枚置く。 文章中の言葉が正しく何を意味するかを確認する場面。裁判、善悪、英雄は描かない。
+4. 苦しい時に助けてくれた相手に、時間を置いて再会し、お礼を述べる人。話し手が胸に手を置いて表情を見せ、相手の姿も同じ高さに描く。下端に白い短い帯。 気持ちの奥深くから出るお礼。底に沈む物や心臓の解剖図を描かない。
+5. 昔の物語の挿絵風に、左の話し手の正面に右の聞き手が立ち、左の人の開いた手のひらが聞き手側の空間を示す。右の人物の手前に何も置かない。下端に白無地の帯。 聞き手本人を名指しするより、その人のいる側・方角が主題。左右の位置と手の向きが一致する。
+6. 同じ庭の二場面。左で花の種をまいた出来事をまず描き、右でその後に育った苗を同じ人が見守る。二場面を区切り、左の出来事に後から印を置ける余白。 話に出た出来事が時の起点となる。苗や種を単に指す「それ」と区別する。
+7. 発表前に書きとめた大切な思いを表す数枚の小さなメモを、子どもが最後の一枚まで机から集め、一つの手紙として封筒に入れる。封筒の下に白い帯。 気持ちを一部だけでなく余さず伝える例。背丈や布の長さを描かない。
+8. 模型が予定どおりに届かなかった理由について、子ども会の人が話し合う。中心の人が議論の途中で、最初に使うはずだった空の箱へ目を向け、計画の根本に話を戻す。白無地の吹き出しを中心の人に一つ。 概算・要約ではなく、議論の初めの事情を改めて取り上げる。
+9. 工作教室で大人が定規を逆に持って線を引き直しており、子どもも間違いに気づく。子どもは失礼でない表情で、右上に短い無地の吹き出し。 普段は間違えないと思われる大人も間違える例。反抗や人を笑う様子にしない。
+10. 町の発表会の様子を紹介する場面。舞台の演者、席で聞く人、進行役を、入口から同時に見通せる構図にする。下端に事後報告の見出し用白帯。 その会場で実際にどんなことが起きているかが画面で伝わる。柄・文様や推測の表情を主題にしない。
+11. 律令時代の図書寮の仕事を説明する架空再現。畳の近代的な書斎ではなく、簡素な板床の役所の一室で、官人二人が巻物を保管棚へ収め、もう一人が筆と墨で巻物の内容を写す。欄外に白い札。 書物を管理・書写する古い国の役所の具体例。寝室、現代の学生寮、特定の現存建物を描かない。
+12. 学習用の架空パソコンを正面から見る。大きく自然な画面の上半分を淡い無地の入力欄、下半分を独立した淡い無地の実行結果欄として確保。子どもの手はキーボードの端に小さく。 プログラムを書き、下に結果が出る構成。宝石、企業ロゴ、実在のアプリ画面を使わない。
+13. 地域の作品展。展示した作者本人は画面外で、会場の異なる場所にいる二組の来場者が、同じ作者名欄のある案内カードを見て、もう知っていることが分かる反応をする。短い白帯。 作った人の名が地域の複数の人に知られている例。道路、人通り、商品の品質や信用を主題にしない。
+14. 前を歩く二人が、雨雲を見て、先の道がぬれている場合と乾いたままの場合を、左右の小さな想像の絵で思い浮かべる。右下に無地の帯。 実際に起きたという報告ではなく、起こる可能性を考えている。
+15. 架空の物語の中で、人に知られずひっそり続けられた読書の集まり。手前左に活動が告知されていない架空の公共掲示板、右に少人数の読書会の場面。安全で平和な活動のみ。 実際の場所の地下階ではなく、世間の目に触れず続く活動を示す。隠し方・抜け道や暴力は描かない。
+16. 仏教説話の学習用イラスト。浅い庵で座って修行する成人と、その集中を乱そうとする小さな黒い雲状の架空の存在。雲は吹き出しの中など象徴であり、攻撃・恐怖描写をしない。 一般的な障害物ではなく仏教説話の修行を妨げる存在という文脈。実在の宗派・表象を断定しない。",data/batches/fixed-20270101-api-223/crop-evidence.json,AI生成イラスト
+125688,りょう,寮,昔の日本で、国の役所の一つを指す言い方。,next2048-repair223-word-125688.png,律令時代の図書寮の仕事を説明する架空再現。畳の近代的な書斎ではなく、簡素な板床の役所の一室で、官人二人が巻物を保管棚へ収め、もう一人が筆と墨で巻物の内容を写す。欄外に白い札。,sheets/fixed-20270101-api-223.png,11,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作進行中の教室。手前の机で児童が今日作っている青い紙の風車を中心に描く。奥の棚には次回用の未開封の黄色い紙、別の脇には前回の完成品を小さく置く。手前の下端に白い短い帯。 今進行中の回を指す。次回用の紙や前回の完成品が主役にならない。
+2. 平安時代の物語を読む授業のための架空の場面。左にいる話し手が胸に手を当てて自分のことを述べ、向かいの人が聞く。視線と空の吹き出しは話し手の顔につなぐ。下端に白い帯。 話し手自身を指す古い自称の例。相手や手元の物を指さない。
+3. 古い言葉の注釈を調べる授業。中央の開いた本の一箇所と、根拠を示す資料の対応を、先生が二つを指して示す。白無地の注釈札を一枚置く。 文章中の言葉が正しく何を意味するかを確認する場面。裁判、善悪、英雄は描かない。
+4. 苦しい時に助けてくれた相手に、時間を置いて再会し、お礼を述べる人。話し手が胸に手を置いて表情を見せ、相手の姿も同じ高さに描く。下端に白い短い帯。 気持ちの奥深くから出るお礼。底に沈む物や心臓の解剖図を描かない。
+5. 昔の物語の挿絵風に、左の話し手の正面に右の聞き手が立ち、左の人の開いた手のひらが聞き手側の空間を示す。右の人物の手前に何も置かない。下端に白無地の帯。 聞き手本人を名指しするより、その人のいる側・方角が主題。左右の位置と手の向きが一致する。
+6. 同じ庭の二場面。左で花の種をまいた出来事をまず描き、右でその後に育った苗を同じ人が見守る。二場面を区切り、左の出来事に後から印を置ける余白。 話に出た出来事が時の起点となる。苗や種を単に指す「それ」と区別する。
+7. 発表前に書きとめた大切な思いを表す数枚の小さなメモを、子どもが最後の一枚まで机から集め、一つの手紙として封筒に入れる。封筒の下に白い帯。 気持ちを一部だけでなく余さず伝える例。背丈や布の長さを描かない。
+8. 模型が予定どおりに届かなかった理由について、子ども会の人が話し合う。中心の人が議論の途中で、最初に使うはずだった空の箱へ目を向け、計画の根本に話を戻す。白無地の吹き出しを中心の人に一つ。 概算・要約ではなく、議論の初めの事情を改めて取り上げる。
+9. 工作教室で大人が定規を逆に持って線を引き直しており、子どもも間違いに気づく。子どもは失礼でない表情で、右上に短い無地の吹き出し。 普段は間違えないと思われる大人も間違える例。反抗や人を笑う様子にしない。
+10. 町の発表会の様子を紹介する場面。舞台の演者、席で聞く人、進行役を、入口から同時に見通せる構図にする。下端に事後報告の見出し用白帯。 その会場で実際にどんなことが起きているかが画面で伝わる。柄・文様や推測の表情を主題にしない。
+11. 律令時代の図書寮の仕事を説明する架空再現。畳の近代的な書斎ではなく、簡素な板床の役所の一室で、官人二人が巻物を保管棚へ収め、もう一人が筆と墨で巻物の内容を写す。欄外に白い札。 書物を管理・書写する古い国の役所の具体例。寝室、現代の学生寮、特定の現存建物を描かない。
+12. 学習用の架空パソコンを正面から見る。大きく自然な画面の上半分を淡い無地の入力欄、下半分を独立した淡い無地の実行結果欄として確保。子どもの手はキーボードの端に小さく。 プログラムを書き、下に結果が出る構成。宝石、企業ロゴ、実在のアプリ画面を使わない。
+13. 地域の作品展。展示した作者本人は画面外で、会場の異なる場所にいる二組の来場者が、同じ作者名欄のある案内カードを見て、もう知っていることが分かる反応をする。短い白帯。 作った人の名が地域の複数の人に知られている例。道路、人通り、商品の品質や信用を主題にしない。
+14. 前を歩く二人が、雨雲を見て、先の道がぬれている場合と乾いたままの場合を、左右の小さな想像の絵で思い浮かべる。右下に無地の帯。 実際に起きたという報告ではなく、起こる可能性を考えている。
+15. 架空の物語の中で、人に知られずひっそり続けられた読書の集まり。手前左に活動が告知されていない架空の公共掲示板、右に少人数の読書会の場面。安全で平和な活動のみ。 実際の場所の地下階ではなく、世間の目に触れず続く活動を示す。隠し方・抜け道や暴力は描かない。
+16. 仏教説話の学習用イラスト。浅い庵で座って修行する成人と、その集中を乱そうとする小さな黒い雲状の架空の存在。雲は吹き出しの中など象徴であり、攻撃・恐怖描写をしない。 一般的な障害物ではなく仏教説話の修行を妨げる存在という文脈。実在の宗派・表象を断定しない。",data/batches/fixed-20270101-api-223/crop-evidence.json,AI生成イラスト
+126348,える,得る,動詞の後について、そのことができる、または起こる可能性があると表す言い方。,next2048-repair223-word-126348.png,前を歩く二人が、雨雲を見て、先の道がぬれている場合と乾いたままの場合を、左右の小さな想像の絵で思い浮かべる。右下に無地の帯。,sheets/fixed-20270101-api-223.png,14,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作進行中の教室。手前の机で児童が今日作っている青い紙の風車を中心に描く。奥の棚には次回用の未開封の黄色い紙、別の脇には前回の完成品を小さく置く。手前の下端に白い短い帯。 今進行中の回を指す。次回用の紙や前回の完成品が主役にならない。
+2. 平安時代の物語を読む授業のための架空の場面。左にいる話し手が胸に手を当てて自分のことを述べ、向かいの人が聞く。視線と空の吹き出しは話し手の顔につなぐ。下端に白い帯。 話し手自身を指す古い自称の例。相手や手元の物を指さない。
+3. 古い言葉の注釈を調べる授業。中央の開いた本の一箇所と、根拠を示す資料の対応を、先生が二つを指して示す。白無地の注釈札を一枚置く。 文章中の言葉が正しく何を意味するかを確認する場面。裁判、善悪、英雄は描かない。
+4. 苦しい時に助けてくれた相手に、時間を置いて再会し、お礼を述べる人。話し手が胸に手を置いて表情を見せ、相手の姿も同じ高さに描く。下端に白い短い帯。 気持ちの奥深くから出るお礼。底に沈む物や心臓の解剖図を描かない。
+5. 昔の物語の挿絵風に、左の話し手の正面に右の聞き手が立ち、左の人の開いた手のひらが聞き手側の空間を示す。右の人物の手前に何も置かない。下端に白無地の帯。 聞き手本人を名指しするより、その人のいる側・方角が主題。左右の位置と手の向きが一致する。
+6. 同じ庭の二場面。左で花の種をまいた出来事をまず描き、右でその後に育った苗を同じ人が見守る。二場面を区切り、左の出来事に後から印を置ける余白。 話に出た出来事が時の起点となる。苗や種を単に指す「それ」と区別する。
+7. 発表前に書きとめた大切な思いを表す数枚の小さなメモを、子どもが最後の一枚まで机から集め、一つの手紙として封筒に入れる。封筒の下に白い帯。 気持ちを一部だけでなく余さず伝える例。背丈や布の長さを描かない。
+8. 模型が予定どおりに届かなかった理由について、子ども会の人が話し合う。中心の人が議論の途中で、最初に使うはずだった空の箱へ目を向け、計画の根本に話を戻す。白無地の吹き出しを中心の人に一つ。 概算・要約ではなく、議論の初めの事情を改めて取り上げる。
+9. 工作教室で大人が定規を逆に持って線を引き直しており、子どもも間違いに気づく。子どもは失礼でない表情で、右上に短い無地の吹き出し。 普段は間違えないと思われる大人も間違える例。反抗や人を笑う様子にしない。
+10. 町の発表会の様子を紹介する場面。舞台の演者、席で聞く人、進行役を、入口から同時に見通せる構図にする。下端に事後報告の見出し用白帯。 その会場で実際にどんなことが起きているかが画面で伝わる。柄・文様や推測の表情を主題にしない。
+11. 律令時代の図書寮の仕事を説明する架空再現。畳の近代的な書斎ではなく、簡素な板床の役所の一室で、官人二人が巻物を保管棚へ収め、もう一人が筆と墨で巻物の内容を写す。欄外に白い札。 書物を管理・書写する古い国の役所の具体例。寝室、現代の学生寮、特定の現存建物を描かない。
+12. 学習用の架空パソコンを正面から見る。大きく自然な画面の上半分を淡い無地の入力欄、下半分を独立した淡い無地の実行結果欄として確保。子どもの手はキーボードの端に小さく。 プログラムを書き、下に結果が出る構成。宝石、企業ロゴ、実在のアプリ画面を使わない。
+13. 地域の作品展。展示した作者本人は画面外で、会場の異なる場所にいる二組の来場者が、同じ作者名欄のある案内カードを見て、もう知っていることが分かる反応をする。短い白帯。 作った人の名が地域の複数の人に知られている例。道路、人通り、商品の品質や信用を主題にしない。
+14. 前を歩く二人が、雨雲を見て、先の道がぬれている場合と乾いたままの場合を、左右の小さな想像の絵で思い浮かべる。右下に無地の帯。 実際に起きたという報告ではなく、起こる可能性を考えている。
+15. 架空の物語の中で、人に知られずひっそり続けられた読書の集まり。手前左に活動が告知されていない架空の公共掲示板、右に少人数の読書会の場面。安全で平和な活動のみ。 実際の場所の地下階ではなく、世間の目に触れず続く活動を示す。隠し方・抜け道や暴力は描かない。
+16. 仏教説話の学習用イラスト。浅い庵で座って修行する成人と、その集中を乱そうとする小さな黒い雲状の架空の存在。雲は吹き出しの中など象徴であり、攻撃・恐怖描写をしない。 一般的な障害物ではなく仏教説話の修行を妨げる存在という文脈。実在の宗派・表象を断定しない。",data/batches/fixed-20270101-api-223/crop-evidence.json,AI生成イラスト
+126965,じゃま,邪魔,仏教で、修行をじゃまする悪い存在。,next2048-repair223-word-126965.png,仏教説話の学習用イラスト。浅い庵で座って修行する成人と、その集中を乱そうとする小さな黒い雲状の架空の存在。雲は吹き出しの中など象徴であり、攻撃・恐怖描写をしない。,sheets/fixed-20270101-api-223.png,16,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 工作進行中の教室。手前の机で児童が今日作っている青い紙の風車を中心に描く。奥の棚には次回用の未開封の黄色い紙、別の脇には前回の完成品を小さく置く。手前の下端に白い短い帯。 今進行中の回を指す。次回用の紙や前回の完成品が主役にならない。
+2. 平安時代の物語を読む授業のための架空の場面。左にいる話し手が胸に手を当てて自分のことを述べ、向かいの人が聞く。視線と空の吹き出しは話し手の顔につなぐ。下端に白い帯。 話し手自身を指す古い自称の例。相手や手元の物を指さない。
+3. 古い言葉の注釈を調べる授業。中央の開いた本の一箇所と、根拠を示す資料の対応を、先生が二つを指して示す。白無地の注釈札を一枚置く。 文章中の言葉が正しく何を意味するかを確認する場面。裁判、善悪、英雄は描かない。
+4. 苦しい時に助けてくれた相手に、時間を置いて再会し、お礼を述べる人。話し手が胸に手を置いて表情を見せ、相手の姿も同じ高さに描く。下端に白い短い帯。 気持ちの奥深くから出るお礼。底に沈む物や心臓の解剖図を描かない。
+5. 昔の物語の挿絵風に、左の話し手の正面に右の聞き手が立ち、左の人の開いた手のひらが聞き手側の空間を示す。右の人物の手前に何も置かない。下端に白無地の帯。 聞き手本人を名指しするより、その人のいる側・方角が主題。左右の位置と手の向きが一致する。
+6. 同じ庭の二場面。左で花の種をまいた出来事をまず描き、右でその後に育った苗を同じ人が見守る。二場面を区切り、左の出来事に後から印を置ける余白。 話に出た出来事が時の起点となる。苗や種を単に指す「それ」と区別する。
+7. 発表前に書きとめた大切な思いを表す数枚の小さなメモを、子どもが最後の一枚まで机から集め、一つの手紙として封筒に入れる。封筒の下に白い帯。 気持ちを一部だけでなく余さず伝える例。背丈や布の長さを描かない。
+8. 模型が予定どおりに届かなかった理由について、子ども会の人が話し合う。中心の人が議論の途中で、最初に使うはずだった空の箱へ目を向け、計画の根本に話を戻す。白無地の吹き出しを中心の人に一つ。 概算・要約ではなく、議論の初めの事情を改めて取り上げる。
+9. 工作教室で大人が定規を逆に持って線を引き直しており、子どもも間違いに気づく。子どもは失礼でない表情で、右上に短い無地の吹き出し。 普段は間違えないと思われる大人も間違える例。反抗や人を笑う様子にしない。
+10. 町の発表会の様子を紹介する場面。舞台の演者、席で聞く人、進行役を、入口から同時に見通せる構図にする。下端に事後報告の見出し用白帯。 その会場で実際にどんなことが起きているかが画面で伝わる。柄・文様や推測の表情を主題にしない。
+11. 律令時代の図書寮の仕事を説明する架空再現。畳の近代的な書斎ではなく、簡素な板床の役所の一室で、官人二人が巻物を保管棚へ収め、もう一人が筆と墨で巻物の内容を写す。欄外に白い札。 書物を管理・書写する古い国の役所の具体例。寝室、現代の学生寮、特定の現存建物を描かない。
+12. 学習用の架空パソコンを正面から見る。大きく自然な画面の上半分を淡い無地の入力欄、下半分を独立した淡い無地の実行結果欄として確保。子どもの手はキーボードの端に小さく。 プログラムを書き、下に結果が出る構成。宝石、企業ロゴ、実在のアプリ画面を使わない。
+13. 地域の作品展。展示した作者本人は画面外で、会場の異なる場所にいる二組の来場者が、同じ作者名欄のある案内カードを見て、もう知っていることが分かる反応をする。短い白帯。 作った人の名が地域の複数の人に知られている例。道路、人通り、商品の品質や信用を主題にしない。
+14. 前を歩く二人が、雨雲を見て、先の道がぬれている場合と乾いたままの場合を、左右の小さな想像の絵で思い浮かべる。右下に無地の帯。 実際に起きたという報告ではなく、起こる可能性を考えている。
+15. 架空の物語の中で、人に知られずひっそり続けられた読書の集まり。手前左に活動が告知されていない架空の公共掲示板、右に少人数の読書会の場面。安全で平和な活動のみ。 実際の場所の地下階ではなく、世間の目に触れず続く活動を示す。隠し方・抜け道や暴力は描かない。
+16. 仏教説話の学習用イラスト。浅い庵で座って修行する成人と、その集中を乱そうとする小さな黒い雲状の架空の存在。雲は吹き出しの中など象徴であり、攻撃・恐怖描写をしない。 一般的な障害物ではなく仏教説話の修行を妨げる存在という文脈。実在の宗派・表象を断定しない。",data/batches/fixed-20270101-api-223/crop-evidence.json,AI生成イラスト
