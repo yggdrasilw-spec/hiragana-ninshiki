@@ -1,0 +1,524 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+129351,にどめ,二度目,同じことをくり返すとき、最初の次にあたる回。,label-recovery-242-word-129351.png,同じ子どもが同じ的に輪投げを続ける二場面。最初の輪は的の根元の外にあり、次の場面でも最初の輪が同位置に残る。子どもが次の色の輪をもう一度投げる瞬間。 既存挿絵の表示補足：1回目／2回目,sheets/fixed-20270101-api-242-annotation-derivative.png,2,2027-01-01,既存の原本から作成した文字注釈つき派生シート。同じ子どもが同じ的に輪投げを続ける二場面。最初の輪は的の根元の外にあり、次の場面でも最初の輪が同位置に残る。子どもが次の色の輪をもう一度投げる瞬間。,data/batches/fixed-20270101-api-242/crop-evidence.json,AI生成イラスト
+129366,しゅうしょく,就職,仕事に就いて、働き始めること。,label-recovery-242-word-129366.png,架空の工房。採用された新人が一人、職場で初めて作業用のエプロンと名札を受け取り、先輩と作業場に向かう。受験や買い物の場面にしない。 既存挿絵の表示補足：初出勤,sheets/fixed-20270101-api-242-annotation-derivative.png,8,2027-01-01,既存の原本から作成した文字注釈つき派生シート。架空の工房。採用された新人が一人、職場で初めて作業用のエプロンと名札を受け取り、先輩と作業場に向かう。受験や買い物の場面にしない。,data/batches/fixed-20270101-api-242/crop-evidence.json,AI生成イラスト
+129367,かんちょう,干潮,潮が引いて、海面の高さがいちばん低くなるとき。,label-recovery-242-word-129367.png,同じ小さな架空の浜を左右で比較。岩と同じ杭を両方に置き、片方では水が杭の上まで来る。もう片方は水が最も低くなり、杭の根元と広い干潟が地続きで現れる。矢印で移動中を示さない。 既存挿絵の表示補足：干潮,sheets/fixed-20270101-api-242-annotation-derivative.png,9,2027-01-01,既存の原本から作成した文字注釈つき派生シート。同じ小さな架空の浜を左右で比較。岩と同じ杭を両方に置き、片方では水が杭の上まで来る。もう片方は水が最も低くなり、杭の根元と広い干潟が地続きで現れる。矢印で移動中を示さない。,data/batches/fixed-20270101-api-242/crop-evidence.json,AI生成イラスト
+129346,うんかい,雲海,高い所から見たとき、下の雲が海のように広がって見えること。,next2048-late242-word-129346.png,山上の展望地点から見下ろす。足元の岩と高い山頂一つ、眼下には遠くまで連続した白い雲の面。遠い峰が雲から頭を出す。水面、波しぶき、船はなし。,sheets/fixed-20270101-api-242.png,1,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 山上の展望地点から見下ろす。足元の岩と高い山頂一つ、眼下には遠くまで連続した白い雲の面。遠い峰が雲から頭を出す。水面、波しぶき、船はなし。 雲の面を見下ろしている高さと海のような広がりが両方見える。
+2. 同じ子どもが同じ的に輪投げを続ける二場面。最初の輪は的の根元の外にあり、次の場面でも最初の輪が同位置に残る。子どもが次の色の輪をもう一度投げる瞬間。 先に一度実施済みで、同じことを次に試すのが見える。
+3. 正面から見た三段だけの階段状の見本台。下段から上段まで高さの違いを見せ、中央の二段目にだけ橙色の球を載せ、上下の段を淡色にする。 下から数えて真ん中の二段目が強調され、単なる二階の建物に見えない。
+4. 直射日光のないテーブルで上から。ふたを開けた断熱バッグの中に、冷却用の袋を横にして水筒を入れ、周囲に厚い断熱の縁が見える。氷点下の霜や逆に暖房は描かない。 冷たいものを時間がたっても冷たいまま保つために包んでいると分かる。
+5. 同じ色・同じ素材の布の切り口二つを横から接写。薄い布を一枚、厚い布を一枚、端の厚みが明確に違う。折り曲げや重ねだけで厚さを作らない。 二つの布の材質を揃え、断面を見て厚手を特定できる。
+6. 体育館で同じ合図とともに二人が二つのボールを別方向へ同時に放す一瞬。二つのボールが同じ高さで手から離れる。背景に一つの時計の形を置く。 順番に動く二場面でなく、二人の動作が一枚の同じ瞬間にある。
+7. 無名の小さな公共施設を斜め前から、壁の二面、屋根、窓、入口まで外から一度に見せる。家具や断面は描かず、建物の輪郭が主役。 外側から捉えた建物の全体形状が分かる。
+8. 架空の工房。採用された新人が一人、職場で初めて作業用のエプロンと名札を受け取り、先輩と作業場に向かう。受験や買い物の場面にしない。 職場の仲間として働き始める場面。
+9. 同じ小さな架空の浜を左右で比較。岩と同じ杭を両方に置き、片方では水が杭の上まで来る。もう片方は水が最も低くなり、杭の根元と広い干潟が地続きで現れる。矢印で移動中を示さない。 同じ場所で最も低い潮位に注目でき、単なる浜辺や引き潮という途中経過に見えない。
+10. 架空の放送局のスタジオと送出室を隣接させ、ガラス窓越しの司会者とカメラ、外へ番組を送り出す様子を一つの送信マークで見せる。局名、企業ロゴ、実在番組なし。 番組を作って送る施設で、家庭のテレビ受像機だけではないと見分けられる。
+11. 庭先で止まっている無銘の車の外面を、大人がスポンジで洗っている。白い泡の部分と洗い済みの部分が車体上に見える。車内掃除と雨は描かない。 車の外を水とスポンジで洗う動作がはっきりする。
+12. 子ども一人が、倒れていない軽い紙箱を自分の両手で持ち上げて台に置く。近くの大人は一歩離れて腕を下ろし、手を貸さず静かに見守る。危険な重さに見せない。 作業は本人の力だけで完了し、助ける手が見えない。
+13. 架空の公園の同じ曲がり道を二通りに並べる。左は木々や地面もある風景、右は入口・分かれ道・目印の大木だけを残した簡単な見取り図。左右の分岐の数と方向を揃える。 もとの風景と道の対応があり、大事な点だけ残した図と分かる。
+14. 肉球が見えるようにこちらへ向けた猫の足を大きく一つ。足裏の中心の大きな柔らかそうなふくらみと指の小さなふくらみを見せる。爪や他の足は主役にしない。 猫の足の裏の柔らかい部分であることが分かる。
+15. 学校の椅子のそばで一人の子どもが座った状態から立った状態への二場面。同じ椅子、同じ床線、同じ子どもを見せ、右で両足を床につけ立つ。 椅子から立ち上がることが明確で、歩き出す姿とは区別できる。
+16. 架空のバスの乗車口。乗客が運転席の横の運賃箱に硬貨を入れ、バスの車内へ乗る。硬貨は無銘の丸い記号で通貨図柄を複製しない。 バスに乗るときに払うお金と分かり、買い物や寄付の箱には見えない。",data/batches/fixed-20270101-api-242/crop-evidence.json,AI生成イラスト
+129352,にだんめ,二段目,上や下など、決めたほうから数えて二番目の段。,next2048-late242-word-129352.png,正面から見た三段だけの階段状の見本台。下段から上段まで高さの違いを見せ、中央の二段目にだけ橙色の球を載せ、上下の段を淡色にする。,sheets/fixed-20270101-api-242.png,3,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 山上の展望地点から見下ろす。足元の岩と高い山頂一つ、眼下には遠くまで連続した白い雲の面。遠い峰が雲から頭を出す。水面、波しぶき、船はなし。 雲の面を見下ろしている高さと海のような広がりが両方見える。
+2. 同じ子どもが同じ的に輪投げを続ける二場面。最初の輪は的の根元の外にあり、次の場面でも最初の輪が同位置に残る。子どもが次の色の輪をもう一度投げる瞬間。 先に一度実施済みで、同じことを次に試すのが見える。
+3. 正面から見た三段だけの階段状の見本台。下段から上段まで高さの違いを見せ、中央の二段目にだけ橙色の球を載せ、上下の段を淡色にする。 下から数えて真ん中の二段目が強調され、単なる二階の建物に見えない。
+4. 直射日光のないテーブルで上から。ふたを開けた断熱バッグの中に、冷却用の袋を横にして水筒を入れ、周囲に厚い断熱の縁が見える。氷点下の霜や逆に暖房は描かない。 冷たいものを時間がたっても冷たいまま保つために包んでいると分かる。
+5. 同じ色・同じ素材の布の切り口二つを横から接写。薄い布を一枚、厚い布を一枚、端の厚みが明確に違う。折り曲げや重ねだけで厚さを作らない。 二つの布の材質を揃え、断面を見て厚手を特定できる。
+6. 体育館で同じ合図とともに二人が二つのボールを別方向へ同時に放す一瞬。二つのボールが同じ高さで手から離れる。背景に一つの時計の形を置く。 順番に動く二場面でなく、二人の動作が一枚の同じ瞬間にある。
+7. 無名の小さな公共施設を斜め前から、壁の二面、屋根、窓、入口まで外から一度に見せる。家具や断面は描かず、建物の輪郭が主役。 外側から捉えた建物の全体形状が分かる。
+8. 架空の工房。採用された新人が一人、職場で初めて作業用のエプロンと名札を受け取り、先輩と作業場に向かう。受験や買い物の場面にしない。 職場の仲間として働き始める場面。
+9. 同じ小さな架空の浜を左右で比較。岩と同じ杭を両方に置き、片方では水が杭の上まで来る。もう片方は水が最も低くなり、杭の根元と広い干潟が地続きで現れる。矢印で移動中を示さない。 同じ場所で最も低い潮位に注目でき、単なる浜辺や引き潮という途中経過に見えない。
+10. 架空の放送局のスタジオと送出室を隣接させ、ガラス窓越しの司会者とカメラ、外へ番組を送り出す様子を一つの送信マークで見せる。局名、企業ロゴ、実在番組なし。 番組を作って送る施設で、家庭のテレビ受像機だけではないと見分けられる。
+11. 庭先で止まっている無銘の車の外面を、大人がスポンジで洗っている。白い泡の部分と洗い済みの部分が車体上に見える。車内掃除と雨は描かない。 車の外を水とスポンジで洗う動作がはっきりする。
+12. 子ども一人が、倒れていない軽い紙箱を自分の両手で持ち上げて台に置く。近くの大人は一歩離れて腕を下ろし、手を貸さず静かに見守る。危険な重さに見せない。 作業は本人の力だけで完了し、助ける手が見えない。
+13. 架空の公園の同じ曲がり道を二通りに並べる。左は木々や地面もある風景、右は入口・分かれ道・目印の大木だけを残した簡単な見取り図。左右の分岐の数と方向を揃える。 もとの風景と道の対応があり、大事な点だけ残した図と分かる。
+14. 肉球が見えるようにこちらへ向けた猫の足を大きく一つ。足裏の中心の大きな柔らかそうなふくらみと指の小さなふくらみを見せる。爪や他の足は主役にしない。 猫の足の裏の柔らかい部分であることが分かる。
+15. 学校の椅子のそばで一人の子どもが座った状態から立った状態への二場面。同じ椅子、同じ床線、同じ子どもを見せ、右で両足を床につけ立つ。 椅子から立ち上がることが明確で、歩き出す姿とは区別できる。
+16. 架空のバスの乗車口。乗客が運転席の横の運賃箱に硬貨を入れ、バスの車内へ乗る。硬貨は無銘の丸い記号で通貨図柄を複製しない。 バスに乗るときに払うお金と分かり、買い物や寄付の箱には見えない。",data/batches/fixed-20270101-api-242/crop-evidence.json,AI生成イラスト
+129357,ほれい,保冷,冷えたものの温度が上がらないようにすること。,next2048-late242-word-129357.png,直射日光のないテーブルで上から。ふたを開けた断熱バッグの中に、冷却用の袋を横にして水筒を入れ、周囲に厚い断熱の縁が見える。氷点下の霜や逆に暖房は描かない。,sheets/fixed-20270101-api-242.png,4,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 山上の展望地点から見下ろす。足元の岩と高い山頂一つ、眼下には遠くまで連続した白い雲の面。遠い峰が雲から頭を出す。水面、波しぶき、船はなし。 雲の面を見下ろしている高さと海のような広がりが両方見える。
+2. 同じ子どもが同じ的に輪投げを続ける二場面。最初の輪は的の根元の外にあり、次の場面でも最初の輪が同位置に残る。子どもが次の色の輪をもう一度投げる瞬間。 先に一度実施済みで、同じことを次に試すのが見える。
+3. 正面から見た三段だけの階段状の見本台。下段から上段まで高さの違いを見せ、中央の二段目にだけ橙色の球を載せ、上下の段を淡色にする。 下から数えて真ん中の二段目が強調され、単なる二階の建物に見えない。
+4. 直射日光のないテーブルで上から。ふたを開けた断熱バッグの中に、冷却用の袋を横にして水筒を入れ、周囲に厚い断熱の縁が見える。氷点下の霜や逆に暖房は描かない。 冷たいものを時間がたっても冷たいまま保つために包んでいると分かる。
+5. 同じ色・同じ素材の布の切り口二つを横から接写。薄い布を一枚、厚い布を一枚、端の厚みが明確に違う。折り曲げや重ねだけで厚さを作らない。 二つの布の材質を揃え、断面を見て厚手を特定できる。
+6. 体育館で同じ合図とともに二人が二つのボールを別方向へ同時に放す一瞬。二つのボールが同じ高さで手から離れる。背景に一つの時計の形を置く。 順番に動く二場面でなく、二人の動作が一枚の同じ瞬間にある。
+7. 無名の小さな公共施設を斜め前から、壁の二面、屋根、窓、入口まで外から一度に見せる。家具や断面は描かず、建物の輪郭が主役。 外側から捉えた建物の全体形状が分かる。
+8. 架空の工房。採用された新人が一人、職場で初めて作業用のエプロンと名札を受け取り、先輩と作業場に向かう。受験や買い物の場面にしない。 職場の仲間として働き始める場面。
+9. 同じ小さな架空の浜を左右で比較。岩と同じ杭を両方に置き、片方では水が杭の上まで来る。もう片方は水が最も低くなり、杭の根元と広い干潟が地続きで現れる。矢印で移動中を示さない。 同じ場所で最も低い潮位に注目でき、単なる浜辺や引き潮という途中経過に見えない。
+10. 架空の放送局のスタジオと送出室を隣接させ、ガラス窓越しの司会者とカメラ、外へ番組を送り出す様子を一つの送信マークで見せる。局名、企業ロゴ、実在番組なし。 番組を作って送る施設で、家庭のテレビ受像機だけではないと見分けられる。
+11. 庭先で止まっている無銘の車の外面を、大人がスポンジで洗っている。白い泡の部分と洗い済みの部分が車体上に見える。車内掃除と雨は描かない。 車の外を水とスポンジで洗う動作がはっきりする。
+12. 子ども一人が、倒れていない軽い紙箱を自分の両手で持ち上げて台に置く。近くの大人は一歩離れて腕を下ろし、手を貸さず静かに見守る。危険な重さに見せない。 作業は本人の力だけで完了し、助ける手が見えない。
+13. 架空の公園の同じ曲がり道を二通りに並べる。左は木々や地面もある風景、右は入口・分かれ道・目印の大木だけを残した簡単な見取り図。左右の分岐の数と方向を揃える。 もとの風景と道の対応があり、大事な点だけ残した図と分かる。
+14. 肉球が見えるようにこちらへ向けた猫の足を大きく一つ。足裏の中心の大きな柔らかそうなふくらみと指の小さなふくらみを見せる。爪や他の足は主役にしない。 猫の足の裏の柔らかい部分であることが分かる。
+15. 学校の椅子のそばで一人の子どもが座った状態から立った状態への二場面。同じ椅子、同じ床線、同じ子どもを見せ、右で両足を床につけ立つ。 椅子から立ち上がることが明確で、歩き出す姿とは区別できる。
+16. 架空のバスの乗車口。乗客が運転席の横の運賃箱に硬貨を入れ、バスの車内へ乗る。硬貨は無銘の丸い記号で通貨図柄を複製しない。 バスに乗るときに払うお金と分かり、買い物や寄付の箱には見えない。",data/batches/fixed-20270101-api-242/crop-evidence.json,AI生成イラスト
+129360,あつで,厚手,布や紙などが、同じ種類のほかのものより厚いこと。,next2048-late242-word-129360.png,同じ色・同じ素材の布の切り口二つを横から接写。薄い布を一枚、厚い布を一枚、端の厚みが明確に違う。折り曲げや重ねだけで厚さを作らない。,sheets/fixed-20270101-api-242.png,5,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 山上の展望地点から見下ろす。足元の岩と高い山頂一つ、眼下には遠くまで連続した白い雲の面。遠い峰が雲から頭を出す。水面、波しぶき、船はなし。 雲の面を見下ろしている高さと海のような広がりが両方見える。
+2. 同じ子どもが同じ的に輪投げを続ける二場面。最初の輪は的の根元の外にあり、次の場面でも最初の輪が同位置に残る。子どもが次の色の輪をもう一度投げる瞬間。 先に一度実施済みで、同じことを次に試すのが見える。
+3. 正面から見た三段だけの階段状の見本台。下段から上段まで高さの違いを見せ、中央の二段目にだけ橙色の球を載せ、上下の段を淡色にする。 下から数えて真ん中の二段目が強調され、単なる二階の建物に見えない。
+4. 直射日光のないテーブルで上から。ふたを開けた断熱バッグの中に、冷却用の袋を横にして水筒を入れ、周囲に厚い断熱の縁が見える。氷点下の霜や逆に暖房は描かない。 冷たいものを時間がたっても冷たいまま保つために包んでいると分かる。
+5. 同じ色・同じ素材の布の切り口二つを横から接写。薄い布を一枚、厚い布を一枚、端の厚みが明確に違う。折り曲げや重ねだけで厚さを作らない。 二つの布の材質を揃え、断面を見て厚手を特定できる。
+6. 体育館で同じ合図とともに二人が二つのボールを別方向へ同時に放す一瞬。二つのボールが同じ高さで手から離れる。背景に一つの時計の形を置く。 順番に動く二場面でなく、二人の動作が一枚の同じ瞬間にある。
+7. 無名の小さな公共施設を斜め前から、壁の二面、屋根、窓、入口まで外から一度に見せる。家具や断面は描かず、建物の輪郭が主役。 外側から捉えた建物の全体形状が分かる。
+8. 架空の工房。採用された新人が一人、職場で初めて作業用のエプロンと名札を受け取り、先輩と作業場に向かう。受験や買い物の場面にしない。 職場の仲間として働き始める場面。
+9. 同じ小さな架空の浜を左右で比較。岩と同じ杭を両方に置き、片方では水が杭の上まで来る。もう片方は水が最も低くなり、杭の根元と広い干潟が地続きで現れる。矢印で移動中を示さない。 同じ場所で最も低い潮位に注目でき、単なる浜辺や引き潮という途中経過に見えない。
+10. 架空の放送局のスタジオと送出室を隣接させ、ガラス窓越しの司会者とカメラ、外へ番組を送り出す様子を一つの送信マークで見せる。局名、企業ロゴ、実在番組なし。 番組を作って送る施設で、家庭のテレビ受像機だけではないと見分けられる。
+11. 庭先で止まっている無銘の車の外面を、大人がスポンジで洗っている。白い泡の部分と洗い済みの部分が車体上に見える。車内掃除と雨は描かない。 車の外を水とスポンジで洗う動作がはっきりする。
+12. 子ども一人が、倒れていない軽い紙箱を自分の両手で持ち上げて台に置く。近くの大人は一歩離れて腕を下ろし、手を貸さず静かに見守る。危険な重さに見せない。 作業は本人の力だけで完了し、助ける手が見えない。
+13. 架空の公園の同じ曲がり道を二通りに並べる。左は木々や地面もある風景、右は入口・分かれ道・目印の大木だけを残した簡単な見取り図。左右の分岐の数と方向を揃える。 もとの風景と道の対応があり、大事な点だけ残した図と分かる。
+14. 肉球が見えるようにこちらへ向けた猫の足を大きく一つ。足裏の中心の大きな柔らかそうなふくらみと指の小さなふくらみを見せる。爪や他の足は主役にしない。 猫の足の裏の柔らかい部分であることが分かる。
+15. 学校の椅子のそばで一人の子どもが座った状態から立った状態への二場面。同じ椅子、同じ床線、同じ子どもを見せ、右で両足を床につけ立つ。 椅子から立ち上がることが明確で、歩き出す姿とは区別できる。
+16. 架空のバスの乗車口。乗客が運転席の横の運賃箱に硬貨を入れ、バスの車内へ乗る。硬貨は無銘の丸い記号で通貨図柄を複製しない。 バスに乗るときに払うお金と分かり、買い物や寄付の箱には見えない。",data/batches/fixed-20270101-api-242/crop-evidence.json,AI生成イラスト
+129361,どうじ,同時,二つ以上のことが、同じ時に起こること。,next2048-late242-word-129361.png,体育館で同じ合図とともに二人が二つのボールを別方向へ同時に放す一瞬。二つのボールが同じ高さで手から離れる。背景に一つの時計の形を置く。,sheets/fixed-20270101-api-242.png,6,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 山上の展望地点から見下ろす。足元の岩と高い山頂一つ、眼下には遠くまで連続した白い雲の面。遠い峰が雲から頭を出す。水面、波しぶき、船はなし。 雲の面を見下ろしている高さと海のような広がりが両方見える。
+2. 同じ子どもが同じ的に輪投げを続ける二場面。最初の輪は的の根元の外にあり、次の場面でも最初の輪が同位置に残る。子どもが次の色の輪をもう一度投げる瞬間。 先に一度実施済みで、同じことを次に試すのが見える。
+3. 正面から見た三段だけの階段状の見本台。下段から上段まで高さの違いを見せ、中央の二段目にだけ橙色の球を載せ、上下の段を淡色にする。 下から数えて真ん中の二段目が強調され、単なる二階の建物に見えない。
+4. 直射日光のないテーブルで上から。ふたを開けた断熱バッグの中に、冷却用の袋を横にして水筒を入れ、周囲に厚い断熱の縁が見える。氷点下の霜や逆に暖房は描かない。 冷たいものを時間がたっても冷たいまま保つために包んでいると分かる。
+5. 同じ色・同じ素材の布の切り口二つを横から接写。薄い布を一枚、厚い布を一枚、端の厚みが明確に違う。折り曲げや重ねだけで厚さを作らない。 二つの布の材質を揃え、断面を見て厚手を特定できる。
+6. 体育館で同じ合図とともに二人が二つのボールを別方向へ同時に放す一瞬。二つのボールが同じ高さで手から離れる。背景に一つの時計の形を置く。 順番に動く二場面でなく、二人の動作が一枚の同じ瞬間にある。
+7. 無名の小さな公共施設を斜め前から、壁の二面、屋根、窓、入口まで外から一度に見せる。家具や断面は描かず、建物の輪郭が主役。 外側から捉えた建物の全体形状が分かる。
+8. 架空の工房。採用された新人が一人、職場で初めて作業用のエプロンと名札を受け取り、先輩と作業場に向かう。受験や買い物の場面にしない。 職場の仲間として働き始める場面。
+9. 同じ小さな架空の浜を左右で比較。岩と同じ杭を両方に置き、片方では水が杭の上まで来る。もう片方は水が最も低くなり、杭の根元と広い干潟が地続きで現れる。矢印で移動中を示さない。 同じ場所で最も低い潮位に注目でき、単なる浜辺や引き潮という途中経過に見えない。
+10. 架空の放送局のスタジオと送出室を隣接させ、ガラス窓越しの司会者とカメラ、外へ番組を送り出す様子を一つの送信マークで見せる。局名、企業ロゴ、実在番組なし。 番組を作って送る施設で、家庭のテレビ受像機だけではないと見分けられる。
+11. 庭先で止まっている無銘の車の外面を、大人がスポンジで洗っている。白い泡の部分と洗い済みの部分が車体上に見える。車内掃除と雨は描かない。 車の外を水とスポンジで洗う動作がはっきりする。
+12. 子ども一人が、倒れていない軽い紙箱を自分の両手で持ち上げて台に置く。近くの大人は一歩離れて腕を下ろし、手を貸さず静かに見守る。危険な重さに見せない。 作業は本人の力だけで完了し、助ける手が見えない。
+13. 架空の公園の同じ曲がり道を二通りに並べる。左は木々や地面もある風景、右は入口・分かれ道・目印の大木だけを残した簡単な見取り図。左右の分岐の数と方向を揃える。 もとの風景と道の対応があり、大事な点だけ残した図と分かる。
+14. 肉球が見えるようにこちらへ向けた猫の足を大きく一つ。足裏の中心の大きな柔らかそうなふくらみと指の小さなふくらみを見せる。爪や他の足は主役にしない。 猫の足の裏の柔らかい部分であることが分かる。
+15. 学校の椅子のそばで一人の子どもが座った状態から立った状態への二場面。同じ椅子、同じ床線、同じ子どもを見せ、右で両足を床につけ立つ。 椅子から立ち上がることが明確で、歩き出す姿とは区別できる。
+16. 架空のバスの乗車口。乗客が運転席の横の運賃箱に硬貨を入れ、バスの車内へ乗る。硬貨は無銘の丸い記号で通貨図柄を複製しない。 バスに乗るときに払うお金と分かり、買い物や寄付の箱には見えない。",data/batches/fixed-20270101-api-242/crop-evidence.json,AI生成イラスト
+129363,がいかん,外観,建物や品物などを外から見たときの形やようす。,next2048-late242-word-129363.png,無名の小さな公共施設を斜め前から、壁の二面、屋根、窓、入口まで外から一度に見せる。家具や断面は描かず、建物の輪郭が主役。,sheets/fixed-20270101-api-242.png,7,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 山上の展望地点から見下ろす。足元の岩と高い山頂一つ、眼下には遠くまで連続した白い雲の面。遠い峰が雲から頭を出す。水面、波しぶき、船はなし。 雲の面を見下ろしている高さと海のような広がりが両方見える。
+2. 同じ子どもが同じ的に輪投げを続ける二場面。最初の輪は的の根元の外にあり、次の場面でも最初の輪が同位置に残る。子どもが次の色の輪をもう一度投げる瞬間。 先に一度実施済みで、同じことを次に試すのが見える。
+3. 正面から見た三段だけの階段状の見本台。下段から上段まで高さの違いを見せ、中央の二段目にだけ橙色の球を載せ、上下の段を淡色にする。 下から数えて真ん中の二段目が強調され、単なる二階の建物に見えない。
+4. 直射日光のないテーブルで上から。ふたを開けた断熱バッグの中に、冷却用の袋を横にして水筒を入れ、周囲に厚い断熱の縁が見える。氷点下の霜や逆に暖房は描かない。 冷たいものを時間がたっても冷たいまま保つために包んでいると分かる。
+5. 同じ色・同じ素材の布の切り口二つを横から接写。薄い布を一枚、厚い布を一枚、端の厚みが明確に違う。折り曲げや重ねだけで厚さを作らない。 二つの布の材質を揃え、断面を見て厚手を特定できる。
+6. 体育館で同じ合図とともに二人が二つのボールを別方向へ同時に放す一瞬。二つのボールが同じ高さで手から離れる。背景に一つの時計の形を置く。 順番に動く二場面でなく、二人の動作が一枚の同じ瞬間にある。
+7. 無名の小さな公共施設を斜め前から、壁の二面、屋根、窓、入口まで外から一度に見せる。家具や断面は描かず、建物の輪郭が主役。 外側から捉えた建物の全体形状が分かる。
+8. 架空の工房。採用された新人が一人、職場で初めて作業用のエプロンと名札を受け取り、先輩と作業場に向かう。受験や買い物の場面にしない。 職場の仲間として働き始める場面。
+9. 同じ小さな架空の浜を左右で比較。岩と同じ杭を両方に置き、片方では水が杭の上まで来る。もう片方は水が最も低くなり、杭の根元と広い干潟が地続きで現れる。矢印で移動中を示さない。 同じ場所で最も低い潮位に注目でき、単なる浜辺や引き潮という途中経過に見えない。
+10. 架空の放送局のスタジオと送出室を隣接させ、ガラス窓越しの司会者とカメラ、外へ番組を送り出す様子を一つの送信マークで見せる。局名、企業ロゴ、実在番組なし。 番組を作って送る施設で、家庭のテレビ受像機だけではないと見分けられる。
+11. 庭先で止まっている無銘の車の外面を、大人がスポンジで洗っている。白い泡の部分と洗い済みの部分が車体上に見える。車内掃除と雨は描かない。 車の外を水とスポンジで洗う動作がはっきりする。
+12. 子ども一人が、倒れていない軽い紙箱を自分の両手で持ち上げて台に置く。近くの大人は一歩離れて腕を下ろし、手を貸さず静かに見守る。危険な重さに見せない。 作業は本人の力だけで完了し、助ける手が見えない。
+13. 架空の公園の同じ曲がり道を二通りに並べる。左は木々や地面もある風景、右は入口・分かれ道・目印の大木だけを残した簡単な見取り図。左右の分岐の数と方向を揃える。 もとの風景と道の対応があり、大事な点だけ残した図と分かる。
+14. 肉球が見えるようにこちらへ向けた猫の足を大きく一つ。足裏の中心の大きな柔らかそうなふくらみと指の小さなふくらみを見せる。爪や他の足は主役にしない。 猫の足の裏の柔らかい部分であることが分かる。
+15. 学校の椅子のそばで一人の子どもが座った状態から立った状態への二場面。同じ椅子、同じ床線、同じ子どもを見せ、右で両足を床につけ立つ。 椅子から立ち上がることが明確で、歩き出す姿とは区別できる。
+16. 架空のバスの乗車口。乗客が運転席の横の運賃箱に硬貨を入れ、バスの車内へ乗る。硬貨は無銘の丸い記号で通貨図柄を複製しない。 バスに乗るときに払うお金と分かり、買い物や寄付の箱には見えない。",data/batches/fixed-20270101-api-242/crop-evidence.json,AI生成イラスト
+129369,ほうそうきょく,放送局,テレビやラジオの番組を送り出す組織や施設。,next2048-late242-word-129369.png,架空の放送局のスタジオと送出室を隣接させ、ガラス窓越しの司会者とカメラ、外へ番組を送り出す様子を一つの送信マークで見せる。局名、企業ロゴ、実在番組なし。,sheets/fixed-20270101-api-242.png,10,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 山上の展望地点から見下ろす。足元の岩と高い山頂一つ、眼下には遠くまで連続した白い雲の面。遠い峰が雲から頭を出す。水面、波しぶき、船はなし。 雲の面を見下ろしている高さと海のような広がりが両方見える。
+2. 同じ子どもが同じ的に輪投げを続ける二場面。最初の輪は的の根元の外にあり、次の場面でも最初の輪が同位置に残る。子どもが次の色の輪をもう一度投げる瞬間。 先に一度実施済みで、同じことを次に試すのが見える。
+3. 正面から見た三段だけの階段状の見本台。下段から上段まで高さの違いを見せ、中央の二段目にだけ橙色の球を載せ、上下の段を淡色にする。 下から数えて真ん中の二段目が強調され、単なる二階の建物に見えない。
+4. 直射日光のないテーブルで上から。ふたを開けた断熱バッグの中に、冷却用の袋を横にして水筒を入れ、周囲に厚い断熱の縁が見える。氷点下の霜や逆に暖房は描かない。 冷たいものを時間がたっても冷たいまま保つために包んでいると分かる。
+5. 同じ色・同じ素材の布の切り口二つを横から接写。薄い布を一枚、厚い布を一枚、端の厚みが明確に違う。折り曲げや重ねだけで厚さを作らない。 二つの布の材質を揃え、断面を見て厚手を特定できる。
+6. 体育館で同じ合図とともに二人が二つのボールを別方向へ同時に放す一瞬。二つのボールが同じ高さで手から離れる。背景に一つの時計の形を置く。 順番に動く二場面でなく、二人の動作が一枚の同じ瞬間にある。
+7. 無名の小さな公共施設を斜め前から、壁の二面、屋根、窓、入口まで外から一度に見せる。家具や断面は描かず、建物の輪郭が主役。 外側から捉えた建物の全体形状が分かる。
+8. 架空の工房。採用された新人が一人、職場で初めて作業用のエプロンと名札を受け取り、先輩と作業場に向かう。受験や買い物の場面にしない。 職場の仲間として働き始める場面。
+9. 同じ小さな架空の浜を左右で比較。岩と同じ杭を両方に置き、片方では水が杭の上まで来る。もう片方は水が最も低くなり、杭の根元と広い干潟が地続きで現れる。矢印で移動中を示さない。 同じ場所で最も低い潮位に注目でき、単なる浜辺や引き潮という途中経過に見えない。
+10. 架空の放送局のスタジオと送出室を隣接させ、ガラス窓越しの司会者とカメラ、外へ番組を送り出す様子を一つの送信マークで見せる。局名、企業ロゴ、実在番組なし。 番組を作って送る施設で、家庭のテレビ受像機だけではないと見分けられる。
+11. 庭先で止まっている無銘の車の外面を、大人がスポンジで洗っている。白い泡の部分と洗い済みの部分が車体上に見える。車内掃除と雨は描かない。 車の外を水とスポンジで洗う動作がはっきりする。
+12. 子ども一人が、倒れていない軽い紙箱を自分の両手で持ち上げて台に置く。近くの大人は一歩離れて腕を下ろし、手を貸さず静かに見守る。危険な重さに見せない。 作業は本人の力だけで完了し、助ける手が見えない。
+13. 架空の公園の同じ曲がり道を二通りに並べる。左は木々や地面もある風景、右は入口・分かれ道・目印の大木だけを残した簡単な見取り図。左右の分岐の数と方向を揃える。 もとの風景と道の対応があり、大事な点だけ残した図と分かる。
+14. 肉球が見えるようにこちらへ向けた猫の足を大きく一つ。足裏の中心の大きな柔らかそうなふくらみと指の小さなふくらみを見せる。爪や他の足は主役にしない。 猫の足の裏の柔らかい部分であることが分かる。
+15. 学校の椅子のそばで一人の子どもが座った状態から立った状態への二場面。同じ椅子、同じ床線、同じ子どもを見せ、右で両足を床につけ立つ。 椅子から立ち上がることが明確で、歩き出す姿とは区別できる。
+16. 架空のバスの乗車口。乗客が運転席の横の運賃箱に硬貨を入れ、バスの車内へ乗る。硬貨は無銘の丸い記号で通貨図柄を複製しない。 バスに乗るときに払うお金と分かり、買い物や寄付の箱には見えない。",data/batches/fixed-20270101-api-242/crop-evidence.json,AI生成イラスト
+129373,せんしゃ,洗車,車の外側を洗って、どろやほこりを落とすこと。,next2048-late242-word-129373.png,庭先で止まっている無銘の車の外面を、大人がスポンジで洗っている。白い泡の部分と洗い済みの部分が車体上に見える。車内掃除と雨は描かない。,sheets/fixed-20270101-api-242.png,11,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 山上の展望地点から見下ろす。足元の岩と高い山頂一つ、眼下には遠くまで連続した白い雲の面。遠い峰が雲から頭を出す。水面、波しぶき、船はなし。 雲の面を見下ろしている高さと海のような広がりが両方見える。
+2. 同じ子どもが同じ的に輪投げを続ける二場面。最初の輪は的の根元の外にあり、次の場面でも最初の輪が同位置に残る。子どもが次の色の輪をもう一度投げる瞬間。 先に一度実施済みで、同じことを次に試すのが見える。
+3. 正面から見た三段だけの階段状の見本台。下段から上段まで高さの違いを見せ、中央の二段目にだけ橙色の球を載せ、上下の段を淡色にする。 下から数えて真ん中の二段目が強調され、単なる二階の建物に見えない。
+4. 直射日光のないテーブルで上から。ふたを開けた断熱バッグの中に、冷却用の袋を横にして水筒を入れ、周囲に厚い断熱の縁が見える。氷点下の霜や逆に暖房は描かない。 冷たいものを時間がたっても冷たいまま保つために包んでいると分かる。
+5. 同じ色・同じ素材の布の切り口二つを横から接写。薄い布を一枚、厚い布を一枚、端の厚みが明確に違う。折り曲げや重ねだけで厚さを作らない。 二つの布の材質を揃え、断面を見て厚手を特定できる。
+6. 体育館で同じ合図とともに二人が二つのボールを別方向へ同時に放す一瞬。二つのボールが同じ高さで手から離れる。背景に一つの時計の形を置く。 順番に動く二場面でなく、二人の動作が一枚の同じ瞬間にある。
+7. 無名の小さな公共施設を斜め前から、壁の二面、屋根、窓、入口まで外から一度に見せる。家具や断面は描かず、建物の輪郭が主役。 外側から捉えた建物の全体形状が分かる。
+8. 架空の工房。採用された新人が一人、職場で初めて作業用のエプロンと名札を受け取り、先輩と作業場に向かう。受験や買い物の場面にしない。 職場の仲間として働き始める場面。
+9. 同じ小さな架空の浜を左右で比較。岩と同じ杭を両方に置き、片方では水が杭の上まで来る。もう片方は水が最も低くなり、杭の根元と広い干潟が地続きで現れる。矢印で移動中を示さない。 同じ場所で最も低い潮位に注目でき、単なる浜辺や引き潮という途中経過に見えない。
+10. 架空の放送局のスタジオと送出室を隣接させ、ガラス窓越しの司会者とカメラ、外へ番組を送り出す様子を一つの送信マークで見せる。局名、企業ロゴ、実在番組なし。 番組を作って送る施設で、家庭のテレビ受像機だけではないと見分けられる。
+11. 庭先で止まっている無銘の車の外面を、大人がスポンジで洗っている。白い泡の部分と洗い済みの部分が車体上に見える。車内掃除と雨は描かない。 車の外を水とスポンジで洗う動作がはっきりする。
+12. 子ども一人が、倒れていない軽い紙箱を自分の両手で持ち上げて台に置く。近くの大人は一歩離れて腕を下ろし、手を貸さず静かに見守る。危険な重さに見せない。 作業は本人の力だけで完了し、助ける手が見えない。
+13. 架空の公園の同じ曲がり道を二通りに並べる。左は木々や地面もある風景、右は入口・分かれ道・目印の大木だけを残した簡単な見取り図。左右の分岐の数と方向を揃える。 もとの風景と道の対応があり、大事な点だけ残した図と分かる。
+14. 肉球が見えるようにこちらへ向けた猫の足を大きく一つ。足裏の中心の大きな柔らかそうなふくらみと指の小さなふくらみを見せる。爪や他の足は主役にしない。 猫の足の裏の柔らかい部分であることが分かる。
+15. 学校の椅子のそばで一人の子どもが座った状態から立った状態への二場面。同じ椅子、同じ床線、同じ子どもを見せ、右で両足を床につけ立つ。 椅子から立ち上がることが明確で、歩き出す姿とは区別できる。
+16. 架空のバスの乗車口。乗客が運転席の横の運賃箱に硬貨を入れ、バスの車内へ乗る。硬貨は無銘の丸い記号で通貨図柄を複製しない。 バスに乗るときに払うお金と分かり、買い物や寄付の箱には見えない。",data/batches/fixed-20270101-api-242/crop-evidence.json,AI生成イラスト
+129374,どくりょく,独力,人に助けてもらわず、自分の力だけで行うこと。,next2048-late242-word-129374.png,子ども一人が、倒れていない軽い紙箱を自分の両手で持ち上げて台に置く。近くの大人は一歩離れて腕を下ろし、手を貸さず静かに見守る。危険な重さに見せない。,sheets/fixed-20270101-api-242.png,12,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 山上の展望地点から見下ろす。足元の岩と高い山頂一つ、眼下には遠くまで連続した白い雲の面。遠い峰が雲から頭を出す。水面、波しぶき、船はなし。 雲の面を見下ろしている高さと海のような広がりが両方見える。
+2. 同じ子どもが同じ的に輪投げを続ける二場面。最初の輪は的の根元の外にあり、次の場面でも最初の輪が同位置に残る。子どもが次の色の輪をもう一度投げる瞬間。 先に一度実施済みで、同じことを次に試すのが見える。
+3. 正面から見た三段だけの階段状の見本台。下段から上段まで高さの違いを見せ、中央の二段目にだけ橙色の球を載せ、上下の段を淡色にする。 下から数えて真ん中の二段目が強調され、単なる二階の建物に見えない。
+4. 直射日光のないテーブルで上から。ふたを開けた断熱バッグの中に、冷却用の袋を横にして水筒を入れ、周囲に厚い断熱の縁が見える。氷点下の霜や逆に暖房は描かない。 冷たいものを時間がたっても冷たいまま保つために包んでいると分かる。
+5. 同じ色・同じ素材の布の切り口二つを横から接写。薄い布を一枚、厚い布を一枚、端の厚みが明確に違う。折り曲げや重ねだけで厚さを作らない。 二つの布の材質を揃え、断面を見て厚手を特定できる。
+6. 体育館で同じ合図とともに二人が二つのボールを別方向へ同時に放す一瞬。二つのボールが同じ高さで手から離れる。背景に一つの時計の形を置く。 順番に動く二場面でなく、二人の動作が一枚の同じ瞬間にある。
+7. 無名の小さな公共施設を斜め前から、壁の二面、屋根、窓、入口まで外から一度に見せる。家具や断面は描かず、建物の輪郭が主役。 外側から捉えた建物の全体形状が分かる。
+8. 架空の工房。採用された新人が一人、職場で初めて作業用のエプロンと名札を受け取り、先輩と作業場に向かう。受験や買い物の場面にしない。 職場の仲間として働き始める場面。
+9. 同じ小さな架空の浜を左右で比較。岩と同じ杭を両方に置き、片方では水が杭の上まで来る。もう片方は水が最も低くなり、杭の根元と広い干潟が地続きで現れる。矢印で移動中を示さない。 同じ場所で最も低い潮位に注目でき、単なる浜辺や引き潮という途中経過に見えない。
+10. 架空の放送局のスタジオと送出室を隣接させ、ガラス窓越しの司会者とカメラ、外へ番組を送り出す様子を一つの送信マークで見せる。局名、企業ロゴ、実在番組なし。 番組を作って送る施設で、家庭のテレビ受像機だけではないと見分けられる。
+11. 庭先で止まっている無銘の車の外面を、大人がスポンジで洗っている。白い泡の部分と洗い済みの部分が車体上に見える。車内掃除と雨は描かない。 車の外を水とスポンジで洗う動作がはっきりする。
+12. 子ども一人が、倒れていない軽い紙箱を自分の両手で持ち上げて台に置く。近くの大人は一歩離れて腕を下ろし、手を貸さず静かに見守る。危険な重さに見せない。 作業は本人の力だけで完了し、助ける手が見えない。
+13. 架空の公園の同じ曲がり道を二通りに並べる。左は木々や地面もある風景、右は入口・分かれ道・目印の大木だけを残した簡単な見取り図。左右の分岐の数と方向を揃える。 もとの風景と道の対応があり、大事な点だけ残した図と分かる。
+14. 肉球が見えるようにこちらへ向けた猫の足を大きく一つ。足裏の中心の大きな柔らかそうなふくらみと指の小さなふくらみを見せる。爪や他の足は主役にしない。 猫の足の裏の柔らかい部分であることが分かる。
+15. 学校の椅子のそばで一人の子どもが座った状態から立った状態への二場面。同じ椅子、同じ床線、同じ子どもを見せ、右で両足を床につけ立つ。 椅子から立ち上がることが明確で、歩き出す姿とは区別できる。
+16. 架空のバスの乗車口。乗客が運転席の横の運賃箱に硬貨を入れ、バスの車内へ乗る。硬貨は無銘の丸い記号で通貨図柄を複製しない。 バスに乗るときに払うお金と分かり、買い物や寄付の箱には見えない。",data/batches/fixed-20270101-api-242/crop-evidence.json,AI生成イラスト
+129375,りゃくず,略図,細かいところを省き、大事な部分を分かるようにした図。,next2048-late242-word-129375.png,架空の公園の同じ曲がり道を二通りに並べる。左は木々や地面もある風景、右は入口・分かれ道・目印の大木だけを残した簡単な見取り図。左右の分岐の数と方向を揃える。,sheets/fixed-20270101-api-242.png,13,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 山上の展望地点から見下ろす。足元の岩と高い山頂一つ、眼下には遠くまで連続した白い雲の面。遠い峰が雲から頭を出す。水面、波しぶき、船はなし。 雲の面を見下ろしている高さと海のような広がりが両方見える。
+2. 同じ子どもが同じ的に輪投げを続ける二場面。最初の輪は的の根元の外にあり、次の場面でも最初の輪が同位置に残る。子どもが次の色の輪をもう一度投げる瞬間。 先に一度実施済みで、同じことを次に試すのが見える。
+3. 正面から見た三段だけの階段状の見本台。下段から上段まで高さの違いを見せ、中央の二段目にだけ橙色の球を載せ、上下の段を淡色にする。 下から数えて真ん中の二段目が強調され、単なる二階の建物に見えない。
+4. 直射日光のないテーブルで上から。ふたを開けた断熱バッグの中に、冷却用の袋を横にして水筒を入れ、周囲に厚い断熱の縁が見える。氷点下の霜や逆に暖房は描かない。 冷たいものを時間がたっても冷たいまま保つために包んでいると分かる。
+5. 同じ色・同じ素材の布の切り口二つを横から接写。薄い布を一枚、厚い布を一枚、端の厚みが明確に違う。折り曲げや重ねだけで厚さを作らない。 二つの布の材質を揃え、断面を見て厚手を特定できる。
+6. 体育館で同じ合図とともに二人が二つのボールを別方向へ同時に放す一瞬。二つのボールが同じ高さで手から離れる。背景に一つの時計の形を置く。 順番に動く二場面でなく、二人の動作が一枚の同じ瞬間にある。
+7. 無名の小さな公共施設を斜め前から、壁の二面、屋根、窓、入口まで外から一度に見せる。家具や断面は描かず、建物の輪郭が主役。 外側から捉えた建物の全体形状が分かる。
+8. 架空の工房。採用された新人が一人、職場で初めて作業用のエプロンと名札を受け取り、先輩と作業場に向かう。受験や買い物の場面にしない。 職場の仲間として働き始める場面。
+9. 同じ小さな架空の浜を左右で比較。岩と同じ杭を両方に置き、片方では水が杭の上まで来る。もう片方は水が最も低くなり、杭の根元と広い干潟が地続きで現れる。矢印で移動中を示さない。 同じ場所で最も低い潮位に注目でき、単なる浜辺や引き潮という途中経過に見えない。
+10. 架空の放送局のスタジオと送出室を隣接させ、ガラス窓越しの司会者とカメラ、外へ番組を送り出す様子を一つの送信マークで見せる。局名、企業ロゴ、実在番組なし。 番組を作って送る施設で、家庭のテレビ受像機だけではないと見分けられる。
+11. 庭先で止まっている無銘の車の外面を、大人がスポンジで洗っている。白い泡の部分と洗い済みの部分が車体上に見える。車内掃除と雨は描かない。 車の外を水とスポンジで洗う動作がはっきりする。
+12. 子ども一人が、倒れていない軽い紙箱を自分の両手で持ち上げて台に置く。近くの大人は一歩離れて腕を下ろし、手を貸さず静かに見守る。危険な重さに見せない。 作業は本人の力だけで完了し、助ける手が見えない。
+13. 架空の公園の同じ曲がり道を二通りに並べる。左は木々や地面もある風景、右は入口・分かれ道・目印の大木だけを残した簡単な見取り図。左右の分岐の数と方向を揃える。 もとの風景と道の対応があり、大事な点だけ残した図と分かる。
+14. 肉球が見えるようにこちらへ向けた猫の足を大きく一つ。足裏の中心の大きな柔らかそうなふくらみと指の小さなふくらみを見せる。爪や他の足は主役にしない。 猫の足の裏の柔らかい部分であることが分かる。
+15. 学校の椅子のそばで一人の子どもが座った状態から立った状態への二場面。同じ椅子、同じ床線、同じ子どもを見せ、右で両足を床につけ立つ。 椅子から立ち上がることが明確で、歩き出す姿とは区別できる。
+16. 架空のバスの乗車口。乗客が運転席の横の運賃箱に硬貨を入れ、バスの車内へ乗る。硬貨は無銘の丸い記号で通貨図柄を複製しない。 バスに乗るときに払うお金と分かり、買い物や寄付の箱には見えない。",data/batches/fixed-20270101-api-242/crop-evidence.json,AI生成イラスト
+129381,にくきゅう,肉球,犬や猫などの足の裏にある、やわらかくふくらんだ部分。,next2048-late242-word-129381.png,肉球が見えるようにこちらへ向けた猫の足を大きく一つ。足裏の中心の大きな柔らかそうなふくらみと指の小さなふくらみを見せる。爪や他の足は主役にしない。,sheets/fixed-20270101-api-242.png,14,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 山上の展望地点から見下ろす。足元の岩と高い山頂一つ、眼下には遠くまで連続した白い雲の面。遠い峰が雲から頭を出す。水面、波しぶき、船はなし。 雲の面を見下ろしている高さと海のような広がりが両方見える。
+2. 同じ子どもが同じ的に輪投げを続ける二場面。最初の輪は的の根元の外にあり、次の場面でも最初の輪が同位置に残る。子どもが次の色の輪をもう一度投げる瞬間。 先に一度実施済みで、同じことを次に試すのが見える。
+3. 正面から見た三段だけの階段状の見本台。下段から上段まで高さの違いを見せ、中央の二段目にだけ橙色の球を載せ、上下の段を淡色にする。 下から数えて真ん中の二段目が強調され、単なる二階の建物に見えない。
+4. 直射日光のないテーブルで上から。ふたを開けた断熱バッグの中に、冷却用の袋を横にして水筒を入れ、周囲に厚い断熱の縁が見える。氷点下の霜や逆に暖房は描かない。 冷たいものを時間がたっても冷たいまま保つために包んでいると分かる。
+5. 同じ色・同じ素材の布の切り口二つを横から接写。薄い布を一枚、厚い布を一枚、端の厚みが明確に違う。折り曲げや重ねだけで厚さを作らない。 二つの布の材質を揃え、断面を見て厚手を特定できる。
+6. 体育館で同じ合図とともに二人が二つのボールを別方向へ同時に放す一瞬。二つのボールが同じ高さで手から離れる。背景に一つの時計の形を置く。 順番に動く二場面でなく、二人の動作が一枚の同じ瞬間にある。
+7. 無名の小さな公共施設を斜め前から、壁の二面、屋根、窓、入口まで外から一度に見せる。家具や断面は描かず、建物の輪郭が主役。 外側から捉えた建物の全体形状が分かる。
+8. 架空の工房。採用された新人が一人、職場で初めて作業用のエプロンと名札を受け取り、先輩と作業場に向かう。受験や買い物の場面にしない。 職場の仲間として働き始める場面。
+9. 同じ小さな架空の浜を左右で比較。岩と同じ杭を両方に置き、片方では水が杭の上まで来る。もう片方は水が最も低くなり、杭の根元と広い干潟が地続きで現れる。矢印で移動中を示さない。 同じ場所で最も低い潮位に注目でき、単なる浜辺や引き潮という途中経過に見えない。
+10. 架空の放送局のスタジオと送出室を隣接させ、ガラス窓越しの司会者とカメラ、外へ番組を送り出す様子を一つの送信マークで見せる。局名、企業ロゴ、実在番組なし。 番組を作って送る施設で、家庭のテレビ受像機だけではないと見分けられる。
+11. 庭先で止まっている無銘の車の外面を、大人がスポンジで洗っている。白い泡の部分と洗い済みの部分が車体上に見える。車内掃除と雨は描かない。 車の外を水とスポンジで洗う動作がはっきりする。
+12. 子ども一人が、倒れていない軽い紙箱を自分の両手で持ち上げて台に置く。近くの大人は一歩離れて腕を下ろし、手を貸さず静かに見守る。危険な重さに見せない。 作業は本人の力だけで完了し、助ける手が見えない。
+13. 架空の公園の同じ曲がり道を二通りに並べる。左は木々や地面もある風景、右は入口・分かれ道・目印の大木だけを残した簡単な見取り図。左右の分岐の数と方向を揃える。 もとの風景と道の対応があり、大事な点だけ残した図と分かる。
+14. 肉球が見えるようにこちらへ向けた猫の足を大きく一つ。足裏の中心の大きな柔らかそうなふくらみと指の小さなふくらみを見せる。爪や他の足は主役にしない。 猫の足の裏の柔らかい部分であることが分かる。
+15. 学校の椅子のそばで一人の子どもが座った状態から立った状態への二場面。同じ椅子、同じ床線、同じ子どもを見せ、右で両足を床につけ立つ。 椅子から立ち上がることが明確で、歩き出す姿とは区別できる。
+16. 架空のバスの乗車口。乗客が運転席の横の運賃箱に硬貨を入れ、バスの車内へ乗る。硬貨は無銘の丸い記号で通貨図柄を複製しない。 バスに乗るときに払うお金と分かり、買い物や寄付の箱には見えない。",data/batches/fixed-20270101-api-242/crop-evidence.json,AI生成イラスト
+129385,きりつ,起立,すわっているところから立ち上がること。,next2048-late242-word-129385.png,学校の椅子のそばで一人の子どもが座った状態から立った状態への二場面。同じ椅子、同じ床線、同じ子どもを見せ、右で両足を床につけ立つ。,sheets/fixed-20270101-api-242.png,15,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 山上の展望地点から見下ろす。足元の岩と高い山頂一つ、眼下には遠くまで連続した白い雲の面。遠い峰が雲から頭を出す。水面、波しぶき、船はなし。 雲の面を見下ろしている高さと海のような広がりが両方見える。
+2. 同じ子どもが同じ的に輪投げを続ける二場面。最初の輪は的の根元の外にあり、次の場面でも最初の輪が同位置に残る。子どもが次の色の輪をもう一度投げる瞬間。 先に一度実施済みで、同じことを次に試すのが見える。
+3. 正面から見た三段だけの階段状の見本台。下段から上段まで高さの違いを見せ、中央の二段目にだけ橙色の球を載せ、上下の段を淡色にする。 下から数えて真ん中の二段目が強調され、単なる二階の建物に見えない。
+4. 直射日光のないテーブルで上から。ふたを開けた断熱バッグの中に、冷却用の袋を横にして水筒を入れ、周囲に厚い断熱の縁が見える。氷点下の霜や逆に暖房は描かない。 冷たいものを時間がたっても冷たいまま保つために包んでいると分かる。
+5. 同じ色・同じ素材の布の切り口二つを横から接写。薄い布を一枚、厚い布を一枚、端の厚みが明確に違う。折り曲げや重ねだけで厚さを作らない。 二つの布の材質を揃え、断面を見て厚手を特定できる。
+6. 体育館で同じ合図とともに二人が二つのボールを別方向へ同時に放す一瞬。二つのボールが同じ高さで手から離れる。背景に一つの時計の形を置く。 順番に動く二場面でなく、二人の動作が一枚の同じ瞬間にある。
+7. 無名の小さな公共施設を斜め前から、壁の二面、屋根、窓、入口まで外から一度に見せる。家具や断面は描かず、建物の輪郭が主役。 外側から捉えた建物の全体形状が分かる。
+8. 架空の工房。採用された新人が一人、職場で初めて作業用のエプロンと名札を受け取り、先輩と作業場に向かう。受験や買い物の場面にしない。 職場の仲間として働き始める場面。
+9. 同じ小さな架空の浜を左右で比較。岩と同じ杭を両方に置き、片方では水が杭の上まで来る。もう片方は水が最も低くなり、杭の根元と広い干潟が地続きで現れる。矢印で移動中を示さない。 同じ場所で最も低い潮位に注目でき、単なる浜辺や引き潮という途中経過に見えない。
+10. 架空の放送局のスタジオと送出室を隣接させ、ガラス窓越しの司会者とカメラ、外へ番組を送り出す様子を一つの送信マークで見せる。局名、企業ロゴ、実在番組なし。 番組を作って送る施設で、家庭のテレビ受像機だけではないと見分けられる。
+11. 庭先で止まっている無銘の車の外面を、大人がスポンジで洗っている。白い泡の部分と洗い済みの部分が車体上に見える。車内掃除と雨は描かない。 車の外を水とスポンジで洗う動作がはっきりする。
+12. 子ども一人が、倒れていない軽い紙箱を自分の両手で持ち上げて台に置く。近くの大人は一歩離れて腕を下ろし、手を貸さず静かに見守る。危険な重さに見せない。 作業は本人の力だけで完了し、助ける手が見えない。
+13. 架空の公園の同じ曲がり道を二通りに並べる。左は木々や地面もある風景、右は入口・分かれ道・目印の大木だけを残した簡単な見取り図。左右の分岐の数と方向を揃える。 もとの風景と道の対応があり、大事な点だけ残した図と分かる。
+14. 肉球が見えるようにこちらへ向けた猫の足を大きく一つ。足裏の中心の大きな柔らかそうなふくらみと指の小さなふくらみを見せる。爪や他の足は主役にしない。 猫の足の裏の柔らかい部分であることが分かる。
+15. 学校の椅子のそばで一人の子どもが座った状態から立った状態への二場面。同じ椅子、同じ床線、同じ子どもを見せ、右で両足を床につけ立つ。 椅子から立ち上がることが明確で、歩き出す姿とは区別できる。
+16. 架空のバスの乗車口。乗客が運転席の横の運賃箱に硬貨を入れ、バスの車内へ乗る。硬貨は無銘の丸い記号で通貨図柄を複製しない。 バスに乗るときに払うお金と分かり、買い物や寄付の箱には見えない。",data/batches/fixed-20270101-api-242/crop-evidence.json,AI生成イラスト
+129386,うんちん,運賃,電車やバスなどに乗るときに払うお金。,next2048-late242-word-129386.png,架空のバスの乗車口。乗客が運転席の横の運賃箱に硬貨を入れ、バスの車内へ乗る。硬貨は無銘の丸い記号で通貨図柄を複製しない。,sheets/fixed-20270101-api-242.png,16,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 山上の展望地点から見下ろす。足元の岩と高い山頂一つ、眼下には遠くまで連続した白い雲の面。遠い峰が雲から頭を出す。水面、波しぶき、船はなし。 雲の面を見下ろしている高さと海のような広がりが両方見える。
+2. 同じ子どもが同じ的に輪投げを続ける二場面。最初の輪は的の根元の外にあり、次の場面でも最初の輪が同位置に残る。子どもが次の色の輪をもう一度投げる瞬間。 先に一度実施済みで、同じことを次に試すのが見える。
+3. 正面から見た三段だけの階段状の見本台。下段から上段まで高さの違いを見せ、中央の二段目にだけ橙色の球を載せ、上下の段を淡色にする。 下から数えて真ん中の二段目が強調され、単なる二階の建物に見えない。
+4. 直射日光のないテーブルで上から。ふたを開けた断熱バッグの中に、冷却用の袋を横にして水筒を入れ、周囲に厚い断熱の縁が見える。氷点下の霜や逆に暖房は描かない。 冷たいものを時間がたっても冷たいまま保つために包んでいると分かる。
+5. 同じ色・同じ素材の布の切り口二つを横から接写。薄い布を一枚、厚い布を一枚、端の厚みが明確に違う。折り曲げや重ねだけで厚さを作らない。 二つの布の材質を揃え、断面を見て厚手を特定できる。
+6. 体育館で同じ合図とともに二人が二つのボールを別方向へ同時に放す一瞬。二つのボールが同じ高さで手から離れる。背景に一つの時計の形を置く。 順番に動く二場面でなく、二人の動作が一枚の同じ瞬間にある。
+7. 無名の小さな公共施設を斜め前から、壁の二面、屋根、窓、入口まで外から一度に見せる。家具や断面は描かず、建物の輪郭が主役。 外側から捉えた建物の全体形状が分かる。
+8. 架空の工房。採用された新人が一人、職場で初めて作業用のエプロンと名札を受け取り、先輩と作業場に向かう。受験や買い物の場面にしない。 職場の仲間として働き始める場面。
+9. 同じ小さな架空の浜を左右で比較。岩と同じ杭を両方に置き、片方では水が杭の上まで来る。もう片方は水が最も低くなり、杭の根元と広い干潟が地続きで現れる。矢印で移動中を示さない。 同じ場所で最も低い潮位に注目でき、単なる浜辺や引き潮という途中経過に見えない。
+10. 架空の放送局のスタジオと送出室を隣接させ、ガラス窓越しの司会者とカメラ、外へ番組を送り出す様子を一つの送信マークで見せる。局名、企業ロゴ、実在番組なし。 番組を作って送る施設で、家庭のテレビ受像機だけではないと見分けられる。
+11. 庭先で止まっている無銘の車の外面を、大人がスポンジで洗っている。白い泡の部分と洗い済みの部分が車体上に見える。車内掃除と雨は描かない。 車の外を水とスポンジで洗う動作がはっきりする。
+12. 子ども一人が、倒れていない軽い紙箱を自分の両手で持ち上げて台に置く。近くの大人は一歩離れて腕を下ろし、手を貸さず静かに見守る。危険な重さに見せない。 作業は本人の力だけで完了し、助ける手が見えない。
+13. 架空の公園の同じ曲がり道を二通りに並べる。左は木々や地面もある風景、右は入口・分かれ道・目印の大木だけを残した簡単な見取り図。左右の分岐の数と方向を揃える。 もとの風景と道の対応があり、大事な点だけ残した図と分かる。
+14. 肉球が見えるようにこちらへ向けた猫の足を大きく一つ。足裏の中心の大きな柔らかそうなふくらみと指の小さなふくらみを見せる。爪や他の足は主役にしない。 猫の足の裏の柔らかい部分であることが分かる。
+15. 学校の椅子のそばで一人の子どもが座った状態から立った状態への二場面。同じ椅子、同じ床線、同じ子どもを見せ、右で両足を床につけ立つ。 椅子から立ち上がることが明確で、歩き出す姿とは区別できる。
+16. 架空のバスの乗車口。乗客が運転席の横の運賃箱に硬貨を入れ、バスの車内へ乗る。硬貨は無銘の丸い記号で通貨図柄を複製しない。 バスに乗るときに払うお金と分かり、買い物や寄付の箱には見えない。",data/batches/fixed-20270101-api-242/crop-evidence.json,AI生成イラスト
