@@ -1,0 +1,316 @@
+{
+  "version": 1,
+  "dictionarySha256": "aea7cda440ce269f37005007fea0cac6b82dc5d0a1c84d8d641a5b1b3a459c2b",
+  "approvedCount": 5,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "sourceSheet": "sheets/api-sheet227-labeled-partial.png",
+      "source": "assets/shiritori/sheets/api-sheet227-labeled-partial.png",
+      "cropValidation": "data/batches/api-sheet227-labeled-partial-crop.json",
+      "receivedItems": "data/batches/api-sheet227-original-items.json",
+      "sourceSha256": "a82b604dfc2e8ca0e4be5764317deaf0f32e92aba40d58b6cba37fa177f6f0c2",
+      "reportSha256": "198241ab7625371caea07770506667f7ac0e509a85df0af2d5a3adddfc74943d",
+      "receivedItemsSha256": "f12d0cd160ccf84c5b717cf7394283047befc4294c148cd57ced21ca0ab90ade",
+      "items": [
+        {
+          "file": "next2048-repair227-word-82268.png",
+          "tileIndex": 2,
+          "id": 82268,
+          "reading": "うぃーくでい",
+          "word": "ウィークデイ",
+          "meaning": "日曜日を除く日（土曜日も除くことがある）。",
+          "cropBox": [
+            516,
+            5,
+            1021,
+            509
+          ],
+          "sha256": "56187c45eb7d5a007138f8b1b9cced8a8d4a5ad9ac2c7b490a8b838a97fae1c3",
+          "decision": "rescued-pass",
+          "review": "七つの連続した曜日欄が残り、月〜金と土曜の用法差、日曜除外が分かる。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "originalTileSha256": "6c6178c62ec53856a575ba007a440754db73cb25e21a7e123a2bdda587f72eb3",
+          "annotation": [
+            {
+              "sourceRect": [
+                548,
+                147,
+                609,
+                216
+              ],
+              "op": "text",
+              "text": "日",
+              "fontSha256": "b273799cfece7fce3c4eb7562c3adb3098396e341684a5b2aad8ee69257a563f"
+            },
+            {
+              "sourceRect": [
+                611,
+                147,
+                672,
+                216
+              ],
+              "op": "text",
+              "text": "月",
+              "fontSha256": "b273799cfece7fce3c4eb7562c3adb3098396e341684a5b2aad8ee69257a563f"
+            },
+            {
+              "sourceRect": [
+                674,
+                147,
+                735,
+                216
+              ],
+              "op": "text",
+              "text": "火",
+              "fontSha256": "b273799cfece7fce3c4eb7562c3adb3098396e341684a5b2aad8ee69257a563f"
+            },
+            {
+              "sourceRect": [
+                737,
+                147,
+                798,
+                216
+              ],
+              "op": "text",
+              "text": "水",
+              "fontSha256": "b273799cfece7fce3c4eb7562c3adb3098396e341684a5b2aad8ee69257a563f"
+            },
+            {
+              "sourceRect": [
+                800,
+                147,
+                861,
+                216
+              ],
+              "op": "text",
+              "text": "木",
+              "fontSha256": "b273799cfece7fce3c4eb7562c3adb3098396e341684a5b2aad8ee69257a563f"
+            },
+            {
+              "sourceRect": [
+                863,
+                147,
+                924,
+                216
+              ],
+              "op": "text",
+              "text": "金",
+              "fontSha256": "b273799cfece7fce3c4eb7562c3adb3098396e341684a5b2aad8ee69257a563f"
+            },
+            {
+              "sourceRect": [
+                926,
+                147,
+                987,
+                216
+              ],
+              "op": "text",
+              "text": "土",
+              "fontSha256": "b273799cfece7fce3c4eb7562c3adb3098396e341684a5b2aad8ee69257a563f"
+            },
+            {
+              "sourceRect": [
+                611,
+                131,
+                928,
+                275
+              ],
+              "op": "solid-weekdays",
+              "days": "月火水木金"
+            },
+            {
+              "sourceRect": [
+                928,
+                131,
+                991,
+                275
+              ],
+              "op": "dashed-saturday"
+            },
+            {
+              "sourceRect": [
+                664,
+                348,
+                985,
+                407
+              ],
+              "op": "text",
+              "text": "土を含む用法も",
+              "fontSha256": "b273799cfece7fce3c4eb7562c3adb3098396e341684a5b2aad8ee69257a563f"
+            }
+          ]
+        },
+        {
+          "file": "next2048-repair227-word-82788.png",
+          "tileIndex": 3,
+          "id": 82788,
+          "reading": "こみゅにすと",
+          "word": "コミュニスト",
+          "meaning": "共産主義を支持する社会主義者。",
+          "cropBox": [
+            1027,
+            5,
+            1532,
+            509
+          ],
+          "sha256": "75a729327d357348142dcd93c0b10498ac55fdd70233fb0bf1cd26e12143815e",
+          "decision": "rescued-pass",
+          "review": "資料を用いて道具を共同所有する考えを説明する人物。実在団体や記章を描いていない。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "originalTileSha256": "e8e2089a72bad8834307331a5b8147eb48cdf343ae175af68229f365868bece2",
+          "annotation": [
+            {
+              "sourceRect": [
+                1076,
+                413,
+                1516,
+                503
+              ],
+              "op": "text",
+              "text": "道具を\nみんなで持つ",
+              "fontSha256": "b273799cfece7fce3c4eb7562c3adb3098396e341684a5b2aad8ee69257a563f"
+            }
+          ]
+        },
+        {
+          "file": "next2048-repair227-word-82798.png",
+          "tileIndex": 4,
+          "id": 82798,
+          "reading": "こるちぞーる",
+          "word": "コルチゾール",
+          "meaning": "炭水化物とタンパク質代謝において活動的な副腎皮質ホルモン（商号 ハイドロコルトーネまたはコウテフ）。",
+          "cropBox": [
+            1539,
+            5,
+            2044,
+            509
+          ],
+          "sha256": "134b3d808970917f4ea0514389b843c73778d34189e08557e1598e2a7d50621d",
+          "decision": "rescued-pass",
+          "review": "左右の腎臓上の副腎と拡大図の外層が見え、矢印は外側の黄の層を指している。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "originalTileSha256": "f99fbd9e83d513e7f8ef87d344cc74f901d5d4be25aaf5a67b054ab2404650db",
+          "annotation": [
+            {
+              "sourceRect": [
+                1786,
+                9,
+                2034,
+                64
+              ],
+              "op": "text",
+              "text": "副腎の外側",
+              "fontSha256": "b273799cfece7fce3c4eb7562c3adb3098396e341684a5b2aad8ee69257a563f"
+            },
+            {
+              "sourceRect": [
+                1896,
+                54,
+                1969,
+                115
+              ],
+              "op": "leader-to-cortex"
+            },
+            {
+              "sourceRect": [
+                1754,
+                387,
+                2034,
+                495
+              ],
+              "op": "text",
+              "text": "コルチゾール",
+              "fontSha256": "b273799cfece7fce3c4eb7562c3adb3098396e341684a5b2aad8ee69257a563f"
+            }
+          ]
+        },
+        {
+          "file": "next2048-repair227-word-111652.png",
+          "tileIndex": 11,
+          "id": 111652,
+          "reading": "きゅーおーえる",
+          "word": "キューオーエル",
+          "meaning": "生活の質を表す。",
+          "cropBox": [
+            1027,
+            1027,
+            1532,
+            1532
+          ],
+          "sha256": "e015e86cbe220c50feedd3a28fd0fe9b0b85fda00302b22ff03c642329cf87e1",
+          "decision": "rescued-pass",
+          "review": "花を楽しむ本人と近くで支える人の場面に、生活の質という語義を付した。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "originalTileSha256": "b1267796aa7c7c896b7b8b1074b48d6dcabc50caf25338047d996f0f70810588",
+          "annotation": [
+            {
+              "sourceRect": [
+                1228,
+                1451,
+                1518,
+                1524
+              ],
+              "op": "text",
+              "text": "生活の質",
+              "fontSha256": "b273799cfece7fce3c4eb7562c3adb3098396e341684a5b2aad8ee69257a563f"
+            }
+          ]
+        },
+        {
+          "file": "next2048-repair227-word-124484.png",
+          "tileIndex": 15,
+          "id": 124484,
+          "reading": "せんごくじだい",
+          "word": "戦国時代",
+          "meaning": "中国の古い歴史で、いくつもの国が勢力を争い、秦が統一するまでの時代。",
+          "cropBox": [
+            1027,
+            1538,
+            1532,
+            2043
+          ],
+          "sha256": "515662e0d8297dd1deb36f3245de7f638739ea3b11665574e36f9217d58c315f",
+          "decision": "rescued-pass",
+          "review": "複数の国を表す札から一つに進む矢印を保ち、中国と始皇帝による統一の年を明記した。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true,
+          "originalTileSha256": "47e8c6a4ffe38b8de66090edf74a14d705a14d2c0e17f640edc817177cd23d8f",
+          "annotation": [
+            {
+              "sourceRect": [
+                1090,
+                1560,
+                1500,
+                1623
+              ],
+              "op": "text",
+              "text": "中国の戦国時代",
+              "fontSha256": "b273799cfece7fce3c4eb7562c3adb3098396e341684a5b2aad8ee69257a563f"
+            },
+            {
+              "sourceRect": [
+                1049,
+                1935,
+                1510,
+                2011
+              ],
+              "op": "text",
+              "text": "前221年 秦が統一",
+              "fontSha256": "b273799cfece7fce3c4eb7562c3adb3098396e341684a5b2aad8ee69257a563f"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,589 @@
+[
+  {
+    "acceptanceAt48And96": "自分の信念を表した場面として読め、相手への非難に見えないこと。",
+    "filename": "next2048-repair227-word-81842.png",
+    "id": 81842,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "自分の信念を表した場面として読め、相手への非難に見えないこと。",
+      "rights": "clear"
+    },
+    "meaning": "神はいないとする主義あるいは信念。",
+    "position": 17654,
+    "postProcess": "本人の吹き出し内へ「神はいない」「と考える」を後付け。",
+    "prompt": "図書室で神の存在について静かに話す子ども二人。片方が自分の考えとして胸へ手を当て、本人の頭に対応した大きな空白の思考吹き出しに向く。両者とも落ち着き、他人を否定する身振りや宗教記号なし。",
+    "reading": "むしんろん",
+    "record": "C:\\Users\\user\\sonohoka\\output\\shiritori-fixed-cursor-154-185-batch\\generation-preparation\\normal-quality-followup-207\\targeted-877-screen.json",
+    "referenceSha": "635df1a64cee0935845d60bb124d4a3ec2162211",
+    "representativeId": 81842,
+    "source": [
+      {
+        "dataset": "日本語WordNet 2.1 / JMdict",
+        "jmdictIds": [
+          "1672610"
+        ],
+        "license": "JMdict CC BY-SA 4.0 / WordNet License",
+        "licenseUrl": "https://www.edrdg.org/edrdg/licence.html",
+        "modified": "基本語は独自編集。その他は句点・空白のみ整形。",
+        "retrievedOn": "2026-10-29",
+        "synset": "wnja-06223468-n",
+        "title": "日本語WordNet 2.1 / JMdict",
+        "url": "https://bond-lab.github.io/wnja/jpn/downloads.html",
+        "wordnetLicense": "data/general10000/wordnet-LICENSE.txt"
+      }
+    ],
+    "sourceEvidence": "現行辞書の語義と表現例。図版は独自の場面描写。",
+    "sourceQueue": "targeted-source-verified",
+    "tileIndex": 1,
+    "visualSource": {
+      "evidence": "哲学上、神が存在しないという立場の例。",
+      "url": "https://plato.stanford.edu/entries/atheism-agnosticism/"
+    },
+    "word": "無神論"
+  },
+  {
+    "acceptanceAt48And96": "週の曜日区分が題材。祝日かどうかで分類せず、日曜日を除き土曜の扱いに用法差がある語義。",
+    "filename": "next2048-repair227-word-82268.png",
+    "id": 82268,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "週の曜日区分が題材。祝日かどうかで分類せず、日曜日を除き土曜の扱いに用法差がある語義。",
+      "rights": "clear"
+    },
+    "meaning": "日曜日を除く日（土曜日も除くことがある）。",
+    "position": 17922,
+    "postProcess": "日月火水木金土を左から校正して置き、日曜は対象外、月～金を囲い、土曜は「含む用法も」に対応する点線で別表示。「平日は毎必ず登校」とは書かない。",
+    "prompt": "子どもが学校の準備日をカレンダーで確認している。大きな白い一週間の表を中央に置き、同じ大きさの区画を横に七つ、区画の中は無地。上と下に短い説明帯を残す。",
+    "reading": "うぃーくでい",
+    "record": "C:\\Users\\user\\sonohoka\\output\\shiritori-fixed-cursor-154-185-batch\\generation-preparation\\normal-quality-followup-207\\targeted-877-screen.json",
+    "referenceSha": "635df1a64cee0935845d60bb124d4a3ec2162211",
+    "representativeId": 82268,
+    "source": [
+      {
+        "dataset": "日本語WordNet 2.1 / JMdict",
+        "jmdictIds": [
+          "1025050"
+        ],
+        "license": "JMdict CC BY-SA 4.0 / WordNet License",
+        "licenseUrl": "https://www.edrdg.org/edrdg/licence.html",
+        "modified": "基本語は独自編集。その他は句点・空白のみ整形。",
+        "retrievedOn": "2026-10-29",
+        "synset": "wnja-15163157-n",
+        "title": "日本語WordNet 2.1 / JMdict",
+        "url": "https://bond-lab.github.io/wnja/jpn/downloads.html",
+        "wordnetLicense": "data/general10000/wordnet-LICENSE.txt"
+      }
+    ],
+    "sourceEvidence": "現行辞書の語義と表現例。図版は独自の場面描写。",
+    "sourceQueue": "targeted-source-verified",
+    "tileIndex": 2,
+    "visualSource": {
+      "evidence": "日曜を除く用法と、一般に土日を除く用法。",
+      "url": "https://www.collinsdictionary.com/dictionary/english/weekday"
+    },
+    "word": "ウィークデイ"
+  },
+  {
+    "acceptanceAt48And96": "共同利用・所有の考えを支持して説明する人物が中心で、特定組織を表さないこと。",
+    "filename": "next2048-repair227-word-82788.png",
+    "id": 82788,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "共同利用・所有の考えを支持して説明する人物が中心で、特定組織を表さないこと。",
+      "rights": "clear"
+    },
+    "meaning": "共産主義を支持する社会主義者。",
+    "position": 18247,
+    "postProcess": "掲示板下の空白に「道具を」「みんなで持つ」を後付け。",
+    "prompt": "小さな工房を舞台に、働く大人が共同で作業台と工具を使う案を、中心の一人が同じ工房を描いた掲示板で仲間へ説明する。党旗、企業ロゴ、実在人物、文字なし。",
+    "reading": "こみゅにすと",
+    "record": "output\\shiritori-fixed-cursor-154-185-batch\\editorial-hold-reassessment-delta-154-169.json",
+    "referenceSha": "635df1a64cee0935845d60bb124d4a3ec2162211",
+    "representativeId": 82788,
+    "source": [
+      {
+        "dataset": "日本語WordNet 2.1 / JMdict",
+        "jmdictIds": [
+          "1051020"
+        ],
+        "license": "JMdict CC BY-SA 4.0 / WordNet License",
+        "licenseUrl": "https://www.edrdg.org/edrdg/licence.html",
+        "modified": "基本語は独自編集。その他は句点・空白のみ整形。",
+        "retrievedOn": "2026-10-29",
+        "synset": "wnja-09945319-n",
+        "title": "日本語WordNet 2.1 / JMdict",
+        "url": "https://bond-lab.github.io/wnja/jpn/downloads.html",
+        "wordnetLicense": "data/general10000/wordnet-LICENSE.txt"
+      }
+    ],
+    "sourceEvidence": "現行辞書の語義と表現例。図版は独自の場面描写。",
+    "sourceQueue": "editorial-illustration",
+    "tileIndex": 3,
+    "word": "コミュニスト"
+  },
+  {
+    "acceptanceAt48And96": "腎臓の上に副腎があり、拡大で外層と内側が区別できること。",
+    "filename": "next2048-repair227-word-82798.png",
+    "id": 82798,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "腎臓の上に副腎があり、拡大で外層と内側が区別できること。",
+      "rights": "clear"
+    },
+    "meaning": "炭水化物とタンパク質代謝において活動的な副腎皮質ホルモン（商号 ハイドロコルトーネまたはコウテフ）。",
+    "position": 18254,
+    "postProcess": "外層とラベルを結び「副腎の外側」「コルチゾール」を後付け。解剖位置が誤れば保留。",
+    "prompt": "教材用の簡潔な人体背面寄り模式画。中央に左右一対の腎臓、各腎臓の上端に接して小さな副腎。右側の副腎の拡大には薄い外層と内側を分離し、外層だけ強調。下20％空白。",
+    "reading": "こるちぞーる",
+    "record": "C:\\Users\\user\\sonohoka\\output\\shiritori-fixed-cursor-154-185-batch\\generation-preparation\\normal-quality-followup-207\\targeted-877-screen.json",
+    "referenceSha": "635df1a64cee0935845d60bb124d4a3ec2162211",
+    "representativeId": 82798,
+    "source": [
+      {
+        "dataset": "日本語WordNet 2.1 / JMdict",
+        "jmdictIds": [
+          "2461930"
+        ],
+        "license": "JMdict CC BY-SA 4.0 / WordNet License",
+        "licenseUrl": "https://www.edrdg.org/edrdg/licence.html",
+        "modified": "基本語は独自編集。その他は句点・空白のみ整形。",
+        "retrievedOn": "2026-10-29",
+        "synset": "wnja-14752702-n",
+        "title": "日本語WordNet 2.1 / JMdict",
+        "url": "https://bond-lab.github.io/wnja/jpn/downloads.html",
+        "wordnetLicense": "data/general10000/wordnet-LICENSE.txt"
+      }
+    ],
+    "sourceEvidence": "現行辞書の語義と表現例。図版は独自の場面描写。",
+    "sourceQueue": "targeted-source-verified",
+    "tileIndex": 4,
+    "word": "コルチゾール"
+  },
+  {
+    "acceptanceAt48And96": "現在の場面と、愛の理想を思い浮かべる場面が区別できること。",
+    "filename": "next2048-repair227-word-84252.png",
+    "id": 84252,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "現在の場面と、愛の理想を思い浮かべる場面が区別できること。",
+      "rights": "clear"
+    },
+    "meaning": "魂のこもった愛の理想主義者。",
+    "position": 19183,
+    "postProcess": "文字なし。",
+    "prompt": "年齢や性別で特徴づけない大人が、ふだんの家の机で、愛する相手と長く支え合う理想を思い描く。大きな思考枠内では二人で同じ傘を持ち、雨の中を互いに支えながら歩く。",
+    "reading": "ろまんちすと",
+    "record": "C:\\Users\\user\\sonohoka\\output\\shiritori-fixed-cursor-154-185-batch\\generation-preparation\\normal-quality-followup-207\\targeted-877-screen.json",
+    "referenceSha": "635df1a64cee0935845d60bb124d4a3ec2162211",
+    "representativeId": 84252,
+    "source": [
+      {
+        "dataset": "日本語WordNet 2.1 / JMdict",
+        "jmdictIds": [
+          "1927850"
+        ],
+        "license": "JMdict CC BY-SA 4.0 / WordNet License",
+        "licenseUrl": "https://www.edrdg.org/edrdg/licence.html",
+        "modified": "基本語は独自編集。その他は句点・空白のみ整形。",
+        "retrievedOn": "2026-10-29",
+        "synset": "wnja-10537822-n",
+        "title": "日本語WordNet 2.1 / JMdict",
+        "url": "https://bond-lab.github.io/wnja/jpn/downloads.html",
+        "wordnetLicense": "data/general10000/wordnet-LICENSE.txt"
+      }
+    ],
+    "sourceEvidence": "現行辞書の語義と表現例。図版は独自の場面描写。",
+    "sourceQueue": "targeted-source-verified",
+    "tileIndex": 5,
+    "word": "ロマンチスト"
+  },
+  {
+    "acceptanceAt48And96": "写本に基づく中世の学問の授業と読めること。",
+    "filename": "next2048-repair227-word-84294.png",
+    "id": 84294,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "写本に基づく中世の学問の授業と読めること。",
+      "rights": "clear"
+    },
+    "meaning": "いろいろなスコラ哲学の正説。",
+    "position": 19210,
+    "postProcess": "「スコラ哲学」「教えの正説」を教材注記として後付け。",
+    "prompt": "中世欧州の大学風の教室。架空の学生と教師が共通の大判写本を囲み、教師が本文の一節を示してから学生へ静かに授業する。教会儀礼や現代の美術教室にしない。資料の文字は描かず、下部を空ける。",
+    "reading": "あかでみしずむ",
+    "record": "C:\\Users\\user\\sonohoka\\output\\shiritori-fixed-cursor-154-185-batch\\generation-preparation\\normal-quality-followup-207\\targeted-877-screen.json",
+    "referenceSha": "635df1a64cee0935845d60bb124d4a3ec2162211",
+    "representativeId": 84294,
+    "source": [
+      {
+        "dataset": "日本語WordNet 2.1 / JMdict",
+        "jmdictIds": [
+          "1015000"
+        ],
+        "license": "JMdict CC BY-SA 4.0 / WordNet License",
+        "licenseUrl": "https://www.edrdg.org/edrdg/licence.html",
+        "modified": "基本語は独自編集。その他は句点・空白のみ整形。",
+        "retrievedOn": "2026-10-29",
+        "synset": "wnja-04802079-n",
+        "title": "日本語WordNet 2.1 / JMdict",
+        "url": "https://bond-lab.github.io/wnja/jpn/downloads.html",
+        "wordnetLicense": "data/general10000/wordnet-LICENSE.txt"
+      }
+    ],
+    "sourceEvidence": "現行辞書の語義と表現例。図版は独自の場面描写。",
+    "sourceQueue": "targeted-source-verified",
+    "tileIndex": 6,
+    "word": "アカデミシズム"
+  },
+  {
+    "acceptanceAt48And96": "フィラメントそのものの長さは上下で同じ。青線が外側、橙線が中央、収縮段だけ重なり増加。崩れがあれば保留。",
+    "filename": "next2048-repair227-word-84297.png",
+    "id": 84297,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "フィラメントそのものの長さは上下で同じ。青線が外側、橙線が中央、収縮段だけ重なり増加。崩れがあれば保留。",
+      "rights": "clear"
+    },
+    "meaning": "筋肉繊維のタンパク質複合体; ミオシンとアクチンから成る; 刺激されると短くなり、筋肉の収縮を起こす。",
+    "position": 19211,
+    "postProcess": "「収縮前」「収縮後」を後付け。Z線間の距離の矢印は検品で座標を確定して描く。",
+    "prompt": "同じ向きのサルコメアを上下に一つずつ。青い細線は各両端のZ線につながり内側に伸び、橙の太線は中央に配置。下段ではZ線の間隔だけ短くし、二種の線の重なる部分が増す。余白を上下に残し、生成文字や目盛りを描かない。",
+    "reading": "あくとみおしん",
+    "record": "C:\\Users\\user\\sonohoka\\output\\shiritori-fixed-cursor-154-185-batch\\generation-preparation\\normal-quality-followup-207\\targeted-877-screen.json",
+    "referenceSha": "635df1a64cee0935845d60bb124d4a3ec2162211",
+    "representativeId": 84297,
+    "source": [
+      {
+        "dataset": "日本語WordNet 2.1 / JMdict",
+        "jmdictIds": [
+          "2477510"
+        ],
+        "license": "JMdict CC BY-SA 4.0 / WordNet License",
+        "licenseUrl": "https://www.edrdg.org/edrdg/licence.html",
+        "modified": "基本語は独自編集。その他は句点・空白のみ整形。",
+        "retrievedOn": "2026-10-29",
+        "synset": "wnja-14729737-n",
+        "title": "日本語WordNet 2.1 / JMdict",
+        "url": "https://bond-lab.github.io/wnja/jpn/downloads.html",
+        "wordnetLicense": "data/general10000/wordnet-LICENSE.txt"
+      }
+    ],
+    "sourceEvidence": "現行辞書の語義と表現例。図版は独自の場面描写。",
+    "sourceQueue": "targeted-source-verified",
+    "tileIndex": 7,
+    "visualSource": {
+      "evidence": "フィラメントの長さを維持し重なりが増える。",
+      "url": "https://openstax.org/books/biology-2e/pages/38-4-muscle-contraction-and-locomotion"
+    },
+    "word": "アクトミオシン"
+  },
+  {
+    "acceptanceAt48And96": "カビそのものとカビが作る毒素が混同されないこと。見ただけで判定できると示唆しない。",
+    "filename": "next2048-repair227-word-85543.png",
+    "id": 85543,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "カビそのものとカビが作る毒素が混同されないこと。見ただけで判定できると示唆しない。",
+      "rights": "clear"
+    },
+    "meaning": "菌類によって作り出された毒素。",
+    "position": 20084,
+    "postProcess": "「カビ」から「カビが作る毒素」へ細い矢印と文字を後付け。生成内容に胞子の移動が描かれた場合は保留。",
+    "prompt": "食品安全教材風。左側に穀物の一部に生えたカビ、右側に目には見えない別のものを拡大記号で表す空いた円。右円に菌や特定分子式を入れず、左下・右下に余白。",
+    "reading": "まいこときしん",
+    "record": "C:\\Users\\user\\sonohoka\\output\\shiritori-fixed-cursor-154-185-batch\\generation-preparation\\normal-quality-followup-207\\targeted-877-screen.json",
+    "referenceSha": "635df1a64cee0935845d60bb124d4a3ec2162211",
+    "representativeId": 85543,
+    "source": [
+      {
+        "dataset": "日本語WordNet 2.1 / JMdict",
+        "jmdictIds": [
+          "1126900"
+        ],
+        "license": "JMdict CC BY-SA 4.0 / WordNet License",
+        "licenseUrl": "https://www.edrdg.org/edrdg/licence.html",
+        "modified": "基本語は独自編集。その他は句点・空白のみ整形。",
+        "retrievedOn": "2026-10-29",
+        "synset": "wnja-15036536-n",
+        "title": "日本語WordNet 2.1 / JMdict",
+        "url": "https://bond-lab.github.io/wnja/jpn/downloads.html",
+        "wordnetLicense": "data/general10000/wordnet-LICENSE.txt"
+      }
+    ],
+    "sourceEvidence": "現行辞書の語義と表現例。図版は独自の場面描写。",
+    "sourceQueue": "targeted-source-verified",
+    "tileIndex": 8,
+    "visualSource": {
+      "evidence": "一部のカビが作る毒素。",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/mycotoxins"
+    },
+    "word": "マイコトキシン"
+  },
+  {
+    "acceptanceAt48And96": "高齢者と誕生日を読み取れ、年齢の線引きが文字を添えて明確になること。",
+    "filename": "next2048-repair227-word-98856.png",
+    "id": 98856,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "高齢者と誕生日を読み取れ、年齢の線引きが文字を添えて明確になること。",
+      "rights": "clear"
+    },
+    "meaning": "年齢が75歳以上になり、医療などのサポートが手厚くなるおじいちゃんやおばあちゃんのこと。",
+    "position": 22262,
+    "postProcess": "カードに「75歳」、下端に「原則75歳以上」を後付け。",
+    "prompt": "落ち着いた食卓で元気な高齢者一人が家族と誕生日を祝う。小さなケーキの後ろに、数字を後から入れる幅広い空白のカードを正面に立てる。医療費額や証明書、制服を描かない。",
+    "reading": "こうきこうれいしゃ",
+    "record": "output\\shiritori-fixed-cursor-154-185-batch\\generation-preparation\\fixed-order-batch-182-plus\\guard-screen-183-plus.json",
+    "referenceSha": "635df1a64cee0935845d60bb124d4a3ec2162211",
+    "representativeId": 98856,
+    "source": [
+      {
+        "jmdictIds": [
+          "2853727"
+        ],
+        "license": "CC BY-SA 4.0",
+        "reviewStatus": "source-checked-provisional",
+        "title": "JMdict / EDRDG・関連語の説明",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2853727",
+        "verification": "same-single-dictionary-noun-sense"
+      }
+    ],
+    "sourceEvidence": "現行辞書の語義と表現例。図版は独自の場面描写。",
+    "sourceQueue": "fixed-order-reviewed-remainder",
+    "tileIndex": 9,
+    "word": "こうきこうれいしゃ"
+  },
+  {
+    "acceptanceAt48And96": "右へ王朝が交代する歴史展示と読めること。",
+    "filename": "next2048-repair227-word-102880.png",
+    "id": 102880,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "右へ王朝が交代する歴史展示と読めること。",
+      "rights": "clear"
+    },
+    "meaning": "朱元璋が元を中国から退けて建てた王朝。",
+    "position": 23108,
+    "postProcess": "巻物の上側に「元」「明 1368年」と左から右への矢印を後付け。",
+    "prompt": "博物館の歴史展示風。机上に紙の古い巻物二つを横に置き、右側の巻物に新しい王朝の開始を示す無地の印影だけを描く。描写は独自、架空の肖像や特定遺物は描かない。",
+    "reading": "みん",
+    "record": "output\\shiritori-fixed-cursor-154-185-batch\\generation-preparation\\fixed-order-batch-182-plus\\guard-screen-183-plus.json",
+    "referenceSha": "635df1a64cee0935845d60bb124d4a3ec2162211",
+    "representativeId": 102880,
+    "source": [
+      {
+        "jmdictIds": [
+          "2207640"
+        ],
+        "license": "CC BY-SA 4.0",
+        "reviewStatus": "source-checked-provisional",
+        "title": "JMdict / EDRDG・関連語の説明",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2207640",
+        "verification": "same-single-dictionary-noun-sense"
+      }
+    ],
+    "sourceEvidence": "現行辞書の語義と表現例。図版は独自の場面描写。",
+    "sourceQueue": "fixed-order-reviewed-remainder",
+    "tileIndex": 10,
+    "word": "みん"
+  },
+  {
+    "acceptanceAt48And96": "本人が大事にする日常の快適さ・交流・活動の代表となり、単なる健康度に見えないこと。",
+    "filename": "next2048-repair227-word-111652.png",
+    "id": 111652,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "本人が大事にする日常の快適さ・交流・活動の代表となり、単なる健康度に見えないこと。",
+      "rights": "clear"
+    },
+    "meaning": "生活の質を表す。",
+    "position": 23263,
+    "postProcess": "下部に「生活の質」を後付け。",
+    "prompt": "同じ高齢の住人を中心に、光の入る住まいの窓辺で本人の楽しみである鉢植え、話せる同居人、使いやすい通路がまとまった一つの日常風景。幸福の押し付けや医療の記号を使わず、下に余白。",
+    "reading": "きゅーおーえる",
+    "record": "output\\shiritori-fixed-cursor-154-185-batch\\generation-preparation\\fixed-order-batch-182-plus\\guard-screen-183-plus.json",
+    "referenceSha": "635df1a64cee0935845d60bb124d4a3ec2162211",
+    "representativeId": 111652,
+    "source": [
+      {
+        "jmdictIds": [
+          "2460850"
+        ],
+        "license": "CC BY-SA 4.0",
+        "reviewStatus": "source-checked-provisional",
+        "title": "JMdict / EDRDG・関連語の説明",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2460850",
+        "verification": "same-single-dictionary-noun-sense"
+      }
+    ],
+    "sourceEvidence": "現行辞書の語義と表現例。図版は独自の場面描写。",
+    "sourceQueue": "fixed-order-reviewed-remainder",
+    "tileIndex": 11,
+    "visualSource": {
+      "evidence": "生活の質に関わる本人の認識。",
+      "url": "https://www.who.int/tools/whoqol"
+    },
+    "word": "キューオーエル"
+  },
+  {
+    "acceptanceAt48And96": "情報システムが被害を受けた結果として読めること。機器故障との区別は教材注記で付ける。",
+    "filename": "next2048-repair227-word-123994.png",
+    "id": 123994,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "情報システムが被害を受けた結果として読めること。機器故障との区別は教材注記で付ける。",
+      "rights": "clear"
+    },
+    "meaning": "コンピューターや通信の仕組みに、被害や障害を起こそうとする行為。",
+    "position": 26586,
+    "postProcess": "「意図的な攻撃で」「システムが停止」を下部に後付け。",
+    "prompt": "公共の案内所。デスクの端末が一時停止してスタッフが困り、受付の来場者が待つ。太い断線マークなど一つの結果だけを描く。攻撃者、実行手順、端末画面、実在サービスを描かない。",
+    "reading": "こうげき",
+    "record": "output\\shiritori-fixed-cursor-154-185-batch\\generation-preparation\\fixed-order-batch-182-plus\\guard-screen-183-plus.json",
+    "referenceSha": "635df1a64cee0935845d60bb124d4a3ec2162211",
+    "representativeId": 123994,
+    "source": [
+      {
+        "checkedAt": "2026-11-21",
+        "title": "EDRDG JMdict 項目 1279170 語義 3",
+        "url": "https://www.edrdg.org/jmdict/j_jmdict.html"
+      }
+    ],
+    "sourceEvidence": "現行辞書の語義と表現例。図版は独自の場面描写。",
+    "sourceQueue": "fixed-order-reviewed-remainder",
+    "tileIndex": 12,
+    "word": "攻撃"
+  },
+  {
+    "acceptanceAt48And96": "現代の4月の行事に見えず、四番目の月と分かること。",
+    "filename": "next2048-repair227-word-124323.png",
+    "id": 124323,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "現代の4月の行事に見えず、四番目の月と分かること。",
+      "rights": "clear"
+    },
+    "meaning": "昔のこよみで、一年の四番目の月。",
+    "position": 26655,
+    "postProcess": "「旧暦 四月」と、横の小さな「卯月」を後付け。花は代表的な取り合わせ。",
+    "prompt": "昔の暦を示す資料風の紙の四番目の月を、四つ並ぶ無地の小さな月カードと、横の白いウツギの花で示す。現代の曜日欄や日付升は描かない。カード上に余白。",
+    "reading": "しがつ",
+    "record": "output\\shiritori-fixed-cursor-154-185-batch\\generation-preparation\\fixed-order-batch-182-plus\\guard-screen-183-plus.json",
+    "referenceSha": "635df1a64cee0935845d60bb124d4a3ec2162211",
+    "representativeId": 124323,
+    "source": [
+      {
+        "checkedAt": "2026-11-22",
+        "title": "EDRDG JMdict 項目 1307180 語義 2",
+        "url": "https://www.edrdg.org/jmdict/j_jmdict.html"
+      }
+    ],
+    "sourceEvidence": "現行辞書の語義と表現例。図版は独自の場面描写。",
+    "sourceQueue": "fixed-order-reviewed-remainder",
+    "tileIndex": 13,
+    "word": "四月"
+  },
+  {
+    "acceptanceAt48And96": "才能の発揮が見て取れ、賞や点数を渡すだけの場面にならないこと。",
+    "filename": "next2048-repair227-word-124402.png",
+    "id": 124402,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "才能の発揮が見て取れ、賞や点数を渡すだけの場面にならないこと。",
+      "rights": "clear"
+    },
+    "meaning": "物事をうまくできる素質。「筋がいい」など。",
+    "position": 26666,
+    "postProcess": "吹き出し用余白が十分なら「筋がいい」を後付け。",
+    "prompt": "絵付けの練習を初めて教わった子が、見本の少ない簡単な花模様をすぐ自分の手で紙の上に整えて仕上げ、隣の先生が出来上がりを見て感心する。人物と紙と筆を近くにまとめる。",
+    "reading": "すじ",
+    "record": "output\\shiritori-fixed-cursor-154-185-batch\\generation-preparation\\fixed-order-batch-182-plus\\guard-screen-183-plus.json",
+    "referenceSha": "635df1a64cee0935845d60bb124d4a3ec2162211",
+    "representativeId": 124402,
+    "source": [
+      {
+        "checkedAt": "2026-11-22",
+        "title": "EDRDG JMdict 項目 1241750 語義 9",
+        "url": "https://www.edrdg.org/jmdict/j_jmdict.html"
+      }
+    ],
+    "sourceEvidence": "現行辞書の語義と表現例。図版は独自の場面描写。",
+    "sourceQueue": "fixed-order-reviewed-remainder",
+    "tileIndex": 14,
+    "word": "筋"
+  },
+  {
+    "acceptanceAt48And96": "複数の国から統一の順になることが見やすく、別の時代の日本の戦国と混同しないこと。",
+    "filename": "next2048-repair227-word-124484.png",
+    "id": 124484,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "複数の国から統一の順になることが見やすく、別の時代の日本の戦国と混同しないこと。",
+      "rights": "clear"
+    },
+    "meaning": "中国の古い歴史で、いくつもの国が勢力を争い、秦が統一するまでの時代。",
+    "position": 26674,
+    "postProcess": "上に「中国の戦国時代」、下に「前221年 秦が統一」と左から右への矢印。",
+    "prompt": "中国の古代史の博物館展示。左側の机に大きさが同じ複数の無地の国の札を離して並べ、右側に一つの札を見せる。地図、旗や具体的兵器、実在遺物の模写を描かない。",
+    "reading": "せんごくじだい",
+    "record": "output\\shiritori-fixed-cursor-154-185-batch\\generation-preparation\\fixed-order-batch-182-plus\\guard-screen-183-plus.json",
+    "referenceSha": "635df1a64cee0935845d60bb124d4a3ec2162211",
+    "representativeId": 124484,
+    "source": [
+      {
+        "checkedAt": "2026-11-22",
+        "title": "EDRDG JMdict 項目 1390220 語義 2",
+        "url": "https://www.edrdg.org/jmdict/j_jmdict.html"
+      }
+    ],
+    "sourceEvidence": "現行辞書の語義と表現例。図版は独自の場面描写。",
+    "sourceQueue": "fixed-order-reviewed-remainder",
+    "tileIndex": 15,
+    "word": "戦国時代"
+  },
+  {
+    "acceptanceAt48And96": "団体の一員が担当の役目を任される場面で、郵便ポストに見えないこと。",
+    "filename": "next2048-repair227-word-125482.png",
+    "id": 125482,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "団体の一員が担当の役目を任される場面で、郵便ポストに見えないこと。",
+      "rights": "clear"
+    },
+    "meaning": "組織で任される役目や地位。",
+    "position": 26819,
+    "postProcess": "札へ「進行係」を後付け。",
+    "prompt": "小さな地域の工作教室の準備会。三人が道具係・材料係・進行係を分担する中で、一人に机の前の新しい役目の札を手渡す。投函箱、求人広告、出世を暗示する王冠は描かない。",
+    "reading": "ぽすと",
+    "record": "output\\shiritori-fixed-cursor-154-185-batch\\generation-preparation\\fixed-order-batch-182-plus\\guard-screen-183-plus.json",
+    "referenceSha": "635df1a64cee0935845d60bb124d4a3ec2162211",
+    "representativeId": 125482,
+    "source": [
+      {
+        "checkedAt": "2026-11-23",
+        "title": "EDRDG JMdict 項目 1125150 語義 2",
+        "url": "https://www.edrdg.org/jmdict/j_jmdict.html"
+      }
+    ],
+    "sourceEvidence": "現行辞書の語義と表現例。図版は独自の場面描写。",
+    "sourceQueue": "fixed-order-reviewed-remainder",
+    "tileIndex": 16,
+    "word": "ポスト"
+  }
+]
