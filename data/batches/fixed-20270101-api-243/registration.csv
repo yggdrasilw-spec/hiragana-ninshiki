@@ -1,0 +1,602 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+129391,にい,二位,順位が一番目の次であること。,label-recovery-243-word-129391.png,三つの高さの表彰台。二番目に高い台上の競技者だけを中央寄りに目立たせ、一番高い台と一番低い台の競技者は淡く描く。各台の前面に余白を取る。 既存挿絵の表示補足：1／2／3,sheets/fixed-20270101-api-243-annotation-derivative.png,3,2027-01-01,既存の原本から作成した文字注釈つき派生シート。三つの高さの表彰台。二番目に高い台上の競技者だけを中央寄りに目立たせ、一番高い台と一番低い台の競技者は淡く描く。各台の前面に余白を取る。,data/batches/fixed-20270101-api-243/crop-evidence.json,AI生成イラスト
+129387,かいかいしき,開会式,大会や会合などの始まりに行う式。,next2048-late243-word-129387.png,架空の屋外競技会。競技用の道具は脇に整ったまま、参加者が色分けした列を作り、正面の進行役が無地の旗を掲げ会の開始を告げる。賞や表彰台は出さない。,sheets/fixed-20270101-api-243.png,1,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の屋外競技会。競技用の道具は脇に整ったまま、参加者が色分けした列を作り、正面の進行役が無地の旗を掲げ会の開始を告げる。賞や表彰台は出さない。 人が整列し競技がまだ始まっていない。閉会式や表彰に見えない。
+2. 真上から、一定間隔を保って左下から右上へ同じ向きに伸びる二本の舗装された散歩道。道の間に低い草帯を一定幅で通す。交差、合流、奥へ細くなる遠近法は使わない。 二本が交わらず、間隔と向きがそろっている。
+3. 三つの高さの表彰台。二番目に高い台上の競技者だけを中央寄りに目立たせ、一番高い台と一番低い台の競技者は淡く描く。各台の前面に余白を取る。 最上段の次の高さの選手が明確に強調される。
+4. 教室の共同作業。三人が同じ花壇を作るため、一人だけが土をならし、別の子が苗を置き、三人目が少し離れてジョウロで別の苗に水をやる。皆が同じ場所で別々の役割を担う。 一つの目的に対して、一人ずつ仕事が分かれている。
+5. 無銘の自転車を真横から大きく描く。ハンドルと前フォークのすぐ下の車輪のみ、タイヤの周囲に黄土色の輪を置く。サドルの後ろ側の車輪は無標識で淡色。 ハンドル側の車輪が一つだけ強調される。
+6. 無名の教室で、離れた机に一人ずつ座って問題用紙に答える受験者。壁に共通の試験時間を示す時計、室内を歩く監督一人。問題の文字、学校名、学校ロゴは出さない。 勉強会でなく、それぞれが監督の下で試験を受けている。
+7. 架空の昔の日本の町を斜め上から。石垣と堀のある城を一端に置き、城門から町家が並ぶ道が広がる。建物を特定の現存城や史跡に似せない。 城だけでなく、城のすぐ周りから町が広がると分かる。
+8. 小さな安全教材。地上で完成した同じ形の壁パネルを、既に立ったパネルの隣に組み付けて建物の外壁を作る場面を遠くから。手順、寸法、工具の扱いは描かない。 建物そのものより、出来上がったパネルを組み合わせる作り方が主役。
+9. 無銘の自転車の斜め真横図。サドル後方でチェーンがつながる車輪だけに濃い紫の太い輪。ハンドル直下の車輪は淡色。部品の組立手順は扱わない。 色を外しても車体全体の構造から後輪が分かり、前輪に印が移らない。
+10. 明るい白地に一枚の黄色い紙の五つ角の星形を正面から大きく置く。すべての先は外を向き、へこみも明瞭。夜空や輝く天体は描かない。 輪郭だけで星のしるしの形を認識できる。
+11. 朝の低い陽の光を受ける架空の通りで、野菜と果物を並べる屋台と買い物客。到着した箱や品出しで開場直後の様子を示す。実在の市や看板を写さない。 朝の時間帯と、客が品物を選べる市場が見える。
+12. 真上に近い視点で架空の道路。歩道を行く人は描かず、一人が横断歩道を道路の一方の側から反対へ渡っている。 道の長い方向と、渡る人の進む方向がはっきり交差する。
+13. 暗い背景のごく小さな火の上に離れて浮く橙色の粒をいくつか大きく描く。粒には尾が軽く見え、炎本体や煙のかたまりにはつながらない。点火方法や材料の扱いは描かない。 火の本体と、そこから空中へ離れた小さな粒を区別できる。
+14. 架空の運動会。棒の上の開いたかごに向け、子どもが少し離れて柔らかい布玉を投げる。かごの内側の玉と空中の玉が見え、高さが子どもの頭より上と分かる。 投げた柔らかい玉を高いかごに入れる遊びと分かる。
+15. 横から大きく二人の顔。話す子の口は聞く子の耳のすぐそばで、手を口の横に添える。聞く子は体を少し寄せる。大きな吹き出しや叫ぶ顔なし。 口と耳の距離、口を覆う手から、そっと話す耳打ちと分かる。
+16. 無名の茶室。敷物の上で客二人が膝をそろえて並び、亭主が客の目の前へ抹茶の茶碗を静かに差し出す。現存の茶室、有名な茶人、特定流派の器の意匠を描かない。 客と亭主が一つの機会に集まり、抹茶でもてなす茶会の場面。",data/batches/fixed-20270101-api-243/crop-evidence.json,AI生成イラスト
+129389,へいこう,並行,道や線などが、となり合って同じ方向にのびること。,next2048-late243-word-129389.png,真上から、一定間隔を保って左下から右上へ同じ向きに伸びる二本の舗装された散歩道。道の間に低い草帯を一定幅で通す。交差、合流、奥へ細くなる遠近法は使わない。,sheets/fixed-20270101-api-243.png,2,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の屋外競技会。競技用の道具は脇に整ったまま、参加者が色分けした列を作り、正面の進行役が無地の旗を掲げ会の開始を告げる。賞や表彰台は出さない。 人が整列し競技がまだ始まっていない。閉会式や表彰に見えない。
+2. 真上から、一定間隔を保って左下から右上へ同じ向きに伸びる二本の舗装された散歩道。道の間に低い草帯を一定幅で通す。交差、合流、奥へ細くなる遠近法は使わない。 二本が交わらず、間隔と向きがそろっている。
+3. 三つの高さの表彰台。二番目に高い台上の競技者だけを中央寄りに目立たせ、一番高い台と一番低い台の競技者は淡く描く。各台の前面に余白を取る。 最上段の次の高さの選手が明確に強調される。
+4. 教室の共同作業。三人が同じ花壇を作るため、一人だけが土をならし、別の子が苗を置き、三人目が少し離れてジョウロで別の苗に水をやる。皆が同じ場所で別々の役割を担う。 一つの目的に対して、一人ずつ仕事が分かれている。
+5. 無銘の自転車を真横から大きく描く。ハンドルと前フォークのすぐ下の車輪のみ、タイヤの周囲に黄土色の輪を置く。サドルの後ろ側の車輪は無標識で淡色。 ハンドル側の車輪が一つだけ強調される。
+6. 無名の教室で、離れた机に一人ずつ座って問題用紙に答える受験者。壁に共通の試験時間を示す時計、室内を歩く監督一人。問題の文字、学校名、学校ロゴは出さない。 勉強会でなく、それぞれが監督の下で試験を受けている。
+7. 架空の昔の日本の町を斜め上から。石垣と堀のある城を一端に置き、城門から町家が並ぶ道が広がる。建物を特定の現存城や史跡に似せない。 城だけでなく、城のすぐ周りから町が広がると分かる。
+8. 小さな安全教材。地上で完成した同じ形の壁パネルを、既に立ったパネルの隣に組み付けて建物の外壁を作る場面を遠くから。手順、寸法、工具の扱いは描かない。 建物そのものより、出来上がったパネルを組み合わせる作り方が主役。
+9. 無銘の自転車の斜め真横図。サドル後方でチェーンがつながる車輪だけに濃い紫の太い輪。ハンドル直下の車輪は淡色。部品の組立手順は扱わない。 色を外しても車体全体の構造から後輪が分かり、前輪に印が移らない。
+10. 明るい白地に一枚の黄色い紙の五つ角の星形を正面から大きく置く。すべての先は外を向き、へこみも明瞭。夜空や輝く天体は描かない。 輪郭だけで星のしるしの形を認識できる。
+11. 朝の低い陽の光を受ける架空の通りで、野菜と果物を並べる屋台と買い物客。到着した箱や品出しで開場直後の様子を示す。実在の市や看板を写さない。 朝の時間帯と、客が品物を選べる市場が見える。
+12. 真上に近い視点で架空の道路。歩道を行く人は描かず、一人が横断歩道を道路の一方の側から反対へ渡っている。 道の長い方向と、渡る人の進む方向がはっきり交差する。
+13. 暗い背景のごく小さな火の上に離れて浮く橙色の粒をいくつか大きく描く。粒には尾が軽く見え、炎本体や煙のかたまりにはつながらない。点火方法や材料の扱いは描かない。 火の本体と、そこから空中へ離れた小さな粒を区別できる。
+14. 架空の運動会。棒の上の開いたかごに向け、子どもが少し離れて柔らかい布玉を投げる。かごの内側の玉と空中の玉が見え、高さが子どもの頭より上と分かる。 投げた柔らかい玉を高いかごに入れる遊びと分かる。
+15. 横から大きく二人の顔。話す子の口は聞く子の耳のすぐそばで、手を口の横に添える。聞く子は体を少し寄せる。大きな吹き出しや叫ぶ顔なし。 口と耳の距離、口を覆う手から、そっと話す耳打ちと分かる。
+16. 無名の茶室。敷物の上で客二人が膝をそろえて並び、亭主が客の目の前へ抹茶の茶碗を静かに差し出す。現存の茶室、有名な茶人、特定流派の器の意匠を描かない。 客と亭主が一つの機会に集まり、抹茶でもてなす茶会の場面。",data/batches/fixed-20270101-api-243/crop-evidence.json,AI生成イラスト
+129392,ぶんたん,分担,一つの仕事をいくつかに分け、みんなで受け持つこと。,next2048-late243-word-129392.png,教室の共同作業。三人が同じ花壇を作るため、一人だけが土をならし、別の子が苗を置き、三人目が少し離れてジョウロで別の苗に水をやる。皆が同じ場所で別々の役割を担う。,sheets/fixed-20270101-api-243.png,4,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の屋外競技会。競技用の道具は脇に整ったまま、参加者が色分けした列を作り、正面の進行役が無地の旗を掲げ会の開始を告げる。賞や表彰台は出さない。 人が整列し競技がまだ始まっていない。閉会式や表彰に見えない。
+2. 真上から、一定間隔を保って左下から右上へ同じ向きに伸びる二本の舗装された散歩道。道の間に低い草帯を一定幅で通す。交差、合流、奥へ細くなる遠近法は使わない。 二本が交わらず、間隔と向きがそろっている。
+3. 三つの高さの表彰台。二番目に高い台上の競技者だけを中央寄りに目立たせ、一番高い台と一番低い台の競技者は淡く描く。各台の前面に余白を取る。 最上段の次の高さの選手が明確に強調される。
+4. 教室の共同作業。三人が同じ花壇を作るため、一人だけが土をならし、別の子が苗を置き、三人目が少し離れてジョウロで別の苗に水をやる。皆が同じ場所で別々の役割を担う。 一つの目的に対して、一人ずつ仕事が分かれている。
+5. 無銘の自転車を真横から大きく描く。ハンドルと前フォークのすぐ下の車輪のみ、タイヤの周囲に黄土色の輪を置く。サドルの後ろ側の車輪は無標識で淡色。 ハンドル側の車輪が一つだけ強調される。
+6. 無名の教室で、離れた机に一人ずつ座って問題用紙に答える受験者。壁に共通の試験時間を示す時計、室内を歩く監督一人。問題の文字、学校名、学校ロゴは出さない。 勉強会でなく、それぞれが監督の下で試験を受けている。
+7. 架空の昔の日本の町を斜め上から。石垣と堀のある城を一端に置き、城門から町家が並ぶ道が広がる。建物を特定の現存城や史跡に似せない。 城だけでなく、城のすぐ周りから町が広がると分かる。
+8. 小さな安全教材。地上で完成した同じ形の壁パネルを、既に立ったパネルの隣に組み付けて建物の外壁を作る場面を遠くから。手順、寸法、工具の扱いは描かない。 建物そのものより、出来上がったパネルを組み合わせる作り方が主役。
+9. 無銘の自転車の斜め真横図。サドル後方でチェーンがつながる車輪だけに濃い紫の太い輪。ハンドル直下の車輪は淡色。部品の組立手順は扱わない。 色を外しても車体全体の構造から後輪が分かり、前輪に印が移らない。
+10. 明るい白地に一枚の黄色い紙の五つ角の星形を正面から大きく置く。すべての先は外を向き、へこみも明瞭。夜空や輝く天体は描かない。 輪郭だけで星のしるしの形を認識できる。
+11. 朝の低い陽の光を受ける架空の通りで、野菜と果物を並べる屋台と買い物客。到着した箱や品出しで開場直後の様子を示す。実在の市や看板を写さない。 朝の時間帯と、客が品物を選べる市場が見える。
+12. 真上に近い視点で架空の道路。歩道を行く人は描かず、一人が横断歩道を道路の一方の側から反対へ渡っている。 道の長い方向と、渡る人の進む方向がはっきり交差する。
+13. 暗い背景のごく小さな火の上に離れて浮く橙色の粒をいくつか大きく描く。粒には尾が軽く見え、炎本体や煙のかたまりにはつながらない。点火方法や材料の扱いは描かない。 火の本体と、そこから空中へ離れた小さな粒を区別できる。
+14. 架空の運動会。棒の上の開いたかごに向け、子どもが少し離れて柔らかい布玉を投げる。かごの内側の玉と空中の玉が見え、高さが子どもの頭より上と分かる。 投げた柔らかい玉を高いかごに入れる遊びと分かる。
+15. 横から大きく二人の顔。話す子の口は聞く子の耳のすぐそばで、手を口の横に添える。聞く子は体を少し寄せる。大きな吹き出しや叫ぶ顔なし。 口と耳の距離、口を覆う手から、そっと話す耳打ちと分かる。
+16. 無名の茶室。敷物の上で客二人が膝をそろえて並び、亭主が客の目の前へ抹茶の茶碗を静かに差し出す。現存の茶室、有名な茶人、特定流派の器の意匠を描かない。 客と亭主が一つの機会に集まり、抹茶でもてなす茶会の場面。",data/batches/fixed-20270101-api-243/crop-evidence.json,AI生成イラスト
+129393,ぜんりん,前輪,自転車や車などの、前のほうについている車輪。,next2048-late243-word-129393.png,無銘の自転車を真横から大きく描く。ハンドルと前フォークのすぐ下の車輪のみ、タイヤの周囲に黄土色の輪を置く。サドルの後ろ側の車輪は無標識で淡色。,sheets/fixed-20270101-api-243.png,5,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の屋外競技会。競技用の道具は脇に整ったまま、参加者が色分けした列を作り、正面の進行役が無地の旗を掲げ会の開始を告げる。賞や表彰台は出さない。 人が整列し競技がまだ始まっていない。閉会式や表彰に見えない。
+2. 真上から、一定間隔を保って左下から右上へ同じ向きに伸びる二本の舗装された散歩道。道の間に低い草帯を一定幅で通す。交差、合流、奥へ細くなる遠近法は使わない。 二本が交わらず、間隔と向きがそろっている。
+3. 三つの高さの表彰台。二番目に高い台上の競技者だけを中央寄りに目立たせ、一番高い台と一番低い台の競技者は淡く描く。各台の前面に余白を取る。 最上段の次の高さの選手が明確に強調される。
+4. 教室の共同作業。三人が同じ花壇を作るため、一人だけが土をならし、別の子が苗を置き、三人目が少し離れてジョウロで別の苗に水をやる。皆が同じ場所で別々の役割を担う。 一つの目的に対して、一人ずつ仕事が分かれている。
+5. 無銘の自転車を真横から大きく描く。ハンドルと前フォークのすぐ下の車輪のみ、タイヤの周囲に黄土色の輪を置く。サドルの後ろ側の車輪は無標識で淡色。 ハンドル側の車輪が一つだけ強調される。
+6. 無名の教室で、離れた机に一人ずつ座って問題用紙に答える受験者。壁に共通の試験時間を示す時計、室内を歩く監督一人。問題の文字、学校名、学校ロゴは出さない。 勉強会でなく、それぞれが監督の下で試験を受けている。
+7. 架空の昔の日本の町を斜め上から。石垣と堀のある城を一端に置き、城門から町家が並ぶ道が広がる。建物を特定の現存城や史跡に似せない。 城だけでなく、城のすぐ周りから町が広がると分かる。
+8. 小さな安全教材。地上で完成した同じ形の壁パネルを、既に立ったパネルの隣に組み付けて建物の外壁を作る場面を遠くから。手順、寸法、工具の扱いは描かない。 建物そのものより、出来上がったパネルを組み合わせる作り方が主役。
+9. 無銘の自転車の斜め真横図。サドル後方でチェーンがつながる車輪だけに濃い紫の太い輪。ハンドル直下の車輪は淡色。部品の組立手順は扱わない。 色を外しても車体全体の構造から後輪が分かり、前輪に印が移らない。
+10. 明るい白地に一枚の黄色い紙の五つ角の星形を正面から大きく置く。すべての先は外を向き、へこみも明瞭。夜空や輝く天体は描かない。 輪郭だけで星のしるしの形を認識できる。
+11. 朝の低い陽の光を受ける架空の通りで、野菜と果物を並べる屋台と買い物客。到着した箱や品出しで開場直後の様子を示す。実在の市や看板を写さない。 朝の時間帯と、客が品物を選べる市場が見える。
+12. 真上に近い視点で架空の道路。歩道を行く人は描かず、一人が横断歩道を道路の一方の側から反対へ渡っている。 道の長い方向と、渡る人の進む方向がはっきり交差する。
+13. 暗い背景のごく小さな火の上に離れて浮く橙色の粒をいくつか大きく描く。粒には尾が軽く見え、炎本体や煙のかたまりにはつながらない。点火方法や材料の扱いは描かない。 火の本体と、そこから空中へ離れた小さな粒を区別できる。
+14. 架空の運動会。棒の上の開いたかごに向け、子どもが少し離れて柔らかい布玉を投げる。かごの内側の玉と空中の玉が見え、高さが子どもの頭より上と分かる。 投げた柔らかい玉を高いかごに入れる遊びと分かる。
+15. 横から大きく二人の顔。話す子の口は聞く子の耳のすぐそばで、手を口の横に添える。聞く子は体を少し寄せる。大きな吹き出しや叫ぶ顔なし。 口と耳の距離、口を覆う手から、そっと話す耳打ちと分かる。
+16. 無名の茶室。敷物の上で客二人が膝をそろえて並び、亭主が客の目の前へ抹茶の茶碗を静かに差し出す。現存の茶室、有名な茶人、特定流派の器の意匠を描かない。 客と亭主が一つの機会に集まり、抹茶でもてなす茶会の場面。",data/batches/fixed-20270101-api-243/crop-evidence.json,AI生成イラスト
+129395,じゅけん,受験,入学や資格などのために、試験を受けること。,next2048-late243-word-129395.png,無名の教室で、離れた机に一人ずつ座って問題用紙に答える受験者。壁に共通の試験時間を示す時計、室内を歩く監督一人。問題の文字、学校名、学校ロゴは出さない。,sheets/fixed-20270101-api-243.png,6,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の屋外競技会。競技用の道具は脇に整ったまま、参加者が色分けした列を作り、正面の進行役が無地の旗を掲げ会の開始を告げる。賞や表彰台は出さない。 人が整列し競技がまだ始まっていない。閉会式や表彰に見えない。
+2. 真上から、一定間隔を保って左下から右上へ同じ向きに伸びる二本の舗装された散歩道。道の間に低い草帯を一定幅で通す。交差、合流、奥へ細くなる遠近法は使わない。 二本が交わらず、間隔と向きがそろっている。
+3. 三つの高さの表彰台。二番目に高い台上の競技者だけを中央寄りに目立たせ、一番高い台と一番低い台の競技者は淡く描く。各台の前面に余白を取る。 最上段の次の高さの選手が明確に強調される。
+4. 教室の共同作業。三人が同じ花壇を作るため、一人だけが土をならし、別の子が苗を置き、三人目が少し離れてジョウロで別の苗に水をやる。皆が同じ場所で別々の役割を担う。 一つの目的に対して、一人ずつ仕事が分かれている。
+5. 無銘の自転車を真横から大きく描く。ハンドルと前フォークのすぐ下の車輪のみ、タイヤの周囲に黄土色の輪を置く。サドルの後ろ側の車輪は無標識で淡色。 ハンドル側の車輪が一つだけ強調される。
+6. 無名の教室で、離れた机に一人ずつ座って問題用紙に答える受験者。壁に共通の試験時間を示す時計、室内を歩く監督一人。問題の文字、学校名、学校ロゴは出さない。 勉強会でなく、それぞれが監督の下で試験を受けている。
+7. 架空の昔の日本の町を斜め上から。石垣と堀のある城を一端に置き、城門から町家が並ぶ道が広がる。建物を特定の現存城や史跡に似せない。 城だけでなく、城のすぐ周りから町が広がると分かる。
+8. 小さな安全教材。地上で完成した同じ形の壁パネルを、既に立ったパネルの隣に組み付けて建物の外壁を作る場面を遠くから。手順、寸法、工具の扱いは描かない。 建物そのものより、出来上がったパネルを組み合わせる作り方が主役。
+9. 無銘の自転車の斜め真横図。サドル後方でチェーンがつながる車輪だけに濃い紫の太い輪。ハンドル直下の車輪は淡色。部品の組立手順は扱わない。 色を外しても車体全体の構造から後輪が分かり、前輪に印が移らない。
+10. 明るい白地に一枚の黄色い紙の五つ角の星形を正面から大きく置く。すべての先は外を向き、へこみも明瞭。夜空や輝く天体は描かない。 輪郭だけで星のしるしの形を認識できる。
+11. 朝の低い陽の光を受ける架空の通りで、野菜と果物を並べる屋台と買い物客。到着した箱や品出しで開場直後の様子を示す。実在の市や看板を写さない。 朝の時間帯と、客が品物を選べる市場が見える。
+12. 真上に近い視点で架空の道路。歩道を行く人は描かず、一人が横断歩道を道路の一方の側から反対へ渡っている。 道の長い方向と、渡る人の進む方向がはっきり交差する。
+13. 暗い背景のごく小さな火の上に離れて浮く橙色の粒をいくつか大きく描く。粒には尾が軽く見え、炎本体や煙のかたまりにはつながらない。点火方法や材料の扱いは描かない。 火の本体と、そこから空中へ離れた小さな粒を区別できる。
+14. 架空の運動会。棒の上の開いたかごに向け、子どもが少し離れて柔らかい布玉を投げる。かごの内側の玉と空中の玉が見え、高さが子どもの頭より上と分かる。 投げた柔らかい玉を高いかごに入れる遊びと分かる。
+15. 横から大きく二人の顔。話す子の口は聞く子の耳のすぐそばで、手を口の横に添える。聞く子は体を少し寄せる。大きな吹き出しや叫ぶ顔なし。 口と耳の距離、口を覆う手から、そっと話す耳打ちと分かる。
+16. 無名の茶室。敷物の上で客二人が膝をそろえて並び、亭主が客の目の前へ抹茶の茶碗を静かに差し出す。現存の茶室、有名な茶人、特定流派の器の意匠を描かない。 客と亭主が一つの機会に集まり、抹茶でもてなす茶会の場面。",data/batches/fixed-20270101-api-243/crop-evidence.json,AI生成イラスト
+129397,じょうか,城下,城のすぐそばの土地や、城のまわりにできた町。,next2048-late243-word-129397.png,架空の昔の日本の町を斜め上から。石垣と堀のある城を一端に置き、城門から町家が並ぶ道が広がる。建物を特定の現存城や史跡に似せない。,sheets/fixed-20270101-api-243.png,7,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の屋外競技会。競技用の道具は脇に整ったまま、参加者が色分けした列を作り、正面の進行役が無地の旗を掲げ会の開始を告げる。賞や表彰台は出さない。 人が整列し競技がまだ始まっていない。閉会式や表彰に見えない。
+2. 真上から、一定間隔を保って左下から右上へ同じ向きに伸びる二本の舗装された散歩道。道の間に低い草帯を一定幅で通す。交差、合流、奥へ細くなる遠近法は使わない。 二本が交わらず、間隔と向きがそろっている。
+3. 三つの高さの表彰台。二番目に高い台上の競技者だけを中央寄りに目立たせ、一番高い台と一番低い台の競技者は淡く描く。各台の前面に余白を取る。 最上段の次の高さの選手が明確に強調される。
+4. 教室の共同作業。三人が同じ花壇を作るため、一人だけが土をならし、別の子が苗を置き、三人目が少し離れてジョウロで別の苗に水をやる。皆が同じ場所で別々の役割を担う。 一つの目的に対して、一人ずつ仕事が分かれている。
+5. 無銘の自転車を真横から大きく描く。ハンドルと前フォークのすぐ下の車輪のみ、タイヤの周囲に黄土色の輪を置く。サドルの後ろ側の車輪は無標識で淡色。 ハンドル側の車輪が一つだけ強調される。
+6. 無名の教室で、離れた机に一人ずつ座って問題用紙に答える受験者。壁に共通の試験時間を示す時計、室内を歩く監督一人。問題の文字、学校名、学校ロゴは出さない。 勉強会でなく、それぞれが監督の下で試験を受けている。
+7. 架空の昔の日本の町を斜め上から。石垣と堀のある城を一端に置き、城門から町家が並ぶ道が広がる。建物を特定の現存城や史跡に似せない。 城だけでなく、城のすぐ周りから町が広がると分かる。
+8. 小さな安全教材。地上で完成した同じ形の壁パネルを、既に立ったパネルの隣に組み付けて建物の外壁を作る場面を遠くから。手順、寸法、工具の扱いは描かない。 建物そのものより、出来上がったパネルを組み合わせる作り方が主役。
+9. 無銘の自転車の斜め真横図。サドル後方でチェーンがつながる車輪だけに濃い紫の太い輪。ハンドル直下の車輪は淡色。部品の組立手順は扱わない。 色を外しても車体全体の構造から後輪が分かり、前輪に印が移らない。
+10. 明るい白地に一枚の黄色い紙の五つ角の星形を正面から大きく置く。すべての先は外を向き、へこみも明瞭。夜空や輝く天体は描かない。 輪郭だけで星のしるしの形を認識できる。
+11. 朝の低い陽の光を受ける架空の通りで、野菜と果物を並べる屋台と買い物客。到着した箱や品出しで開場直後の様子を示す。実在の市や看板を写さない。 朝の時間帯と、客が品物を選べる市場が見える。
+12. 真上に近い視点で架空の道路。歩道を行く人は描かず、一人が横断歩道を道路の一方の側から反対へ渡っている。 道の長い方向と、渡る人の進む方向がはっきり交差する。
+13. 暗い背景のごく小さな火の上に離れて浮く橙色の粒をいくつか大きく描く。粒には尾が軽く見え、炎本体や煙のかたまりにはつながらない。点火方法や材料の扱いは描かない。 火の本体と、そこから空中へ離れた小さな粒を区別できる。
+14. 架空の運動会。棒の上の開いたかごに向け、子どもが少し離れて柔らかい布玉を投げる。かごの内側の玉と空中の玉が見え、高さが子どもの頭より上と分かる。 投げた柔らかい玉を高いかごに入れる遊びと分かる。
+15. 横から大きく二人の顔。話す子の口は聞く子の耳のすぐそばで、手を口の横に添える。聞く子は体を少し寄せる。大きな吹き出しや叫ぶ顔なし。 口と耳の距離、口を覆う手から、そっと話す耳打ちと分かる。
+16. 無名の茶室。敷物の上で客二人が膝をそろえて並び、亭主が客の目の前へ抹茶の茶碗を静かに差し出す。現存の茶室、有名な茶人、特定流派の器の意匠を描かない。 客と亭主が一つの機会に集まり、抹茶でもてなす茶会の場面。",data/batches/fixed-20270101-api-243/crop-evidence.json,AI生成イラスト
+129398,こうほう,工法,建物や橋、道路などを作る工事の方法。,next2048-late243-word-129398.png,小さな安全教材。地上で完成した同じ形の壁パネルを、既に立ったパネルの隣に組み付けて建物の外壁を作る場面を遠くから。手順、寸法、工具の扱いは描かない。,sheets/fixed-20270101-api-243.png,8,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の屋外競技会。競技用の道具は脇に整ったまま、参加者が色分けした列を作り、正面の進行役が無地の旗を掲げ会の開始を告げる。賞や表彰台は出さない。 人が整列し競技がまだ始まっていない。閉会式や表彰に見えない。
+2. 真上から、一定間隔を保って左下から右上へ同じ向きに伸びる二本の舗装された散歩道。道の間に低い草帯を一定幅で通す。交差、合流、奥へ細くなる遠近法は使わない。 二本が交わらず、間隔と向きがそろっている。
+3. 三つの高さの表彰台。二番目に高い台上の競技者だけを中央寄りに目立たせ、一番高い台と一番低い台の競技者は淡く描く。各台の前面に余白を取る。 最上段の次の高さの選手が明確に強調される。
+4. 教室の共同作業。三人が同じ花壇を作るため、一人だけが土をならし、別の子が苗を置き、三人目が少し離れてジョウロで別の苗に水をやる。皆が同じ場所で別々の役割を担う。 一つの目的に対して、一人ずつ仕事が分かれている。
+5. 無銘の自転車を真横から大きく描く。ハンドルと前フォークのすぐ下の車輪のみ、タイヤの周囲に黄土色の輪を置く。サドルの後ろ側の車輪は無標識で淡色。 ハンドル側の車輪が一つだけ強調される。
+6. 無名の教室で、離れた机に一人ずつ座って問題用紙に答える受験者。壁に共通の試験時間を示す時計、室内を歩く監督一人。問題の文字、学校名、学校ロゴは出さない。 勉強会でなく、それぞれが監督の下で試験を受けている。
+7. 架空の昔の日本の町を斜め上から。石垣と堀のある城を一端に置き、城門から町家が並ぶ道が広がる。建物を特定の現存城や史跡に似せない。 城だけでなく、城のすぐ周りから町が広がると分かる。
+8. 小さな安全教材。地上で完成した同じ形の壁パネルを、既に立ったパネルの隣に組み付けて建物の外壁を作る場面を遠くから。手順、寸法、工具の扱いは描かない。 建物そのものより、出来上がったパネルを組み合わせる作り方が主役。
+9. 無銘の自転車の斜め真横図。サドル後方でチェーンがつながる車輪だけに濃い紫の太い輪。ハンドル直下の車輪は淡色。部品の組立手順は扱わない。 色を外しても車体全体の構造から後輪が分かり、前輪に印が移らない。
+10. 明るい白地に一枚の黄色い紙の五つ角の星形を正面から大きく置く。すべての先は外を向き、へこみも明瞭。夜空や輝く天体は描かない。 輪郭だけで星のしるしの形を認識できる。
+11. 朝の低い陽の光を受ける架空の通りで、野菜と果物を並べる屋台と買い物客。到着した箱や品出しで開場直後の様子を示す。実在の市や看板を写さない。 朝の時間帯と、客が品物を選べる市場が見える。
+12. 真上に近い視点で架空の道路。歩道を行く人は描かず、一人が横断歩道を道路の一方の側から反対へ渡っている。 道の長い方向と、渡る人の進む方向がはっきり交差する。
+13. 暗い背景のごく小さな火の上に離れて浮く橙色の粒をいくつか大きく描く。粒には尾が軽く見え、炎本体や煙のかたまりにはつながらない。点火方法や材料の扱いは描かない。 火の本体と、そこから空中へ離れた小さな粒を区別できる。
+14. 架空の運動会。棒の上の開いたかごに向け、子どもが少し離れて柔らかい布玉を投げる。かごの内側の玉と空中の玉が見え、高さが子どもの頭より上と分かる。 投げた柔らかい玉を高いかごに入れる遊びと分かる。
+15. 横から大きく二人の顔。話す子の口は聞く子の耳のすぐそばで、手を口の横に添える。聞く子は体を少し寄せる。大きな吹き出しや叫ぶ顔なし。 口と耳の距離、口を覆う手から、そっと話す耳打ちと分かる。
+16. 無名の茶室。敷物の上で客二人が膝をそろえて並び、亭主が客の目の前へ抹茶の茶碗を静かに差し出す。現存の茶室、有名な茶人、特定流派の器の意匠を描かない。 客と亭主が一つの機会に集まり、抹茶でもてなす茶会の場面。",data/batches/fixed-20270101-api-243/crop-evidence.json,AI生成イラスト
+129399,こうりん,後輪,自転車や車などの、後ろのほうについている車輪。,next2048-late243-word-129399.png,無銘の自転車の斜め真横図。サドル後方でチェーンがつながる車輪だけに濃い紫の太い輪。ハンドル直下の車輪は淡色。部品の組立手順は扱わない。,sheets/fixed-20270101-api-243.png,9,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の屋外競技会。競技用の道具は脇に整ったまま、参加者が色分けした列を作り、正面の進行役が無地の旗を掲げ会の開始を告げる。賞や表彰台は出さない。 人が整列し競技がまだ始まっていない。閉会式や表彰に見えない。
+2. 真上から、一定間隔を保って左下から右上へ同じ向きに伸びる二本の舗装された散歩道。道の間に低い草帯を一定幅で通す。交差、合流、奥へ細くなる遠近法は使わない。 二本が交わらず、間隔と向きがそろっている。
+3. 三つの高さの表彰台。二番目に高い台上の競技者だけを中央寄りに目立たせ、一番高い台と一番低い台の競技者は淡く描く。各台の前面に余白を取る。 最上段の次の高さの選手が明確に強調される。
+4. 教室の共同作業。三人が同じ花壇を作るため、一人だけが土をならし、別の子が苗を置き、三人目が少し離れてジョウロで別の苗に水をやる。皆が同じ場所で別々の役割を担う。 一つの目的に対して、一人ずつ仕事が分かれている。
+5. 無銘の自転車を真横から大きく描く。ハンドルと前フォークのすぐ下の車輪のみ、タイヤの周囲に黄土色の輪を置く。サドルの後ろ側の車輪は無標識で淡色。 ハンドル側の車輪が一つだけ強調される。
+6. 無名の教室で、離れた机に一人ずつ座って問題用紙に答える受験者。壁に共通の試験時間を示す時計、室内を歩く監督一人。問題の文字、学校名、学校ロゴは出さない。 勉強会でなく、それぞれが監督の下で試験を受けている。
+7. 架空の昔の日本の町を斜め上から。石垣と堀のある城を一端に置き、城門から町家が並ぶ道が広がる。建物を特定の現存城や史跡に似せない。 城だけでなく、城のすぐ周りから町が広がると分かる。
+8. 小さな安全教材。地上で完成した同じ形の壁パネルを、既に立ったパネルの隣に組み付けて建物の外壁を作る場面を遠くから。手順、寸法、工具の扱いは描かない。 建物そのものより、出来上がったパネルを組み合わせる作り方が主役。
+9. 無銘の自転車の斜め真横図。サドル後方でチェーンがつながる車輪だけに濃い紫の太い輪。ハンドル直下の車輪は淡色。部品の組立手順は扱わない。 色を外しても車体全体の構造から後輪が分かり、前輪に印が移らない。
+10. 明るい白地に一枚の黄色い紙の五つ角の星形を正面から大きく置く。すべての先は外を向き、へこみも明瞭。夜空や輝く天体は描かない。 輪郭だけで星のしるしの形を認識できる。
+11. 朝の低い陽の光を受ける架空の通りで、野菜と果物を並べる屋台と買い物客。到着した箱や品出しで開場直後の様子を示す。実在の市や看板を写さない。 朝の時間帯と、客が品物を選べる市場が見える。
+12. 真上に近い視点で架空の道路。歩道を行く人は描かず、一人が横断歩道を道路の一方の側から反対へ渡っている。 道の長い方向と、渡る人の進む方向がはっきり交差する。
+13. 暗い背景のごく小さな火の上に離れて浮く橙色の粒をいくつか大きく描く。粒には尾が軽く見え、炎本体や煙のかたまりにはつながらない。点火方法や材料の扱いは描かない。 火の本体と、そこから空中へ離れた小さな粒を区別できる。
+14. 架空の運動会。棒の上の開いたかごに向け、子どもが少し離れて柔らかい布玉を投げる。かごの内側の玉と空中の玉が見え、高さが子どもの頭より上と分かる。 投げた柔らかい玉を高いかごに入れる遊びと分かる。
+15. 横から大きく二人の顔。話す子の口は聞く子の耳のすぐそばで、手を口の横に添える。聞く子は体を少し寄せる。大きな吹き出しや叫ぶ顔なし。 口と耳の距離、口を覆う手から、そっと話す耳打ちと分かる。
+16. 無名の茶室。敷物の上で客二人が膝をそろえて並び、亭主が客の目の前へ抹茶の茶碗を静かに差し出す。現存の茶室、有名な茶人、特定流派の器の意匠を描かない。 客と亭主が一つの機会に集まり、抹茶でもてなす茶会の場面。",data/batches/fixed-20270101-api-243/crop-evidence.json,AI生成イラスト
+129400,ほしがた,星形,いくつものとがった先が外に向いた、星のしるしのような形。,next2048-late243-word-129400.png,明るい白地に一枚の黄色い紙の五つ角の星形を正面から大きく置く。すべての先は外を向き、へこみも明瞭。夜空や輝く天体は描かない。,sheets/fixed-20270101-api-243.png,10,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の屋外競技会。競技用の道具は脇に整ったまま、参加者が色分けした列を作り、正面の進行役が無地の旗を掲げ会の開始を告げる。賞や表彰台は出さない。 人が整列し競技がまだ始まっていない。閉会式や表彰に見えない。
+2. 真上から、一定間隔を保って左下から右上へ同じ向きに伸びる二本の舗装された散歩道。道の間に低い草帯を一定幅で通す。交差、合流、奥へ細くなる遠近法は使わない。 二本が交わらず、間隔と向きがそろっている。
+3. 三つの高さの表彰台。二番目に高い台上の競技者だけを中央寄りに目立たせ、一番高い台と一番低い台の競技者は淡く描く。各台の前面に余白を取る。 最上段の次の高さの選手が明確に強調される。
+4. 教室の共同作業。三人が同じ花壇を作るため、一人だけが土をならし、別の子が苗を置き、三人目が少し離れてジョウロで別の苗に水をやる。皆が同じ場所で別々の役割を担う。 一つの目的に対して、一人ずつ仕事が分かれている。
+5. 無銘の自転車を真横から大きく描く。ハンドルと前フォークのすぐ下の車輪のみ、タイヤの周囲に黄土色の輪を置く。サドルの後ろ側の車輪は無標識で淡色。 ハンドル側の車輪が一つだけ強調される。
+6. 無名の教室で、離れた机に一人ずつ座って問題用紙に答える受験者。壁に共通の試験時間を示す時計、室内を歩く監督一人。問題の文字、学校名、学校ロゴは出さない。 勉強会でなく、それぞれが監督の下で試験を受けている。
+7. 架空の昔の日本の町を斜め上から。石垣と堀のある城を一端に置き、城門から町家が並ぶ道が広がる。建物を特定の現存城や史跡に似せない。 城だけでなく、城のすぐ周りから町が広がると分かる。
+8. 小さな安全教材。地上で完成した同じ形の壁パネルを、既に立ったパネルの隣に組み付けて建物の外壁を作る場面を遠くから。手順、寸法、工具の扱いは描かない。 建物そのものより、出来上がったパネルを組み合わせる作り方が主役。
+9. 無銘の自転車の斜め真横図。サドル後方でチェーンがつながる車輪だけに濃い紫の太い輪。ハンドル直下の車輪は淡色。部品の組立手順は扱わない。 色を外しても車体全体の構造から後輪が分かり、前輪に印が移らない。
+10. 明るい白地に一枚の黄色い紙の五つ角の星形を正面から大きく置く。すべての先は外を向き、へこみも明瞭。夜空や輝く天体は描かない。 輪郭だけで星のしるしの形を認識できる。
+11. 朝の低い陽の光を受ける架空の通りで、野菜と果物を並べる屋台と買い物客。到着した箱や品出しで開場直後の様子を示す。実在の市や看板を写さない。 朝の時間帯と、客が品物を選べる市場が見える。
+12. 真上に近い視点で架空の道路。歩道を行く人は描かず、一人が横断歩道を道路の一方の側から反対へ渡っている。 道の長い方向と、渡る人の進む方向がはっきり交差する。
+13. 暗い背景のごく小さな火の上に離れて浮く橙色の粒をいくつか大きく描く。粒には尾が軽く見え、炎本体や煙のかたまりにはつながらない。点火方法や材料の扱いは描かない。 火の本体と、そこから空中へ離れた小さな粒を区別できる。
+14. 架空の運動会。棒の上の開いたかごに向け、子どもが少し離れて柔らかい布玉を投げる。かごの内側の玉と空中の玉が見え、高さが子どもの頭より上と分かる。 投げた柔らかい玉を高いかごに入れる遊びと分かる。
+15. 横から大きく二人の顔。話す子の口は聞く子の耳のすぐそばで、手を口の横に添える。聞く子は体を少し寄せる。大きな吹き出しや叫ぶ顔なし。 口と耳の距離、口を覆う手から、そっと話す耳打ちと分かる。
+16. 無名の茶室。敷物の上で客二人が膝をそろえて並び、亭主が客の目の前へ抹茶の茶碗を静かに差し出す。現存の茶室、有名な茶人、特定流派の器の意匠を描かない。 客と亭主が一つの機会に集まり、抹茶でもてなす茶会の場面。",data/batches/fixed-20270101-api-243/crop-evidence.json,AI生成イラスト
+129401,あさいち,朝市,朝のうちに開かれる市場。,next2048-late243-word-129401.png,朝の低い陽の光を受ける架空の通りで、野菜と果物を並べる屋台と買い物客。到着した箱や品出しで開場直後の様子を示す。実在の市や看板を写さない。,sheets/fixed-20270101-api-243.png,11,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の屋外競技会。競技用の道具は脇に整ったまま、参加者が色分けした列を作り、正面の進行役が無地の旗を掲げ会の開始を告げる。賞や表彰台は出さない。 人が整列し競技がまだ始まっていない。閉会式や表彰に見えない。
+2. 真上から、一定間隔を保って左下から右上へ同じ向きに伸びる二本の舗装された散歩道。道の間に低い草帯を一定幅で通す。交差、合流、奥へ細くなる遠近法は使わない。 二本が交わらず、間隔と向きがそろっている。
+3. 三つの高さの表彰台。二番目に高い台上の競技者だけを中央寄りに目立たせ、一番高い台と一番低い台の競技者は淡く描く。各台の前面に余白を取る。 最上段の次の高さの選手が明確に強調される。
+4. 教室の共同作業。三人が同じ花壇を作るため、一人だけが土をならし、別の子が苗を置き、三人目が少し離れてジョウロで別の苗に水をやる。皆が同じ場所で別々の役割を担う。 一つの目的に対して、一人ずつ仕事が分かれている。
+5. 無銘の自転車を真横から大きく描く。ハンドルと前フォークのすぐ下の車輪のみ、タイヤの周囲に黄土色の輪を置く。サドルの後ろ側の車輪は無標識で淡色。 ハンドル側の車輪が一つだけ強調される。
+6. 無名の教室で、離れた机に一人ずつ座って問題用紙に答える受験者。壁に共通の試験時間を示す時計、室内を歩く監督一人。問題の文字、学校名、学校ロゴは出さない。 勉強会でなく、それぞれが監督の下で試験を受けている。
+7. 架空の昔の日本の町を斜め上から。石垣と堀のある城を一端に置き、城門から町家が並ぶ道が広がる。建物を特定の現存城や史跡に似せない。 城だけでなく、城のすぐ周りから町が広がると分かる。
+8. 小さな安全教材。地上で完成した同じ形の壁パネルを、既に立ったパネルの隣に組み付けて建物の外壁を作る場面を遠くから。手順、寸法、工具の扱いは描かない。 建物そのものより、出来上がったパネルを組み合わせる作り方が主役。
+9. 無銘の自転車の斜め真横図。サドル後方でチェーンがつながる車輪だけに濃い紫の太い輪。ハンドル直下の車輪は淡色。部品の組立手順は扱わない。 色を外しても車体全体の構造から後輪が分かり、前輪に印が移らない。
+10. 明るい白地に一枚の黄色い紙の五つ角の星形を正面から大きく置く。すべての先は外を向き、へこみも明瞭。夜空や輝く天体は描かない。 輪郭だけで星のしるしの形を認識できる。
+11. 朝の低い陽の光を受ける架空の通りで、野菜と果物を並べる屋台と買い物客。到着した箱や品出しで開場直後の様子を示す。実在の市や看板を写さない。 朝の時間帯と、客が品物を選べる市場が見える。
+12. 真上に近い視点で架空の道路。歩道を行く人は描かず、一人が横断歩道を道路の一方の側から反対へ渡っている。 道の長い方向と、渡る人の進む方向がはっきり交差する。
+13. 暗い背景のごく小さな火の上に離れて浮く橙色の粒をいくつか大きく描く。粒には尾が軽く見え、炎本体や煙のかたまりにはつながらない。点火方法や材料の扱いは描かない。 火の本体と、そこから空中へ離れた小さな粒を区別できる。
+14. 架空の運動会。棒の上の開いたかごに向け、子どもが少し離れて柔らかい布玉を投げる。かごの内側の玉と空中の玉が見え、高さが子どもの頭より上と分かる。 投げた柔らかい玉を高いかごに入れる遊びと分かる。
+15. 横から大きく二人の顔。話す子の口は聞く子の耳のすぐそばで、手を口の横に添える。聞く子は体を少し寄せる。大きな吹き出しや叫ぶ顔なし。 口と耳の距離、口を覆う手から、そっと話す耳打ちと分かる。
+16. 無名の茶室。敷物の上で客二人が膝をそろえて並び、亭主が客の目の前へ抹茶の茶碗を静かに差し出す。現存の茶室、有名な茶人、特定流派の器の意匠を描かない。 客と亭主が一つの機会に集まり、抹茶でもてなす茶会の場面。",data/batches/fixed-20270101-api-243/crop-evidence.json,AI生成イラスト
+129404,よこぎる,横切る,道や広い場所などを、一方の側から反対の側へ通って行く。,next2048-late243-word-129404.png,真上に近い視点で架空の道路。歩道を行く人は描かず、一人が横断歩道を道路の一方の側から反対へ渡っている。,sheets/fixed-20270101-api-243.png,12,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の屋外競技会。競技用の道具は脇に整ったまま、参加者が色分けした列を作り、正面の進行役が無地の旗を掲げ会の開始を告げる。賞や表彰台は出さない。 人が整列し競技がまだ始まっていない。閉会式や表彰に見えない。
+2. 真上から、一定間隔を保って左下から右上へ同じ向きに伸びる二本の舗装された散歩道。道の間に低い草帯を一定幅で通す。交差、合流、奥へ細くなる遠近法は使わない。 二本が交わらず、間隔と向きがそろっている。
+3. 三つの高さの表彰台。二番目に高い台上の競技者だけを中央寄りに目立たせ、一番高い台と一番低い台の競技者は淡く描く。各台の前面に余白を取る。 最上段の次の高さの選手が明確に強調される。
+4. 教室の共同作業。三人が同じ花壇を作るため、一人だけが土をならし、別の子が苗を置き、三人目が少し離れてジョウロで別の苗に水をやる。皆が同じ場所で別々の役割を担う。 一つの目的に対して、一人ずつ仕事が分かれている。
+5. 無銘の自転車を真横から大きく描く。ハンドルと前フォークのすぐ下の車輪のみ、タイヤの周囲に黄土色の輪を置く。サドルの後ろ側の車輪は無標識で淡色。 ハンドル側の車輪が一つだけ強調される。
+6. 無名の教室で、離れた机に一人ずつ座って問題用紙に答える受験者。壁に共通の試験時間を示す時計、室内を歩く監督一人。問題の文字、学校名、学校ロゴは出さない。 勉強会でなく、それぞれが監督の下で試験を受けている。
+7. 架空の昔の日本の町を斜め上から。石垣と堀のある城を一端に置き、城門から町家が並ぶ道が広がる。建物を特定の現存城や史跡に似せない。 城だけでなく、城のすぐ周りから町が広がると分かる。
+8. 小さな安全教材。地上で完成した同じ形の壁パネルを、既に立ったパネルの隣に組み付けて建物の外壁を作る場面を遠くから。手順、寸法、工具の扱いは描かない。 建物そのものより、出来上がったパネルを組み合わせる作り方が主役。
+9. 無銘の自転車の斜め真横図。サドル後方でチェーンがつながる車輪だけに濃い紫の太い輪。ハンドル直下の車輪は淡色。部品の組立手順は扱わない。 色を外しても車体全体の構造から後輪が分かり、前輪に印が移らない。
+10. 明るい白地に一枚の黄色い紙の五つ角の星形を正面から大きく置く。すべての先は外を向き、へこみも明瞭。夜空や輝く天体は描かない。 輪郭だけで星のしるしの形を認識できる。
+11. 朝の低い陽の光を受ける架空の通りで、野菜と果物を並べる屋台と買い物客。到着した箱や品出しで開場直後の様子を示す。実在の市や看板を写さない。 朝の時間帯と、客が品物を選べる市場が見える。
+12. 真上に近い視点で架空の道路。歩道を行く人は描かず、一人が横断歩道を道路の一方の側から反対へ渡っている。 道の長い方向と、渡る人の進む方向がはっきり交差する。
+13. 暗い背景のごく小さな火の上に離れて浮く橙色の粒をいくつか大きく描く。粒には尾が軽く見え、炎本体や煙のかたまりにはつながらない。点火方法や材料の扱いは描かない。 火の本体と、そこから空中へ離れた小さな粒を区別できる。
+14. 架空の運動会。棒の上の開いたかごに向け、子どもが少し離れて柔らかい布玉を投げる。かごの内側の玉と空中の玉が見え、高さが子どもの頭より上と分かる。 投げた柔らかい玉を高いかごに入れる遊びと分かる。
+15. 横から大きく二人の顔。話す子の口は聞く子の耳のすぐそばで、手を口の横に添える。聞く子は体を少し寄せる。大きな吹き出しや叫ぶ顔なし。 口と耳の距離、口を覆う手から、そっと話す耳打ちと分かる。
+16. 無名の茶室。敷物の上で客二人が膝をそろえて並び、亭主が客の目の前へ抹茶の茶碗を静かに差し出す。現存の茶室、有名な茶人、特定流派の器の意匠を描かない。 客と亭主が一つの機会に集まり、抹茶でもてなす茶会の場面。",data/batches/fixed-20270101-api-243/crop-evidence.json,AI生成イラスト
+129408,ひのこ,火の粉,燃えているものから飛び散る、小さな火のつぶ。,next2048-late243-word-129408.png,暗い背景のごく小さな火の上に離れて浮く橙色の粒をいくつか大きく描く。粒には尾が軽く見え、炎本体や煙のかたまりにはつながらない。点火方法や材料の扱いは描かない。,sheets/fixed-20270101-api-243.png,13,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の屋外競技会。競技用の道具は脇に整ったまま、参加者が色分けした列を作り、正面の進行役が無地の旗を掲げ会の開始を告げる。賞や表彰台は出さない。 人が整列し競技がまだ始まっていない。閉会式や表彰に見えない。
+2. 真上から、一定間隔を保って左下から右上へ同じ向きに伸びる二本の舗装された散歩道。道の間に低い草帯を一定幅で通す。交差、合流、奥へ細くなる遠近法は使わない。 二本が交わらず、間隔と向きがそろっている。
+3. 三つの高さの表彰台。二番目に高い台上の競技者だけを中央寄りに目立たせ、一番高い台と一番低い台の競技者は淡く描く。各台の前面に余白を取る。 最上段の次の高さの選手が明確に強調される。
+4. 教室の共同作業。三人が同じ花壇を作るため、一人だけが土をならし、別の子が苗を置き、三人目が少し離れてジョウロで別の苗に水をやる。皆が同じ場所で別々の役割を担う。 一つの目的に対して、一人ずつ仕事が分かれている。
+5. 無銘の自転車を真横から大きく描く。ハンドルと前フォークのすぐ下の車輪のみ、タイヤの周囲に黄土色の輪を置く。サドルの後ろ側の車輪は無標識で淡色。 ハンドル側の車輪が一つだけ強調される。
+6. 無名の教室で、離れた机に一人ずつ座って問題用紙に答える受験者。壁に共通の試験時間を示す時計、室内を歩く監督一人。問題の文字、学校名、学校ロゴは出さない。 勉強会でなく、それぞれが監督の下で試験を受けている。
+7. 架空の昔の日本の町を斜め上から。石垣と堀のある城を一端に置き、城門から町家が並ぶ道が広がる。建物を特定の現存城や史跡に似せない。 城だけでなく、城のすぐ周りから町が広がると分かる。
+8. 小さな安全教材。地上で完成した同じ形の壁パネルを、既に立ったパネルの隣に組み付けて建物の外壁を作る場面を遠くから。手順、寸法、工具の扱いは描かない。 建物そのものより、出来上がったパネルを組み合わせる作り方が主役。
+9. 無銘の自転車の斜め真横図。サドル後方でチェーンがつながる車輪だけに濃い紫の太い輪。ハンドル直下の車輪は淡色。部品の組立手順は扱わない。 色を外しても車体全体の構造から後輪が分かり、前輪に印が移らない。
+10. 明るい白地に一枚の黄色い紙の五つ角の星形を正面から大きく置く。すべての先は外を向き、へこみも明瞭。夜空や輝く天体は描かない。 輪郭だけで星のしるしの形を認識できる。
+11. 朝の低い陽の光を受ける架空の通りで、野菜と果物を並べる屋台と買い物客。到着した箱や品出しで開場直後の様子を示す。実在の市や看板を写さない。 朝の時間帯と、客が品物を選べる市場が見える。
+12. 真上に近い視点で架空の道路。歩道を行く人は描かず、一人が横断歩道を道路の一方の側から反対へ渡っている。 道の長い方向と、渡る人の進む方向がはっきり交差する。
+13. 暗い背景のごく小さな火の上に離れて浮く橙色の粒をいくつか大きく描く。粒には尾が軽く見え、炎本体や煙のかたまりにはつながらない。点火方法や材料の扱いは描かない。 火の本体と、そこから空中へ離れた小さな粒を区別できる。
+14. 架空の運動会。棒の上の開いたかごに向け、子どもが少し離れて柔らかい布玉を投げる。かごの内側の玉と空中の玉が見え、高さが子どもの頭より上と分かる。 投げた柔らかい玉を高いかごに入れる遊びと分かる。
+15. 横から大きく二人の顔。話す子の口は聞く子の耳のすぐそばで、手を口の横に添える。聞く子は体を少し寄せる。大きな吹き出しや叫ぶ顔なし。 口と耳の距離、口を覆う手から、そっと話す耳打ちと分かる。
+16. 無名の茶室。敷物の上で客二人が膝をそろえて並び、亭主が客の目の前へ抹茶の茶碗を静かに差し出す。現存の茶室、有名な茶人、特定流派の器の意匠を描かない。 客と亭主が一つの機会に集まり、抹茶でもてなす茶会の場面。",data/batches/fixed-20270101-api-243/crop-evidence.json,AI生成イラスト
+129409,たまいれ,玉入れ,玉を投げて高いかごに入れ、入った数を競う遊び。,next2048-late243-word-129409.png,架空の運動会。棒の上の開いたかごに向け、子どもが少し離れて柔らかい布玉を投げる。かごの内側の玉と空中の玉が見え、高さが子どもの頭より上と分かる。,sheets/fixed-20270101-api-243.png,14,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の屋外競技会。競技用の道具は脇に整ったまま、参加者が色分けした列を作り、正面の進行役が無地の旗を掲げ会の開始を告げる。賞や表彰台は出さない。 人が整列し競技がまだ始まっていない。閉会式や表彰に見えない。
+2. 真上から、一定間隔を保って左下から右上へ同じ向きに伸びる二本の舗装された散歩道。道の間に低い草帯を一定幅で通す。交差、合流、奥へ細くなる遠近法は使わない。 二本が交わらず、間隔と向きがそろっている。
+3. 三つの高さの表彰台。二番目に高い台上の競技者だけを中央寄りに目立たせ、一番高い台と一番低い台の競技者は淡く描く。各台の前面に余白を取る。 最上段の次の高さの選手が明確に強調される。
+4. 教室の共同作業。三人が同じ花壇を作るため、一人だけが土をならし、別の子が苗を置き、三人目が少し離れてジョウロで別の苗に水をやる。皆が同じ場所で別々の役割を担う。 一つの目的に対して、一人ずつ仕事が分かれている。
+5. 無銘の自転車を真横から大きく描く。ハンドルと前フォークのすぐ下の車輪のみ、タイヤの周囲に黄土色の輪を置く。サドルの後ろ側の車輪は無標識で淡色。 ハンドル側の車輪が一つだけ強調される。
+6. 無名の教室で、離れた机に一人ずつ座って問題用紙に答える受験者。壁に共通の試験時間を示す時計、室内を歩く監督一人。問題の文字、学校名、学校ロゴは出さない。 勉強会でなく、それぞれが監督の下で試験を受けている。
+7. 架空の昔の日本の町を斜め上から。石垣と堀のある城を一端に置き、城門から町家が並ぶ道が広がる。建物を特定の現存城や史跡に似せない。 城だけでなく、城のすぐ周りから町が広がると分かる。
+8. 小さな安全教材。地上で完成した同じ形の壁パネルを、既に立ったパネルの隣に組み付けて建物の外壁を作る場面を遠くから。手順、寸法、工具の扱いは描かない。 建物そのものより、出来上がったパネルを組み合わせる作り方が主役。
+9. 無銘の自転車の斜め真横図。サドル後方でチェーンがつながる車輪だけに濃い紫の太い輪。ハンドル直下の車輪は淡色。部品の組立手順は扱わない。 色を外しても車体全体の構造から後輪が分かり、前輪に印が移らない。
+10. 明るい白地に一枚の黄色い紙の五つ角の星形を正面から大きく置く。すべての先は外を向き、へこみも明瞭。夜空や輝く天体は描かない。 輪郭だけで星のしるしの形を認識できる。
+11. 朝の低い陽の光を受ける架空の通りで、野菜と果物を並べる屋台と買い物客。到着した箱や品出しで開場直後の様子を示す。実在の市や看板を写さない。 朝の時間帯と、客が品物を選べる市場が見える。
+12. 真上に近い視点で架空の道路。歩道を行く人は描かず、一人が横断歩道を道路の一方の側から反対へ渡っている。 道の長い方向と、渡る人の進む方向がはっきり交差する。
+13. 暗い背景のごく小さな火の上に離れて浮く橙色の粒をいくつか大きく描く。粒には尾が軽く見え、炎本体や煙のかたまりにはつながらない。点火方法や材料の扱いは描かない。 火の本体と、そこから空中へ離れた小さな粒を区別できる。
+14. 架空の運動会。棒の上の開いたかごに向け、子どもが少し離れて柔らかい布玉を投げる。かごの内側の玉と空中の玉が見え、高さが子どもの頭より上と分かる。 投げた柔らかい玉を高いかごに入れる遊びと分かる。
+15. 横から大きく二人の顔。話す子の口は聞く子の耳のすぐそばで、手を口の横に添える。聞く子は体を少し寄せる。大きな吹き出しや叫ぶ顔なし。 口と耳の距離、口を覆う手から、そっと話す耳打ちと分かる。
+16. 無名の茶室。敷物の上で客二人が膝をそろえて並び、亭主が客の目の前へ抹茶の茶碗を静かに差し出す。現存の茶室、有名な茶人、特定流派の器の意匠を描かない。 客と亭主が一つの機会に集まり、抹茶でもてなす茶会の場面。",data/batches/fixed-20270101-api-243/crop-evidence.json,AI生成イラスト
+129414,みみうち,耳打ち,ほかの人に聞こえないよう、相手の耳もとでそっと話すこと。,next2048-late243-word-129414.png,横から大きく二人の顔。話す子の口は聞く子の耳のすぐそばで、手を口の横に添える。聞く子は体を少し寄せる。大きな吹き出しや叫ぶ顔なし。,sheets/fixed-20270101-api-243.png,15,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の屋外競技会。競技用の道具は脇に整ったまま、参加者が色分けした列を作り、正面の進行役が無地の旗を掲げ会の開始を告げる。賞や表彰台は出さない。 人が整列し競技がまだ始まっていない。閉会式や表彰に見えない。
+2. 真上から、一定間隔を保って左下から右上へ同じ向きに伸びる二本の舗装された散歩道。道の間に低い草帯を一定幅で通す。交差、合流、奥へ細くなる遠近法は使わない。 二本が交わらず、間隔と向きがそろっている。
+3. 三つの高さの表彰台。二番目に高い台上の競技者だけを中央寄りに目立たせ、一番高い台と一番低い台の競技者は淡く描く。各台の前面に余白を取る。 最上段の次の高さの選手が明確に強調される。
+4. 教室の共同作業。三人が同じ花壇を作るため、一人だけが土をならし、別の子が苗を置き、三人目が少し離れてジョウロで別の苗に水をやる。皆が同じ場所で別々の役割を担う。 一つの目的に対して、一人ずつ仕事が分かれている。
+5. 無銘の自転車を真横から大きく描く。ハンドルと前フォークのすぐ下の車輪のみ、タイヤの周囲に黄土色の輪を置く。サドルの後ろ側の車輪は無標識で淡色。 ハンドル側の車輪が一つだけ強調される。
+6. 無名の教室で、離れた机に一人ずつ座って問題用紙に答える受験者。壁に共通の試験時間を示す時計、室内を歩く監督一人。問題の文字、学校名、学校ロゴは出さない。 勉強会でなく、それぞれが監督の下で試験を受けている。
+7. 架空の昔の日本の町を斜め上から。石垣と堀のある城を一端に置き、城門から町家が並ぶ道が広がる。建物を特定の現存城や史跡に似せない。 城だけでなく、城のすぐ周りから町が広がると分かる。
+8. 小さな安全教材。地上で完成した同じ形の壁パネルを、既に立ったパネルの隣に組み付けて建物の外壁を作る場面を遠くから。手順、寸法、工具の扱いは描かない。 建物そのものより、出来上がったパネルを組み合わせる作り方が主役。
+9. 無銘の自転車の斜め真横図。サドル後方でチェーンがつながる車輪だけに濃い紫の太い輪。ハンドル直下の車輪は淡色。部品の組立手順は扱わない。 色を外しても車体全体の構造から後輪が分かり、前輪に印が移らない。
+10. 明るい白地に一枚の黄色い紙の五つ角の星形を正面から大きく置く。すべての先は外を向き、へこみも明瞭。夜空や輝く天体は描かない。 輪郭だけで星のしるしの形を認識できる。
+11. 朝の低い陽の光を受ける架空の通りで、野菜と果物を並べる屋台と買い物客。到着した箱や品出しで開場直後の様子を示す。実在の市や看板を写さない。 朝の時間帯と、客が品物を選べる市場が見える。
+12. 真上に近い視点で架空の道路。歩道を行く人は描かず、一人が横断歩道を道路の一方の側から反対へ渡っている。 道の長い方向と、渡る人の進む方向がはっきり交差する。
+13. 暗い背景のごく小さな火の上に離れて浮く橙色の粒をいくつか大きく描く。粒には尾が軽く見え、炎本体や煙のかたまりにはつながらない。点火方法や材料の扱いは描かない。 火の本体と、そこから空中へ離れた小さな粒を区別できる。
+14. 架空の運動会。棒の上の開いたかごに向け、子どもが少し離れて柔らかい布玉を投げる。かごの内側の玉と空中の玉が見え、高さが子どもの頭より上と分かる。 投げた柔らかい玉を高いかごに入れる遊びと分かる。
+15. 横から大きく二人の顔。話す子の口は聞く子の耳のすぐそばで、手を口の横に添える。聞く子は体を少し寄せる。大きな吹き出しや叫ぶ顔なし。 口と耳の距離、口を覆う手から、そっと話す耳打ちと分かる。
+16. 無名の茶室。敷物の上で客二人が膝をそろえて並び、亭主が客の目の前へ抹茶の茶碗を静かに差し出す。現存の茶室、有名な茶人、特定流派の器の意匠を描かない。 客と亭主が一つの機会に集まり、抹茶でもてなす茶会の場面。",data/batches/fixed-20270101-api-243/crop-evidence.json,AI生成イラスト
+129416,ちゃかい,茶会,客を招き、抹茶などを用意して作法にそって楽しむ集まり。,next2048-late243-word-129416.png,無名の茶室。敷物の上で客二人が膝をそろえて並び、亭主が客の目の前へ抹茶の茶碗を静かに差し出す。現存の茶室、有名な茶人、特定流派の器の意匠を描かない。,sheets/fixed-20270101-api-243.png,16,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 架空の屋外競技会。競技用の道具は脇に整ったまま、参加者が色分けした列を作り、正面の進行役が無地の旗を掲げ会の開始を告げる。賞や表彰台は出さない。 人が整列し競技がまだ始まっていない。閉会式や表彰に見えない。
+2. 真上から、一定間隔を保って左下から右上へ同じ向きに伸びる二本の舗装された散歩道。道の間に低い草帯を一定幅で通す。交差、合流、奥へ細くなる遠近法は使わない。 二本が交わらず、間隔と向きがそろっている。
+3. 三つの高さの表彰台。二番目に高い台上の競技者だけを中央寄りに目立たせ、一番高い台と一番低い台の競技者は淡く描く。各台の前面に余白を取る。 最上段の次の高さの選手が明確に強調される。
+4. 教室の共同作業。三人が同じ花壇を作るため、一人だけが土をならし、別の子が苗を置き、三人目が少し離れてジョウロで別の苗に水をやる。皆が同じ場所で別々の役割を担う。 一つの目的に対して、一人ずつ仕事が分かれている。
+5. 無銘の自転車を真横から大きく描く。ハンドルと前フォークのすぐ下の車輪のみ、タイヤの周囲に黄土色の輪を置く。サドルの後ろ側の車輪は無標識で淡色。 ハンドル側の車輪が一つだけ強調される。
+6. 無名の教室で、離れた机に一人ずつ座って問題用紙に答える受験者。壁に共通の試験時間を示す時計、室内を歩く監督一人。問題の文字、学校名、学校ロゴは出さない。 勉強会でなく、それぞれが監督の下で試験を受けている。
+7. 架空の昔の日本の町を斜め上から。石垣と堀のある城を一端に置き、城門から町家が並ぶ道が広がる。建物を特定の現存城や史跡に似せない。 城だけでなく、城のすぐ周りから町が広がると分かる。
+8. 小さな安全教材。地上で完成した同じ形の壁パネルを、既に立ったパネルの隣に組み付けて建物の外壁を作る場面を遠くから。手順、寸法、工具の扱いは描かない。 建物そのものより、出来上がったパネルを組み合わせる作り方が主役。
+9. 無銘の自転車の斜め真横図。サドル後方でチェーンがつながる車輪だけに濃い紫の太い輪。ハンドル直下の車輪は淡色。部品の組立手順は扱わない。 色を外しても車体全体の構造から後輪が分かり、前輪に印が移らない。
+10. 明るい白地に一枚の黄色い紙の五つ角の星形を正面から大きく置く。すべての先は外を向き、へこみも明瞭。夜空や輝く天体は描かない。 輪郭だけで星のしるしの形を認識できる。
+11. 朝の低い陽の光を受ける架空の通りで、野菜と果物を並べる屋台と買い物客。到着した箱や品出しで開場直後の様子を示す。実在の市や看板を写さない。 朝の時間帯と、客が品物を選べる市場が見える。
+12. 真上に近い視点で架空の道路。歩道を行く人は描かず、一人が横断歩道を道路の一方の側から反対へ渡っている。 道の長い方向と、渡る人の進む方向がはっきり交差する。
+13. 暗い背景のごく小さな火の上に離れて浮く橙色の粒をいくつか大きく描く。粒には尾が軽く見え、炎本体や煙のかたまりにはつながらない。点火方法や材料の扱いは描かない。 火の本体と、そこから空中へ離れた小さな粒を区別できる。
+14. 架空の運動会。棒の上の開いたかごに向け、子どもが少し離れて柔らかい布玉を投げる。かごの内側の玉と空中の玉が見え、高さが子どもの頭より上と分かる。 投げた柔らかい玉を高いかごに入れる遊びと分かる。
+15. 横から大きく二人の顔。話す子の口は聞く子の耳のすぐそばで、手を口の横に添える。聞く子は体を少し寄せる。大きな吹き出しや叫ぶ顔なし。 口と耳の距離、口を覆う手から、そっと話す耳打ちと分かる。
+16. 無名の茶室。敷物の上で客二人が膝をそろえて並び、亭主が客の目の前へ抹茶の茶碗を静かに差し出す。現存の茶室、有名な茶人、特定流派の器の意匠を描かない。 客と亭主が一つの機会に集まり、抹茶でもてなす茶会の場面。",data/batches/fixed-20270101-api-243/crop-evidence.json,AI生成イラスト
