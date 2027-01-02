@@ -1,0 +1,641 @@
+id,reading,word,meaning,filename,scene,sourceSheet,tileIndex,generatedAt,prompt,cropValidation,credit
+129479,あめあがり,雨上がり,雨が降りやんで、まだあたりがぬれているころ。,next2048-late246-word-129479.png,雨がやんだ直後の歩道。樹木と水たまりはぬれて反射し、閉じた傘を持つ通行人一人。雲の切れ間から光が差し、降る雨の線はない。,sheets/fixed-20270101-api-246.png,1,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 雨がやんだ直後の歩道。樹木と水たまりはぬれて反射し、閉じた傘を持つ通行人一人。雲の切れ間から光が差し、降る雨の線はない。 地面はぬれているが雨が降り続いていないと分かる。
+2. 机の上の少量のこぼれた水。広がりかけた水と乾いた本の間に布を置いてせき止め、布の奥側は乾いたまま。電気製品は描かない。 既に広がり始めた水がさらに進むのを止めている。
+3. 同じ食材を、小鍋から皿へ並べ直している手元を斜め上から。皿には食べやすい小分けの野菜と主菜が空間を保って整列し、加熱中の場面にはしない。 料理を仕上げの皿に整える動作がわかる。
+4. ぬれた布で泥の付いた靴の表面を洗う手元を拡大。表面に付いた茶色の泥と洗って現れたきれいな布地を一足の中で比べる。薬品や銘柄はなし。 洗う前後の表面が同じ靴だと分かり、汚れが取り除かれている。
+5. 家庭の制作机の上の、染料で着色した現代の絞り染め布を中心に、赤と青の染まった繊維と白く残った形が見える。特定作家や伝統模様の複製はしない。 印刷柄の絵でなく、染めた布である手がかりが布地と色の入り方で示される。
+6. 机に重ねた二枚の布の端を、頭に色付きの玉がある待ち針数本で一時的に止めた状態を拡大。糸が通る縫い針や安全ピンではない。皮膚に刺さる描写なし。 布のずれを止める針の位置と特徴的な頭部が見える。
+7. 無地の長方形のカードを二枚並べる。右のカードは幅より高さがかなり長く、左に小さい正方形を置く。遠近法や斜めの歪みは使わない。 縦と横の長さを形だけで比較できる。
+8. 架空の庭。しゃがんだ子どもが手招きし、離れた場所から無銘の首輪の犬がその子に向かって近づく。ひもで引っ張ったり餌を持ったりしない。 子どもの合図と、犬がその子の近くへ来る関係が同時に見える。
+9. 草がまばらな広い平面の砂地を近くから。細かな砂粒、乾いた足あと、草の境界が見える。海や砂漠の砂丘が主役にならないように平らな地面を描く。 土がむき出しという一般像でなく、砂が多い表面と分かる。
+10. 木の棒の上にかけた細い布の端が、重さで上から下へだらりと落ちている。布の支点と下端が一つの画面に見え、誰も引いていない。 上で支えられ、端が重さで下へたれる向きが見える。
+11. 台所の流しで無銘の固い果物の表面を水だけで洗うところ。蛇口の透明な水と洗っている手、果物を大きく描く。洗剤や泡は使わない。 水を使った洗浄であることが見え、泡をすすぐ絵とは区別できる。
+12. 同じ椅子に座る同じ人の二場面。左では身体が浅く斜めに座り、右では一度座り直して奥に深く腰かける。立ち上がって別の椅子へ行く絵にしない。 座る場所が同じで、座り方だけを直すことが分かる。
+13. 透明皿に少量の明るい砂。皿の外側へ近づいた無銘の磁石に近い位置だけに黒い細粒が集まり、周囲に明るい砂が残る。黒い粒を粉の雲にしない。 砂の中の黒い粒が磁石に反応していることが見える。
+14. 卓上で長い糸を一つの小さな円筒に巻き集める手元。すでに筒に何周か糸があり、机の上から来る一本の糸がその巻きに続く。 同じ糸が輪を重ねて軸の周囲へ集まっている。
+15. 公園の一本の垂直な登り棒と、そこを手と足でのぼる児童一人。周囲に安全用マットのある架空の遊具広場。横棒やはしごと違う一本の構造を全体で見せる。 一本の棒を上へ登る遊具と分かる。
+16. 人も建物もない土の地面。地表に一つの長い細い裂け目が続き、縁で左右の土の面が分かれている。地下の構造や災害再現はしない。 土面そのものが裂けており、塗られた線や浅い踏み跡とは区別できる。",data/batches/fixed-20270101-api-246/crop-evidence.json,AI生成イラスト
+129481,くいとめる,食い止める,よくないことが広がったり、これ以上進んだりしないように止める。,next2048-late246-word-129481.png,机の上の少量のこぼれた水。広がりかけた水と乾いた本の間に布を置いてせき止め、布の奥側は乾いたまま。電気製品は描かない。,sheets/fixed-20270101-api-246.png,2,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 雨がやんだ直後の歩道。樹木と水たまりはぬれて反射し、閉じた傘を持つ通行人一人。雲の切れ間から光が差し、降る雨の線はない。 地面はぬれているが雨が降り続いていないと分かる。
+2. 机の上の少量のこぼれた水。広がりかけた水と乾いた本の間に布を置いてせき止め、布の奥側は乾いたまま。電気製品は描かない。 既に広がり始めた水がさらに進むのを止めている。
+3. 同じ食材を、小鍋から皿へ並べ直している手元を斜め上から。皿には食べやすい小分けの野菜と主菜が空間を保って整列し、加熱中の場面にはしない。 料理を仕上げの皿に整える動作がわかる。
+4. ぬれた布で泥の付いた靴の表面を洗う手元を拡大。表面に付いた茶色の泥と洗って現れたきれいな布地を一足の中で比べる。薬品や銘柄はなし。 洗う前後の表面が同じ靴だと分かり、汚れが取り除かれている。
+5. 家庭の制作机の上の、染料で着色した現代の絞り染め布を中心に、赤と青の染まった繊維と白く残った形が見える。特定作家や伝統模様の複製はしない。 印刷柄の絵でなく、染めた布である手がかりが布地と色の入り方で示される。
+6. 机に重ねた二枚の布の端を、頭に色付きの玉がある待ち針数本で一時的に止めた状態を拡大。糸が通る縫い針や安全ピンではない。皮膚に刺さる描写なし。 布のずれを止める針の位置と特徴的な頭部が見える。
+7. 無地の長方形のカードを二枚並べる。右のカードは幅より高さがかなり長く、左に小さい正方形を置く。遠近法や斜めの歪みは使わない。 縦と横の長さを形だけで比較できる。
+8. 架空の庭。しゃがんだ子どもが手招きし、離れた場所から無銘の首輪の犬がその子に向かって近づく。ひもで引っ張ったり餌を持ったりしない。 子どもの合図と、犬がその子の近くへ来る関係が同時に見える。
+9. 草がまばらな広い平面の砂地を近くから。細かな砂粒、乾いた足あと、草の境界が見える。海や砂漠の砂丘が主役にならないように平らな地面を描く。 土がむき出しという一般像でなく、砂が多い表面と分かる。
+10. 木の棒の上にかけた細い布の端が、重さで上から下へだらりと落ちている。布の支点と下端が一つの画面に見え、誰も引いていない。 上で支えられ、端が重さで下へたれる向きが見える。
+11. 台所の流しで無銘の固い果物の表面を水だけで洗うところ。蛇口の透明な水と洗っている手、果物を大きく描く。洗剤や泡は使わない。 水を使った洗浄であることが見え、泡をすすぐ絵とは区別できる。
+12. 同じ椅子に座る同じ人の二場面。左では身体が浅く斜めに座り、右では一度座り直して奥に深く腰かける。立ち上がって別の椅子へ行く絵にしない。 座る場所が同じで、座り方だけを直すことが分かる。
+13. 透明皿に少量の明るい砂。皿の外側へ近づいた無銘の磁石に近い位置だけに黒い細粒が集まり、周囲に明るい砂が残る。黒い粒を粉の雲にしない。 砂の中の黒い粒が磁石に反応していることが見える。
+14. 卓上で長い糸を一つの小さな円筒に巻き集める手元。すでに筒に何周か糸があり、机の上から来る一本の糸がその巻きに続く。 同じ糸が輪を重ねて軸の周囲へ集まっている。
+15. 公園の一本の垂直な登り棒と、そこを手と足でのぼる児童一人。周囲に安全用マットのある架空の遊具広場。横棒やはしごと違う一本の構造を全体で見せる。 一本の棒を上へ登る遊具と分かる。
+16. 人も建物もない土の地面。地表に一つの長い細い裂け目が続き、縁で左右の土の面が分かれている。地下の構造や災害再現はしない。 土面そのものが裂けており、塗られた線や浅い踏み跡とは区別できる。",data/batches/fixed-20270101-api-246/crop-evidence.json,AI生成イラスト
+129484,もりつける,盛り付ける,料理を食べやすく、見た目も整うように皿にのせる。,next2048-late246-word-129484.png,同じ食材を、小鍋から皿へ並べ直している手元を斜め上から。皿には食べやすい小分けの野菜と主菜が空間を保って整列し、加熱中の場面にはしない。,sheets/fixed-20270101-api-246.png,3,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 雨がやんだ直後の歩道。樹木と水たまりはぬれて反射し、閉じた傘を持つ通行人一人。雲の切れ間から光が差し、降る雨の線はない。 地面はぬれているが雨が降り続いていないと分かる。
+2. 机の上の少量のこぼれた水。広がりかけた水と乾いた本の間に布を置いてせき止め、布の奥側は乾いたまま。電気製品は描かない。 既に広がり始めた水がさらに進むのを止めている。
+3. 同じ食材を、小鍋から皿へ並べ直している手元を斜め上から。皿には食べやすい小分けの野菜と主菜が空間を保って整列し、加熱中の場面にはしない。 料理を仕上げの皿に整える動作がわかる。
+4. ぬれた布で泥の付いた靴の表面を洗う手元を拡大。表面に付いた茶色の泥と洗って現れたきれいな布地を一足の中で比べる。薬品や銘柄はなし。 洗う前後の表面が同じ靴だと分かり、汚れが取り除かれている。
+5. 家庭の制作机の上の、染料で着色した現代の絞り染め布を中心に、赤と青の染まった繊維と白く残った形が見える。特定作家や伝統模様の複製はしない。 印刷柄の絵でなく、染めた布である手がかりが布地と色の入り方で示される。
+6. 机に重ねた二枚の布の端を、頭に色付きの玉がある待ち針数本で一時的に止めた状態を拡大。糸が通る縫い針や安全ピンではない。皮膚に刺さる描写なし。 布のずれを止める針の位置と特徴的な頭部が見える。
+7. 無地の長方形のカードを二枚並べる。右のカードは幅より高さがかなり長く、左に小さい正方形を置く。遠近法や斜めの歪みは使わない。 縦と横の長さを形だけで比較できる。
+8. 架空の庭。しゃがんだ子どもが手招きし、離れた場所から無銘の首輪の犬がその子に向かって近づく。ひもで引っ張ったり餌を持ったりしない。 子どもの合図と、犬がその子の近くへ来る関係が同時に見える。
+9. 草がまばらな広い平面の砂地を近くから。細かな砂粒、乾いた足あと、草の境界が見える。海や砂漠の砂丘が主役にならないように平らな地面を描く。 土がむき出しという一般像でなく、砂が多い表面と分かる。
+10. 木の棒の上にかけた細い布の端が、重さで上から下へだらりと落ちている。布の支点と下端が一つの画面に見え、誰も引いていない。 上で支えられ、端が重さで下へたれる向きが見える。
+11. 台所の流しで無銘の固い果物の表面を水だけで洗うところ。蛇口の透明な水と洗っている手、果物を大きく描く。洗剤や泡は使わない。 水を使った洗浄であることが見え、泡をすすぐ絵とは区別できる。
+12. 同じ椅子に座る同じ人の二場面。左では身体が浅く斜めに座り、右では一度座り直して奥に深く腰かける。立ち上がって別の椅子へ行く絵にしない。 座る場所が同じで、座り方だけを直すことが分かる。
+13. 透明皿に少量の明るい砂。皿の外側へ近づいた無銘の磁石に近い位置だけに黒い細粒が集まり、周囲に明るい砂が残る。黒い粒を粉の雲にしない。 砂の中の黒い粒が磁石に反応していることが見える。
+14. 卓上で長い糸を一つの小さな円筒に巻き集める手元。すでに筒に何周か糸があり、机の上から来る一本の糸がその巻きに続く。 同じ糸が輪を重ねて軸の周囲へ集まっている。
+15. 公園の一本の垂直な登り棒と、そこを手と足でのぼる児童一人。周囲に安全用マットのある架空の遊具広場。横棒やはしごと違う一本の構造を全体で見せる。 一本の棒を上へ登る遊具と分かる。
+16. 人も建物もない土の地面。地表に一つの長い細い裂け目が続き、縁で左右の土の面が分かれている。地下の構造や災害再現はしない。 土面そのものが裂けており、塗られた線や浅い踏み跡とは区別できる。",data/batches/fixed-20270101-api-246/crop-evidence.json,AI生成イラスト
+129485,あらいおとす,洗い落とす,水などで洗って、表面についている汚れを取る。,next2048-late246-word-129485.png,ぬれた布で泥の付いた靴の表面を洗う手元を拡大。表面に付いた茶色の泥と洗って現れたきれいな布地を一足の中で比べる。薬品や銘柄はなし。,sheets/fixed-20270101-api-246.png,4,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 雨がやんだ直後の歩道。樹木と水たまりはぬれて反射し、閉じた傘を持つ通行人一人。雲の切れ間から光が差し、降る雨の線はない。 地面はぬれているが雨が降り続いていないと分かる。
+2. 机の上の少量のこぼれた水。広がりかけた水と乾いた本の間に布を置いてせき止め、布の奥側は乾いたまま。電気製品は描かない。 既に広がり始めた水がさらに進むのを止めている。
+3. 同じ食材を、小鍋から皿へ並べ直している手元を斜め上から。皿には食べやすい小分けの野菜と主菜が空間を保って整列し、加熱中の場面にはしない。 料理を仕上げの皿に整える動作がわかる。
+4. ぬれた布で泥の付いた靴の表面を洗う手元を拡大。表面に付いた茶色の泥と洗って現れたきれいな布地を一足の中で比べる。薬品や銘柄はなし。 洗う前後の表面が同じ靴だと分かり、汚れが取り除かれている。
+5. 家庭の制作机の上の、染料で着色した現代の絞り染め布を中心に、赤と青の染まった繊維と白く残った形が見える。特定作家や伝統模様の複製はしない。 印刷柄の絵でなく、染めた布である手がかりが布地と色の入り方で示される。
+6. 机に重ねた二枚の布の端を、頭に色付きの玉がある待ち針数本で一時的に止めた状態を拡大。糸が通る縫い針や安全ピンではない。皮膚に刺さる描写なし。 布のずれを止める針の位置と特徴的な頭部が見える。
+7. 無地の長方形のカードを二枚並べる。右のカードは幅より高さがかなり長く、左に小さい正方形を置く。遠近法や斜めの歪みは使わない。 縦と横の長さを形だけで比較できる。
+8. 架空の庭。しゃがんだ子どもが手招きし、離れた場所から無銘の首輪の犬がその子に向かって近づく。ひもで引っ張ったり餌を持ったりしない。 子どもの合図と、犬がその子の近くへ来る関係が同時に見える。
+9. 草がまばらな広い平面の砂地を近くから。細かな砂粒、乾いた足あと、草の境界が見える。海や砂漠の砂丘が主役にならないように平らな地面を描く。 土がむき出しという一般像でなく、砂が多い表面と分かる。
+10. 木の棒の上にかけた細い布の端が、重さで上から下へだらりと落ちている。布の支点と下端が一つの画面に見え、誰も引いていない。 上で支えられ、端が重さで下へたれる向きが見える。
+11. 台所の流しで無銘の固い果物の表面を水だけで洗うところ。蛇口の透明な水と洗っている手、果物を大きく描く。洗剤や泡は使わない。 水を使った洗浄であることが見え、泡をすすぐ絵とは区別できる。
+12. 同じ椅子に座る同じ人の二場面。左では身体が浅く斜めに座り、右では一度座り直して奥に深く腰かける。立ち上がって別の椅子へ行く絵にしない。 座る場所が同じで、座り方だけを直すことが分かる。
+13. 透明皿に少量の明るい砂。皿の外側へ近づいた無銘の磁石に近い位置だけに黒い細粒が集まり、周囲に明るい砂が残る。黒い粒を粉の雲にしない。 砂の中の黒い粒が磁石に反応していることが見える。
+14. 卓上で長い糸を一つの小さな円筒に巻き集める手元。すでに筒に何周か糸があり、机の上から来る一本の糸がその巻きに続く。 同じ糸が輪を重ねて軸の周囲へ集まっている。
+15. 公園の一本の垂直な登り棒と、そこを手と足でのぼる児童一人。周囲に安全用マットのある架空の遊具広場。横棒やはしごと違う一本の構造を全体で見せる。 一本の棒を上へ登る遊具と分かる。
+16. 人も建物もない土の地面。地表に一つの長い細い裂け目が続き、縁で左右の土の面が分かれている。地下の構造や災害再現はしない。 土面そのものが裂けており、塗られた線や浅い踏み跡とは区別できる。",data/batches/fixed-20270101-api-246/crop-evidence.json,AI生成イラスト
+129488,そめもの,染め物,染料で色やもようを付けた布などの品物。,next2048-late246-word-129488.png,家庭の制作机の上の、染料で着色した現代の絞り染め布を中心に、赤と青の染まった繊維と白く残った形が見える。特定作家や伝統模様の複製はしない。,sheets/fixed-20270101-api-246.png,5,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 雨がやんだ直後の歩道。樹木と水たまりはぬれて反射し、閉じた傘を持つ通行人一人。雲の切れ間から光が差し、降る雨の線はない。 地面はぬれているが雨が降り続いていないと分かる。
+2. 机の上の少量のこぼれた水。広がりかけた水と乾いた本の間に布を置いてせき止め、布の奥側は乾いたまま。電気製品は描かない。 既に広がり始めた水がさらに進むのを止めている。
+3. 同じ食材を、小鍋から皿へ並べ直している手元を斜め上から。皿には食べやすい小分けの野菜と主菜が空間を保って整列し、加熱中の場面にはしない。 料理を仕上げの皿に整える動作がわかる。
+4. ぬれた布で泥の付いた靴の表面を洗う手元を拡大。表面に付いた茶色の泥と洗って現れたきれいな布地を一足の中で比べる。薬品や銘柄はなし。 洗う前後の表面が同じ靴だと分かり、汚れが取り除かれている。
+5. 家庭の制作机の上の、染料で着色した現代の絞り染め布を中心に、赤と青の染まった繊維と白く残った形が見える。特定作家や伝統模様の複製はしない。 印刷柄の絵でなく、染めた布である手がかりが布地と色の入り方で示される。
+6. 机に重ねた二枚の布の端を、頭に色付きの玉がある待ち針数本で一時的に止めた状態を拡大。糸が通る縫い針や安全ピンではない。皮膚に刺さる描写なし。 布のずれを止める針の位置と特徴的な頭部が見える。
+7. 無地の長方形のカードを二枚並べる。右のカードは幅より高さがかなり長く、左に小さい正方形を置く。遠近法や斜めの歪みは使わない。 縦と横の長さを形だけで比較できる。
+8. 架空の庭。しゃがんだ子どもが手招きし、離れた場所から無銘の首輪の犬がその子に向かって近づく。ひもで引っ張ったり餌を持ったりしない。 子どもの合図と、犬がその子の近くへ来る関係が同時に見える。
+9. 草がまばらな広い平面の砂地を近くから。細かな砂粒、乾いた足あと、草の境界が見える。海や砂漠の砂丘が主役にならないように平らな地面を描く。 土がむき出しという一般像でなく、砂が多い表面と分かる。
+10. 木の棒の上にかけた細い布の端が、重さで上から下へだらりと落ちている。布の支点と下端が一つの画面に見え、誰も引いていない。 上で支えられ、端が重さで下へたれる向きが見える。
+11. 台所の流しで無銘の固い果物の表面を水だけで洗うところ。蛇口の透明な水と洗っている手、果物を大きく描く。洗剤や泡は使わない。 水を使った洗浄であることが見え、泡をすすぐ絵とは区別できる。
+12. 同じ椅子に座る同じ人の二場面。左では身体が浅く斜めに座り、右では一度座り直して奥に深く腰かける。立ち上がって別の椅子へ行く絵にしない。 座る場所が同じで、座り方だけを直すことが分かる。
+13. 透明皿に少量の明るい砂。皿の外側へ近づいた無銘の磁石に近い位置だけに黒い細粒が集まり、周囲に明るい砂が残る。黒い粒を粉の雲にしない。 砂の中の黒い粒が磁石に反応していることが見える。
+14. 卓上で長い糸を一つの小さな円筒に巻き集める手元。すでに筒に何周か糸があり、机の上から来る一本の糸がその巻きに続く。 同じ糸が輪を重ねて軸の周囲へ集まっている。
+15. 公園の一本の垂直な登り棒と、そこを手と足でのぼる児童一人。周囲に安全用マットのある架空の遊具広場。横棒やはしごと違う一本の構造を全体で見せる。 一本の棒を上へ登る遊具と分かる。
+16. 人も建物もない土の地面。地表に一つの長い細い裂け目が続き、縁で左右の土の面が分かれている。地下の構造や災害再現はしない。 土面そのものが裂けており、塗られた線や浅い踏み跡とは区別できる。",data/batches/fixed-20270101-api-246/crop-evidence.json,AI生成イラスト
+129489,まちばり,待ち針,布をぬう前に、布どうしがずれないように仮にとめる針。,next2048-late246-word-129489.png,机に重ねた二枚の布の端を、頭に色付きの玉がある待ち針数本で一時的に止めた状態を拡大。糸が通る縫い針や安全ピンではない。皮膚に刺さる描写なし。,sheets/fixed-20270101-api-246.png,6,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 雨がやんだ直後の歩道。樹木と水たまりはぬれて反射し、閉じた傘を持つ通行人一人。雲の切れ間から光が差し、降る雨の線はない。 地面はぬれているが雨が降り続いていないと分かる。
+2. 机の上の少量のこぼれた水。広がりかけた水と乾いた本の間に布を置いてせき止め、布の奥側は乾いたまま。電気製品は描かない。 既に広がり始めた水がさらに進むのを止めている。
+3. 同じ食材を、小鍋から皿へ並べ直している手元を斜め上から。皿には食べやすい小分けの野菜と主菜が空間を保って整列し、加熱中の場面にはしない。 料理を仕上げの皿に整える動作がわかる。
+4. ぬれた布で泥の付いた靴の表面を洗う手元を拡大。表面に付いた茶色の泥と洗って現れたきれいな布地を一足の中で比べる。薬品や銘柄はなし。 洗う前後の表面が同じ靴だと分かり、汚れが取り除かれている。
+5. 家庭の制作机の上の、染料で着色した現代の絞り染め布を中心に、赤と青の染まった繊維と白く残った形が見える。特定作家や伝統模様の複製はしない。 印刷柄の絵でなく、染めた布である手がかりが布地と色の入り方で示される。
+6. 机に重ねた二枚の布の端を、頭に色付きの玉がある待ち針数本で一時的に止めた状態を拡大。糸が通る縫い針や安全ピンではない。皮膚に刺さる描写なし。 布のずれを止める針の位置と特徴的な頭部が見える。
+7. 無地の長方形のカードを二枚並べる。右のカードは幅より高さがかなり長く、左に小さい正方形を置く。遠近法や斜めの歪みは使わない。 縦と横の長さを形だけで比較できる。
+8. 架空の庭。しゃがんだ子どもが手招きし、離れた場所から無銘の首輪の犬がその子に向かって近づく。ひもで引っ張ったり餌を持ったりしない。 子どもの合図と、犬がその子の近くへ来る関係が同時に見える。
+9. 草がまばらな広い平面の砂地を近くから。細かな砂粒、乾いた足あと、草の境界が見える。海や砂漠の砂丘が主役にならないように平らな地面を描く。 土がむき出しという一般像でなく、砂が多い表面と分かる。
+10. 木の棒の上にかけた細い布の端が、重さで上から下へだらりと落ちている。布の支点と下端が一つの画面に見え、誰も引いていない。 上で支えられ、端が重さで下へたれる向きが見える。
+11. 台所の流しで無銘の固い果物の表面を水だけで洗うところ。蛇口の透明な水と洗っている手、果物を大きく描く。洗剤や泡は使わない。 水を使った洗浄であることが見え、泡をすすぐ絵とは区別できる。
+12. 同じ椅子に座る同じ人の二場面。左では身体が浅く斜めに座り、右では一度座り直して奥に深く腰かける。立ち上がって別の椅子へ行く絵にしない。 座る場所が同じで、座り方だけを直すことが分かる。
+13. 透明皿に少量の明るい砂。皿の外側へ近づいた無銘の磁石に近い位置だけに黒い細粒が集まり、周囲に明るい砂が残る。黒い粒を粉の雲にしない。 砂の中の黒い粒が磁石に反応していることが見える。
+14. 卓上で長い糸を一つの小さな円筒に巻き集める手元。すでに筒に何周か糸があり、机の上から来る一本の糸がその巻きに続く。 同じ糸が輪を重ねて軸の周囲へ集まっている。
+15. 公園の一本の垂直な登り棒と、そこを手と足でのぼる児童一人。周囲に安全用マットのある架空の遊具広場。横棒やはしごと違う一本の構造を全体で見せる。 一本の棒を上へ登る遊具と分かる。
+16. 人も建物もない土の地面。地表に一つの長い細い裂け目が続き、縁で左右の土の面が分かれている。地下の構造や災害再現はしない。 土面そのものが裂けており、塗られた線や浅い踏み跡とは区別できる。",data/batches/fixed-20270101-api-246/crop-evidence.json,AI生成イラスト
+129491,たてなが,縦長,横よりも縦のほうが長い形。,next2048-late246-word-129491.png,無地の長方形のカードを二枚並べる。右のカードは幅より高さがかなり長く、左に小さい正方形を置く。遠近法や斜めの歪みは使わない。,sheets/fixed-20270101-api-246.png,7,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 雨がやんだ直後の歩道。樹木と水たまりはぬれて反射し、閉じた傘を持つ通行人一人。雲の切れ間から光が差し、降る雨の線はない。 地面はぬれているが雨が降り続いていないと分かる。
+2. 机の上の少量のこぼれた水。広がりかけた水と乾いた本の間に布を置いてせき止め、布の奥側は乾いたまま。電気製品は描かない。 既に広がり始めた水がさらに進むのを止めている。
+3. 同じ食材を、小鍋から皿へ並べ直している手元を斜め上から。皿には食べやすい小分けの野菜と主菜が空間を保って整列し、加熱中の場面にはしない。 料理を仕上げの皿に整える動作がわかる。
+4. ぬれた布で泥の付いた靴の表面を洗う手元を拡大。表面に付いた茶色の泥と洗って現れたきれいな布地を一足の中で比べる。薬品や銘柄はなし。 洗う前後の表面が同じ靴だと分かり、汚れが取り除かれている。
+5. 家庭の制作机の上の、染料で着色した現代の絞り染め布を中心に、赤と青の染まった繊維と白く残った形が見える。特定作家や伝統模様の複製はしない。 印刷柄の絵でなく、染めた布である手がかりが布地と色の入り方で示される。
+6. 机に重ねた二枚の布の端を、頭に色付きの玉がある待ち針数本で一時的に止めた状態を拡大。糸が通る縫い針や安全ピンではない。皮膚に刺さる描写なし。 布のずれを止める針の位置と特徴的な頭部が見える。
+7. 無地の長方形のカードを二枚並べる。右のカードは幅より高さがかなり長く、左に小さい正方形を置く。遠近法や斜めの歪みは使わない。 縦と横の長さを形だけで比較できる。
+8. 架空の庭。しゃがんだ子どもが手招きし、離れた場所から無銘の首輪の犬がその子に向かって近づく。ひもで引っ張ったり餌を持ったりしない。 子どもの合図と、犬がその子の近くへ来る関係が同時に見える。
+9. 草がまばらな広い平面の砂地を近くから。細かな砂粒、乾いた足あと、草の境界が見える。海や砂漠の砂丘が主役にならないように平らな地面を描く。 土がむき出しという一般像でなく、砂が多い表面と分かる。
+10. 木の棒の上にかけた細い布の端が、重さで上から下へだらりと落ちている。布の支点と下端が一つの画面に見え、誰も引いていない。 上で支えられ、端が重さで下へたれる向きが見える。
+11. 台所の流しで無銘の固い果物の表面を水だけで洗うところ。蛇口の透明な水と洗っている手、果物を大きく描く。洗剤や泡は使わない。 水を使った洗浄であることが見え、泡をすすぐ絵とは区別できる。
+12. 同じ椅子に座る同じ人の二場面。左では身体が浅く斜めに座り、右では一度座り直して奥に深く腰かける。立ち上がって別の椅子へ行く絵にしない。 座る場所が同じで、座り方だけを直すことが分かる。
+13. 透明皿に少量の明るい砂。皿の外側へ近づいた無銘の磁石に近い位置だけに黒い細粒が集まり、周囲に明るい砂が残る。黒い粒を粉の雲にしない。 砂の中の黒い粒が磁石に反応していることが見える。
+14. 卓上で長い糸を一つの小さな円筒に巻き集める手元。すでに筒に何周か糸があり、机の上から来る一本の糸がその巻きに続く。 同じ糸が輪を重ねて軸の周囲へ集まっている。
+15. 公園の一本の垂直な登り棒と、そこを手と足でのぼる児童一人。周囲に安全用マットのある架空の遊具広場。横棒やはしごと違う一本の構造を全体で見せる。 一本の棒を上へ登る遊具と分かる。
+16. 人も建物もない土の地面。地表に一つの長い細い裂け目が続き、縁で左右の土の面が分かれている。地下の構造や災害再現はしない。 土面そのものが裂けており、塗られた線や浅い踏み跡とは区別できる。",data/batches/fixed-20270101-api-246/crop-evidence.json,AI生成イラスト
+129492,よびよせる,呼び寄せる,声をかけたり合図をしたりして、人や動物を自分の近くに来させる。,next2048-late246-word-129492.png,架空の庭。しゃがんだ子どもが手招きし、離れた場所から無銘の首輪の犬がその子に向かって近づく。ひもで引っ張ったり餌を持ったりしない。,sheets/fixed-20270101-api-246.png,8,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 雨がやんだ直後の歩道。樹木と水たまりはぬれて反射し、閉じた傘を持つ通行人一人。雲の切れ間から光が差し、降る雨の線はない。 地面はぬれているが雨が降り続いていないと分かる。
+2. 机の上の少量のこぼれた水。広がりかけた水と乾いた本の間に布を置いてせき止め、布の奥側は乾いたまま。電気製品は描かない。 既に広がり始めた水がさらに進むのを止めている。
+3. 同じ食材を、小鍋から皿へ並べ直している手元を斜め上から。皿には食べやすい小分けの野菜と主菜が空間を保って整列し、加熱中の場面にはしない。 料理を仕上げの皿に整える動作がわかる。
+4. ぬれた布で泥の付いた靴の表面を洗う手元を拡大。表面に付いた茶色の泥と洗って現れたきれいな布地を一足の中で比べる。薬品や銘柄はなし。 洗う前後の表面が同じ靴だと分かり、汚れが取り除かれている。
+5. 家庭の制作机の上の、染料で着色した現代の絞り染め布を中心に、赤と青の染まった繊維と白く残った形が見える。特定作家や伝統模様の複製はしない。 印刷柄の絵でなく、染めた布である手がかりが布地と色の入り方で示される。
+6. 机に重ねた二枚の布の端を、頭に色付きの玉がある待ち針数本で一時的に止めた状態を拡大。糸が通る縫い針や安全ピンではない。皮膚に刺さる描写なし。 布のずれを止める針の位置と特徴的な頭部が見える。
+7. 無地の長方形のカードを二枚並べる。右のカードは幅より高さがかなり長く、左に小さい正方形を置く。遠近法や斜めの歪みは使わない。 縦と横の長さを形だけで比較できる。
+8. 架空の庭。しゃがんだ子どもが手招きし、離れた場所から無銘の首輪の犬がその子に向かって近づく。ひもで引っ張ったり餌を持ったりしない。 子どもの合図と、犬がその子の近くへ来る関係が同時に見える。
+9. 草がまばらな広い平面の砂地を近くから。細かな砂粒、乾いた足あと、草の境界が見える。海や砂漠の砂丘が主役にならないように平らな地面を描く。 土がむき出しという一般像でなく、砂が多い表面と分かる。
+10. 木の棒の上にかけた細い布の端が、重さで上から下へだらりと落ちている。布の支点と下端が一つの画面に見え、誰も引いていない。 上で支えられ、端が重さで下へたれる向きが見える。
+11. 台所の流しで無銘の固い果物の表面を水だけで洗うところ。蛇口の透明な水と洗っている手、果物を大きく描く。洗剤や泡は使わない。 水を使った洗浄であることが見え、泡をすすぐ絵とは区別できる。
+12. 同じ椅子に座る同じ人の二場面。左では身体が浅く斜めに座り、右では一度座り直して奥に深く腰かける。立ち上がって別の椅子へ行く絵にしない。 座る場所が同じで、座り方だけを直すことが分かる。
+13. 透明皿に少量の明るい砂。皿の外側へ近づいた無銘の磁石に近い位置だけに黒い細粒が集まり、周囲に明るい砂が残る。黒い粒を粉の雲にしない。 砂の中の黒い粒が磁石に反応していることが見える。
+14. 卓上で長い糸を一つの小さな円筒に巻き集める手元。すでに筒に何周か糸があり、机の上から来る一本の糸がその巻きに続く。 同じ糸が輪を重ねて軸の周囲へ集まっている。
+15. 公園の一本の垂直な登り棒と、そこを手と足でのぼる児童一人。周囲に安全用マットのある架空の遊具広場。横棒やはしごと違う一本の構造を全体で見せる。 一本の棒を上へ登る遊具と分かる。
+16. 人も建物もない土の地面。地表に一つの長い細い裂け目が続き、縁で左右の土の面が分かれている。地下の構造や災害再現はしない。 土面そのものが裂けており、塗られた線や浅い踏み跡とは区別できる。",data/batches/fixed-20270101-api-246/crop-evidence.json,AI生成イラスト
+129494,すなじ,砂地,表面に砂が多い土地。,next2048-late246-word-129494.png,草がまばらな広い平面の砂地を近くから。細かな砂粒、乾いた足あと、草の境界が見える。海や砂漠の砂丘が主役にならないように平らな地面を描く。,sheets/fixed-20270101-api-246.png,9,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 雨がやんだ直後の歩道。樹木と水たまりはぬれて反射し、閉じた傘を持つ通行人一人。雲の切れ間から光が差し、降る雨の線はない。 地面はぬれているが雨が降り続いていないと分かる。
+2. 机の上の少量のこぼれた水。広がりかけた水と乾いた本の間に布を置いてせき止め、布の奥側は乾いたまま。電気製品は描かない。 既に広がり始めた水がさらに進むのを止めている。
+3. 同じ食材を、小鍋から皿へ並べ直している手元を斜め上から。皿には食べやすい小分けの野菜と主菜が空間を保って整列し、加熱中の場面にはしない。 料理を仕上げの皿に整える動作がわかる。
+4. ぬれた布で泥の付いた靴の表面を洗う手元を拡大。表面に付いた茶色の泥と洗って現れたきれいな布地を一足の中で比べる。薬品や銘柄はなし。 洗う前後の表面が同じ靴だと分かり、汚れが取り除かれている。
+5. 家庭の制作机の上の、染料で着色した現代の絞り染め布を中心に、赤と青の染まった繊維と白く残った形が見える。特定作家や伝統模様の複製はしない。 印刷柄の絵でなく、染めた布である手がかりが布地と色の入り方で示される。
+6. 机に重ねた二枚の布の端を、頭に色付きの玉がある待ち針数本で一時的に止めた状態を拡大。糸が通る縫い針や安全ピンではない。皮膚に刺さる描写なし。 布のずれを止める針の位置と特徴的な頭部が見える。
+7. 無地の長方形のカードを二枚並べる。右のカードは幅より高さがかなり長く、左に小さい正方形を置く。遠近法や斜めの歪みは使わない。 縦と横の長さを形だけで比較できる。
+8. 架空の庭。しゃがんだ子どもが手招きし、離れた場所から無銘の首輪の犬がその子に向かって近づく。ひもで引っ張ったり餌を持ったりしない。 子どもの合図と、犬がその子の近くへ来る関係が同時に見える。
+9. 草がまばらな広い平面の砂地を近くから。細かな砂粒、乾いた足あと、草の境界が見える。海や砂漠の砂丘が主役にならないように平らな地面を描く。 土がむき出しという一般像でなく、砂が多い表面と分かる。
+10. 木の棒の上にかけた細い布の端が、重さで上から下へだらりと落ちている。布の支点と下端が一つの画面に見え、誰も引いていない。 上で支えられ、端が重さで下へたれる向きが見える。
+11. 台所の流しで無銘の固い果物の表面を水だけで洗うところ。蛇口の透明な水と洗っている手、果物を大きく描く。洗剤や泡は使わない。 水を使った洗浄であることが見え、泡をすすぐ絵とは区別できる。
+12. 同じ椅子に座る同じ人の二場面。左では身体が浅く斜めに座り、右では一度座り直して奥に深く腰かける。立ち上がって別の椅子へ行く絵にしない。 座る場所が同じで、座り方だけを直すことが分かる。
+13. 透明皿に少量の明るい砂。皿の外側へ近づいた無銘の磁石に近い位置だけに黒い細粒が集まり、周囲に明るい砂が残る。黒い粒を粉の雲にしない。 砂の中の黒い粒が磁石に反応していることが見える。
+14. 卓上で長い糸を一つの小さな円筒に巻き集める手元。すでに筒に何周か糸があり、机の上から来る一本の糸がその巻きに続く。 同じ糸が輪を重ねて軸の周囲へ集まっている。
+15. 公園の一本の垂直な登り棒と、そこを手と足でのぼる児童一人。周囲に安全用マットのある架空の遊具広場。横棒やはしごと違う一本の構造を全体で見せる。 一本の棒を上へ登る遊具と分かる。
+16. 人も建物もない土の地面。地表に一つの長い細い裂け目が続き、縁で左右の土の面が分かれている。地下の構造や災害再現はしない。 土面そのものが裂けており、塗られた線や浅い踏み跡とは区別できる。",data/batches/fixed-20270101-api-246/crop-evidence.json,AI生成イラスト
+129495,たれさがる,垂れ下がる,上の方から、重さでだらりと下へさがる。,next2048-late246-word-129495.png,木の棒の上にかけた細い布の端が、重さで上から下へだらりと落ちている。布の支点と下端が一つの画面に見え、誰も引いていない。,sheets/fixed-20270101-api-246.png,10,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 雨がやんだ直後の歩道。樹木と水たまりはぬれて反射し、閉じた傘を持つ通行人一人。雲の切れ間から光が差し、降る雨の線はない。 地面はぬれているが雨が降り続いていないと分かる。
+2. 机の上の少量のこぼれた水。広がりかけた水と乾いた本の間に布を置いてせき止め、布の奥側は乾いたまま。電気製品は描かない。 既に広がり始めた水がさらに進むのを止めている。
+3. 同じ食材を、小鍋から皿へ並べ直している手元を斜め上から。皿には食べやすい小分けの野菜と主菜が空間を保って整列し、加熱中の場面にはしない。 料理を仕上げの皿に整える動作がわかる。
+4. ぬれた布で泥の付いた靴の表面を洗う手元を拡大。表面に付いた茶色の泥と洗って現れたきれいな布地を一足の中で比べる。薬品や銘柄はなし。 洗う前後の表面が同じ靴だと分かり、汚れが取り除かれている。
+5. 家庭の制作机の上の、染料で着色した現代の絞り染め布を中心に、赤と青の染まった繊維と白く残った形が見える。特定作家や伝統模様の複製はしない。 印刷柄の絵でなく、染めた布である手がかりが布地と色の入り方で示される。
+6. 机に重ねた二枚の布の端を、頭に色付きの玉がある待ち針数本で一時的に止めた状態を拡大。糸が通る縫い針や安全ピンではない。皮膚に刺さる描写なし。 布のずれを止める針の位置と特徴的な頭部が見える。
+7. 無地の長方形のカードを二枚並べる。右のカードは幅より高さがかなり長く、左に小さい正方形を置く。遠近法や斜めの歪みは使わない。 縦と横の長さを形だけで比較できる。
+8. 架空の庭。しゃがんだ子どもが手招きし、離れた場所から無銘の首輪の犬がその子に向かって近づく。ひもで引っ張ったり餌を持ったりしない。 子どもの合図と、犬がその子の近くへ来る関係が同時に見える。
+9. 草がまばらな広い平面の砂地を近くから。細かな砂粒、乾いた足あと、草の境界が見える。海や砂漠の砂丘が主役にならないように平らな地面を描く。 土がむき出しという一般像でなく、砂が多い表面と分かる。
+10. 木の棒の上にかけた細い布の端が、重さで上から下へだらりと落ちている。布の支点と下端が一つの画面に見え、誰も引いていない。 上で支えられ、端が重さで下へたれる向きが見える。
+11. 台所の流しで無銘の固い果物の表面を水だけで洗うところ。蛇口の透明な水と洗っている手、果物を大きく描く。洗剤や泡は使わない。 水を使った洗浄であることが見え、泡をすすぐ絵とは区別できる。
+12. 同じ椅子に座る同じ人の二場面。左では身体が浅く斜めに座り、右では一度座り直して奥に深く腰かける。立ち上がって別の椅子へ行く絵にしない。 座る場所が同じで、座り方だけを直すことが分かる。
+13. 透明皿に少量の明るい砂。皿の外側へ近づいた無銘の磁石に近い位置だけに黒い細粒が集まり、周囲に明るい砂が残る。黒い粒を粉の雲にしない。 砂の中の黒い粒が磁石に反応していることが見える。
+14. 卓上で長い糸を一つの小さな円筒に巻き集める手元。すでに筒に何周か糸があり、机の上から来る一本の糸がその巻きに続く。 同じ糸が輪を重ねて軸の周囲へ集まっている。
+15. 公園の一本の垂直な登り棒と、そこを手と足でのぼる児童一人。周囲に安全用マットのある架空の遊具広場。横棒やはしごと違う一本の構造を全体で見せる。 一本の棒を上へ登る遊具と分かる。
+16. 人も建物もない土の地面。地表に一つの長い細い裂け目が続き、縁で左右の土の面が分かれている。地下の構造や災害再現はしない。 土面そのものが裂けており、塗られた線や浅い踏み跡とは区別できる。",data/batches/fixed-20270101-api-246/crop-evidence.json,AI生成イラスト
+129496,みずあらい,水洗い,水で洗って、汚れなどを落とすこと。,next2048-late246-word-129496.png,台所の流しで無銘の固い果物の表面を水だけで洗うところ。蛇口の透明な水と洗っている手、果物を大きく描く。洗剤や泡は使わない。,sheets/fixed-20270101-api-246.png,11,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 雨がやんだ直後の歩道。樹木と水たまりはぬれて反射し、閉じた傘を持つ通行人一人。雲の切れ間から光が差し、降る雨の線はない。 地面はぬれているが雨が降り続いていないと分かる。
+2. 机の上の少量のこぼれた水。広がりかけた水と乾いた本の間に布を置いてせき止め、布の奥側は乾いたまま。電気製品は描かない。 既に広がり始めた水がさらに進むのを止めている。
+3. 同じ食材を、小鍋から皿へ並べ直している手元を斜め上から。皿には食べやすい小分けの野菜と主菜が空間を保って整列し、加熱中の場面にはしない。 料理を仕上げの皿に整える動作がわかる。
+4. ぬれた布で泥の付いた靴の表面を洗う手元を拡大。表面に付いた茶色の泥と洗って現れたきれいな布地を一足の中で比べる。薬品や銘柄はなし。 洗う前後の表面が同じ靴だと分かり、汚れが取り除かれている。
+5. 家庭の制作机の上の、染料で着色した現代の絞り染め布を中心に、赤と青の染まった繊維と白く残った形が見える。特定作家や伝統模様の複製はしない。 印刷柄の絵でなく、染めた布である手がかりが布地と色の入り方で示される。
+6. 机に重ねた二枚の布の端を、頭に色付きの玉がある待ち針数本で一時的に止めた状態を拡大。糸が通る縫い針や安全ピンではない。皮膚に刺さる描写なし。 布のずれを止める針の位置と特徴的な頭部が見える。
+7. 無地の長方形のカードを二枚並べる。右のカードは幅より高さがかなり長く、左に小さい正方形を置く。遠近法や斜めの歪みは使わない。 縦と横の長さを形だけで比較できる。
+8. 架空の庭。しゃがんだ子どもが手招きし、離れた場所から無銘の首輪の犬がその子に向かって近づく。ひもで引っ張ったり餌を持ったりしない。 子どもの合図と、犬がその子の近くへ来る関係が同時に見える。
+9. 草がまばらな広い平面の砂地を近くから。細かな砂粒、乾いた足あと、草の境界が見える。海や砂漠の砂丘が主役にならないように平らな地面を描く。 土がむき出しという一般像でなく、砂が多い表面と分かる。
+10. 木の棒の上にかけた細い布の端が、重さで上から下へだらりと落ちている。布の支点と下端が一つの画面に見え、誰も引いていない。 上で支えられ、端が重さで下へたれる向きが見える。
+11. 台所の流しで無銘の固い果物の表面を水だけで洗うところ。蛇口の透明な水と洗っている手、果物を大きく描く。洗剤や泡は使わない。 水を使った洗浄であることが見え、泡をすすぐ絵とは区別できる。
+12. 同じ椅子に座る同じ人の二場面。左では身体が浅く斜めに座り、右では一度座り直して奥に深く腰かける。立ち上がって別の椅子へ行く絵にしない。 座る場所が同じで、座り方だけを直すことが分かる。
+13. 透明皿に少量の明るい砂。皿の外側へ近づいた無銘の磁石に近い位置だけに黒い細粒が集まり、周囲に明るい砂が残る。黒い粒を粉の雲にしない。 砂の中の黒い粒が磁石に反応していることが見える。
+14. 卓上で長い糸を一つの小さな円筒に巻き集める手元。すでに筒に何周か糸があり、机の上から来る一本の糸がその巻きに続く。 同じ糸が輪を重ねて軸の周囲へ集まっている。
+15. 公園の一本の垂直な登り棒と、そこを手と足でのぼる児童一人。周囲に安全用マットのある架空の遊具広場。横棒やはしごと違う一本の構造を全体で見せる。 一本の棒を上へ登る遊具と分かる。
+16. 人も建物もない土の地面。地表に一つの長い細い裂け目が続き、縁で左右の土の面が分かれている。地下の構造や災害再現はしない。 土面そのものが裂けており、塗られた線や浅い踏み跡とは区別できる。",data/batches/fixed-20270101-api-246/crop-evidence.json,AI生成イラスト
+129497,すわりなおす,座り直す,一度座ったあと、位置やしせいを変えてもう一度座る。,next2048-late246-word-129497.png,同じ椅子に座る同じ人の二場面。左では身体が浅く斜めに座り、右では一度座り直して奥に深く腰かける。立ち上がって別の椅子へ行く絵にしない。,sheets/fixed-20270101-api-246.png,12,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 雨がやんだ直後の歩道。樹木と水たまりはぬれて反射し、閉じた傘を持つ通行人一人。雲の切れ間から光が差し、降る雨の線はない。 地面はぬれているが雨が降り続いていないと分かる。
+2. 机の上の少量のこぼれた水。広がりかけた水と乾いた本の間に布を置いてせき止め、布の奥側は乾いたまま。電気製品は描かない。 既に広がり始めた水がさらに進むのを止めている。
+3. 同じ食材を、小鍋から皿へ並べ直している手元を斜め上から。皿には食べやすい小分けの野菜と主菜が空間を保って整列し、加熱中の場面にはしない。 料理を仕上げの皿に整える動作がわかる。
+4. ぬれた布で泥の付いた靴の表面を洗う手元を拡大。表面に付いた茶色の泥と洗って現れたきれいな布地を一足の中で比べる。薬品や銘柄はなし。 洗う前後の表面が同じ靴だと分かり、汚れが取り除かれている。
+5. 家庭の制作机の上の、染料で着色した現代の絞り染め布を中心に、赤と青の染まった繊維と白く残った形が見える。特定作家や伝統模様の複製はしない。 印刷柄の絵でなく、染めた布である手がかりが布地と色の入り方で示される。
+6. 机に重ねた二枚の布の端を、頭に色付きの玉がある待ち針数本で一時的に止めた状態を拡大。糸が通る縫い針や安全ピンではない。皮膚に刺さる描写なし。 布のずれを止める針の位置と特徴的な頭部が見える。
+7. 無地の長方形のカードを二枚並べる。右のカードは幅より高さがかなり長く、左に小さい正方形を置く。遠近法や斜めの歪みは使わない。 縦と横の長さを形だけで比較できる。
+8. 架空の庭。しゃがんだ子どもが手招きし、離れた場所から無銘の首輪の犬がその子に向かって近づく。ひもで引っ張ったり餌を持ったりしない。 子どもの合図と、犬がその子の近くへ来る関係が同時に見える。
+9. 草がまばらな広い平面の砂地を近くから。細かな砂粒、乾いた足あと、草の境界が見える。海や砂漠の砂丘が主役にならないように平らな地面を描く。 土がむき出しという一般像でなく、砂が多い表面と分かる。
+10. 木の棒の上にかけた細い布の端が、重さで上から下へだらりと落ちている。布の支点と下端が一つの画面に見え、誰も引いていない。 上で支えられ、端が重さで下へたれる向きが見える。
+11. 台所の流しで無銘の固い果物の表面を水だけで洗うところ。蛇口の透明な水と洗っている手、果物を大きく描く。洗剤や泡は使わない。 水を使った洗浄であることが見え、泡をすすぐ絵とは区別できる。
+12. 同じ椅子に座る同じ人の二場面。左では身体が浅く斜めに座り、右では一度座り直して奥に深く腰かける。立ち上がって別の椅子へ行く絵にしない。 座る場所が同じで、座り方だけを直すことが分かる。
+13. 透明皿に少量の明るい砂。皿の外側へ近づいた無銘の磁石に近い位置だけに黒い細粒が集まり、周囲に明るい砂が残る。黒い粒を粉の雲にしない。 砂の中の黒い粒が磁石に反応していることが見える。
+14. 卓上で長い糸を一つの小さな円筒に巻き集める手元。すでに筒に何周か糸があり、机の上から来る一本の糸がその巻きに続く。 同じ糸が輪を重ねて軸の周囲へ集まっている。
+15. 公園の一本の垂直な登り棒と、そこを手と足でのぼる児童一人。周囲に安全用マットのある架空の遊具広場。横棒やはしごと違う一本の構造を全体で見せる。 一本の棒を上へ登る遊具と分かる。
+16. 人も建物もない土の地面。地表に一つの長い細い裂け目が続き、縁で左右の土の面が分かれている。地下の構造や災害再現はしない。 土面そのものが裂けており、塗られた線や浅い踏み跡とは区別できる。",data/batches/fixed-20270101-api-246/crop-evidence.json,AI生成イラスト
+129499,さてつ,砂鉄,川や海辺の砂に混じる黒っぽいつぶ。磁石につく。,next2048-late246-word-129499.png,透明皿に少量の明るい砂。皿の外側へ近づいた無銘の磁石に近い位置だけに黒い細粒が集まり、周囲に明るい砂が残る。黒い粒を粉の雲にしない。,sheets/fixed-20270101-api-246.png,13,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 雨がやんだ直後の歩道。樹木と水たまりはぬれて反射し、閉じた傘を持つ通行人一人。雲の切れ間から光が差し、降る雨の線はない。 地面はぬれているが雨が降り続いていないと分かる。
+2. 机の上の少量のこぼれた水。広がりかけた水と乾いた本の間に布を置いてせき止め、布の奥側は乾いたまま。電気製品は描かない。 既に広がり始めた水がさらに進むのを止めている。
+3. 同じ食材を、小鍋から皿へ並べ直している手元を斜め上から。皿には食べやすい小分けの野菜と主菜が空間を保って整列し、加熱中の場面にはしない。 料理を仕上げの皿に整える動作がわかる。
+4. ぬれた布で泥の付いた靴の表面を洗う手元を拡大。表面に付いた茶色の泥と洗って現れたきれいな布地を一足の中で比べる。薬品や銘柄はなし。 洗う前後の表面が同じ靴だと分かり、汚れが取り除かれている。
+5. 家庭の制作机の上の、染料で着色した現代の絞り染め布を中心に、赤と青の染まった繊維と白く残った形が見える。特定作家や伝統模様の複製はしない。 印刷柄の絵でなく、染めた布である手がかりが布地と色の入り方で示される。
+6. 机に重ねた二枚の布の端を、頭に色付きの玉がある待ち針数本で一時的に止めた状態を拡大。糸が通る縫い針や安全ピンではない。皮膚に刺さる描写なし。 布のずれを止める針の位置と特徴的な頭部が見える。
+7. 無地の長方形のカードを二枚並べる。右のカードは幅より高さがかなり長く、左に小さい正方形を置く。遠近法や斜めの歪みは使わない。 縦と横の長さを形だけで比較できる。
+8. 架空の庭。しゃがんだ子どもが手招きし、離れた場所から無銘の首輪の犬がその子に向かって近づく。ひもで引っ張ったり餌を持ったりしない。 子どもの合図と、犬がその子の近くへ来る関係が同時に見える。
+9. 草がまばらな広い平面の砂地を近くから。細かな砂粒、乾いた足あと、草の境界が見える。海や砂漠の砂丘が主役にならないように平らな地面を描く。 土がむき出しという一般像でなく、砂が多い表面と分かる。
+10. 木の棒の上にかけた細い布の端が、重さで上から下へだらりと落ちている。布の支点と下端が一つの画面に見え、誰も引いていない。 上で支えられ、端が重さで下へたれる向きが見える。
+11. 台所の流しで無銘の固い果物の表面を水だけで洗うところ。蛇口の透明な水と洗っている手、果物を大きく描く。洗剤や泡は使わない。 水を使った洗浄であることが見え、泡をすすぐ絵とは区別できる。
+12. 同じ椅子に座る同じ人の二場面。左では身体が浅く斜めに座り、右では一度座り直して奥に深く腰かける。立ち上がって別の椅子へ行く絵にしない。 座る場所が同じで、座り方だけを直すことが分かる。
+13. 透明皿に少量の明るい砂。皿の外側へ近づいた無銘の磁石に近い位置だけに黒い細粒が集まり、周囲に明るい砂が残る。黒い粒を粉の雲にしない。 砂の中の黒い粒が磁石に反応していることが見える。
+14. 卓上で長い糸を一つの小さな円筒に巻き集める手元。すでに筒に何周か糸があり、机の上から来る一本の糸がその巻きに続く。 同じ糸が輪を重ねて軸の周囲へ集まっている。
+15. 公園の一本の垂直な登り棒と、そこを手と足でのぼる児童一人。周囲に安全用マットのある架空の遊具広場。横棒やはしごと違う一本の構造を全体で見せる。 一本の棒を上へ登る遊具と分かる。
+16. 人も建物もない土の地面。地表に一つの長い細い裂け目が続き、縁で左右の土の面が分かれている。地下の構造や災害再現はしない。 土面そのものが裂けており、塗られた線や浅い踏み跡とは区別できる。",data/batches/fixed-20270101-api-246/crop-evidence.json,AI生成イラスト
+129500,まきとる,巻き取る,糸などを軸にぐるぐる巻いて集める。,next2048-late246-word-129500.png,卓上で長い糸を一つの小さな円筒に巻き集める手元。すでに筒に何周か糸があり、机の上から来る一本の糸がその巻きに続く。,sheets/fixed-20270101-api-246.png,14,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 雨がやんだ直後の歩道。樹木と水たまりはぬれて反射し、閉じた傘を持つ通行人一人。雲の切れ間から光が差し、降る雨の線はない。 地面はぬれているが雨が降り続いていないと分かる。
+2. 机の上の少量のこぼれた水。広がりかけた水と乾いた本の間に布を置いてせき止め、布の奥側は乾いたまま。電気製品は描かない。 既に広がり始めた水がさらに進むのを止めている。
+3. 同じ食材を、小鍋から皿へ並べ直している手元を斜め上から。皿には食べやすい小分けの野菜と主菜が空間を保って整列し、加熱中の場面にはしない。 料理を仕上げの皿に整える動作がわかる。
+4. ぬれた布で泥の付いた靴の表面を洗う手元を拡大。表面に付いた茶色の泥と洗って現れたきれいな布地を一足の中で比べる。薬品や銘柄はなし。 洗う前後の表面が同じ靴だと分かり、汚れが取り除かれている。
+5. 家庭の制作机の上の、染料で着色した現代の絞り染め布を中心に、赤と青の染まった繊維と白く残った形が見える。特定作家や伝統模様の複製はしない。 印刷柄の絵でなく、染めた布である手がかりが布地と色の入り方で示される。
+6. 机に重ねた二枚の布の端を、頭に色付きの玉がある待ち針数本で一時的に止めた状態を拡大。糸が通る縫い針や安全ピンではない。皮膚に刺さる描写なし。 布のずれを止める針の位置と特徴的な頭部が見える。
+7. 無地の長方形のカードを二枚並べる。右のカードは幅より高さがかなり長く、左に小さい正方形を置く。遠近法や斜めの歪みは使わない。 縦と横の長さを形だけで比較できる。
+8. 架空の庭。しゃがんだ子どもが手招きし、離れた場所から無銘の首輪の犬がその子に向かって近づく。ひもで引っ張ったり餌を持ったりしない。 子どもの合図と、犬がその子の近くへ来る関係が同時に見える。
+9. 草がまばらな広い平面の砂地を近くから。細かな砂粒、乾いた足あと、草の境界が見える。海や砂漠の砂丘が主役にならないように平らな地面を描く。 土がむき出しという一般像でなく、砂が多い表面と分かる。
+10. 木の棒の上にかけた細い布の端が、重さで上から下へだらりと落ちている。布の支点と下端が一つの画面に見え、誰も引いていない。 上で支えられ、端が重さで下へたれる向きが見える。
+11. 台所の流しで無銘の固い果物の表面を水だけで洗うところ。蛇口の透明な水と洗っている手、果物を大きく描く。洗剤や泡は使わない。 水を使った洗浄であることが見え、泡をすすぐ絵とは区別できる。
+12. 同じ椅子に座る同じ人の二場面。左では身体が浅く斜めに座り、右では一度座り直して奥に深く腰かける。立ち上がって別の椅子へ行く絵にしない。 座る場所が同じで、座り方だけを直すことが分かる。
+13. 透明皿に少量の明るい砂。皿の外側へ近づいた無銘の磁石に近い位置だけに黒い細粒が集まり、周囲に明るい砂が残る。黒い粒を粉の雲にしない。 砂の中の黒い粒が磁石に反応していることが見える。
+14. 卓上で長い糸を一つの小さな円筒に巻き集める手元。すでに筒に何周か糸があり、机の上から来る一本の糸がその巻きに続く。 同じ糸が輪を重ねて軸の周囲へ集まっている。
+15. 公園の一本の垂直な登り棒と、そこを手と足でのぼる児童一人。周囲に安全用マットのある架空の遊具広場。横棒やはしごと違う一本の構造を全体で見せる。 一本の棒を上へ登る遊具と分かる。
+16. 人も建物もない土の地面。地表に一つの長い細い裂け目が続き、縁で左右の土の面が分かれている。地下の構造や災害再現はしない。 土面そのものが裂けており、塗られた線や浅い踏み跡とは区別できる。",data/batches/fixed-20270101-api-246/crop-evidence.json,AI生成イラスト
+129501,のぼりぼう,登り棒,手と足を使ってのぼるために、地面に立てた遊具の棒。,next2048-late246-word-129501.png,公園の一本の垂直な登り棒と、そこを手と足でのぼる児童一人。周囲に安全用マットのある架空の遊具広場。横棒やはしごと違う一本の構造を全体で見せる。,sheets/fixed-20270101-api-246.png,15,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 雨がやんだ直後の歩道。樹木と水たまりはぬれて反射し、閉じた傘を持つ通行人一人。雲の切れ間から光が差し、降る雨の線はない。 地面はぬれているが雨が降り続いていないと分かる。
+2. 机の上の少量のこぼれた水。広がりかけた水と乾いた本の間に布を置いてせき止め、布の奥側は乾いたまま。電気製品は描かない。 既に広がり始めた水がさらに進むのを止めている。
+3. 同じ食材を、小鍋から皿へ並べ直している手元を斜め上から。皿には食べやすい小分けの野菜と主菜が空間を保って整列し、加熱中の場面にはしない。 料理を仕上げの皿に整える動作がわかる。
+4. ぬれた布で泥の付いた靴の表面を洗う手元を拡大。表面に付いた茶色の泥と洗って現れたきれいな布地を一足の中で比べる。薬品や銘柄はなし。 洗う前後の表面が同じ靴だと分かり、汚れが取り除かれている。
+5. 家庭の制作机の上の、染料で着色した現代の絞り染め布を中心に、赤と青の染まった繊維と白く残った形が見える。特定作家や伝統模様の複製はしない。 印刷柄の絵でなく、染めた布である手がかりが布地と色の入り方で示される。
+6. 机に重ねた二枚の布の端を、頭に色付きの玉がある待ち針数本で一時的に止めた状態を拡大。糸が通る縫い針や安全ピンではない。皮膚に刺さる描写なし。 布のずれを止める針の位置と特徴的な頭部が見える。
+7. 無地の長方形のカードを二枚並べる。右のカードは幅より高さがかなり長く、左に小さい正方形を置く。遠近法や斜めの歪みは使わない。 縦と横の長さを形だけで比較できる。
+8. 架空の庭。しゃがんだ子どもが手招きし、離れた場所から無銘の首輪の犬がその子に向かって近づく。ひもで引っ張ったり餌を持ったりしない。 子どもの合図と、犬がその子の近くへ来る関係が同時に見える。
+9. 草がまばらな広い平面の砂地を近くから。細かな砂粒、乾いた足あと、草の境界が見える。海や砂漠の砂丘が主役にならないように平らな地面を描く。 土がむき出しという一般像でなく、砂が多い表面と分かる。
+10. 木の棒の上にかけた細い布の端が、重さで上から下へだらりと落ちている。布の支点と下端が一つの画面に見え、誰も引いていない。 上で支えられ、端が重さで下へたれる向きが見える。
+11. 台所の流しで無銘の固い果物の表面を水だけで洗うところ。蛇口の透明な水と洗っている手、果物を大きく描く。洗剤や泡は使わない。 水を使った洗浄であることが見え、泡をすすぐ絵とは区別できる。
+12. 同じ椅子に座る同じ人の二場面。左では身体が浅く斜めに座り、右では一度座り直して奥に深く腰かける。立ち上がって別の椅子へ行く絵にしない。 座る場所が同じで、座り方だけを直すことが分かる。
+13. 透明皿に少量の明るい砂。皿の外側へ近づいた無銘の磁石に近い位置だけに黒い細粒が集まり、周囲に明るい砂が残る。黒い粒を粉の雲にしない。 砂の中の黒い粒が磁石に反応していることが見える。
+14. 卓上で長い糸を一つの小さな円筒に巻き集める手元。すでに筒に何周か糸があり、机の上から来る一本の糸がその巻きに続く。 同じ糸が輪を重ねて軸の周囲へ集まっている。
+15. 公園の一本の垂直な登り棒と、そこを手と足でのぼる児童一人。周囲に安全用マットのある架空の遊具広場。横棒やはしごと違う一本の構造を全体で見せる。 一本の棒を上へ登る遊具と分かる。
+16. 人も建物もない土の地面。地表に一つの長い細い裂け目が続き、縁で左右の土の面が分かれている。地下の構造や災害再現はしない。 土面そのものが裂けており、塗られた線や浅い踏み跡とは区別できる。",data/batches/fixed-20270101-api-246/crop-evidence.json,AI生成イラスト
+129502,じわれ,地割れ,地面がさけて、長いすき間ができること。また、そのすき間。,next2048-late246-word-129502.png,人も建物もない土の地面。地表に一つの長い細い裂け目が続き、縁で左右の土の面が分かれている。地下の構造や災害再現はしない。,sheets/fixed-20270101-api-246.png,16,2027-01-01,"Edit the attached equal-size 4 by 4 template. Paint EXACTLY sixteen separate
+vocabulary illustrations into its sixteen white cells. Read the subjects
+row-major, left to right, then top to bottom.
+
+Preserve the template canvas dimensions, all cell dimensions, and ALL FIVE
+horizontal and FIVE vertical continuous pure MAGENTA (#ff00ff) lines,
+INCLUDING THE OUTER FRAME. Keep their exact positions, straightness, thickness
+and color. Do not redraw, move, bend, erase, cover or resize the grid.
+Magenta is reserved ONLY for divider lines and must not appear in the artwork.
+
+Use each cell generously. No large blank margins are needed. Keep each complete
+illustration, its scene and shadow entirely within its own cell. Nothing crosses
+the divider lines or extends into a neighbouring cell. Do not shrink the subjects
+to the central half of their panels. No captions, labels, letters, numbers,
+watermarks or extra panels.
+
+Warm watercolor children's picture-book style, clear recognizable shapes,
+accurate subjects and normal anatomy. Preserve natural full colors appropriate
+to each subject; do not make the illustrations monochrome or blue-dominant
+to simplify grid detection. Ordinary pink and purple artwork is allowed;
+reserve pure fluorescent magenta for the grid.
+Each scene must match its assigned meaning.
+The following sixteen scenes are in exact cell order:
+
+1. 雨がやんだ直後の歩道。樹木と水たまりはぬれて反射し、閉じた傘を持つ通行人一人。雲の切れ間から光が差し、降る雨の線はない。 地面はぬれているが雨が降り続いていないと分かる。
+2. 机の上の少量のこぼれた水。広がりかけた水と乾いた本の間に布を置いてせき止め、布の奥側は乾いたまま。電気製品は描かない。 既に広がり始めた水がさらに進むのを止めている。
+3. 同じ食材を、小鍋から皿へ並べ直している手元を斜め上から。皿には食べやすい小分けの野菜と主菜が空間を保って整列し、加熱中の場面にはしない。 料理を仕上げの皿に整える動作がわかる。
+4. ぬれた布で泥の付いた靴の表面を洗う手元を拡大。表面に付いた茶色の泥と洗って現れたきれいな布地を一足の中で比べる。薬品や銘柄はなし。 洗う前後の表面が同じ靴だと分かり、汚れが取り除かれている。
+5. 家庭の制作机の上の、染料で着色した現代の絞り染め布を中心に、赤と青の染まった繊維と白く残った形が見える。特定作家や伝統模様の複製はしない。 印刷柄の絵でなく、染めた布である手がかりが布地と色の入り方で示される。
+6. 机に重ねた二枚の布の端を、頭に色付きの玉がある待ち針数本で一時的に止めた状態を拡大。糸が通る縫い針や安全ピンではない。皮膚に刺さる描写なし。 布のずれを止める針の位置と特徴的な頭部が見える。
+7. 無地の長方形のカードを二枚並べる。右のカードは幅より高さがかなり長く、左に小さい正方形を置く。遠近法や斜めの歪みは使わない。 縦と横の長さを形だけで比較できる。
+8. 架空の庭。しゃがんだ子どもが手招きし、離れた場所から無銘の首輪の犬がその子に向かって近づく。ひもで引っ張ったり餌を持ったりしない。 子どもの合図と、犬がその子の近くへ来る関係が同時に見える。
+9. 草がまばらな広い平面の砂地を近くから。細かな砂粒、乾いた足あと、草の境界が見える。海や砂漠の砂丘が主役にならないように平らな地面を描く。 土がむき出しという一般像でなく、砂が多い表面と分かる。
+10. 木の棒の上にかけた細い布の端が、重さで上から下へだらりと落ちている。布の支点と下端が一つの画面に見え、誰も引いていない。 上で支えられ、端が重さで下へたれる向きが見える。
+11. 台所の流しで無銘の固い果物の表面を水だけで洗うところ。蛇口の透明な水と洗っている手、果物を大きく描く。洗剤や泡は使わない。 水を使った洗浄であることが見え、泡をすすぐ絵とは区別できる。
+12. 同じ椅子に座る同じ人の二場面。左では身体が浅く斜めに座り、右では一度座り直して奥に深く腰かける。立ち上がって別の椅子へ行く絵にしない。 座る場所が同じで、座り方だけを直すことが分かる。
+13. 透明皿に少量の明るい砂。皿の外側へ近づいた無銘の磁石に近い位置だけに黒い細粒が集まり、周囲に明るい砂が残る。黒い粒を粉の雲にしない。 砂の中の黒い粒が磁石に反応していることが見える。
+14. 卓上で長い糸を一つの小さな円筒に巻き集める手元。すでに筒に何周か糸があり、机の上から来る一本の糸がその巻きに続く。 同じ糸が輪を重ねて軸の周囲へ集まっている。
+15. 公園の一本の垂直な登り棒と、そこを手と足でのぼる児童一人。周囲に安全用マットのある架空の遊具広場。横棒やはしごと違う一本の構造を全体で見せる。 一本の棒を上へ登る遊具と分かる。
+16. 人も建物もない土の地面。地表に一つの長い細い裂け目が続き、縁で左右の土の面が分かれている。地下の構造や災害再現はしない。 土面そのものが裂けており、塗られた線や浅い踏み跡とは区別できる。",data/batches/fixed-20270101-api-246/crop-evidence.json,AI生成イラスト
