@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "dictionarySha256": "5a0804b8df1fd4dfb6901c168fbe9017f0c5598b6e9e427556f0471e34091fcf",
+  "approvedCount": 9,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "sourceSheet": "sheets/api-sheet250-measured-original.png",
+      "source": "assets/shiritori/sheets/api-sheet250-measured-original.png",
+      "cropValidation": "data/batches/api-sheet250-measured-partial-crop.json",
+      "receivedItems": "data/batches/api-sheet250-original-items.json",
+      "sourceSha256": "335d1d7127043b8a3264b126ea9f1a35254a224d45b032abeb092f65a9aa45c2",
+      "reportSha256": "496f9ab2c092768500f151de52759e21635fc2bab4643ca371de36de5f1479e5",
+      "receivedItemsSha256": "a917213eb77f8c716a959ffa94a8ce55acded23662583635755e39fd5acdfac1",
+      "items": [
+        {
+          "file": "next2048-source250-word-119814.png",
+          "id": 119814,
+          "word": "開業医",
+          "reading": "かいぎょうい",
+          "meaning": "病院、診療所、医院を経営している医師、歯科医師。町医者。",
+          "tileIndex": 4,
+          "cropBox": [
+            1362,
+            6,
+            2043,
+            509
+          ],
+          "sha256": "6811bbde48c95fdf92db3a9778c97dd1103f67d555f3e03d1e6a623a6f67000b",
+          "decision": "rescued-pass",
+          "review": "A small neighborhood clinic entrance and its clinician attending to one patient read as one scene. The small independent office and doctor remain visible at both sizes.",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source250-word-119824.png",
+          "id": 119824,
+          "word": "改訂版",
+          "reading": "かいていばん",
+          "meaning": "文章や内容を改めて、出版し直した版。",
+          "tileIndex": 6,
+          "cropBox": [
+            516,
+            515,
+            1021,
+            1019
+          ],
+          "sha256": "9bfe2211d0025437551c686ea26ef14a7c8bd72c5e023a6514bf80492058af20",
+          "decision": "rescued-pass",
+          "review": "The same rabbit book is shown before and after revision: visible edit marks in the earlier version and finished illustrations in the newer version, linked by an arrow.",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source250-word-119831.png",
+          "id": 119831,
+          "word": "解約",
+          "reading": "かいやく",
+          "meaning": "契約を取り消すこと。",
+          "tileIndex": 7,
+          "cropBox": [
+            1026,
+            515,
+            1532,
+            1019
+          ],
+          "sha256": "d74c1d397e75de53781f4f8949571ccbba507d70be8983fe9494b97226c493e0",
+          "decision": "rescued-pass",
+          "review": "The customer and employee handle an existing document that is crossed out at their service desk, clearly cueing cancellation.",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source250-word-119896.png",
+          "id": 119896,
+          "word": "上期",
+          "reading": "かみき",
+          "meaning": "一年や会計年度を二つに分けたときの、前半の期間。",
+          "tileIndex": 9,
+          "cropBox": [
+            5,
+            1025,
+            511,
+            1529
+          ],
+          "sha256": "a4a01689b8625b7b902e6b38dd9d4e3af5c5c16fe0a8b3ad348605c6cdbd8a03",
+          "decision": "rescued-pass",
+          "review": "All twelve month positions are present and the first six are marked in a distinct block. Month order and grouping are visible at 96px; the two halves are distinguishable at 48px.",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source250-word-119909.png",
+          "id": 119909,
+          "word": "為替相場",
+          "reading": "かわせそうば",
+          "meaning": "異なる国の通貨を交換するときの比率。",
+          "tileIndex": 10,
+          "cropBox": [
+            516,
+            1025,
+            1021,
+            1529
+          ],
+          "sha256": "f3115ea24f065054bf87faff5ded68b9c3d117d578da36f34f1eda0527266f65",
+          "decision": "rescued-pass",
+          "review": "A currency counter, distinct yen and dollar symbols, directional arrow and unequal coin stacks convey that different currencies exchange at a ratio. No actual rate is printed.",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source250-word-119938.png",
+          "id": 119938,
+          "word": "干満",
+          "reading": "かんまん",
+          "meaning": "潮の満ち干き。干潮と満潮。",
+          "tileIndex": 11,
+          "cropBox": [
+            1026,
+            1025,
+            1532,
+            1529
+          ],
+          "sha256": "7a421f5a9064581c0b8d9dfdb476a7c774a40c1bfff4887b725618f5614b785d",
+          "decision": "rescued-pass",
+          "review": "The same pier anchors both views; substantially more rock and post height are exposed in the second view. High and low water levels are the key contrast.",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source250-word-119942.png",
+          "id": 119942,
+          "word": "感涙",
+          "reading": "かんるい",
+          "meaning": "深く心打たれて流す涙。",
+          "tileIndex": 12,
+          "cropBox": [
+            1537,
+            1025,
+            2043,
+            1529
+          ],
+          "sha256": "87383ad428ea59de91a4fd65f1fc6cc815fbcb02da52cbccd98b6c8b962cb9c6",
+          "decision": "rescued-pass",
+          "review": "The listener wipes a visible tear while smiling toward a warmly lit performance. The composition conveys being moved and remains distinct from distress.",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source250-word-119951.png",
+          "id": 119951,
+          "word": "外電",
+          "reading": "がいでん",
+          "meaning": "外国通信社からの電報。",
+          "tileIndex": 13,
+          "cropBox": [
+            5,
+            1535,
+            511,
+            2042
+          ],
+          "sha256": "da3450f81c877f465ebb4f2ed8aadb2f9bac6d366b91e55a3d853dc71c743962",
+          "decision": "rescued-pass",
+          "review": "A paper message, period receiving operator, globe and long-distance route indicate a foreign telegraph dispatch. No agency name or unrelated printed content.",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source250-word-120063.png",
+          "id": 120063,
+          "word": "局留め",
+          "reading": "きょくどめ",
+          "meaning": "郵便物を配達せず、指定した郵便局で受け取れるようにする扱い。",
+          "tileIndex": 15,
+          "cropBox": [
+            1026,
+            1535,
+            1532,
+            2042
+          ],
+          "sha256": "1eedd6cb48a996096d8529f510a7c00dbca7b873278b0b816d47d7082cdb17b7",
+          "decision": "rescued-pass",
+          "review": "A parcel is transferred from a clerk to a customer holding a collection slip inside the post office, with postal shelves behind the counter.",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "dictionarySha256": "5a0804b8df1fd4dfb6901c168fbe9017f0c5598b6e9e427556f0471e34091fcf",
+  "approvedCount": 10,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "sourceSheet": "sheets/api-sheet249-measured-original.png",
+      "source": "assets/shiritori/sheets/api-sheet249-measured-original.png",
+      "cropValidation": "data/batches/api-sheet249-measured-partial-crop.json",
+      "receivedItems": "data/batches/api-sheet249-original-items.json",
+      "sourceSha256": "4239492f92814b8ee6c5ecc8c29a1408b6d40cbe925cd1647567aa8632dba3fa",
+      "reportSha256": "447fceb67dbe54049af1df4b894a3db2dbd5ce83146924bb68f0b2ca1ec6706d",
+      "receivedItemsSha256": "94da4c62aa704a7c6c80964f776d8fee1813065d93debbb4968080f3657d26b0",
+      "items": [
+        {
+          "file": "next2048-source249-word-119597.png",
+          "id": 119597,
+          "word": "一翼",
+          "reading": "いちよく",
+          "meaning": "片方の翼。",
+          "tileIndex": 6,
+          "cropBox": [
+            517,
+            517,
+            1021,
+            1020
+          ],
+          "sha256": "0271acb816e15879274e2c4afb983c3be3eac48e97b999fb782b92df61013729",
+          "decision": "rescued-pass",
+          "review": "鳥の片方の翼だけが大きく広がり、反対側はたたまれている。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source249-word-119612.png",
+          "id": 119612,
+          "word": "一風",
+          "reading": "いっぷう",
+          "meaning": "一吹きの風。",
+          "tileIndex": 7,
+          "cropBox": [
+            1027,
+            517,
+            1531,
+            1020
+          ],
+          "sha256": "f0b2175974273babc488c8c52653286c3d9260e1e4797bb72f2959d93d3a96bb",
+          "decision": "rescued-pass",
+          "review": "風がひと吹きし、葉とマフラーがその瞬間に同じ方向へなびく。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source249-word-119615.png",
+          "id": 119615,
+          "word": "遺品",
+          "reading": "いひん",
+          "meaning": "死者（故人）が残した物品。",
+          "tileIndex": 8,
+          "cropBox": [
+            1538,
+            517,
+            2042,
+            1020
+          ],
+          "sha256": "8adc45adafe3b407f6190ae1a1619427a0465f33c31d25009200dc26a58dd061",
+          "decision": "rescued-pass",
+          "review": "弔いの場を示す肖像と花のそばで、家族が故人の懐中時計を受け取る。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source249-word-119642.png",
+          "id": 119642,
+          "word": "上下",
+          "reading": "うえした",
+          "meaning": "上と下。また、上と下が逆になること。",
+          "tileIndex": 9,
+          "cropBox": [
+            6,
+            1027,
+            510,
+            1531
+          ],
+          "sha256": "467322006e0e7ab4ec08506eecc1d7b3d1ae532ab5aa87610450c49107ec554c",
+          "decision": "rescued-pass",
+          "review": "同じ橙色と青色の箱が二組あり、上と下の順が逆になる。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source249-word-119650.png",
+          "id": 119650,
+          "word": "内堀",
+          "reading": "うちぼり",
+          "meaning": "城の内部に掘られた堀。",
+          "tileIndex": 10,
+          "cropBox": [
+            517,
+            1027,
+            1021,
+            1531
+          ],
+          "sha256": "1060a6571d03531faa6b9167705d952d014ea0c70af947b5bb1d02712c5a8459",
+          "decision": "rescued-pass",
+          "review": "見取り図の矢印が、外郭の内側で天守の区画を囲む水堀を指す。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source249-word-119652.png",
+          "id": 119652,
+          "word": "右中間",
+          "reading": "うちゅうかん",
+          "meaning": "右翼手と中堅手の守備範囲の間。",
+          "tileIndex": 11,
+          "cropBox": [
+            1027,
+            1027,
+            1531,
+            1531
+          ],
+          "sha256": "10b9ae8709f56ad6810d4a4552a6d78a1474e7696c14a6ebfed96160107cebed",
+          "decision": "rescued-pass",
+          "review": "本塁側を下にした球場で、中堅手と右翼手の間に飛ぶ球と対象範囲が描かれている。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source249-word-119669.png",
+          "id": 119669,
+          "word": "栄冠",
+          "reading": "えいかん",
+          "meaning": "勝利や成功の印として与えられる冠。",
+          "tileIndex": 12,
+          "cropBox": [
+            1538,
+            1027,
+            2042,
+            1531
+          ],
+          "sha256": "a716e6ef5d682cd65a517d0c57b48d8a77faf312d23ae69e90e2221ed70cf35b",
+          "decision": "rescued-pass",
+          "review": "競技の表彰台中央で、優勝者が勝利のしるしの冠を授けられている。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source249-word-119726.png",
+          "id": 119726,
+          "word": "応募",
+          "reading": "おうぼ",
+          "meaning": "募集に応じること。",
+          "tileIndex": 13,
+          "cropBox": [
+            7,
+            1538,
+            510,
+            2041
+          ],
+          "sha256": "16d5ef74e674397ee4908edd28e8099b5232077298e4c51b552dcb6987a3760e",
+          "decision": "rescued-pass",
+          "review": "絵のコンクールを示すパレットとトロフィーの掲示のそばで、子どもが専用の箱へ応募封筒を入れる。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source249-word-119731.png",
+          "id": 119731,
+          "word": "大口",
+          "reading": "おおぐち",
+          "meaning": "大きな口。大きく開けた口。",
+          "tileIndex": 14,
+          "cropBox": [
+            517,
+            1538,
+            1021,
+            2041
+          ],
+          "sha256": "724ed21965e1fed118c2515dc3361a7866e68337a93c929d94dc4d833bcd16cb",
+          "decision": "rescued-pass",
+          "review": "口を大きく開けた表情が画面を占め、口の大きな開き方が一目で分かる。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source249-word-119740.png",
+          "id": 119740,
+          "word": "お支払方法",
+          "reading": "おしはらいほうほう",
+          "meaning": "代金などを支払うときのやり方。",
+          "tileIndex": 15,
+          "cropBox": [
+            1027,
+            1538,
+            1531,
+            2041
+          ],
+          "sha256": "1a2d9be8b28d6b217595dcdd484b7044e419cafd36bf867a79c1de822188c77c",
+          "decision": "rescued-pass",
+          "review": "レジで現金・カード・スマートフォンという複数の支払方法が示され、客が選ぶ。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        }
+      ]
+    }
+  ]
+}
