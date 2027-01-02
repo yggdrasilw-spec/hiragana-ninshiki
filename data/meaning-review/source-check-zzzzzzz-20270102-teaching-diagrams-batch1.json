@@ -1,0 +1,61 @@
+{
+  "additions": [
+    {
+      "reading": "しーゆーでぃー",
+      "word": "CUD",
+      "meaning": "Color Universal Design。色覚の多様性を持つ人を含め多くの人に正しく伝わるようデザインや配色を配慮すること。",
+      "status": "source-checked",
+      "checkedAt": "2027-01-02",
+      "details": "色に丸・三角の形を加え、色の見え方が違っても区別できる例。",
+      "sources": [
+        "https://cudo.jp/?page_id=86"
+      ],
+      "sourceTitles": [
+        "CUDO カラーユニバーサルデザイン3つのポイント"
+      ],
+      "imageSourceReview": {
+        "kind": "exact-meaning",
+        "rationale": "独立検品で48pxと96pxの両方において、形を加えると区別できることを確認。",
+        "senseSha256": "ed0cab9f2b81dd1902d2d7e9f8d7c79e726ead945efc4494e6263702cbe03b22"
+      }
+    },
+    {
+      "reading": "ぐりーんいんふら",
+      "word": "グリーンインフラ",
+      "meaning": "自然の働きを生かし、防災や暮らしやすさなどの課題に役立てる考え方や取り組み。",
+      "status": "source-checked",
+      "checkedAt": "2027-01-02",
+      "details": "雨庭の例。道路から流れる雨水の一部を植栽帯に集め、地面へしみ込ませる。",
+      "sources": [
+        "https://www.mlit.go.jp/plateau/use-case/bz25-01/"
+      ],
+      "sourceTitles": [
+        "国土交通省 PLATEAU 雨庭等の雨水貯留施設"
+      ],
+      "imageSourceReview": {
+        "kind": "exact-meaning",
+        "rationale": "独立検品で48pxと96pxの両方において道路から植栽への流れを確認。雨庭はグリーンインフラの一例。",
+        "senseSha256": "0bb880174b91be5dd17332996ba53f499e73f96fa92c14c4b3773d1b79b130d8"
+      }
+    },
+    {
+      "reading": "ながづくえ",
+      "word": "長机",
+      "meaning": "横に長く、何人か並んで使うことのできる机。",
+      "status": "source-checked",
+      "checkedAt": "2027-01-02",
+      "details": "横に長い一枚の天板を、三人が並んで使う長机。",
+      "sources": [
+        "https://raw.githubusercontent.com/yggdrasilw-spec/hiragana-ninshiki/e34eaa3f69c04b8d8e5be1409f5054d44d7a3656/whitelist.csv"
+      ],
+      "sourceTitles": [
+        "しりとり辞書 採用語義ID129534"
+      ],
+      "imageSourceReview": {
+        "kind": "exact-meaning",
+        "rationale": "独立検品で48pxと96pxの両方において、一続きの天板を三人が並んで使っていることを確認。",
+        "senseSha256": "0c3472a4c112486604eeab68b499172c5e9315414e63316699d910e00f1447c6"
+      }
+    }
+  ]
+}
