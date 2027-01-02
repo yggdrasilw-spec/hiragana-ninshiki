@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "dictionarySha256": "60c4f7a127404fbdb84994ec151c7261475fc4d6c77e1906c3eef127a0c6d7a8",
+  "approvedCount": 7,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "sourceSheet": "sheets/api-sheet260-measured-original.png",
+      "source": "assets/shiritori/sheets/api-sheet260-measured-original.png",
+      "cropValidation": "data/batches/api-sheet260-measured-partial-crop.json",
+      "receivedItems": "data/batches/api-sheet260-original-items.json",
+      "sourceSha256": "caa32373efe44ccf04156d36e76afa4e3207afdd25a363a30f8568eb24e7f2d8",
+      "reportSha256": "0fa9a51767f2867665123a3f49cbf94cccc46da5b824c47d0685ea0ab484718a",
+      "receivedItemsSha256": "743d3405e4d26ca488924dea8fc405f7ee9cf2aff13c1674cb8b30a547e10381",
+      "items": [
+        {
+          "file": "next2048-source260-word-123726.png",
+          "id": 123726,
+          "word": "ワールドカップ",
+          "reading": "わーるどかっぷ",
+          "meaning": "国や地域が参加して行われる国際的な各種スポーツ競技の世界選手権大会。その優勝杯。",
+          "tileIndex": 5,
+          "cropBox": [
+            7,
+            516,
+            510,
+            1020
+          ],
+          "sha256": "b81d01444edbedf8e7e5d12f7d2b2223d370b34585ce4f098ec13ebf2ee2dca0",
+          "decision": "rescued-pass",
+          "review": "地球をかたどった優勝杯、競技参加者のメダル、大会会場から世界規模の競技大会と分かる。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source260-word-123727.png",
+          "id": 123727,
+          "word": "ヴィンテージ",
+          "reading": "ゔぃんてーじ",
+          "meaning": "極上のワイン。",
+          "tileIndex": 6,
+          "cropBox": [
+            517,
+            516,
+            1020,
+            1020
+          ],
+          "sha256": "7bb94182a2c2f1c6abff89fc3af2ba3d6bb0424ef74b5ee64578c80ddc994d15",
+          "decision": "rescued-pass",
+          "review": "ぶどう畑を背景に、瓶のワインの品質を受賞リボンで表している。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source260-word-129291.png",
+          "id": 129291,
+          "word": "幼少",
+          "reading": "ようしょう",
+          "meaning": "まだ年が小さく、子どもだったころ。",
+          "tileIndex": 8,
+          "cropBox": [
+            1538,
+            516,
+            2041,
+            1020
+          ],
+          "sha256": "198352f4cf3d8d3a81c1b0a1f640222beaf5319111a397e6e1fdb024942194b0",
+          "decision": "rescued-pass",
+          "review": "成人が古い写真を見ており、写真の被写体が幼いころの本人だと読める。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source260-word-129380.png",
+          "id": 129380,
+          "word": "絶景",
+          "reading": "ぜっけい",
+          "meaning": "思わず見とれるほど、すばらしい景色。",
+          "tileIndex": 9,
+          "cropBox": [
+            7,
+            1027,
+            510,
+            1531
+          ],
+          "sha256": "e5487ad3a1aed1839c2f5d6de59f9aa33106d1f2d9dd543e3e5193e221cb14e5",
+          "decision": "rescued-pass",
+          "review": "展望台で立ち止まった人物と、山並み・滝・朝日を収めた雄大な眺望。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source260-word-129422.png",
+          "id": 129422,
+          "word": "陽気",
+          "reading": "ようき",
+          "meaning": "ある日や時期の、暖かさなど天気のようす。",
+          "tileIndex": 12,
+          "cropBox": [
+            1538,
+            1027,
+            2041,
+            1531
+          ],
+          "sha256": "22a303dac120cf3b912037b66760ddbbfa84c76358c7340879778356133d6bc6",
+          "decision": "rescued-pass",
+          "review": "暖かな日差し、温度計、なびくリボンと上着で穏やかな日の天候を示す。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source260-word-129468.png",
+          "id": 129468,
+          "word": "要因",
+          "reading": "よういん",
+          "meaning": "ある結果が起きるもとになった、主な事情やできごと。",
+          "tileIndex": 15,
+          "cropBox": [
+            1027,
+            1538,
+            1531,
+            2041
+          ],
+          "sha256": "91a67ae3dbe76ba2c10c6343d6fe7077878a7d2dfe6dcdef9b0150168bf714c9",
+          "decision": "rescued-pass",
+          "review": "水量と土の乾きが異なる二鉢を比較し、水不足がしおれを引き起こす条件だと読める。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source260-word-129487.png",
+          "id": 129487,
+          "word": "洗い流す",
+          "reading": "あらいながす",
+          "meaning": "汚れやせっけんのあわなどを、水で流して取りのぞく。",
+          "tileIndex": 16,
+          "cropBox": [
+            1538,
+            1538,
+            2041,
+            2041
+          ],
+          "sha256": "02dfff4d60fb008e540d83528e7f8bff8e2c5a1d106cdc294e631035268da79e",
+          "decision": "rescued-pass",
+          "review": "シャワーの水が髪の泡を排水口へ運び去っている。",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        }
+      ]
+    }
+  ]
+}
