@@ -1,0 +1,498 @@
+[
+  {
+    "acceptanceAt48And96": "物が近づいたことを機械がとらえた前後が分かる。",
+    "filename": "next2048-late247-word-129506.png",
+    "id": 129506,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "物が近づいたことを機械がとらえた前後が分かる。",
+      "rights": "clear"
+    },
+    "meaning": "機械や道具で、物があることや、何かが起きたことをとらえる。",
+    "orderIsProposedExtension": true,
+    "position": 28313,
+    "postProcess": "なし。48pxと96pxで代表的な関係の視認性を確認。",
+    "prompt": "無銘の感知器と、近づいた手に反応して一つのランプが点く教材。片側に手がない消灯状態、反対側に手が近づいて点灯する同じ機器を置く。仕組みの回路は描かない。",
+    "reading": "けんち",
+    "referenceSha": "2458a2dc8e505f31e2e94f9d07c55ba64fdb31f8",
+    "representativeId": 129506,
+    "source": [
+      {
+        "checkedAt": "2026-12-30",
+        "details": "例：人が近づいたことをセンサーが検知した。",
+        "title": "EDRDG JMdict 2027680#1",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2027680"
+      }
+    ],
+    "sourceEvidence": "現行公開辞書の語義と出典。画像指示は独自の代表例。",
+    "sourceQueue": "published-dictionary-appended-id-order",
+    "tileIndex": 1,
+    "word": "検知"
+  },
+  {
+    "acceptanceAt48And96": "布の繊維と縫い目が主役で、袋という物の種類だけの絵ではない。",
+    "filename": "next2048-late247-word-129509.png",
+    "id": 129509,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "布の繊維と縫い目が主役で、袋という物の種類だけの絵ではない。",
+      "rights": "clear"
+    },
+    "meaning": "袋などの品物が布でできていること。",
+    "orderIsProposedExtension": true,
+    "position": 28316,
+    "postProcess": "なし。48pxと96pxで代表的な関係の視認性を確認。",
+    "prompt": "机上の無銘の袋一つ。袋の折れ目、縫い目、同じ部分の小さな拡大織り目で布の素材が見える。紙袋や金属の容器にはしない。",
+    "reading": "ぬのせい",
+    "referenceSha": "2458a2dc8e505f31e2e94f9d07c55ba64fdb31f8",
+    "representativeId": 129509,
+    "source": [
+      {
+        "checkedAt": "2026-12-30",
+        "details": "例：布製の袋は折りたたんで持ち歩ける。",
+        "title": "EDRDG JMdict 2118600#1",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2118600"
+      }
+    ],
+    "sourceEvidence": "現行公開辞書の語義と出典。画像指示は独自の代表例。",
+    "sourceQueue": "published-dictionary-appended-id-order",
+    "tileIndex": 2,
+    "word": "布製"
+  },
+  {
+    "acceptanceAt48And96": "別の人が別の物を共通の場所へ持って集まることが分かる。",
+    "filename": "next2048-late247-word-129510.png",
+    "id": 129510,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "別の人が別の物を共通の場所へ持って集まることが分かる。",
+      "rights": "clear"
+    },
+    "meaning": "集まる人がそれぞれ品物を持って来て、一つの場所に集める。",
+    "orderIsProposedExtension": true,
+    "position": 28317,
+    "postProcess": "なし。48pxと96pxで代表的な関係の視認性を確認。",
+    "prompt": "架空の集まりで、三人が家から持って来た異なる食べ物や本をそれぞれ一個ずつ共通の机に置く場面。購入・会計・交換の様子は描かない。",
+    "reading": "もちよる",
+    "referenceSha": "2458a2dc8e505f31e2e94f9d07c55ba64fdb31f8",
+    "representativeId": 129510,
+    "source": [
+      {
+        "checkedAt": "2026-12-30",
+        "details": "例：家にあった紙や箱をみんなで持ち寄る。",
+        "title": "EDRDG JMdict 1315550#1",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1315550"
+      }
+    ],
+    "sourceEvidence": "現行公開辞書の語義と出典。画像指示は独自の代表例。",
+    "sourceQueue": "published-dictionary-appended-id-order",
+    "tileIndex": 3,
+    "word": "持ち寄る"
+  },
+  {
+    "acceptanceAt48And96": "恋愛や親子の場面でなく、友人同士で気持ちを気遣っている。",
+    "filename": "next2048-late247-word-129511.png",
+    "id": 129511,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "恋愛や親子の場面でなく、友人同士で気持ちを気遣っている。",
+      "rights": "clear"
+    },
+    "meaning": "友だちどうしが思いやり、相手を大切にする気持ち。",
+    "orderIsProposedExtension": true,
+    "position": 28318,
+    "postProcess": "なし。48pxと96pxで代表的な関係の視認性を確認。",
+    "prompt": "友達二人がベンチで、一人が困った顔のもう一人へ自分のハンカチを貸し、隣に座って落ち着くまで付きそう話の一場面。文字・記号のハート不要。",
+    "reading": "ゆうじょう",
+    "referenceSha": "2458a2dc8e505f31e2e94f9d07c55ba64fdb31f8",
+    "representativeId": 129511,
+    "source": [
+      {
+        "checkedAt": "2026-12-30",
+        "details": "例：何度も助け合って二人の友情は深まった。",
+        "title": "EDRDG JMdict 1540130#1",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1540130"
+      }
+    ],
+    "sourceEvidence": "現行公開辞書の語義と出典。画像指示は独自の代表例。",
+    "sourceQueue": "published-dictionary-appended-id-order",
+    "tileIndex": 4,
+    "word": "友情"
+  },
+  {
+    "acceptanceAt48And96": "他人を見下さず、皆の前ではっきり落ち着いて構える姿が見える。",
+    "filename": "next2048-late247-word-129514.png",
+    "id": 129514,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "他人を見下さず、皆の前ではっきり落ち着いて構える姿が見える。",
+      "rights": "clear"
+    },
+    "meaning": "人前でこわがったりためらったりせず、自信があるようす。",
+    "orderIsProposedExtension": true,
+    "position": 28321,
+    "postProcess": "なし。48pxと96pxで代表的な関係の視認性を確認。",
+    "prompt": "架空の教室の発表。少し緊張した客席の前で一人の子どもが胸を自然に張り、足をしっかり床につけ、顔を上げて話し始める。誇張した大きさや賞品は不要。",
+    "reading": "どうどう",
+    "referenceSha": "2458a2dc8e505f31e2e94f9d07c55ba64fdb31f8",
+    "representativeId": 129514,
+    "source": [
+      {
+        "checkedAt": "2026-12-30",
+        "details": "例：練習の成果をみんなの前で堂々と発表した。",
+        "title": "EDRDG JMdict 1599260#3",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1599260"
+      }
+    ],
+    "sourceEvidence": "現行公開辞書の語義と出典。画像指示は独自の代表例。",
+    "sourceQueue": "published-dictionary-appended-id-order",
+    "tileIndex": 5,
+    "word": "堂々"
+  },
+  {
+    "acceptanceAt48And96": "一方だけに負担が集まる図でなく、互いの役割が見える。",
+    "filename": "next2048-late247-word-129515.png",
+    "id": 129515,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "一方だけに負担が集まる図でなく、互いの役割が見える。",
+      "rights": "clear"
+    },
+    "meaning": "困ったときなどに、たがいに助けて力になる。",
+    "orderIsProposedExtension": true,
+    "position": 28322,
+    "postProcess": "なし。48pxと96pxで代表的な関係の視認性を確認。",
+    "prompt": "二人の友人。片方が背の低い棚を支え、もう片方がその人の手の届かない所の軽い箱を両手で下ろし、別の手助けをし合う安全な一場面。危険な重量物なし。",
+    "reading": "ささえあう",
+    "referenceSha": "2458a2dc8e505f31e2e94f9d07c55ba64fdb31f8",
+    "representativeId": 129515,
+    "source": [
+      {
+        "checkedAt": "2026-12-30",
+        "details": "例：失敗したときに声をかけて支え合う。",
+        "title": "EDRDG JMdict 2397990#1",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2397990"
+      }
+    ],
+    "sourceEvidence": "現行公開辞書の語義と出典。画像指示は独自の代表例。",
+    "sourceQueue": "published-dictionary-appended-id-order",
+    "tileIndex": 6,
+    "word": "支え合う"
+  },
+  {
+    "acceptanceAt48And96": "食品・紙・プラスチックでなく、物が木でできていると分かる。",
+    "filename": "next2048-late247-word-129516.png",
+    "id": 129516,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "食品・紙・プラスチックでなく、物が木でできていると分かる。",
+      "rights": "clear"
+    },
+    "meaning": "机などの品物が、材料に木を使って作られていること。",
+    "orderIsProposedExtension": true,
+    "position": 28323,
+    "postProcess": "なし。48pxと96pxで代表的な関係の視認性を確認。",
+    "prompt": "無銘の椅子を少し斜めから。座面、脚、接合具の周りに木目が連続し、座面の横に木の切り口の拡大を添える。椅子の形より全体の木の材質を見せる。",
+    "reading": "もくせい",
+    "referenceSha": "2458a2dc8e505f31e2e94f9d07c55ba64fdb31f8",
+    "representativeId": 129516,
+    "source": [
+      {
+        "checkedAt": "2026-12-30",
+        "details": "例：玄関に木製のいすを置いた。",
+        "title": "EDRDG JMdict 1534690#1",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1534690"
+      }
+    ],
+    "sourceEvidence": "現行公開辞書の語義と出典。画像指示は独自の代表例。",
+    "sourceQueue": "published-dictionary-appended-id-order",
+    "tileIndex": 7,
+    "word": "木製"
+  },
+  {
+    "acceptanceAt48And96": "同じ力の測り方を二人で比べる。",
+    "filename": "next2048-late247-word-129519.png",
+    "id": 129519,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "同じ力の測り方を二人で比べる。",
+      "rights": "clear"
+    },
+    "meaning": "互いに力を出し合って、どちらが強いかを比べること。",
+    "orderIsProposedExtension": true,
+    "position": 28326,
+    "postProcess": "表示に架空の測定値「12kgf」「15kgf」を後付けする場合は両表示の単位と大きい値を校正。競技の指導は入れない。",
+    "prompt": "架空の学校の体力測定。二人が順に同じ握力計を握る左右の場面。他人の腕に力を加える競技・殴り合い・火器なし。結果が異なることを示す表示に空白。",
+    "reading": "ちからくらべ",
+    "referenceSha": "2458a2dc8e505f31e2e94f9d07c55ba64fdb31f8",
+    "representativeId": 129519,
+    "source": [
+      {
+        "checkedAt": "2026-12-30",
+        "details": "例：二人は腕ずもうで力比べをした。",
+        "title": "EDRDG JMdict 1597390#1",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1597390"
+      }
+    ],
+    "sourceEvidence": "現行公開辞書の語義と出典。画像指示は独自の代表例。",
+    "sourceQueue": "published-dictionary-appended-id-order",
+    "tileIndex": 8,
+    "word": "力比べ"
+  },
+  {
+    "acceptanceAt48And96": "周囲の平面よりも一つの部分が外側に出る関係が分かる。",
+    "filename": "next2048-late247-word-129520.png",
+    "id": 129520,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "周囲の平面よりも一つの部分が外側に出る関係が分かる。",
+      "rights": "clear"
+    },
+    "meaning": "ある部分が、まわりより外につき出ている。",
+    "orderIsProposedExtension": true,
+    "position": 28327,
+    "postProcess": "なし。48pxと96pxで代表的な関係の視認性を確認。",
+    "prompt": "真横から壁と、その平らな面より外へ一本だけ突き出るレンガ。壁の境界とレンガの先端を影で分け、穴が開いている絵にしない。",
+    "reading": "でっぱる",
+    "referenceSha": "2458a2dc8e505f31e2e94f9d07c55ba64fdb31f8",
+    "representativeId": 129520,
+    "source": [
+      {
+        "checkedAt": "2026-12-30",
+        "details": "例：引き出しの取っ手が前に出っ張る。",
+        "title": "EDRDG JMdict 1338220#1",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1338220"
+      }
+    ],
+    "sourceEvidence": "現行公開辞書の語義と出典。画像指示は独自の代表例。",
+    "sourceQueue": "published-dictionary-appended-id-order",
+    "tileIndex": 9,
+    "word": "出っ張る"
+  },
+  {
+    "acceptanceAt48And96": "表面だけでは分からなかった仕組みを見抜く様子が伝わる。",
+    "filename": "next2048-late247-word-129523.png",
+    "id": 129523,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "表面だけでは分からなかった仕組みを見抜く様子が伝わる。",
+      "rights": "clear"
+    },
+    "meaning": "かくされた仕組みやうそなどに気づき、何が本当かを見抜く。",
+    "orderIsProposedExtension": true,
+    "position": 28330,
+    "postProcess": "なし。48pxと96pxで代表的な関係の視認性を確認。",
+    "prompt": "子どもが薄い板の後ろを横から見て、カードを立たせていた隠れた小さな支えに気づく場面。驚く表情と支えが同時に見える。手品の詳細手順や侵入は描かない。",
+    "reading": "みやぶる",
+    "referenceSha": "2458a2dc8e505f31e2e94f9d07c55ba64fdb31f8",
+    "representativeId": 129523,
+    "source": [
+      {
+        "checkedAt": "2026-12-30",
+        "details": "例：妹は手品に使ったしかけを見破った。",
+        "title": "EDRDG JMdict 1604720#1",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1604720"
+      }
+    ],
+    "sourceEvidence": "現行公開辞書の語義と出典。画像指示は独自の代表例。",
+    "sourceQueue": "published-dictionary-appended-id-order",
+    "tileIndex": 10,
+    "word": "見破る"
+  },
+  {
+    "acceptanceAt48And96": "同じ地域の新しい道と、置き換え前の古い道の対比が見える。",
+    "filename": "next2048-late247-word-129525.png",
+    "id": 129525,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "同じ地域の新しい道と、置き換え前の古い道の対比が見える。",
+      "rights": "clear"
+    },
+    "meaning": "新しい道ができる前から使われていた、古いほうの道。",
+    "orderIsProposedExtension": true,
+    "position": 28332,
+    "postProcess": "必要なら古い方へ「旧道」を正規後付け。実在する道を特定する文字や標識は加えない。",
+    "prompt": "同じ架空の集落を少し高い所から。今の広い道が直線で走り、古い曲がり道が木立の間に往時の幅で残る。両方は並行しすぎず、交わる位置で場所の対応を見せる。",
+    "reading": "きゅうどう",
+    "referenceSha": "2458a2dc8e505f31e2e94f9d07c55ba64fdb31f8",
+    "representativeId": 129525,
+    "source": [
+      {
+        "checkedAt": "2026-12-30",
+        "details": "例：新しい道ができたあとも旧道を歩く人がいる。",
+        "title": "EDRDG JMdict 1231140#1",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1231140"
+      }
+    ],
+    "sourceEvidence": "現行公開辞書の語義と出典。画像指示は独自の代表例。",
+    "sourceQueue": "published-dictionary-appended-id-order",
+    "tileIndex": 11,
+    "word": "旧道"
+  },
+  {
+    "acceptanceAt48And96": "編み物や機械工場でなく、人の手で糸を交差させて織る場面と分かる。",
+    "filename": "next2048-late247-word-129526.png",
+    "id": 129526,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "編み物や機械工場でなく、人の手で糸を交差させて織る場面と分かる。",
+      "rights": "clear"
+    },
+    "meaning": "人が手で道具を動かして糸を組み合わせ、布を作ること。",
+    "orderIsProposedExtension": true,
+    "position": 28333,
+    "postProcess": "なし。48pxと96pxで代表的な関係の視認性を確認。",
+    "prompt": "手動の織り機の一部を斜め上から。縦糸と、すでに横糸が重なって生地となった帯をはっきり分離し、架空の人の手が道具を支える。ブランドや作品意匠は使わない。",
+    "reading": "ており",
+    "referenceSha": "2458a2dc8e505f31e2e94f9d07c55ba64fdb31f8",
+    "representativeId": 129526,
+    "source": [
+      {
+        "checkedAt": "2026-12-30",
+        "details": "例：展示室で手織りの布にさわった。",
+        "title": "EDRDG JMdict 1699550#1",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1699550"
+      }
+    ],
+    "sourceEvidence": "現行公開辞書の語義と出典。画像指示は独自の代表例。",
+    "sourceQueue": "published-dictionary-appended-id-order",
+    "tileIndex": 12,
+    "word": "手織り"
+  },
+  {
+    "acceptanceAt48And96": "返すという前提の受け渡しが両方見える。",
+    "filename": "next2048-late247-word-129527.png",
+    "id": 129527,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "返すという前提の受け渡しが両方見える。",
+      "rights": "clear"
+    },
+    "meaning": "物やお金を、あとで返す約束で人に渡したり人から受け取ったりすること。",
+    "orderIsProposedExtension": true,
+    "position": 28334,
+    "postProcess": "二方向の差が弱い場合は左「貸す」、右「返す」で後付けして関係を確認。",
+    "prompt": "友だちが無銘の本を一冊渡し、別の日に同じ装丁の本が本人へ戻る二場面。売り買いを示す現金や領収書はない。順方向と返却の逆方向が見える配置。",
+    "reading": "かしかり",
+    "referenceSha": "2458a2dc8e505f31e2e94f9d07c55ba64fdb31f8",
+    "representativeId": 129527,
+    "source": [
+      {
+        "checkedAt": "2026-12-30",
+        "details": "例：友だちとの本の貸し借りは、返す日を決めておく。",
+        "title": "EDRDG JMdict 1825040#1",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1825040"
+      }
+    ],
+    "sourceEvidence": "現行公開辞書の語義と出典。画像指示は独自の代表例。",
+    "sourceQueue": "published-dictionary-appended-id-order",
+    "tileIndex": 13,
+    "word": "貸し借り"
+  },
+  {
+    "acceptanceAt48And96": "編んでいる途中と、最後まで編み上がった同じ物が分かる。",
+    "filename": "next2048-late247-word-129528.png",
+    "id": 129528,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "編んでいる途中と、最後まで編み上がった同じ物が分かる。",
+      "rights": "clear"
+    },
+    "meaning": "毛糸などを編む作業を続けて、一つの品を完成させる。",
+    "orderIsProposedExtension": true,
+    "position": 28335,
+    "postProcess": "なし。48pxと96pxで代表的な関係の視認性を確認。",
+    "prompt": "同じ毛糸と同じ色の小さなマフラーを二場面で示す。左は編み針に途中の布が続き、右は全長を完成して針から外した布。機械や織機は使わない。",
+    "reading": "あみあげる",
+    "referenceSha": "2458a2dc8e505f31e2e94f9d07c55ba64fdb31f8",
+    "representativeId": 129528,
+    "source": [
+      {
+        "checkedAt": "2026-12-30",
+        "details": "例：色のちがう毛糸を使ってぼうしを編み上げる。",
+        "title": "EDRDG JMdict 2222920#1",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=2222920"
+      }
+    ],
+    "sourceEvidence": "現行公開辞書の語義と出典。画像指示は独自の代表例。",
+    "sourceQueue": "published-dictionary-appended-id-order",
+    "tileIndex": 14,
+    "word": "編み上げる"
+  },
+  {
+    "acceptanceAt48And96": "一枚に複数の人がそれぞれ書き添えると見える。",
+    "filename": "next2048-late247-word-129530.png",
+    "id": 129530,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "一枚に複数の人がそれぞれ書き添えると見える。",
+      "rights": "clear"
+    },
+    "meaning": "みんなが一枚の紙などに短い言葉や絵を書いてまとめたもの。",
+    "orderIsProposedExtension": true,
+    "position": 28337,
+    "postProcess": "なし。48pxと96pxで代表的な関係の視認性を確認。",
+    "prompt": "一枚の白い色紙の周りから、複数の子の手が短いことばや小さい絵を別々の場所に書く。各筆跡は区別され、実在人物の署名、既存歌詞、読める引用はなし。",
+    "reading": "よせがき",
+    "referenceSha": "2458a2dc8e505f31e2e94f9d07c55ba64fdb31f8",
+    "representativeId": 129530,
+    "source": [
+      {
+        "checkedAt": "2026-12-30",
+        "details": "例：先生に渡す寄せ書きに一言ずつ書いた。",
+        "title": "EDRDG JMdict 1778260#1",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1778260"
+      }
+    ],
+    "sourceEvidence": "現行公開辞書の語義と出典。画像指示は独自の代表例。",
+    "sourceQueue": "published-dictionary-appended-id-order",
+    "tileIndex": 15,
+    "word": "寄せ書き"
+  },
+  {
+    "acceptanceAt48And96": "火が強く上へ立ち上がる様子で、火の粉が離れて飛ぶ絵と区別できる。",
+    "filename": "next2048-late247-word-129533.png",
+    "id": 129533,
+    "imageEligibility": {
+      "category": "observable-scene",
+      "decision": "generate",
+      "learningValue": "火が強く上へ立ち上がる様子で、火の粉が離れて飛ぶ絵と区別できる。",
+      "rights": "clear"
+    },
+    "meaning": "火が勢いよくなり、ほのおが立ち上がる。",
+    "orderIsProposedExtension": true,
+    "position": 28340,
+    "postProcess": "なし。48pxと96pxで代表的な関係の視認性を確認。",
+    "prompt": "暗い暖炉の中で、同じ小さな薪の上に明るい炎がまっすぐ勢いよく立つ様子。燃焼の管理や点火手順、可燃材の選定、周囲へ延焼する絵はなし。",
+    "reading": "もえたつ",
+    "referenceSha": "2458a2dc8e505f31e2e94f9d07c55ba64fdb31f8",
+    "representativeId": 129533,
+    "source": [
+      {
+        "checkedAt": "2026-12-30",
+        "details": "例：かまどのまきが明るく燃え立つ。",
+        "title": "EDRDG JMdict 1469630#1",
+        "url": "https://www.edrdg.org/jmdictdb/cgi-bin/entr.py?svc=jmdict&seq=1469630"
+      }
+    ],
+    "sourceEvidence": "現行公開辞書の語義と出典。画像指示は独自の代表例。",
+    "sourceQueue": "published-dictionary-appended-id-order",
+    "tileIndex": 16,
+    "word": "燃え立つ"
+  }
+]
