@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "dictionarySha256": "07643a22f44b56459c2f2072c1479206064b7065e11dcdb9b1bc0b31c720f650",
+  "approvedCount": 7,
+  "sheets": [
+    {
+      "method": "magenta-grid-partial-measured-v1",
+      "sourceSheet": "sheets/api-sheet252-measured-original.png",
+      "source": "assets/shiritori/sheets/api-sheet252-measured-original.png",
+      "cropValidation": "data/batches/api-sheet252-measured-partial-crop.json",
+      "receivedItems": "data/batches/api-sheet252-original-items.json",
+      "sourceSha256": "370ae2ba2e8f4a38097a94375d116e5057b5a6ad26a06981ea796776c0ebe1a8",
+      "reportSha256": "7137ecfe49b96387aac38e70c5c3a65868ffc131aac03af8f48e06540d0cc321",
+      "receivedItemsSha256": "fc8476b7dd4eebeff57a7d578a963bcf67b36113e1714573fc4d1b5f05370808",
+      "items": [
+        {
+          "file": "next2048-source252-word-120555.png",
+          "id": 120555,
+          "word": "杯",
+          "reading": "さかずき",
+          "meaning": "（さかずき）酒を飲むのに用いる小型の器。",
+          "tileIndex": 1,
+          "cropBox": [
+            4,
+            5,
+            511,
+            511
+          ],
+          "sha256": "0a112ea70a79c1fb603bdd139bfe3fd07127fc53af7136659f6b67e41605ba0e",
+          "decision": "rescued-pass",
+          "review": "A shallow sake cup is shown beside its flask without drinking.",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source252-word-120620.png",
+          "id": 120620,
+          "word": "産品",
+          "reading": "さんぴん",
+          "meaning": "ある地域や産業などで作られた品物。",
+          "tileIndex": 3,
+          "cropBox": [
+            1026,
+            5,
+            1532,
+            511
+          ],
+          "sha256": "680d0bba9711c574f0315ad78dd5a21444670f845930708b56e1aca076694b9a",
+          "decision": "rescued-pass",
+          "review": "Fruit gathered and sold beside the orchard shows goods produced locally.",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source252-word-120707.png",
+          "id": 120707,
+          "word": "失敗談",
+          "reading": "しっぱいだん",
+          "meaning": "失敗した経験や出来事を語った話。",
+          "tileIndex": 5,
+          "cropBox": [
+            4,
+            516,
+            511,
+            1022
+          ],
+          "sha256": "fbbfac51b48e7158c12d36da82ea49d797ce6721cc7b23f0227752e97f4703fb",
+          "decision": "rescued-pass",
+          "review": "A girl recounts the earlier accident shown in the thought bubble.",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source252-word-120708.png",
+          "id": 120708,
+          "word": "室長",
+          "reading": "しつちょう",
+          "meaning": "官公庁や会社などの組織で室の事務を統括、監督する責任者。",
+          "tileIndex": 6,
+          "cropBox": [
+            516,
+            516,
+            1022,
+            1022
+          ],
+          "sha256": "3ea9a114015d02a70bd372d169c85b24803260b32eb1c4d5fad1ab2cbc7fc408",
+          "decision": "rescued-pass",
+          "review": "A section head coordinates their group in front of a planning board.",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source252-word-120731.png",
+          "id": 120731,
+          "word": "社会資本",
+          "reading": "しゃかいしほん",
+          "meaning": "道路や上下水道など、社会や経済の基盤となる施設。",
+          "tileIndex": 7,
+          "cropBox": [
+            1026,
+            516,
+            1532,
+            1022
+          ],
+          "sha256": "f32b13d8e24699afaeefa400499b372f512b4ba1ff883d391b51837ac0228259",
+          "decision": "rescued-pass",
+          "review": "A street and separate water and sewer pipes show public infrastructure.",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source252-word-120767.png",
+          "id": 120767,
+          "word": "集大成",
+          "reading": "しゅうたいせい",
+          "meaning": "多くのものを集めて、まとめ上げること。また、まとめ上げられたもの。集成。",
+          "tileIndex": 10,
+          "cropBox": [
+            516,
+            1026,
+            1022,
+            1532
+          ],
+          "sha256": "e8b9bd08cf7804cbf7afbfe38afa6886a9602137cb74e30980b721b409e466c3",
+          "decision": "rescued-pass",
+          "review": "Earlier designs are visible alongside one assembled finished mosaic.",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        },
+        {
+          "file": "next2048-source252-word-120768.png",
+          "id": 120768,
+          "word": "集中力",
+          "reading": "しゅうちゅうりょく",
+          "meaning": "ある事に気持ちなどを集中させ、それを維持ことができる能力。",
+          "tileIndex": 11,
+          "cropBox": [
+            1026,
+            1026,
+            1532,
+            1532
+          ],
+          "sha256": "e89ac67b1fbc801df700fe4c1e6e72668dd4e876eba31eaa95d4c664e6065bac",
+          "decision": "rescued-pass",
+          "review": "A child focuses intently on assembling a model ship.",
+          "visibleAt48And96": true,
+          "noAdjacentContent": true,
+          "noCriticalClipping": true
+        }
+      ]
+    }
+  ]
+}
